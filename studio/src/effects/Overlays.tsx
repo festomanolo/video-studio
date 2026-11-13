@@ -89,3 +89,95 @@ export const Shine: React.FC<{ at: number; dur?: number; opacity?: number }> = (
         bottom: '-30%',
         width: '35%',
         left: `${mix(-45, 115, x)}%`,
+        transform: 'skewX(-18deg)',
+        background: `linear-gradient(90deg, transparent, rgba(255,255,255,${opacity}), transparent)`,
+        mixBlendMode: 'overlay',
+        pointerEvents: 'none',
+      }}
+    />
+  );
+};
+
+/** Confetti burst from a point. `at` is the burst frame in the surrounding Sequence. */
+export const Confetti: React.FC<{ at: number; colors: string[]; count?: number; x?: number; y?: number; spread?: number }> = ({ at, colors, count = 70, x, y, spread = 1 }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const { layout } = useStudio();
+  const f = frame - at;
+  if (f < 0 || f > fps * 2.6) return null;
+  const t = f / fps;
+  const ox = x ?? layout.w / 2;
+  const oy = y ?? layout.h * 0.45;
+  return (
+    <AbsoluteFill style={{ pointerEvents: 'none' }}>
+      {Array.from({ length: count }, (_, i) => {
+        const ang = -Math.PI / 2 + (rand(`ca${i}`) - 0.5) * Math.PI * 1.5 * spread;
+        const v = layout.h * (0.55 + rand(`cv${i}`) * 0.75);
+        const drag = Math.exp(-t * 1.6);
+        const dx = Math.cos(ang) * v * (1 - drag) / 1.6 + Math.sin(t * 6 + i) * layout.u * 1.2;
+        const dy = Math.sin(ang) * v * (1 - drag) / 1.6 + layout.h * 0.45 * t * t;
+        const s = layout.u * (0.9 + rand(`cs${i}`) * 1.1);
+        const fade = 1 - prog(f, fps * 1.8, fps * 2.6);
+        return (
+          <div
+            key={i}
+            style={{
+              position: 'absolute',
+              left: ox + dx,
+              top: oy + dy,
+              width: s,
+              height: s * (i % 3 === 0 ? 1 : 0.45),
+              borderRadius: i % 3 === 0 ? 99 : 2,
+              background: colors[i % colors.length],
+              opacity: fade,
+              transform: `rotate(${t * 540 * (rand(`cr${i}`) - 0.5) + i * 37}deg) scaleX(${Math.cos(t * 9 + i)})`,
+            }}
+          />
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
+/** Emoji/icon burst radiating from the centre (hooks). */
+export const EmojiBurst: React.FC<{ at: number; emojis: string[]; count?: number; y?: number }> = ({ at, emojis, count = 12, y }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const { layout } = useStudio();
+  const f = frame - at;
+  if (f < 0 || f > fps * 1.8) return null;
+  const p = prog(f, 0, fps * 1.1, E.out);
+  return (
+    <AbsoluteFill style={{ pointerEvents: 'none' }}>
+      {Array.from({ length: count }, (_, i) => {
+        const ang = (i / count) * Math.PI * 2 + rand(`ea${i}`) * 0.5;
+        const dist = layout.w * (0.3 + rand(`ed${i}`) * 0.25) * p;
+        const s = layout.u * (6 + rand(`es${i}`) * 5);
+        return (
+          <div
+            key={i}
+            style={{
+              position: 'absolute',
+              left: layout.w / 2 + Math.cos(ang) * dist - s / 2,
+              top: (y ?? layout.h * 0.42) + Math.sin(ang) * dist * 1.2 - s / 2,
+              fontSize: s,
+              lineHeight: 1,
+              opacity: 1 - prog(f, fps * 1.0, fps * 1.8),
+              transform: `scale(${mix(0.2, 1, Math.min(1, p * 1.6))}) rotate(${(rand(`er${i}`) - 0.5) * 60 * p}deg)`,
+            }}
+          >
+            {emojis[i % emojis.length]}
+          </div>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
+/** Decaying screen shake after `at`: returns a CSS translate+rotate string (empty when settled). */
+export const shake = (frame: number, at: number, mag: number, dur = 12) => {
+  const f = frame - at;
+  if (f < 0 || f > dur) return '';
+  const k = Math.exp(-f / (dur / 3.5)) * mag;
+  return `translate(${Math.sin(f * 2.9) * k}px, ${Math.cos(f * 3.7) * k}px) rotate(${Math.sin(f * 2.1) * k * 0.02}deg)`;
+};
