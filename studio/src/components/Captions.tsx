@@ -104,7 +104,8 @@ export const Captions: React.FC<{ variant: 'pop' | 'clean'; y: number; maxWidth:
             key={i}
             style={{
               display: 'inline-block',
-              color: said ? theme.ink : theme.muted,
+              color: said ? (key ? theme.accent : theme.ink) : theme.muted,
+              fontWeight: key ? 800 : undefined,
               opacity: said ? 1 : 0.55,
               background: active ? `${theme.accent}33` : 'transparent',
               boxShadow: active ? `0 0 0 ${size * 0.12}px ${theme.accent}33` : 'none',
