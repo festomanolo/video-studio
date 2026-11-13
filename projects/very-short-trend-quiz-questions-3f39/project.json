@@ -6,3 +6,4 @@
   "fps": 30,
   "theme": "neon",
   "avatar": { "style": "none" },
+  "voice": { "timesteps": 10, "clone": "fast" },
