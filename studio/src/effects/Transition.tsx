@@ -81,3 +81,86 @@ export const SceneFrame: React.FC<{ kind: TransitionKind; calm: boolean; childre
   );
 };
 
+/** Overlay around a cut. Lives in a Sequence that starts PRE frames before the cut, so frame PRE = the cut. */
+const PRE = 7;
+const Overlay: React.FC<{ kind: TransitionKind; color: string; calm: boolean }> = ({ kind, color, calm }) => {
+  const frame = useCurrentFrame();
+  const { layout } = useStudio();
+  if (kind === 'wipe') {
+    const x = prog(frame, 0, PRE * 2, E.inOut);
+    const a = calm ? ['55', '88'] : ['99', 'EE'];
+    return (
+      <AbsoluteFill style={{ pointerEvents: 'none' }}>
+        <div
+          style={{
+            position: 'absolute',
+            top: -layout.h * 0.2,
+            height: layout.h * 1.4,
+            width: layout.w * 0.9,
+            left: mix(-layout.w * 1.1, layout.w * 1.2, x),
+            transform: 'skewX(-14deg)',
+            background: `linear-gradient(90deg, transparent, ${color}${a[0]} 25%, ${color}${a[1]} 50%, ${color}${a[0]} 75%, transparent)`,
+          }}
+        />
+      </AbsoluteFill>
+    );
+  }
+  if (kind === 'flash') {
+    const a = frame < PRE ? prog(frame, PRE - 3, PRE, E.in) : 1 - prog(frame, PRE, PRE + 7, E.out);
+    return <AbsoluteFill style={{ background: '#fff', opacity: a * 0.85, pointerEvents: 'none' }} />;
+  }
+  if (kind === 'whip') {
+    const a = frame < PRE ? prog(frame, PRE - 4, PRE) : 1 - prog(frame, PRE, PRE + 6);
+    return (
+      <AbsoluteFill style={{ opacity: a, pointerEvents: 'none' }}>
+        {Array.from({ length: 14 }, (_, i) => {
+          const y = rand(`wl${i}`) * layout.h;
+          const len = layout.w * (0.3 + rand(`wlen${i}`) * 0.6);
+          const x = mix(layout.w, -len, prog(frame, rand(`wd${i}`) * 4, PRE + 6, E.linear));
+          return (
+            <div
+              key={i}
+              style={{ position: 'absolute', top: y, left: x, width: len, height: 2 + rand(`wh${i}`) * layout.u * 0.6, borderRadius: 99, background: `linear-gradient(90deg, transparent, ${i % 3 ? '#ffffff' : color})`, opacity: 0.55 }}
+            />
+          );
+        })}
+      </AbsoluteFill>
+    );
+  }
+  return null;
+};
+
+/** All transition overlays + cut sounds for the video. Render once, above the scenes. */
+export const Transitions: React.FC<{ tl: Timeline; plan: Plan; accent: string }> = ({ tl, plan, accent }) => {
+  const { fps } = useVideoConfig();
+  const calm = tl.mode !== 'trend';
+  return (
+    <>
+      {tl.scenes.map((s, i) => {
+        const cut = Math.round(s.start * fps);
+        const { kind, sound } = plan[i];
+        const muted = (s.visual as { sfx?: boolean }).sfx === false;
+        // The hook scene brings its own impact; a scene after a hook gets riser → impact instead of a swoosh.
+        const afterHook = i > 0 && tl.scenes[i - 1].visual.type === 'hook';
+        const isHook = s.visual.type === 'hook';
+        return (
+          <React.Fragment key={i}>
+            {i > 0 && ['wipe', 'flash', 'whip'].includes(kind) && (
+              <Sequence from={Math.max(0, cut - PRE)} durationInFrames={22} layout="none" name={`transition ${kind}`}>
+                <Overlay kind={kind} color={accent} calm={calm} />
+              </Sequence>
+            )}
+            {!muted && !isHook && (afterHook ? (
+              <>
+                {Math.round(s.start * fps) - Math.round(tl.scenes[i - 1].start * fps) > fps * 1.6 && <Sfx at={cut - Math.round(1.2 * fps)} name="riser" volume={0.3} />}
+                <Sfx at={cut} name="impact" volume={0.45} />
+              </>
+            ) : (
+              sound && <Sfx at={Math.max(0, cut - 3)} name={sound} volume={calm ? 0.2 : 0.32} />
+            ))}
+          </React.Fragment>
+        );
+      })}
+    </>
+  );
+};
