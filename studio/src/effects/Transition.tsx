@@ -74,7 +74,6 @@ export const SceneFrame: React.FC<{ kind: TransitionKind; calm: boolean; childre
   const cam = 1 + 0.035 * k * 2 * t;
   const dx = dir * layout.u * 0.9 * k * 2 * (t - 0.5);
   const dy = Math.sin((frame / fps) * 0.6 + scene.index) * layout.u * 0.25;
-  if (still) return <AbsoluteFill>{children}</AbsoluteFill>;
   return (
     <AbsoluteFill style={{ transform: `translate(${tx + dx}px, ${ty + dy}px) scale(${sc * cam}) rotate(${rot}deg)`, transformOrigin: '50% 45%' }}>
       {children}
