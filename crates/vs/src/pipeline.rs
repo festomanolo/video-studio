@@ -292,6 +292,8 @@ pub fn render(target: &str, o: &RenderOpts) -> Result<PathBuf> {
         .args(["remotion", "render", "src/index.ts", &project.id])
         .arg(&out)
         .arg(format!("--concurrency={concurrency}"))
+        // @remotion/media otherwise reserves 50% of free RAM per tab; with N tabs Chrome runs out of memory.
+        .arg("--media-cache-size-in-bytes=300000000")
         .args(["--codec=h264", "--image-format=jpeg", "--audio-codec=aac", "--audio-bitrate=192k"]);
     if o.draft {
         // Half resolution, fast encode: for checking timing and layout.
