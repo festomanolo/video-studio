@@ -8,3 +8,5 @@
   "avatar": { "style": "none" },
   "voice": { "timesteps": 10, "clone": "fast" },
   "music": { "query": "upbeat electronic", "volume": 0.1 },
+  "backgroundQuery": "server room lights",
+  "caption": "Only real devs get both right 🧠 Comment your score! #http #webdev #coding #quiz",
