@@ -14,3 +14,12 @@ hex = "0.4"
 hound = "3"
 rayon = "1"
 ureq = { version = "2", features = ["json"] }
+tiny_http = "0.12"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }
+# Device mockups from the sibling repo /Volumes/MacX/projects/mockup (MIT). Cargo needs the path to
+# exist even for optional deps; without that repo, delete this line and build with --no-default-features.
+mockup-core = { path = "../../../mockup/core", optional = true }
+
+[features]
+default = ["mockup"]
+mockup = ["dep:mockup-core"]
