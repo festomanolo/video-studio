@@ -99,7 +99,7 @@ export const ListScene: React.FC<{ v: V<'list'> }> = ({ v }) => {
           <PhotoBg src={v.image} seed={v.rank} scrim={0.5} />
         </AbsoluteFill>
       )}
-      <Sfx at={0} src="whip" volume={0.4} />
+      <Sfx at={5} name="impact" volume={0.32} />
       <AbsoluteFill style={{ justifyContent: 'flex-start', alignItems: 'center', paddingTop: layout.h * 0.13 }}>
         <div
           style={{
