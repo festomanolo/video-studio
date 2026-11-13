@@ -115,7 +115,7 @@ export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
         <Music tl={tl} />
         {/* Cut overlays (wipe/flash/whip lines) + varied cut sounds, then grain/vignette on top. */}
         <Transitions tl={tl} plan={plan} accent={theme.accent} />
-        {FX && process.env.REMOTION_GRAIN !== '0' && <Grain strength={explainer ? 0.045 : 0.06} />}
+        <Grain strength={explainer ? 0.03 : 0.04} />
       </AbsoluteFill>
     </StudioProvider>
   );
