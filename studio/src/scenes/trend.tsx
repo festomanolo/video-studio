@@ -5,6 +5,8 @@ import { MONO, SANS } from '../fonts';
 import { E, hitPulse, mix, prog, spr, SPR } from '../lib/anim';
 import { PhotoBg } from '../components/Background';
 import type { Visual } from '../types';
+import { Sfx } from '../effects/Sfx';
+import { Confetti, EmojiBurst, LightLeak, shake as shakeAt } from '../effects/Overlays';
 
 type V<T extends Visual['type']> = Extract<Visual, { type: T }>;
 
