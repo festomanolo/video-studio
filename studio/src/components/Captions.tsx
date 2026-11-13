@@ -81,6 +81,7 @@ export const Captions: React.FC<{ variant: 'pop' | 'clean'; y: number; maxWidth:
         const active = t >= w.start && t < w.end + 0.06;
         const said = t >= w.start;
         const pop = prog(frame, w.start * fps - 1, w.start * fps + 5, E.out);
+        const key = isKeyWord(w.text);
         if (variant === 'pop') {
           return (
             <span
