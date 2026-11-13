@@ -260,6 +260,7 @@ export const BulletsScene: React.FC<{ v: V<'bullets'> }> = ({ v }) => {
   const { frame, fps, speechFrame, cueFrame } = useScene();
   const { theme, layout } = useStudio();
   const items = v.items.map((it) => (typeof it === 'string' ? { text: it } : it));
+  const ats = items.map((it, i) => cueFrame((it as { cue?: string }).cue ?? it.text.split(' ')[0], speechFrame(i / items.length)) - 4);
   return (
     <Enter>
       <Stage>
