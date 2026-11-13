@@ -19,8 +19,11 @@ export const HookScene: React.FC<{ v: V<'hook'> }> = ({ v }) => {
   const p = spr(frame, 0, fps, { damping: 9, stiffness: 220, mass: 0.6 });
   const shake = hitPulse(frame, 2, 4) * 14;
   return (
-    <AbsoluteFill style={{ justifyContent: 'center', alignItems: 'center', padding: layout.u * 8, opacity: 1 - exit(6) }}>
-      <Sfx at={0} src="vine-boom" volume={0.35} />
+    <AbsoluteFill style={{ justifyContent: 'center', alignItems: 'center', padding: layout.u * 8, opacity: 1 - exit(6), transform: shakeAt(frame, 2, layout.u * 1.6, 14) }}>
+      <LightLeak color={theme.accent} />
+      <EmojiBurst at={3} emojis={v.emoji ? [v.emoji, '⚡', '💥'] : ['🔥', '⚡', '💥', '😱']} />
+      <Sfx at={0} name="impact" volume={0.45} />
+      <Sfx at={1} name="vine-boom" volume={0.18} />
       {v.emoji && <div style={{ fontSize: layout.u * 16, transform: `scale(${p}) rotate(${(1 - p) * -30}deg)`, marginBottom: layout.u * 2 }}>{v.emoji}</div>}
       <div
         style={{
