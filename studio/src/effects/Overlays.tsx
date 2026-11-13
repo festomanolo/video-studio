@@ -23,7 +23,8 @@ export const BgAccent: React.FC<{ a: string; b: string; strength?: number }> = (
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const { layout } = useStudio();
-  const t = frame / fps;
+  // Slow drift: step every 2 frames so consecutive frames can reuse the painted layer.
+  const t = (Math.floor(frame / 2) * 2) / fps;
   const { w, h, u } = layout;
   const rings = [
     { x: w * 0.88, y: h * 0.18, r: u * 34, c: a },
