@@ -59,6 +59,7 @@ The host is the owner's talking clip (`studio/src/avatar/VideoAvatar.tsx`, frame
 - `compare` { title?, left: { title, items }, right: { title, items } }: left = bad/old, right = good/new
 - `stat` { value: "98%", label, sub? }: numbers count up
 - `image` { imageQuery | image, caption? }, `device` { screen | imageQuery, caption? } (phone mockup), `quote` { text, author? }
+- `mockup` { screens: ["path.png", ...], device?: "galaxy-s24-ultra", orientations?: ["right","portrait","left"], caption? }: **use whenever the user uploaded screenshots of an app or website.** `vs build` renders each screen into a real 3D device (13 devices from the mockup app: `vs devices`; phones/tablets have portrait/landscape/right/left, laptops and iMac front/right/left) and the scene floats it in, pushes the camera in and whips between screens/angles. Several screens: one angle each, cycling; one screen: every listed angle. Paths are relative to studio/public, to the project dir, or absolute. Give it ~3–4 s per screen of narration. Prefer it over `device` for real screenshots.
 - `outro` { title, cta?, handle? }
 
 ### Trend visuals
