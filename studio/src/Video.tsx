@@ -86,7 +86,9 @@ export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
           return (
             <Sequence key={s.index} from={from} durationInFrames={dur} name={`${s.index + 1} ${s.visual.type}`}>
               <SceneProvider scene={s}>
-                <SceneView scene={s} />
+                <SceneFrame kind={plan[s.index]?.kind ?? 'cut'} calm={explainer}>
+                  <SceneView scene={s} />
+                </SceneFrame>
               </SceneProvider>
             </Sequence>
           );
