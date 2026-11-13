@@ -33,7 +33,7 @@ mod imp {
         bundled()
             .devices
             .into_iter()
-            .map(|d| DeviceInfo { id: d.id, name: format!("{} {}", d.brand, d.name).trim().to_string(), category: d.category, orientations: d.orientations })
+            .map(|d| DeviceInfo { id: d.id, name: if d.name.starts_with(&d.brand) { d.name } else { format!("{} {}", d.brand, d.name) }, category: d.category, orientations: d.orientations })
             .collect()
     }
 
