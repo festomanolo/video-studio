@@ -78,6 +78,10 @@ Every video gets these with no extra fields:
 - **Finishing layers**: film grain, a vignette and drifting background accents.
 - **Captions**: key words pop in the accent colour (numbers, ALL-CAPS, `code()`, snake_case, "quotes").
 
+Per-scene beats:
+- title: light leak and shine sweep with a sparkle;
+- code: a soft typing loop while it types; terminal: typing on commands, a click per output line;
+- bullets and diagram nodes: a pop as each lands;
 ## Where things are
 - `crates/vs` (Rust): narration via VoxCPM2 (`/Volumes/MacX/Apps/VoxCPM2`, sample `voice/me.wav`), caching, lip-sync envelope, word timing, Openverse, render orchestration, AutoPost upload.
 - `studio/` (Remotion, React): `src/scenes/explainer.tsx`, `src/scenes/trend.tsx`, `src/avatar/` (host), `src/components/Captions.tsx`. New visual = add a type in `src/types.ts`, a component, and a case in `src/Video.tsx`.
