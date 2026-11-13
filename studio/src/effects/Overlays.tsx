@@ -9,9 +9,8 @@ import { E, mix, prog, rand } from '../lib/anim';
 
 /**
  * Film texture + vignette on top of everything. The grain is deliberately static: per-frame noise
-  const frame = useCurrentFrame();
-  const step = Math.floor(frame / 2);
-  const ox = Math.floor(rand(`gx${step}`) * 256);
+ * roughly doubles JPEG capture + x264 cost and bloats bitrate (platform re-encodes smear it anyway).
+ */
   const oy = Math.floor(rand(`gy${step}`) * 256);
   return (
     <>
