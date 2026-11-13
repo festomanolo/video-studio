@@ -84,6 +84,7 @@ export const TitleScene: React.FC<{ v: V<'title'> }> = ({ v }) => {
   const { frame, fps } = useScene();
   const { theme, layout } = useStudio();
   const words = v.title.split(' ');
+  const landed = 4 + words.length * 4 + 10;
   return (
     <Enter>
       <Stage>
