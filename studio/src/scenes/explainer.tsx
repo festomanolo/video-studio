@@ -3,7 +3,7 @@ import { Highlight, type PrismTheme } from 'prism-react-renderer';
 import { Img, staticFile } from 'remotion';
 import { useScene, useStudio } from '../context';
 import { MONO, SANS } from '../fonts';
-import { E, mix, prog, spr, SPR, tw } from '../lib/anim';
+import { E, hitPulse, mix, prog, spr, SPR, tw } from '../lib/anim';
 import type { Theme } from '../theme';
 import type { Visual } from '../types';
 
