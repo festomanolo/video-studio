@@ -37,6 +37,7 @@ const SceneView: React.FC<{ scene: Scene }> = ({ scene }) => {
     case 'stat': return <X.StatScene v={v} />;
     case 'image': return <X.ImageScene v={v} />;
     case 'device': return <X.DeviceScene v={v} />;
+    case 'mockup': return <MockupScene v={v} />;
     case 'quote': return <X.QuoteScene v={v} />;
     case 'outro': return <X.OutroScene v={v} />;
     case 'hook': return <T.HookScene v={v} />;
