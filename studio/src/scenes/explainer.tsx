@@ -518,6 +518,9 @@ export const OutroScene: React.FC<{ v: V<'outro'> }> = ({ v }) => {
   const p = spr(frame, 10, fps, SPR.pop);
   return (
     <Enter>
+      <LightLeak color={theme.accent} />
+      <Sfx at={10} name="sparkle" volume={0.25} />
+      <Confetti at={10} colors={[theme.accent, theme.accent2, '#ffffff']} count={40} y={layout.stage.y + layout.stage.h * 0.55} spread={0.8} />
       <Stage>
         <div style={{ textAlign: 'center' }}>
           <div style={{ fontFamily: SANS, fontWeight: 850, fontSize: layout.u * 7.5, color: theme.ink, letterSpacing: '-0.04em', lineHeight: 1.02 }}>{v.title}</div>
