@@ -10,6 +10,7 @@ import { Host } from './avatar/VideoAvatar';
 import { Captions } from './components/Captions';
 import * as X from './scenes/explainer';
 import * as T from './scenes/trend';
+import { MockupScene } from './scenes/mockup';
 import { prog } from './lib/anim';
 
 const layoutFor = (tl: Timeline): Layout => {
