@@ -86,32 +86,8 @@ export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
           );
         })}
 
-        {explainer && avatarStyle === 'video' && (
-          // Full talking host from the owner's clip; body is cut at the bottom edge of the frame.
-          <VideoAvatar
-            height={avH}
-            x={layout.vertical || layout.w === layout.h ? (layout.w - avH * 1.5) / 2 : layout.w - avH * 1.5 * 0.82}
-            y={layout.h - avH}
-          />
-        )}
-        {explainer && avatarStyle !== 'video' && avatarStyle !== 'none' &&
-          (avatarStyle === 'cartoon' || tl.avatar?.images ? (
-            <Avatar
-              size={avatarSize}
-              x={layout.vertical || layout.w === layout.h ? layout.w * 0.5 - avatarSize / 2 : layout.w - avatarSize - layout.u * 4}
-              y={layout.h - avatarSize * 1.06}
-              look={layout.vertical ? { x: 0, y: -1 } : { x: -1, y: -0.3 }}
-            />
-          ) : (
-            // Photo rig: the selfie arm runs off the frame edge so the photo's cut edge never shows.
-            <PhotoAvatar
-              height={layout.vertical ? layout.h * 0.36 : layout.h * 0.62}
-              x={layout.vertical || layout.w === layout.h ? -layout.u * 2 : layout.w - layout.h * 0.62 * 0.7 + layout.u * 2}
-              y={layout.h - (layout.vertical ? layout.h * 0.36 : layout.h * 0.62) + layout.u * 2}
-              mood={((scene?.visual as { mood?: Mood } | undefined)?.mood) ?? 'smile'}
-              flip={!layout.vertical && layout.w !== layout.h}
-            />
-          ))}
+        {/* Talking host: presentation changes per scene, sometimes hidden (src/avatar/host.ts). */}
+        <Host />
 
         {!fullBleed && (
           <Captions
