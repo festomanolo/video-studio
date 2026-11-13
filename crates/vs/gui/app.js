@@ -556,4 +556,5 @@ loadJobs();
 show(store.get('view', 'create'));
 const hashJob = (location.hash.match(/job=(\w+)/) || [])[1];
 const last = hashJob || store.get('job', null);
-if (last && store.get('view', 'create') === 'create') api(`/api/jobs/${last}`).then(() => watch(last)).catch(() => {});
+if (hashJob) watch(hashJob);
+else if (last && store.get('view', 'create') === 'create') api(`/api/jobs/${last}`).then(() => watch(last)).catch(() => {});
