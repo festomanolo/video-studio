@@ -29,6 +29,7 @@ vs make <id> --draft                  # fast check: macOS voice, half res
 vs make <id>                          # final: cloned voice
 vs build <id> / vs render <id>        # separately
 vs studio                             # Remotion Studio, live preview
+vs gui                                # web app on 127.0.0.1:4317: prompt → script (claude -p) → voice → render → AutoPost
 vs say "text" -o test.wav             # voice test
 vs search audio|images "query"        # Openverse
 vs trends                             # topic ideas
