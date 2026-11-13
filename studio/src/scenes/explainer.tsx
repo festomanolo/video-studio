@@ -270,8 +270,7 @@ export const BulletsScene: React.FC<{ v: V<'bullets'> }> = ({ v }) => {
         <Heading text={v.title} />
         <div style={{ display: 'flex', flexDirection: 'column', gap: layout.u * 2 }}>
           {items.map((it, i) => {
-            const at = cueFrame((it as { cue?: string }).cue ?? it.text.split(' ')[0], speechFrame(i / items.length)) - 4;
-            const p = spr(frame, at, fps, SPR.snap);
+            const p = spr(frame, ats[i], fps, SPR.snap);
             return (
               <div
                 key={i}
