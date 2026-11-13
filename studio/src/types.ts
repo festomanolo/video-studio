@@ -12,6 +12,9 @@ export type AvatarConfig = {
   style?: 'video' | 'none';
 };
 
+/** Per-scene host override: put `"host": "<presentation>"` inside a scene's `visual`. */
+export type HostPresentation = 'full' | 'corner' | 'bubble' | 'closeup' | 'side' | 'hidden';
+
 // ---- Visuals (one per scene; `type` picks the component) ----
 export type Visual =
   | { type: 'title'; kicker?: string; title: string; subtitle?: string }
