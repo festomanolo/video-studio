@@ -554,6 +554,7 @@ health();
 setInterval(health, 8000);
 ensureDevices();
 loadJobs();
+const hashView = (location.hash.match(/^#(create|library|publish|devices)$/) || [])[1];
 show(store.get('view', 'create'));
 const hashJob = (location.hash.match(/job=(\w+)/) || [])[1];
 const last = hashJob || store.get('job', null);
