@@ -161,7 +161,7 @@ export const QuizScene: React.FC<{ v: V<'quiz'> }> = ({ v }) => {
       {Array.from({ length: v.countdown ?? 3 }, (_, i) => (
         <Sfx key={i} at={cdStart + i * fps} name="tick" volume={0.45} />
       ))}
-      <Sfx at={reveal} name="chime" volume={0.45} />
+      <Sfx at={reveal} name="chime" volume={0.32} />
       <Confetti at={reveal} colors={[theme.accent, theme.accent2, theme.good, '#ffffff']} y={layout.h * 0.5} />
       <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: layout.u * 6.4, lineHeight: 1.08, color: '#fff', textAlign: 'center', WebkitTextStroke: `${layout.u * 0.4}px #000`, paintOrder: 'stroke fill', opacity: prog(frame, 0, 10), marginBottom: layout.u * 5 }}>
         {v.question}
