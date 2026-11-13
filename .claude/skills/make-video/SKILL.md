@@ -74,6 +74,10 @@ The host is the owner's talking clip (`studio/src/avatar/VideoAvatar.tsx`, frame
 ### Effects and sound (automatic)
 Every video gets these with no extra fields:
 - **Cut transitions**: one per scene, never the same twice in a row, each with its own swoosh. Explainers use calm push, slide, zoom and wipe; trend videos use whip with motion lines, zoom-through, flash and wipe.
+- **Camera**: a slow push-in and drift on every scene.
+- **Finishing layers**: film grain, a vignette and drifting background accents.
+- **Captions**: key words pop in the accent colour (numbers, ALL-CAPS, `code()`, snake_case, "quotes").
+
 ## Where things are
 - `crates/vs` (Rust): narration via VoxCPM2 (`/Volumes/MacX/Apps/VoxCPM2`, sample `voice/me.wav`), caching, lip-sync envelope, word timing, Openverse, render orchestration, AutoPost upload.
 - `studio/` (Remotion, React): `src/scenes/explainer.tsx`, `src/scenes/trend.tsx`, `src/avatar/` (host), `src/components/Captions.tsx`. New visual = add a type in `src/types.ts`, a component, and a case in `src/Video.tsx`.
