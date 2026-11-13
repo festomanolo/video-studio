@@ -15,6 +15,7 @@ import { prog } from './lib/anim';
 import { planTransitions, SceneFrame, Transitions } from './effects/Transition';
 import { BgAccent, Grain } from './effects/Overlays';
 
+
 const layoutFor = (tl: Timeline): Layout => {
   const w = tl.width;
   const h = tl.height;
