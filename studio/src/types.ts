@@ -28,6 +28,15 @@ export type Visual =
   | { type: 'quote'; text: string; author?: string }
   | { type: 'device'; screen?: string; image?: string; imageQuery?: string; caption?: string }
   | { type: 'outro'; title: string; cta?: string; handle?: string }
+  // Uploaded screenshots in a real 3D device; `vs build` fills `shots` (mockup-core renders).
+  | {
+      type: 'mockup';
+      screens: string[];
+      device?: string;
+      orientations?: string[];
+      caption?: string;
+      shots?: { src: string; screen: number; orientation: string; w: number; h: number }[];
+    }
   // trend templates
   | { type: 'hook'; text: string; emoji?: string }
   | { type: 'story'; community?: string; author?: string; title: string; upvotes?: string; comments?: string }
