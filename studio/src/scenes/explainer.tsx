@@ -224,6 +224,14 @@ export const TerminalScene: React.FC<{ v: V<'terminal'> }> = ({ v }) => {
   const fs = Math.min(layout.u * 3, (layout.stage.w - layout.u * 8) / (Math.max(...v.lines.map((l) => l.length), 24) * 0.6));
   return (
     <Enter>
+      {v.lines.map((line, i) => {
+        const at = speechFrame(i / Math.max(1, n)) * 0.9 + 4;
+        return line.startsWith('$ ') ? (
+          <Sfx key={`s${i}`} at={at} name="typing" loop dur={Math.max(4, Math.min(40, (line.length - 2) * 1.6))} volume={0.18} />
+        ) : (
+          <Sfx key={`s${i}`} at={at} name="click" volume={0.2} />
+        );
+      })}
       <Stage>
         <Card title={v.title ?? 'zsh'} style={{ background: '#0B0D10' }}>
           <div style={{ padding: `${layout.u * 2.4}px ${layout.u * 2.6}px`, fontFamily: MONO, fontSize: fs, lineHeight: 1.6, color: '#E6E8EE', minHeight: layout.u * 20 }}>
