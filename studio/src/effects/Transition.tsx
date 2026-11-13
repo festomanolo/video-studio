@@ -51,7 +51,7 @@ export const planTransitions = (tl: Timeline): Plan => {
  * Wraps a scene: entrance move for its transition kind plus a slow camera push-in/drift for the
  * whole scene so nothing is ever perfectly static. `calm` halves the amplitudes (explainers).
  */
-export const SceneFrame: React.FC<{ kind: TransitionKind; calm: boolean; children: React.ReactNode }> = ({ kind, calm, children }) => {
+export const SceneFrame: React.FC<{ kind: TransitionKind; calm: boolean; still?: boolean; children: React.ReactNode }> = ({ kind, calm, still, children }) => {
   const { frame, fps, dur, scene } = useScene();
   const { layout } = useStudio();
   const k = calm ? 0.5 : 1;
