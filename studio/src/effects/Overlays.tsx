@@ -1,0 +1,91 @@
+import React from 'react';
+import { AbsoluteFill, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { useStudio } from '../context';
+import { E, mix, prog, rand } from '../lib/anim';
+
+/**
+ * Whole-frame finishing layers. All cheap: a tiled PNG for grain (moved every 2 frames, no SVG
+ * turbulence), gradients for the vignette and light leaks, transforms for particles.
+ */
+
+/** Film grain + vignette on top of everything. */
+export const Grain: React.FC<{ strength?: number }> = ({ strength = 0.05 }) => {
+  const frame = useCurrentFrame();
+  const step = Math.floor(frame / 2);
+  const ox = Math.floor(rand(`gx${step}`) * 256);
+  const oy = Math.floor(rand(`gy${step}`) * 256);
+  return (
+    <>
+      <AbsoluteFill style={{ backgroundImage: `url(${staticFile('fx/grain.png')})`, backgroundPosition: `${ox}px ${oy}px`, opacity: strength, pointerEvents: 'none' }} />
+      <AbsoluteFill style={{ background: 'radial-gradient(ellipse 75% 70% at 50% 45%, transparent 55%, rgba(0,0,0,0.42) 100%)', pointerEvents: 'none' }} />
+    </>
+  );
+};
+
+/** Slow geometric accents drifting behind the content: rings, a dot grid patch and plus signs. */
+export const BgAccent: React.FC<{ a: string; b: string; strength?: number }> = ({ a, b, strength = 1 }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const { layout } = useStudio();
+  const t = frame / fps;
+  const { w, h, u } = layout;
+  const rings = [
+    { x: w * 0.88, y: h * 0.18, r: u * 34, c: a },
+    { x: w * 0.08, y: h * 0.62, r: u * 24, c: b },
+  ];
+  return (
+    <AbsoluteFill style={{ opacity: 0.55 * strength, pointerEvents: 'none' }}>
+      <svg width={w} height={h} style={{ position: 'absolute' }}>
+        {rings.map((g, i) => (
+          <g key={i} transform={`translate(${g.x + Math.sin(t * 0.25 + i) * u * 2} ${g.y + Math.cos(t * 0.2 + i) * u * 2}) rotate(${t * (i ? -6 : 8)})`}>
+            <circle r={g.r} fill="none" stroke={g.c} strokeOpacity={0.22} strokeWidth={2} strokeDasharray={`${u * 1.2} ${u * 1.6}`} />
+            <circle r={g.r * 0.72} fill="none" stroke={g.c} strokeOpacity={0.12} strokeWidth={1.5} />
+          </g>
+        ))}
+        {Array.from({ length: 7 }, (_, i) => {
+          const px = rand(`px${i}`) * w;
+          const py = rand(`py${i}`) * h;
+          const s = u * (0.8 + rand(`ps${i}`) * 0.8);
+          const drift = Math.sin(t * 0.4 + i * 1.7) * u * 1.5;
+          return (
+            <g key={`p${i}`} transform={`translate(${px} ${py + drift}) rotate(${t * 20 + i * 30})`} opacity={0.25}>
+              <path d={`M ${-s} 0 H ${s} M 0 ${-s} V ${s}`} stroke={i % 2 ? a : b} strokeWidth={2.2} strokeLinecap="round" />
+            </g>
+          );
+        })}
+      </svg>
+    </AbsoluteFill>
+  );
+};
+
+/** Warm light leaks that bloom in and drift (titles, hooks, outros). */
+export const LightLeak: React.FC<{ color: string; from?: number; strength?: number }> = ({ color, from = 0, strength = 1 }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const { layout } = useStudio();
+  const p = prog(frame, from, from + fps * 0.9, E.out);
+  const t = (frame - from) / fps;
+  const x1 = mix(-10, 15, Math.min(1, t / 4));
+  const x2 = mix(105, 80, Math.min(1, t / 4));
+  return (
+    <AbsoluteFill style={{ pointerEvents: 'none', opacity: p * 0.75 * strength }}>
+      <AbsoluteFill style={{ background: `radial-gradient(ellipse 45% 30% at ${x1}% 12%, rgba(255,170,90,0.35), transparent 70%)` }} />
+      <AbsoluteFill style={{ background: `radial-gradient(ellipse 40% 35% at ${x2}% ${mix(70, 60, Math.min(1, t / 4))}%, ${color}44, transparent 70%)` }} />
+      <div style={{ position: 'absolute', left: 0, right: 0, top: layout.h * 0.08, height: layout.u * 0.4, background: `linear-gradient(90deg, transparent, rgba(255,220,180,0.25), transparent)`, transform: `translateX(${mix(-60, 60, Math.min(1, t / 3))}%)` }} />
+    </AbsoluteFill>
+  );
+};
+
+/** Diagonal glow band sweeping across a block (put inside a position:relative, overflow:hidden box). */
+export const Shine: React.FC<{ at: number; dur?: number; opacity?: number }> = ({ at, dur = 22, opacity = 0.32 }) => {
+  const frame = useCurrentFrame();
+  const x = prog(frame, at, at + dur, E.inOut);
+  if (frame < at || frame > at + dur) return null;
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: '-30%',
+        bottom: '-30%',
+        width: '35%',
+        left: `${mix(-45, 115, x)}%`,
