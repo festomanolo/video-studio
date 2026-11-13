@@ -384,6 +384,7 @@ fn sanitize_name(s: &str) -> String {
 fn new_job(st: &S, kind: &str, project: &str, prompt: &str, draft: bool) -> String {
     let id = format!("j{:x}", (now() * 1000.0) as u64);
     let job = Job { id: id.clone(), kind: kind.into(), project: project.into(), prompt: prompt.into(), status: "queued".into(), started: now(), ended: None, draft, events: vec![], pid: None };
+    st.save(&job);
     st.jobs.lock().unwrap().insert(id.clone(), job);
     st.order.lock().unwrap().push(id.clone());
     id
