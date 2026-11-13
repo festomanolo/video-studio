@@ -24,6 +24,20 @@ ln -sf "$PWD/scripts/vs" ~/.local/bin/vs
 
 The voice comes from the local VoxCPM2 engine in `/Volumes/MacX/Apps/VoxCPM2`. The sample is `voice/me.wav` and its transcript `voice/me.txt`. To override, set `VOXCPM_DIR`, `VOICE_WAV` or `VOICE_TXT`. ffmpeg comes from `$FFMPEG`, then `PATH`, then the copy bundled with VoxCPM2.
 
+## The app
+
+```sh
+vs gui            # opens http://127.0.0.1:4317 (local only); --port, --no-open
+```
+
+Type a prompt, pick mode / format / language (English or Kiswahili) / avatar on or off / draft or final, optionally drop app screenshots (they become a device-mockup scene using a device from the mockup app). Then watch it happen:
+
+1. **Script**: Claude Code runs headless (`claude -p`) and writes `projects/<id>/project.json`; its reasoning and tool calls stream into the Activity feed and the scenes show up as cards.
+2. **Voice → Media → Timeline → Render**: the GUI runs `vs make <id>` and turns its log into a stage tracker (voice lines with timings and ETA, render frames %).
+3. **Done**: player, contact sheet, credits, download, and **Publish** to AutoPost (draft by default; needs `AUTOPOST_API_KEY` in the environment `vs gui` starts from).
+
+The Library tab lists every project with draft/final re-render, voice rebuild and delete-output. Only one production (voice/render) runs at a time; extra jobs queue.
+
 ## Make a video
 
 Ask Claude in this folder, for example *"make an explainer about Rust lifetimes"* or *"make a would-you-rather video for the trend account"*. It follows `.claude/skills/make-video/SKILL.md`. To run the steps by hand:
