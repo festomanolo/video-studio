@@ -9,7 +9,7 @@ Two kinds of video, picked with `mode`:
 
 | mode | for | look |
 | --- | --- | --- |
-| `explainer` | the user's own tech/programming account | the owner's photo avatar (lip-synced to the cloned voice) teaches; code, terminals, diagrams, bullets on top; clean captions |
+| `explainer` | the user's own tech/programming account | the owner's talking video avatar (real footage of them gesturing, lip-synced to the cloned voice) teaches; code, terminals, diagrams, bullets on top; clean captions |
 | `trend` | growth accounts | faceless viral formats (hook, quiz, would-you-rather, story card, countdown list, facts), Openverse photo backgrounds, big pop captions, progress bar, SFX |
 
 ## Workflow
@@ -47,7 +47,7 @@ Two kinds of video, picked with `mode`:
 }
 ```
 
-The host is the owner's real photo (`studio/src/avatar`), lip-synced automatically. Pick the expression per scene with `"mood"` inside `visual`: `smile` (default), `grin` (hype, outros), `serious` (warnings, gotchas), `angry` ("don't do this" moments). `"avatar": {"style": "cartoon"}` brings back the old SVG character.
+The host is the owner's talking clip (`studio/src/avatar/VideoAvatar.tsx`, frames in `studio/public/avatar-video/`): each output frame picks the nearby source frame whose mouth openness matches the narration, so hands and head move naturally. To replace the clip: extract frames to `assets/avatar-video/frames`, run `swiftc -O scripts/avatar-frames.swift -o /tmp/af && /tmp/af assets/avatar-video/frames assets/avatar-video/cut`, then `python3 scripts/avatar-pack.py`. `"avatar": {"style": "none"}` gives a faceless explainer; `"photo"` uses the still-photo rig, where Pick the expression per scene with `"mood"` inside `visual`: `smile` (default), `grin` (hype, outros), `serious` (warnings, gotchas), `angry` ("don't do this" moments). `"avatar": {"style": "cartoon"}` brings back the old SVG character.
 
 `avatar.images` = `{ "closed": "avatar/closed.png", "half": "avatar/half.png", "open": "avatar/open.png", "blink": "avatar/blink.png" }` (files in `studio/public/avatar/`) swaps the built-in cartoon for the user's own drawing.
 

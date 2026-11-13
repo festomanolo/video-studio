@@ -8,6 +8,7 @@ import type { Scene, Timeline } from './types';
 import { Ambient, PhotoBg } from './components/Background';
 import { Avatar } from './components/Avatar';
 import { PhotoAvatar } from './avatar/PhotoAvatar';
+import { VideoAvatar } from './avatar/VideoAvatar';
 import type { Mood } from './avatar/rig';
 import { Captions } from './components/Captions';
 import * as X from './scenes/explainer';
@@ -72,6 +73,7 @@ export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
   const scene = tl.scenes.find((s) => frame / fps >= s.start && frame / fps < s.end);
   const fullBleed = scene && ['quiz', 'wyr', 'story', 'hook'].includes(scene.visual.type);
 
+  const avatarStyle = tl.avatar?.style ?? 'video';
   return (
     <StudioProvider timeline={tl} theme={theme} layout={layout}>
       <AbsoluteFill style={{ background: theme.bg, overflow: 'hidden' }}>
@@ -89,8 +91,16 @@ export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
           );
         })}
 
-        {explainer &&
-          (tl.avatar?.style === 'cartoon' || tl.avatar?.images ? (
+        {explainer && avatarStyle === 'video' && (
+          // Full talking host from the owner's clip; body is cut at the bottom edge of the frame.
+          <VideoAvatar
+            height={layout.vertical ? layout.h * 0.33 : layout.h * 0.6}
+            x={layout.vertical || layout.w === layout.h ? (layout.w - (layout.h * 0.33 * 1.5)) / 2 : layout.w - layout.h * 0.6 * 1.5 * 0.82}
+            y={layout.h - (layout.vertical ? layout.h * 0.33 : layout.h * 0.6)}
+          />
+        )}
+        {explainer && avatarStyle !== 'video' && avatarStyle !== 'none' &&
+          (avatarStyle === 'cartoon' || tl.avatar?.images ? (
             <Avatar
               size={avatarSize}
               x={layout.vertical || layout.w === layout.h ? layout.w * 0.5 - avatarSize / 2 : layout.w - avatarSize - layout.u * 4}

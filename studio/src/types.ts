@@ -14,8 +14,9 @@ export type AvatarConfig = {
   shirt?: string;
   glasses?: boolean;
   beard?: boolean;
-  /** "photo" (default): the owner's photo rig (src/avatar/rig.ts). "cartoon": the SVG character. */
-  style?: 'photo' | 'cartoon';
+  /** "video" (default): the owner's talking clip (src/avatar/VideoAvatar.tsx). "photo": still-photo rig.
+   *  "cartoon": the SVG character. "none": no host (faceless explainer). */
+  style?: 'video' | 'photo' | 'cartoon' | 'none';
   /** Your own drawing instead of the built-in cartoon: files under studio/public. */
   images?: { closed: string; half?: string; open: string; blink?: string };
 };
