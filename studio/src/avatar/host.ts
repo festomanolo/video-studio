@@ -6,7 +6,7 @@ import { rand } from '../lib/anim';
 import type { HostPresentation, Timeline } from '../types';
 import meta from './video-meta.json';
 
-export type Presentation = 'full' | 'corner' | 'bubble' | 'closeup' | 'side' | 'hidden';
+export type Presentation = HostPresentation;
 
 export type Appearance = {
   scene: number;
