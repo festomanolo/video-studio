@@ -27,6 +27,10 @@ const plan = (shots: Shot[]): Shot[] => {
   });
 };
 
+// Renders carry ~6% transparent padding for their soft shadow; let that margin overflow the box.
+const PAD = 1.12;
+const fitK = (shot: Shot, boxW: number, boxH: number) => Math.min(boxW / shot.w, boxH / shot.h) * PAD;
+
 const Device: React.FC<{ shot: Shot; boxW: number; boxH: number; style?: React.CSSProperties }> = ({ shot, boxW, boxH, style }) => {
   const k = Math.min(boxW / shot.w, boxH / shot.h);
   const w = shot.w * k;
