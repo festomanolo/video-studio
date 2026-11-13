@@ -93,7 +93,7 @@ export const ListScene: React.FC<{ v: V<'list'> }> = ({ v }) => {
   const t = spr(frame, 6, fps, SPR.snap);
   const q = exit(7);
   return (
-    <AbsoluteFill style={{ opacity: 1 - q }}>
+    <AbsoluteFill style={{ opacity: 1 - q, transform: shakeAt(frame, 5, layout.u * 1.1, 12) }}>
       {v.image && (
         <AbsoluteFill style={{ opacity: prog(frame, 0, 10) }}>
           <PhotoBg src={v.image} seed={v.rank} scrim={0.5} />
