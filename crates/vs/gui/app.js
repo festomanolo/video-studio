@@ -335,6 +335,7 @@ function logLine(st, raw) {
     st.render.total = +m[2];
   } else if (/done in [\d.]+s/.test(t)) {
     st.stage.render = 'done';
+    st.render.rendered = st.render.encoded = st.render.total;
   }
 }
 
