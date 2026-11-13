@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Studio</title>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo"></span><span>Video Studio</span></div>
+  <nav class="tabs" id="tabs">
+    <button data-view="create" class="on">Create</button>
+    <button data-view="library">Library</button>
+    <button data-view="publish">Publish</button>
+    <button data-view="devices">Devices</button>
+  </nav>
+  <div class="health" id="health"></div>
+</header>
+
+<main>
+  <!-- CREATE -->
+  <section class="view on" id="view-create">
+    <div class="create-grid">
+      <form class="card composer" id="composer">
+        <label class="eyebrow" for="prompt">Prompt</label>
+        <textarea id="prompt" rows="5" placeholder="e.g. Explain Rust lifetimes in 40 seconds with a code example&#10;or: Quiz video — 5 questions about famous programming languages"></textarea>
+
+        <div class="opts">
+          <div class="opt"><span>Mode</span><div class="seg" data-name="mode"><button type="button" data-v="auto" class="on">Auto</button><button type="button" data-v="explainer">Explainer</button><button type="button" data-v="trend">Trend</button></div></div>
+          <div class="opt"><span>Format</span><div class="seg" data-name="format"><button type="button" data-v="vertical" class="on">9:16</button><button type="button" data-v="landscape">16:9</button><button type="button" data-v="square">1:1</button></div></div>
+          <div class="opt"><span>Language</span><div class="seg" data-name="language"><button type="button" data-v="English" class="on">English</button><button type="button" data-v="Kiswahili">Kiswahili</button></div></div>
+          <div class="opt"><span>Host</span><div class="seg" data-name="avatar"><button type="button" data-v="on" class="on">Avatar</button><button type="button" data-v="off">Faceless</button></div></div>
+          <div class="opt"><span>Quality</span><div class="seg" data-name="quality"><button type="button" data-v="final" class="on">Final · your voice</button><button type="button" data-v="draft">Draft · fast</button></div></div>
+        </div>
+
+        <div class="drop" id="drop" tabindex="0">
+          <input type="file" id="files" accept="image/png,image/jpeg,image/webp" multiple hidden>
+          <div class="drop-empty"><strong>Drop app screenshots</strong><span>They become a 3D device mockup scene · PNG, JPEG, WebP</span></div>
+          <div class="thumbs" id="thumbs"></div>
+        </div>
+        <div class="devrow" id="devrow" hidden>
+          <label>Device <select id="device"></select></label>
+          <label>View <select id="orientation"></select></label>
+        </div>
+
+        <div class="go">
+          <span class="hint" id="hint">Claude writes the script, then your cloned voice, visuals and render run here.</span>
+          <button class="primary" id="go" type="submit">Make video</button>
+        </div>
+      </form>
+
+      <div class="card recent">
+        <div class="eyebrow">Recent runs</div>
+        <ul id="jobs" class="joblist"><li class="muted">Nothing yet.</li></ul>
+      </div>
+    </div>
+
+    <div class="card run" id="run" hidden>
+      <div class="run-head">
+        <div>
+          <div class="eyebrow" id="run-kind">Run</div>
+          <h2 id="run-title">—</h2>
+          <div class="muted mono" id="run-meta"></div>
+        </div>
+        <div class="run-actions">
+          <span class="badge" id="run-status">queued</span>
+          <button class="ghost" id="cancel">Cancel</button>
+        </div>
+      </div>
+
+      <ol class="pipeline" id="pipeline">
+        <li data-s="script"><i></i><b>Script</b><em>Claude writes scenes</em></li>
+        <li data-s="voice"><i></i><b>Voice</b><em>cloned narration</em></li>
+        <li data-s="media"><i></i><b>Media</b><em>music · images</em></li>
+        <li data-s="timeline"><i></i><b>Timeline</b><em>lip-sync · captions</em></li>
+        <li data-s="render"><i></i><b>Render</b><em>React frames → MP4</em></li>
+        <li data-s="done"><i></i><b>Done</b><em>ready to post</em></li>
+      </ol>
+      <div class="bar"><span id="bar"></span></div>
+
+      <div class="run-body">
+        <div class="panes">
+          <div class="ptabs" id="ptabs">
+            <button data-p="activity" class="on">Activity</button>
+            <button data-p="script">Script</button>
+            <button data-p="voice">Voice</button>
+            <button data-p="log">Log</button>
+          </div>
+          <div class="pane on" id="p-activity"><ul class="feed" id="feed"></ul></div>
+          <div class="pane" id="p-script"><div class="scenes" id="scenes"><p class="muted">Scenes appear once the script is written.</p></div></div>
+          <div class="pane" id="p-voice"><ul class="chunks" id="chunks"><li class="muted">Voice lines appear while they are synthesized.</li></ul></div>
+          <div class="pane" id="p-log"><pre class="log" id="log"></pre></div>
+        </div>
+        <div class="result" id="result">
+          <div class="placeholder" id="placeholder"><div class="pulse"></div><span id="ph-text">Waiting for the first step…</span></div>
+          <video id="player" controls playsinline hidden></video>
+          <div class="result-actions" id="result-actions" hidden>
+            <a class="ghost btn" id="dl" download>Download</a>
+            <button class="ghost" id="to-publish">Publish…</button>
+          </div>
+          <img id="sheet" class="sheet" alt="Contact sheet" hidden>
+          <pre class="credits" id="credits" hidden></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section class="view" id="view-library">
+    <div class="lib-head"><h2>Library</h2><button class="ghost" id="lib-refresh">Refresh</button></div>
+    <div class="grid" id="library"></div>
+  </section>
+
+  <!-- PUBLISH -->
+  <section class="view" id="view-publish">
+    <div class="card pub">
+      <h2>Publish to AutoPost</h2>
+      <p class="muted">Uploads the MP4 and creates a post. Draft is the default: nothing goes live until you approve it in AutoPost.</p>
+      <div class="notice" id="pub-notice" hidden></div>
+      <label class="field">Video <select id="pub-project"></select></label>
+      <div class="field"><span>Channels</span><div class="chips" id="pub-channels"><span class="muted">Loading…</span></div></div>
+      <div class="field"><span>When</span>
+        <div class="seg" data-name="when"><button type="button" data-v="draft" class="on">Draft</button><button type="button" data-v="schedule">Schedule</button><button type="button" data-v="now">Post now</button></div>
+        <input type="datetime-local" id="pub-date" hidden>
+      </div>
+      <label class="field">Caption <textarea id="pub-caption" rows="5" placeholder="Leave empty to use the project caption. Credits are appended automatically."></textarea></label>
+      <div class="go"><span class="hint" id="pub-hint"></span><button class="primary" id="pub-go">Send to AutoPost</button></div>
+    </div>
+  </section>
+
+  <!-- DEVICES -->
+  <section class="view" id="view-devices">
+    <div class="lib-head"><h2>Mockup devices</h2><span class="muted mono" id="dev-src"></span></div>
+    <p class="muted">From your mockup app. Pick one on the Create tab when you add screenshots; Claude places them in a 3D device scene.</p>
+    <div class="grid devgrid" id="devices"></div>
+  </section>
+</main>
+
+<div class="toast" id="toast" hidden></div>
+<script src="/app.js"></script>
+</body>
+</html>
