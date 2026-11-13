@@ -8,18 +8,8 @@ export type Word = { text: string; start: number; end: number; scene: number };
 
 /** The talking host (src/avatar). Presentations vary per scene; see src/avatar/host.ts. */
 export type AvatarConfig = {
-  name?: string;
-  skin?: string;
-  hair?: string;
-  hairStyle?: 'messy' | 'short' | 'curly' | 'long' | 'bald';
-  shirt?: string;
-  glasses?: boolean;
-  beard?: boolean;
-  /** "video" (default): the owner's talking clip (src/avatar/VideoAvatar.tsx). "photo": still-photo rig.
-   *  "cartoon": the SVG character. "none": no host (faceless explainer). */
-  style?: 'video' | 'photo' | 'cartoon' | 'none';
-  /** Your own drawing instead of the built-in cartoon: files under studio/public. */
-  images?: { closed: string; half?: string; open: string; blink?: string };
+  /** Explainer default: "video" (the owner's talking clip). "none": faceless. Trend videos are faceless unless "video". */
+  style?: 'video' | 'none';
 };
 
 // ---- Visuals (one per scene; `type` picks the component) ----
