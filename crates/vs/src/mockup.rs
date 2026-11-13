@@ -122,7 +122,8 @@ pub fn resolve_scene(visual: &mut serde_json::Value, root: &Path, project_dir: &
         let src = cands.iter().find(|p| p.is_file()).ok_or_else(|| anyhow!("screenshot not found: {s}"))?;
         // Several screens: one angle each, cycling (the scene shows one shot per screen).
         // One screen: every listed angle.
-        for o in &orients {
+        let picked: Vec<&String> = if screens.len() > 1 { vec![&orients[i % orients.len()]] } else { orients.iter().collect() };
+        for o in picked {
             let (png, w, h) = cached(src, &device, o, frame_long)?;
             let name = png.file_name().unwrap().to_string_lossy().to_string();
             std::fs::copy(&png, out_dir.join(&name))?;
