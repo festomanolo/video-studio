@@ -23,6 +23,8 @@ export const useStudio = () => {
 };
 
 const SceneC = createContext<Scene | null>(null);
+/** The current scene, or null outside one (for components used both in and outside scenes). */
+export const useSceneMaybe = () => useContext(SceneC);
 export const SceneProvider: React.FC<{ scene: Scene; children: React.ReactNode }> = ({ scene, children }) => (
   <SceneC.Provider value={scene}>{children}</SceneC.Provider>
 );
