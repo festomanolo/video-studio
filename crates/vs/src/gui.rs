@@ -43,7 +43,7 @@ struct Job {
     draft: bool,
     #[serde(skip, default)]
     events: Vec<Event>,
-    #[serde(skip)]
+    #[serde(skip, default)]
     pid: Option<u32>,
 }
 
