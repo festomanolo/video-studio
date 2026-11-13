@@ -165,6 +165,7 @@ pub fn serve(port: u16, open: bool) -> Result<()> {
     let addr = format!("127.0.0.1:{port}");
     let server = Server::http(&addr).map_err(|e| anyhow::anyhow!("cannot listen on {addr}: {e}"))?;
     let state: S = Arc::new(State { root, jobs: Mutex::new(HashMap::new()), order: Mutex::new(vec![]), produce: Mutex::new(()) });
+    state.load();
     let url = format!("http://{addr}");
     util::log(format!("Video Studio GUI on {url}  (Ctrl+C to stop)"));
     if open {
