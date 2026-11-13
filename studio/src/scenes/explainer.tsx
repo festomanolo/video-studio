@@ -108,7 +108,8 @@ export const TitleScene: React.FC<{ v: V<'title'> }> = ({ v }) => {
             {v.kicker}
           </div>
         )}
-        <div style={{ fontFamily: SANS, fontWeight: 850, fontSize: layout.u * (layout.vertical ? 10 : 8.4), lineHeight: 0.98, letterSpacing: '-0.045em', color: theme.ink }}>
+        <div style={{ position: 'relative', fontFamily: SANS, fontWeight: 850, fontSize: layout.u * (layout.vertical ? 10 : 8.4), lineHeight: 0.98, letterSpacing: '-0.045em', color: theme.ink }}>
+          <Shine at={landed} />
           {words.map((w, i) => {
             const p = spr(frame, 4 + i * 4, fps, SPR.snap);
             return (
