@@ -1,0 +1,29 @@
+{
+  "id": "mockup-demo",
+  "mode": "explainer",
+  "format": "vertical",
+  "fps": 30,
+  "theme": "midnight",
+  "avatar": { "style": "none" },
+  "caption": "Mockup scene demo",
+  "scenes": [
+    {
+      "say": "Here is the app we built this week.",
+      "visual": { "type": "title", "kicker": "demo", "title": "Pesa, the money app", "subtitle": "Screens on a real device" }
+    },
+    {
+      "say": "Your balance, your lessons and your profile, all in one place. Swipe through and it just feels fast.",
+      "visual": {
+        "type": "mockup",
+        "device": "galaxy-s24-ultra",
+        "screens": ["screens/1-dashboard.png", "screens/2-lessons.png", "screens/3-profile.png"],
+        "orientations": ["right", "portrait", "left"],
+        "caption": "Pesa · Android"
+      }
+    },
+    {
+      "say": "And on the laptop it looks just as good.",
+      "visual": { "type": "mockup", "device": "macbook-pro-14", "screens": ["screens/1-dashboard.png"], "orientations": ["front", "right"] }
+    }
+  ]
+}
