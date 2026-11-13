@@ -48,7 +48,7 @@ export const Captions: React.FC<{ variant: 'pop' | 'clean'; y: number; maxWidth:
     <div
       style={{
         position: 'absolute',
-        left: (layout.w - maxWidth) / 2,
+        left: left ?? (layout.w - maxWidth) / 2,
         width: maxWidth,
         top: y,
         display: 'flex',
