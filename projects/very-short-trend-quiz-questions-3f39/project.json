@@ -14,3 +14,4 @@
     { "say": "Only real devs get both right.", "visual": { "type": "hook", "text": "Only real devs get 2/2", "emoji": "🧠" } },
     { "say": "Which status code means the page was not found?", "visual": { "type": "quiz", "question": "Which code means \"Not Found\"?", "options": ["403", "404", "500", "301"], "answer": 1 } },
     { "say": "What does status code four eighteen mean?", "visual": { "type": "quiz", "question": "What does HTTP 418 mean?", "options": ["Too Many Requests", "Payload Too Large", "I'm a teapot", "Gone"], "answer": 2 } },
+    { "say": "Yes, the teapot one is real. Comment your score!", "visual": { "type": "fact", "label": "YOUR SCORE?", "text": "Comment how many you got right 👇" } }
