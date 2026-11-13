@@ -35,7 +35,6 @@ const Device: React.FC<{ shot: Shot; boxW: number; boxH: number; style?: React.C
   const k = fitK(shot, boxW, boxH);
   const w = shot.w * k;
   const h = shot.h * k;
-  const mask = 'linear-gradient(to bottom, rgba(0,0,0,0.32), transparent 38%)';
   return (
     <div style={{ position: 'absolute', left: '50%', top: '50%', width: w, height: h, marginLeft: -w / 2, marginTop: -h / 2, ...style }}>
       {/* reflection on the "floor" */}
