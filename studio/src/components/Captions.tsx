@@ -27,6 +27,16 @@ const paginate = (words: Word[], max: number) => {
   return pages;
 };
 
+/** Words worth a colour pop: numbers, ALL-CAPS, code-ish identifiers (foo(), snake_case, a.b, camelCase), quoted. */
+export const isKeyWord = (text: string) => {
+  const core = text.replace(/^[\s"'“‘(]+|[\s.,!?;:"'”’)]+$/g, '');
+  if (!core) return false;
+  if (/\d/.test(core)) return true;
+  if (core.length >= 2 && /^[A-Z][A-Z0-9_\-]+$/.test(core)) return true;
+  if (/[()_]|\w\.\w|[a-z][A-Z]/.test(core)) return true;
+  return /^["'`“‘]/.test(text);
+};
+
 /**
  * Word-synced captions.
  *  - "pop": trend style. 1-3 huge words, the spoken word pops and takes the accent colour.
