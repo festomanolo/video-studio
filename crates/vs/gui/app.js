@@ -253,7 +253,7 @@ function feed(ev, cls, html) {
   const li = document.createElement('li');
   li.className = `k-${cls}`;
   const t = new Date(ev.t * 1000);
-  li.innerHTML = `<time>${t.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' }).slice(0, 8)}</time><div>${html}</div>`;
+  li.innerHTML = `<time>${t.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false })}</time><div>${html}</div>`;
   const f = $('#feed');
   const stick = f.parentElement.scrollTop + f.parentElement.clientHeight >= f.parentElement.scrollHeight - 30;
   f.appendChild(li);
