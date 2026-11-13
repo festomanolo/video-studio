@@ -435,6 +435,8 @@ export const StatScene: React.FC<{ v: V<'stat'> }> = ({ v }) => {
   const shown = m ? `${m[1]}${cur.toLocaleString('en-US', { minimumFractionDigits: decimals, maximumFractionDigits: decimals })}${m[3]}` : v.value;
   return (
     <Enter>
+      {m && Array.from({ length: 8 }, (_, k) => <Sfx key={`t${k}`} at={4 + ((countEnd - 4) * k) / 8} name="tick" volume={0.14} />)}
+      <Sfx at={land} name="impact" volume={0.3} />
       <Stage>
         <div style={{ textAlign: 'center' }}>
           <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: layout.u * 22, letterSpacing: '-0.06em', color: theme.accent, lineHeight: 1, fontVariantNumeric: 'tabular-nums' }}>{shown}</div>
