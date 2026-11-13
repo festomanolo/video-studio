@@ -72,6 +72,7 @@ export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
   const capVariant = explainer ? 'clean' : 'pop';
   const scene = tl.scenes.find((s) => frame / fps >= s.start && frame / fps < s.end);
   const fullBleed = scene && ['quiz', 'wyr', 'story', 'hook'].includes(scene.visual.type);
+  const plan = React.useMemo(() => planTransitions(tl), [tl]);
 
   return (
     <StudioProvider timeline={tl} theme={theme} layout={layout}>
