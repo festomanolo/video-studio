@@ -3,3 +3,4 @@
   "mode": "trend",
   "template": "quiz",
   "format": "vertical",
+  "fps": 30,
