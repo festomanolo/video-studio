@@ -113,6 +113,26 @@ impl State {
     fn set(&self, job: &str, f: impl FnOnce(&mut Job)) {
         if let Some(j) = self.jobs.lock().unwrap().get_mut(job) {
             f(j);
+            self.save(j);
+        }
+    }
+    /// Job metadata survives restarts in .cache/gui/<job>.json (events are in <job>.log).
+    fn save(&self, j: &Job) {
+        let dir = self.root.join(".cache/gui");
+        let _ = std::fs::create_dir_all(&dir);
+        if let Ok(b) = serde_json::to_vec(j) {
+            let _ = std::fs::write(dir.join(format!("{}.json", j.id)), b);
+        }
+    }
+    fn load(&self) {
+        let dir = self.root.join(".cache/gui");
+        let Ok(rd) = std::fs::read_dir(&dir) else { return };
+        let mut loaded: Vec<Job> = rd
+            .flatten()
+            .filter(|e| e.path().extension().is_some_and(|x| x == "json"))
+            .filter_map(|e| serde_json::from_slice::<Job>(&std::fs::read(e.path()).ok()?).ok())
+            .collect();
+        loaded.sort_by(|a, b| a.started.partial_cmp(&b.started).unwrap_or(std::cmp::Ordering::Equal));
         }
     }
     fn status(&self, job: &str) -> String {
