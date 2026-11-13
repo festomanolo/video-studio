@@ -15,10 +15,10 @@ gen() {
   local name=$1 dur=$2 expr=$3 af=${4:-anull}
   "$FF" -nostdin -v error -y -f lavfi -i "aevalsrc='$expr':s=48000:d=$dur" -af "$af,afade=t=out:st=$(awk "BEGIN{print $dur-0.02}"):d=0.02" -ac 1 -ar 48000 -c:a pcm_f32le "$TMP/$name.wav"
   local peak
-  peak=$("$FF" -hide_banner -i "$TMP/$name.wav" -af volumedetect -f null - 2>&1 | sed -n 's/.*max_volume: \(-*[0-9.]*\) dB.*/\1/p')
+  peak=$("$FF" -nostdin -hide_banner -i "$TMP/$name.wav" -af volumedetect -f null - 2>&1 | sed -n 's/.*max_volume: \(-*[0-9.]*\) dB.*/\1/p')
   local gain
   gain=$(awk "BEGIN{print -3-($peak)}")
-  "$FF" -v error -y -i "$TMP/$name.wav" -af "volume=${gain}dB" -c:a pcm_s16le -ar 48000 -ac 1 "$OUT/$name.wav"
+  "$FF" -nostdin -v error -y -i "$TMP/$name.wav" -af "volume=${gain}dB" -c:a pcm_s16le -ar 48000 -ac 1 "$OUT/$name.wav"
   printf '%-14s %4ss  peak %6s dB -> -3 dB\n' "$name" "$dur" "$peak"
 }
 
