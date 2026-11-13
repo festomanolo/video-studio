@@ -120,6 +120,8 @@ pub fn resolve_scene(visual: &mut serde_json::Value, root: &Path, project_dir: &
     for (i, s) in screens.iter().enumerate() {
         let cands = [PathBuf::from(s), studio_public.join(s), project_dir.join(s)];
         let src = cands.iter().find(|p| p.is_file()).ok_or_else(|| anyhow!("screenshot not found: {s}"))?;
+        // Several screens: one angle each, cycling (the scene shows one shot per screen).
+        // One screen: every listed angle.
         for o in &orients {
             let (png, w, h) = cached(src, &device, o, frame_long)?;
             let name = png.file_name().unwrap().to_string_lossy().to_string();
