@@ -4,8 +4,7 @@ import { useStudio } from '../context';
 import { E, mix, prog, rand } from '../lib/anim';
 
 /**
- * Whole-frame finishing layers. All cheap: a tiled PNG for grain (moved every 2 frames, no SVG
- * turbulence), gradients for the vignette and light leaks, transforms for particles.
+ * Whole-frame finishing layers. All cheap: a static tiled PNG for grain (no SVG turbulence), gradients for the vignette and light leaks, transforms for particles.
  */
 
 /** Film grain + vignette on top of everything. */
