@@ -245,7 +245,7 @@ export const FactScene: React.FC<{ v: V<'fact'> }> = ({ v }) => {
   return (
     <AbsoluteFill style={{ opacity: 1 - exit(7) }}>
       {v.image && <PhotoBg src={v.image} seed={v.text.length} scrim={0.6} />}
-      <Sfx at={0} src="whoosh" volume={0.4} />
+      {v.label && <Sfx at={2} name="pop" volume={0.25} />}
       <AbsoluteFill style={{ justifyContent: 'flex-start', alignItems: 'center', paddingTop: layout.h * 0.16, paddingLeft: layout.u * 6, paddingRight: layout.u * 6 }}>
         {v.label && (
           <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: layout.u * 3, color: '#0A0A0A', background: theme.accent, padding: `${layout.u}px ${layout.u * 2.4}px`, borderRadius: layout.u, transform: `scale(${p})`, marginBottom: layout.u * 3 }}>
