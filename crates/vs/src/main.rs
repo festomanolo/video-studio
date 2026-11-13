@@ -1,4 +1,6 @@
 mod audio;
+mod gui;
+mod mockup;
 mod openverse;
 mod pipeline;
 mod post;
@@ -93,6 +95,14 @@ enum Cmd {
         #[arg(long, default_value = "day")]
         window: String,
     },
+    /// Local web app: type a prompt, watch script → voice → render, publish (http://127.0.0.1:4317)
+    Gui {
+        #[arg(long, default_value_t = 4317)]
+        port: u16,
+        /// Don't open the browser
+        #[arg(long)]
+        no_open: bool,
+    },
     /// List AutoPost channels (integration ids for `vs post`)
     Channels,
     /// Upload the rendered video to AutoPost as a draft (or --when now / ISO date)
@@ -108,6 +118,25 @@ enum Cmd {
         /// Provider settings JSON, e.g. '{"title":"...","type":"public"}'
         #[arg(long, default_value = "{}")]
         settings: String,
+    },
+    /// Put screenshots into a 3D device (mockup-core): transparent PNG with a soft shadow
+    Mockup {
+        screenshots: Vec<PathBuf>,
+        #[arg(long, short = 'd', default_value = "galaxy-s24-ultra")]
+        device: String,
+        #[arg(long = "orientation", short = 'r', default_value = "portrait")]
+        orientation: String,
+        /// Output file (one screenshot) or directory (several); default next to the screenshot
+        #[arg(long, short = 'o')]
+        out: Option<PathBuf>,
+        /// Long side of the device in pixels
+        #[arg(long, default_value_t = 2000)]
+        size: u32,
+    },
+    /// List mockup devices and their orientations
+    Devices {
+        #[arg(long)]
+        json: bool,
     },
 }
 
@@ -180,6 +209,7 @@ fn main() -> Result<()> {
                 println!("[{}] {}  ({})  {}", i.source, i.title, i.score, i.url);
             }
         }
+        Cmd::Gui { port, no_open } => gui::serve(port, !no_open)?,
         Cmd::Channels => {
             let v = post::integrations()?;
             for i in v.as_array().cloned().unwrap_or_default() {
@@ -197,6 +227,30 @@ fn main() -> Result<()> {
             let settings: serde_json::Value = serde_json::from_str(&settings).context("--settings must be JSON")?;
             let r = post::post(&file, &text, &channels, &when, &settings)?;
             println!("{}", serde_json::to_string_pretty(&r)?);
+        }
+        Cmd::Mockup { screenshots, device, orientation, out, size } => {
+            anyhow::ensure!(!screenshots.is_empty(), "give at least one screenshot");
+            for shot in &screenshots {
+                let stem = shot.file_stem().unwrap_or_default().to_string_lossy();
+                let name = format!("{stem}-{device}-{orientation}.png");
+                let dest = match &out {
+                    Some(o) if screenshots.len() == 1 && o.extension().is_some() => o.clone(),
+                    Some(o) => o.join(&name),
+                    None => shot.with_file_name(&name),
+                };
+                let (w, h) = mockup::render_png(shot, &device, &orientation, size, true, &dest)?;
+                println!("{} ({w}x{h})", dest.display());
+            }
+        }
+        Cmd::Devices { json } => {
+            let d = mockup::devices();
+            if json {
+                println!("{}", serde_json::to_string_pretty(&d)?);
+            } else {
+                for x in d {
+                    println!("{:20} {:28} {:8} {}", x.id, x.name, x.category, x.orientations.join(", "));
+                }
+            }
         }
     }
     Ok(())
