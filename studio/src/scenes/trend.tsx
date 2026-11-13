@@ -154,8 +154,10 @@ export const QuizScene: React.FC<{ v: V<'quiz'> }> = ({ v }) => {
   const letters = 'ABCD';
   const R = layout.u * 7;
   return (
-    <AbsoluteFill style={{ padding: `${layout.h * 0.16}px ${layout.u * 6}px`, alignItems: 'center', opacity: 1 - exit(8) }}>
-      <Sfx at={0} src="whoosh" />
+    <AbsoluteFill style={{ padding: `${layout.h * 0.16}px ${layout.u * 6}px`, alignItems: 'center', opacity: 1 - exit(8), transform: shakeAt(frame, reveal, layout.u * 0.9, 12) }}>
+      {v.options.map((_, i) => (
+        <Sfx key={`o${i}`} at={8 + i * 6} name="pop" volume={0.22} />
+      ))}
       {Array.from({ length: v.countdown ?? 3 }, (_, i) => (
         <Sfx key={i} at={cdStart + i * fps} src="mouse-click" volume={0.6} />
       ))}
