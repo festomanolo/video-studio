@@ -439,7 +439,7 @@ export const StatScene: React.FC<{ v: V<'stat'> }> = ({ v }) => {
       <Sfx at={land} name="impact" volume={0.3} />
       <Stage>
         <div style={{ textAlign: 'center' }}>
-          <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: layout.u * 22, letterSpacing: '-0.06em', color: theme.accent, lineHeight: 1, fontVariantNumeric: 'tabular-nums' }}>{shown}</div>
+          <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: layout.u * 22, letterSpacing: '-0.06em', color: theme.accent, lineHeight: 1, fontVariantNumeric: 'tabular-nums', transform: `scale(${pulse})` }}>{shown}</div>
           <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: layout.u * 4.6, color: theme.ink, marginTop: layout.u * 2 }}>{v.label}</div>
           {v.sub && <div style={{ fontFamily: SANS, fontSize: layout.u * 3, color: theme.muted, marginTop: layout.u }}>{v.sub}</div>}
         </div>
