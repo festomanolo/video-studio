@@ -24,7 +24,7 @@ const INDEX: &str = include_str!("../gui/index.html");
 const APP_JS: &str = include_str!("../gui/app.js");
 const APP_CSS: &str = include_str!("../gui/app.css");
 
-#[derive(Clone, serde::Serialize)]
+#[derive(Clone, serde::Serialize, serde::Deserialize)]
 struct Event {
     t: f64,
     kind: String, // text | tool | result | log | stage | error | info
