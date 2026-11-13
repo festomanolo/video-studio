@@ -66,7 +66,6 @@ export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
   const layout = layoutFor(tl);
   const explainer = tl.mode === 'explainer';
   const capVariant = explainer ? 'clean' : 'pop';
-  const avatarSize = layout.vertical ? layout.w * 0.5 : layout.h * 0.5;
   const scene = tl.scenes.find((s) => frame / fps >= s.start && frame / fps < s.end);
   const fullBleed = scene && ['quiz', 'wyr', 'story', 'hook'].includes(scene.visual.type);
 
