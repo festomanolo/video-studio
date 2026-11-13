@@ -82,6 +82,10 @@ Per-scene beats:
 - title: light leak and shine sweep with a sparkle;
 - code: a soft typing loop while it types; terminal: typing on commands, a click per output line;
 - bullets and diagram nodes: a pop as each lands;
+- stat: ticks while counting, then an impact and pulse;
+- outro: sparkle, light confetti and a light leak;
+- hook: impact, emoji burst, shake and light leak; the next scene opens with riser → impact;
+- quiz: a pop per option, a tick per countdown second, then chime, confetti and shake on the reveal;
 ## Where things are
 - `crates/vs` (Rust): narration via VoxCPM2 (`/Volumes/MacX/Apps/VoxCPM2`, sample `voice/me.wav`), caching, lip-sync envelope, word timing, Openverse, render orchestration, AutoPost upload.
 - `studio/` (Remotion, React): `src/scenes/explainer.tsx`, `src/scenes/trend.tsx`, `src/avatar/` (host), `src/components/Captions.tsx`. New visual = add a type in `src/types.ts`, a component, and a case in `src/Video.tsx`.
