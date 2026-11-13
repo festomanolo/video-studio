@@ -97,8 +97,7 @@
         "type": "outro",
         "title": "Now you know.",
         "cta": "Follow for more",
-        "handle": "@yourhandle",
-        "mood": "grin"
+        "handle": "@yourhandle"
       }
     }
   ]
