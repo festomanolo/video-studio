@@ -1,0 +1,782 @@
+//! `vs gui`: local web app (127.0.0.1 only). Type a prompt, watch the video get made.
+//!
+//! A job runs in two phases so every step is visible:
+//!   1. Script: Claude Code headless (`claude -p ... --output-format stream-json`) writes
+//!      projects/<id>/project.json following the make-video skill. Its text and tool calls stream
+//!      into the activity feed.
+//!   2. Production: this binary runs `vs make <id>` itself and streams the `[vs]` / Remotion lines,
+//!      which the UI turns into the Voice → Media → Timeline → Render stage tracker.
+//! Only one production phase runs at a time (voice + render saturate the machine); scripts can overlap.
+
+use crate::{pipeline, post, util};
+use anyhow::{Context, Result};
+use serde_json::{json, Value};
+use std::collections::HashMap;
+use std::fs::File;
+use std::io::{BufRead, BufReader, Read, Seek, SeekFrom, Write};
+use std::path::{Path, PathBuf};
+use std::process::{Child, Command, Stdio};
+use std::sync::{Arc, Mutex};
+use std::time::{SystemTime, UNIX_EPOCH};
+use tiny_http::{Header, Method, Request, Response, Server, StatusCode};
+
+const INDEX: &str = include_str!("../gui/index.html");
+const APP_JS: &str = include_str!("../gui/app.js");
+const APP_CSS: &str = include_str!("../gui/app.css");
+
+#[derive(Clone, serde::Serialize)]
+struct Event {
+    t: f64,
+    kind: String, // text | tool | result | log | stage | error | info
+    text: String,
+}
+
+#[derive(serde::Serialize)]
+struct Job {
+    id: String,
+    kind: String, // create | render | make
+    project: String,
+    prompt: String,
+    status: String, // queued | script | waiting | producing | done | failed | cancelled
+    started: f64,
+    ended: Option<f64>,
+    draft: bool,
+    events: Vec<Event>,
+    #[serde(skip)]
+    pid: Option<u32>,
+}
+
+struct State {
+    root: PathBuf,
+    jobs: Mutex<HashMap<String, Job>>,
+    order: Mutex<Vec<String>>,
+    produce: Mutex<()>, // one `vs make` / `vs render` at a time
+}
+
+type S = Arc<State>;
+
+fn now() -> f64 {
+    SystemTime::now().duration_since(UNIX_EPOCH).map(|d| d.as_secs_f64()).unwrap_or(0.0)
+}
+
+fn safe_id(s: &str) -> bool {
+    !s.is_empty() && s.len() <= 80 && s.chars().all(|c| c.is_ascii_lowercase() || c.is_ascii_digit() || c == '-')
+}
+
+fn slug(prompt: &str) -> String {
+    let words: Vec<String> = prompt
+        .split(|c: char| !c.is_ascii_alphanumeric())
+        .filter(|w| w.len() > 1)
+        .take(5)
+        .map(|w| w.to_ascii_lowercase())
+        .collect();
+    let base = if words.is_empty() { "video".to_string() } else { words.join("-") };
+    let suffix = format!("{:x}", (now() * 1000.0) as u64 & 0xffff);
+    format!("{}-{suffix}", &base[..base.len().min(48)].trim_end_matches('-'))
+}
+
+fn strip_ansi(s: &str) -> String {
+    let mut out = String::with_capacity(s.len());
+    let mut chars = s.chars().peekable();
+    while let Some(c) = chars.next() {
+        if c == '\u{1b}' {
+            if chars.peek() == Some(&'[') {
+                chars.next();
+                while let Some(&n) = chars.peek() {
+                    chars.next();
+                    if n.is_ascii_alphabetic() {
+                        break;
+                    }
+                }
+            }
+        } else {
+            out.push(c);
+        }
+    }
+    out
+}
+
+impl State {
+    fn push(&self, job: &str, kind: &str, text: impl Into<String>) {
+        let ev = Event { t: now(), kind: kind.into(), text: text.into() };
+        let line = format!("{:.3}\t{}\t{}\n", ev.t, ev.kind, ev.text.replace('\n', "\\n"));
+        let dir = self.root.join(".cache/gui");
+        let _ = std::fs::create_dir_all(&dir);
+        if let Ok(mut f) = std::fs::OpenOptions::new().create(true).append(true).open(dir.join(format!("{job}.log"))) {
+            let _ = f.write_all(line.as_bytes());
+        }
+        if let Some(j) = self.jobs.lock().unwrap().get_mut(job) {
+            j.events.push(ev);
+        }
+    }
+    fn set(&self, job: &str, f: impl FnOnce(&mut Job)) {
+        if let Some(j) = self.jobs.lock().unwrap().get_mut(job) {
+            f(j);
+        }
+    }
+    fn status(&self, job: &str) -> String {
+        self.jobs.lock().unwrap().get(job).map(|j| j.status.clone()).unwrap_or_default()
+    }
+}
+
+pub fn serve(port: u16, open: bool) -> Result<()> {
+    let root = util::root()?;
+    let addr = format!("127.0.0.1:{port}");
+    let server = Server::http(&addr).map_err(|e| anyhow::anyhow!("cannot listen on {addr}: {e}"))?;
+    let state: S = Arc::new(State { root, jobs: Mutex::new(HashMap::new()), order: Mutex::new(vec![]), produce: Mutex::new(()) });
+    let url = format!("http://{addr}");
+    util::log(format!("Video Studio GUI on {url}  (Ctrl+C to stop)"));
+    if open {
+        let _ = Command::new("open").arg(&url).spawn();
+    }
+    for req in server.incoming_requests() {
+        let st = state.clone();
+        std::thread::spawn(move || {
+            if let Err(e) = handle(&st, req) {
+                eprintln!("gui: {e:#}");
+            }
+        });
+    }
+    Ok(())
+}
+
+fn json_resp(v: &Value, code: u16) -> Response<std::io::Cursor<Vec<u8>>> {
+    Response::from_data(serde_json::to_vec(v).unwrap_or_default())
+        .with_status_code(StatusCode(code))
+        .with_header(hdr("Content-Type", "application/json"))
+        .with_header(hdr("Cache-Control", "no-store"))
+}
+
+fn hdr(k: &str, v: &str) -> Header {
+    Header::from_bytes(k.as_bytes(), v.as_bytes()).unwrap()
+}
+
+fn text_resp(body: &str, ctype: &str) -> Response<std::io::Cursor<Vec<u8>>> {
+    Response::from_data(body.as_bytes().to_vec()).with_header(hdr("Content-Type", ctype)).with_header(hdr("Cache-Control", "no-store"))
+}
+
+fn err(msg: impl std::fmt::Display, code: u16) -> Response<std::io::Cursor<Vec<u8>>> {
+    json_resp(&json!({ "error": msg.to_string() }), code)
+}
+
+fn body_json(req: &mut Request) -> Result<Value> {
+    let mut s = String::new();
+    req.as_reader().take(2_000_000).read_to_string(&mut s)?;
+    Ok(if s.trim().is_empty() { json!({}) } else { serde_json::from_str(&s).context("invalid JSON body")? })
+}
+
+fn query(url: &str) -> HashMap<String, String> {
+    url.split_once('?')
+        .map(|(_, q)| {
+            q.split('&')
+                .filter_map(|kv| kv.split_once('='))
+                .map(|(k, v)| (k.to_string(), urldecode(v)))
+                .collect()
+        })
+        .unwrap_or_default()
+}
+
+fn urldecode(s: &str) -> String {
+    let b = s.as_bytes();
+    let mut out = Vec::with_capacity(b.len());
+    let mut i = 0;
+    while i < b.len() {
+        if b[i] == b'%' && i + 2 < b.len() {
+            if let Some(v) = std::str::from_utf8(&b[i + 1..i + 3]).ok().and_then(|h| u8::from_str_radix(h, 16).ok()) {
+                out.push(v);
+                i += 3;
+                continue;
+            }
+        }
+        out.push(if b[i] == b'+' { b' ' } else { b[i] });
+        i += 1;
+    }
+    String::from_utf8_lossy(&out).into_owned()
+}
+
+fn handle(st: &S, mut req: Request) -> Result<()> {
+    let method = req.method().clone();
+    let url = req.url().to_string();
+    let path = url.split('?').next().unwrap_or("/").to_string();
+    let parts: Vec<&str> = path.trim_matches('/').split('/').collect();
+
+    let resp = match (&method, parts.as_slice()) {
+        (Method::Get, [""]) | (Method::Get, ["index.html"]) => text_resp(INDEX, "text/html; charset=utf-8"),
+        (Method::Get, ["app.js"]) => text_resp(APP_JS, "text/javascript; charset=utf-8"),
+        (Method::Get, ["app.css"]) => text_resp(APP_CSS, "text/css; charset=utf-8"),
+        (Method::Get, ["files", rest @ ..]) => return serve_file(st, req, &rest.join("/")),
+
+        (Method::Get, ["api", "health"]) => json_resp(&health(st), 200),
+        (Method::Get, ["api", "jobs"]) => {
+            let jobs = st.jobs.lock().unwrap();
+            let order = st.order.lock().unwrap();
+            let list: Vec<Value> = order
+                .iter()
+                .rev()
+                .filter_map(|id| jobs.get(id))
+                .map(|j| json!({"id": j.id, "kind": j.kind, "project": j.project, "prompt": j.prompt, "status": j.status, "started": j.started, "ended": j.ended, "draft": j.draft}))
+                .collect();
+            json_resp(&json!(list), 200)
+        }
+        (Method::Get, ["api", "jobs", id]) => {
+            let since: usize = query(&url).get("since").and_then(|s| s.parse().ok()).unwrap_or(0);
+            let jobs = st.jobs.lock().unwrap();
+            match jobs.get(*id) {
+                Some(j) => {
+                    let evs: Vec<&Event> = j.events.iter().skip(since).collect();
+                    json_resp(
+                        &json!({"id": j.id, "kind": j.kind, "project": j.project, "prompt": j.prompt, "status": j.status, "started": j.started, "ended": j.ended, "draft": j.draft, "total": j.events.len(), "events": evs}),
+                        200,
+                    )
+                }
+                None => err("no such job", 404),
+            }
+        }
+        (Method::Post, ["api", "jobs"]) => {
+            let b = body_json(&mut req)?;
+            match start_create(st, &b) {
+                Ok(id) => json_resp(&json!({ "id": id }), 200),
+                Err(e) => err(e, 400),
+            }
+        }
+        (Method::Post, ["api", "jobs", id, "cancel"]) => {
+            let pid = st.jobs.lock().unwrap().get(*id).and_then(|j| j.pid);
+            st.set(id, |j| j.status = "cancelled".into());
+            if let Some(pid) = pid {
+                let _ = Command::new("kill").arg(pid.to_string()).status();
+            }
+            st.push(id, "error", "cancelled by user");
+            json_resp(&json!({"ok": true}), 200)
+        }
+        (Method::Post, ["api", "uploads"]) => {
+            let q = query(&url);
+            let batch = q.get("batch").cloned().unwrap_or_default();
+            let name = sanitize_name(q.get("name").map(String::as_str).unwrap_or("screen.png"));
+            if !safe_id(&batch) {
+                err("bad batch id", 400)
+            } else {
+                let dir = st.root.join("studio/public/uploads").join(&batch);
+                std::fs::create_dir_all(&dir)?;
+                let mut data = Vec::new();
+                req.as_reader().take(60_000_000).read_to_end(&mut data)?;
+                std::fs::write(dir.join(&name), &data)?;
+                json_resp(&json!({ "path": format!("uploads/{batch}/{name}"), "bytes": data.len() }), 200)
+            }
+        }
+        (Method::Get, ["api", "projects"]) => json_resp(&list_projects(st), 200),
+        (Method::Get, ["api", "projects", id]) => match project_detail(st, id) {
+            Ok(v) => json_resp(&v, 200),
+            Err(e) => err(e, 404),
+        },
+        (Method::Post, ["api", "projects", id, action]) if safe_id(id) => {
+            let b = body_json(&mut req)?;
+            let draft = b["draft"].as_bool().unwrap_or(false);
+            match *action {
+                "render" | "make" => json_resp(&json!({ "id": start_production(st, id, action, draft) }), 200),
+                "sheet" => match run_vs(st, &["sheet", id].iter().map(|s| s.to_string()).chain(draft.then(|| "--draft".to_string())).collect::<Vec<_>>()) {
+                    Ok(out) => json_resp(&json!({ "ok": true, "out": out }), 200),
+                    Err(e) => err(e, 500),
+                },
+                "delete-output" => {
+                    let out = st.root.join("projects").join(id).join("out");
+                    let mut n = 0;
+                    if let Ok(rd) = std::fs::read_dir(&out) {
+                        for e in rd.flatten() {
+                            if e.path().is_file() {
+                                std::fs::remove_file(e.path())?;
+                                n += 1;
+                            }
+                        }
+                    }
+                    json_resp(&json!({ "removed": n }), 200)
+                }
+                "post" => {
+                    let channels: Vec<String> = b["channels"].as_array().map(|a| a.iter().filter_map(|v| v.as_str().map(String::from)).collect()).unwrap_or_default();
+                    let when = b["when"].as_str().unwrap_or("draft").to_string();
+                    let caption = b["caption"].as_str().unwrap_or("").to_string();
+                    match do_post(st, id, &channels, &when, &caption, draft) {
+                        Ok(v) => json_resp(&json!({ "ok": true, "result": v }), 200),
+                        Err(e) => err(format!("{e:#}"), 400),
+                    }
+                }
+                _ => err("unknown action", 404),
+            }
+        }
+        (Method::Get, ["api", "channels"]) => {
+            if std::env::var("AUTOPOST_API_KEY").is_err() {
+                json_resp(&json!({ "error": "AUTOPOST_API_KEY is not set. In AutoPost open Settings > Public API, copy the key, then start the GUI with: AUTOPOST_API_KEY=... vs gui", "channels": [] }), 200)
+            } else {
+                match post::integrations() {
+                    Ok(v) => json_resp(&json!({ "channels": v, "url": std::env::var("AUTOPOST_URL").unwrap_or_else(|_| "http://localhost:3000".into()) }), 200),
+                    Err(e) => json_resp(&json!({ "error": format!("AutoPost not reachable: {e:#}"), "channels": [] }), 200),
+                }
+            }
+        }
+        (Method::Get, ["api", "devices"]) => json_resp(&devices(), 200),
+        _ => err("not found", 404),
+    };
+    req.respond(resp)?;
+    Ok(())
+}
+
+fn health(st: &S) -> Value {
+    let claude = Command::new("claude").arg("--version").output().ok().filter(|o| o.status.success()).map(|o| String::from_utf8_lossy(&o.stdout).trim().to_string());
+    json!({
+        "root": st.root,
+        "claude": claude,
+        "autopost": std::env::var("AUTOPOST_API_KEY").is_ok(),
+        "voxcpm": util::voxcpm_dir().exists(),
+        "busy": st.produce.try_lock().is_err(),
+    })
+}
+
+fn sanitize_name(s: &str) -> String {
+    let base = s.rsplit(['/', '\\']).next().unwrap_or("file");
+    let clean: String = base.chars().map(|c| if c.is_ascii_alphanumeric() || c == '.' || c == '-' || c == '_' { c.to_ascii_lowercase() } else { '-' }).collect();
+    let clean = clean.trim_start_matches('.').to_string();
+    if clean.is_empty() { "file.png".into() } else { clean }
+}
+
+// ---------------------------------------------------------------- jobs
+
+fn new_job(st: &S, kind: &str, project: &str, prompt: &str, draft: bool) -> String {
+    let id = format!("j{:x}", (now() * 1000.0) as u64);
+    let job = Job { id: id.clone(), kind: kind.into(), project: project.into(), prompt: prompt.into(), status: "queued".into(), started: now(), ended: None, draft, events: vec![], pid: None };
+    st.jobs.lock().unwrap().insert(id.clone(), job);
+    st.order.lock().unwrap().push(id.clone());
+    id
+}
+
+fn start_create(st: &S, b: &Value) -> Result<String> {
+    let prompt = b["prompt"].as_str().unwrap_or("").trim().to_string();
+    anyhow::ensure!(!prompt.is_empty(), "write a prompt first");
+    let draft = b["quality"].as_str() == Some("draft");
+    let project = slug(&prompt);
+    let id = new_job(st, "create", &project, &prompt, draft);
+    let st2 = st.clone();
+    let b = b.clone();
+    let jid = id.clone();
+    std::thread::spawn(move || {
+        let ok = script_phase(&st2, &jid, &project, &prompt, &b);
+        if ok && st2.status(&jid) != "cancelled" {
+            produce(&st2, &jid, &project, "make", draft);
+        } else if st2.status(&jid) != "cancelled" {
+            st2.set(&jid, |j| {
+                j.status = "failed".into();
+                j.ended = Some(now());
+            });
+        }
+    });
+    Ok(id)
+}
+
+fn start_production(st: &S, project: &str, action: &str, draft: bool) -> String {
+    let id = new_job(st, action, project, &format!("{action} {project}"), draft);
+    let st2 = st.clone();
+    let (jid, p, a) = (id.clone(), project.to_string(), action.to_string());
+    std::thread::spawn(move || produce(&st2, &jid, &p, &a, draft));
+    id
+}
+
+fn build_prompt(project: &str, prompt: &str, b: &Value) -> String {
+    let mode = b["mode"].as_str().unwrap_or("auto");
+    let format = b["format"].as_str().unwrap_or("vertical");
+    let lang = b["language"].as_str().unwrap_or("English");
+    let avatar = b["avatar"].as_bool().unwrap_or(true);
+    let device = b["device"].as_str().unwrap_or("galaxy-s24-ultra");
+    let orientation = b["orientation"].as_str().unwrap_or("right");
+    let uploads: Vec<String> = b["uploads"].as_array().map(|a| a.iter().filter_map(|v| v.as_str().map(String::from)).collect()).unwrap_or_default();
+
+    let mut p = format!(
+        "You are writing one video for the video-studio repo (the current directory).\n\
+         Read .claude/skills/make-video/SKILL.md first and follow its schema, scene types and writing rules.\n\n\
+         USER REQUEST:\n{prompt}\n\n\
+         REQUIREMENTS:\n\
+         - Project id: {project}. Create projects/{project}/project.json with \"id\": \"{project}\". Use no other id or folder.\n\
+         - Mode: {}.\n\
+         - Format: {format}.\n",
+        if mode == "auto" { "choose explainer (teaching tech/programming) or trend (faceless viral format) — whichever fits the request".to_string() } else { mode.to_string() }
+    );
+    if lang.to_ascii_lowercase().starts_with("kiswahili") || lang.to_ascii_lowercase().starts_with("swahili") {
+        p.push_str("- Language: Kiswahili. Write every `say` line, all on-screen text and the caption in natural, fluent Kiswahili (Tanzanian/Kenyan everyday style). Keep code and technical identifiers as they are.\n");
+    } else {
+        p.push_str("- Language: English.\n");
+    }
+    if !avatar {
+        p.push_str("- No host avatar: set \"avatar\": {\"style\": \"none\"}.\n");
+    }
+    if !uploads.is_empty() {
+        p.push_str(&format!(
+            "- The user uploaded app screenshots (paths relative to studio/public): {}.\n  Show them in at least one scene of this shape, narrated: {{\"type\": \"mockup\", \"screens\": [...those paths...], \"device\": \"{device}\", \"orientation\": \"{orientation}\"}}. Look at the screenshots with Read (studio/public/<path>) so the narration describes what is on them.\n",
+            uploads.iter().map(|u| format!("\"{u}\"")).collect::<Vec<_>>().join(", ")
+        ));
+    }
+    p.push_str(
+        "- Write only the project file. Do NOT run `vs make`, `vs build`, `vs render`, `vs post`, git, or anything that renders, publishes or commits: the GUI runs production itself right after you finish.\n\
+         - You may use `vs trends` or `vs search` for research, and Read files in the repo for reference (existing projects/*/project.json are good examples).\n\
+         - Make sure the file is valid JSON.\n\
+         - Finish with a single short line describing the video.\n",
+    );
+    p
+}
+
+/// Phase 1: Claude Code writes the project. Returns true if a valid project.json exists afterwards.
+fn script_phase(st: &S, job: &str, project: &str, prompt: &str, b: &Value) -> bool {
+    st.set(job, |j| j.status = "script".into());
+    st.push(job, "stage", "script");
+    st.push(job, "info", format!("Claude is writing the script for {project}"));
+    let full = build_prompt(project, prompt, b);
+    let mut cmd = Command::new("claude");
+    cmd.current_dir(&st.root)
+        .args(["-p", &full, "--output-format", "stream-json", "--verbose", "--permission-mode", "acceptEdits"])
+        .args(["--allowedTools", "Read", "Write", "Edit", "Glob", "Grep", "Bash(vs trends:*)", "Bash(vs search:*)", "Bash(ls:*)", "Bash(cat:*)"])
+        .args(["--disallowedTools", "Bash(git:*)", "Bash(vs post:*)", "Bash(vs make:*)", "Bash(vs render:*)", "Bash(vs build:*)"])
+        .stdin(Stdio::null())
+        .stdout(Stdio::piped())
+        .stderr(Stdio::piped());
+    let mut child = match cmd.spawn() {
+        Ok(c) => c,
+        Err(e) => {
+            st.push(job, "error", format!("could not start `claude` (is Claude Code installed and on PATH?): {e}"));
+            return false;
+        }
+    };
+    st.set(job, |j| j.pid = Some(child.id()));
+    pump_stderr(st, job, &mut child);
+    let out = child.stdout.take().unwrap();
+    for line in BufReader::new(out).lines().map_while(Result::ok) {
+        let Ok(v) = serde_json::from_str::<Value>(&line) else { continue };
+        match v["type"].as_str() {
+            Some("assistant") => {
+                for c in v["message"]["content"].as_array().cloned().unwrap_or_default() {
+                    match c["type"].as_str() {
+                        Some("text") => st.push(job, "text", c["text"].as_str().unwrap_or("")),
+                        Some("tool_use") => st.push(job, "tool", describe_tool(&c)),
+                        _ => {}
+                    }
+                }
+            }
+            Some("result") => {
+                let cost = v["total_cost_usd"].as_f64().map(|c| format!(" · ${c:.3}")).unwrap_or_default();
+                let secs = v["duration_ms"].as_f64().map(|d| format!("{:.0}s", d / 1000.0)).unwrap_or_default();
+                if v["is_error"].as_bool() == Some(true) {
+                    st.push(job, "error", format!("Claude stopped: {}", v["result"].as_str().unwrap_or("error")));
+                } else {
+                    st.push(job, "result", format!("script ready in {secs}{cost}"));
+                }
+            }
+            _ => {}
+        }
+    }
+    let ok = child.wait().map(|s| s.success()).unwrap_or(false);
+    st.set(job, |j| j.pid = None);
+    if st.status(job) == "cancelled" {
+        return false;
+    }
+    let pj = st.root.join("projects").join(project).join("project.json");
+    match std::fs::read_to_string(&pj).ok().and_then(|s| serde_json::from_str::<Value>(&s).ok()) {
+        Some(_) => {
+            st.push(job, "project", project.to_string());
+            true
+        }
+        None => {
+            st.push(job, "error", if ok { format!("Claude finished but projects/{project}/project.json is missing or invalid") } else { "Claude exited with an error".into() });
+            false
+        }
+    }
+}
+
+fn describe_tool(c: &Value) -> String {
+    let name = c["name"].as_str().unwrap_or("tool");
+    let i = &c["input"];
+    let detail = match name {
+        "Read" | "Write" | "Edit" => i["file_path"].as_str().map(|p| p.rsplit("video-studio/").next().unwrap_or(p).to_string()),
+        "Bash" => i["command"].as_str().map(|s| s.chars().take(140).collect()),
+        "Glob" | "Grep" => i["pattern"].as_str().map(String::from),
+        "Skill" => i["skill"].as_str().map(String::from),
+        _ => None,
+    };
+    match detail {
+        Some(d) => format!("{name} · {d}"),
+        None => name.to_string(),
+    }
+}
+
+fn pump_stderr(st: &S, job: &str, child: &mut Child) {
+    if let Some(err) = child.stderr.take() {
+        let st = st.clone();
+        let job = job.to_string();
+        std::thread::spawn(move || stream_lines(err, |l| st.push(&job, "log", l)));
+    }
+}
+
+/// Split on both \n and \r (Remotion redraws progress with \r), strip ANSI, skip blanks.
+fn stream_lines(r: impl Read, mut f: impl FnMut(String)) {
+    let mut r = BufReader::new(r);
+    let mut buf = Vec::new();
+    let mut byte = [0u8; 4096];
+    loop {
+        let n = match r.read(&mut byte) {
+            Ok(0) | Err(_) => break,
+            Ok(n) => n,
+        };
+        for &c in &byte[..n] {
+            if c == b'\n' || c == b'\r' {
+                let s = strip_ansi(&String::from_utf8_lossy(&buf)).trim_end().to_string();
+                if !s.trim().is_empty() {
+                    f(s);
+                }
+                buf.clear();
+            } else {
+                buf.push(c);
+            }
+        }
+    }
+    let s = strip_ansi(&String::from_utf8_lossy(&buf)).trim().to_string();
+    if !s.is_empty() {
+        f(s);
+    }
+}
+
+/// Phase 2: `vs make|render <id> [--draft]`, serialized behind `produce`.
+fn produce(st: &S, job: &str, project: &str, action: &str, draft: bool) {
+    if st.produce.try_lock().is_err() {
+        st.set(job, |j| j.status = "waiting".into());
+        st.push(job, "info", "waiting for the current render to finish");
+    }
+    let _guard = st.produce.lock().unwrap();
+    if st.status(job) == "cancelled" {
+        return;
+    }
+    st.set(job, |j| j.status = "producing".into());
+    st.push(job, "stage", if action == "render" { "render" } else { "voice" });
+    let exe = std::env::current_exe().unwrap_or_else(|_| PathBuf::from("vs"));
+    let mut cmd = Command::new(exe);
+    cmd.current_dir(&st.root).arg(action).arg(project);
+    if draft {
+        cmd.arg("--draft");
+    }
+    cmd.env("FORCE_COLOR", "0").stdin(Stdio::null()).stdout(Stdio::piped()).stderr(Stdio::piped());
+    let mut child = match cmd.spawn() {
+        Ok(c) => c,
+        Err(e) => {
+            st.push(job, "error", format!("could not start vs: {e}"));
+            st.set(job, |j| {
+                j.status = "failed".into();
+                j.ended = Some(now());
+            });
+            return;
+        }
+    };
+    st.set(job, |j| j.pid = Some(child.id()));
+    pump_stderr(st, job, &mut child);
+    let out = child.stdout.take().unwrap();
+    stream_lines(out, |l| st.push(job, "log", l));
+    let ok = child.wait().map(|s| s.success()).unwrap_or(false);
+    st.set(job, |j| j.pid = None);
+    if st.status(job) == "cancelled" {
+        st.set(job, |j| j.ended = Some(now()));
+        return;
+    }
+    if ok {
+        let name = if draft { format!("{project}-draft") } else { project.to_string() };
+        let mut args = vec!["sheet".to_string(), project.to_string()];
+        if draft {
+            args.push("--draft".into());
+        }
+        let _ = std::fs::remove_file(st.root.join("projects").join(project).join("out").join(format!("{name}-sheet.png")));
+        if let Err(e) = run_vs(st, &args) {
+            st.push(job, "log", format!("contact sheet skipped: {e}"));
+        }
+        st.push(job, "stage", "done");
+        st.push(job, "output", format!("projects/{project}/out/{name}.mp4"));
+    } else {
+        st.push(job, "error", "production failed — see the log above");
+    }
+    st.set(job, |j| {
+        j.status = if ok { "done".into() } else { "failed".into() };
+        j.ended = Some(now());
+    });
+}
+
+fn run_vs(st: &S, args: &[String]) -> Result<String> {
+    let exe = std::env::current_exe().unwrap_or_else(|_| PathBuf::from("vs"));
+    let o = Command::new(exe).current_dir(&st.root).args(args).output()?;
+    anyhow::ensure!(o.status.success(), "{}", strip_ansi(&String::from_utf8_lossy(&o.stderr)).lines().last().unwrap_or("failed"));
+    Ok(String::from_utf8_lossy(&o.stdout).trim().to_string())
+}
+
+// ---------------------------------------------------------------- projects
+
+fn mtime(p: &Path) -> f64 {
+    std::fs::metadata(p).and_then(|m| m.modified()).ok().and_then(|t| t.duration_since(UNIX_EPOCH).ok()).map(|d| d.as_secs_f64()).unwrap_or(0.0)
+}
+
+fn outputs(st: &S, id: &str) -> Vec<Value> {
+    let dir = st.root.join("projects").join(id).join("out");
+    let mut v: Vec<Value> = std::fs::read_dir(&dir)
+        .map(|rd| {
+            rd.flatten()
+                .filter(|e| e.path().is_file())
+                .map(|e| {
+                    let name = e.file_name().to_string_lossy().to_string();
+                    let md = e.metadata().ok();
+                    json!({ "name": name, "url": format!("/files/projects/{id}/out/{name}"), "bytes": md.as_ref().map(|m| m.len()).unwrap_or(0), "mtime": mtime(&e.path()) })
+                })
+                .collect()
+        })
+        .unwrap_or_default();
+    v.sort_by(|a, b| b["mtime"].as_f64().partial_cmp(&a["mtime"].as_f64()).unwrap_or(std::cmp::Ordering::Equal));
+    v
+}
+
+fn title_of(p: &Value) -> String {
+    if let Some(scenes) = p["scenes"].as_array() {
+        for s in scenes {
+            let v = &s["visual"];
+            for k in ["title", "text", "question"] {
+                if let Some(t) = v[k].as_str() {
+                    return t.to_string();
+                }
+            }
+        }
+    }
+    p["caption"].as_str().unwrap_or("").chars().take(80).collect()
+}
+
+fn list_projects(st: &S) -> Value {
+    let mut list = vec![];
+    if let Ok(rd) = std::fs::read_dir(st.root.join("projects")) {
+        for e in rd.flatten() {
+            let pj = e.path().join("project.json");
+            let Some(p) = std::fs::read_to_string(&pj).ok().and_then(|s| serde_json::from_str::<Value>(&s).ok()) else { continue };
+            let id = e.file_name().to_string_lossy().to_string();
+            list.push(json!({
+                "id": id,
+                "mode": p["mode"], "format": p["format"], "template": p["template"],
+                "title": title_of(&p),
+                "scenes": p["scenes"].as_array().map(|a| a.len()).unwrap_or(0),
+                "outputs": outputs(st, &id),
+                "mtime": mtime(&pj),
+            }));
+        }
+    }
+    list.sort_by(|a, b| b["mtime"].as_f64().partial_cmp(&a["mtime"].as_f64()).unwrap_or(std::cmp::Ordering::Equal));
+    json!(list)
+}
+
+fn project_detail(st: &S, id: &str) -> Result<Value> {
+    anyhow::ensure!(safe_id(id), "bad id");
+    let dir = st.root.join("projects").join(id);
+    let p: Value = serde_json::from_str(&std::fs::read_to_string(dir.join("project.json")).context("no project.json")?)?;
+    let credits = std::fs::read_to_string(dir.join("credits.txt")).unwrap_or_default();
+    let timeline = st.root.join("studio/public/p").join(id).join("timeline.json");
+    let duration = std::fs::read_to_string(&timeline).ok().and_then(|s| serde_json::from_str::<Value>(&s).ok()).and_then(|t| {
+        let f = t["durationInFrames"].as_f64()?;
+        let fps = t["fps"].as_f64()?;
+        Some(f / fps)
+    });
+    Ok(json!({ "id": id, "project": p, "credits": credits, "outputs": outputs(st, id), "duration": duration }))
+}
+
+fn do_post(st: &S, id: &str, channels: &[String], when: &str, caption: &str, draft: bool) -> Result<Value> {
+    let (p, paths) = pipeline::resolve(id)?;
+    let name = if draft { format!("{}-draft", p.id) } else { p.id.clone() };
+    let file = paths.project_dir.join("out").join(format!("{name}.mp4"));
+    anyhow::ensure!(file.exists(), "render the video first ({} is missing)", file.display());
+    let mut text = if caption.trim().is_empty() { p.caption.clone().unwrap_or_default() } else { caption.to_string() };
+    if let Ok(credits) = std::fs::read_to_string(paths.project_dir.join("credits.txt")) {
+        if !credits.trim().is_empty() {
+            text.push_str("\n\nCredits:\n");
+            text.push_str(&credits);
+        }
+    }
+    let _ = st;
+    post::post(&file, &text, channels, when, &json!({}))
+}
+
+fn devices() -> Value {
+    let dir = std::env::var("MOCKUP_DIR").unwrap_or_else(|_| "/Volumes/MacX/projects/mockup".into());
+    let path = Path::new(&dir).join("core/devices.json");
+    match std::fs::read_to_string(&path).ok().and_then(|s| serde_json::from_str::<Value>(&s).ok()) {
+        Some(v) => {
+            let list: Vec<Value> = v["devices"]
+                .as_array()
+                .cloned()
+                .unwrap_or_default()
+                .iter()
+                .map(|d| json!({ "id": d["id"], "name": d["name"], "kind": d["kind"], "category": d["category"], "year": d["year"], "orientations": d["orientations"], "screen": d["screen"] }))
+                .collect();
+            json!({ "source": path, "devices": list })
+        }
+        None => json!({ "source": path, "devices": [], "error": format!("mockup app not found at {dir} (set MOCKUP_DIR)") }),
+    }
+}
+
+// ---------------------------------------------------------------- files
+
+fn content_type(p: &Path) -> &'static str {
+    match p.extension().and_then(|e| e.to_str()).map(|e| e.to_ascii_lowercase()).as_deref() {
+        Some("mp4") => "video/mp4",
+        Some("webm") => "video/webm",
+        Some("png") => "image/png",
+        Some("jpg" | "jpeg") => "image/jpeg",
+        Some("webp") => "image/webp",
+        Some("gif") => "image/gif",
+        Some("wav") => "audio/wav",
+        Some("mp3") => "audio/mpeg",
+        Some("txt" | "log") => "text/plain; charset=utf-8",
+        Some("json") => "application/json",
+        _ => "application/octet-stream",
+    }
+}
+
+/// /files/projects/<id>/out/<file> and /files/uploads/<batch>/<file>; nothing else.
+fn serve_file(st: &S, req: Request, rel: &str) -> Result<()> {
+    let rel = urldecode(rel);
+    let segs: Vec<&str> = rel.split('/').collect();
+    let ok_seg = |s: &str| !s.is_empty() && s != "." && s != ".." && !s.contains('\\');
+    let path = match segs.as_slice() {
+        ["projects", id, "out", f] if safe_id(id) && ok_seg(f) => st.root.join("projects").join(id).join("out").join(f),
+        ["projects", id, "credits.txt"] if safe_id(id) => st.root.join("projects").join(id).join("credits.txt"),
+        ["uploads", b, f] if safe_id(b) && ok_seg(f) => st.root.join("studio/public/uploads").join(b).join(f),
+        _ => return Ok(req.respond(err("not found", 404))?),
+    };
+    let Ok(mut file) = File::open(&path) else { return Ok(req.respond(err("not found", 404))?) };
+    let len = file.metadata()?.len();
+    let ctype = content_type(&path);
+    let range = req.headers().iter().find(|h| h.field.equiv("Range")).map(|h| h.value.as_str().to_string());
+    if let Some((start, end)) = range.as_deref().and_then(|r| parse_range(r, len)) {
+        file.seek(SeekFrom::Start(start))?;
+        let n = end - start + 1;
+        let resp = Response::new(
+            StatusCode(206),
+            vec![hdr("Content-Type", ctype), hdr("Accept-Ranges", "bytes"), hdr("Content-Range", &format!("bytes {start}-{end}/{len}")), hdr("Cache-Control", "no-cache")],
+            file.take(n),
+            Some(n as usize),
+            None,
+        );
+        req.respond(resp)?;
+    } else {
+        let resp = Response::new(StatusCode(200), vec![hdr("Content-Type", ctype), hdr("Accept-Ranges", "bytes"), hdr("Cache-Control", "no-cache")], file, Some(len as usize), None);
+        req.respond(resp)?;
+    }
+    Ok(())
+}
+
+fn parse_range(h: &str, len: u64) -> Option<(u64, u64)> {
+    let spec = h.strip_prefix("bytes=")?.split(',').next()?.trim();
+    let (a, b) = spec.split_once('-')?;
+    if len == 0 {
+        return None;
+    }
+    let (start, end) = if a.is_empty() {
+        let n: u64 = b.parse().ok()?;
+        (len.saturating_sub(n), len - 1)
+    } else {
+        let s: u64 = a.parse().ok()?;
+        let e: u64 = if b.is_empty() { len - 1 } else { b.parse::<u64>().ok()?.min(len - 1) };
+        (s, e)
+    };
+    (start <= end && start < len).then_some((start, end))
+}
