@@ -87,6 +87,8 @@ export const TitleScene: React.FC<{ v: V<'title'> }> = ({ v }) => {
   const landed = 4 + words.length * 4 + 10;
   return (
     <Enter>
+      <LightLeak color={theme.accent} strength={0.8} />
+      <Sfx at={landed} name="sparkle" volume={0.12} />
       <Stage>
         {v.kicker && (
           <div
