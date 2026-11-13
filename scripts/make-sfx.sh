@@ -13,7 +13,7 @@ mkdir -p "$OUT"
 # gen <name> <seconds> <aevalsrc expression> [extra audio filters]
 gen() {
   local name=$1 dur=$2 expr=$3 af=${4:-anull}
-  "$FF" -v error -y -f lavfi -i "aevalsrc='$expr':s=48000:d=$dur" -af "$af,afade=t=out:st=$(awk "BEGIN{print $dur-0.02}"):d=0.02" -ac 1 -ar 48000 "$TMP/$name.wav"
+  "$FF" -nostdin -v error -y -f lavfi -i "aevalsrc='$expr':s=48000:d=$dur" -af "$af,afade=t=out:st=$(awk "BEGIN{print $dur-0.02}"):d=0.02" -ac 1 -ar 48000 -c:a pcm_f32le "$TMP/$name.wav"
   local peak
   peak=$("$FF" -hide_banner -i "$TMP/$name.wav" -af volumedetect -f null - 2>&1 | sed -n 's/.*max_volume: \(-*[0-9.]*\) dB.*/\1/p')
   local gain
