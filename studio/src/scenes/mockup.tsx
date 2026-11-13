@@ -95,7 +95,7 @@ export const MockupScene: React.FC<{ v: V }> = ({ v }) => {
           style={{
             position: 'absolute',
             left: '50%',
-            top: s.h * (v.caption ? 0.83 : 0.93),
+            top: Math.min(boxH / 2 + devH * 0.4, boxH * 0.98),
             width: boxW * 0.7,
             height: layout.u * 4,
             marginLeft: -boxW * 0.35,
