@@ -31,7 +31,7 @@ export const BgAccent: React.FC<{ a: string; b: string; strength?: number }> = (
     { x: w * 0.08, y: h * 0.62, r: u * 24, c: b },
   ];
   return (
-    <AbsoluteFill style={{ opacity: 0.55 * strength, pointerEvents: 'none' }}>
+    <AbsoluteFill style={{ opacity: 0.55 * strength, pointerEvents: 'none', willChange: 'transform' }}>
       <svg width={w} height={h} style={{ position: 'absolute' }}>
         {rings.map((g, i) => (
           <g key={i} transform={`translate(${g.x + Math.sin(t * 0.25 + i) * u * 2} ${g.y + Math.cos(t * 0.2 + i) * u * 2}) rotate(${t * (i ? -6 : 8)})`}>
