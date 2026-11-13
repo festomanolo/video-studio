@@ -166,6 +166,7 @@ export const CodeScene: React.FC<{ v: V<'code'> }> = ({ v }) => {
 
   return (
     <Enter>
+      {typing && <Sfx at={4} name="typing" loop dur={typedEnd - 4} volume={0.2} />}
       <Stage>
         <Card title={v.filename ?? (v.lang ? `main.${v.lang === 'typescript' ? 'ts' : v.lang === 'python' ? 'py' : v.lang === 'rust' ? 'rs' : v.lang}` : 'code')}>
           <Highlight code={code} language={v.lang ?? 'tsx'} theme={prismTheme(theme)}>
