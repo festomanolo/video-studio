@@ -263,6 +263,9 @@ export const BulletsScene: React.FC<{ v: V<'bullets'> }> = ({ v }) => {
   const ats = items.map((it, i) => cueFrame((it as { cue?: string }).cue ?? it.text.split(' ')[0], speechFrame(i / items.length)) - 4);
   return (
     <Enter>
+      {ats.map((at, i) => (
+        <Sfx key={`s${i}`} at={at + 2} name="pop" volume={0.22} />
+      ))}
       <Stage>
         <Heading text={v.title} />
         <div style={{ display: 'flex', flexDirection: 'column', gap: layout.u * 2 }}>
