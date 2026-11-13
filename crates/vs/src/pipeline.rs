@@ -194,6 +194,10 @@ pub fn build(target: &str, engine: Engine, jobs: usize, offline: bool) -> Result
             resolve_images(&mut s.visual, ov, aspect, &paths, &mut credits, &mut n);
         }
     }
+    // Device mockups from uploaded screenshots (rendered natively, cached in .cache/mockup).
+    for s in scenes.iter_mut() {
+        crate::mockup::resolve_scene(&mut s.visual, &paths.root, &paths.project_dir, &paths.public_dir, &paths.public_rel, width.max(height))?;
+    }
 
     // Credits next to the project, ready to paste into the post description.
     if !credits.is_empty() {
