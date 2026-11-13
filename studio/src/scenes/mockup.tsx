@@ -32,7 +32,7 @@ const PAD = 1.12;
 const fitK = (shot: Shot, boxW: number, boxH: number) => Math.min(boxW / shot.w, boxH / shot.h) * PAD;
 
 const Device: React.FC<{ shot: Shot; boxW: number; boxH: number; style?: React.CSSProperties }> = ({ shot, boxW, boxH, style }) => {
-  const k = Math.min(boxW / shot.w, boxH / shot.h);
+  const k = fitK(shot, boxW, boxH);
   const w = shot.w * k;
   const h = shot.h * k;
   const mask = 'linear-gradient(to bottom, rgba(0,0,0,0.32), transparent 38%)';
