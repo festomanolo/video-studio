@@ -7,8 +7,8 @@ import { E, mix, prog, rand } from '../lib/anim';
  * Whole-frame finishing layers. All cheap: a static tiled PNG for grain (no SVG turbulence), gradients for the vignette and light leaks, transforms for particles.
  */
 
-/** Film grain + vignette on top of everything. */
-export const Grain: React.FC<{ strength?: number }> = ({ strength = 0.05 }) => {
+/**
+ * Film texture + vignette on top of everything. The grain is deliberately static: per-frame noise
   const frame = useCurrentFrame();
   const step = Math.floor(frame / 2);
   const ox = Math.floor(rand(`gx${step}`) * 256);
