@@ -31,7 +31,7 @@ struct Event {
     text: String,
 }
 
-#[derive(serde::Serialize)]
+#[derive(serde::Serialize, serde::Deserialize)]
 struct Job {
     id: String,
     kind: String, // create | render | make
