@@ -90,6 +90,10 @@ Per-scene beats:
 - list: impact and shake on the rank slam;
 - story: a notification ping.
 
+SFX duck to 55% while the narrator speaks, and at most two overlap.
+
+Optional per-scene knobs inside `visual`:
+- `"transition": "push"|"slide"|"zoom"|"wipe"|"whip"|"flash"|"cut"` forces how that scene enters.
 ## Where things are
 - `crates/vs` (Rust): narration via VoxCPM2 (`/Volumes/MacX/Apps/VoxCPM2`, sample `voice/me.wav`), caching, lip-sync envelope, word timing, Openverse, render orchestration, AutoPost upload.
 - `studio/` (Remotion, React): `src/scenes/explainer.tsx`, `src/scenes/trend.tsx`, `src/avatar/` (host), `src/components/Captions.tsx`. New visual = add a type in `src/types.ts`, a component, and a case in `src/Video.tsx`.
