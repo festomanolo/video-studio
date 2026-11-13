@@ -429,7 +429,7 @@ fn script_phase(st: &S, job: &str, project: &str, prompt: &str, b: &Value) -> bo
     let mut cmd = Command::new("claude");
     cmd.current_dir(&st.root)
         .args(["-p", &full, "--output-format", "stream-json", "--verbose", "--permission-mode", "acceptEdits"])
-        .args(["--allowedTools", "Read", "Write", "Edit", "Glob", "Grep", "Bash(vs trends:*)", "Bash(vs search:*)", "Bash(ls:*)", "Bash(cat:*)"])
+        .args(["--allowedTools", "Read", "Write", "Edit", "Glob", "Grep", "Bash(vs trends:*)", "Bash(vs search:*)", "Bash(ls:*)", "Bash(cat:*)", "Bash(python3 -m json.tool:*)"])
         .args(["--disallowedTools", "Bash(git:*)", "Bash(vs post:*)", "Bash(vs make:*)", "Bash(vs render:*)", "Bash(vs build:*)"])
         .stdin(Stdio::null())
         .stdout(Stdio::piped())
