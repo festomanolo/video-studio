@@ -81,7 +81,7 @@ export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
     <StudioProvider timeline={tl} theme={theme} layout={layout}>
       <AbsoluteFill style={{ background: theme.bg, overflow: 'hidden' }}>
         {tl.background ? <PhotoBg src={tl.background} scrim={0.62} /> : <Ambient intensity={explainer ? 0.8 : 1.2} />}
-        <BgAccent a={theme.accent} b={theme.accent2} strength={explainer ? 0.8 : 1} />
+        {FX && <BgAccent a={theme.accent} b={theme.accent2} strength={explainer ? 0.8 : 1} />}
 
         {tl.scenes.map((s) => {
           const from = Math.round(s.start * fps);
