@@ -428,7 +428,10 @@ export const StatScene: React.FC<{ v: V<'stat'> }> = ({ v }) => {
   const m = m0 && !/[A-Za-z(]/.test(m0[1]) ? m0 : null;
   const target = m ? parseFloat(m[2].replace(/,/g, '')) : 0;
   const decimals = m && m[2].includes('.') ? m[2].split('.')[1].length : 0;
-  const cur = tw(frame, 4, Math.max(24, speechFrame(0.5)), 0, target, E.out);
+  const countEnd = Math.max(24, speechFrame(0.5));
+  const cur = tw(frame, 4, countEnd, 0, target, E.out);
+  const land = m ? countEnd : 6;
+  const pulse = 1 + hitPulse(frame - land, 2, 6) * 0.07;
   const shown = m ? `${m[1]}${cur.toLocaleString('en-US', { minimumFractionDigits: decimals, maximumFractionDigits: decimals })}${m[3]}` : v.value;
   return (
     <Enter>
