@@ -13,6 +13,7 @@ To make a video, follow `.claude/skills/make-video/SKILL.md`.
 - `studio/public/p/<id>/` – generated per build (timeline.json, narration.wav, music, images). Gitignored.
 - `.cache/` – voice chunks, Openverse downloads and searches. Safe to delete; costs re-synthesis time.
 - `vendor/claude-launchvideo` (MIT): reference Remotion film; `studio/src/lib/anim.ts` is adapted from it.
+- `../mockup/core` (sibling repo, MIT): path dependency of `vs` (feature `mockup`, default on) for `mockup` scenes; renders cached in `.cache/mockup`.
 - `vendor/openverse`: Openverse source; we use its public API (`crates/vs/src/openverse.rs`).
 
 ## Contract between Rust and React
