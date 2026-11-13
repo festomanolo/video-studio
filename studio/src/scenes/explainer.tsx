@@ -318,6 +318,9 @@ export const DiagramScene: React.FC<{ v: V<'diagram'> }> = ({ v }) => {
 
   return (
     <Enter>
+      {appear.map((a, k) => (
+        <Sfx key={`s${k}`} at={a + 2} name="pop" volume={0.2} />
+      ))}
       <div style={{ position: 'absolute', left: s.x, top: s.y, width: s.w, height: s.h }}>
         <Heading text={v.title} />
         <svg width={s.w} height={s.h} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible' }}>
