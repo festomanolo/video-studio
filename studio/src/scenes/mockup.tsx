@@ -110,7 +110,7 @@ export const MockupScene: React.FC<{ v: V }> = ({ v }) => {
             left: 0,
             top: 0,
             width: s.w,
-            height: boxH + (v.caption ? 0 : 0),
+            height: boxH,
             transformStyle: 'preserve-3d',
             transform: `translateY(${(1 - enter) * layout.u * 14 + bob - q * layout.u * 6}px) scale(${push * mix(0.86, 1, enter)}) rotateX(${pitch}deg) rotateY(${yaw}deg)`,
           }}
