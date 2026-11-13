@@ -159,7 +159,7 @@ export const QuizScene: React.FC<{ v: V<'quiz'> }> = ({ v }) => {
         <Sfx key={`o${i}`} at={8 + i * 6} name="pop" volume={0.22} />
       ))}
       {Array.from({ length: v.countdown ?? 3 }, (_, i) => (
-        <Sfx key={i} at={cdStart + i * fps} src="mouse-click" volume={0.6} />
+        <Sfx key={i} at={cdStart + i * fps} name="tick" volume={0.45} />
       ))}
       <Sfx at={reveal} src="ding" volume={0.55} />
       <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: layout.u * 6.4, lineHeight: 1.08, color: '#fff', textAlign: 'center', WebkitTextStroke: `${layout.u * 0.4}px #000`, paintOrder: 'stroke fill', opacity: prog(frame, 0, 10), marginBottom: layout.u * 5 }}>
