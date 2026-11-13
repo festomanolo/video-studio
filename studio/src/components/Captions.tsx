@@ -32,7 +32,7 @@ const paginate = (words: Word[], max: number) => {
  *  - "pop": trend style. 1-3 huge words, the spoken word pops and takes the accent colour.
  *  - "clean": explainer style. A calm line, the spoken word highlighted.
  */
-export const Captions: React.FC<{ variant: 'pop' | 'clean'; y: number; maxWidth: number }> = ({ variant, y, maxWidth }) => {
+export const Captions: React.FC<{ variant: 'pop' | 'clean'; y: number; maxWidth: number; left?: number }> = ({ variant, y, maxWidth, left }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const { timeline, theme, layout } = useStudio();
