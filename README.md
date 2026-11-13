@@ -2,7 +2,7 @@
 
 Short videos made from React frames and narrated in your own cloned voice. Claude writes the script and scenes, and you get an MP4 ready to post.
 
-- **Explainer mode:** a small cartoon avatar, lip-synced to your voice, explains tech and programming with typed-out code, terminals, animated diagrams, bullets and stats.
+- **Explainer mode:** your own talking video avatar (lip-synced to your voice, in varying on-screen presentations) explains tech and programming with typed-out code, terminals, animated diagrams, bullets and stats.
 - **Trend mode:** faceless viral formats for growth accounts: hook, quiz with countdown, would-you-rather, story card, countdown list and facts. They use Openverse photo backgrounds, big pop captions, a progress bar and SFX.
 
 ```
