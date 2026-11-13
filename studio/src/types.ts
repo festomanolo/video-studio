@@ -6,6 +6,7 @@ export type Template = 'story' | 'toplist' | 'quiz' | 'wyr' | 'facts';
 
 export type Word = { text: string; start: number; end: number; scene: number };
 
+/** The talking host (src/avatar). Presentations vary per scene; see src/avatar/host.ts. */
 export type AvatarConfig = {
   name?: string;
   skin?: string;
