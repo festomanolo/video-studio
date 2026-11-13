@@ -10,11 +10,7 @@ import { Confetti, EmojiBurst, LightLeak, shake as shakeAt } from '../effects/Ov
 
 type V<T extends Visual['type']> = Extract<Visual, { type: T }>;
 
-const Sfx: React.FC<{ at: number; src: string; volume?: number }> = ({ at, src, volume = 0.5 }) => (
-  <Sequence from={Math.max(0, Math.round(at))} layout="none">
-    <Audio src={staticFile(`sfx/${src}.wav`)} volume={volume} />
-  </Sequence>
-);
+// Cut sounds (swooshes/whips) come from effects/Transition; scenes add only their own beats.
 
 /** The first 2 seconds: one punchy line that slams in. */
 export const HookScene: React.FC<{ v: V<'hook'> }> = ({ v }) => {
