@@ -224,9 +224,10 @@ export const WyrScene: React.FC<{ v: V<'wyr'> }> = ({ v }) => {
     );
   };
   return (
-    <AbsoluteFill style={{ opacity: 1 - exit(8) }}>
-      <Sfx at={0} src="whip" volume={0.4} />
-      <Sfx at={speechEnd + 4} src="ding" volume={0.4} />
+    <AbsoluteFill style={{ opacity: 1 - exit(8), transform: shakeAt(frame, speechEnd + 4, layout.u * 1.2, 12) }}>
+      <Sfx at={12} name="pop" volume={0.25} />
+      <Sfx at={speechEnd + 4} name="impact" volume={0.4} />
+      <Sfx at={speechEnd + 6} name="ding" volume={0.25} />
       {half(v.a, a, '#E5383B', true, 0)}
       {half(v.b, 100 - a, '#1D6FE8', false, 6)}
       <div style={{ position: 'absolute', left: '50%', top: '50%', transform: `translate(-50%,-50%) scale(${spr(frame, 12, fps, SPR.pop)})`, width: layout.u * 16, height: layout.u * 16, borderRadius: 99, background: '#fff', display: 'grid', placeItems: 'center', fontFamily: SANS, fontWeight: 900, fontSize: layout.u * 5, color: '#111', boxShadow: '0 10px 0 rgba(0,0,0,0.25)' }}>
