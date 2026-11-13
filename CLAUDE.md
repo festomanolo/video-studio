@@ -1,7 +1,7 @@
 # Video Studio
 
 AI videos made from React frames, narrated in the owner's cloned voice. Two outputs:
-**explainer** (cartoon avatar teaches tech/programming) and **trend** (faceless viral formats for growth accounts).
+**explainer** (the owner's talking video avatar teaches tech/programming) and **trend** (faceless viral formats for growth accounts).
 
 To make a video, follow `.claude/skills/make-video/SKILL.md`.
 
