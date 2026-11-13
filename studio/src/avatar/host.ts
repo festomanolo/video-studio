@@ -3,7 +3,7 @@
 // Deterministic: seeded by project id + scene index, overridable per scene with `visual.host`.
 import type { Layout } from '../context';
 import { rand } from '../lib/anim';
-import type { Timeline } from '../types';
+import type { HostPresentation, Timeline } from '../types';
 import meta from './video-meta.json';
 
 export type Presentation = 'full' | 'corner' | 'bubble' | 'closeup' | 'side' | 'hidden';
