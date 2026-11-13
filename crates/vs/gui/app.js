@@ -554,5 +554,6 @@ setInterval(health, 8000);
 ensureDevices();
 loadJobs();
 show(store.get('view', 'create'));
-const last = store.get('job', null);
+const hashJob = (location.hash.match(/job=(\w+)/) || [])[1];
+const last = hashJob || store.get('job', null);
 if (last && store.get('view', 'create') === 'create') api(`/api/jobs/${last}`).then(() => watch(last)).catch(() => {});
