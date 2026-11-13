@@ -37,11 +37,6 @@ const Device: React.FC<{ shot: Shot; boxW: number; boxH: number; style?: React.C
   const h = shot.h * k;
   return (
     <div style={{ position: 'absolute', left: '50%', top: '50%', width: w, height: h, marginLeft: -w / 2, marginTop: -h / 2, ...style }}>
-      {/* reflection on the "floor" */}
-      <Img
-        src={staticFile(shot.src)}
-        style={{ position: 'absolute', left: 0, top: h * 0.965, width: w, height: h, transform: 'scaleY(-1)', opacity: 0.55, WebkitMaskImage: mask, maskImage: mask }}
-      />
       <Img src={staticFile(shot.src)} style={{ position: 'absolute', inset: 0, width: w, height: h }} />
     </div>
   );
