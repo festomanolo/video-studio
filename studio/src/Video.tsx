@@ -113,13 +113,9 @@ export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
 
         {tl.narration && <Audio src={staticFile(tl.narration)} />}
         <Music tl={tl} />
-        {tl.scenes.slice(1).map((s) =>
-          explainer ? (
-            <Sequence key={`sfx${s.index}`} from={Math.round(s.start * fps)} durationInFrames={fps} layout="none">
-              <Audio src={staticFile('sfx/whoosh.wav')} volume={0.18} />
-            </Sequence>
-          ) : null,
-        )}
+        {/* Cut overlays (wipe/flash/whip lines) + varied cut sounds, then grain/vignette on top. */}
+        <Transitions tl={tl} plan={plan} accent={theme.accent} />
+        <Grain strength={explainer ? 0.045 : 0.06} />
       </AbsoluteFill>
     </StudioProvider>
   );
