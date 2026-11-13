@@ -1,6 +1,5 @@
 import React from 'react';
-import { AbsoluteFill, Sequence, staticFile } from 'remotion';
-import { Audio } from '@remotion/media';
+import { AbsoluteFill } from 'remotion';
 import { useScene, useStudio } from '../context';
 import { MONO, SANS } from '../fonts';
 import { E, hitPulse, mix, prog, spr, SPR } from '../lib/anim';
