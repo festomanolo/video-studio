@@ -11,3 +11,4 @@
   "backgroundQuery": "server room lights",
   "caption": "Only real devs get both right 🧠 Comment your score! #http #webdev #coding #quiz",
   "scenes": [
+    { "say": "Only real devs get both right.", "visual": { "type": "hook", "text": "Only real devs get 2/2", "emoji": "🧠" } },
