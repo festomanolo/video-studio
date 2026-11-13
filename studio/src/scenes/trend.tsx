@@ -55,7 +55,7 @@ export const StoryScene: React.FC<{ v: V<'story'> }> = ({ v }) => {
   const q = exit(8);
   return (
     <AbsoluteFill style={{ justifyContent: 'center', alignItems: 'center' }}>
-      <Sfx at={0} src="whoosh" />
+      <Sfx at={6} name="notify" volume={0.3} />
       <div
         style={{
           width: layout.w * 0.86,
