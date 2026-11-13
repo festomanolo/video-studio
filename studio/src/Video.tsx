@@ -74,6 +74,8 @@ export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
   const fullBleed = scene && ['quiz', 'wyr', 'story', 'hook'].includes(scene.visual.type);
 
   const avatarStyle = tl.avatar?.style ?? 'video';
+  // Talking-host height: 25% of a vertical frame, 45% of a landscape one.
+  const avH = layout.vertical ? layout.h * 0.25 : layout.h * 0.45;
   return (
     <StudioProvider timeline={tl} theme={theme} layout={layout}>
       <AbsoluteFill style={{ background: theme.bg, overflow: 'hidden' }}>
@@ -94,9 +96,9 @@ export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
         {explainer && avatarStyle === 'video' && (
           // Full talking host from the owner's clip; body is cut at the bottom edge of the frame.
           <VideoAvatar
-            height={layout.vertical ? layout.h * 0.33 : layout.h * 0.6}
-            x={layout.vertical || layout.w === layout.h ? (layout.w - (layout.h * 0.33 * 1.5)) / 2 : layout.w - layout.h * 0.6 * 1.5 * 0.82}
-            y={layout.h - (layout.vertical ? layout.h * 0.33 : layout.h * 0.6)}
+            height={avH}
+            x={layout.vertical || layout.w === layout.h ? (layout.w - avH * 1.5) / 2 : layout.w - avH * 1.5 * 0.82}
+            y={layout.h - avH}
           />
         )}
         {explainer && avatarStyle !== 'video' && avatarStyle !== 'none' &&
