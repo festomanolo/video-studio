@@ -172,7 +172,8 @@ export const Host: React.FC = () => {
     y = h - H;
     from = { x: (a.side === 'left' ? -1 : 1) * W * 0.7, y: 0 };
   } else if (a.p === 'side') {
-    H = h * 0.62 * a.zoom;
+    // Kept right of the content stage (which ends at ~73% of the width).
+    H = h * 0.54 * a.zoom;
     const W = H * RATIO;
     x = w - W * 0.8;
     y = h - H;
