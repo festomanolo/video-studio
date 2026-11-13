@@ -11,8 +11,8 @@ import { E, mix, prog, rand } from '../lib/anim';
  * Film texture + vignette on top of everything. The grain is deliberately static: per-frame noise
  * roughly doubles JPEG capture + x264 cost and bloats bitrate (platform re-encodes smear it anyway).
  */
-  const oy = Math.floor(rand(`gy${step}`) * 256);
-  return (
+export const Grain: React.FC<{ strength?: number }> = ({ strength = 0.035 }) => (
+  <>
     <>
       <AbsoluteFill style={{ backgroundImage: `url(${staticFile('fx/grain.png')})`, backgroundPosition: `${ox}px ${oy}px`, opacity: strength, pointerEvents: 'none' }} />
       <AbsoluteFill style={{ background: 'radial-gradient(ellipse 75% 70% at 50% 45%, transparent 55%, rgba(0,0,0,0.42) 100%)', pointerEvents: 'none' }} />
