@@ -41,6 +41,7 @@ struct Job {
     started: f64,
     ended: Option<f64>,
     draft: bool,
+    #[serde(skip, default)]
     events: Vec<Event>,
     #[serde(skip)]
     pid: Option<u32>,
