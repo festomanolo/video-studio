@@ -15,6 +15,7 @@ import { prog } from './lib/anim';
 import { planTransitions, SceneFrame, Transitions } from './effects/Transition';
 import { BgAccent, Grain } from './effects/Overlays';
 
+// TEMP A/B switch for render-cost measurement (REMOTION_FX=0 disables always-on layers).
 
 const layoutFor = (tl: Timeline): Layout => {
   const w = tl.width;
