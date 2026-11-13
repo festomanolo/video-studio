@@ -35,6 +35,8 @@ vs say "text" -o test.wav             # voice test
 vs search audio|images "query"        # Openverse
 vs trends                             # topic ideas
 vs channels / vs post <id> -c <id>    # AutoPost (env AUTOPOST_URL, AUTOPOST_API_KEY)
+vs devices [--json]                   # mockup devices + orientations (mockup-core from ../mockup)
+vs mockup shot.png -d iphone-15-pro -r right   # screenshot -> 3D device PNG with shadow
 cd studio && npx tsc --noEmit         # typecheck
 ```
 
