@@ -4,3 +4,5 @@
   "template": "quiz",
   "format": "vertical",
   "fps": 30,
+  "theme": "neon",
+  "avatar": { "style": "none" },
