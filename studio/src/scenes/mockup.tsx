@@ -63,8 +63,10 @@ export const MockupScene: React.FC<{ v: V }> = ({ v }) => {
   const yaw = Math.sin(t * 0.55) * 4 + (1 - enter) * -18;
   const pitch = 4 + (1 - enter) * 14;
 
-  const boxW = s.w * 0.92;
-  const boxH = s.h * (v.caption ? 0.8 : 0.9);
+  const boxW = s.w;
+  const boxH = s.h * (v.caption ? 0.84 : 0.96);
+  const cur = segs[idx];
+  const devH = cur.h * fitK(cur, boxW, boxH);
   const cardStyle = (dir: number, p: number): React.CSSProperties => {
     const blur = Math.sin(p * Math.PI) * 10;
     return {
