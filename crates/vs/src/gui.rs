@@ -133,6 +133,26 @@ impl State {
             .filter_map(|e| serde_json::from_slice::<Job>(&std::fs::read(e.path()).ok()?).ok())
             .collect();
         loaded.sort_by(|a, b| a.started.partial_cmp(&b.started).unwrap_or(std::cmp::Ordering::Equal));
+        let mut jobs = self.jobs.lock().unwrap();
+        let mut order = self.order.lock().unwrap();
+        for mut j in loaded {
+            if let Ok(log) = std::fs::read_to_string(dir.join(format!("{}.log", j.id))) {
+                j.events = log
+                    .lines()
+                    .filter_map(|l| {
+                        let mut it = l.splitn(3, '\t');
+                        let t = it.next()?.parse().ok()?;
+                        let kind = it.next()?.to_string();
+                        Some(Event { t, kind, text: it.next().unwrap_or("").replace("\\n", "\n") })
+                    })
+                    .collect();
+            }
+            if !matches!(j.status.as_str(), "done" | "failed" | "cancelled") {
+                j.status = "failed".into(); // the server stopped while it ran
+                j.ended.get_or_insert(j.started);
+            }
+            order.push(j.id.clone());
+            jobs.insert(j.id.clone(), j);
         }
     }
     fn status(&self, job: &str) -> String {
