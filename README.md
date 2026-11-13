@@ -47,6 +47,7 @@ vs make how-hashmaps-work --draft    # macOS voice, half res: check the visuals 
 vs sheet how-hashmaps-work --draft   # contact sheet PNG
 vs make how-hashmaps-work            # your cloned voice, full quality
 vs studio                            # live preview in Remotion Studio
+vs gui                               # the app: type a prompt, watch every step, play, publish
 ```
 
 Other commands: `vs say "text"` (voice test), `vs search audio "lofi"`, `vs trends`, `vs channels`, `vs post <id> -c <channel>`.
