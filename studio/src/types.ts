@@ -72,6 +72,8 @@ export type Timeline = {
   music?: { src: string; volume: number } | null;
   background?: string | null;
   avatar?: AvatarConfig | null;
+  /** OpenFilm library effects over the whole video: "snow" | { name, opacity?, blend?, ...css vars } | a list. */
+  fx?: unknown;
   mouth: number[];
   words: Word[];
   scenes: Scene[];

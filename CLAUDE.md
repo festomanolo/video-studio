@@ -9,17 +9,25 @@ To make a video, follow `.claude/skills/make-video/SKILL.md`.
 
 - `crates/vs` – Rust CLI `vs` (binary at `target/release/vs`): build, render, voice, Openverse, trends, AutoPost.
 - `studio/` – Remotion 4 project (React 19). Every frame is a React render; `vs render` runs Remotion with parallel Chromium tabs.
-- `projects/<id>/project.json` – one video. Outputs land in `projects/<id>/out/`, credits in `projects/<id>/credits.txt`.
+- `projects/<id>/project.json` – one video. Outputs land in `projects/<id>/out/` (`<id>.mp4`, `<id>.srt`, `-draft` variants, contact sheets), credits in `projects/<id>/credits.txt`.
 - `studio/public/p/<id>/` – generated per build (timeline.json, narration.wav, music, images). Gitignored.
 - `.cache/` – voice chunks, Openverse downloads and searches. Safe to delete; costs re-synthesis time.
 - `vendor/claude-launchvideo` (MIT): reference Remotion film; `studio/src/lib/anim.ts` is adapted from it.
 - `../mockup/core` (sibling repo, MIT): path dependency of `vs` (feature `mockup`, default on) for `mockup` scenes; renders cached in `.cache/mockup`.
+- `studio/public/fx` + `studio/src/effects/library.json`: OpenFilm's transition/effect pages (CC0, from github.com/openfilm/openfilm), imported by `node scripts/import-openfilm.mjs <openfilm checkout>`; played by `studio/src/effects/Library.tsx`. The injected host shim is adapted from OpenFilm's FILM_CLOCK (MIT).
 - `vendor/openverse`: Openverse source; we use its public API (`crates/vs/src/openverse.rs`).
 
 ## Contract between Rust and React
 
 `Timeline` in `crates/vs/src/project.rs` and `studio/src/types.ts` must match (camelCase JSON).
 Scene `visual` is opaque to Rust except `type` (timing rules for quiz/wyr/outro) and `imageQuery` (resolved to `image`).
+Project `fx` is passed through untouched to `Timeline.fx`; `visual.transition` / `visual.fx` / `visual.sfx` are read only by React.
+
+## Effects pipeline (studio/src/effects)
+
+- `Transition.tsx` plans one cut per scene, seeded by project id + scene index: built-in kinds (push, slide, zoom, wipe, whip, flash) or `lib` (an OpenFilm page centred on the cut). Curated library pools are `CALM_LIB` / `PUNCHY_LIB`; editing them or `LIB_SHARE` changes the cuts of every existing project on re-render.
+- `Library.tsx` loads a page in a Remotion `<IFrame>` and seeks it on every frame (`film.frame(t)`, CSS animations held at t), so parallel tabs render identically.
+- `Sfx.tsx` (synthesised kit in `public/sfx`, ducked under the voice), `Overlays.tsx` (grain, vignette, accents).
 
 ## Commands
 
@@ -32,17 +40,22 @@ vs build <id> / vs render <id>        # separately
 vs studio                             # Remotion Studio, live preview
 vs gui                                # web app on 127.0.0.1:4317: prompt → script (claude -p) → voice → render → AutoPost
 vs say "text" -o test.wav             # voice test
+vs fx [transitions|effects]           # OpenFilm library: names, durations, vars
+vs render <id> --loudness -14|off     # final renders: two-pass loudnorm to -14 LUFS (drafts skipped); every render writes out/<id>.srt
+vs sheet <id> [--draft]               # contact sheet PNG of the render, for review
 vs search audio|images "query"        # Openverse
 vs trends                             # topic ideas
 vs channels / vs post <id> -c <id>    # AutoPost (env AUTOPOST_URL, AUTOPOST_API_KEY)
 vs devices [--json]                   # mockup devices + orientations (mockup-core from ../mockup)
 vs mockup shot.png -d iphone-15-pro -r right   # screenshot -> 3D device PNG with shadow
 cd studio && npx tsc --noEmit         # typecheck
+cargo test --release -p vs            # Rust tests
 ```
 
 ## Rules
 
 - Openverse downloads are limited to CC0 / PDM / CC BY (no share-alike or non-commercial). Keep credits.
 - Trend videos: write scripts fresh, never copy post or comment text from Reddit or elsewhere. Story cards stay unbranded.
+- Library pages (public/fx) must draw from t alone; re-run the import script rather than editing them by hand.
 - Avoid CSS `filter: blur()` on settled elements; it costs render time (only apply it while animating).
 - The voice engine is the slow part (CPU, Intel Mac). Never invalidate the cache key casually (`chunk_key` in tts.rs).

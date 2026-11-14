@@ -17,7 +17,7 @@ Two kinds of video, picked with `mode`:
 1. **Pick the angle.** For trend videos, run `vs trends` (Google Trends + Reddit top posts) for topics. Use titles as inspiration only: write the script fresh, never copy someone's post text.
 2. **Write `projects/<id>/project.json`** (id: lowercase letters, digits, dashes). Schema below; examples in `projects/how-hashmaps-work` and `projects/quiz-tech-trivia`.
 3. **Draft first:** `vs make <id> --draft` (macOS voice + half-res render, ~2 min). Then `vs sheet <id> --draft` and Read the PNG it prints (a frame every 2 s). Fix layout/timing in the JSON, repeat.
-4. **Final:** `vs make <id>` (cloned voice, full res). The voice is slow on this Intel Mac (roughly 1 min of compute per second of speech), so run it in the background; every sentence is cached, so later edits only re-voice the lines that changed.
+4. **Final:** `vs make <id>` (cloned voice, full res). The voice is slow on this Intel Mac (roughly 1 min of compute per second of speech), so run it in the background; every sentence is cached, so later edits only re-voice the lines that changed. The final render is normalized to -14 LUFS (`--loudness -16` or `off` to change) and writes `out/<id>.srt` subtitles next to the MP4 (spelled-out letters like "H T T P" read as "HTTP").
 5. **Post (only when the user asks):** `vs channels` then `vs post <id> -c <integrationId> [--when now|2026-11-20T15:00:00Z]`. Default is a draft in AutoPost. Credits from credits.txt are appended to the caption automatically.
 
 `vs studio` opens Remotion Studio with every built project for live preview.
@@ -93,8 +93,17 @@ Per-scene beats:
 SFX duck to 55% while the narrator speaks, and at most two overlap.
 
 Optional per-scene knobs inside `visual`:
-- `"transition": "push"|"slide"|"zoom"|"wipe"|"whip"|"flash"|"cut"` forces how that scene enters.
+- `"transition": "push"|"slide"|"zoom"|"wipe"|"whip"|"flash"|"cut"` forces how that scene enters, or any **library transition** by name (`"ink-drop"`, `"glitch"`, `"comic-bam"`, `"page-turn"`, `"vhs"`...).
+- `"fx": "snow"` or `[{ "name": "light-leak", "color": "accent", "opacity": 0.6 }, "grain"]` lays **library effects** over that scene. Extra keys set the effect's CSS vars (`amount` 0..1, `speed`, `color`...; `"accent"`/`"accent2"` take the theme colour).
 - `"sfx": false` mutes that scene's effects and its cut sound.
+
+Project-level `"fx"` (same shape) runs effects over the whole video, under the captions: e.g. `{ "name": "vhs", "opacity": 0.35 }`, `"film-8mm"`, `"letterbox"`.
+
+### OpenFilm library (transitions + effects)
+`vs fx` lists all 58 transitions and 70 effects with what each looks like and its vars (`vs fx transitions`, `vs fx effects`). They come from OpenFilm's library (CC0), imported by `scripts/import-openfilm.mjs` into `studio/public/fx` and played by `studio/src/effects/Library.tsx`, seeked to the exact frame so renders stay deterministic.
+- About a third of automatic cuts already use a curated library transition (explainers: pixels, scan-tear, dots, light-sweep, slats, hex-tiles, circle-zoom, ink-drop; trend: glitch, rgb-split, speed-lines, flare-whip, shock, comic-bam, swipe-blur, light-leak, datamosh, exposure, circles-burst, vhs), each with a matching cut sound, never two in a row or the same one twice.
+- Library transitions fully cover the frame for a moment at the cut; avoid forcing them on a cut where the first word lands on a key visual.
+- Good effect picks: trend hooks `speed-lines`, `focus-lines`, `shock-burst`; reveals/outros `confetti-cannon`, `fireworks`, `sparkles`; mood `snow`, `rain`, `embers`, `light-leak`, `bokeh`; retro `vhs`, `film-8mm`, `scratches`, `tv-static`; framing `letterbox`, `viewfinder`, `vlog-frame`, `phone-frame`. Effects are iframes: more than 2 at once slows renders.
 
 The SFX kit is synthesised by `scripts/make-sfx.sh` into `studio/public/sfx/`; code is in `studio/src/effects/`.
 
