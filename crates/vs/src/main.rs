@@ -50,6 +50,9 @@ enum Cmd {
         /// Frame range, e.g. 0-90
         #[arg(long)]
         frames: Option<String>,
+        /// Final mix loudness in LUFS, or "off" (drafts are never normalized)
+        #[arg(long, default_value = "-14")]
+        loudness: String,
     },
     /// Build + render in one go
     Make {
@@ -62,6 +65,14 @@ enum Cmd {
         concurrency: Option<usize>,
         #[arg(long)]
         offline: bool,
+        /// Final mix loudness in LUFS, or "off"
+        #[arg(long, default_value = "-14")]
+        loudness: String,
+    },
+    /// List the OpenFilm library: transitions (`"transition": "<name>"`) and effects (`"fx": "<name>"`)
+    Fx {
+        /// transitions | effects (default: both)
+        kind: Option<String>,
     },
     /// Open Remotion Studio (live preview of every built project)
     Studio,
@@ -146,12 +157,29 @@ fn main() -> Result<()> {
         Cmd::Build { project, draft_voice, jobs, offline } => {
             pipeline::build(&project, engine(draft_voice), jobs, offline)?;
         }
-        Cmd::Render { project, draft, concurrency, frames } => {
-            pipeline::render(&project, &pipeline::RenderOpts { concurrency, draft, frames })?;
+        Cmd::Render { project, draft, concurrency, frames, loudness } => {
+            let loudness = parse_lufs(&loudness)?;
+            pipeline::render(&project, &pipeline::RenderOpts { concurrency, draft, frames, loudness })?;
         }
-        Cmd::Make { project, draft, jobs, concurrency, offline } => {
+        Cmd::Make { project, draft, jobs, concurrency, offline, loudness } => {
+            let loudness = parse_lufs(&loudness)?;
             pipeline::build(&project, engine(draft), jobs, offline)?;
-            pipeline::render(&project, &pipeline::RenderOpts { concurrency, draft, frames: None })?;
+            pipeline::render(&project, &pipeline::RenderOpts { concurrency, draft, frames: None, loudness })?;
+        }
+        Cmd::Fx { kind } => {
+            let root = util::root()?;
+            let m: serde_json::Value = serde_json::from_slice(&std::fs::read(root.join("studio/src/effects/library.json"))?)?;
+            for k in ["transitions", "effects"] {
+                if kind.as_deref().is_some_and(|x| x != k) {
+                    continue;
+                }
+                println!("{k}:");
+                for (name, e) in m[k].as_object().into_iter().flatten() {
+                    let dur = e["duration"].as_f64().map(|d| format!("{d:.1}s")).unwrap_or_default();
+                    let vars = e["vars"].as_array().map(|v| v.iter().filter_map(|x| x.as_str()).collect::<Vec<_>>().join(",")).unwrap_or_default();
+                    println!("  {name:18} {dur:5} {:22} {}", if vars.is_empty() { String::new() } else { format!("[{vars}]") }, e["about"].as_str().unwrap_or(""));
+                }
+            }
         }
         Cmd::Studio => {
             let root = util::root()?;
@@ -262,4 +290,13 @@ fn engine(draft: bool) -> Engine {
     } else {
         Engine::Clone
     }
+}
+
+fn parse_lufs(s: &str) -> anyhow::Result<Option<f32>> {
+    if s.eq_ignore_ascii_case("off") {
+        return Ok(None);
+    }
+    let v: f32 = s.parse().map_err(|_| anyhow::anyhow!("--loudness takes LUFS like -14, or \"off\""))?;
+    anyhow::ensure!((-40.0..=-5.0).contains(&v), "--loudness {v} is out of range (-40..-5 LUFS)");
+    Ok(Some(v))
 }

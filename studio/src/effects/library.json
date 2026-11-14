@@ -1,0 +1,810 @@
+{
+  "source": "https://github.com/openfilm/openfilm (library: CC0 1.0)",
+  "transitions": {
+    "blinds": {
+      "about": "Stripes close like blinds over the cut and open again.",
+      "duration": 0.8,
+      "vars": [
+        "color"
+      ]
+    },
+    "blob": {
+      "about": "Wobbling blobs of yellow, rose and your colour swell from the middle one inside another and fill the frame over the cut; then wobbling holes open in them, one after another.",
+      "duration": 1,
+      "vars": [
+        "color"
+      ]
+    },
+    "burn-through": {
+      "about": "The film stops in the gate and burns: holes with glowing orange rims open and run together into the lamp's white over the cut; then holes burn through the white onto the next shot.",
+      "duration": 1
+    },
+    "checker": {
+      "about": "Squares pop up in a checkerboard, turning as they grow, half of them first, until they cover the frame over the cut; then they turn and shrink away the same way.",
+      "duration": 0.8,
+      "vars": [
+        "color"
+      ]
+    },
+    "circle-zoom": {
+      "about": "A circle grows from the middle behind a softer one and fills the frame over the cut; then a hole opens from the middle and grows until the next shot is all there.",
+      "duration": 0.8,
+      "vars": [
+        "color"
+      ]
+    },
+    "circles-burst": {
+      "about": "Circles pop open all over the frame in a run of colours, each with a ring flying off it, the last in your colour filling the frame over the cut; then they pop shut and leave the next shot.",
+      "duration": 0.9,
+      "vars": [
+        "color"
+      ]
+    },
+    "clock": {
+      "about": "A hand sweeps round from twelve o'clock, filling the frame behind it, a lighter sweep running ahead, and covers the cut; a second turn clears it onto the next shot.",
+      "duration": 0.8,
+      "vars": [
+        "color"
+      ]
+    },
+    "clouds": {
+      "about": "We fly into clouds: puffy clouds rush toward us and past the edges, thicker and whiter until all is white over the cut, then thin out as we fly out the other side.",
+      "duration": 1
+    },
+    "color-bars": {
+      "about": "Slanted panels of yellow, rose and blue sweep across one after another, the last in your colour covering the cut; then they sweep on off the frame, the last first.",
+      "duration": 0.9,
+      "vars": [
+        "color"
+      ]
+    },
+    "comic-bam": {
+      "about": "A comic-book burst explodes from the middle, red behind yellow with halftone dots, and BAM! slams in over the cut; then the word flies off and a burst-shaped hole blows open onto the next shot.",
+      "duration": 0.9
+    },
+    "confetti": {
+      "about": "A curtain of your colour drops from the top behind a shower of tumbling confetti and covers the cut, then falls on out of the bottom with confetti fluttering after it.",
+      "duration": 1,
+      "vars": [
+        "color"
+      ]
+    },
+    "crt-off": {
+      "about": "The picture flares and collapses into a bright line, then a dot that fades on black over the cut, like an old TV switching off; then it switches on again into the next shot.",
+      "duration": 0.8
+    },
+    "cue-dot": {
+      "about": "A projectionist's cue dot flashes twice in the corner, then the changeover flares to a warm white over the cut and fades with a flicker onto the next reel.",
+      "duration": 1
+    },
+    "datamosh": {
+      "about": "The picture breaks into blocks of smeared, wrong colour that spread until they fill the frame over the cut, then drop out block by block.",
+      "duration": 0.7
+    },
+    "diamond": {
+      "about": "A diamond spins open from the middle behind a lighter one and fills the frame over the cut; then a diamond hole spins open on the next shot.",
+      "duration": 0.8,
+      "vars": [
+        "color"
+      ]
+    },
+    "doors": {
+      "about": "Two doors slide in from the sides with a lighter edge ahead of them, shut over the cut with a bump, and slide open again onto the next shot.",
+      "duration": 0.8,
+      "vars": [
+        "color"
+      ]
+    },
+    "dots": {
+      "about": "A grid of dots swells in a wave from left to right, a lighter grid ahead of it, until the dots run together over the cut; then they shrink away in the same wave.",
+      "duration": 0.9,
+      "vars": [
+        "color"
+      ]
+    },
+    "exposure": {
+      "about": "A quick pre-flash, then the frame blows out to white from a blooming core, and the light ebbs away in a halo ring.",
+      "duration": 0.8
+    },
+    "film-burn": {
+      "about": "An orange burn runs across like overexposed film.",
+      "duration": 0.8
+    },
+    "film-slip": {
+      "about": "The film slips its gate: a strip of light-struck frames with sprocket holes down both sides races down through the frame over the cut, then out of the bottom.",
+      "duration": 0.7
+    },
+    "flare": {
+      "about": "A burst of light from the middle that whites out the cut.",
+      "duration": 0.8
+    },
+    "flare-whip": {
+      "about": "A wide streak of light whips across the frame with a cool leading edge and racing lines, whites out the cut, and its warm tail whips off the other side.",
+      "duration": 0.7
+    },
+    "glitch": {
+      "about": "The signal breaks up around the cut: colored bars and a dark frame that hides it.",
+      "duration": 0.6
+    },
+    "heart": {
+      "about": "A heart grows from the middle until it covers everything, then fades.",
+      "duration": 0.8,
+      "vars": [
+        "color"
+      ]
+    },
+    "hearts": {
+      "about": "A swarm of hearts rises from the bottom, its edge made of bobbing hearts, and fills the frame over the cut; then it floats on up and away with hearts trailing.",
+      "duration": 1,
+      "vars": [
+        "color"
+      ]
+    },
+    "hex-tiles": {
+      "about": "Hexagon tiles flip over in a wave from the left until they cover the frame over the cut, then flip away in the same wave onto the next shot.",
+      "duration": 1,
+      "vars": [
+        "color"
+      ]
+    },
+    "ink": {
+      "about": "Ink spreads from the middle and covers the cut, then lifts.",
+      "duration": 1,
+      "vars": [
+        "color"
+      ]
+    },
+    "ink-drop": {
+      "about": "Drops of ink land one after another and bloom out with soft, feathered, uneven edges until they run together over the cut; then the ink washes out in pale blooms onto the next shot.",
+      "duration": 1.2,
+      "vars": [
+        "color"
+      ]
+    },
+    "iris": {
+      "about": "A circle closes to black on the cut and opens again.",
+      "duration": 0.8,
+      "vars": [
+        "color"
+      ]
+    },
+    "leader": {
+      "about": "A film leader flickers in and counts down, its hand sweeping round, 2 before the cut and 1 after it; then a white flash and the next shot.",
+      "duration": 1.2
+    },
+    "light-leak": {
+      "about": "Warm leaks of orange, rose and gold drift across the frame, run together into a golden white over the cut, and drift on as it clears.",
+      "duration": 1
+    },
+    "light-sweep": {
+      "about": "Warm light sweeps across, brightest at the cut.",
+      "duration": 0.8,
+      "vars": [
+        "color"
+      ]
+    },
+    "liquid": {
+      "about": "Liquid in your colour rises in waves from the bottom with bubbles in it and fills the frame over the cut, then flows on up and out of the top.",
+      "duration": 1,
+      "vars": [
+        "color"
+      ]
+    },
+    "msg-flood": {
+      "about": "Chat bubbles pop up faster and faster, scrolling as they stack, until they fill the frame over the cut; then they pop away one by one onto the next shot.",
+      "duration": 1,
+      "vars": [
+        "color"
+      ]
+    },
+    "page-turn": {
+      "about": "A page is laid over the picture from the right, its curl and shadow running ahead, and covers the cut; then it turns away to the left the same way onto the next shot.",
+      "duration": 1,
+      "vars": [
+        "color"
+      ]
+    },
+    "pixels": {
+      "about": "Squares pop in, scattered but sweeping corner to corner, in three shades of your colour until they cover the cut; then they pop away the same way.",
+      "duration": 0.8,
+      "vars": [
+        "color"
+      ]
+    },
+    "prism": {
+      "about": "Light split into a rainbow sweeps diagonally across the frame, flashes white over the cut, and its spectrum trails off the far side.",
+      "duration": 0.9
+    },
+    "projector": {
+      "about": "An old projector flickers, dust and hairs flash in the gate and the lamp flares up to a warm white over the cut, then flickers back down onto the next shot.",
+      "duration": 1
+    },
+    "rgb-split": {
+      "about": "The signal breaks into slices: bands of the frame drop to black and bars split into red, green and blue, until the frame is black and torn over the cut; then it snaps back.",
+      "duration": 0.6
+    },
+    "ribbon": {
+      "about": "A ribbon in your colour, led by a yellow and a rose one, spirals out from the middle until it fills the frame over the cut; then its tail spirals out after it.",
+      "duration": 1,
+      "vars": [
+        "color"
+      ]
+    },
+    "ripple": {
+      "about": "Ripples spread from the middle as if a drop fell into the picture, bright crests and dark troughs, and the water flashes white over the cut; then a rippling hole opens onto the next shot.",
+      "duration": 0.9
+    },
+    "scan-tear": {
+      "about": "Thin bright tears open across the frame into black bands edged in cyan and magenta, and a scan line races down over the cut; then the tears close again.",
+      "duration": 0.6
+    },
+    "shards": {
+      "about": "Triangle shards fly in spinning, corner to corner, and lock together over the cut; then they break apart and fall away onto the next shot.",
+      "duration": 0.9,
+      "vars": [
+        "color"
+      ]
+    },
+    "shock": {
+      "about": "Shock waves ring out from the middle as the frame darkens, then it strobes black, white and red over the cut, and a ring blasts open onto the next shot.",
+      "duration": 0.6
+    },
+    "shutter": {
+      "about": "Black bars close from the top and bottom like a shutter, then open.",
+      "duration": 0.8,
+      "vars": [
+        "color"
+      ]
+    },
+    "slats": {
+      "about": "Diagonal slats turn shut one after another, shaded as they turn, and close over the cut; then they turn open again onto the next shot.",
+      "duration": 0.9,
+      "vars": [
+        "color"
+      ]
+    },
+    "smoke": {
+      "about": "Smoke billows up from the bottom and the sides in soft rolling puffs until it fills the frame over the cut, then clears in patches and drifts up and away.",
+      "duration": 1.2,
+      "vars": [
+        "color"
+      ]
+    },
+    "sparkle": {
+      "about": "Star glints pop all over the frame, more and brighter toward the cut, where they melt into white, and twinkle out over the next shot.",
+      "duration": 0.9
+    },
+    "speed-lines": {
+      "about": "Comic focus lines rush in from the edges toward the middle until the frame is all lines over the cut, then burst back out from the middle onto the next shot.",
+      "duration": 0.8,
+      "vars": [
+        "color"
+      ]
+    },
+    "star": {
+      "about": "A star spins out from the middle and covers the cut, then fades.",
+      "duration": 0.8,
+      "vars": [
+        "color"
+      ]
+    },
+    "static": {
+      "about": "A burst of TV static hides the cut.",
+      "duration": 0.6
+    },
+    "sticker-pop": {
+      "about": "Stars, hearts, sparkles and dots burst out of the middle on a disc of your colour that fills the frame over the cut; then a hole opens in it as the pieces fly on out.",
+      "duration": 0.9,
+      "vars": [
+        "color"
+      ]
+    },
+    "stripes": {
+      "about": "Diagonal stripes slide in from both sides, one after another, and lock together over the cut; then they slide on out the other way.",
+      "duration": 0.8,
+      "vars": [
+        "color"
+      ]
+    },
+    "sun-rays": {
+      "about": "Rays of sunlight fan out from the middle and turn while a sun swells to fill the frame over the cut, then the light fades as the rays turn on.",
+      "duration": 1
+    },
+    "swipe-blur": {
+      "about": "A panel whips across from the right with motion streaks racing ahead of it, covers the cut, and whips on off to the left with streaks trailing.",
+      "duration": 0.6,
+      "vars": [
+        "color"
+      ]
+    },
+    "vhs": {
+      "about": "A blue tape screen rolls down over the picture with a noisy black bar on its edge and tracking lines, says PLAY over the cut, and rolls on down to show the next shot.",
+      "duration": 0.9
+    },
+    "wipe": {
+      "about": "A panel of color slides across and away; the cut happens behind it.",
+      "duration": 0.8,
+      "vars": [
+        "color"
+      ]
+    },
+    "zigzag": {
+      "about": "Layers with zigzag edges rise from the bottom one after another, yellow, rose, then your colour over the cut, and rise on off the top.",
+      "duration": 0.8,
+      "vars": [
+        "color"
+      ]
+    }
+  },
+  "effects": {
+    "anamorphic-flare": {
+      "about": "An anamorphic lens flare: a bright light drifting through the top of the picture, drawing the long thin blue streak of a cinema lens across the whole frame, with ghosts of the lens strung on the line through the middle and a faint shimmer.",
+      "vars": [
+        "color",
+        "amount",
+        "speed"
+      ]
+    },
+    "aurora": {
+      "about": "The northern lights over the top of the frame: curtains of light rippling sideways, bright along their hems and streaked with fine rays that rise into a violet glow and fade.",
+      "vars": [
+        "color",
+        "top",
+        "amount",
+        "speed"
+      ]
+    },
+    "autumn-leaves": {
+      "about": "Autumn leaves: maple, elm and birch leaves in reds, oranges and golds, rocking down like pendulums the way real leaves fall, turning over as they go; the near ones big and soft.",
+      "vars": [
+        "amount",
+        "speed"
+      ]
+    },
+    "balloons": {
+      "about": "Balloons rising through the picture: glossy latex in party colors, each with its shine, its knot and a string that trails behind as it sways; far ones small and faint, near ones large and quick.",
+      "vars": [
+        "amount",
+        "speed"
+      ]
+    },
+    "blizzard": {
+      "about": "A blizzard: snow driven sideways by a gusting wind, the near flakes streaking past the lens, sheets of blown snow sweeping through and the light going white as each gust hits.",
+      "vars": [
+        "color",
+        "amount",
+        "speed"
+      ]
+    },
+    "bloom": {
+      "about": "A soft dreamy bloom: the edges of the frame melt into a bright haze, like shooting through a smeared filter, with pools of glow drifting slowly around the rim and the whole haze breathing in and out.",
+      "vars": [
+        "color",
+        "amount",
+        "speed"
+      ]
+    },
+    "blossom-storm": {
+      "about": "A storm of cherry blossom: petals swept across the frame by a gusting wind, tumbling over as they fly, the near ones large and out of focus.",
+      "vars": [
+        "color",
+        "amount",
+        "speed"
+      ]
+    },
+    "blush-glow": {
+      "about": "Shy and flustered: a warm pink glow creeping in from the edges and pulsing like a heartbeat, two soft blush marks hatched with quick pink strokes, and little hearts floating up.",
+      "vars": [
+        "color",
+        "amount",
+        "speed"
+      ]
+    },
+    "bokeh": {
+      "about": "Bokeh: city lights far out of focus, round discs with a brighter rim drifting slowly across the lens, swelling and fading as they pass, warm with a few cool ones among them.",
+      "vars": [
+        "color",
+        "amount",
+        "speed"
+      ]
+    },
+    "bubbles": {
+      "about": "Bubbles rising from the bottom."
+    },
+    "caustics": {
+      "about": "Under water: the net of light that waves focus as it wanders over everything, shafts of sun swaying down from the surface, a blue-green depth and specks drifting in the water.",
+      "vars": [
+        "color",
+        "amount",
+        "speed"
+      ]
+    },
+    "cinema-guides": {
+      "about": "A director's monitor: the picture masked to a 2.39:1 frame worked out from the stage's shape, thin action-safe and title-safe guides, corner marks, a center cross, and the camera's readouts in the mask: timecode running at 24 frames a second, a blinking REC.",
+      "vars": [
+        "color",
+        "amount"
+      ]
+    },
+    "cloud-float": {
+      "about": "Dreamy clouds: soft, round, candy-tinted clouds drifting along the bottom of the picture in two layers, the far ones slower, one tucked into each top corner, a light haze where they meet the edge and a few twinkles.",
+      "vars": [
+        "color",
+        "speed"
+      ]
+    },
+    "comic-panel": {
+      "about": "The picture as a comic book panel: a paper gutter, a thick inked border, printed halftone dots fading in from two corners, a yellow caption box and a \"WOW!\" burst that jolts every couple of seconds, its jagged edge redrawn six times a second like hand-drawn animation.",
+      "vars": [
+        "color",
+        "caption",
+        "dots"
+      ]
+    },
+    "confetti": {
+      "about": "Confetti in many colors, tumbling down."
+    },
+    "confetti-cannon": {
+      "about": "Confetti cannons firing from the two bottom corners every few seconds: paper squares, strips and dots fly up fast, slow in the air, then flutter down turning over and over, catching the light on one face and not the other.",
+      "vars": [
+        "amount",
+        "speed"
+      ]
+    },
+    "disco-ball": {
+      "about": "A mirror ball turning at the top of the picture: its facets glitter, colored beams sweep down through a faint haze, and its reflections slide across the frame as spots of light, stretching as they reach the sides, their colors slowly cycling.",
+      "vars": [
+        "amount",
+        "speed",
+        "ball"
+      ]
+    },
+    "dizzy-stars": {
+      "about": "Seeing stars: five plump stars circling on a tilted ring, growing as they swing to the front and dimming behind, each spinning as it goes and shedding little twinkles.",
+      "vars": [
+        "color",
+        "speed",
+        "size",
+        "x",
+        "y"
+      ]
+    },
+    "doodle-border": {
+      "about": "A border drawn by hand with a marker: a wobbly double line round the picture and doodles in the corners (a star, a swirl, a heart, a zigzag with dots, little sparks), all redrawn a little differently eight times a second the way hand-drawn animation boils.",
+      "vars": [
+        "color",
+        "speed"
+      ]
+    },
+    "dust-beam": {
+      "about": "Sunlight slanting in through a high window, a fan of shafts that shimmer as the air moves, and dust floating in the light: dark outside the beam, glittering where the beam catches it.",
+      "vars": [
+        "color",
+        "amount",
+        "speed"
+      ]
+    },
+    "dv-camcorder": {
+      "about": "the camera's screen: fine scan lines, a cool cast, dark soft edges",
+      "vars": [
+        "color"
+      ]
+    },
+    "embers": {
+      "about": "Embers rising from a fire below the frame: sparks born white-hot that cool to orange and red as they climb, whirled about by the heat, streaking as they go, over a glow that flickers along the bottom.",
+      "vars": [
+        "color",
+        "amount",
+        "speed"
+      ]
+    },
+    "emotion-marks": {
+      "about": "Comic marks of feeling: a throbbing anger mark up on the right, sweat drops sliding down on the left, and a little spiral of confusion turning between them.",
+      "vars": [
+        "color",
+        "accent",
+        "speed"
+      ]
+    },
+    "film-8mm": {
+      "about": "Home movie on 8mm film: the projector's gate with its soft dark rounded edges weaving a little each frame, a sprocket hole flaring at the side, burnt warm light at the edges, heavy grain, dust, hairs and a scratch, and the exposure flickering, all at 18 frames a second.",
+      "vars": [
+        "amount",
+        "color"
+      ]
+    },
+    "film-strip": {
+      "about": "The edges of a film strip, with its sprocket holes."
+    },
+    "fireflies": {
+      "about": "Fireflies at dusk: small lights wandering on lazy curving paths, mostly low in the frame, each glowing up and dying away on its own rhythm; the near ones large and soft.",
+      "vars": [
+        "color",
+        "amount",
+        "speed"
+      ]
+    },
+    "fireworks": {
+      "about": "Fireworks over the picture: shells climb on a sparking trail, burst white-hot, then open into colored stars that slow in the air and droop, trailing light; peonies, rings, golden willows that hang and fall, and strobing stars that crackle as they die.",
+      "vars": [
+        "amount",
+        "speed"
+      ]
+    },
+    "flash": {
+      "about": "A white flash at its start, fading out: put it on a beat.",
+      "vars": [
+        "color"
+      ]
+    },
+    "focus-lines": {
+      "about": "Comic focus lines: sharp wedges of ink rushing in from every edge toward the middle and stopping short of it, so the eye lands on what is there; redrawn a dozen times a second, each time a little different.",
+      "vars": [
+        "color",
+        "amount",
+        "speed"
+      ]
+    },
+    "glitch": {
+      "about": "A broken signal: colored bars that jump across the picture now and then."
+    },
+    "glitter": {
+      "about": "Glitter: a fine dust of flakes drifting down, each catching the light for a moment and flashing a color of the rainbow, the brightest throwing out a star.",
+      "vars": [
+        "amount",
+        "speed"
+      ]
+    },
+    "gold-dust": {
+      "about": "Gold dust drifting down through the picture: fine specks that catch the light and twinkle, a few glinting with a four-point star, and large soft flecks out of focus near the lens.",
+      "vars": [
+        "color",
+        "amount",
+        "speed"
+      ]
+    },
+    "gold-frame": {
+      "about": "An ornate gilded frame round the picture, as on a painting in a gallery: a dark outer rim, a rounded cove, a row of beads, a band of embossed vine, rosettes at the corners and a bright fillet at the opening, lit from the top left and casting its shadow onto the picture.",
+      "vars": [
+        "color",
+        "speed"
+      ]
+    },
+    "grain": {
+      "about": "Film grain over the picture: a noise that changes every frame, blended so it shows in the mid tones.",
+      "vars": [
+        "amount"
+      ]
+    },
+    "halftone": {
+      "about": "Pop-art print: Ben-Day dots in bold inks washing in from the corners of the frame, big where the ink is heavy and shrinking to nothing toward the middle, on a cream paper tone.",
+      "vars": [
+        "amount",
+        "size",
+        "speed"
+      ]
+    },
+    "heart-bokeh": {
+      "about": "Heart-shaped bokeh: out-of-focus lights seen through a lens with a heart in it, pink and gold, drifting slowly up and breathing, with small round lights far behind.",
+      "vars": [
+        "color",
+        "accent",
+        "amount",
+        "speed"
+      ]
+    },
+    "heart-burst": {
+      "about": "Hearts bursting out: every beat a pop of light low in the picture flings a handful of glossy hearts up and out; they pop to size, slow down, float upward wobbling and shrink away.",
+      "vars": [
+        "color",
+        "amount",
+        "speed"
+      ]
+    },
+    "heartbeat": {
+      "about": "The edges pulse red twice a second, like a heartbeat.",
+      "vars": [
+        "color"
+      ]
+    },
+    "impact-marks": {
+      "about": "Comic marks of surprise: a bold \"!!!\" or \"!?\" slams in on a spiky burst, overshoots, shakes and settles, then flies off as the next one lands on the other side.",
+      "vars": [
+        "color",
+        "accent",
+        "speed"
+      ]
+    },
+    "lens-flare": {
+      "about": "A lens flare in the top corner, breathing a little."
+    },
+    "letterbox": {
+      "about": "Black bars at the top and bottom, for a wide cinema frame.",
+      "vars": [
+        "color"
+      ]
+    },
+    "light-leak": {
+      "about": "A light leak: warm light drifting over the picture from its edges.",
+      "vars": [
+        "color"
+      ]
+    },
+    "light-rays": {
+      "about": "Rays of light falling from the top left, slowly brightening and fading."
+    },
+    "neon-frame": {
+      "about": "A neon tube around the picture, flickering now and then.",
+      "vars": [
+        "color"
+      ]
+    },
+    "pastel-wash": {
+      "about": "A pastel wash: big soft clouds of candy color (pink, lilac, sky, mint, peach) wandering round the edges of the picture and mixing where they meet, with a milky haze that lifts the shadows like a dream.",
+      "vars": [
+        "amount",
+        "speed"
+      ]
+    },
+    "petals": {
+      "about": "Cherry blossom petals drifting down and across.",
+      "vars": [
+        "color"
+      ]
+    },
+    "phone-frame": {
+      "about": "The picture on a phone's screen: a modern phone with a metal frame, a thin black bezel, round screen corners, the camera pill and a status bar, standing on a soft backdrop with its shadow.",
+      "vars": [
+        "color",
+        "frame"
+      ]
+    },
+    "polaroid": {
+      "about": "An instant photo's white border, wider at the bottom.",
+      "vars": [
+        "color"
+      ]
+    },
+    "prism": {
+      "about": "A prism held in front of the lens: light split into its colors, fanned across the frame from the edges in soft spectral beams, with crisp rainbow slivers where the glass's edges catch it, all drifting as the prism turns.",
+      "vars": [
+        "amount",
+        "speed"
+      ]
+    },
+    "rain": {
+      "about": "Rain: thin streaks falling fast, slanted by the wind."
+    },
+    "rainbow-leak": {
+      "about": "A rainbow light leak: a tall slanted band of light that splits into its colors at the edges, sweeping across the picture, with warm light breathing in from the side the band comes from.",
+      "vars": [
+        "amount",
+        "speed"
+      ]
+    },
+    "raindrops-lens": {
+      "about": "Rain on the glass in front of the lens: drops landing, each with a dark rim, a bright catch-light at the top and light gathered at its foot; now and then one grows heavy and runs down in fits and starts, leaving a wet trail and beads behind; a fine mist over the glass.",
+      "vars": [
+        "amount",
+        "speed"
+      ]
+    },
+    "scanlines": {
+      "about": "Scan lines, as on an old screen."
+    },
+    "scratches": {
+      "about": "Old film: thin scratches jumping across the picture and a faint flicker."
+    },
+    "sepia-paper": {
+      "about": "An old photograph on yellowed paper: a sepia wash over the picture, the paper's fibers, mottled tone, brown foxing spots, a ring where a cup once stood, a fold across a corner and edges gone dark with age, flickering faintly as if lit by a lamp.",
+      "vars": [
+        "color",
+        "amount"
+      ]
+    },
+    "shock-burst": {
+      "about": "A shock: every beat a flash at the middle, rays of two colors bursting from the center and white streaks rushing to the edges, then easing off to thin lines flickering at the edges until the next hit.",
+      "vars": [
+        "color",
+        "accent",
+        "speed"
+      ]
+    },
+    "smoke-haze": {
+      "about": "Smoke haze: wisps of smoke drifting low across the frame and curling as they rise, thick near the ground and thinning out above.",
+      "vars": [
+        "color",
+        "amount",
+        "speed"
+      ]
+    },
+    "snow": {
+      "about": "Snow over the picture: flakes of three sizes falling at their own speed, swaying as they go, the near ones larger and blurred.",
+      "vars": [
+        "color",
+        "amount",
+        "speed"
+      ]
+    },
+    "sparkle-trails": {
+      "about": "Sparkle trails: bright little comets swooping across the picture on curving paths, each leaving a ribbon of light and a wake of glitter that drifts down, twinkles and fades.",
+      "vars": [
+        "color",
+        "amount",
+        "speed"
+      ]
+    },
+    "sparkles": {
+      "about": "Sparkles: small stars that twinkle here and there.",
+      "vars": [
+        "color"
+      ]
+    },
+    "speed-lines": {
+      "about": "Comic speed lines: long tapered strokes streaking across the picture, keeping to the top and bottom and leaving the middle clear, a few dark ones among the light, redrawn twelve times a second like hand-drawn animation.",
+      "vars": [
+        "color",
+        "amount",
+        "speed"
+      ]
+    },
+    "spotlight": {
+      "about": "A spotlight in the dark: the frame goes dark but for a soft round spot of light that glides from place to place, easing in and out and resting a moment at each, like a flashlight looking around.",
+      "vars": [
+        "amount",
+        "size",
+        "speed"
+      ]
+    },
+    "story-bars": {
+      "about": "The bars of a social story along the top: one bar fills in each few seconds, then the next, and when the last is full they start over; an avatar ring (an abstract gradient), a name, the close and more buttons, and the message field below, over soft shades that keep them legible.",
+      "vars": [
+        "speed",
+        "amount"
+      ]
+    },
+    "streamers": {
+      "about": "Party streamers drifting down: curly ribbons that twist as they fall, showing their bright face and their darker back by turns, with a little confetti among them.",
+      "vars": [
+        "amount",
+        "speed"
+      ]
+    },
+    "sunburst": {
+      "about": "A sunburst: soft rays of warm light fanning down from a sun just above the top corner, slowly turning, each ray breathing at its own pace, over a glow where the sun is.",
+      "vars": [
+        "color",
+        "amount",
+        "speed"
+      ]
+    },
+    "tv-static": {
+      "about": "An old TV with poor reception: snow over the picture, scan lines, a brighter bar rolling down, lines tearing sideways, the curved glass darkening at its corners, and now and then a burst of pure static as if someone flicked the channel.",
+      "vars": [
+        "amount"
+      ]
+    },
+    "vhs": {
+      "about": "A VHS tape: scan lines, a PLAY mark, a date in the corner and a band of noise rolling down."
+    },
+    "viewfinder": {
+      "about": "A camera's viewfinder: corner marks and a blinking REC.",
+      "vars": [
+        "color"
+      ]
+    },
+    "vignette": {
+      "about": "A vignette: the corners of the picture darkened.",
+      "vars": [
+        "color"
+      ]
+    },
+    "vlog-frame": {
+      "about": "A vlog's frame: a soft paper matte around a rounded window, the matte casting a soft shadow into the picture, a strip of washi tape across one corner, a handwritten line and a date, a small heart that beats and a sparkle that twinkles.",
+      "vars": [
+        "color",
+        "accent"
+      ]
+    }
+  }
+}

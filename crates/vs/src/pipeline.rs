@@ -232,6 +232,7 @@ pub fn build(target: &str, engine: Engine, jobs: usize, offline: bool) -> Result
         music,
         background,
         avatar: project.avatar.clone(),
+        fx: project.fx.clone(),
         mouth,
         words,
         scenes,
@@ -276,6 +277,8 @@ pub struct RenderOpts {
     pub concurrency: Option<usize>,
     pub draft: bool,
     pub frames: Option<String>,
+    /// Target integrated loudness in LUFS for the final mix (None: leave as rendered). Skipped for drafts.
+    pub loudness: Option<f32>,
 }
 
 pub fn render(target: &str, o: &RenderOpts) -> Result<PathBuf> {
@@ -313,6 +316,152 @@ pub fn render(target: &str, o: &RenderOpts) -> Result<PathBuf> {
     if !st.success() {
         bail!("remotion render failed");
     }
+    if let (Some(lufs), false, None) = (o.loudness, o.draft, &o.frames) {
+        match normalize_loudness(&out, lufs) {
+            Ok(()) => log(format!("loudness: normalized to {lufs} LUFS")),
+            Err(e) => log(format!("loudness skipped: {e}")),
+        }
+    }
+    match write_srt(&paths, &out.with_extension("srt")) {
+        Ok(true) => log(format!("subtitles: {}", out.with_extension("srt").display())),
+        Ok(false) => {}
+        Err(e) => log(format!("subtitles skipped: {e}")),
+    }
     log(format!("done in {:.1}s: {}", t0.elapsed().as_secs_f32(), out.display()));
     Ok(out)
+}
+
+/// Two-pass EBU R128 loudnorm (linear, so no pumping): measure, then apply. Video is copied untouched.
+/// Social platforms play back around -14 LUFS; a quieter mix just sounds weak next to other posts.
+fn normalize_loudness(video: &Path, lufs: f32) -> Result<()> {
+    let ff = util::ffmpeg()?;
+    let filter = format!("loudnorm=I={lufs}:TP=-1.5:LRA=11");
+    let probe = Command::new(&ff)
+        .args(["-hide_banner", "-nostats", "-i"])
+        .arg(video)
+        .args(["-vn", "-af", &format!("{filter}:print_format=json"), "-f", "null", "-"])
+        .output()?;
+    let err = String::from_utf8_lossy(&probe.stderr);
+    let json = err.rfind('{').and_then(|a| err[a..].find('}').map(|b| &err[a..a + b + 1])).context("no loudnorm measurement (no audio track?)")?;
+    let m: Value = serde_json::from_str(json)?;
+    let g = |k: &str| m[k].as_str().map(str::to_string).with_context(|| format!("loudnorm: missing {k}"));
+    let second = format!(
+        "{filter}:measured_I={}:measured_TP={}:measured_LRA={}:measured_thresh={}:offset={}:linear=true,aresample=48000",
+        g("input_i")?,
+        g("input_tp")?,
+        g("input_lra")?,
+        g("input_thresh")?,
+        g("target_offset")?
+    );
+    let tmp = video.with_extension("loud.mp4");
+    util::run_ffmpeg(&[
+        "-i", video.to_str().unwrap(),
+        "-map", "0", "-c:v", "copy", "-af", &second, "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
+        tmp.to_str().unwrap(),
+    ])?;
+    std::fs::rename(&tmp, video)?;
+    Ok(())
+}
+
+/// True when every word is a single capital letter (a spelled-out acronym), trailing punctuation aside.
+fn is_spelled(words: &[&str]) -> bool {
+    words.iter().all(|w| {
+        let core = w.trim_end_matches(|c: char| c.is_ascii_punctuation());
+        core.len() == 1 && core.chars().all(|c| c.is_ascii_uppercase())
+    }) && words[..words.len() - 1].iter().all(|w| !w.ends_with(|c: char| c.is_ascii_punctuation()))
+}
+
+/// Words as they should read: letter runs spelled out for the voice ("H T T P") become "HTTP".
+fn subtitle_text(words: &[&str]) -> String {
+    let mut out: Vec<String> = Vec::new();
+    let mut run = String::new();
+    let is_letter = |w: &str| w.len() == 1 && w.chars().all(|c| c.is_ascii_uppercase());
+    for (i, w) in words.iter().enumerate() {
+        // A spelled run: single capitals next to each other ("I" alone stays a word).
+        let core = w.trim_end_matches(|c: char| c.is_ascii_punctuation());
+        let neighbour = |j: Option<usize>| j.and_then(|j| words.get(j)).map(|n| is_letter(n.trim_end_matches(|c: char| c.is_ascii_punctuation()))).unwrap_or(false);
+        if is_letter(core) && (neighbour(i.checked_sub(1)) || neighbour(Some(i + 1))) {
+            run.push_str(w);
+            if core.len() != w.len() {
+                out.push(std::mem::take(&mut run));
+            }
+            continue;
+        }
+        if !run.is_empty() {
+            out.push(std::mem::take(&mut run));
+        }
+        out.push(w.to_string());
+    }
+    if !run.is_empty() {
+        out.push(run);
+    }
+    out.join(" ")
+}
+
+/// SubRip subtitles from the word timings in timeline.json: short lines (<= 7 words / 38 chars), broken
+/// after punctuation and at scene changes. Upload them next to the video for accessibility and search.
+fn write_srt(paths: &Paths, out: &Path) -> Result<bool> {
+    let tl: Value = serde_json::from_slice(&std::fs::read(paths.public_dir.join("timeline.json"))?)?;
+    let words = tl["words"].as_array().cloned().unwrap_or_default();
+    if words.is_empty() {
+        return Ok(false);
+    }
+    // Tokens: words, with letter runs spelled out for the voice ("H T T P") merged back into "HTTP".
+    let raw: Vec<&str> = words.iter().map(|w| w["text"].as_str().unwrap_or("")).collect();
+    let mut toks: Vec<(f64, f64, String, &Value)> = Vec::new();
+    let mut i = 0;
+    while i < words.len() {
+        let mut j = i + 1;
+        while j < words.len() && words[j]["scene"] == words[i]["scene"] && is_spelled(&raw[i..=j]) {
+            j += 1;
+        }
+        let w = &words[i];
+        let text = if j - i > 1 { subtitle_text(&raw[i..j]) } else { raw[i].to_string() };
+        toks.push((w["start"].as_f64().unwrap_or(0.0), words[j - 1]["end"].as_f64().unwrap_or(0.0), text, &words[j - 1]));
+        i = j;
+    }
+    // Phrases end at punctuation and scene changes; a long phrase is split into evenly sized lines
+    // (no orphan "chip?" on its own).
+    let mut phrases: Vec<&[(f64, f64, String, &Value)]> = Vec::new();
+    let mut start = 0;
+    for (k, t) in toks.iter().enumerate() {
+        let scene_change = toks.get(k + 1).map(|n| n.3["scene"] != t.3["scene"]).unwrap_or(true);
+        if scene_change || t.2.ends_with(['.', '?', '!', ',', ':', ';']) {
+            phrases.push(&toks[start..=k]);
+            start = k + 1;
+        }
+    }
+    let mut cues: Vec<(f64, f64, String)> = Vec::new();
+    for ph in phrases {
+        let text_of = |ts: &[(f64, f64, String, &Value)]| ts.iter().map(|t| t.2.as_str()).collect::<Vec<_>>().join(" ");
+        let lines = text_of(ph).len().div_ceil(38).max(ph.len().div_ceil(7)).max(1);
+        for chunk in ph.chunks(ph.len().div_ceil(lines)) {
+            cues.push((chunk[0].0, chunk[chunk.len() - 1].1, text_of(chunk)));
+        }
+    }
+    let ts = |t: f64| {
+        let ms = (t.max(0.0) * 1000.0).round() as u64;
+        format!("{:02}:{:02}:{:02},{:03}", ms / 3_600_000, ms / 60_000 % 60, ms / 1000 % 60, ms % 1000)
+    };
+    let mut srt = String::new();
+    for (n, (a, b, text)) in cues.iter().enumerate() {
+        // Hold each cue until the next starts (max +0.6 s) so lines don't flicker off between words.
+        let end = cues.get(n + 1).map(|c| c.0.min(b + 0.6)).unwrap_or(b + 0.6).max(*b);
+        srt.push_str(&format!("{}\n{} --> {}\n{}\n\n", n + 1, ts(*a), ts(end), text));
+    }
+    std::fs::write(out, srt)?;
+    Ok(true)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::subtitle_text;
+
+    #[test]
+    fn spelled_letters_become_acronyms() {
+        assert_eq!(subtitle_text(&["What", "does", "H", "T", "T", "P", "stand", "for?"]), "What does HTTP stand for?");
+        assert_eq!(subtitle_text(&["I", "love", "S", "Q", "L."]), "I love SQL.");
+        assert_eq!(subtitle_text(&["A", "B", "test"]), "AB test");
+        assert_eq!(subtitle_text(&["I", "think", "so"]), "I think so");
+    }
 }
