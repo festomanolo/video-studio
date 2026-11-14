@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+<script>/* vs host shim, from OpenFilm FILM_CLOCK (MIT) */(()=>{const H=window.filmHost={};const P=performance,now=P.now.bind(P),D=Date,raf=window.requestAnimationFrame.bind(window),EPOCH=D.UTC(2026,0,1);let v=null,seed=0x2545f491;P.now=()=>v==null?now():v;function FilmDate(...a){const d=a.length||v==null?new D(...a):new D(EPOCH+v);return new.target?d:d.toString()}FilmDate.prototype=D.prototype;FilmDate.now=()=>v==null?D.now():EPOCH+v;FilmDate.parse=D.parse;FilmDate.UTC=D.UTC;window.Date=FilmDate;window.requestAnimationFrame=(cb)=>raf((ts)=>cb(v==null?ts:v));Math.random=()=>{seed=seed+0x6d2b79f5|0;let x=Math.imul(seed^seed>>>15,1|seed);x=x+Math.imul(x^x>>>7,61|x)^x;return((x^x>>>14)>>>0)/4294967296};H.time=(t)=>{v=t*1000;seed=(Math.round(t*1e6)^0x2545f491)|0};H.settle=(t)=>{for(const a of document.getAnimations?.()??[]){if(typeof CSSTransition!=='undefined'&&a instanceof CSSTransition){a.finish();continue}a.pause();a.currentTime=t*1000}}})();</script>
+<meta charset="utf-8">
+<title>Neon frame</title>
+<style>
+html, body { margin: 0; height: 100%; overflow: hidden; background: transparent; }
+.l { position: fixed; inset: 0; pointer-events: none; }
+:root { --color: #ff3fd8; }
+.l { inset: 2.5%; border-radius: 1.5vw; box-shadow: inset 0 0 0 0.5vw var(--color), 0 0 2.5vw 0.4vw var(--color), inset 0 0 2.5vw 0.4vw var(--color); animation: n 2.4s steps(1) infinite; }
+@keyframes n { 0%, 100% { opacity: 1; } 47% { opacity: 0.45; } 50% { opacity: 1; } 53% { opacity: 0.65; } }
+</style>
+</head>
+<body>
+<div class="l"></div>
+<script>
+/*
+ * A neon tube around the picture, flickering now and then. A page of OpenFilm's library (CC0): what it shows at t
+ * comes from t alone; its CSS animations are held at t by the host.
+ */
+window.film = { frame() {} };
+if (!window.filmHost) {
+  const t0 = performance.now();
+  const loop = () => { const t = (performance.now() - t0) / 1000; window.film.frame(window.film.duration ? t % window.film.duration : t); requestAnimationFrame(loop); };
+  loop();
+}
+</script>
+</body>
+</html>
