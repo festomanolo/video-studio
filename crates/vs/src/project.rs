@@ -29,6 +29,9 @@ pub struct Project {
     /// Passed through to the avatar component untouched.
     #[serde(default)]
     pub avatar: Option<Value>,
+    /// OpenFilm library effects over the whole video (studio/src/effects/Library.tsx). Passed through.
+    #[serde(default)]
+    pub fx: Option<Value>,
     /// Openverse image query used as the full-frame background (trend videos).
     #[serde(default)]
     pub background_query: Option<String>,
@@ -142,6 +145,8 @@ pub struct Timeline {
     pub music: Option<MusicTrack>,
     pub background: Option<String>,
     pub avatar: Option<Value>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub fx: Option<Value>,
     /// Mouth openness per video frame, 0..100.
     pub mouth: Vec<u8>,
     pub words: Vec<Word>,
