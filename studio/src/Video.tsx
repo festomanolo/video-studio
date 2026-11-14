@@ -14,6 +14,7 @@ import { MockupScene } from './scenes/mockup';
 import { prog } from './lib/anim';
 import { planTransitions, SceneFrame, Transitions } from './effects/Transition';
 import { BgAccent, Grain } from './effects/Overlays';
+import { Effects } from './effects/Library';
 
 const layoutFor = (tl: Timeline): Layout => {
   const w = tl.width;
@@ -89,6 +90,8 @@ export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
                 <SceneFrame kind={plan[s.index]?.kind ?? 'cut'} calm={explainer}>
                   <SceneView scene={s} />
                 </SceneFrame>
+                {/* `"fx"` on the visual: OpenFilm library effects over this scene (Library.tsx). */}
+                <Effects fx={(s.visual as { fx?: unknown }).fx} accent={theme.accent} accent2={theme.accent2} />
               </SceneProvider>
             </Sequence>
           );
@@ -96,6 +99,9 @@ export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
 
         {/* Talking host: presentation changes per scene, sometimes hidden (src/avatar/host.ts). */}
         <Host />
+
+        {/* Project-wide `"fx"`: library effects over the whole video, under the captions. */}
+        <Effects fx={tl.fx} accent={theme.accent} accent2={theme.accent2} />
 
         {!fullBleed && (
           <Captions

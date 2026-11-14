@@ -4,17 +4,36 @@ import { useScene, useStudio } from '../context';
 import { E, mix, prog, rand } from '../lib/anim';
 import type { Timeline } from '../types';
 import { Sfx, type SfxName } from './Sfx';
+import { isLibraryTransition, LibraryTransition } from './Library';
 
 /**
  * Scene transitions. Each scene gets one kind, picked deterministically from the project id and scene
  * index (never the same kind twice in a row), or forced with `"transition": "<kind>"` in its visual.
  * A transition is two cheap parts: an entrance transform on the scene (SceneFrame) and an optional
  * overlay at the cut (TransitionOverlay). Only transforms/opacity/gradients: no blur, no copies of the scene.
+ *
+ * 'lib' = a page from OpenFilm's transition library (public/fx/transitions, see Library.tsx): it covers
+ * the cut at its middle, so the scene itself just cuts underneath. Force one by name:
+ * `"transition": "ink-drop"`. About a third of the automatic picks come from the curated pools below.
  */
-export type TransitionKind = 'push' | 'slide' | 'zoom' | 'wipe' | 'whip' | 'flash' | 'cut';
+export type TransitionKind = 'push' | 'slide' | 'zoom' | 'wipe' | 'whip' | 'flash' | 'cut' | 'lib';
 
 const CALM: TransitionKind[] = ['push', 'slide', 'zoom', 'wipe'];
 const PUNCHY: TransitionKind[] = ['whip', 'zoom', 'flash', 'wipe', 'push'];
+/** Library transitions that suit each mode (tech explainers: clean, graphic; trend: loud). */
+const CALM_LIB = ['pixels', 'scan-tear', 'dots', 'light-sweep', 'slats', 'hex-tiles', 'circle-zoom', 'ink-drop'];
+const PUNCHY_LIB = ['glitch', 'rgb-split', 'speed-lines', 'flare-whip', 'shock', 'comic-bam', 'swipe-blur', 'light-leak', 'datamosh', 'exposure', 'circles-burst', 'vhs'];
+const LIB_SHARE = 0.35;
+
+const libSound = (name: string): SfxName[] => {
+  if (/glitch|rgb|static|datamosh|scan|vhs|crt/.test(name)) return ['glitch'];
+  if (/bam|shock|burst|shards/.test(name)) return ['impact', 'whip'];
+  if (/flare|exposure|leak|sweep|prism|sparkle|sun|projector|cue/.test(name)) return ['whoosh', 'swoosh-deep'];
+  if (/page/.test(name)) return ['page-turn'];
+  if (/shutter|blinds|doors|slats|iris/.test(name)) return ['shutter', 'swoosh-soft'];
+  if (/pixel|dots|hex|checker|tiles/.test(name)) return ['switch', 'swoosh-air'];
+  return ['swoosh-air', 'whoosh'];
+};
 
 const SOUNDS: Record<TransitionKind, SfxName[]> = {
   push: ['swoosh-soft', 'swoosh-air'],
@@ -24,24 +43,41 @@ const SOUNDS: Record<TransitionKind, SfxName[]> = {
   whip: ['whip', 'swoosh-air'],
   flash: ['glitch', 'shutter'],
   cut: [],
+  lib: [],
 };
 
-export type Plan = { kind: TransitionKind; sound: SfxName | null }[];
+export type Plan = { kind: TransitionKind; lib?: string; sound: SfxName | null }[];
 
 /** One entry per scene: its entrance kind and the sound at its cut (null = none). */
 export const planTransitions = (tl: Timeline): Plan => {
   const pool = tl.mode === 'trend' ? PUNCHY : CALM;
   const out: Plan = [];
   let lastSound: SfxName | null = null;
+  const libPool = tl.mode === 'trend' ? PUNCHY_LIB : CALM_LIB;
+  const usedLib = new Set<string>();
   tl.scenes.forEach((s, i) => {
-    const forced = (s.visual as { transition?: TransitionKind }).transition;
+    const raw = (s.visual as { transition?: string }).transition;
+    const forcedLib = raw && raw !== 'lib' && isLibraryTransition(raw) ? raw : undefined;
+    const forced = forcedLib ? 'lib' : (raw as TransitionKind | undefined);
     let kind: TransitionKind = forced ?? pool[Math.floor(rand(`${tl.id}:t:${i}`) * pool.length)];
     if (!forced && i > 0 && kind === out[i - 1].kind) kind = pool[(pool.indexOf(kind) + 1) % pool.length];
+    let lib = forcedLib;
+    // Library pick: never two in a row, never the same page twice in one video.
+    if (!forced && i > 0 && out[i - 1].kind !== 'lib' && rand(`${tl.id}:lib:${i}`) < LIB_SHARE) {
+      const free = libPool.filter((n) => !usedLib.has(n));
+      if (free.length) {
+        kind = 'lib';
+        lib = free[Math.floor(rand(`${tl.id}:libn:${i}`) * free.length)];
+      }
+    }
+    if (kind === 'lib' && !lib) kind = 'cut';
     if (i === 0 && !forced) kind = tl.mode === 'trend' ? 'zoom' : 'push';
-    const opts = SOUNDS[kind];
+    if (kind !== 'lib') lib = undefined;
+    if (lib) usedLib.add(lib);
+    const opts = lib ? libSound(lib) : SOUNDS[kind];
     let sound: SfxName | null = opts.length ? opts[Math.floor(rand(`${tl.id}:s:${i}`) * opts.length)] : null;
     if (sound && sound === lastSound) sound = opts.find((o) => o !== lastSound) ?? null;
-    out.push({ kind, sound });
+    out.push({ kind, lib, sound });
     lastSound = sound;
   });
   return out;
@@ -138,7 +174,7 @@ export const Transitions: React.FC<{ tl: Timeline; plan: Plan; accent: string }>
     <>
       {tl.scenes.map((s, i) => {
         const cut = Math.round(s.start * fps);
-        const { kind, sound } = plan[i];
+        const { kind, lib, sound } = plan[i];
         const muted = (s.visual as { sfx?: boolean }).sfx === false;
         // The hook scene brings its own impact; a scene after a hook gets riser → impact instead of a swoosh.
         const afterHook = i > 0 && tl.scenes[i - 1].visual.type === 'hook';
@@ -150,6 +186,7 @@ export const Transitions: React.FC<{ tl: Timeline; plan: Plan; accent: string }>
                 <Overlay kind={kind} color={accent} calm={calm} />
               </Sequence>
             )}
+            {i > 0 && kind === 'lib' && lib && <LibraryTransition name={lib} cut={cut} color={accent} />}
             {!muted && !isHook && (afterHook ? (
               <>
                 {Math.round(s.start * fps) - Math.round(tl.scenes[i - 1].start * fps) > fps * 1.6 && <Sfx at={cut - Math.round(1.2 * fps)} name="riser" volume={0.3} />}
