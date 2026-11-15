@@ -27,3 +27,5 @@ for f in files {
         row["yaw"] = fo.yaw?.doubleValue ?? 0
         row["pitch"] = fo.pitch?.doubleValue ?? 0
     }
+    rows.append(row)
+}
