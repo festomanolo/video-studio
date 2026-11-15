@@ -10,3 +10,5 @@ let dir = URL(fileURLWithPath: CommandLine.arguments[1])
 let files = try FileManager.default.contentsOfDirectory(atPath: dir.path).filter { $0.hasSuffix(".png") }.sorted()
 var rows: [[String: Any]] = []
 for f in files {
+    let img = CIImage(contentsOf: dir.appendingPathComponent(f))!
+    let W = img.extent.width, H = img.extent.height
