@@ -22,3 +22,5 @@ for f in files {
         row["outer"] = pts(lm.outerLips)
         row["inner"] = pts(lm.innerLips)
         row["leye"] = pts(lm.leftEye)
+        row["reye"] = pts(lm.rightEye)
+        row["roll"] = fo.roll?.doubleValue ?? 0
