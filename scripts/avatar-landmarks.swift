@@ -4,7 +4,7 @@ import Foundation
 
 // Usage: swift scripts/avatar-landmarks.swift <dir of cut PNGs>
 // Face landmarks per frame for scripts/avatar-pack.py (mouth patches, blinks, head pose).
-// Writes <dir>/landmarks.json: [{file, roll, yaw, pitch, outer:[[x,y]], inner:[[x,y]], leye:[[x,y]], reye:[[x,y]]}]
+// Writes <dir>/landmarks.json: [{file, roll, yaw, pitch, outer:[[x,y]], inner:[[x,y]], leye:[[x,y]], reye:[[x,y]], contour:[[x,y]]}]
 // in image pixels, y measured from the top.
 let dir = URL(fileURLWithPath: CommandLine.arguments[1])
 let files = try FileManager.default.contentsOfDirectory(atPath: dir.path).filter { $0.hasSuffix(".png") }.sorted()
@@ -23,6 +23,7 @@ for f in files {
         row["inner"] = pts(lm.innerLips)
         row["leye"] = pts(lm.leftEye)
         row["reye"] = pts(lm.rightEye)
+        row["contour"] = pts(lm.faceContour)
         row["roll"] = fo.roll?.doubleValue ?? 0
         row["yaw"] = fo.yaw?.doubleValue ?? 0
         row["pitch"] = fo.pitch?.doubleValue ?? 0

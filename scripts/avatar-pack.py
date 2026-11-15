@@ -25,7 +25,7 @@ BOX = (40, 0, 1120, 720)  # crop of the 1280x720 source
 FPS = 24
 
 # Patch boxes in units of eye distance, around the lip-corner midpoint / the eye midpoint.
-MOUTH_BOX = (-0.72, -0.34, 0.72, 0.84)  # left, top, right, bottom (inside the jawline)
+MOUTH_BOX = (-0.8, -0.34, 0.8, 0.9)  # left, top, right, bottom; clipped to the jawline too
 EYE_BOX = (-1.0, -0.34, 1.0, 0.30)
 
 
@@ -94,7 +94,20 @@ def geom(r):
     }
 
 
-def patch(px, centre, ed, box):
+def inside_jaw(contour, x0, y0, w, h, ed):
+    """Mask of the face inside the jawline (Vision face contour, ear to ear), pulled in a little
+    so the patch never carries this frame's jaw edge onto a face that sits elsewhere."""
+    from PIL import ImageDraw
+    c = np.array(contour) - [BOX[0] + x0, BOX[1] + y0]
+    poly = [tuple(p) for p in c] + [(c[-1][0], -h), (c[0][0], -h)]  # close over the top
+    im = Image.new('L', (w, h), 0)
+    ImageDraw.Draw(im).polygon(poly, fill=255)
+    m = np.asarray(im, np.float32) / 255
+    m = gaussian_filter(m, 0.05 * ed)
+    return np.clip((m - 0.5) * 2.2 + 0.5 - 0.35, 0, 1)  # shrink, then soften
+
+
+def patch(px, centre, ed, box, contour=None):
     l, t, r, b = box
     x0, y0 = int(round(centre[0] + l * ed)), int(round(centre[1] + t * ed))
     x1, y1 = int(round(centre[0] + r * ed)), int(round(centre[1] + b * ed))
@@ -108,14 +121,16 @@ def patch(px, centre, ed, box):
     shirt = np.clip((b_ - r_ - 4) / 14, 0, 1) * ((r_ + g_ + b_) / 3 < 150)
     keep = 1 - np.clip(gaussian_filter(shirt.astype(np.float32), 2.0) * 1.6, 0, 1)
     out[..., 3] *= feather(x1 - x0, y1 - y0, box) * keep
+    if contour:
+        out[..., 3] *= inside_jaw(contour, x0, y0, x1 - x0, y1 - y0, ed)
     return Image.fromarray(np.clip(out, 0, 255).astype(np.uint8), 'RGBA'), [x0, y0, x1 - x0, y1 - y0]
 
 
 def work(job):
-    i, files, g, blink, meta_only = job
+    i, files, g, blink, meta_only, contour = job
     px = load(i, files)
     res = {}
-    res['m'] = patch(px, g['mc'], g['ed'], MOUTH_BOX)
+    res['m'] = patch(px, g['mc'], g['ed'], MOUTH_BOX, contour)
     if blink:
         res['e'] = patch(px, g['ec'], g['ed'], EYE_BOX)
     if not meta_only:
@@ -150,7 +165,7 @@ def main():
         blinkset.update([max(0, i - 1), i, min(n - 1, i + 1)])
     os.makedirs(OUT + 'm', exist_ok=True)
     os.makedirs(OUT + 'e', exist_ok=True)
-    jobs = [(i, files, gs[i], i in blinkset, meta_only) for i in range(n)]
+    jobs = [(i, files, gs[i], i in blinkset, meta_only, rows[i].get('contour')) for i in range(n)]
     with Pool(8) as p:
         res = sorted(p.map(work, jobs), key=lambda x: x[0])
     thumbs = np.stack([r[2] for r in res])
