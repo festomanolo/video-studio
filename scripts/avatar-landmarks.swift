@@ -29,3 +29,6 @@ for f in files {
     }
     rows.append(row)
 }
+let data = try JSONSerialization.data(withJSONObject: rows)
+try data.write(to: dir.appendingPathComponent("landmarks.json"))
+print("frames", rows.count)
