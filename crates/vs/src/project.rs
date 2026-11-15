@@ -149,6 +149,8 @@ pub struct Timeline {
     pub fx: Option<Value>,
     /// Mouth openness per video frame, 0..100.
     pub mouth: Vec<u8>,
+    /// Lip shape per video frame, 0..100: high = spread ("ee"), low = rounded ("oo"), 50 = neutral.
+    pub mouth_shape: Vec<u8>,
     pub words: Vec<Word>,
     pub scenes: Vec<TimedScene>,
     pub credits: Vec<Credit>,
