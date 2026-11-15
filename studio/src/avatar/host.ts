@@ -1,5 +1,6 @@
 // Host plan: which presentation the talking host uses in each scene, and how each appearance is
-// varied (start point in the clip, mirror, zoom, colour grade) so viewers don't read it as one loop.
+// varied (start point in the clip, mirror, zoom) so viewers don't read it as one loop. The colour grade
+// follows the theme (gradeFor in VideoAvatar.tsx), so the host sits in the same light all video.
 // Deterministic: seeded by project id + scene index, overridable per scene with `visual.host`.
 import type { Layout } from '../context';
 import { rand } from '../lib/anim';
@@ -18,19 +19,9 @@ export type Appearance = {
   offset: number;
   mirror: boolean;
   zoom: number;
-  grade: string;
   side: 'left' | 'right';
   seed: number;
 };
-
-/** Cheap colour grades (no blur): neutral, warm, cool-contrast, punchy, soft-matte. */
-const GRADES = [
-  'none',
-  'sepia(0.12) saturate(1.12) brightness(1.02)',
-  'contrast(1.08) saturate(0.94) hue-rotate(-5deg)',
-  'contrast(1.1) saturate(1.18) brightness(1.03)',
-  'contrast(0.94) saturate(1.05) brightness(1.04)',
-];
 
 const HEAVY = ['code', 'terminal', 'diagram', 'compare'];
 const OPENERS = ['title', 'hook'];
@@ -92,7 +83,6 @@ export const planHost = (tl: Timeline, fps: number, layout: Layout): Appearance[
       offset: Math.floor(R('offset') * meta.frames.length),
       mirror: R('mirror') < 0.4,
       zoom: 0.96 + R('zoom') * 0.1,
-      grade: GRADES[Math.floor(R('grade') * GRADES.length)],
       side: landscape ? 'right' : R('side') < 0.5 ? 'left' : 'right',
       seed: Math.floor(R('seed') * 1000),
     });
