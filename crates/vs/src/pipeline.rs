@@ -136,12 +136,9 @@ pub fn build(target: &str, engine: Engine, jobs: usize, offline: bool) -> Result
         let _ = std::fs::remove_file(raw);
         Some(master)
     };
-    let (mouth, mouth_shape) = match &narration_file {
-        Some(f) => {
-            let s = audio::read_mono(f)?;
-            (audio::mouth_envelope(&s, fps, frames), audio::mouth_shape(&s, fps, frames))
-        }
-        None => (vec![0; frames as usize], vec![50; frames as usize]),
+    let mouth = match &narration_file {
+        Some(f) => audio::mouth_envelope(&audio::read_mono(f)?, fps, frames),
+        None => vec![0; frames as usize],
     };
 
     // 4. Openverse assets: music bed, background, per-scene images.
@@ -237,7 +234,6 @@ pub fn build(target: &str, engine: Engine, jobs: usize, offline: bool) -> Result
         avatar: project.avatar.clone(),
         fx: project.fx.clone(),
         mouth,
-        mouth_shape,
         words,
         scenes,
         credits,

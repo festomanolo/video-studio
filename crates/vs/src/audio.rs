@@ -56,103 +56,22 @@ pub fn trim_silence(s: &[f32]) -> Mono {
     s[start..end].to_vec()
 }
 
-/// Mouth openness 0..100 for every video frame. The scale adapts to the narration's own loudness
-/// (voiced-frame percentiles), so syllables open and close the mouth instead of loud speech pinning
-/// it at 100. Fast attack, slower release.
+/// Mouth openness 0..100 for every video frame. Fast attack, slower release, so the mouth
+/// snaps open on syllables and relaxes between them like a cartoon.
 pub fn mouth_envelope(s: &[f32], fps: u32, frames: u32) -> Vec<u8> {
     let hop = SR as f32 / fps as f32;
-    let dbs: Vec<f32> = (0..frames)
-        .map(|f| {
-            let c = (f as f32 * hop) as usize;
-            let a = c.saturating_sub(hop as usize / 2);
-            let b = (c + hop as usize / 2).min(s.len());
-            let v = if a < b { (s[a..b].iter().map(|x| x * x).sum::<f32>() / (b - a) as f32).sqrt() } else { 0.0 };
-            db(v)
-        })
-        .collect();
-    let mut voiced: Vec<f32> = dbs.iter().copied().filter(|d| *d > -45.0).collect();
-    voiced.sort_by(|a, b| a.partial_cmp(b).unwrap());
-    let pct = |p: f32| voiced.get(((voiced.len() as f32 - 1.0) * p) as usize).copied();
-    let (lo, hi) = match (pct(0.5), pct(0.97)) {
-        (Some(mid), Some(top)) => ((mid - 16.0).max(-48.0), top + 1.0),
-        _ => (-46.0, -16.0),
-    };
+    let mut out = Vec::with_capacity(frames as usize);
     let mut level = 0.0f32;
-    dbs.iter()
-        .map(|&d| {
-            let target = ((d - lo) / (hi - lo).max(6.0)).clamp(0.0, 1.0).powf(1.3);
-            level = if target > level { level + (target - level) * 0.75 } else { level + (target - level) * 0.45 };
-            (level * 100.0).round() as u8
-        })
-        .collect()
-}
-
-/// Lip shape 0..100 for every video frame: high = spread lips ("ee", "i"), low = rounded ("oo",
-/// "w"), 50 = neutral or silent. Estimated from the second formant: a pre-emphasised, smoothed
-/// spectrum (Goertzel bins, 200..3200 Hz) around each frame, peak picked in the F2 range.
-pub fn mouth_shape(s: &[f32], fps: u32, frames: u32) -> Vec<u8> {
-    use rayon::prelude::*;
-    const WIN: usize = 1536;
-    let freqs: Vec<f32> = (0..61).map(|k| 200.0 + 50.0 * k as f32).collect();
-    let coefs: Vec<f32> = freqs.iter().map(|f| 2.0 * (2.0 * std::f32::consts::PI * f / SR as f32).cos()).collect();
-    let hann: Vec<f32> = (0..WIN).map(|n| 0.5 - 0.5 * (2.0 * std::f32::consts::PI * n as f32 / (WIN - 1) as f32).cos()).collect();
-    let hop = SR as f32 / fps as f32;
-    let raw: Vec<f32> = (0..frames)
-        .into_par_iter()
-        .map(|f| {
-            let c = (f as f32 * hop + hop / 2.0) as usize;
-            let a = c.saturating_sub(WIN / 2);
-            if a + WIN + 1 > s.len() {
-                return 0.5;
-            }
-            let x: Vec<f32> = (0..WIN).map(|n| (s[a + n + 1] - 0.95 * s[a + n]) * hann[n]).collect();
-            let rms = (s[a..a + WIN].iter().map(|v| v * v).sum::<f32>() / WIN as f32).sqrt();
-            if db(rms) < -38.0 {
-                return 0.5;
-            }
-            let pow: Vec<f32> = coefs
-                .iter()
-                .map(|&co| {
-                    let (mut s1, mut s2) = (0.0f32, 0.0f32);
-                    for &v in &x {
-                        let s0 = v + co * s1 - s2;
-                        s2 = s1;
-                        s1 = s0;
-                    }
-                    s1 * s1 + s2 * s2 - co * s1 * s2
-                })
-                .collect();
-            // Smooth over +-150 Hz so single harmonics don't win.
-            let sm: Vec<f32> = (0..pow.len())
-                .map(|k| {
-                    let (lo, hi) = (k.saturating_sub(3), (k + 4).min(pow.len()));
-                    pow[lo..hi].iter().sum::<f32>() / (hi - lo) as f32
-                })
-                .collect();
-            let peak = |lo: f32, hi: f32| {
-                let mut best = (lo, 0.0f32);
-                for (k, &p) in sm.iter().enumerate() {
-                    if freqs[k] >= lo && freqs[k] <= hi && p > best.1 {
-                        best = (freqs[k], p);
-                    }
-                }
-                best
-            };
-            let (f2, p2) = peak(950.0, 2900.0);
-            let (_, p1) = peak(250.0, 950.0);
-            // F2 weak relative to the low band means a back/rounded vowel even if the pick is noisy.
-            let conf = (p2 / p1.max(1e-12)).sqrt().clamp(0.0, 1.0);
-            let spread = ((f2 - 1100.0) / 1100.0).clamp(0.0, 1.0);
-            0.5 + (spread - 0.5) * (0.4 + 0.6 * conf)
-        })
-        .collect();
-    (0..raw.len())
-        .map(|i| {
-            let (lo, hi) = (i.saturating_sub(1), (i + 2).min(raw.len()));
-            let v = raw[lo..hi].iter().sum::<f32>() / (hi - lo) as f32;
-            (v * 100.0).round().clamp(0.0, 100.0) as u8
-        })
-        .collect()
+    for f in 0..frames {
+        let c = (f as f32 * hop) as usize;
+        let a = c.saturating_sub(hop as usize / 2);
+        let b = (c + hop as usize / 2).min(s.len());
+        let v = if a < b { (s[a..b].iter().map(|x| x * x).sum::<f32>() / (b - a) as f32).sqrt() } else { 0.0 };
+        let target = ((db(v) + 46.0) / 30.0).clamp(0.0, 1.0);
+        level = if target > level { level + (target - level) * 0.75 } else { level + (target - level) * 0.45 };
+        out.push((level * 100.0).round() as u8);
+    }
+    out
 }
 
 /// Distributes the words of `text` over the voiced parts of `s` (scene-local seconds).
@@ -211,35 +130,3 @@ pub fn align_words(text: &str, s: &[f32]) -> Vec<(String, f32, f32)> {
         })
         .collect()
 }
-
-#[cfg(test)]
-mod shape_tests {
-    use super::*;
-
-    fn vowel(f1: f32, f2: f32) -> Vec<f32> {
-        // Harmonics of 120 Hz, shaped by two formant peaks.
-        (0..SR as usize)
-            .map(|n| {
-                let t = n as f32 / SR as f32;
-                (1..28)
-                    .map(|h| {
-                        let f = 120.0 * h as f32;
-                        let g = (-((f - f1) / 120.0).powi(2)).exp() + (-((f - f2) / 160.0).powi(2)).exp() * 0.6;
-                        g * (2.0 * std::f32::consts::PI * f * t).sin()
-                    })
-                    .sum::<f32>()
-                    * 0.1
-            })
-            .collect()
-    }
-
-    #[test]
-    fn ee_is_wider_than_oo() {
-        let ee = mouth_shape(&vowel(300.0, 2300.0), 30, 20);
-        let oo = mouth_shape(&vowel(320.0, 800.0), 30, 20);
-        assert!(ee[10] > 65, "ee {}", ee[10]);
-        assert!(oo[10] < 45, "oo {}", oo[10]);
-        assert_eq!(mouth_shape(&vec![0.0; SR as usize], 30, 20)[10], 50);
-    }
-}
-
