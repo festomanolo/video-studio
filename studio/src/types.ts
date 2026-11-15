@@ -75,8 +75,6 @@ export type Timeline = {
   /** OpenFilm library effects over the whole video: "snow" | { name, opacity?, blend?, ...css vars } | a list. */
   fx?: unknown;
   mouth: number[];
-  /** Lip shape per frame, 0..100: high = spread ("ee"), low = rounded ("oo"), 50 = neutral. */
-  mouthShape?: number[];
   words: Word[];
   scenes: Scene[];
   credits: Credit[];
