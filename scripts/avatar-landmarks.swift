@@ -17,3 +17,5 @@ for f in files {
     var row: [String: Any] = ["file": f]
     if let fo = req.results?.first, let lm = fo.landmarks {
         let pts: (VNFaceLandmarkRegion2D?) -> [[Double]] = { r in
+            (r?.pointsInImage(imageSize: CGSize(width: W, height: H)) ?? []).map { [Double($0.x), Double(H - $0.y)] }
+        }
