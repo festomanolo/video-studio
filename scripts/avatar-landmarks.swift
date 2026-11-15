@@ -24,3 +24,6 @@ for f in files {
         row["leye"] = pts(lm.leftEye)
         row["reye"] = pts(lm.rightEye)
         row["roll"] = fo.roll?.doubleValue ?? 0
+        row["yaw"] = fo.yaw?.doubleValue ?? 0
+        row["pitch"] = fo.pitch?.doubleValue ?? 0
+    }
