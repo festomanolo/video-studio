@@ -12,3 +12,6 @@ var rows: [[String: Any]] = []
 for f in files {
     let img = CIImage(contentsOf: dir.appendingPathComponent(f))!
     let W = img.extent.width, H = img.extent.height
+    let req = VNDetectFaceLandmarksRequest()
+    try VNImageRequestHandler(ciImage: img).perform([req])
+    var row: [String: Any] = ["file": f]
