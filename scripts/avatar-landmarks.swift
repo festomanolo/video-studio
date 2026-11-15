@@ -19,3 +19,6 @@ for f in files {
         let pts: (VNFaceLandmarkRegion2D?) -> [[Double]] = { r in
             (r?.pointsInImage(imageSize: CGSize(width: W, height: H)) ?? []).map { [Double($0.x), Double(H - $0.y)] }
         }
+        row["outer"] = pts(lm.outerLips)
+        row["inner"] = pts(lm.innerLips)
+        row["leye"] = pts(lm.leftEye)
