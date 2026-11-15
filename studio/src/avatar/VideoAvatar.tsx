@@ -244,7 +244,7 @@ const buildRig = (tl: Timeline, fps: number, plan: Appearance[]): RigFrame[] => 
         else lastBlink = f;
       }
       if (blink) {
-        const idx = Math.floor((f - blink.t0) * step);
+        const idx = Math.floor((f - blink.t0) * step * 1.6); // real blinks are quick
         if (idx < blink.run.length) e = blink.run[idx];
         else {
           blink = null;

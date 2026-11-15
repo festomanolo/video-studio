@@ -15,6 +15,7 @@ To make a video, follow `.claude/skills/make-video/SKILL.md`.
 - `vendor/claude-launchvideo` (MIT): reference Remotion film; `studio/src/lib/anim.ts` is adapted from it.
 - `../mockup/core` (sibling repo, MIT): path dependency of `vs` (feature `mockup`, default on) for `mockup` scenes; renders cached in `.cache/mockup`.
 - `studio/public/fx` + `studio/src/effects/library.json`: OpenFilm's transition/effect pages (CC0, from github.com/openfilm/openfilm), imported by `node scripts/import-openfilm.mjs <openfilm checkout>`; played by `studio/src/effects/Library.tsx`. The injected host shim is adapted from OpenFilm's FILM_CLOCK (MIT).
+- `studio/src/avatar/`: the talking host. A rig per frame: body plays forward through a motion graph (jump cuts / short dissolves, gestures timed to stressed words), a feathered mouth patch chosen by openness + lip shape (`timeline.mouth` / `mouthShape` from `audio.rs`), blinks, breathing, nods. Regenerate after changing the clip: `swift scripts/avatar-frames.swift <frames> assets/avatar-video/cut`, `swift scripts/avatar-landmarks.swift assets/avatar-video/cut`, `python3 scripts/avatar-pack.py`.
 - `vendor/openverse`: Openverse source; we use its public API (`crates/vs/src/openverse.rs`).
 
 ## Contract between Rust and React
