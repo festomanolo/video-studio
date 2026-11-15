@@ -15,3 +15,5 @@ for f in files {
     let req = VNDetectFaceLandmarksRequest()
     try VNImageRequestHandler(ciImage: img).perform([req])
     var row: [String: Any] = ["file": f]
+    if let fo = req.results?.first, let lm = fo.landmarks {
+        let pts: (VNFaceLandmarkRegion2D?) -> [[Double]] = { r in
