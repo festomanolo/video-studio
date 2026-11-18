@@ -11,6 +11,7 @@ import { Captions } from './components/Captions';
 import * as X from './scenes/explainer';
 import * as T from './scenes/trend';
 import { MockupScene } from './scenes/mockup';
+import { DuoScene, WalkthroughScene, WallScene } from './scenes/product';
 import { prog } from './lib/anim';
 import { planTransitions, SceneFrame, Transitions } from './effects/Transition';
 import { BgAccent, Grain } from './effects/Overlays';
