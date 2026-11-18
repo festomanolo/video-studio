@@ -743,3 +743,24 @@ mod tests {
     }
 
     #[test]
+    fn device_kinds() {
+        let d = devs();
+        assert_eq!(kind_of(&d, "imac-24"), Some("desktop"));
+        assert_eq!(kind_of(&d, "macbook-air-13"), Some("desktop"));
+        assert_eq!(kind_of(&d, "surface-laptop-13-5"), Some("desktop"));
+        assert_eq!(kind_of(&d, "galaxy-s24"), Some("mobile"));
+        assert_eq!(kind_of(&d, "ipad-pro-11"), Some("mobile"));
+    }
+
+    #[test]
+    fn find_by_id_number_or_fragment() {
+        let shot = Shot { file: "a.png".into(), w: 10, h: 20, finished: false, angle: None, device: None };
+        let mk = |id: &str, n| Screen { id: id.into(), n, cls: "mobile".into(), raw: true, primary: 0, shots: vec![shot.clone()], skip: false };
+        let idx = Index { version: VERSION, folder: String::new(), sig: String::new(), screens: vec![mk("00-login", 1), mk("08-conflicts", 9)], ignored: vec![] };
+        assert_eq!(find(&idx, "08-conflicts").unwrap().n, 9);
+        assert_eq!(find(&idx, "9").unwrap().id, "08-conflicts");
+        assert_eq!(find(&idx, "s1").unwrap().id, "00-login");
+        assert_eq!(find(&idx, "conflicts").unwrap().id, "08-conflicts");
+        assert!(find(&idx, "nope").is_none());
+    }
+}
