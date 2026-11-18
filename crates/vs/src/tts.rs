@@ -196,6 +196,13 @@ impl Voice {
     fn normalize(out: &Path) -> Result<()> {
         let raw = out.with_extension("raw.wav");
         if !raw.exists() {
+            bail!("missing {}", raw.display());
+        }
+        let tmp = out.with_extension("tmp.wav");
+        util::run_ffmpeg(&["-i", raw.to_str().unwrap(), "-ac", "1", "-ar", "48000", "-c:a", "pcm_s16le", tmp.to_str().unwrap()])?;
+        std::fs::rename(&tmp, out)?;
+        let _ = std::fs::remove_file(raw);
+        Ok(())
     }
 
     fn synthesize(&self, text: &str, s: &VoiceSettings, out: &Path) -> Result<()> {
