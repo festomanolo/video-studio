@@ -873,6 +873,67 @@ fn do_post(st: &S, id: &str, channels: &[String], when: &str, caption: &str, dra
     post::post(&file, &text, channels, when, &json!({}))
 }
 
+/// Top-level folders of the Ads root with an image count (no decoding) and whether a brief exists.
+pub fn ads_folders() -> Result<Vec<Value>> {
+    fn count(d: &Path, depth: u32) -> usize {
+        let Ok(rd) = std::fs::read_dir(d) else { return 0 };
+        rd.flatten()
+            .map(|e| {
+                let p = e.path();
+                let n = e.file_name().to_string_lossy().to_string();
+                if n.starts_with('.') {
+                    0
+                } else if p.is_dir() {
+                    if depth < 4 { count(&p, depth + 1) } else { 0 }
+                } else {
+                    let ext = p.extension().and_then(|x| x.to_str()).unwrap_or("").to_lowercase();
+                    usize::from(matches!(ext.as_str(), "png" | "jpg" | "jpeg" | "webp"))
+                }
+            })
+            .sum()
+    }
+    let root = product::ads_root();
+    let mut out = Vec::new();
+    for e in std::fs::read_dir(&root).with_context(|| format!("reading {}", root.display()))?.flatten() {
+        let p = e.path();
+        let name = e.file_name().to_string_lossy().to_string();
+        if !p.is_dir() || name.starts_with('.') {
+            continue;
+        }
+        let images = count(&p, 0);
+        if images == 0 {
+            continue;
+        }
+        out.push(json!({ "name": name, "images": images, "brief": product::brief_path(&p).is_file() }));
+    }
+    out.sort_by(|a, b| a["name"].as_str().unwrap_or("").to_lowercase().cmp(&b["name"].as_str().unwrap_or("").to_lowercase()));
+    Ok(out)
+}
+
+fn ads_index(folder: &str) -> Result<Value> {
+    let dir = product::folder_path(folder)?;
+    let idx = product::scan(&dir)?;
+    let brief = product::load_brief(&dir);
+    let screens: Vec<Value> = idx
+        .screens
+        .iter()
+        .map(|s| {
+            let b = brief.as_ref().map(|b| &b["screens"][&s.id]);
+            json!({
+                "id": s.id, "n": s.n, "cls": s.cls, "raw": s.raw, "skip": s.skip,
+                "angles": s.shots.iter().filter_map(|x| x.angle.clone()).collect::<Vec<_>>(),
+                "file": s.primary_shot().file,
+                "title": b.and_then(|b| b["title"].as_str()),
+                "hotspots": b.and_then(|b| b["hotspots"].as_array()).map(|a| a.len()).unwrap_or(0),
+            })
+        })
+        .collect();
+    Ok(json!({
+        "folder": folder, "path": dir, "screens": screens, "ignored": idx.ignored.len(),
+        "brief": brief.as_ref().map(|b| json!({ "product": b["product"], "oneLiner": b["oneLiner"] })),
+    }))
+}
+
 fn devices() -> Value {
     let dir = std::env::var("MOCKUP_DIR").unwrap_or_else(|_| "/Volumes/MacX/projects/mockup".into());
     let path = Path::new(&dir).join("core/devices.json");
