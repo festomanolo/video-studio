@@ -111,6 +111,8 @@ impl Default for VoiceSettings {
             seed: default_seed(),
             sentence_gap: default_gap(),
             clone: default_clone(),
+            engine: None,
+            lang: None,
         }
     }
 }
