@@ -170,6 +170,13 @@ impl Voice {
     fn chatterbox(&self, todo: &[(String, PathBuf)], s: &VoiceSettings) -> Result<()> {
         let dir = std::env::var("CHATTERBOX_DIR").map(PathBuf::from).unwrap_or_else(|_| PathBuf::from("/Volumes/MacX/Apps/Chatterbox"));
         let py = dir.join(".venv/bin/python");
+        if !py.exists() {
+            bail!("Chatterbox not installed at {} (set CHATTERBOX_DIR)", dir.display());
+        }
+        let reference = if s.clone == "full" { &self.ref_wav } else { &self.ref_short };
+        let mut cmd = Command::new(&py);
+        cmd.arg(dir.join("say.py"))
+            .args(["-r", reference.to_str().unwrap()])
     }
 
     fn synthesize(&self, text: &str, s: &VoiceSettings, out: &Path) -> Result<()> {
