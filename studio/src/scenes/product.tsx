@@ -523,7 +523,7 @@ export const WallScene: React.FC<{ v: LV }> = ({ v }) => {
           const list = [...col, ...col, ...col, ...col];
           const colH = list.reduce((acc, tl) => acc + tileW * (tl.h / tl.w) + gap, 0);
           const dir = ci % 2 ? 1 : -1;
-          const y = -colH * 0.25 + dir * travel * span * 0.18;
+          const y = -colH * 0.25 + dir * travel * spanH * 0.12;
           return (
             <div key={ci} style={{ position: 'absolute', left: ci * colW, top: 0, width: tileW, transform: `translateY(${y}px)` }}>
               {list.map((tl, i) => {
