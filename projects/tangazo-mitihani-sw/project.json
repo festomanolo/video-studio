@@ -22,3 +22,5 @@
       { "cue": "iliyochapishwa", "focus": "Mark printed", "label": "Mwalimu anajulishwa", "action": "tap" } ] } },
     { "say": "Ni programu ileile, kwenye kompyuta ya ofisini na kwenye simu yako.", "visual": { "type": "duo", "desktop": "08-secretary-print-queue", "mobile": "07-secretary-home-m", "title": "Simu na kompyuta" } },
     { "say": "Acha kuhangaika na karatasi za mitihani. Omba onyesho la bure kwa shule yako leo.", "visual": { "type": "outro", "title": "Acha kuhangaika na karatasi", "cta": "Omba onyesho la bure" } }
+  ]
+}
