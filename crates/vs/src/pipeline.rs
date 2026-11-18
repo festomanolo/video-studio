@@ -198,6 +198,11 @@ pub fn build(target: &str, engine: Engine, jobs: usize, offline: bool) -> Result
     for s in scenes.iter_mut() {
         crate::mockup::resolve_scene(&mut s.visual, &paths.root, &paths.project_dir, &paths.public_dir, &paths.public_rel, width.max(height))?;
     }
+    // Product screens (walkthrough / duo / wall) from the shared screenshot folder.
+    if let Some(product) = &project.product {
+        let mut vs: Vec<&mut serde_json::Value> = scenes.iter_mut().map(|s| &mut s.visual).collect();
+        crate::product::resolve(product, &mut vs, &paths.public_dir, &paths.public_rel, width.max(height))?;
+    }
 
     // Credits next to the project, ready to paste into the post description.
     if !credits.is_empty() {
