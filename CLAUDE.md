@@ -60,4 +60,5 @@ cargo test --release -p vs            # Rust tests
 - Trend videos: write scripts fresh, never copy post or comment text from Reddit or elsewhere. Story cards stay unbranded.
 - Library pages (public/fx) must draw from t alone; re-run the import script rather than editing them by hand.
 - Avoid CSS `filter: blur()` on settled elements; it costs render time (only apply it while animating).
+- Product screens: look at screenshots once per product (contact sheets -> brief.json), never per video. Hotspot boxes are percent of the screen's primary image (raw screenshot, or the flat finished mockup).
 - The voice engine is the slow part (CPU, Intel Mac). Never invalidate the cache key casually (`chunk_key` in tts.rs).
