@@ -300,6 +300,10 @@ export const WalkthroughScene: React.FC<{ v: WV }> = ({ v }) => {
     </>
   );
 
+  const vx = s.x - u * 2;
+  const vw = s.w + u * 4;
+  const vy = s.y + headH - u;
+  const vh = s.h - headH + u * 3;
   const heroK = angle ? Math.min(boxW / angle.w, boxH / angle.h) * 1.08 : 1;
   const heroEnter = spr(frame, 0, fps, SPR.soft);
   const bob = Math.sin(t * 1.3) * u * 0.5;
