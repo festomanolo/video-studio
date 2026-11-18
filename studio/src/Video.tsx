@@ -42,6 +42,9 @@ const SceneView: React.FC<{ scene: Scene }> = ({ scene }) => {
     case 'image': return <X.ImageScene v={v} />;
     case 'device': return <X.DeviceScene v={v} />;
     case 'mockup': return <MockupScene v={v} />;
+    case 'walkthrough': return <WalkthroughScene v={v} />;
+    case 'duo': return <DuoScene v={v} />;
+    case 'wall': return <WallScene v={v} />;
     case 'quote': return <X.QuoteScene v={v} />;
     case 'outro': return <X.OutroScene v={v} />;
     case 'hook': return <T.HookScene v={v} />;
