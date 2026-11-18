@@ -21,3 +21,15 @@
         { "label": "Print settings", "box": [35, 36, 46, 7] },
         { "label": "Send button", "box": [35, 46, 46, 7] }
       ]
+    },
+    "05-teacher-ready-to-submit": {
+      "title": "Ready to submit",
+      "shows": "Desktop view of uploaded exam papers ready to submit, with file, copies and a send button.",
+      "hotspots": [
+        { "label": "Uploaded file", "box": [35, 17, 46, 7] },
+        { "label": "Print settings", "box": [35, 24, 46, 7] },
+        { "label": "Send button", "box": [35, 34, 46, 7] }
+      ]
+    },
+    "07-secretary-home": {
+      "title": "Secretary home",
