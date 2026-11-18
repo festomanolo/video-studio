@@ -68,3 +68,15 @@
         { "label": "Requested papers", "box": [4, 15, 92, 49] },
         { "label": "Status chips", "box": [55, 19, 28, 45] }
       ]
+    },
+    "03-teacher-papers-to-send-m": {
+      "title": "Teacher papers to send",
+      "shows": "Phone list of papers a teacher must send: choose the PDF or Word file, set copies, paper and sides, send to the secretary.",
+      "hotspots": [
+        { "label": "Waiting for file", "box": [64, 13, 25, 5] },
+        { "label": "Choose exam paper", "box": [9, 23, 82, 7] },
+        { "label": "Print settings", "box": [9, 52, 82, 8] },
+        { "label": "Send button", "box": [9, 70, 82, 7] }
+      ]
+    },
+    "05-teacher-ready-to-submit-m": {
