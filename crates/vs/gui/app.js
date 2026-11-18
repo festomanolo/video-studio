@@ -226,6 +226,17 @@ $('#prod-grid').addEventListener('click', async (e) => {
       await api(`/api/ads/overrides?folder=${encodeURIComponent(prod.folder)}`, { method: 'POST', body: JSON.stringify(patch) });
       if (patch.cls) s.cls = patch.cls;
       if (patch.skip !== undefined) {
+        s.skip = patch.skip;
+        if (!s.skip) prod.picked.add(s.id);
+      }
+    } catch (err) {
+      return toast(err.message);
+    }
+  }
+  renderProduct();
+});
+loadFolders();
+
 // ---------------------------------------------------------------- start a job
 $('#composer').addEventListener('submit', async (e) => {
   e.preventDefault();
