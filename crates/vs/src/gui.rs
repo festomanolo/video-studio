@@ -355,6 +355,48 @@ fn handle(st: &S, mut req: Request) -> Result<()> {
             }
         }
         (Method::Get, ["api", "devices"]) => json_resp(&devices(), 200),
+
+        // Product screenshot folders (src/product.rs), shared with the mockup app.
+        (Method::Get, ["api", "ads"]) => match ads_folders() {
+            Ok(f) => json_resp(&json!({ "root": product::ads_root(), "folders": f }), 200),
+            Err(e) => json_resp(&json!({ "root": product::ads_root(), "folders": [], "error": format!("{e:#}") }), 200),
+        },
+        (Method::Get, ["api", "ads", "index"]) => {
+            let q = query(&url);
+            match ads_index(q.get("folder").map(String::as_str).unwrap_or("")) {
+                Ok(v) => json_resp(&v, 200),
+                Err(e) => err(format!("{e:#}"), 400),
+            }
+        }
+        (Method::Get, ["api", "ads", "thumb"]) => {
+            let q = query(&url);
+            let folder = q.get("folder").cloned().unwrap_or_default();
+            let id = q.get("id").cloned().unwrap_or_default();
+            let r = (|| -> Result<Vec<u8>> {
+                let dir = product::folder_path(&folder)?;
+                let idx = product::scan(&dir)?;
+                let s = product::find(&idx, &id).ok_or_else(|| anyhow::anyhow!("no screen {id}"))?;
+                Ok(std::fs::read(product::thumb(&dir, s, 360)?)?)
+            })();
+            match r {
+                Ok(b) => Response::from_data(b).with_header(hdr("Content-Type", "image/jpeg")).with_header(hdr("Cache-Control", "max-age=3600")),
+                Err(e) => err(format!("{e:#}"), 404),
+            }
+        }
+        (Method::Post, ["api", "ads", "overrides"]) => {
+            let q = query(&url);
+            let b = body_json(&mut req)?;
+            let r = (|| -> Result<()> {
+                let dir = product::folder_path(q.get("folder").map(String::as_str).unwrap_or(""))?;
+                let o: product::Overrides = serde_json::from_value(b).context("overrides: { cls: {id: mobile|desktop}, skip: [ids] }")?;
+                anyhow::ensure!(o.cls.values().all(|c| c == "mobile" || c == "desktop"), "cls must be mobile or desktop");
+                product::save_overrides(&dir, &o)
+            })();
+            match r {
+                Ok(()) => json_resp(&json!({ "ok": true }), 200),
+                Err(e) => err(format!("{e:#}"), 400),
+            }
+        }
         _ => err("not found", 404),
     };
     req.respond(resp)?;
