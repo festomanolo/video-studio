@@ -1,6 +1,0 @@
-{ "id": "zz-product-raw", "mode": "explainer", "format": "landscape", "avatar": {"style": "none"},
-  "product": { "folder": "class Roll" },
-  "scenes": [
-    { "say": "Same account on your laptop and your phone.", "visual": { "type": "duo", "desktop": "screenshot-20260917090933", "mobile": "screenshot-20260918222753", "title": "Works everywhere" } },
-    { "say": "Here is the top left quarter of the desktop screen.", "visual": { "type": "walkthrough", "screen": "screenshot-20260917090933", "steps": [ { "cue": "top", "focus": [0, 0, 50, 50], "label": "Top-left quarter", "action": "click" } ] } }
-  ] }
