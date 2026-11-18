@@ -13,3 +13,5 @@
     { "say": "Class Roll inapeleka kila karatasi ya mtihani, kuanzia ombi hadi printa, ndani ya programu moja.", "visual": { "type": "wall", "title": "Omba. Tuma. Chapisha.", "subtitle": "Class Roll" } },
     { "say": "Viongozi wanaomba karatasi, kisha wanaona hali yake ikibadilika papo hapo.", "visual": { "type": "walkthrough", "screen": "01-leader-papers-requested-m", "title": "Viongozi", "steps": [
       { "cue": "wanaomba", "focus": "Request a paper", "label": "Omba karatasi", "action": "tap" },
+      { "cue": "hali", "focus": "Status chips", "label": "Hali papo hapo" } ] } },
+    { "say": "Walimu wanaambatisha faili, wanaweka idadi ya nakala, kisha wanaituma kwa katibu.", "visual": { "type": "walkthrough", "screen": "03-teacher-papers-to-send-m", "title": "Walimu", "steps": [
