@@ -389,6 +389,7 @@ fn handle(st: &S, mut req: Request) -> Result<()> {
             let r = (|| -> Result<()> {
                 let dir = product::folder_path(q.get("folder").map(String::as_str).unwrap_or(""))?;
                 // Patch one screen: { id, cls?: "mobile"|"desktop", skip?: bool }
+                let id = b["id"].as_str().filter(|i| !i.is_empty()).ok_or_else(|| anyhow::anyhow!("missing id"))?.to_string();
                 let o: product::Overrides = serde_json::from_value(b).context("overrides: { cls: {id: mobile|desktop}, skip: [ids] }")?;
                 anyhow::ensure!(o.cls.values().all(|c| c == "mobile" || c == "desktop"), "cls must be mobile or desktop");
                 product::save_overrides(&dir, &o)
