@@ -9,3 +9,5 @@
   "product": { "folder": "exams" },
   "caption": "Exam papers, from request to printer, in one app. Leaders request, teachers send, the secretary prints. #schools #teachers #edtech",
   "scenes": [
+    { "say": "Exam week. Lost emails, U S B sticks, and a queue at the printer.", "visual": { "type": "title", "kicker": "Exam week", "title": "Where's that paper?" } },
+    { "say": "Class Roll moves every exam paper from request to printer, in one app.", "visual": { "type": "wall", "title": "Request. Send. Print.", "subtitle": "Class Roll" } },
