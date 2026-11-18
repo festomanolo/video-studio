@@ -38,6 +38,10 @@ pub struct Project {
     /// Post caption + hashtags used by `vs post`.
     #[serde(default)]
     pub caption: Option<String>,
+    /// Product screenshot folder for walkthrough/duo/wall scenes (src/product.rs):
+    /// `{ "folder": "timetable", "screens"?: [ids], "mobileDevice"?, "desktopDevice"? }`.
+    #[serde(default)]
+    pub product: Option<Value>,
     pub scenes: Vec<SceneSpec>,
 }
 
