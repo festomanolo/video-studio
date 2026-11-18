@@ -1,0 +1,11 @@
+{
+  "product": "Class Roll",
+  "oneLiner": "A school app where leaders request exam papers, teachers upload and send them, and the secretary prints them from one shared queue.",
+  "audience": "School leaders, teachers and office secretaries",
+  "screens": {
+    "01-leader-papers-requested": {
+      "title": "Papers I requested",
+      "shows": "Desktop Staff Room list of requested exam papers with live status chips and a Request a paper button.",
+      "hotspots": [
+        { "label": "Request a paper", "box": [66, 9, 17, 7] },
+        { "label": "Requested papers", "box": [35, 16, 48, 27] },
