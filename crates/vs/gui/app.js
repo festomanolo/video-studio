@@ -205,6 +205,17 @@ function renderProduct() {
         <div class="pfoot"><span class="ptitle" title="${esc(s.id)}">${esc(s.title || s.id)}</span>
           <button type="button" class="cls ${s.cls}" data-act="cls" title="Click to switch mobile/desktop">${s.cls === 'mobile' ? 'Mobile' : 'Desktop'}</button>
           <button type="button" class="x" data-act="skip" title="${s.skip ? 'Restore' : 'Hide from this folder (saved)'}">${s.skip ? '↺' : '×'}</button></div>
+      </div>`;
+    })
+    .join('');
+}
+$('.seg[data-name="show"]').addEventListener('change', () => prod.folder && renderProduct());
+$('#prod-grid').addEventListener('click', async (e) => {
+  const act = e.target.closest('[data-act]');
+  const card = e.target.closest('.pcard');
+  if (!act || !card) return;
+  const s = prod.screens.find((x) => x.id === card.dataset.id);
+  if (!s) return;
 // ---------------------------------------------------------------- start a job
 $('#composer').addEventListener('submit', async (e) => {
   e.preventDefault();
