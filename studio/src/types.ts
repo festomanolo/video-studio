@@ -59,6 +59,25 @@ export type Visual =
   | { type: 'fact'; text: string; image?: string; imageQuery?: string; label?: string }
   | { type: 'captions' };
 
+export type WalkStep = {
+  cue?: string;
+  /** Hotspot label from the product brief, or [x, y, w, h] (0..1 or 0..100). Resolved into `box`. */
+  focus?: string | number[];
+  label?: string;
+  /** tap (finger, mobile), click (cursor, desktop), point (cursor, no press), zoom (spotlight only). */
+  action?: 'tap' | 'click' | 'point' | 'zoom';
+  box?: [number, number, number, number];
+};
+
+export type ProductShot = {
+  id: string;
+  cls: 'mobile' | 'desktop';
+  title?: string | null;
+  /** The image boxes refer to. Raw screenshots: a device render with `screen` = where the screenshot sits, `raw` = the screenshot. */
+  flat: { src: string; w: number; h: number; screen?: [number, number, number, number]; raw?: string; rawW?: number; rawH?: number };
+  angles: { o: string; src: string; w: number; h: number }[];
+};
+
 export type Scene = {
   index: number;
   start: number;
