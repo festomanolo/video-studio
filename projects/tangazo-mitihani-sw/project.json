@@ -215,7 +215,30 @@
      "angles": [
       {
        "h": 1393,
-      { "cue": "nakala", "focus": "Print settings", "label": "Nakala, karatasi, pande" },
+       "o": "right",
+       "src": "p/tangazo-mitihani-sw/product/a8705fff4c6c89396be0.png",
+       "w": 2000
+      },
+      {
+       "h": 1393,
+       "o": "left",
+       "src": "p/tangazo-mitihani-sw/product/f0dfcfa989ac9bfd0a70.png",
+       "w": 2000
+      }
+     ],
+     "cls": "mobile",
+     "flat": {
+      "h": 2880,
+      "src": "p/tangazo-mitihani-sw/product/9f4520ce5b935b12b96a.png",
+      "w": 1417
+     },
+     "id": "03-teacher-papers-to-send-m",
+     "title": "Teacher papers to send"
+    }
+   }
+  },
+  {
+   "say": "Katibu anafanya kazi kwenye foleni moja, na kuweka alama kila karatasi iliyochapishwa.",
       { "cue": "wanaituma", "focus": "Send button", "label": "Tuma kwa katibu", "action": "tap" } ] } },
     { "say": "Katibu anafanya kazi kwenye foleni moja, na kuweka alama kila karatasi iliyochapishwa.", "visual": { "type": "walkthrough", "screen": "08-secretary-print-queue-m", "title": "Katibu", "steps": [
       { "cue": "foleni", "focus": "Next job", "label": "Foleni moja ya uchapishaji" },
