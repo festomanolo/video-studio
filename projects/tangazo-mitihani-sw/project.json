@@ -263,8 +263,30 @@
       "box": [
        0.09000000357627869,
        0.5099999904632568,
-      { "cue": "foleni", "focus": "Next job", "label": "Foleni moja ya uchapishaji" },
-      { "cue": "iliyochapishwa", "focus": "Mark printed", "label": "Mwalimu anajulishwa", "action": "tap" } ] } },
+       0.38999998569488525,
+       0.07000000029802322
+      ]
+     }
+    ],
+    "shot": {
+     "angles": [
+      {
+       "h": 1393,
+       "o": "right",
+       "src": "p/tangazo-mitihani-sw/product/0ff0185c0770264daf40.png",
+       "w": 2000
+      },
+      {
+       "h": 1393,
+       "o": "left",
+       "src": "p/tangazo-mitihani-sw/product/3e99fad24088d0e3a8cc.png",
+       "w": 2000
+      }
+     ],
+     "cls": "mobile",
+     "flat": {
+      "h": 2880,
+      "src": "p/tangazo-mitihani-sw/product/8a1651e14c3495d4a3b9.png",
     { "say": "Ni programu ileile, kwenye kompyuta ya ofisini na kwenye simu yako.", "visual": { "type": "duo", "desktop": "08-secretary-print-queue", "mobile": "07-secretary-home-m", "title": "Simu na kompyuta" } },
     { "say": "Acha kuhangaika na karatasi za mitihani. Omba onyesho la bure kwa shule yako leo.", "visual": { "type": "outro", "title": "Acha kuhangaika na karatasi", "cta": "Omba onyesho la bure" } }
   ]
