@@ -5,3 +5,5 @@
   "fps": 30,
   "theme": "midnight",
   "voice": { "timesteps": 10, "clone": "fast" },
+  "music": { "query": "upbeat corporate", "volume": 0.08 },
+  "product": { "folder": "exams" },
