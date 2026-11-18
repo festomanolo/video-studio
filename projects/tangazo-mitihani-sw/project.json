@@ -23,8 +23,30 @@
    }
   },
   {
-  "mode": "explainer",
-  "format": "vertical",
+   "say": "Class Roll inapeleka kila karatasi ya mtihani, kuanzia ombi hadi printa, ndani ya programu moja.",
+   "visual": {
+    "type": "wall",
+    "title": "Omba. Tuma. Chapisha.",
+    "subtitle": "Class Roll",
+    "tiles": [
+     {
+      "cls": "desktop",
+      "h": 759,
+      "id": "01-leader-papers-requested",
+      "src": "p/tangazo-mitihani-sw/product/5cc9f37964c6e9df8847.png",
+      "w": 900
+     },
+     {
+      "cls": "desktop",
+      "h": 759,
+      "id": "03-teacher-papers-to-send",
+      "src": "p/tangazo-mitihani-sw/product/93051c495ee1611cbde3.png",
+      "w": 900
+     },
+     {
+      "cls": "desktop",
+      "h": 759,
+      "id": "05-teacher-ready-to-submit",
   "fps": 30,
   "theme": "midnight",
   "voice": { "timesteps": 10, "clone": "fast" },
