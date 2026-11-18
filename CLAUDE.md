@@ -14,6 +14,7 @@ To make a video, follow `.claude/skills/make-video/SKILL.md`.
 - `.cache/` – voice chunks, Openverse downloads and searches. Safe to delete; costs re-synthesis time.
 - `vendor/claude-launchvideo` (MIT): reference Remotion film; `studio/src/lib/anim.ts` is adapted from it.
 - `../mockup/core` (sibling repo, MIT): path dependency of `vs` (feature `mockup`, default on) for `mockup` scenes; renders cached in `.cache/mockup`.
+- `/Volumes/MacX/Ads/<product>/` (env `VS_ADS_DIR`): shared product screenshots, raw or finished mockups from the mockup app (`<screen>-<device>-<angle>.png`). `crates/vs/src/product.rs` groups angles per screen, classifies mobile/desktop, writes contact sheets (`.cache/ads/`) and keeps the durable part in `<product>/.studio/` (`brief.json`: what each screen shows + hotspot boxes, written once by Claude; `overrides.json`: GUI flips/hides). Scenes `walkthrough` / `duo` / `wall` in `studio/src/scenes/product.tsx`.
 - `studio/public/fx` + `studio/src/effects/library.json`: OpenFilm's transition/effect pages (CC0, from github.com/openfilm/openfilm), imported by `node scripts/import-openfilm.mjs <openfilm checkout>`; played by `studio/src/effects/Library.tsx`. The injected host shim is adapted from OpenFilm's FILM_CLOCK (MIT).
 - `vendor/openverse`: Openverse source; we use its public API (`crates/vs/src/openverse.rs`).
 
