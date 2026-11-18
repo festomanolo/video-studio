@@ -6,3 +6,5 @@
   "theme": "midnight",
   "voice": { "timesteps": 10, "clone": "fast" },
   "music": { "query": "upbeat corporate", "volume": 0.08 },
+  "product": { "folder": "exams" },
+  "caption": "Karatasi za mitihani, kuanzia ombi hadi printa, ndani ya programu moja. Viongozi wanaomba, walimu wanatuma, katibu anachapisha. #shule #walimu #elimu",
