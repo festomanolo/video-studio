@@ -311,5 +311,27 @@
      },
      "id": "07-secretary-home-m",
      "title": "Secretary home"
-  ]
+    },
+    "desktopShot": {
+     "angles": [],
+     "cls": "desktop",
+     "flat": {
+      "h": 1620,
+      "src": "p/tangazo-mitihani-sw/product/e803ab941fb21b85c45b.png",
+      "w": 1920
+     },
+     "id": "08-secretary-print-queue",
+     "title": "Print queue"
+    }
+   }
+  },
+  {
+   "say": "Acha kuhangaika na karatasi za mitihani. Omba onyesho la bure kwa shule yako leo.",
+   "visual": {
+    "type": "outro",
+    "title": "Acha kuhangaika na karatasi",
+    "cta": "Omba onyesho la bure"
+   }
+  }
+ ]
 }
