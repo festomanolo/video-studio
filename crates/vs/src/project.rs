@@ -71,6 +71,12 @@ pub struct VoiceSettings {
     /// "full": whole sample + its transcript (VoxCPM2 "ultimate cloning", closest match, slowest).
     #[serde(default = "default_clone")]
     pub clone: String,
+    /// Cloning engine: "voxcpm" (default, VoxCPM2) or "chatterbox" (Chatterbox Multilingual, MIT;
+    /// speaks Swahili and 22 other languages natively, in the same cloned voice).
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub engine: Option<String>,
+    /// Language for engines that need one (chatterbox): "sw", "en", "fr"... Default "en".
+    #[serde(default, skip_serializing_if = "Option::is_none")]
 }
 
 fn default_clone() -> String {
