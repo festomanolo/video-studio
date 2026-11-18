@@ -111,6 +111,7 @@ impl Voice {
             }
         }
         let total = per_scene.iter().map(|v| v.len()).sum::<usize>();
+        let engine_name = if self.engine == Engine::Clone && s.is_chatterbox() { format!("Chatterbox {}", s.lang.as_deref().unwrap_or("en")) } else { format!("{:?}", self.engine) };
         let shown_jobs = if self.engine == Engine::Draft { std::thread::available_parallelism().map(|n| n.get()).unwrap_or(4) } else { jobs };
         log(format!(
             "voice ({:?}): {} chunk(s), {} cached, {} to synthesize with {} job(s)",
