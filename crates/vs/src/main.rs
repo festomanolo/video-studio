@@ -145,6 +145,18 @@ enum Cmd {
         #[arg(long, default_value_t = 2000)]
         size: u32,
     },
+    /// Product screenshot folders (/Volumes/MacX/Ads or $VS_ADS_DIR): list them, or scan one
+    /// (groups angles, mobile/desktop, contact sheets for Claude, brief status)
+    Product {
+        /// Folder name under the Ads root (or an absolute path); omit to list folders
+        folder: Option<String>,
+        /// Write contact sheets and print their paths
+        #[arg(long)]
+        sheets: bool,
+        /// Store a brief JSON file into <folder>/.studio/brief.json (merged with what is there)
+        #[arg(long)]
+        brief: Option<PathBuf>,
+    },
     /// List mockup devices and their orientations
     Devices {
         #[arg(long)]
