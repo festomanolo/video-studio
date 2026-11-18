@@ -388,6 +388,8 @@ export const WalkthroughScene: React.FC<{ v: WV }> = ({ v }) => {
         )}
       </div>
 
+      </div>
+
       {ripples}
       {pointer}
       {callouts}
