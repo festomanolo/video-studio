@@ -216,6 +216,16 @@ $('#prod-grid').addEventListener('click', async (e) => {
   if (!act || !card) return;
   const s = prod.screens.find((x) => x.id === card.dataset.id);
   if (!s) return;
+  if (act.dataset.act === 'pick') {
+    if (s.skip) return;
+    prod.picked.has(s.id) ? prod.picked.delete(s.id) : prod.picked.add(s.id);
+    store.set(`picked:${prod.folder}`, [...prod.picked]);
+  } else {
+    const patch = act.dataset.act === 'cls' ? { id: s.id, cls: s.cls === 'mobile' ? 'desktop' : 'mobile' } : { id: s.id, skip: !s.skip };
+    try {
+      await api(`/api/ads/overrides?folder=${encodeURIComponent(prod.folder)}`, { method: 'POST', body: JSON.stringify(patch) });
+      if (patch.cls) s.cls = patch.cls;
+      if (patch.skip !== undefined) {
 // ---------------------------------------------------------------- start a job
 $('#composer').addEventListener('submit', async (e) => {
   e.preventDefault();
