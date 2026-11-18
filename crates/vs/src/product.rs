@@ -722,3 +722,24 @@ pub fn resolve(product: &Value, visuals: &mut [&mut Value], public_dir: &Path, p
     }
     Ok(())
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn devs() -> Vec<(String, String)> {
+        let mut v: Vec<(String, String)> = FALLBACK_DEVICES.iter().map(|(a, b)| (a.to_string(), b.to_string())).collect();
+        v.sort_by_key(|(id, _)| std::cmp::Reverse(id.len()));
+        v
+    }
+
+    #[test]
+    fn stems_drop_angle_and_device() {
+        let d = devs();
+        assert_eq!(split_stem("01-Login-galaxy-s24-ultra-right", &d), ("01-login".into(), Some("right".into()), Some("galaxy-s24-ultra".into())));
+        assert_eq!(split_stem("07-secretary-home-imac-24-front", &d), ("07-secretary-home".into(), Some("front".into()), Some("imac-24".into())));
+        assert_eq!(split_stem("03-timetables-portrait", &d), ("03-timetables".into(), Some("portrait".into()), None));
+        assert_eq!(split_stem("Screenshot_2026", &d), ("screenshot_2026".into(), None, None));
+    }
+
+    #[test]
