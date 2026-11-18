@@ -1,25 +1,3 @@
-    "08-secretary-print-queue": {
-      "title": "Print queue",
-      "shows": "Desktop print queue of exam papers from teachers with copies, paper, due date and Download / Mark printed actions.",
-      "hotspots": [
-        { "label": "Next job", "box": [35, 17, 48, 17] },
-        { "label": "Mark printed", "box": [55, 27, 16, 7] },
-        { "label": "Download", "box": [36, 27, 20, 7] }
-      ]
-    },
-    "09-secretary-save-share-print": {
-      "title": "Save, share or print",
-      "shows": "Desktop dialog for a paper file offering save to folder, share, print, and telling the teacher it is printed.",
-      "hotspots": [
-        { "label": "File options", "box": [31, 19, 37, 31] },
-        { "label": "Save to folder", "box": [33, 26, 33, 6] },
-        { "label": "Print option", "box": [33, 35, 33, 6] },
-        { "label": "Tell the teacher", "box": [33, 41, 33, 6] }
-      ]
-    },
-    "01-leader-papers-requested-m": {
-      "title": "Papers I requested",
-      "shows": "Phone list of exam papers a leader requested, each with a live status like With secretary, Received or Printed.",
       "hotspots": [
         { "label": "Request a paper", "box": [49, 7, 46, 7] },
         { "label": "Requested papers", "box": [4, 15, 92, 49] },
