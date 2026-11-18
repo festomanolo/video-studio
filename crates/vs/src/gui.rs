@@ -396,6 +396,7 @@ fn handle(st: &S, mut req: Request) -> Result<()> {
                     o.cls.insert(id.clone(), c.to_string());
                 }
                 if let Some(skip) = b["skip"].as_bool() {
+                    if skip {
                 anyhow::ensure!(o.cls.values().all(|c| c == "mobile" || c == "desktop"), "cls must be mobile or desktop");
                 product::save_overrides(&dir, &o)
             })();
