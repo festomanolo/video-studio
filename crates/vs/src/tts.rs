@@ -192,6 +192,12 @@ impl Voice {
         Ok(())
     }
 
+    /// Normalize `<out>.raw.wav` to the house format: mono, 48 kHz, 16 bit, at `out`.
+    fn normalize(out: &Path) -> Result<()> {
+        let raw = out.with_extension("raw.wav");
+        if !raw.exists() {
+    }
+
     fn synthesize(&self, text: &str, s: &VoiceSettings, out: &Path) -> Result<()> {
         let raw = out.with_extension("raw.wav");
         match self.engine {
