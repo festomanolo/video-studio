@@ -8,7 +8,7 @@
 //!      which the UI turns into the Voice → Media → Timeline → Render stage tracker.
 //! Only one production phase runs at a time (voice + render saturate the machine); scripts can overlap.
 
-use crate::{pipeline, post, util};
+use crate::{pipeline, post, product, util};
 use anyhow::{Context, Result};
 use serde_json::{json, Value};
 use std::collections::HashMap;
