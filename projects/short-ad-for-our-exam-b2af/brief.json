@@ -116,3 +116,15 @@
         { "label": "Mark printed", "box": [9, 51, 39, 7] }
       ]
     },
+    "09-secretary-save-share-print-m": {
+      "title": "Save, share or print",
+      "shows": "Phone sheet for a paper file: save to folder, share, print, or tell the teacher it is printed.",
+      "hotspots": [
+        { "label": "File options", "box": [8, 53, 86, 42] },
+        { "label": "Save to folder", "box": [9, 62, 82, 8] },
+        { "label": "Print option", "box": [9, 78, 82, 8] },
+        { "label": "Tell the teacher", "box": [9, 89, 82, 6] }
+      ]
+    }
+  }
+}
