@@ -47,8 +47,30 @@
       "cls": "desktop",
       "h": 759,
       "id": "05-teacher-ready-to-submit",
-  "fps": 30,
-  "theme": "midnight",
+      "src": "p/tangazo-mitihani-sw/product/2fbb151fbba02a429556.png",
+      "w": 900
+     },
+     {
+      "cls": "desktop",
+      "h": 759,
+      "id": "07-secretary-home",
+      "src": "p/tangazo-mitihani-sw/product/7a1a6cccf5010a1b2545.png",
+      "w": 900
+     },
+     {
+      "cls": "desktop",
+      "h": 759,
+      "id": "08-secretary-print-queue",
+      "src": "p/tangazo-mitihani-sw/product/a7c70843a78f2047e65b.png",
+      "w": 900
+     },
+     {
+      "cls": "desktop",
+      "h": 759,
+      "id": "09-secretary-save-share-print",
+      "src": "p/tangazo-mitihani-sw/product/090d9bec09f45f9aae6c.png",
+      "w": 900
+     },
   "voice": { "timesteps": 10, "clone": "fast" },
   "music": { "query": "upbeat corporate", "volume": 0.08 },
   "product": { "folder": "exams" },
