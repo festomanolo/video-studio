@@ -32,7 +32,7 @@ const GRADES = [
   'contrast(0.94) saturate(1.05) brightness(1.04)',
 ];
 
-const HEAVY = ['code', 'terminal', 'diagram', 'compare'];
+const HEAVY = ['code', 'terminal', 'diagram', 'compare', 'walkthrough'];
 const OPENERS = ['title', 'hook'];
 const VALID: Presentation[] = ['full', 'corner', 'bubble', 'closeup', 'side', 'hidden'];
 
