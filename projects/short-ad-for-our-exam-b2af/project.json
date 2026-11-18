@@ -18,3 +18,5 @@
       { "cue": "copies", "focus": "Print settings", "label": "Copies, paper, sides" },
       { "cue": "send", "focus": "Send button", "label": "Send to the secretary", "action": "tap" } ] } },
     { "say": "The secretary works through one queue, and marks each paper printed.", "visual": { "type": "walkthrough", "screen": "08-secretary-print-queue-m", "title": "Secretary", "steps": [
+      { "cue": "queue", "focus": "Next job", "label": "One print queue" },
+      { "cue": "printed", "focus": "Mark printed", "label": "Teacher gets told", "action": "tap" } ] } },
