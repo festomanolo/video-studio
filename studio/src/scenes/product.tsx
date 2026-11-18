@@ -494,9 +494,10 @@ export const WallScene: React.FC<{ v: LV }> = ({ v }) => {
   const u = layout.u;
   const q = exit(12);
   if (!tiles.length) return null;
-  const cols = layout.vertical ? 3 : layout.w === layout.h ? 4 : 5;
-  const span = Math.max(layout.w, layout.h) * 1.5;
-  const colW = span / cols;
+  const cols = layout.vertical ? 7 : layout.w === layout.h ? 6 : 8;
+  const spanW = layout.w * (layout.vertical ? 2.0 : 1.6);
+  const spanH = layout.h * 1.9;
+  const colW = spanW / cols;
   const gap = colW * 0.06;
   const tileW = colW - gap;
   const columns: (typeof tiles)[] = Array.from({ length: cols }, () => []);
