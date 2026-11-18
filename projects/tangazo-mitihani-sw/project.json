@@ -239,8 +239,30 @@
   },
   {
    "say": "Katibu anafanya kazi kwenye foleni moja, na kuweka alama kila karatasi iliyochapishwa.",
-      { "cue": "wanaituma", "focus": "Send button", "label": "Tuma kwa katibu", "action": "tap" } ] } },
-    { "say": "Katibu anafanya kazi kwenye foleni moja, na kuweka alama kila karatasi iliyochapishwa.", "visual": { "type": "walkthrough", "screen": "08-secretary-print-queue-m", "title": "Katibu", "steps": [
+   "visual": {
+    "type": "walkthrough",
+    "screen": "08-secretary-print-queue-m",
+    "title": "Katibu",
+    "steps": [
+     {
+      "cue": "foleni",
+      "focus": "Next job",
+      "label": "Foleni moja ya uchapishaji",
+      "box": [
+       0.07000000029802322,
+       0.23999999463558197,
+       0.8600000143051147,
+       0.3400000035762787
+      ]
+     },
+     {
+      "cue": "iliyochapishwa",
+      "focus": "Mark printed",
+      "label": "Mwalimu anajulishwa",
+      "action": "tap",
+      "box": [
+       0.09000000357627869,
+       0.5099999904632568,
       { "cue": "foleni", "focus": "Next job", "label": "Foleni moja ya uchapishaji" },
       { "cue": "iliyochapishwa", "focus": "Mark printed", "label": "Mwalimu anajulishwa", "action": "tap" } ] } },
     { "say": "Ni programu ileile, kwenye kompyuta ya ofisini na kwenye simu yako.", "visual": { "type": "duo", "desktop": "08-secretary-print-queue", "mobile": "07-secretary-home-m", "title": "Simu na kompyuta" } },
