@@ -33,3 +33,15 @@
     },
     "07-secretary-home": {
       "title": "Secretary home",
+      "shows": "Desktop School Office dashboard greeting Grace with blockers, the print queue and supplies.",
+      "hotspots": [
+        { "label": "Greeting", "box": [21, 9, 42, 7] },
+        { "label": "Blocking alert", "box": [35, 16, 48, 8] },
+        { "label": "Print queue", "box": [35, 25, 48, 12] },
+        { "label": "Supplies", "box": [35, 37, 48, 12] }
+      ]
+    },
+    "08-secretary-print-queue": {
+      "title": "Print queue",
+      "shows": "Desktop print queue of exam papers from teachers with copies, paper, due date and Download / Mark printed actions.",
+      "hotspots": [
