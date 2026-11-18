@@ -510,7 +510,16 @@ fn script_phase(st: &S, job: &str, project: &str, prompt: &str, b: &Value) -> bo
     st.set(job, |j| j.status = "script".into());
     st.push(job, "stage", "script");
     st.push(job, "info", format!("Claude is writing the script for {project}"));
-    let full = build_prompt(project, prompt, b);
+    let mut full = build_prompt(project, prompt, b);
+    if b["product"]["folder"].as_str().is_some_and(|f| !f.is_empty()) {
+        match product_prompt(st, job, project, b) {
+            Ok(extra) => full.push_str(&extra),
+            Err(e) => {
+                st.push(job, "error", format!("product folder: {e:#}"));
+                return false;
+            }
+        }
+    }
     let mut cmd = Command::new("claude");
     cmd.current_dir(&st.root)
         .args(["-p", &full, "--output-format", "stream-json", "--verbose", "--permission-mode", "acceptEdits"])
