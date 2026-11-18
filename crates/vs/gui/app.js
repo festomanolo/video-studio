@@ -184,6 +184,17 @@ function renderProduct() {
   const use = prod.screens.filter((s) => !s.skip && vis(s) && prod.picked.has(s.id));
   const undescribed = use.filter((s) => !s.title);
   const sheets = Math.ceil(undescribed.filter((s) => s.cls === 'mobile').length / 8) + Math.ceil(undescribed.filter((s) => s.cls === 'desktop').length / 6);
+  const m = prod.screens.filter((s) => !s.skip && s.cls === 'mobile').length;
+  const dsk = prod.screens.filter((s) => !s.skip && s.cls === 'desktop').length;
+  $('#prod-meta').innerHTML = [
+    prod.brief?.product ? `<b>${esc(prod.brief.product)}</b>${prod.brief.oneLiner ? ` · ${esc(prod.brief.oneLiner)}` : ''}` : '',
+    `<span>${use.length} of ${prod.screens.length} screens in this video · ${m} mobile · ${dsk} desktop</span>`,
+    undescribed.length
+      ? `<span class="tok warn">${undescribed.length} not described yet: Claude reads ${sheets} contact sheet${sheets === 1 ? '' : 's'} once (~${(sheets * 1.5).toFixed(1)}k tokens), then saves a brief</span>`
+      : `<span class="tok ok">Brief covers every screen: no images are sent to Claude</span>`,
+  ].filter(Boolean).join('');
+  $('#prod-grid').innerHTML = prod.screens
+    .map((s) => {
 // ---------------------------------------------------------------- start a job
 $('#composer').addEventListener('submit', async (e) => {
   e.preventDefault();
