@@ -3,3 +3,5 @@
   "mode": "explainer",
   "format": "vertical",
   "fps": 30,
+  "theme": "midnight",
+  "voice": { "timesteps": 10, "clone": "fast" },
