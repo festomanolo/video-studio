@@ -143,8 +143,30 @@
       ]
      },
      {
-    { "say": "Wiki ya mitihani. Barua pepe zinapotea, flash zinazunguka, na foleni ndefu kwenye printa.", "visual": { "type": "title", "kicker": "Wiki ya mitihani", "title": "Karatasi iko wapi?" } },
-    { "say": "Class Roll inapeleka kila karatasi ya mtihani, kuanzia ombi hadi printa, ndani ya programu moja.", "visual": { "type": "wall", "title": "Omba. Tuma. Chapisha.", "subtitle": "Class Roll" } },
+      "cue": "hali",
+      "focus": "Status chips",
+      "label": "Hali papo hapo",
+      "box": [
+       0.550000011920929,
+       0.1899999976158142,
+       0.2800000011920929,
+       0.44999998807907104
+      ]
+     }
+    ],
+    "shot": {
+     "angles": [
+      {
+       "h": 1393,
+       "o": "right",
+       "src": "p/tangazo-mitihani-sw/product/680942655bbf4580ae44.png",
+       "w": 2000
+      },
+      {
+       "h": 1393,
+       "o": "left",
+       "src": "p/tangazo-mitihani-sw/product/7c86b977241563aa38dd.png",
+       "w": 2000
     { "say": "Viongozi wanaomba karatasi, kisha wanaona hali yake ikibadilika papo hapo.", "visual": { "type": "walkthrough", "screen": "01-leader-papers-requested-m", "title": "Viongozi", "steps": [
       { "cue": "wanaomba", "focus": "Request a paper", "label": "Omba karatasi", "action": "tap" },
       { "cue": "hali", "focus": "Status chips", "label": "Hali papo hapo" } ] } },
