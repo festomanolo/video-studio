@@ -583,6 +583,87 @@ fn script_phase(st: &S, job: &str, project: &str, prompt: &str, b: &Value) -> bo
     }
 }
 
+const PURPOSES: [(&str, &str); 7] = [
+    ("ad", "Ad, 20-35 s: open on the viewer's pain (title or stat), a `wall` of the product, 2-3 punchy `walkthrough` highlights (1-2 steps each), a `duo` if both mobile and desktop screens exist, outro with a clear CTA."),
+    ("tour", "Feature tour, 45-90 s: title, `wall`, then one `walkthrough` per key feature (2-3 steps each, in a sensible order), a `duo` if both kinds exist, outro."),
+    ("tutorial", "Tutorial, 40-90 s: say the goal first, then `walkthrough` scenes in the real order of use with `\"numbered\": true` and steps whose action is tap (mobile) or click (desktop), each step one concrete instruction; finish with a short `bullets` recap and an outro."),
+    ("onboarding", "Onboarding / staff training, 60-120 s, calm pace: who the product is for, then the 3-5 daily tasks in order, each a `walkthrough` with numbered tap/click steps; `bullets` recap; outro pointing to where help lives."),
+    ("whatsnew", "What's new / release notes, 25-45 s: title \"What's new\", one `walkthrough` per change with `\"badge\": \"NEW\"`, outro."),
+    ("pitch", "Pitch for decision makers (owners, investors), 45-75 s: the problem as a `stat` or `compare` (old way vs this product), `wall`, 2-3 `walkthrough` scenes that show outcomes not buttons, a `stat`, outro."),
+    ("support", "Support answer, 20-45 s: the user's question as the title, the exact steps as `walkthrough` scenes (numbered, tap/click), outro offering more help."),
+];
+
+/// Prompt section for a product video: screen list + brief (no images), or contact sheets + an
+/// instruction to write the brief once. Screens are looked at once per product, never per video.
+fn product_prompt(st: &S, job: &str, project: &str, b: &Value) -> Result<String> {
+    let folder = b["product"]["folder"].as_str().unwrap_or("");
+    let dir = product::folder_path(folder)?;
+    st.push(job, "info", format!("scanning screenshots in {}", dir.display()));
+    let idx = product::scan(&dir)?;
+    let show = b["product"]["show"].as_str().unwrap_or("both");
+    let picked: Vec<String> = b["product"]["screens"].as_array().map(|a| a.iter().filter_map(|v| v.as_str().map(String::from)).collect()).unwrap_or_default();
+    let ids: Vec<String> = idx
+        .screens
+        .iter()
+        .filter(|s| !s.skip && (picked.is_empty() || picked.contains(&s.id)) && (show == "both" || s.cls == show))
+        .map(|s| s.id.clone())
+        .collect();
+    anyhow::ensure!(!ids.is_empty(), "no screens selected in {folder} (show: {show})");
+    let brief = product::load_brief(&dir);
+    let missing: Vec<&product::Screen> = idx.screens.iter().filter(|s| ids.contains(&s.id) && brief.as_ref().map(|b| b["screens"].get(&s.id).is_none()).unwrap_or(true)).collect();
+    let purpose = b["product"]["purpose"].as_str().unwrap_or("ad");
+    let guide = PURPOSES.iter().find(|(k, _)| *k == purpose).map(|(_, g)| *g).unwrap_or(PURPOSES[0].1);
+
+    let mut p = format!(
+        "\nPRODUCT VIDEO. Screens come from the shared folder \"{folder}\" ({}). Set \"product\": {{\"folder\": {}}} in project.json and show the product with `walkthrough`, `duo` and `wall` scenes (SKILL.md, section \"Product videos\"); use `mode: explainer` unless the request says faceless/trend.\n\
+         - Purpose: {guide}\n\
+         - Use only these screens (n id kind - title):\n{}\n",
+        dir.display(),
+        serde_json::to_string(folder)?,
+        product::summary(&idx, brief.as_ref(), Some(&ids)),
+    );
+    if show != "both" {
+        p.push_str(&format!("- Show only {show} screens.\n"));
+    }
+    if let Some(bv) = brief.as_ref().filter(|_| missing.len() < ids.len()) {
+        p.push_str(&format!("- Product brief (written earlier from the screenshots; trust it): {}\n", product::brief_for(bv, &ids)));
+    }
+    if missing.is_empty() {
+        st.push(job, "info", format!("product brief found for all {} screens: no screenshots need to be read", ids.len()));
+        p.push_str("- Do NOT open any screenshot or image: everything you need is in the brief above. A step's `focus` is one of the hotspot labels.\n");
+    } else {
+        let sheets = product::sheets(&dir, &missing)?;
+        st.push(job, "info", format!("{} screen(s) not described yet: {} contact sheet(s) for Claude", missing.len(), sheets.len()));
+        let list: Vec<String> = sheets.iter().map(|(p, ns)| format!("  {} (cells: screens {})", p.display(), ns.iter().map(|n| n.to_string()).collect::<Vec<_>>().join(", "))).collect();
+        p.push_str(&format!(
+            "- {} screen(s) have no description yet. Read these contact sheets (each cell is one screen, its number in the corner badge: blue = mobile, orange = desktop). They are the only images you may open; never open the original screenshots:\n{}\n\
+             - First write projects/{project}/brief.json for exactly those screens: {{\"product\": \"name\", \"oneLiner\": \"what it does, one sentence\", \"audience\": \"who uses it\", \"screens\": {{\"<id>\": {{\"title\": \"3-5 words\", \"shows\": \"one sentence\", \"hotspots\": [{{\"label\": \"2-4 words\", \"box\": [x, y, w, h]}}]}}}}}}. 2-4 hotspots per screen on the parts worth zooming into (a key button, a list, a chart, an alert). Boxes are percent (0-100) of that screen's image as it appears inside its cell (the whole picture, including any device frame), padded a little. It is saved with the screenshots and reused by later videos.\n\
+             - Then write the project; a step's `focus` is one of your hotspot labels.\n",
+            missing.len(),
+            list.join("\n")
+        ));
+    }
+    Ok(p)
+}
+
+/// After the script: save the brief next to the screenshots and make sure the project points at the folder.
+fn after_product_script(st: &S, job: &str, project: &str, folder: &str, pj: &Path, pv: &mut Value) {
+    let Ok(dir) = product::folder_path(folder) else { return };
+    let bp = st.root.join("projects").join(project).join("brief.json");
+    if let Some(bv) = std::fs::read(&bp).ok().and_then(|x| serde_json::from_slice::<Value>(&x).ok()) {
+        match product::store_brief(&dir, &bv) {
+            Ok(()) => st.push(job, "info", format!("product brief saved to {} (later videos skip the screenshots)", product::brief_path(&dir).display())),
+            Err(e) => st.push(job, "error", format!("could not save the brief: {e:#}")),
+        }
+    }
+    if pv.get("product").is_none() {
+        pv["product"] = json!({ "folder": folder });
+        if let Ok(s) = serde_json::to_string_pretty(pv) {
+            let _ = std::fs::write(pj, s);
+        }
+    }
+}
+
 fn describe_tool(c: &Value) -> String {
     let name = c["name"].as_str().unwrap_or("tool");
     let i = &c["input"];
