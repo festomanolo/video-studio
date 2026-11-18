@@ -71,8 +71,30 @@
       "src": "p/tangazo-mitihani-sw/product/090d9bec09f45f9aae6c.png",
       "w": 900
      },
-  "voice": { "timesteps": 10, "clone": "fast" },
-  "music": { "query": "upbeat corporate", "volume": 0.08 },
+     {
+      "cls": "mobile",
+      "h": 900,
+      "id": "01-leader-papers-requested-m",
+      "src": "p/tangazo-mitihani-sw/product/a9d0be1cf54e7f5d229c.png",
+      "w": 443
+     },
+     {
+      "cls": "mobile",
+      "h": 900,
+      "id": "03-teacher-papers-to-send-m",
+      "src": "p/tangazo-mitihani-sw/product/e96df2f2dd0e9b0b133d.png",
+      "w": 443
+     },
+     {
+      "cls": "mobile",
+      "h": 900,
+      "id": "05-teacher-ready-to-submit-m",
+      "src": "p/tangazo-mitihani-sw/product/61ae3d585df940594d01.png",
+      "w": 443
+     },
+     {
+      "cls": "mobile",
+      "h": 900,
   "product": { "folder": "exams" },
   "caption": "Karatasi za mitihani, kuanzia ombi hadi printa, ndani ya programu moja. Viongozi wanaomba, walimu wanatuma, katibu anachapisha. #shule #walimu #elimu",
   "scenes": [
