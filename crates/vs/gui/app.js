@@ -174,6 +174,16 @@ async function openFolder(name) {
     const saved = store.get(`picked:${name}`, null);
     prod.picked = new Set((saved || d.screens.map((s) => s.id)).filter((id) => d.screens.some((s) => s.id === id && !s.skip)));
     renderProduct();
+  } catch (err) {
+    $('#prod-grid').innerHTML = `<p class="muted">${esc(err.message)}</p>`;
+  }
+}
+function renderProduct() {
+  const show = segVal('show') || 'both';
+  const vis = (s) => show === 'both' || s.cls === show;
+  const use = prod.screens.filter((s) => !s.skip && vis(s) && prod.picked.has(s.id));
+  const undescribed = use.filter((s) => !s.title);
+  const sheets = Math.ceil(undescribed.filter((s) => s.cls === 'mobile').length / 8) + Math.ceil(undescribed.filter((s) => s.cls === 'desktop').length / 6);
 // ---------------------------------------------------------------- start a job
 $('#composer').addEventListener('submit', async (e) => {
   e.preventDefault();
