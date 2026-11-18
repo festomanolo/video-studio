@@ -512,11 +512,11 @@ export const WallScene: React.FC<{ v: LV }> = ({ v }) => {
       <div
         style={{
           position: 'absolute',
-          left: (layout.w - span) / 2,
-          top: (layout.h - span) / 2,
-          width: span,
-          height: span,
-          transform: `perspective(2600px) rotateX(24deg) rotateZ(-14deg) scale(${mix(1.25, 1.1, prog(frame, 0, dur, E.smooth))})`,
+          left: (layout.w - spanW) / 2,
+          top: (layout.h - spanH) / 2,
+          width: spanW,
+          height: spanH,
+          transform: `perspective(2600px) rotateX(24deg) rotateZ(-14deg) scale(${mix(1.08, 0.98, prog(frame, 0, dur, E.smooth))})`,
         }}
       >
         {columns.map((col, ci) => {
