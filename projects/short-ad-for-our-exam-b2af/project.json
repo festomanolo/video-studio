@@ -20,3 +20,5 @@
     { "say": "The secretary works through one queue, and marks each paper printed.", "visual": { "type": "walkthrough", "screen": "08-secretary-print-queue-m", "title": "Secretary", "steps": [
       { "cue": "queue", "focus": "Next job", "label": "One print queue" },
       { "cue": "printed", "focus": "Mark printed", "label": "Teacher gets told", "action": "tap" } ] } },
+    { "say": "Same app on the office desktop and on your phone.", "visual": { "type": "duo", "desktop": "08-secretary-print-queue", "mobile": "07-secretary-home-m", "title": "Phone and desktop" } },
+    { "say": "Stop chasing exam papers. Book a free demo for your school today.", "visual": { "type": "outro", "title": "Stop chasing papers", "cta": "Book a free demo" } }
