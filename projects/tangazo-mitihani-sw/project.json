@@ -18,3 +18,5 @@
       { "cue": "nakala", "focus": "Print settings", "label": "Nakala, karatasi, pande" },
       { "cue": "wanaituma", "focus": "Send button", "label": "Tuma kwa katibu", "action": "tap" } ] } },
     { "say": "Katibu anafanya kazi kwenye foleni moja, na kuweka alama kila karatasi iliyochapishwa.", "visual": { "type": "walkthrough", "screen": "08-secretary-print-queue-m", "title": "Katibu", "steps": [
+      { "cue": "foleni", "focus": "Next job", "label": "Foleni moja ya uchapishaji" },
+      { "cue": "iliyochapishwa", "focus": "Mark printed", "label": "Mwalimu anajulishwa", "action": "tap" } ] } },
