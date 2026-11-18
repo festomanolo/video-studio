@@ -124,6 +124,10 @@ impl Voice {
 
         // `say` is light: use every core. VoxCPM2 is heavy (~4.7 GB each): respect --jobs.
         let jobs = if self.engine == Engine::Draft { std::thread::available_parallelism().map(|n| n.get()).unwrap_or(4) } else { jobs };
+        if self.engine == Engine::Clone && s.is_chatterbox() {
+            // One process for every chunk: loading the model is the slow part.
+            if !todo.is_empty() {
+                let t0 = std::time::Instant::now();
         let done = AtomicUsize::new(0);
         let n = todo.len();
         let pool = rayon::ThreadPoolBuilder::new().num_threads(jobs.max(1)).build()?;
