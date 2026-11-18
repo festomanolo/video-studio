@@ -61,4 +61,5 @@ cargo test --release -p vs            # Rust tests
 - Library pages (public/fx) must draw from t alone; re-run the import script rather than editing them by hand.
 - Avoid CSS `filter: blur()` on settled elements; it costs render time (only apply it while animating).
 - Product screens: look at screenshots once per product (contact sheets -> brief.json), never per video. Hotspot boxes are percent of the screen's primary image (raw screenshot, or the flat finished mockup).
+- Second voice engine: `"voice": {"engine": "chatterbox", "lang": "sw"}` runs Chatterbox Multilingual (MIT) from `/Volumes/MacX/Apps/Chatterbox` (`.venv` + `say.py`, env `CHATTERBOX_DIR`), cloning the same sample; use it for Swahili and other non-English videos. Intel Mac: torch is pinned to 2.2.2 there (the last x86 macOS build), chatterbox installed `--no-deps`.
 - The voice engine is the slow part (CPU, Intel Mac). Never invalidate the cache key casually (`chunk_key` in tts.rs).
