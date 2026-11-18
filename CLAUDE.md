@@ -47,6 +47,7 @@ vs sheet <id> [--draft]               # contact sheet PNG of the render, for rev
 vs search audio|images "query"        # Openverse
 vs trends                             # topic ideas
 vs channels / vs post <id> -c <id>    # AutoPost (env AUTOPOST_URL, AUTOPOST_API_KEY)
+vs product [<folder>] [--sheets] [--brief f.json]   # Ads folders; scan one (n id mobile|desktop), contact sheets, store a brief
 vs devices [--json]                   # mockup devices + orientations (mockup-core from ../mockup)
 vs mockup shot.png -d iphone-15-pro -r right   # screenshot -> 3D device PNG with shadow
 cd studio && npx tsc --noEmit         # typecheck
