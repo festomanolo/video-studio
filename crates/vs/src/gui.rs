@@ -393,6 +393,7 @@ fn handle(st: &S, mut req: Request) -> Result<()> {
                 let mut o = product::load_overrides(&dir);
                 if let Some(c) = b["cls"].as_str() {
                     anyhow::ensure!(c == "mobile" || c == "desktop", "cls must be mobile or desktop");
+                    o.cls.insert(id.clone(), c.to_string());
                 let o: product::Overrides = serde_json::from_value(b).context("overrides: { cls: {id: mobile|desktop}, skip: [ids] }")?;
                 anyhow::ensure!(o.cls.values().all(|c| c == "mobile" || c == "desktop"), "cls must be mobile or desktop");
                 product::save_overrides(&dir, &o)
