@@ -241,12 +241,7 @@ impl Voice {
                 let _ = std::fs::remove_file(aiff);
             }
         }
-        // Normalize to the house format: mono, 48 kHz, 16 bit.
-        let tmp = out.with_extension("tmp.wav");
-        util::run_ffmpeg(&["-i", raw.to_str().unwrap(), "-ac", "1", "-ar", "48000", "-c:a", "pcm_s16le", tmp.to_str().unwrap()])?;
-        std::fs::rename(&tmp, out)?;
-        let _ = std::fs::remove_file(raw);
-        Ok(())
+        Self::normalize(out)
     }
 }
 
