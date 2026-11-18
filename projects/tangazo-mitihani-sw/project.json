@@ -8,3 +8,5 @@
   "music": { "query": "upbeat corporate", "volume": 0.08 },
   "product": { "folder": "exams" },
   "caption": "Karatasi za mitihani, kuanzia ombi hadi printa, ndani ya programu moja. Viongozi wanaomba, walimu wanatuma, katibu anachapisha. #shule #walimu #elimu",
+  "scenes": [
+    { "say": "Wiki ya mitihani. Barua pepe zinapotea, flash zinazunguka, na foleni ndefu kwenye printa.", "visual": { "type": "title", "kicker": "Wiki ya mitihani", "title": "Karatasi iko wapi?" } },
