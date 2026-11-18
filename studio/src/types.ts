@@ -37,6 +37,19 @@ export type Visual =
       caption?: string;
       shots?: { src: string; screen: number; orientation: string; w: number; h: number }[];
     }
+  // Product screens from the shared screenshot folder (project `product.folder`); `vs build` fills
+  // `shot` / `mobileShot` / `desktopShot` / `tiles` and each step's `box` (crates/vs/src/product.rs).
+  | {
+      type: 'walkthrough';
+      screen: string;
+      title?: string;
+      badge?: string;
+      numbered?: boolean;
+      steps?: WalkStep[];
+      shot?: ProductShot;
+    }
+  | { type: 'duo'; mobile?: string; desktop?: string; title?: string; mobileShot?: ProductShot; desktopShot?: ProductShot }
+  | { type: 'wall'; screens?: string[]; title?: string; subtitle?: string; tiles?: { id: string; cls: string; src: string; w: number; h: number }[] }
   // trend templates
   | { type: 'hook'; text: string; emoji?: string }
   | { type: 'story'; community?: string; author?: string; title: string; upvotes?: string; comments?: string }
