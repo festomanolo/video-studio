@@ -128,6 +128,11 @@ impl Voice {
             // One process for every chunk: loading the model is the slow part.
             if !todo.is_empty() {
                 let t0 = std::time::Instant::now();
+                self.chatterbox(&todo, s)?;
+                log(format!("  {} chunk(s) in {:.1}s", todo.len(), t0.elapsed().as_secs_f32()));
+            }
+        }
+        let todo: Vec<(String, PathBuf)> = todo.into_iter().filter(|(_, p)| !p.exists()).collect();
         let done = AtomicUsize::new(0);
         let n = todo.len();
         let pool = rayon::ThreadPoolBuilder::new().num_threads(jobs.max(1)).build()?;
