@@ -2,3 +2,7 @@
   "id": "zz-product-test",
   "mode": "explainer",
   "format": "vertical",
+  "theme": "midnight",
+  "product": { "folder": "timetable" },
+  "scenes": [
+    { "say": "Planning a school term takes weeks. Not anymore.", "visual": { "type": "wall", "title": "Your whole school, scheduled", "subtitle": "School Timetable" } },
