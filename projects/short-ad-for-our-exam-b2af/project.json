@@ -16,3 +16,5 @@
       { "cue": "status", "focus": "Status chips", "label": "Live status" } ] } },
     { "say": "Teachers attach the file, set the copies, and send it to the secretary.", "visual": { "type": "walkthrough", "screen": "03-teacher-papers-to-send-m", "title": "Teachers", "steps": [
       { "cue": "copies", "focus": "Print settings", "label": "Copies, paper, sides" },
+      { "cue": "send", "focus": "Send button", "label": "Send to the secretary", "action": "tap" } ] } },
+    { "say": "The secretary works through one queue, and marks each paper printed.", "visual": { "type": "walkthrough", "screen": "08-secretary-print-queue-m", "title": "Secretary", "steps": [
