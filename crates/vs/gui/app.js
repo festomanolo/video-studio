@@ -163,6 +163,17 @@ $('#prod-folder').addEventListener('change', (e) => {
 async function openFolder(name) {
   prod.folder = name;
   $('#prod-body').hidden = !name;
+  if (!name) return;
+  $('#prod-grid').innerHTML = '<p class="muted">Scanning screenshots… (the first scan of a big folder takes a few seconds)</p>';
+  $('#prod-meta').textContent = '';
+  try {
+    const d = await api(`/api/ads/index?folder=${encodeURIComponent(name)}`);
+    if (prod.folder !== name) return;
+    prod.screens = d.screens;
+    prod.brief = d.brief;
+    const saved = store.get(`picked:${name}`, null);
+    prod.picked = new Set((saved || d.screens.map((s) => s.id)).filter((id) => d.screens.some((s) => s.id === id && !s.skip)));
+    renderProduct();
 // ---------------------------------------------------------------- start a job
 $('#composer').addEventListener('submit', async (e) => {
   e.preventDefault();
