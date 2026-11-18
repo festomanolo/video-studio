@@ -88,7 +88,11 @@ impl Voice {
     }
 
     fn chunk_key(&self, text: &str, s: &VoiceSettings) -> String {
-        let settings = format!("{:?}|{}|{}|{}|{}", self.engine, s.timesteps, s.cfg, s.seed, s.clone);
+        let mut settings = format!("{:?}|{}|{}|{}|{}", self.engine, s.timesteps, s.cfg, s.seed, s.clone);
+        // Only non-default engines extend the key, so existing VoxCPM2 chunks stay cached.
+        if self.engine == Engine::Clone && s.is_chatterbox() {
+            settings.push_str(&format!("|chatterbox|{}", s.lang.as_deref().unwrap_or("en")));
+        }
         util::sha(&[text.as_bytes(), self.voice_key.as_bytes(), settings.as_bytes(), b"v2"])
     }
 
