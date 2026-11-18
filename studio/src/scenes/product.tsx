@@ -323,6 +323,8 @@ export const WalkthroughScene: React.FC<{ v: WV }> = ({ v }) => {
         </div>
       )}
 
+      {/* camera viewport: zooms stay inside a rounded window above the captions */}
+      <div style={{ position: 'absolute', inset: 0, clipPath: `inset(${vy}px ${layout.w - vx - vw}px ${layout.h - vy - vh}px ${vx}px round ${u * 3}px)` }}>
       {/* hero angle */}
       {angle && heroLen > 0 && flatIn < 1 && (
         <div style={{ position: 'absolute', left: s.x, top: s.y + headH, width: boxW, height: boxH, perspective: 2000 }}>
