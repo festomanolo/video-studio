@@ -195,6 +195,16 @@ function renderProduct() {
   ].filter(Boolean).join('');
   $('#prod-grid').innerHTML = prod.screens
     .map((s) => {
+      const off = !prod.picked.has(s.id) || s.skip;
+      const hs = (s.hotspots || []).map((h) => {
+        const b = (h.box || []).map((x) => (x > 1.5 ? x : x * 100));
+        return b.length === 4 ? `<i class="hs" style="left:${b[0]}%;top:${b[1]}%;width:${b[2]}%;height:${b[3]}%" title="${esc(h.label)}"></i>` : '';
+      }).join('');
+      return `<div class="pcard${off ? ' off' : ''}${s.skip ? ' skip' : ''}${vis(s) ? '' : ' hide'}" data-id="${esc(s.id)}">
+        <div class="pimg" data-act="pick" title="${s.skip ? 'Hidden from this folder' : off ? 'Click to use in this video' : 'Click to leave out of this video'}"><span class="pin"><img loading="lazy" src="/api/ads/thumb?folder=${encodeURIComponent(prod.folder)}&id=${encodeURIComponent(s.id)}" alt="">${hs}</span><em>${s.n}</em>${s.raw ? '' : '<u>mockup</u>'}</div>
+        <div class="pfoot"><span class="ptitle" title="${esc(s.id)}">${esc(s.title || s.id)}</span>
+          <button type="button" class="cls ${s.cls}" data-act="cls" title="Click to switch mobile/desktop">${s.cls === 'mobile' ? 'Mobile' : 'Desktop'}</button>
+          <button type="button" class="x" data-act="skip" title="${s.skip ? 'Restore' : 'Hide from this folder (saved)'}">${s.skip ? '↺' : '×'}</button></div>
 // ---------------------------------------------------------------- start a job
 $('#composer').addEventListener('submit', async (e) => {
   e.preventDefault();
