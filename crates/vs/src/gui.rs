@@ -401,7 +401,7 @@ fn handle(st: &S, mut req: Request) -> Result<()> {
                     } else {
                         o.skip.remove(&id);
                     }
-                anyhow::ensure!(o.cls.values().all(|c| c == "mobile" || c == "desktop"), "cls must be mobile or desktop");
+                }
                 product::save_overrides(&dir, &o)
             })();
             match r {
