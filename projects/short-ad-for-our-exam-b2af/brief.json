@@ -104,3 +104,15 @@
         { "label": "Greeting", "box": [5, 8, 90, 10] },
         { "label": "Blocking alert", "box": [6, 21, 88, 10] },
         { "label": "Print queue", "box": [6, 35, 88, 18] },
+        { "label": "Supplies", "box": [6, 56, 88, 18] }
+      ]
+    },
+    "08-secretary-print-queue-m": {
+      "title": "Print queue",
+      "shows": "Phone print queue of exam papers in due order with copies, notes and Download, Mark received and Mark printed buttons.",
+      "hotspots": [
+        { "label": "Next job", "box": [7, 24, 86, 34] },
+        { "label": "Download", "box": [9, 46, 83, 6] },
+        { "label": "Mark printed", "box": [9, 51, 39, 7] }
+      ]
+    },
