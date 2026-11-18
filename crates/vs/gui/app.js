@@ -256,6 +256,12 @@ $('#composer').addEventListener('submit', async (e) => {
       device: $('#device').value || 'galaxy-s24-ultra',
       orientation: $('#orientation').value || 'right',
     };
+    if (prod.folder) {
+      const show = segVal('show') || 'both';
+      const screens = prod.screens.filter((s) => !s.skip && prod.picked.has(s.id) && (show === 'both' || s.cls === show)).map((s) => s.id);
+      if (!screens.length) throw new Error('Pick at least one screen (or set Product screens to None)');
+      body.product = { folder: prod.folder, show, purpose: segVal('purpose') || 'ad', screens };
+    }
     const { id } = await api('/api/jobs', { method: 'POST', body: JSON.stringify(body) });
     watch(id);
     loadJobs();
