@@ -4,6 +4,7 @@ mod mockup;
 mod openverse;
 mod pipeline;
 mod post;
+mod product;
 mod project;
 mod trends;
 mod tts;
