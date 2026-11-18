@@ -77,6 +77,13 @@ pub struct VoiceSettings {
     pub engine: Option<String>,
     /// Language for engines that need one (chatterbox): "sw", "en", "fr"... Default "en".
     #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub lang: Option<String>,
+}
+
+impl VoiceSettings {
+    pub fn is_chatterbox(&self) -> bool {
+        self.engine.as_deref().map(|e| e.eq_ignore_ascii_case("chatterbox")).unwrap_or(false)
+    }
 }
 
 fn default_clone() -> String {
