@@ -283,6 +283,32 @@ fn main() -> Result<()> {
                 println!("{} ({w}x{h})", dest.display());
             }
         }
+        Cmd::Product { folder, sheets, brief } => match folder {
+            None => {
+                println!("{}", product::ads_root().display());
+                for f in gui::ads_folders()? {
+                    println!("  {:28} {:>4} images{}", f["name"].as_str().unwrap_or(""), f["images"], if f["brief"].as_bool() == Some(true) { "  brief ✓" } else { "" });
+                }
+            }
+            Some(name) => {
+                let dir = product::folder_path(&name)?;
+                if let Some(b) = brief {
+                    let v: serde_json::Value = serde_json::from_slice(&std::fs::read(&b)?).context("brief must be JSON")?;
+                    product::store_brief(&dir, &v)?;
+                    println!("brief stored: {}", product::brief_path(&dir).display());
+                }
+                let idx = product::scan(&dir)?;
+                let brief = product::load_brief(&dir);
+                println!("{}", product::summary(&idx, brief.as_ref(), None));
+                println!("brief: {}", if brief.is_some() { product::brief_path(&dir).display().to_string() } else { "none yet".into() });
+                if sheets {
+                    let list: Vec<&product::Screen> = idx.screens.iter().filter(|s| !s.skip).collect();
+                    for (p, ns) in product::sheets(&dir, &list)? {
+                        println!("sheet {} -> screens {:?}", p.display(), ns);
+                    }
+                }
+            }
+        },
         Cmd::Devices { json } => {
             let d = mockup::devices();
             if json {
