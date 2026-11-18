@@ -191,8 +191,30 @@
       "cue": "nakala",
       "focus": "Print settings",
       "label": "Nakala, karatasi, pande",
-      { "cue": "hali", "focus": "Status chips", "label": "Hali papo hapo" } ] } },
-    { "say": "Walimu wanaambatisha faili, wanaweka idadi ya nakala, kisha wanaituma kwa katibu.", "visual": { "type": "walkthrough", "screen": "03-teacher-papers-to-send-m", "title": "Walimu", "steps": [
+      "box": [
+       0.09000000357627869,
+       0.5199999809265137,
+       0.8199999928474426,
+       0.07999999821186066
+      ]
+     },
+     {
+      "cue": "wanaituma",
+      "focus": "Send button",
+      "label": "Tuma kwa katibu",
+      "action": "tap",
+      "box": [
+       0.09000000357627869,
+       0.699999988079071,
+       0.8199999928474426,
+       0.07000000029802322
+      ]
+     }
+    ],
+    "shot": {
+     "angles": [
+      {
+       "h": 1393,
       { "cue": "nakala", "focus": "Print settings", "label": "Nakala, karatasi, pande" },
       { "cue": "wanaituma", "focus": "Send button", "label": "Tuma kwa katibu", "action": "tap" } ] } },
     { "say": "Katibu anafanya kazi kwenye foleni moja, na kuweka alama kila karatasi iliyochapishwa.", "visual": { "type": "walkthrough", "screen": "08-secretary-print-queue-m", "title": "Katibu", "steps": [
