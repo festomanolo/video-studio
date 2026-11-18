@@ -287,7 +287,29 @@
      "flat": {
       "h": 2880,
       "src": "p/tangazo-mitihani-sw/product/8a1651e14c3495d4a3b9.png",
-    { "say": "Ni programu ileile, kwenye kompyuta ya ofisini na kwenye simu yako.", "visual": { "type": "duo", "desktop": "08-secretary-print-queue", "mobile": "07-secretary-home-m", "title": "Simu na kompyuta" } },
-    { "say": "Acha kuhangaika na karatasi za mitihani. Omba onyesho la bure kwa shule yako leo.", "visual": { "type": "outro", "title": "Acha kuhangaika na karatasi", "cta": "Omba onyesho la bure" } }
+      "w": 1417
+     },
+     "id": "08-secretary-print-queue-m",
+     "title": "Print queue"
+    }
+   }
+  },
+  {
+   "say": "Ni programu ileile, kwenye kompyuta ya ofisini na kwenye simu yako.",
+   "visual": {
+    "type": "duo",
+    "desktop": "08-secretary-print-queue",
+    "mobile": "07-secretary-home-m",
+    "title": "Simu na kompyuta",
+    "mobileShot": {
+     "angles": [],
+     "cls": "mobile",
+     "flat": {
+      "h": 1920,
+      "src": "p/tangazo-mitihani-sw/product/9748a1daa23f3941bd19.png",
+      "w": 944
+     },
+     "id": "07-secretary-home-m",
+     "title": "Secretary home"
   ]
 }
