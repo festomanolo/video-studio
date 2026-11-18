@@ -80,3 +80,15 @@
       ]
     },
     "05-teacher-ready-to-submit-m": {
+      "title": "Ready to submit",
+      "shows": "Phone view of uploaded exam papers ready to submit with copies, paper size and a send button.",
+      "hotspots": [
+        { "label": "Uploaded file", "box": [9, 23, 82, 9] },
+        { "label": "Print settings", "box": [9, 34, 82, 8] },
+        { "label": "Send button", "box": [9, 51, 82, 7] }
+      ]
+    },
+    "06-teacher-submitted": {
+      "title": "Paper sent",
+      "shows": "Phone view after sending: papers move to the Sent list marked With secretary, with a notification badge.",
+      "hotspots": [
