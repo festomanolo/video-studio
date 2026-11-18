@@ -153,6 +153,16 @@ async function loadFolders() {
   const last = store.get('productFolder', '');
   if (last && (d.folders || []).some((f) => f.name === last)) {
     sel.value = last;
+    openFolder(last);
+  }
+}
+$('#prod-folder').addEventListener('change', (e) => {
+  store.set('productFolder', e.target.value);
+  openFolder(e.target.value);
+});
+async function openFolder(name) {
+  prod.folder = name;
+  $('#prod-body').hidden = !name;
 // ---------------------------------------------------------------- start a job
 $('#composer').addEventListener('submit', async (e) => {
   e.preventDefault();
