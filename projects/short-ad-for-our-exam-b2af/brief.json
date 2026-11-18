@@ -9,3 +9,15 @@
       "hotspots": [
         { "label": "Request a paper", "box": [66, 9, 17, 7] },
         { "label": "Requested papers", "box": [35, 16, 48, 27] },
+        { "label": "Status chips", "box": [67, 16, 12, 26] }
+      ]
+    },
+    "03-teacher-papers-to-send": {
+      "title": "Teacher papers to send",
+      "shows": "Desktop list of papers a teacher must send: upload the file, set copies, paper and sides, then send to the secretary.",
+      "hotspots": [
+        { "label": "Choose exam paper", "box": [35, 17, 46, 7] },
+        { "label": "Waiting for file", "box": [70, 13, 11, 5] },
+        { "label": "Print settings", "box": [35, 36, 46, 7] },
+        { "label": "Send button", "box": [35, 46, 46, 7] }
+      ]
