@@ -6,3 +6,12 @@
   "theme": "midnight",
   "voice": { "timesteps": 10, "clone": "fast" },
   "music": { "query": "upbeat corporate", "volume": 0.08 },
+  "product": { "folder": "exams" },
+  "caption": "Exam papers, from request to printer, in one app. Leaders request, teachers send, the secretary prints. #schools #teachers #edtech",
+  "scenes": [
+    { "say": "Exam week. Lost emails, U S B sticks, and a queue at the printer.", "visual": { "type": "title", "kicker": "Exam week", "title": "Where's that paper?" } },
+    { "say": "Class Roll moves every exam paper from request to printer, in one app.", "visual": { "type": "wall", "title": "Request. Send. Print.", "subtitle": "Class Roll" } },
+    { "say": "Leaders request a paper, then watch its status update live.", "visual": { "type": "walkthrough", "screen": "01-leader-papers-requested-m", "title": "Leaders", "steps": [
+      { "cue": "request", "focus": "Request a paper", "label": "Request a paper", "action": "tap" },
+      { "cue": "status", "focus": "Status chips", "label": "Live status" } ] } },
+    { "say": "Teachers attach the file, set the copies, and send it to the secretary.", "visual": { "type": "walkthrough", "screen": "03-teacher-papers-to-send-m", "title": "Teachers", "steps": [
