@@ -166,6 +166,12 @@ impl Voice {
             .collect()
     }
 
+    /// Chatterbox Multilingual (`/Volumes/MacX/Apps/Chatterbox`, env CHATTERBOX_DIR): all chunks in one run.
+    fn chatterbox(&self, todo: &[(String, PathBuf)], s: &VoiceSettings) -> Result<()> {
+        let dir = std::env::var("CHATTERBOX_DIR").map(PathBuf::from).unwrap_or_else(|_| PathBuf::from("/Volumes/MacX/Apps/Chatterbox"));
+        let py = dir.join(".venv/bin/python");
+    }
+
     fn synthesize(&self, text: &str, s: &VoiceSettings, out: &Path) -> Result<()> {
         let raw = out.with_extension("raw.wav");
         match self.engine {
