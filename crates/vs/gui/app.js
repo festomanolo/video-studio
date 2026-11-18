@@ -143,6 +143,16 @@ async function loadDevices() {
     : '<p class="muted">Mockup app not found. Set MOCKUP_DIR to its folder.</p>';
 }
 
+// ---------------------------------------------------------------- product folder (shared with the mockup app)
+const prod = { folder: '', screens: [], picked: new Set(), brief: null };
+async function loadFolders() {
+  const d = await api('/api/ads').catch((e) => ({ folders: [], error: e.message }));
+  $('#prod-root').textContent = d.error ? d.error : d.root || '';
+  const sel = $('#prod-folder');
+  sel.innerHTML = '<option value="">None: no product folder</option>' + (d.folders || []).map((f) => `<option value="${esc(f.name)}">${esc(f.name)} · ${f.images} images${f.brief ? ' · brief ✓' : ''}</option>`).join('');
+  const last = store.get('productFolder', '');
+  if (last && (d.folders || []).some((f) => f.name === last)) {
+    sel.value = last;
 // ---------------------------------------------------------------- start a job
 $('#composer').addEventListener('submit', async (e) => {
   e.preventDefault();
