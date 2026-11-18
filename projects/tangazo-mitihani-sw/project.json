@@ -167,8 +167,30 @@
        "o": "left",
        "src": "p/tangazo-mitihani-sw/product/7c86b977241563aa38dd.png",
        "w": 2000
-    { "say": "Viongozi wanaomba karatasi, kisha wanaona hali yake ikibadilika papo hapo.", "visual": { "type": "walkthrough", "screen": "01-leader-papers-requested-m", "title": "Viongozi", "steps": [
-      { "cue": "wanaomba", "focus": "Request a paper", "label": "Omba karatasi", "action": "tap" },
+      }
+     ],
+     "cls": "mobile",
+     "flat": {
+      "h": 2880,
+      "src": "p/tangazo-mitihani-sw/product/f58523ccb105066e235b.png",
+      "w": 1417
+     },
+     "id": "01-leader-papers-requested-m",
+     "title": "Papers I requested"
+    }
+   }
+  },
+  {
+   "say": "Walimu wanaambatisha faili, wanaweka idadi ya nakala, kisha wanaituma kwa katibu.",
+   "visual": {
+    "type": "walkthrough",
+    "screen": "03-teacher-papers-to-send-m",
+    "title": "Walimu",
+    "steps": [
+     {
+      "cue": "nakala",
+      "focus": "Print settings",
+      "label": "Nakala, karatasi, pande",
       { "cue": "hali", "focus": "Status chips", "label": "Hali papo hapo" } ] } },
     { "say": "Walimu wanaambatisha faili, wanaweka idadi ya nakala, kisha wanaituma kwa katibu.", "visual": { "type": "walkthrough", "screen": "03-teacher-papers-to-send-m", "title": "Walimu", "steps": [
       { "cue": "nakala", "focus": "Print settings", "label": "Nakala, karatasi, pande" },
