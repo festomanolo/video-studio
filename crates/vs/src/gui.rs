@@ -936,7 +936,7 @@ fn ads_index(folder: &str) -> Result<Value> {
                 "angles": s.shots.iter().filter_map(|x| x.angle.clone()).collect::<Vec<_>>(),
                 "file": s.primary_shot().file,
                 "title": b.and_then(|b| b["title"].as_str()),
-                "hotspots": b.and_then(|b| b["hotspots"].as_array()).map(|a| a.len()).unwrap_or(0),
+                "hotspots": b.and_then(|b| b["hotspots"].as_array()).cloned().unwrap_or_default(),
             })
         })
         .collect();
