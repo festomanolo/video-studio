@@ -62,6 +62,15 @@ The host is the owner's talking clip (`studio/src/avatar/VideoAvatar.tsx`, frame
 - `mockup` { screens: ["path.png", ...], device?: "galaxy-s24-ultra", orientations?: ["right","portrait","left"], caption? }: **use whenever the user uploaded screenshots of an app or website.** `vs build` renders each screen into a real 3D device (13 devices from the mockup app: `vs devices`; phones/tablets have portrait/landscape/right/left, laptops and iMac front/right/left) and the scene floats it in, pushes the camera in and whips between screens/angles. Several screens: one angle each, cycling; one screen: every listed angle. Paths are relative to studio/public, to the project dir, or absolute. Give it ~3–4 s per screen of narration. Prefer it over `device` for real screenshots.
 - `outro` { title, cta?, handle? }
 
+### Product videos (screens from the shared folder)
+Product screenshots live in `/Volumes/MacX/Ads/<product>/` (env `VS_ADS_DIR`), shared with the mockup app: raw screenshots and/or finished mockups (`<screen>-<device>-<angle>.png`). Set `"product": { "folder": "<product>" }` on the project, then name screens by id (`vs product <folder>` lists `n id mobile|desktop`; every angle of one screen is grouped under one id).
+- **Look at screens once per product, never per video.** `<folder>/.studio/brief.json` holds what each screen shows and its hotspot boxes. If it exists, use it and open no images. If it doesn't, `vs product <folder> --sheets` writes contact sheets (8 phones or 6 desktops per ~1.5k-token image, numbered); read only those, write the brief (`{product, oneLiner, audience, screens: {<id>: {title, shows, hotspots: [{label, box: [x,y,w,h] percent of the image in its cell]}]}}}`), and store it with `vs product <folder> --brief file.json`.
+- `walkthrough` { screen, title?, badge? ("NEW"), numbered?, steps: [{ cue, focus, label?, action? }] }: the screen enters as a tilted 3D device, settles flat, then on each `cue` word the camera glides to `focus` (a hotspot label from the brief, or [x,y,w,h] percent), a spotlight dims the rest, a callout chip shows `label`, and `action` adds a finger tap (`tap`, mobile) or a gliding cursor click (`click`/`point`, desktop). 1-3 steps per scene, ~1.2 s apart at least. The workhorse of product videos: one idea per scene.
+- `duo` { desktop, mobile, title? }: the laptop/iMac and the phone together ("works everywhere").
+- `wall` { title, subtitle?, screens? }: a tilted, scrolling wall of the product's screens behind a headline. A strong opener (defaults to the project's screens).
+- Format: vertical suits phone screens; use landscape when most screens are desktop.
+- Purpose shapes the script: ad (pain → wall → 2-3 highlights → duo → CTA), feature tour, tutorial / support (numbered tap/click steps in real order), onboarding / staff training, what's new (`badge: "NEW"`), pitch (stat/compare → outcomes).
+
 ### Trend visuals
 - `hook` { text, emoji? }: slam-in opener with a boom
 - `quiz` { question, options: [2-4], answer: index, countdown?: 3 }: the voice reads the question; countdown + reveal are added after it
