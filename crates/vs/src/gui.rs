@@ -569,7 +569,10 @@ fn script_phase(st: &S, job: &str, project: &str, prompt: &str, b: &Value) -> bo
     }
     let pj = st.root.join("projects").join(project).join("project.json");
     match std::fs::read_to_string(&pj).ok().and_then(|s| serde_json::from_str::<Value>(&s).ok()) {
-        Some(_) => {
+        Some(mut pv) => {
+            if let Some(folder) = b["product"]["folder"].as_str().filter(|f| !f.is_empty()) {
+                after_product_script(st, job, project, folder, &pj, &mut pv);
+            }
             st.push(job, "project", project.to_string());
             true
         }
