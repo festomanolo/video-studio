@@ -36,6 +36,8 @@ export type Theme = Palette & {
   name: string;
   dark: boolean;
   line: string;
+  /** Text colour that reads on `accent` (dark on yellow/lime, white on blue/red). */
+  onAccent: string;
   style: Style & { id: string; bodyFont: string; displayFont: string };
   /** prism-react-renderer token colours */
   code: { plain: string; keyword: string; string: string; number: string; comment: string; fn: string; type: string; punct: string; op: string };
