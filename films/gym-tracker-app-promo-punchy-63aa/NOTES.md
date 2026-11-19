@@ -104,3 +104,6 @@ table re-flows from `public/voice/dur.json` (copy new takes there).
 
 ## Final review (independent subagent, one round: draft)
 
+Verdict on the first render was "ship after fixes". Fixed, then re-rendered and re-checked on frames and audio:
+1. S3 end stop 66% split the "16.8 tonnes / Lifted this month" read-out → fling 96, settle 91, scrub to 84.
+2. S4 reticle box sat ~25px left of the Half marathon card → `IMG_CARD` re-measured from the render; box now centred.
