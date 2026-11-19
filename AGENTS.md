@@ -9,6 +9,8 @@ AI videos made from React frames, narrated in the owner's cloned voice. Two outp
 
 To make a video, follow `.claude/skills/make-video/SKILL.md`, unless the content fits a skill engine better (below).
 
+## Skill engines and craft layers (`skills.json`)
+
 To make a video, follow `.claude/skills/make-video/SKILL.md`.
 
 ## Layout
