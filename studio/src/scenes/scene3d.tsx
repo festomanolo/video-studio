@@ -245,7 +245,7 @@ export const Scene3D: React.FC<{ v: V3 }> = ({ v }) => {
   // Canvas covers the stage band; text sits above (vertical) or left (landscape).
   const textTop = layout.vertical;
   // Portrait: the horizontal field of view is narrow, so pull back (hero is tall already).
-  const far = textTop && preset !== 'hero' ? 1.55 : 1;
+  const far = textTop ? (preset !== 'hero' ? 1.55 : aspect > 1 ? 1.12 + 0.12 * Math.min(1, aspect - 1) : 1) : 1;
   return (
     <AbsoluteFill style={{ opacity: out }}>
       <AbsoluteFill style={{ background: `radial-gradient(70% 55% at 50% ${textTop ? 58 : 50}%, ${theme.bg2} 0%, transparent 75%)` }} />
