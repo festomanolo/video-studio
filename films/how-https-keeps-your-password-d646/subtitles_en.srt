@@ -30,3 +30,8 @@ Both end up with the same key.
 00:00:14,525 --> 00:00:16,900
 Someone listening can't rebuild it.
 
+9
+00:00:17,250 --> 00:00:19,068
+That's what the padlock means.
+
+10
