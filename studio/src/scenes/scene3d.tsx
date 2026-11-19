@@ -249,7 +249,7 @@ export const Scene3D: React.FC<{ v: V3 }> = ({ v }) => {
   return (
     <AbsoluteFill style={{ opacity: out }}>
       <AbsoluteFill style={{ background: `radial-gradient(70% 55% at 50% ${textTop ? 58 : 50}%, ${theme.bg2} 0%, transparent 75%)` }} />
-      <ThreeCanvas width={width} height={height} camera={{ fov: textTop ? 42 : 34, position: [0, 0, 6] }} gl={{ antialias: true, preserveDrawingBuffer: true }} style={{ position: 'absolute', inset: 0, transform: textTop ? `translateY(${height * 0.07}px)` : `translateX(${width * 0.14}px)` }}>
+      <ThreeCanvas width={width} height={height} camera={{ fov: textTop ? 42 : 34, position: [0, 0, 6] }} gl={{ antialias: true, preserveDrawingBuffer: true }} style={{ position: 'absolute', inset: 0, transform: textTop ? `translateY(${height * (preset === 'hero' ? -0.03 : 0.07)}px)` : `translateX(${width * 0.14}px)` }}>
         <Far.Provider value={far}>
           {preset === 'hero' && <Hero t={t} th={theme} tex={tex} aspect={aspect} />}
           {preset === 'orbit' && <Orbit t={t} th={theme} />}
