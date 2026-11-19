@@ -194,6 +194,8 @@ impl Voice {
         }
         Ok(())
     }
+
+    /// The chunk time-stretched by `tempo` (pitch kept), cached next to it; the chunk itself when tempo is ~1.
     }
 
     /// Normalize `<out>.raw.wav` to the house format: mono, 48 kHz, 16 bit, at `out`.
