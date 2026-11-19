@@ -113,6 +113,7 @@ export const S4Timers: React.FC<{ dur: number }> = ({ dur }) => {
           </div>
         )}
       </AbsoluteFill>
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 1300, bottom: 0, background: 'linear-gradient(180deg, rgba(3,5,12,0) 0%, rgba(3,5,12,0.82) 45%, rgba(3,5,12,0.92) 100%)', opacity: interpolate(frame, [LOCK_END, LOCK_END + 12], [0, 1], clamp) }} />
       <div style={{ position: 'absolute', left: 0, right: 0, top: 1580, textAlign: 'center', color: T.ink }}>
         <div style={{ ...type(92, 780), fontFamily: T.font, letterSpacing: '-0.035em' }}>
           <TextReveal text="Timed to the second" by="word" variant="rise" start={LOCK_END + 8} each={18} gap={4} />
