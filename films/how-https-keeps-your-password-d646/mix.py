@@ -26,3 +26,17 @@ def marker(dur, length, kind, pen, z=1.):
     v = np.ones(n) * 1.2 if kind == 'dash' else 1 - .8 * np.cos(2 * np.pi * u)
     a = (v / 1.8) ** .8 * np.minimum(1, u * d / .006) * np.minimum(1, (1 - u) * d / .012)
     br = {'orange': 1.12, 'blue': .92}.get(pen, 1.)
+    x = (band(n, 2200 * br, 7500 * br) * (.55 + .45 * v / 1.8) + band(n, 500 * br, 1500 * br) * .45) * a
+    if kind != 'dash' and length > 140 and rng.random() < .25:              # dry-erase squeak
+        s0 = rng.uniform(.15, .5) * d; sd = min(d - s0, rng.uniform(.06, .14))
+        if sd > .03:
+            m = int(sd * SR); ts = np.arange(m) / SR; f = rng.uniform(1500, 2500) * br * (1 + .03 * np.sin(2 * np.pi * 10 * ts))
+            sq = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * ts / sd) ** 1.5 * .3
+            i0 = int(s0 * SR); x[i0:i0 + m] += sq[:len(x) - i0]
+    k = int(.004 * SR); x[:k] += bp(rng.standard_normal(k), 2500, 6500) * np.linspace(1, 0, k) * 1.4
+    return x * .32 * min(1.3, z ** .5)
+def eraser(d):
+    n = int(d * SR); t = tt(d)
+    x = bp(rng.standard_normal(n), 250, 2600) * .6 + bp(rng.standard_normal(n), 2500, 6000) * .15
+    return x * (.45 + .55 * np.abs(np.sin(np.pi * t / d * 5))) * np.minimum(1, t / .04) * np.minimum(1, (d - t) / .06) * .5
+def whoosh(d, v=1.):
