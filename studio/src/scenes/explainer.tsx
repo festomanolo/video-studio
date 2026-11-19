@@ -440,7 +440,7 @@ export const StatScene: React.FC<{ v: V<'stat'> }> = ({ v }) => {
       <Sfx at={land} name="impact" volume={0.3} />
       <Stage>
         <div style={{ textAlign: 'center' }}>
-          <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: layout.u * 22, letterSpacing: '-0.06em', color: theme.accent, lineHeight: 1, fontVariantNumeric: 'tabular-nums', transform: `scale(${pulse})` }}>{shown}</div>
+          <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: layout.u * 22, letterSpacing: '-0.06em', color: theme.accent, lineHeight: 1, fontVariantNumeric: 'tabular-nums', transform: `scale(${pulse})`, ...display(theme) }}>{shown}</div>
           <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: layout.u * 4.6, color: theme.ink, marginTop: layout.u * 2 }}>{v.label}</div>
           {v.sub && <div style={{ fontFamily: SANS, fontSize: layout.u * 3, color: theme.muted, marginTop: layout.u }}>{v.sub}</div>}
         </div>
@@ -524,7 +524,7 @@ export const OutroScene: React.FC<{ v: V<'outro'> }> = ({ v }) => {
       <Confetti at={10} colors={[theme.accent, theme.accent2, '#ffffff']} count={40} y={layout.stage.y + layout.stage.h * 0.55} spread={0.8} />
       <Stage>
         <div style={{ textAlign: 'center' }}>
-          <div style={{ fontFamily: SANS, fontWeight: 850, fontSize: layout.u * 7.5, color: theme.ink, letterSpacing: '-0.04em', lineHeight: 1.02 }}>{v.title}</div>
+          <div style={{ fontFamily: SANS, fontWeight: 850, fontSize: layout.u * 7.5, color: theme.ink, letterSpacing: '-0.04em', lineHeight: 1.02, ...display(theme) }}>{v.title}</div>
           {v.cta && (
             <div
               style={{
