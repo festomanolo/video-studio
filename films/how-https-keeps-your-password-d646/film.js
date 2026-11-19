@@ -137,8 +137,8 @@ export async function build() {
   const cam = new W.Camera([
     [0, 930, 830, 1.5],
     [wt(s1, 'password', 1) - .2, 925, 850, 1.42, 0, 's'],                // slow push on the phone
-    [wt(s1, 'watch'), 1200, 1000, zA, 0, 'io'],                           // pull back: the whole café line
-    [VO.s02 + .2, 1200, 1010, zA * 1.02, 0, 'l'],
+    [wt(s1, 'watch'), 1200, 960, zA, 0, 'io'],                           // pull back: the whole café line
+    [VO.s02 + .2, 1200, 970, zA * 1.02, 0, 'l'],
     [wt(s2, 'website'), 1300, 1750, zA * .98, -.015, 'io'],               // ride the blue line down
     [wt(s2, 'key', 1) + .2, 1200, 2390, zA, 0, 'io'],
     [VO.s03 + dur.s03 + .1, 1200, 2420, zA * 1.06, 0, 's'],               // hold and slow push: read the exchange
