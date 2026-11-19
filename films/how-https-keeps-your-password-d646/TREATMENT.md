@@ -18,3 +18,13 @@
 3. **A proof**: the question "can they read it?" at the top, the board fills down with steps, last step boxed "NO". Too static for vertical, reads like a slide.
 
 Chose 1: one spine (password journey), and the ending echoes the opening (the same line, the same eavesdropper, a different result).
+
+## Logline and arc
+
+A password crosses café Wi-Fi in plain sight; two machines agree on a secret over the same open line; the password crosses again, and the eavesdropper sees only scribbles.
+Setup (exposed) → turn (key exchange, padlock) → ending (same journey, gibberish).
+
+## Benchmark
+
+- **minutephysics**: one sentence = one drawing, simplest geometry. Learn: economy. Don't take: drawings, hand.
+- **RSA Animate**: continuous board, camera travels instead of cutting. Learn: regions and camera rides. Don't take: characters, hand, look.
