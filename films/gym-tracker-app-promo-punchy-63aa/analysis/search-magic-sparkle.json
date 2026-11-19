@@ -41,3 +41,46 @@
       "license_label": "Creative Commons 0",
       "description": "Celesta chime: bell notes cascading down two octaves and settling on a soft chord, with echo. For notifications, magic and fairy-tale moments. Open its preset in Chisper, a free browser synth, play it and tweak it to your needs: https://chisper.qvantor.org/?preset=e9dfe6c7-b17a-4d1c-9fa7-0a48dcfa4443",
       "rating": null,
+      "rating_count": null
+    },
+    {
+      "id": "fs:609390",
+      "title": "old timey magic.wav",
+      "author": "jcookvoice",
+      "duration_seconds": 1.99692,
+      "preview_url": "https://cdn.freesound.org/previews/609/609390_9341034-hq.mp3",
+      "downloads": 832,
+      "page_url": "https://freesound.org/people/jcookvoice/sounds/609390/",
+      "license_label": "Creative Commons 0",
+      "description": "manipulated sounds of a fisher price xylophone - resonant filter audio Technica mic",
+      "rating": 4.8,
+      "rating_count": 16
+    },
+    {
+      "id": "fs:473762",
+      "title": "54.Magia.wav",
+      "author": "Kriptonauta001",
+      "duration_seconds": 0.936145,
+      "preview_url": "https://cdn.freesound.org/previews/473/473762_8505589-hq.mp3",
+      "downloads": 169,
+      "page_url": "https://freesound.org/people/Kriptonauta001/sounds/473762/",
+      "license_label": "Creative Commons 0",
+      "description": "Sonido de magia",
+      "rating": null,
+      "rating_count": null
+    },
+    {
+      "id": "fs:710735",
+      "title": "wink dink",
+      "author": "Justjooning",
+      "duration_seconds": 1.65984,
+      "preview_url": "https://cdn.freesound.org/previews/710/710735_15407131-hq.mp3",
+      "downloads": 684,
+      "page_url": "https://freesound.org/people/Justjooning/sounds/710735/",
+      "license_label": "Creative Commons 0",
+      "description": "winky dinky",
+      "rating": 4.9,
+      "rating_count": 11
+    }
+  ]
+}
