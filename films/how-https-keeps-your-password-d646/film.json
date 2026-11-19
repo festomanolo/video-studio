@@ -9,3 +9,6 @@
   "options": {
     "length": "25",
     "style": "whiteboard"
+  },
+  "prompt": "How HTTPS keeps your password secret: from typing it on public Wi-Fi to the padlock, the key exchange in plain words, and why an eavesdropper only sees gibberish. Test video."
+}
