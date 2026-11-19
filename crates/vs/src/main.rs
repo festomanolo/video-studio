@@ -261,8 +261,12 @@ fn main() -> Result<()> {
             } else {
                 vec![("001".into(), src)]
             };
-            anyhow::ensure!(!lines.is_empty(), "nothing to say");
-            let voice = tts::Voice::with_sample(Engine::Clone, &root.join(".cache"), sample.as_deref())?;
+            anyhow::ensure!(!items.is_empty(), "nothing to say");
+            for (id, _) in &items {
+                anyhow::ensure!(!id.is_empty() && !id.contains(['/', '\\']) && id != ".." && id != ".", "bad line id {id:?}");
+            }
+            let lines: Vec<Option<String>> = items.iter().map(|(_, t)| Some(t.clone())).collect();
+            let voice = tts::Voice::with_sample(if draft { Engine::Draft } else { Engine::Clone }, &root.join(".cache"), sample.as_deref())?;
             let settings = project::VoiceSettings { timesteps, engine, lang, sample, ..Default::default() };
             let bufs = voice.narrate(&lines, &settings, 1)?;
             let gap = vec![0.0f32; (audio::SR as u64 * pause as u64 / 1000) as usize];
@@ -277,6 +281,17 @@ fn main() -> Result<()> {
             }
             audio::write_mono(&out, &all)?;
             util::log(format!("wrote {}", out.display()));
+            if let Some(dir) = split {
+                std::fs::create_dir_all(&dir)?;
+                let mut dur = serde_json::Map::new();
+                for ((id, _), b) in items.iter().zip(&bufs) {
+                    let b = b.as_deref().unwrap_or(&[]);
+                    audio::write_mono(&dir.join(format!("{id}.wav")), b)?;
+                    dur.insert(id.clone(), serde_json::json!((b.len() as f64 / audio::SR as f64 * 1000.0).round() / 1000.0));
+                }
+                std::fs::write(dir.join("dur.json"), serde_json::to_string_pretty(&dur)? + "\n")?;
+                util::log(format!("wrote {} takes + dur.json into {}", items.len(), dir.display()));
+            }
         }
         Cmd::Search { kind, query } => {
             let root = util::root()?;
