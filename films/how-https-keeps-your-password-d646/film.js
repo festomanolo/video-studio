@@ -81,7 +81,7 @@ export async function build() {
   D(B, wifi(1075, 560), .7, wt(s1, 'Wi-Fi', 1) + .15);
   D(K, [W.roundRect(PH.x, PH.y, PH.w, PH.h, 30, { w: 10 }), W.line(PH.x + 80, PH.y + PH.h - 30, PH.x + 140, PH.y + PH.h - 30, { w: 8 })], wt(s1, 'Wi-Fi', 1) + .05, wt(s1, 'type', 1));
   D(K, W.roundRect(PH.x + 18, PH.y + 140, PH.w - 36, 70, 12, { w: 6 }), wt(s1, 'type', 1) + .02, wt(s1, 'your', 1));
-  D(O, T(PW, PH.x + PH.w / 2, PH.y + 192, { h: 30, align: 'center' }), wt(s1, 'your'), wt(s1, 'password', 1));
+  D(O, T(PW, PH.x + PH.w / 2, PH.y + 188, { h: 22, align: 'center' }), wt(s1, 'your'), wt(s1, 'password', 1));
   D(K, [...W.rect(SV.x, SV.y, SV.w, SV.h, { w: 10 }), ...[0, 1, 2].flatMap(i => [W.line(SV.x + 30, SV.y + 80 + i * 110, SV.x + 150, SV.y + 80 + i * 110, { w: 7 }), W.circle(SV.x + 185, SV.y + 80 + i * 110, 9, { w: 7 })])],
     wt(s1, 'and'), wt(s1, 'network', 1));
   D(K, [T('you', PH.x + PH.w / 2, PH.y + PH.h + 70, { h: 44, align: 'center' }), T('site', SV.x + SV.w / 2, SV.y + SV.h + 70, { h: 44, align: 'center' })], wt(s1, 'network', 1) + .05, wt(s1, 'watch'));
