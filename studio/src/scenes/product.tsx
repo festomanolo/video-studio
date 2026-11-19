@@ -2,6 +2,7 @@ import React from 'react';
 import { Img, staticFile } from 'remotion';
 import { useScene, useStudio } from '../context';
 import { SANS } from '../fonts';
+import { display } from '../theme';
 import { E, mix, prog, spr, SPR } from '../lib/anim';
 import { Sfx } from '../effects/Sfx';
 import type { ProductShot, Visual, WalkStep } from '../types';
@@ -258,7 +259,7 @@ export const WalkthroughScene: React.FC<{ v: WV }> = ({ v }) => {
         }}
       >
         {v.numbered && (
-          <span style={{ width: u * 4.6, height: u * 4.6, borderRadius: 99, background: theme.accent, color: '#fff', display: 'grid', placeItems: 'center', fontSize: u * 2.6, fontWeight: 800 }}>
+          <span style={{ width: u * 4.6, height: u * 4.6, borderRadius: 99, background: theme.accent, color: theme.onAccent, display: 'grid', placeItems: 'center', fontSize: u * 2.6, fontWeight: 800 }}>
             {i + 1}
           </span>
         )}
