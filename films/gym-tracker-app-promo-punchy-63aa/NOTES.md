@@ -22,7 +22,7 @@ says "ask" was decided here.
 
 | Requirement | Decision |
 |---|---|
-| Punchy, 20 s, vertical | 1080×1920 @30fps, 30 beats of an 86.67 BPM hip-hop bed = 20.8 s; five shots, one move each |
+| Punchy, 20 s, vertical | 1080×1920 @30fps, 31 beats of an 86.67 BPM hip-hop bed = 21.5 s; five shots, one move each |
 | Real screens: workout log, progress, timers | Log = Glute Builder exercise list (crash zoom); progress = Progress Week vs Month (before/after slider); timers = Running bests, half-marathon 1:52:10 (reticle lock) |
 | Clear call to download | Strip-away outro: tap "Start training" → UI evaporates → button survives → "Download now" + pill |
 | English, cloned voice | 5 lines via `vs say --split` (`--draft` = macOS voice here); shot lengths derive from dur.json |
