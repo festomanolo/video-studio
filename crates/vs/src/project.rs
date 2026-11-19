@@ -83,6 +83,8 @@ pub struct VoiceSettings {
     pub preset: Option<String>,
     /// Speed up (>1) or slow down (<1) the narration, pitch kept (ffmpeg atempo, 0.5..2). Applied to cached
     /// chunks as a derived file, so changing it never re-runs the voice model.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub tempo: Option<f32>,
 }
 
 impl VoiceSettings {
