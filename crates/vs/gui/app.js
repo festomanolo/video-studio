@@ -786,6 +786,7 @@ const composerLook = lookPicker($('#look-body'), {
 const setLookOpen = (open) => {
   $('#look-body').hidden = !open;
   $('#look-toggle').setAttribute('aria-expanded', String(open));
+  store.set('lookOpen', open ? '1' : '');
   body.hidden = !body.hidden;
   $('#look-toggle').setAttribute('aria-expanded', String(!body.hidden));
 });
