@@ -557,35 +557,18 @@ fn script_phase(st: &S, job: &str, project: &str, prompt: &str, b: &Value) -> bo
     let mut child = match cmd.spawn() {
         Ok(c) => c,
         Err(e) => {
-            st.push(job, "error", format!("could not start `claude` (is Claude Code installed and on PATH?): {e}"));
+            st.push(job, "error", format!("could not start `{}` (is {} installed and on PATH?): {e}", agent.bin(), agent.label()));
             return false;
         }
     };
     st.set(job, |j| j.pid = Some(child.id()));
     pump_stderr(st, job, &mut child);
     let out = child.stdout.take().unwrap();
+    let mut acc = String::new();
     for line in BufReader::new(out).lines().map_while(Result::ok) {
         let Ok(v) = serde_json::from_str::<Value>(&line) else { continue };
-        match v["type"].as_str() {
-            Some("assistant") => {
-                for c in v["message"]["content"].as_array().cloned().unwrap_or_default() {
-                    match c["type"].as_str() {
-                        Some("text") => st.push(job, "text", c["text"].as_str().unwrap_or("")),
-                        Some("tool_use") => st.push(job, "tool", describe_tool(&c)),
-                        _ => {}
-                    }
-                }
-            }
-            Some("result") => {
-                let cost = v["total_cost_usd"].as_f64().map(|c| format!(" · ${c:.3}")).unwrap_or_default();
-                let secs = v["duration_ms"].as_f64().map(|d| format!("{:.0}s", d / 1000.0)).unwrap_or_default();
-                if v["is_error"].as_bool() == Some(true) {
-                    st.push(job, "error", format!("Claude stopped: {}", v["result"].as_str().unwrap_or("error")));
-                } else {
-                    st.push(job, "result", format!("script ready in {secs}{cost}"));
-                }
-            }
-            _ => {}
+        for (kind, text) in agent.events(&v, &mut acc) {
+            st.push(job, kind, text);
         }
     }
     let ok = child.wait().map(|s| s.success()).unwrap_or(false);
