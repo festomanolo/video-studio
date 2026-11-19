@@ -3,7 +3,10 @@ import { AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig } from '
 import { noise2D } from '@remotion/noise';
 import { useStudio } from '../context';
 
-/** Slow drifting colour fields + grid + grain. Cheap to render, never static. */
+/**
+ * Scene backdrop, chosen by the theme's style (themes.json): aurora (drifting colour fields + grid),
+ * dots, paper, blocks, grid, spotlight. Cheap to render (gradients only), never fully static.
+ */
 export const Ambient: React.FC<{ intensity?: number }> = ({ intensity = 1 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
