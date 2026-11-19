@@ -1,0 +1,7 @@
+file '/Volumes/MacX/projects/video-studio/films/cine-test/out/chunks/c000.mp4'
+file '/Volumes/MacX/projects/video-studio/films/cine-test/out/chunks/c001.mp4'
+file '/Volumes/MacX/projects/video-studio/films/cine-test/out/chunks/c002.mp4'
+file '/Volumes/MacX/projects/video-studio/films/cine-test/out/chunks/c003.mp4'
+file '/Volumes/MacX/projects/video-studio/films/cine-test/out/chunks/c004.mp4'
+file '/Volumes/MacX/projects/video-studio/films/cine-test/out/chunks/c005.mp4'
+file '/Volumes/MacX/projects/video-studio/films/cine-test/out/chunks/c006.mp4'
