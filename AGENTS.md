@@ -20,6 +20,8 @@ To make a video, follow `.claude/skills/make-video/SKILL.md`, unless the content
 - The GUI (Create → Engine, and the Skills tab) builds the agent's brief with `skills::brief` in `crates/vs/src/skills.rs` and
   runs the whole engine as one "film" job that holds the render lock.
 - Upstream repos live in `vendor/ext/` (gitignored) and are linked into `.claude/skills/`. Use `scripts/skills-sync.sh` to fetch
+  them (no args), `update` to refresh them, `deps <engine>` to install an engine's tools, or `status`. Licences:
+  anything2explainer is PolyForm Noncommercial, so commercial use needs the author's permission. Lemo's docs are CC BY-NC
 To make a video, follow `.claude/skills/make-video/SKILL.md`.
 
 ## Layout
