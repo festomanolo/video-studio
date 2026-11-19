@@ -116,3 +116,6 @@ Not fixed (decided):
   a listing we cannot verify. The owner should add the name (one line under "Download now" in `S5Outro.tsx`) before
   a real post.
 - Nits kept: S4 full-bleed (cropped title) is a deliberate push-in; the small "Start training" label during the
+  glide and the ghosted tiles at the end of S2 are passing frames (<1 s).
+- SFX not auditioned by ear (headless). The macOS draft voice will be replaced; shot lengths re-flow from dur.json.
+
