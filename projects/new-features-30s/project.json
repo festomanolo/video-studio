@@ -76,3 +76,18 @@
     {
       "say": "And any AI agent can write the script: Claude, Gemini, Antigravity or OpenCode.",
       "visual": {
+        "type": "diagram",
+        "title": "Any AI writes it",
+        "nodes": [
+          {
+            "id": "c",
+            "label": "Claude Code",
+            "cue": "Claude"
+          },
+          {
+            "id": "g",
+            "label": "Gemini CLI",
+            "cue": "Gemini"
+          },
+          {
+            "id": "a",
