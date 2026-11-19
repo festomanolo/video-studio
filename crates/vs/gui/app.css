@@ -236,3 +236,49 @@ video { width: 100%; max-height: 560px; border-radius: 14px; background: #000; b
 .pfoot button.cls.mobile { color: #7aa7ff; border-color: rgba(37, 99, 235, 0.5); }
 .pfoot button.cls.desktop { color: #fb9a5b; border-color: rgba(234, 88, 12, 0.5); }
 .pfoot button.x:hover { color: var(--bad); }
+
+/* writer (agent) */
+.agent-pick { background: var(--panel-2); border: 1px solid var(--line-2); border-radius: 10px; padding: 6px 10px; min-width: 160px; }
+
+/* look: palette + style */
+.look { margin-top: 16px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,0.015); }
+.look-head { width: 100%; display: flex; align-items: center; gap: 12px; padding: 12px 14px; background: none; border: 0; cursor: pointer; text-align: left; }
+.look-title { font-weight: 650; }
+.look-head .chev { margin-left: auto; color: var(--muted); transition: transform .2s; }
+.look-head[aria-expanded="true"] .chev { transform: rotate(180deg); }
+.look-body { padding: 4px 14px 16px; display: grid; gap: 12px; }
+.look-row { display: grid; grid-template-columns: 72px 1fr; gap: 12px; align-items: start; }
+.look-row.sub { align-items: center; margin-top: -4px; }
+.look-row.sub > :last-child { grid-column: 2; }
+.look-label { font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); padding-top: 10px; }
+.small { font-size: 12px; }
+.pals { display: flex; flex-wrap: wrap; gap: 8px; }
+.pal { display: flex; align-items: center; gap: 8px; padding: 5px 10px 5px 5px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel-2); cursor: pointer; font-size: 12px; color: var(--muted); transition: border-color .15s, color .15s, transform .15s; }
+.pal:hover { color: var(--text); border-color: var(--line-2); }
+.pal:active { transform: scale(.97); }
+.pal.on { color: var(--text); border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+.sw { position: relative; width: 34px; height: 24px; border-radius: 7px; overflow: hidden; flex: none; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.12); display: inline-block; }
+.sw i { position: absolute; left: 4px; top: 4px; right: 12px; bottom: 4px; border-radius: 3px; }
+.sw b { position: absolute; right: 4px; width: 6px; height: 6px; border-radius: 50%; }
+.sw b:nth-of-type(1) { top: 5px; }
+.sw b:nth-of-type(2) { bottom: 5px; }
+.sw.any { display: grid; place-items: center; color: var(--muted); background: repeating-linear-gradient(45deg, var(--panel), var(--panel) 4px, var(--panel-2) 4px, var(--panel-2) 8px); font-size: 12px; }
+.look-chip:empty { display: none; }
+.styles { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.sty { display: grid; gap: 2px; text-align: left; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel-2); cursor: pointer; transition: border-color .15s; }
+.sty b { font-size: 16px; font-weight: 700; }
+.sty small { color: var(--muted); font-size: 11.5px; line-height: 1.35; }
+.sty:hover { border-color: var(--line-2); }
+.sty.on { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+.seg.small button { padding: 4px 10px; font-size: 12px; }
+.lprev { position: relative; overflow: hidden; border-radius: 12px; padding: 22px 20px; display: grid; gap: 14px; max-width: 420px; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.08); }
+.lp-h { font-size: 30px; line-height: 1; }
+.lp-card { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 10px; border: 1px solid; }
+.lp-card span { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 800; }
+.lp-card em { font-style: normal; font-size: 13px; flex: 1; }
+.lp-card b { width: 28px; height: 6px; border-radius: 3px; }
+.lprev .lb { position: absolute; left: 0; right: 0; height: 9px; background: #000; }
+.lprev .lb.t { top: 0; } .lprev .lb.b { bottom: 0; }
+.plook { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); display: grid; gap: 12px; }
+.plook .look-row { grid-template-columns: 56px 1fr; }
+@media (max-width: 640px) { .look-row { grid-template-columns: 1fr; gap: 6px; } .look-label { padding-top: 0; } }
