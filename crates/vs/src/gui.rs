@@ -621,6 +621,7 @@ fn script_phase(st: &S, job: &str, project: &str, prompt: &str, b: &Value) -> bo
     st.push(job, "stage", "script");
     st.push(job, "info", format!("{} is writing the script for {project}", Agent::parse(b["agent"].as_str().unwrap_or("claude")).label()));
     let mut full = build_prompt(project, prompt, b);
+    full.push_str(&skills::studio_layers(&st.root, b));
     if b["product"]["folder"].as_str().is_some_and(|f| !f.is_empty()) {
         match product_prompt(st, job, project, b) {
             Ok(extra) => full.push_str(&extra),
@@ -670,6 +671,235 @@ fn script_phase(st: &S, job: &str, project: &str, prompt: &str, b: &Value) -> bo
             false
         }
     }
+}
+
+// ---------------------------------------------------------------- skill engines (films/<id>/)
+
+/// A film made by a skill engine (skills.json): the agent runs the engine's whole pipeline, renders
+/// included, so the job holds the production lock from start to finish.
+fn start_film(st: &S, engine: &str, id: &str, prompt: &str, b: &Value, revise: bool) -> Result<String> {
+    anyhow::ensure!(safe_id(id), "bad film id");
+    let reg = skills::registry(&st.root)?;
+    let e = skills::engine(&reg, engine).ok_or_else(|| anyhow::anyhow!("unknown engine {engine}"))?;
+    anyhow::ensure!(e["output"] == "films", "{engine} does not make films");
+    if let Some(sk) = e["skill"].as_str() {
+        anyhow::ensure!(st.root.join(sk).exists(), "{} is not installed: open the Skills tab and press Install", e["label"].as_str().unwrap_or(engine));
+    }
+    let mut b = b.clone();
+    b["revise"] = json!(revise);
+    let full = skills::brief(&st.root, engine, id, prompt, &b)?;
+    let draft = b["quality"].as_str() == Some("draft");
+    let job = new_job(st, "film", id, prompt, draft);
+    let (st2, jid, id, engine, prompt) = (st.clone(), job.clone(), id.to_string(), engine.to_string(), prompt.to_string());
+    std::thread::spawn(move || film_run(&st2, &jid, &id, &engine, &prompt, &b, &full));
+    Ok(job)
+}
+
+fn film_run(st: &S, job: &str, id: &str, engine: &str, prompt: &str, b: &Value, full: &str) {
+    let fail = |msg: String| {
+        st.push(job, "error", msg);
+        st.set(job, |j| {
+            j.status = "failed".into();
+            j.ended = Some(now());
+        });
+    };
+    if st.produce.try_lock().is_err() {
+        st.set(job, |j| j.status = "waiting".into());
+        st.push(job, "info", "waiting for the current render to finish (engines render too, one at a time)");
+    }
+    let _guard = st.produce.lock().unwrap();
+    if st.status(job) == "cancelled" {
+        return;
+    }
+    let dir = skills::films_dir(&st.root).join(id);
+    let _ = std::fs::create_dir_all(dir.join("out"));
+    let meta = dir.join("film.json");
+    let mut fm: Value = std::fs::read(&meta).ok().and_then(|x| serde_json::from_slice(&x).ok()).unwrap_or_else(|| json!({ "id": id, "engine": engine, "prompt": prompt, "created": now() }));
+    if b["revise"].as_bool() == Some(true) {
+        let mut revs = fm["revisions"].as_array().cloned().unwrap_or_default();
+        revs.push(json!({ "prompt": prompt, "t": now() }));
+        fm["revisions"] = json!(revs);
+    } else {
+        fm["format"] = b["format"].clone();
+        fm["language"] = b["language"].clone();
+        fm["options"] = b["options"].clone();
+        fm["layers"] = b["layers"].clone();
+    }
+    fm["agent"] = b["agent"].clone();
+    let _ = std::fs::write(&meta, serde_json::to_string_pretty(&fm).unwrap_or_default() + "\n");
+    // Clear a stale final so the output check below sees this run's render only.
+    if b["revise"].as_bool() != Some(true) {
+        let _ = std::fs::remove_file(dir.join("out").join(format!("{id}.mp4")));
+    }
+
+    let agent = Agent::parse(b["agent"].as_str().unwrap_or("claude"));
+    st.set(job, |j| j.status = "producing".into());
+    st.push(job, "stage", "script");
+    st.push(job, "info", format!("{} runs the {engine} engine in films/{id}/ — research, script, voice, build and render all happen in this run", agent.label()));
+    st.push(job, "film", id.to_string());
+    let mut cmd = agent.command_engine(full);
+    cmd.current_dir(&st.root).stdin(Stdio::null()).stdout(Stdio::piped()).stderr(Stdio::piped());
+    for (k, v) in skills::env(&st.root) {
+        cmd.env(k, v);
+    }
+    let mut child = match cmd.spawn() {
+        Ok(c) => c,
+        Err(e) => return fail(format!("could not start `{}` (is {} installed and on PATH?): {e}", agent.bin(), agent.label())),
+    };
+    st.set(job, |j| j.pid = Some(child.id()));
+    pump_stderr(st, job, &mut child);
+    let out = child.stdout.take().unwrap();
+    let mut acc = String::new();
+    let mut stage = "script";
+    for line in BufReader::new(out).lines().map_while(Result::ok) {
+        let Ok(v) = serde_json::from_str::<Value>(&line) else { continue };
+        for (kind, text) in agent.events(&v, &mut acc) {
+            if kind == "tool" {
+                if let Some(s) = skills::stage_of(&text).filter(|s| *s != stage) {
+                    stage = s;
+                    st.push(job, "stage", s);
+                }
+            }
+            let text = if kind == "result" { text.replace("script ready", "agent finished") } else { text };
+            st.push(job, kind, text);
+        }
+    }
+    let ok = child.wait().map(|s| s.success()).unwrap_or(false);
+    st.set(job, |j| j.pid = None);
+    if st.status(job) == "cancelled" {
+        st.set(job, |j| j.ended = Some(now()));
+        return;
+    }
+    match skills::settle_output(&st.root, id) {
+        Some(rel) => {
+            st.push(job, "stage", "done");
+            st.push(job, "output", rel);
+            st.set(job, |j| {
+                j.status = "done".into();
+                j.ended = Some(now());
+            });
+        }
+        None => fail(if ok { format!("the agent finished but no video was rendered in films/{id}/") } else { "the agent exited with an error — see Activity and Log".into() }),
+    }
+}
+
+/// `scripts/skills-sync.sh <args>` as a job, so installs stream into the run view.
+fn start_install(st: &S, args: Vec<String>) -> String {
+    let label = format!("skills-sync {}", args.join(" "));
+    let job = new_job(st, "install", "skills", &label, false);
+    let (st2, jid) = (st.clone(), job.clone());
+    std::thread::spawn(move || {
+        st2.set(&jid, |j| j.status = "producing".into());
+        st2.push(&jid, "info", format!("running scripts/{label}"));
+        let mut cmd = Command::new("sh");
+        cmd.current_dir(&st2.root).arg("scripts/skills-sync.sh").args(&args).stdin(Stdio::null()).stdout(Stdio::piped()).stderr(Stdio::piped());
+        for (k, v) in skills::env(&st2.root) {
+            cmd.env(k, v);
+        }
+        let ok = match cmd.spawn() {
+            Ok(mut child) => {
+                st2.set(&jid, |j| j.pid = Some(child.id()));
+                pump_stderr(&st2, &jid, &mut child);
+                let out = child.stdout.take().unwrap();
+                stream_lines(out, |l| st2.push(&jid, "log", l));
+                child.wait().map(|s| s.success()).unwrap_or(false)
+            }
+            Err(e) => {
+                st2.push(&jid, "error", format!("could not run the sync script: {e}"));
+                false
+            }
+        };
+        if st2.status(&jid) == "cancelled" {
+            return;
+        }
+        st2.push(&jid, if ok { "result" } else { "error" }, if ok { "installed".to_string() } else { "install failed — see the log".to_string() });
+        st2.set(&jid, |j| {
+            j.status = if ok { "done".into() } else { "failed".into() };
+            j.ended = Some(now());
+            j.pid = None;
+        });
+    });
+    job
+}
+
+/// Shotcraft's Motion Workbench on a film (port 5198): shot / transition / subtitle / SFX tracks.
+fn open_workbench(st: &S, id: &str) -> Result<Value> {
+    let wb = st.root.join("vendor/ext/video-shotcraft/workbench");
+    anyhow::ensure!(wb.join("node_modules").exists(), "install the workbench first (Skills tab → Shotcraft → Workbench)");
+    let dir = skills::films_dir(&st.root).join(id);
+    anyhow::ensure!(dir.join("src/workbench.ts").exists(), "this film has no src/workbench.ts manifest (only Shotcraft films made with one can be opened)");
+    let log = File::create(st.root.join(".cache/gui").join(format!("workbench-{id}.log")))?;
+    let mut cmd = Command::new("node");
+    cmd.current_dir(&st.root).arg(wb.join("scripts/open.mjs")).arg(&dir).stdin(Stdio::null()).stdout(log.try_clone()?).stderr(log);
+    for (k, v) in skills::env(&st.root) {
+        cmd.env(k, v);
+    }
+    cmd.spawn()?;
+    Ok(json!({ "url": "http://localhost:5198" }))
+}
+
+fn film_meta(st: &S, id: &str) -> Option<Value> {
+    serde_json::from_slice(&std::fs::read(skills::films_dir(&st.root).join(id).join("film.json")).ok()?).ok()
+}
+
+fn film_outputs(st: &S, id: &str) -> Vec<Value> {
+    let dir = skills::films_dir(&st.root).join(id).join("out");
+    let mut v: Vec<Value> = std::fs::read_dir(&dir)
+        .map(|rd| {
+            rd.flatten()
+                .filter(|e| e.path().is_file())
+                .map(|e| {
+                    let name = e.file_name().to_string_lossy().to_string();
+                    json!({ "name": name, "url": format!("/files/films/{id}/out/{name}"), "bytes": e.metadata().map(|m| m.len()).unwrap_or(0), "mtime": mtime(&e.path()) })
+                })
+                .collect()
+        })
+        .unwrap_or_default();
+    v.sort_by(|a, b| b["mtime"].as_f64().partial_cmp(&a["mtime"].as_f64()).unwrap_or(std::cmp::Ordering::Equal));
+    v
+}
+
+fn list_films(st: &S) -> Vec<Value> {
+    let mut list = vec![];
+    for e in std::fs::read_dir(skills::films_dir(&st.root)).into_iter().flatten().flatten() {
+        let id = e.file_name().to_string_lossy().to_string();
+        if !e.path().is_dir() || !safe_id(&id) {
+            continue;
+        }
+        let meta = film_meta(st, &id);
+        let outs = film_outputs(st, &id);
+        if meta.is_none() && outs.is_empty() {
+            continue;
+        }
+        let m = meta.unwrap_or(json!({}));
+        let caption = std::fs::read_to_string(e.path().join("caption.txt")).unwrap_or_default();
+        list.push(json!({
+            "id": id, "kind": "film", "engine": m["engine"].as_str().unwrap_or("cinematic"), "format": m["format"],
+            "title": m["prompt"].as_str().map(|p| p.chars().take(90).collect::<String>()).unwrap_or_else(|| id.clone()),
+            "caption": caption.trim(), "outputs": outs,
+            "workbench": e.path().join("src/workbench.ts").exists(),
+            "mtime": mtime(&e.path()),
+        }));
+    }
+    list
+}
+
+fn film_detail(st: &S, id: &str) -> Result<Value> {
+    anyhow::ensure!(safe_id(id), "bad id");
+    let dir = skills::films_dir(&st.root).join(id);
+    anyhow::ensure!(dir.is_dir(), "no such project or film");
+    let docs: Vec<Value> = ["TREATMENT.md", "BRIEF.md", "NOTES.md", "script/narration.txt", "beats.md", "caption.txt"]
+        .iter()
+        .filter_map(|n| {
+            let t = std::fs::read_to_string(dir.join(n)).ok()?;
+            Some(json!({ "name": n, "text": t.chars().take(6000).collect::<String>() }))
+        })
+        .collect();
+    Ok(json!({
+        "id": id, "kind": "film", "film": film_meta(st, id), "docs": docs,
+        "credits": std::fs::read_to_string(dir.join("credits.txt")).unwrap_or_default(),
+        "outputs": film_outputs(st, id), "workbench": dir.join("src/workbench.ts").exists(),
+    }))
 }
 
 // ---------------------------------------------------------------- coding agents
