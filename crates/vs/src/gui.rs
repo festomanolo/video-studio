@@ -755,7 +755,8 @@ fn film_run(st: &S, job: &str, id: &str, engine: &str, prompt: &str, b: &Value, 
         let Ok(v) = serde_json::from_str::<Value>(&line) else { continue };
         for (kind, text) in agent.events(&v, &mut acc) {
             if kind == "tool" {
-                if let Some(s) = skills::stage_of(&text).filter(|s| *s != stage) {
+                // The raw line holds the whole command; the tool label is cut at 140 chars.
+                if let Some(s) = skills::stage_of(&line).or_else(|| skills::stage_of(&text)).filter(|s| *s != stage) {
                     stage = s;
                     st.push(job, "stage", s);
                 }
