@@ -226,12 +226,33 @@ fn main() -> Result<()> {
             util::run_ffmpeg(&["-i", video.to_str().unwrap(), "-vf", &vf, "-frames:v", "1", out.to_str().unwrap()])?;
             println!("{}", out.display());
         }
-        Cmd::Say { text, out, timesteps } => {
+        Cmd::Say { text, out, file, timesteps, sample, engine, lang, pause } => {
             let root = util::root()?;
-            let voice = tts::Voice::new(Engine::Clone, &root.join(".cache"))?;
-            let settings = project::VoiceSettings { timesteps, ..Default::default() };
-            let bufs = voice.narrate(&[Some(text)], &settings, 1)?;
-            audio::write_mono(&out, bufs[0].as_ref().unwrap())?;
+            let src = match (&file, text) {
+                (Some(f), _) => std::fs::read_to_string(f)?,
+                (None, Some(t)) => t,
+                (None, None) => anyhow::bail!("give a text or --file"),
+            };
+            let lines: Vec<Option<String>> = if file.is_some() {
+                src.lines().map(str::trim).filter(|l| !l.is_empty()).map(|l| Some(l.to_string())).collect()
+            } else {
+                vec![Some(src)]
+            };
+            anyhow::ensure!(!lines.is_empty(), "nothing to say");
+            let voice = tts::Voice::with_sample(Engine::Clone, &root.join(".cache"), sample.as_deref())?;
+            let settings = project::VoiceSettings { timesteps, engine, lang, sample, ..Default::default() };
+            let bufs = voice.narrate(&lines, &settings, 1)?;
+            let gap = vec![0.0f32; (audio::SR as u64 * pause as u64 / 1000) as usize];
+            let mut all: Vec<f32> = vec![];
+            for (i, b) in bufs.iter().enumerate() {
+                if i > 0 {
+                    all.extend_from_slice(&gap);
+                }
+                if let Some(b) = b {
+                    all.extend_from_slice(b);
+                }
+            }
+            audio::write_mono(&out, &all)?;
             util::log(format!("wrote {}", out.display()));
         }
         Cmd::Search { kind, query } => {
