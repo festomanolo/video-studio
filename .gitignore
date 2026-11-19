@@ -6,3 +6,9 @@ studio/public/p/
 projects/*/out/
 .DS_Store
 .env
+# External skills (scripts/skills-sync.sh): only the links in .claude/skills and skills.json are tracked
+vendor/ext/
+films/*/node_modules
+films/*/out/
+films/*/frames/
+films/*/renders/
