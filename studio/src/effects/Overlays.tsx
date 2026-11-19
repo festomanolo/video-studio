@@ -180,7 +180,7 @@ export const shake = (frame: number, at: number, mag: number, dur = 12) => {
 };
 
 /** Cinematic finish: edge vignette and letterbox bars (style "cinematic", "editorial"...). */
-export const Finish: React.FC<{ vignette: number; letterbox: number }> = ({ vignette, letterbox }) => (
+export const Finish: React.FC<{ vignette: number; letterbox: number; dark?: boolean }> = ({ vignette, letterbox, dark = true }) => (
   <>
     {vignette > 0 && (
       <AbsoluteFill style={{ pointerEvents: 'none', background: `radial-gradient(ellipse at 50% 45%, transparent 45%, rgba(0,0,0,${vignette}) 100%)` }} />
