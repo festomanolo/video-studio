@@ -167,3 +167,45 @@
       {
        "h": 1393,
        "o": "left",
+       "src": "p/tangazo-mitihani-sw/product/7c86b977241563aa38dd.png",
+       "w": 2000
+      }
+     ],
+     "cls": "mobile",
+     "flat": {
+      "h": 2880,
+      "src": "p/tangazo-mitihani-sw/product/f58523ccb105066e235b.png",
+      "w": 1417
+     },
+     "id": "01-leader-papers-requested-m",
+     "title": "Papers I requested"
+    }
+   }
+  },
+  {
+   "say": "Walimu wanaambatisha faili, wanaweka idadi ya nakala, kisha wanaituma kwa katibu.",
+   "visual": {
+    "type": "walkthrough",
+    "screen": "03-teacher-papers-to-send-m",
+    "title": "Walimu",
+    "steps": [
+     {
+      "cue": "nakala",
+      "focus": "Print settings",
+      "label": "Nakala, karatasi, pande",
+      "box": [
+       0.09000000357627869,
+       0.5199999809265137,
+       0.8199999928474426,
+       0.07999999821186066
+      ]
+     },
+     {
+      "cue": "wanaituma",
+      "focus": "Send button",
+      "label": "Tuma kwa katibu",
+      "action": "tap",
+      "box": [
+       0.09000000357627869,
+       0.699999988079071,
+       0.8199999928474426,
