@@ -2,6 +2,7 @@ mod audio;
 mod gui;
 mod mockup;
 mod openverse;
+mod palette;
 mod pipeline;
 mod post;
 mod product;
