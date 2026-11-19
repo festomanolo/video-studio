@@ -77,7 +77,7 @@ export async function build() {
 
   // ═════ s01 · café Wi-Fi: the password in plain sight
   const s1 = 's01';
-  D(K, T('café Wi-Fi', 880, 600, { h: 66 }), .2, wt(s1, 'Wi-Fi', 1));
+  D(K, T('café Wi-Fi', 880, 525, { h: 66 }), .2, wt(s1, 'Wi-Fi', 1));
   D(B, wifi(1060, 640), .7, wt(s1, 'Wi-Fi', 1) + .15);
   D(K, [W.roundRect(PH.x, PH.y, PH.w, PH.h, 30, { w: 10 }), W.line(PH.x + 80, PH.y + PH.h - 30, PH.x + 140, PH.y + PH.h - 30, { w: 8 })], wt(s1, 'Wi-Fi', 1) + .05, wt(s1, 'type', 1));
   D(K, W.roundRect(PH.x + 18, PH.y + 140, PH.w - 36, 70, 12, { w: 6 }), wt(s1, 'type', 1) + .02, wt(s1, 'your', 1));
