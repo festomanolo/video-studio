@@ -79,4 +79,5 @@ export const getTheme = (name?: string | null, palette?: Partial<Palette> | null
   };
 };
 
-export const getTheme = (name?: string | null): Theme => THEMES[name ?? ''] ?? THEMES.midnight;
+/** Back-compat: the old map of named themes (default style). */
+export const THEMES: Record<string, Theme> = Object.fromEntries(Object.keys(PALETTES).map((k) => [k, getTheme(k)]));
