@@ -570,6 +570,7 @@ async function loadLibrary() {
                 <button class="ghost" data-a="render" data-draft="1">Draft render</button>
                 <button class="ghost" data-a="render">Final render</button>
                 <button class="ghost" data-a="make">Rebuild voice</button>
+                <button class="ghost" data-a="look">Look…</button>
                 ${mp4 ? `<a class="ghost btn" href="${mp4.url}" download>Download</a><button class="ghost" data-a="publish">Publish</button><button class="ghost danger" data-a="delete-output">Delete output</button>` : ''}
               </div>
             </div></article>`;
@@ -584,6 +585,7 @@ $('#library').addEventListener('click', async (e) => {
   const id = b.closest('.pcard').dataset.id;
   const a = b.dataset.a;
   if (a === 'publish') { store.set('pubProject', id); return show('publish'); }
+  if (a === 'look') return openProjectLook(b.closest('.pcard'), id);
   if (a === 'delete-output' && !confirmInline(b)) return;
   try {
     const r = await api(`/api/projects/${id}/${a}`, { method: 'POST', body: JSON.stringify({ draft: !!b.dataset.draft }) });
@@ -662,3 +664,159 @@ const hashJob = (location.hash.match(/job=(\w+)/) || [])[1];
 const last = hashJob || store.get('job', null);
 if (hashJob) watch(hashJob);
 else if (last && !hashView && store.get('view', 'create') === 'create') api(`/api/jobs/${last}`).then(() => watch(last)).catch(() => {});
+
+
+// ---------------------------------------------------------------- writer (coding agent)
+let agents = [];
+const agentInfo = () => agents.find((a) => a.id === ($('#agent').value || 'claude'));
+const agentOk = () => !!agentInfo()?.version;
+async function loadAgents() {
+  agents = await api('/api/agents').catch(() => []);
+  const sel = $('#agent');
+  const saved = store.get('agent') || 'claude';
+  sel.innerHTML = agents
+    .map((a) => `<option value="${a.id}" ${a.version ? '' : 'disabled'}>${esc(a.label)}${a.version ? '' : ' · not installed'}</option>`)
+    .join('');
+  sel.value = agents.some((a) => a.id === saved && a.version) ? saved : (agents.find((a) => a.version)?.id || 'claude');
+  health();
+}
+$('#agent').addEventListener('change', () => { store.set('agent', $('#agent').value); health(); });
+loadAgents();
+
+// ---------------------------------------------------------------- look: palette + style
+let looks = null;
+const loadLooks = async () => (looks ||= await api('/api/looks').catch(() => ({ palettes: {}, styles: {} })));
+const FONT_PREVIEW = { inter: 'Inter, system-ui, sans-serif', manrope: 'Manrope, Inter, system-ui, sans-serif', space: '"Space Grotesk", Inter, sans-serif', fraunces: 'Fraunces, Georgia, "Times New Roman", serif', bebas: '"Bebas Neue", Impact, "Arial Narrow", sans-serif' };
+
+/** A palette + style picker rendered into `el`. `autoSrc()` returns the query for an auto preview, or null. */
+function lookPicker(el, { initial = {}, autoSrc = () => null, onChange = () => {} } = {}) {
+  const state = { palette: initial.palette ?? '', style: initial.style ?? '', auto: null };
+  const swatch = (p) => `<span class="sw" style="background:${p.bg}"><i style="background:${p.surface}"></i><b style="background:${p.accent}"></b><b style="background:${p.accent2}"></b></span>`;
+  async function refreshAuto() {
+    const q = autoSrc();
+    state.auto = null;
+    if (q) state.auto = await api(`/api/palette?${q}&mode=${state.palette.startsWith('auto') ? state.palette : 'auto'}`).catch(() => null);
+    render();
+  }
+  function current() {
+    const P = looks.palettes;
+    if (state.palette.startsWith('auto')) return state.auto;
+    return P[state.palette] || null;
+  }
+  function render() {
+    if (!looks) return;
+    const P = looks.palettes, S = looks.styles;
+    const group = (g) => Object.entries(P).filter(([, p]) => p.group === g)
+      .map(([id, p]) => `<button type="button" class="pal ${state.palette === id ? 'on' : ''}" data-pal="${id}" title="${esc(p.label)}">${swatch(p)}<span>${esc(p.label.replace(' (cinematic)', ''))}</span></button>`).join('');
+    const autoHint = autoSrc() ? (state.auto ? '' : 'reading screenshots…') : 'pick a product folder or drop screenshots; otherwise the scenes\' images are sampled at build time';
+    const a = state.auto;
+    const cur = current();
+    const st = S[state.style] || null;
+    el.innerHTML = `
+      <div class="look-row"><span class="look-label">Colours</span>
+        <div class="pals">
+          <button type="button" class="pal ${state.palette === '' ? 'on' : ''}" data-pal=""><span class="sw any">?</span><span>Writer picks</span></button>
+          <button type="button" class="pal auto ${state.palette.startsWith('auto') ? 'on' : ''}" data-pal="auto">${a ? swatch(a) : '<span class="sw any">✦</span>'}<span>From screenshots</span></button>
+        </div>
+      </div>
+      ${state.palette.startsWith('auto') ? `<div class="look-row sub"><span class="look-label"></span><div class="seg small" data-auto>
+        ${[['auto', 'Match screens'], ['auto-dark', 'Dark'], ['auto-light', 'Light']].map(([v, l]) => `<button type="button" data-v="${v}" class="${state.palette === v ? 'on' : ''}">${l}</button>`).join('')}
+        </div><span class="muted small">${esc(autoHint)}</span></div>` : ''}
+      <div class="look-row"><span class="look-label">Dark</span><div class="pals">${group('dark')}</div></div>
+      <div class="look-row"><span class="look-label">Light</span><div class="pals">${group('light')}</div></div>
+      <div class="look-row"><span class="look-label">Style</span>
+        <div class="styles">
+          <button type="button" class="sty ${state.style === '' ? 'on' : ''}" data-sty=""><b>Writer picks</b><small>Chosen to fit the topic</small></button>
+          ${Object.entries(S).map(([id, x]) => `<button type="button" class="sty ${state.style === id ? 'on' : ''}" data-sty="${id}"><b style="font-family:${FONT_PREVIEW[x.display]};${x.uppercase ? 'text-transform:uppercase;letter-spacing:.04em;' : ''}">${esc(x.label)}</b><small>${esc(x.about)}</small></button>`).join('')}
+        </div>
+      </div>
+      ${cur || st ? `<div class="look-row"><span class="look-label">Preview</span>${preview(cur || P.midnight, st || S.glow)}</div>` : ''}`;
+    onChange(summary());
+  }
+  function preview(p, st) {
+    const f = FONT_PREVIEW[st.display] || FONT_PREVIEW.inter;
+    const bars = st.letterbox ? '<i class="lb t"></i><i class="lb b"></i>' : '';
+    return `<div class="lprev" style="background:${p.bg};color:${p.ink}">
+      ${bars}
+      <div class="lp-h" style="font-family:${f};font-weight:${st.displayWeight};${st.uppercase ? 'text-transform:uppercase;letter-spacing:.02em;' : 'letter-spacing:-.02em;'}">Ship it <span style="color:${p.accent}">faster</span></div>
+      <div class="lp-card" style="background:${p.surface};border-color:${p.bg2}"><span style="background:${p.accent};color:${lum(p.accent) > 0.45 ? '#0a0a0a' : '#fff'}">1</span><em style="color:${p.muted}">Step one, on a card</em><b style="background:${p.accent2}"></b></div>
+    </div>`;
+  }
+  function summary() {
+    const P = looks?.palettes || {}, S = looks?.styles || {};
+    const pal = state.palette === '' ? 'writer picks colours' : state.palette.startsWith('auto') ? 'colours from screenshots' : P[state.palette]?.label || state.palette;
+    const sty = state.style === '' ? 'writer picks style' : S[state.style]?.label || state.style;
+    return { text: `${pal} · ${sty}`, palette: current() };
+  }
+  el.addEventListener('click', (e) => {
+    const pb = e.target.closest('[data-pal]');
+    const sb = e.target.closest('[data-sty]');
+    const ab = e.target.closest('[data-auto] button');
+    if (ab) { state.palette = ab.dataset.v; refreshAuto(); return; }
+    if (pb) { state.palette = pb.dataset.pal; if (state.palette === 'auto') return refreshAuto(); }
+    if (sb) state.style = sb.dataset.sty;
+    if (pb || sb) render();
+  });
+  loadLooks().then(render);
+  return {
+    refreshAuto: () => (state.palette.startsWith('auto') ? refreshAuto() : null),
+    /** Fields for project.json; empty = leave to the writer. */
+    value() {
+      const v = {};
+      if (state.palette.startsWith('auto')) v.palette = state.palette;
+      else if (state.palette) { v.theme = state.palette; v.palette = null; }
+      if (state.style) v.style = state.style;
+      return v;
+    },
+  };
+}
+function lum(hex) {
+  const n = parseInt(hex.slice(1, 7), 16);
+  const c = [(n >> 16) & 255, (n >> 8) & 255, n & 255].map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; });
+  return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+}
+
+const composerLook = lookPicker($('#look-body'), {
+  autoSrc: () => (prod.folder ? `folder=${encodeURIComponent(prod.folder)}` : null),
+  onChange: ({ text, palette }) => {
+    $('#look-sum').textContent = text.replace(/^writer picks colours · writer picks style$/, 'The writer picks colours and style');
+    $('#look-chip').innerHTML = palette ? `<span class="sw" style="background:${palette.bg}"><i style="background:${palette.surface}"></i><b style="background:${palette.accent}"></b><b style="background:${palette.accent2}"></b></span>` : '';
+  },
+});
+$('#look-toggle').addEventListener('click', () => {
+  const body = $('#look-body');
+  body.hidden = !body.hidden;
+  $('#look-toggle').setAttribute('aria-expanded', String(!body.hidden));
+});
+$('#prod-folder').addEventListener('change', () => setTimeout(() => composerLook.refreshAuto(), 300));
+
+/** Library card: change an existing project's look, then re-render. */
+async function openProjectLook(card, id) {
+  let box = card.querySelector('.plook');
+  if (box) return box.remove();
+  const d = await api(`/api/projects/${id}`).catch(() => null);
+  const pj = d?.project || {};
+  const initial = { palette: typeof pj.palette === 'string' ? pj.palette : pj.theme || '', style: pj.style || '' };
+  box = document.createElement('div');
+  box.className = 'plook';
+  box.innerHTML = `<div class="plook-body"></div><div class="acts"><button class="primary" data-save>Save look</button><button class="ghost" data-save data-render="1">Save + draft render</button><span class="muted small">${typeof pj.palette === 'object' && pj.palette ? 'This project has a hand-written palette; saving replaces it.' : ''}</span></div>`;
+  card.querySelector('.body').append(box);
+  const pick = lookPicker(box.querySelector('.plook-body'), { initial, autoSrc: () => `project=${encodeURIComponent(id)}` });
+  if (initial.palette.startsWith('auto')) pick.refreshAuto();
+  box.addEventListener('click', async (e) => {
+    const b = e.target.closest('[data-save]');
+    if (!b) return;
+    e.stopPropagation();
+    try {
+      const v = pick.value();
+      for (const k of ['theme', 'palette', 'style']) if (!(k in v)) v[k] = null;
+      await api(`/api/projects/${id}/look`, { method: 'POST', body: JSON.stringify(v) });
+      toast('Look saved');
+      if (b.dataset.render) {
+        const r = await api(`/api/projects/${id}/render`, { method: 'POST', body: JSON.stringify({ draft: true }) });
+        if (r.id) watch(r.id);
+      }
+      box.remove();
+    } catch (err) { toast(err.message); }
+  });
+}
