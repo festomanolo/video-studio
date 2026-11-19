@@ -39,7 +39,10 @@
           <div class="opt"><span>Writer</span><select id="agent" class="agent-pick" title="Which coding agent writes the script"><option value="claude">Claude Code</option></select></div>
         </div>
 
-        <div class="look" id="look">
+        <div class="eng-opts" id="eng-opts" hidden></div>
+        <div class="layers" id="layers" hidden></div>
+
+        <div class="look studio-only" id="look">
           <button type="button" class="look-head" id="look-toggle" aria-expanded="false">
             <span class="look-title">Look</span>
             <span class="look-chip" id="look-chip"></span>
@@ -49,7 +52,7 @@
           <div class="look-body" id="look-body" hidden></div>
         </div>
 
-        <div class="product" id="product">
+        <div class="product studio-only" id="product">
           <div class="prod-head">
             <label class="prod-pick"><span>Product screens</span>
               <select id="prod-folder"><option value="">None: no product folder</option></select>
