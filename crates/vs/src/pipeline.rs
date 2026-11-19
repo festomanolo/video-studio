@@ -58,7 +58,7 @@ pub fn build(target: &str, engine: Engine, jobs: usize, offline: bool) -> Result
     log(format!("building {} ({} {}x{} @ {fps} fps, {} scenes)", project.id, project.mode, width, height, project.scenes.len()));
 
     // 1. Narration, one buffer per scene, cached per sentence.
-    let voice = Voice::new(engine, &paths.cache)?;
+    let voice = Voice::with_sample(engine, &paths.cache, project.voice.sample.as_deref())?;
     let lines: Vec<Option<String>> = project
         .scenes
         .iter()
