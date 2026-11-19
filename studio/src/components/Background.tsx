@@ -87,16 +87,18 @@ export const Ambient: React.FC<{ intensity?: number }> = ({ intensity = 1 }) => 
     <AbsoluteFill style={{ background: theme.bg }}>
       <AbsoluteFill
         style={{
-          opacity: 0.55 * intensity,
+          opacity: 0.55 * intensity * (grid ? 0.5 : 1) * Math.max(0.3, glow),
           background: [blob('a', `${theme.accent}55`, 55), blob('b', `${theme.accent2}40`, 50), blob('c', `${theme.bg2}`, 80)].join(','),
         }}
       />
       <AbsoluteFill
         style={{
-          opacity: 0.5,
-          backgroundImage: `linear-gradient(${theme.line} 1px, transparent 1px), linear-gradient(90deg, ${theme.line} 1px, transparent 1px)`,
-          backgroundSize: `${layout.u * 8}px ${layout.u * 8}px`,
-          backgroundPosition: `0 ${(t * 6) % (layout.u * 8)}px`,
+          opacity: grid ? 0.9 : 0.5,
+          backgroundImage: grid
+            ? `linear-gradient(${theme.line} 1px, transparent 1px), linear-gradient(90deg, ${theme.line} 1px, transparent 1px), linear-gradient(${theme.line} 1px, transparent 1px), linear-gradient(90deg, ${theme.line} 1px, transparent 1px)`
+            : `linear-gradient(${theme.line} 1px, transparent 1px), linear-gradient(90deg, ${theme.line} 1px, transparent 1px)`,
+          backgroundSize: grid ? `${u * 12}px ${u * 12}px, ${u * 12}px ${u * 12}px, ${u * 3}px ${u * 3}px, ${u * 3}px ${u * 3}px` : `${u * 8}px ${u * 8}px`,
+          backgroundPosition: `0 ${(t * 6) % (u * 12)}px`,
           maskImage: 'radial-gradient(ellipse at 50% 40%, black 20%, transparent 75%)',
         }}
       />
