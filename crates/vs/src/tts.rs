@@ -204,6 +204,8 @@ impl Voice {
         let out = path.with_extension(format!("t{:.2}.wav", t));
         if !out.exists() {
             let tmp = out.with_extension("tmp.wav");
+            util::run_ffmpeg(&["-i", path.to_str().unwrap(), "-af", &format!("atempo={t:.3}"), "-ac", "1", "-ar", "48000", "-c:a", "pcm_s16le", tmp.to_str().unwrap()])?;
+            std::fs::rename(&tmp, &out)?;
     }
 
     /// Normalize `<out>.raw.wav` to the house format: mono, 48 kHz, 16 bit, at `out`.
