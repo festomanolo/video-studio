@@ -82,3 +82,46 @@
      },
      {
       "cls": "mobile",
+      "h": 900,
+      "id": "03-teacher-papers-to-send-m",
+      "src": "p/tangazo-mitihani-sw/product/e96df2f2dd0e9b0b133d.png",
+      "w": 443
+     },
+     {
+      "cls": "mobile",
+      "h": 900,
+      "id": "05-teacher-ready-to-submit-m",
+      "src": "p/tangazo-mitihani-sw/product/61ae3d585df940594d01.png",
+      "w": 443
+     },
+     {
+      "cls": "mobile",
+      "h": 900,
+      "id": "06-teacher-submitted",
+      "src": "p/tangazo-mitihani-sw/product/6dfa8f9afe0004eca947.png",
+      "w": 443
+     },
+     {
+      "cls": "mobile",
+      "h": 900,
+      "id": "07-secretary-home-m",
+      "src": "p/tangazo-mitihani-sw/product/bfa761e5d8ea765dd3aa.png",
+      "w": 443
+     },
+     {
+      "cls": "mobile",
+      "h": 900,
+      "id": "08-secretary-print-queue-m",
+      "src": "p/tangazo-mitihani-sw/product/b6da787b2db0cd6b385e.png",
+      "w": 443
+     },
+     {
+      "cls": "mobile",
+      "h": 900,
+      "id": "09-secretary-save-share-print-m",
+      "src": "p/tangazo-mitihani-sw/product/e7d255956adc933f6be2.png",
+      "w": 443
+     }
+    ]
+   }
+  },
