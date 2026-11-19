@@ -31,7 +31,7 @@ const plan: { key: string; minBeats: number; vo: LineId; voAt: number }[] = [
   { key: 'log', minBeats: 6, vo: 's02', voAt: 6 },
   { key: 'progress', minBeats: 7, vo: 's03', voAt: 6 },
   { key: 'timers', minBeats: 5, vo: 's04', voAt: 4 },
-  { key: 'outro', minBeats: 6, vo: 's05', voAt: 42 },
+  { key: 'outro', minBeats: 7, vo: 's05', voAt: 42 },
 ];
 
 export type Shot = { key: string; b0: number; b1: number; from: number; dur: number; vo: LineId; voAt: number };
