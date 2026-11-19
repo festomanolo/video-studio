@@ -15,6 +15,7 @@ To make a video, follow `.claude/skills/make-video/SKILL.md`, unless the content
   `cinematic` (documentary/story), `shotcraft` (product promos from real page captures), `explainer2` (anything2explainer: 2-8 min
   topic explainers, 16:9), `bang` (HTML+GSAP openers, bumpers, kinetic type, explainers), `lemo` (99 art-directed film styles).
   Pick by the engine's `for` keywords. Every engine except `studio` writes `films/<id>/` and renders `films/<id>/out/<id>.mp4`.
+- **Layers are general**: rules that stack on any engine listed in their `applies` field (motion craft, anti-PPT, narration,
 To make a video, follow `.claude/skills/make-video/SKILL.md`.
 
 ## Layout
