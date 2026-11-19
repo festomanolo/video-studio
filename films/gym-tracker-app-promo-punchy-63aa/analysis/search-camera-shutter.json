@@ -1,0 +1,86 @@
+{
+  "provider": "freesound",
+  "query": "camera shutter",
+  "license_policy": "cc0",
+  "ordering": "relevance; popularity is supporting evidence only",
+  "results": [
+    {
+      "id": "fs:579883",
+      "title": "Pentax K1000 Camera Shutter.wav",
+      "author": "yfjesse",
+      "duration_seconds": 0.874989,
+      "preview_url": "https://cdn.freesound.org/previews/579/579883_2391840-hq.mp3",
+      "downloads": 519,
+      "page_url": "https://freesound.org/people/yfjesse/sounds/579883/",
+      "license_label": "Creative Commons 0",
+      "description": "shutter from a Pentax k1000 Camera recorded with AKG 414",
+      "rating": 4.8,
+      "rating_count": 16
+    },
+    {
+      "id": "fs:175516",
+      "title": "camera shutter 2.wav",
+      "author": "mywhats",
+      "duration_seconds": 0.244,
+      "preview_url": "https://cdn.freesound.org/previews/175/175516_1084891-hq.mp3",
+      "downloads": 1881,
+      "page_url": "https://freesound.org/people/mywhats/sounds/175516/",
+      "license_label": "Creative Commons 0",
+      "description": "camera shutter from zenit-E russian analog camera",
+      "rating": 4.6,
+      "rating_count": 13
+    },
+    {
+      "id": "fs:175517",
+      "title": "camera shutter.wav",
+      "author": "mywhats",
+      "duration_seconds": 0.291333,
+      "preview_url": "https://cdn.freesound.org/previews/175/175517_1084891-hq.mp3",
+      "downloads": 2777,
+      "page_url": "https://freesound.org/people/mywhats/sounds/175517/",
+      "license_label": "Creative Commons 0",
+      "description": "camera shutter from zenit-E russian analog camera",
+      "rating": 4.5,
+      "rating_count": 15
+    },
+    {
+      "id": "fs:125318",
+      "title": "C220 camera shutter release.wav",
+      "author": "adeluc4",
+      "duration_seconds": 0.967646,
+      "preview_url": "https://cdn.freesound.org/previews/125/125318_2266204-hq.mp3",
+      "downloads": 1573,
+      "page_url": "https://freesound.org/people/adeluc4/sounds/125318/",
+      "license_label": "Creative Commons 0",
+      "description": "shutter release of camera",
+      "rating": 4.4,
+      "rating_count": 11
+    },
+    {
+      "id": "fs:337231",
+      "title": "pentax me - shutter 02.wav",
+      "author": "Anthousai",
+      "duration_seconds": 0.499844,
+      "preview_url": "https://cdn.freesound.org/previews/337/337231_5923045-hq.mp3",
+      "downloads": 526,
+      "page_url": "https://freesound.org/people/Anthousai/sounds/337231/",
+      "license_label": "Creative Commons 0",
+      "description": "Pressing the shutter release button on a Pentax ME SLR camera. Recorded with a Tascam DR-40.",
+      "rating": 4.7,
+      "rating_count": 10
+    },
+    {
+      "id": "fs:249750",
+      "title": "Camera shutter in Sony A55",
+      "author": "matthiastidlund",
+      "duration_seconds": 0.5,
+      "preview_url": "https://cdn.freesound.org/previews/249/249750_2896261-hq.mp3",
+      "downloads": 767,
+      "page_url": "https://freesound.org/people/matthiastidlund/sounds/249750/",
+      "license_label": "Creative Commons 0",
+      "description": "Shutter sound from Sony A55 SLT camera with standard 18-55mm lens mounted. Recorded with Zoom H2n.",
+      "rating": 5.0,
+      "rating_count": 8
+    }
+  ]
+}
