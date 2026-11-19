@@ -44,3 +44,19 @@
             "icon": "📸"
           },
           {
+            "text": "Finds your brand accent",
+            "cue": "drop",
+            "icon": "🎯"
+          },
+          {
+            "text": "Builds a matching palette",
+            "cue": "builds",
+            "icon": "🎨"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Real three D scenes now render inside your videos.",
+      "visual": {
+        "type": "scene3d",
