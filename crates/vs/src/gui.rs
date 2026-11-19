@@ -247,11 +247,78 @@ fn handle(st: &S, mut req: Request) -> Result<()> {
         (Method::Get, [""]) | (Method::Get, ["index.html"]) => text_resp(INDEX, "text/html; charset=utf-8"),
         (Method::Get, ["app.js"]) => text_resp(APP_JS, "text/javascript; charset=utf-8"),
         (Method::Get, ["app.css"]) => text_resp(APP_CSS, "text/css; charset=utf-8"),
+        (Method::Get, ["skills.js"]) => text_resp(SKILLS_JS, "text/javascript; charset=utf-8"),
         (Method::Get, ["files", rest @ ..]) => return serve_file(st, req, &rest.join("/")),
 
         (Method::Get, ["api", "health"]) => json_resp(&health(st), 200),
         (Method::Get, ["api", "agents"]) => json_resp(&agents_status(), 200),
         (Method::Get, ["api", "looks"]) => json_resp(&themes_json(st), 200),
+        (Method::Get, ["api", "skills"]) => match skills::catalog(&st.root) {
+            Ok(v) => json_resp(&v, 200),
+            Err(e) => err(format!("{e:#}"), 500),
+        },
+        // { "what": "sync" | "update" | "deps", "engine": "shotcraft" | ..., "extra": ["voice"] }
+        (Method::Post, ["api", "skills", "install"]) => {
+            let b = body_json(&mut req)?;
+            let ok_word = |w: &str| !w.is_empty() && w.chars().all(|c| c.is_ascii_alphanumeric() || c == '-');
+            let mut args: Vec<String> = vec![];
+            match b["what"].as_str().unwrap_or("sync") {
+                "sync" => {}
+                "update" => args.push("update".into()),
+                "deps" => {
+                    args.push("deps".into());
+                    args.push(b["engine"].as_str().unwrap_or("").into());
+                    for x in b["extra"].as_array().into_iter().flatten().filter_map(|v| v.as_str()) {
+                        args.push(x.into());
+                    }
+                }
+                _ => {}
+            }
+            if args.iter().all(|a| ok_word(a)) {
+                json_resp(&json!({ "id": start_install(st, args) }), 200)
+            } else {
+                err("bad install request", 400)
+            }
+        }
+        (Method::Post, ["api", "films", id, action]) if safe_id(id) => {
+            let b = body_json(&mut req)?;
+            match *action {
+                "revise" => {
+                    let engine = film_meta(st, id).and_then(|m| m["engine"].as_str().map(String::from)).unwrap_or_else(|| "cinematic".into());
+                    let prompt = b["prompt"].as_str().unwrap_or("").trim().to_string();
+                    if prompt.is_empty() {
+                        err("say what to change", 400)
+                    } else {
+                        let mut b = b.clone();
+                        if let Some(m) = film_meta(st, id) {
+                            for k in ["format", "language", "options", "layers"] {
+                                if b[k].is_null() {
+                                    b[k] = m[k].clone();
+                                }
+                            }
+                        }
+                        match start_film(st, &engine, id, &prompt, &b, true) {
+                            Ok(j) => json_resp(&json!({ "id": j }), 200),
+                            Err(e) => err(format!("{e:#}"), 400),
+                        }
+                    }
+                }
+                "workbench" => match open_workbench(st, id) {
+                    Ok(v) => json_resp(&v, 200),
+                    Err(e) => err(format!("{e:#}"), 400),
+                },
+                "delete-output" => {
+                    let mut n = 0;
+                    for e in std::fs::read_dir(skills::films_dir(&st.root).join(id).join("out")).into_iter().flatten().flatten() {
+                        if e.path().is_file() && std::fs::remove_file(e.path()).is_ok() {
+                            n += 1;
+                        }
+                    }
+                    json_resp(&json!({ "removed": n }), 200)
+                }
+                _ => err("unknown action", 404),
+            }
+        }
         (Method::Get, ["api", "palette"]) => match palette_preview(st, &query(&url)) {
             Ok(v) => json_resp(&v, 200),
             Err(e) => err(format!("{e:#}"), 400),
