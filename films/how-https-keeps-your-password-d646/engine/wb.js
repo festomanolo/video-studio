@@ -161,3 +161,85 @@ export function dashed(pts, o = {}) {              // dashed polyline (one strok
   return out;
 }
 export function hatch(poly, o = {}) {             // zig-zag scribble fill inside a convex-ish polygon
+  const ang = o.angle ?? -.8, sp = o.spacing ?? 26, ca = Math.cos(ang), sa = Math.sin(ang);
+  const P = poly.map(([x, y]) => [x * ca + y * sa, -x * sa + y * ca]);
+  const v0 = Math.min(...P.map(p => p[1])), v1 = Math.max(...P.map(p => p[1])), pts = [];
+  let flip = 0;
+  for (let v = v0 + sp * .5; v < v1; v += sp) {
+    const xs = [];
+    for (let i = 0; i < P.length; i++) {
+      const [ax, ay] = P[i], [bx, by] = P[(i + 1) % P.length];
+      if ((ay - v) * (by - v) < 0) xs.push(ax + (v - ay) / (by - ay) * (bx - ax));
+    }
+    if (xs.length < 2) continue; xs.sort((a, b) => a - b);
+    const a = xs[0] + sp * .2, b = xs[xs.length - 1] - sp * .2;
+    const seg = flip ? [b, a] : [a, b]; flip ^= 1;
+    for (const u of seg) pts.push([u * ca - v * sa, u * sa + v * ca]);
+  }
+  return new Stroke(pts.flat(), { w: o.w ?? 6, alpha: o.alpha ?? .55, jitter: .6, ...o, smooth: 0 });
+}
+
+// ───────────────────────── single-line handwriting (EMS/Hershey SVG fonts → JSON)
+const FONTS = {};
+const EXTRA = {                                     // glyphs the fonts lack, drawn in the same hand (font units, y up)
+  'μ': { w: 520, s: [[100, -260, 108, 300], [106, 130, 140, 40, 220, 5, 300, 30, 370, 120, 380, 300], [380, 300, 386, 60, 420, 5, 470, 12]] },
+  '≈': { w: 500, s: [[60, 310, 120, 350, 200, 330, 280, 290, 360, 310, 430, 350], [60, 170, 120, 210, 200, 190, 280, 150, 360, 170, 430, 210]] },
+  '→': { w: 640, s: [[40, 250, 580, 250], [450, 380, 590, 250, 450, 120]] },
+  '×': { w: 470, s: [[90, 100, 380, 420], [380, 100, 90, 420]] },
+  '−': { w: 480, s: [[70, 260, 420, 260]] },
+  '✓': { w: 520, s: [[40, 270, 170, 90, 470, 560]] },
+  '²': { w: 260, s: [[40, 560, 90, 612, 160, 614, 196, 566, 176, 508, 44, 404, 210, 404]] },
+  '↓': { w: 420, s: [[210, 640, 210, 40], [90, 170, 210, 30, 330, 170]] },
+  '.': { w: 190, s: [[92, 14, 98, 16]] },
+  '±': { w: 470, s: [[235, 520, 235, 170], [80, 345, 390, 345], [80, 60, 390, 60]] },
+  '°': { w: 260, s: [[130, 660, 80, 630, 80, 570, 130, 540, 180, 570, 180, 630, 130, 660]] },
+};
+export async function loadFont(name, url) { FONTS[name] = (await (await fetch(url)).json()).glyphs; }
+// returns Stroke[] (in writing order) + .width; opts: {h (cap height), font, align, color, w, spacing, slant, seed}
+export function text(str, x, y, o = {}) {
+  const G = FONTS[o.font || 'tech'], h = o.h ?? 60, k = h / 677, sp = o.spacing ?? 1, sl = o.slant ?? 0;
+  const R = mulberry(o.seed ?? (SEED += 13));
+  let adv = 0; const glyphs = [];
+  for (const ch of str) {
+    const g = EXTRA[ch] || G[ch] || G['?'];
+    glyphs.push({ g, x: adv }); adv += g.w * k * sp;
+  }
+  const x0 = o.align === 'center' ? x - adv / 2 : o.align === 'right' ? x - adv : x;
+  const out = [];
+  for (const { g, x: gx } of glyphs) {
+    const rot = (R() - .5) * .07, dy = (R() - .5) * h * .07, sc = 1 + (R() - .5) * .06, cx = x0 + gx + g.w * k / 2;
+    for (const s of g.s) {
+      const p = [];
+      for (let i = 0; i < s.length; i += 2) {
+        let px = (s[i] - g.w / 2) * k * sc, py = -s[i + 1] * k * sc;
+        px += -py * sl;
+        p.push(cx + px * Math.cos(rot) - py * Math.sin(rot), y + dy + px * Math.sin(rot) + py * Math.cos(rot));
+      }
+      if (p.length === 2) p.push(p[0] + 1, p[1] + 1);
+      out.push(new Stroke(p, { w: o.w ?? Math.max(5, h * .13), color: o.color, jitter: o.jitter ?? .35, wav: 90, kind: 'text', smooth: 1, alpha: o.alpha }));
+    }
+  }
+  out.width = adv; out.x0 = x0;
+  return out;
+}
+
+// ───────────────────────── timeline: pens draw shapes in order
+const flat = a => (Array.isArray(a) ? a.flatMap(flat) : [a]);
+export class Pen {
+  constructor(id, color, o = {}) { this.id = id; this.color = color; this.segs = []; this.park = o.park || [2250, 1300]; this.len = o.len ?? 430; this.label = o.label ?? color; }
+}
+export class Timeline {
+  constructor() { this.strokes = []; this.erasers = []; this.ev = []; this.objs = []; }
+  // draw shapes with pen starting at t; returns end time
+  draw(pen, shapes, t, o = {}) {
+    const list = flat(shapes), speed = o.speed ?? 1500, trav = o.travel ?? 2600, want = t;
+    let prev = pen.segs.length ? pen.segs[pen.segs.length - 1] : null;
+    if (prev && prev.t1 > t - .02) t = Math.max(t, prev.t1 + .05);
+    if (t > want + .25) console.warn(`pen ${pen.id} late by ${(t - want).toFixed(2)}s at ${want.toFixed(2)} (${o.tag || list[0].kind})`);
+    // pen-up hops between consecutive strokes of this call
+    const gap = list.map((s, i) => i ? clamp(Math.hypot(s.start[0] - list[i - 1].end[0], s.start[1] - list[i - 1].end[1]) / trav, o.minGap ?? .035, o.maxGap ?? .3) : 0);
+    let durs;
+    if (o.by) {                                     // fit mode: finish exactly at o.by; hops get at most 35% of the window
+      const win = o.by - t, len = list.reduce((a, s) => a + s.len, 0), G = gap.reduce((a, b) => a + b, 0);
+      if (win < .08 * list.length ** .5) console.warn(`pen ${pen.id}: window ${win.toFixed(2)}s tight at ${t.toFixed(2)} (${o.tag || list[0].kind})`);
+      const gs = G > win * .35 ? win * .35 / G : 1; for (let i = 0; i < gap.length; i++) gap[i] *= gs;
