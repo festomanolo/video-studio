@@ -99,6 +99,7 @@ export type Timeline = {
   width: number;
   height: number;
   durationInFrames: number;
+  /** Palette id (themes.json). */
   theme?: string | null;
   narration?: string | null;
   music?: { src: string; volume: number } | null;
