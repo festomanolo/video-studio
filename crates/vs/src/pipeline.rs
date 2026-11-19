@@ -204,6 +204,12 @@ pub fn build(target: &str, engine: Engine, jobs: usize, offline: bool) -> Result
         crate::product::resolve(product, &mut vs, &paths.public_dir, &paths.public_rel, width.max(height))?;
     }
 
+    // Colours: "palette": "auto" samples the screenshots these scenes show (palette.rs).
+    let palette = {
+        let vis: Vec<&serde_json::Value> = scenes.iter().map(|s| &s.visual).collect();
+        crate::palette::resolve(project.palette.as_ref(), &vis, &paths.root.join("studio/public"))
+    };
+
     // Credits next to the project, ready to paste into the post description.
     if !credits.is_empty() {
         let txt: String = credits
