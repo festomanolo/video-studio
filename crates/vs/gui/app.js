@@ -783,6 +783,7 @@ const composerLook = lookPicker($('#look-body'), {
     $('#look-chip').innerHTML = palette ? `<span class="sw" style="background:${palette.bg}"><i style="background:${palette.surface}"></i><b style="background:${palette.accent}"></b><b style="background:${palette.accent2}"></b></span>` : '';
   },
 });
+const setLookOpen = (open) => {
 $('#look-toggle').addEventListener('click', () => {
   const body = $('#look-body');
   body.hidden = !body.hidden;
