@@ -28,3 +28,14 @@ Setup (exposed) → turn (key exchange, padlock) → ending (same journey, gibbe
 
 - **minutephysics**: one sentence = one drawing, simplest geometry. Learn: economy. Don't take: drawings, hand.
 - **RSA Animate**: continuous board, camera travels instead of cutting. Learn: regions and camera rides. Don't take: characters, hand, look.
+
+## Board layout (world 1080 wide × 2600 tall, vertical camera rides)
+
+- Region A (top): title "HTTPS" small, phone (left) — dashed wavy Wi-Fi line — server (right); eavesdropper (an ear with eyes / spy face) under the line.
+- Region B (middle): key exchange: two paint pots (private colours) + one shared public colour → mixed key glyphs on both sides (the classic colour-mixing analogy, drawn in marker: private = orange blob each side, public = blue blob, result = same key icon).
+- Region C: padlock drawn big, then the line again with gibberish.
+
+## Shot list
+
+| # | t | framing | move | why |
+|---|---|---|---|---|
