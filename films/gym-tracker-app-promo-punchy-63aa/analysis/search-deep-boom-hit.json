@@ -1,0 +1,43 @@
+{
+  "provider": "freesound",
+  "query": "deep boom hit",
+  "license_policy": "cc0",
+  "ordering": "relevance; popularity is supporting evidence only",
+  "results": [
+    {
+      "id": "fs:339437",
+      "title": "super low bass hit kick drum wAv",
+      "author": "phluidbox",
+      "duration_seconds": 0.330583,
+      "preview_url": "https://cdn.freesound.org/previews/339/339437_2908654-hq.mp3",
+      "downloads": 2570,
+      "page_url": "https://freesound.org/people/phluidbox/sounds/339437/",
+      "license_label": "Creative Commons 0",
+      "description": "super low bass hit kick drum thump lowend subs sub deep base-drum bass-drum percussion boom",
+      "rating": 4.6,
+      "rating_count": 29
+    },
+    {
+      "id": "fs:748236",
+      "title": "Riser Hit sfx 078",
+      "author": "AudioPapkin",
+      "duration_seconds": 2.168,
+      "preview_url": "https://cdn.freesound.org/previews/748/748236_8698658-hq.mp3",
+      "downloads": 331,
+      "page_url": "https://freesound.org/people/AudioPapkin/sounds/748236/",
+      "license_label": "Creative Commons 0",
+      "description": "Support me buy me coffee : https://buymeacoffee.com/audiopapkin Riser Hit effect,is perfect for cinematic uses,video games. Effects recorded from the field. Recording gear-Tascam Portacapture x8 and Microphone - RØDE NTG5 REAPER DAW - audio processing My YouTube channel: https://www.youtube.com/channel/UC3LZ6GTrLwgmpXbLLQnS0lw",
+      "rating": 4.7,
+      "rating_count": 10
+    },
+    {
+      "id": "fs:711070",
+      "title": "Riser Hit sfx 051",
+      "author": "AudioPapkin",
+      "duration_seconds": 2.8,
+      "preview_url": "https://cdn.freesound.org/previews/711/711070_8698658-hq.mp3",
+      "downloads": 196,
+      "page_url": "https://freesound.org/people/AudioPapkin/sounds/711070/",
+      "license_label": "Creative Commons 0",
+      "description": "Support me buy me coffee : https://buymeacoffee.com/audiopapkin Riser Hit effect,is perfect for cinematic uses,video games. Effects recorded from the field. Recording gear-Zoom h6 and Microphone - RØDE NTG5 REAPER DAW - audio processing My YouTube channel: https://www.youtube.com/channel/UC3LZ6GTrLwgmpXbLLQnS0lw",
+      "rating": 4.1,
