@@ -1,0 +1,15 @@
+{
+  "id": "new-features-30s",
+  "mode": "explainer",
+  "format": "vertical",
+  "fps": 30,
+  "theme": "aurora",
+  "style": "tech",
+  "avatar": {
+    "style": "none"
+  },
+  "music": {
+    "query": "upbeat electronic",
+    "volume": 0.1
+  },
+  "caption": "Video Studio just levelled up: 20 palettes, 6 styles, brand colours from your screenshots, real 3D scenes, cinematic films and any AI agent as your writer.",
