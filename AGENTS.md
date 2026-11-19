@@ -1,0 +1,69 @@
+# Video Studio
+
+Guide for any coding agent (Claude Code, Gemini CLI, Antigravity, OpenCode, Codex). `CLAUDE.md` imports this file and
+`GEMINI.md` links to it. Skills live in `.claude/skills/`; `.agents/skills`, `.agent/skills`, `.gemini/skills` and
+`.opencode/skills` link there, so every agent sees the same skills. `opencode.json` denies git/render/publish commands.
+
+AI videos made from React frames, narrated in the owner's cloned voice. Two outputs:
+**explainer** (the owner's talking video avatar teaches tech/programming) and **trend** (faceless viral formats for growth accounts).
+
+To make a video, follow `.claude/skills/make-video/SKILL.md`.
+
+## Layout
+
+- `crates/vs` – Rust CLI `vs` (binary at `target/release/vs`): build, render, voice, Openverse, trends, AutoPost.
+- `studio/` – Remotion 4 project (React 19). Every frame is a React render; `vs render` runs Remotion with parallel Chromium tabs.
+- `projects/<id>/project.json` – one video. Outputs land in `projects/<id>/out/` (`<id>.mp4`, `<id>.srt`, `-draft` variants, contact sheets), credits in `projects/<id>/credits.txt`.
+- `studio/public/p/<id>/` – generated per build (timeline.json, narration.wav, music, images). Gitignored.
+- `.cache/` – voice chunks, Openverse downloads and searches. Safe to delete; costs re-synthesis time.
+- `vendor/claude-launchvideo` (MIT): reference Remotion film; `studio/src/lib/anim.ts` is adapted from it.
+- `../mockup/core` (sibling repo, MIT): path dependency of `vs` (feature `mockup`, default on) for `mockup` scenes; renders cached in `.cache/mockup`.
+- `/Volumes/MacX/Ads/<product>/` (env `VS_ADS_DIR`): shared product screenshots, raw or finished mockups from the mockup app (`<screen>-<device>-<angle>.png`). `crates/vs/src/product.rs` groups angles per screen, classifies mobile/desktop, writes contact sheets (`.cache/ads/`) and keeps the durable part in `<product>/.studio/` (`brief.json`: what each screen shows + hotspot boxes, written once by Claude; `overrides.json`: GUI flips/hides). Scenes `walkthrough` / `duo` / `wall` in `studio/src/scenes/product.tsx`.
+- `studio/public/fx` + `studio/src/effects/library.json`: OpenFilm's transition/effect pages (CC0, from github.com/openfilm/openfilm), imported by `node scripts/import-openfilm.mjs <openfilm checkout>`; played by `studio/src/effects/Library.tsx`. The injected host shim is adapted from OpenFilm's FILM_CLOCK (MIT).
+- `vendor/openverse`: Openverse source; we use its public API (`crates/vs/src/openverse.rs`).
+
+## Contract between Rust and React
+
+`Timeline` in `crates/vs/src/project.rs` and `studio/src/types.ts` must match (camelCase JSON).
+Scene `visual` is opaque to Rust except `type` (timing rules for quiz/wyr/outro) and `imageQuery` (resolved to `image`).
+Project `fx` is passed through untouched to `Timeline.fx`; `visual.transition` / `visual.fx` / `visual.sfx` are read only by React.
+
+## Effects pipeline (studio/src/effects)
+
+- `Transition.tsx` plans one cut per scene, seeded by project id + scene index: built-in kinds (push, slide, zoom, wipe, whip, flash) or `lib` (an OpenFilm page centred on the cut). Curated library pools are `CALM_LIB` / `PUNCHY_LIB`; editing them or `LIB_SHARE` changes the cuts of every existing project on re-render.
+- `Library.tsx` loads a page in a Remotion `<IFrame>` and seeks it on every frame (`film.frame(t)`, CSS animations held at t), so parallel tabs render identically.
+- `Sfx.tsx` (synthesised kit in `public/sfx`, ducked under the voice), `Overlays.tsx` (grain, vignette, accents).
+
+## Commands
+
+```sh
+cargo build --release                 # the CLI
+cd studio && npm install              # once
+vs make <id> --draft                  # fast check: macOS voice, half res
+vs make <id>                          # final: cloned voice
+vs build <id> / vs render <id>        # separately
+vs studio                             # Remotion Studio, live preview
+vs gui                                # web app on 127.0.0.1:4317: prompt → script (claude -p) → voice → render → AutoPost
+vs say "text" -o test.wav             # voice test
+vs fx [transitions|effects]           # OpenFilm library: names, durations, vars
+vs render <id> --loudness -14|off     # final renders: two-pass loudnorm to -14 LUFS (drafts skipped); every render writes out/<id>.srt
+vs sheet <id> [--draft]               # contact sheet PNG of the render, for review
+vs search audio|images "query"        # Openverse
+vs trends                             # topic ideas
+vs channels / vs post <id> -c <id>    # AutoPost (env AUTOPOST_URL, AUTOPOST_API_KEY)
+vs product [<folder>] [--sheets] [--brief f.json]   # Ads folders; scan one (n id mobile|desktop), contact sheets, store a brief
+vs devices [--json]                   # mockup devices + orientations (mockup-core from ../mockup)
+vs mockup shot.png -d iphone-15-pro -r right   # screenshot -> 3D device PNG with shadow
+cd studio && npx tsc --noEmit         # typecheck
+cargo test --release -p vs            # Rust tests
+```
+
+## Rules
+
+- Openverse downloads are limited to CC0 / PDM / CC BY (no share-alike or non-commercial). Keep credits.
+- Trend videos: write scripts fresh, never copy post or comment text from Reddit or elsewhere. Story cards stay unbranded.
+- Library pages (public/fx) must draw from t alone; re-run the import script rather than editing them by hand.
+- Avoid CSS `filter: blur()` on settled elements; it costs render time (only apply it while animating).
+- Product screens: look at screenshots once per product (contact sheets -> brief.json), never per video. Hotspot boxes are percent of the screen's primary image (raw screenshot, or the flat finished mockup).
+- Second voice engine: `"voice": {"engine": "chatterbox", "lang": "sw"}` runs Chatterbox Multilingual (MIT) from `/Volumes/MacX/Apps/Chatterbox` (`.venv` + `say.py`, env `CHATTERBOX_DIR`), cloning the same sample; use it for Swahili and other non-English videos. Intel Mac: torch is pinned to 2.2.2 there (the last x86 macOS build), chatterbox installed `--no-deps`. `fast.py` is the optimized loop (CFG off = batch 1, SDPA except the 3 aligned-head layers, int8 transformer, Turbo `s3gen_meanflow` 2-step decoder, cached conds); Default preset is `best` (upstream decoder, fp32, CFG 0.5); `"preset": "fast"` uses the optimized path, which the owner found audibly synthetic. Voice samples: `voice/me.wav` (English), `voice/sw.wav` (Swahili, select with `"sample": "sw"`).
+- The voice engine is the slow part (CPU, Intel Mac). Never invalidate the cache key casually (`chunk_key` in tts.rs).
