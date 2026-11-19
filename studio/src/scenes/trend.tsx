@@ -2,6 +2,7 @@ import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { useScene, useStudio } from '../context';
 import { MONO, SANS } from '../fonts';
+import { display } from '../theme';
 import { E, hitPulse, mix, prog, spr, SPR } from '../lib/anim';
 import { PhotoBg } from '../components/Background';
 import type { Visual } from '../types';
@@ -39,6 +40,7 @@ export const HookScene: React.FC<{ v: V<'hook'> }> = ({ v }) => {
           paintOrder: 'stroke fill',
           transform: `scale(${mix(2.2, 1, p)}) translate(${Math.sin(frame * 3) * shake}px, ${Math.cos(frame * 4) * shake}px)`,
           textShadow: `0 ${layout.u}px 0 ${theme.accent2}`,
+          ...display(theme),
         }}
       >
         {v.text}
