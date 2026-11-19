@@ -75,7 +75,7 @@ on the render (cross-correlation vs source) = +36.6 ms (1.1f, AAC priming), stor
 | 2 | 6–12 | 126–250 | Glute Builder log | match cut from S1 freeze; lean-back hold, brackets lock, 6f crash push arriving on beat 9 (**whole-frame hit 1**: exposure flash), rebound, follow up; "Every rep, logged" | s02 at +6 | tick, whoosh, impact |
 | 3 | 12–19 | 250–396 | Progress Week → Month | rises in (carry from S2's upward exit); slider fling starts on beat 13, bounce, hold, slow scrub, 41f still; "That's 3 elephants" | s03 at +6 | swipe, tick |
 | 4 | 19–24 | 396–499 | Running bests | cut on beat; camera settles in; reticle flies in, bites on beat 21 (src beat 41, strong kick); "Personal best" label; "Timed to the second" | s04 at +4 | swipe, lock click |
-| 5 | 24–30 | 499–624 | Lower Power → CTA | cut on beat; tap Start training, 6 blocks evaporate outer→centre, button glides to centre ×1.5, lock-up "Download now" + pill lands on beat 27 (src beat 47, kick); holds 2 s | s05 at +42 | glass tap, deep whoosh, riser-hit |
+| 5 | 24–31 | 499–645 | Lower Power → CTA | cut on beat; tap Start training, 6 blocks evaporate outer→centre, button glides to centre ×1.5, lock-up "Download now" + pill lands on beat 27 (src beat 47, kick); holds ~2.7 s, ~0.9 s of silence after the last word | s05 at +42 | glass tap, deep whoosh, riser-hit |
 
 Whole-frame impacts: one (S2 arrival flash). Others are element-level (card pulse, reticle bite, CTA spring).
 Transitions: match cut (1→2), carry-up (2→3), two cuts on the beat into a camera settle (3→4, 4→5).
