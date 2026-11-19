@@ -76,6 +76,7 @@ pub fn lemo_styles(root: &Path) -> Vec<Value> {
         .filter(|e| !e.file_name().to_string_lossy().starts_with(['_', '.']))
         .filter_map(|e| {
             let v: Value = serde_json::from_str(&std::fs::read_to_string(e.path().join("style.json")).ok()?).ok()?;
+            let dir = e.file_name().to_string_lossy().to_string();
             let slug = v["slug"].as_str()?.to_string();
             let blocked = if slug == "living-screencast" {
                 Some("its mascot is Anthropic's character and is not licensed")
