@@ -1,0 +1,7 @@
+[
+ {"id": "s01", "text": "On café Wi-Fi, you type your password, and anyone on that network can watch it go by."},
+ {"id": "s02", "text": "So first, your browser and the website agree on a secret key."},
+ {"id": "s03", "text": "Each side mixes a private number with a public one. Both end up with the same key. Someone listening can't rebuild it."},
+ {"id": "s04", "text": "That's what the padlock means."},
+ {"id": "s05", "text": "Your password leaves as gibberish. They see everything, and learn nothing."}
+]
