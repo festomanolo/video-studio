@@ -267,7 +267,7 @@ $('#composer').addEventListener('submit', async (e) => {
     const { id } = await api('/api/jobs', { method: 'POST', body: JSON.stringify(body) });
     watch(id);
     loadJobs();
-    toast('Started — Claude is writing the script');
+    toast(`Started — ${agentInfo()?.label || 'the agent'} is writing the script`);
   } catch (err) {
     toast(err.message);
   } finally {
@@ -484,7 +484,7 @@ function paint(j, st) {
   const v = st.voice;
   const r = st.render;
   const sub = {
-    script: st.stage.script === 'done' ? 'scenes written' : 'Claude writes scenes',
+    script: st.stage.script === 'done' ? 'scenes written' : 'agent writes scenes',
     voice: v.n ? `${v.chunks.length + v.cached}/${v.n} lines${v.chunks.length && st.stage.voice === 'active' ? ` · eta ${eta(v)}` : ''}` : 'cloned narration',
     media: 'music · images',
     timeline: st.duration ? `${st.duration.toFixed(1)}s · ${r.total} frames` : 'lip-sync · captions',
@@ -517,7 +517,7 @@ function paint(j, st) {
     j.status === 'failed' ? 'Something went wrong — see Activity and Log.' :
     j.status === 'cancelled' ? 'Cancelled.' :
     j.status === 'waiting' ? 'Waiting for the current render to finish…' :
-    { script: 'Claude is writing your script…', voice: 'Narrating in your voice… this is the slow part.', media: 'Fetching music and images…', timeline: 'Building the timeline…', render: 'Rendering frames…' }[active] || 'Working…';
+    { script: 'The agent is writing your script…', voice: 'Narrating in your voice… this is the slow part.', media: 'Fetching music and images…', timeline: 'Building the timeline…', render: 'Rendering frames…' }[active] || 'Working…';
 
   if (j.status === 'done' && st.output && $('#player').hidden) showResult(j, st);
 }
