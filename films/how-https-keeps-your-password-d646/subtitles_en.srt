@@ -21,3 +21,8 @@ your browser and the website agree on a secret key.
 6
 00:00:09,840 --> 00:00:12,735
 Each side mixes a private number with a public one.
+
+7
+00:00:12,775 --> 00:00:14,485
+Both end up with the same key.
+
