@@ -78,7 +78,8 @@ pub struct VoiceSettings {
     /// Language for engines that need one (chatterbox): "sw", "en", "fr"... Default "en".
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub lang: Option<String>,
-    /// Chatterbox only: "fast" (default: Turbo 2-step decoder, int8, ~3x faster) or "best" (upstream path).
+    /// Chatterbox only: "best" (default, upstream path) or "fast" (Turbo 2-step decoder, int8, no CFG: ~3x
+    /// faster but audibly less natural).
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub preset: Option<String>,
     /// Speed up (>1) or slow down (<1) the narration, pitch kept (ffmpeg atempo, 0.5..2). Applied to cached
