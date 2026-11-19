@@ -200,6 +200,8 @@ impl Voice {
         let t = tempo.unwrap_or(1.0).clamp(0.5, 2.0);
         if (t - 1.0).abs() < 0.005 {
             return Ok(path.to_path_buf());
+        }
+        let out = path.with_extension(format!("t{:.2}.wav", t));
     }
 
     /// Normalize `<out>.raw.wav` to the house format: mono, 48 kHz, 16 bit, at `out`.
