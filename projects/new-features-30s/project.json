@@ -107,3 +107,19 @@
       "visual": {
         "type": "terminal",
         "title": "zsh",
+        "lines": [
+          "$ video-studio",
+          "✓ Video Studio started: http://127.0.0.1:4317"
+        ]
+      }
+    },
+    {
+      "say": "Follow for more builds like this.",
+      "visual": {
+        "type": "scene3d",
+        "preset": "orbit",
+        "title": "Follow for more"
+      }
+    }
+  ]
+}
