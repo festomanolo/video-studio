@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": ["AGENTS.md"],
+  "permission": {
+    "bash": {
+      "git *": "deny",
+      "vs make*": "deny",
+      "vs render*": "deny",
+      "vs build*": "deny",
+      "vs post*": "deny",
+      "rm -rf*": "deny"
+    }
+  }
+}
