@@ -579,6 +579,7 @@ fn script_phase(st: &S, job: &str, project: &str, prompt: &str, b: &Value) -> bo
     let pj = st.root.join("projects").join(project).join("project.json");
     match std::fs::read_to_string(&pj).ok().and_then(|s| serde_json::from_str::<Value>(&s).ok()) {
         Some(mut pv) => {
+            apply_look(st, job, &pj, &mut pv, &b["look"]);
             if let Some(folder) = b["product"]["folder"].as_str().filter(|f| !f.is_empty()) {
                 after_product_script(st, job, project, folder, &pj, &mut pv);
             }
@@ -586,10 +587,278 @@ fn script_phase(st: &S, job: &str, project: &str, prompt: &str, b: &Value) -> bo
             true
         }
         None => {
-            st.push(job, "error", if ok { format!("Claude finished but projects/{project}/project.json is missing or invalid") } else { "Claude exited with an error".into() });
+            st.push(job, "error", if ok { format!("the agent finished but projects/{project}/project.json is missing or invalid") } else { "the agent exited with an error".into() });
             false
         }
     }
+}
+
+// ---------------------------------------------------------------- coding agents
+
+/// Which CLI writes the script. All of them read AGENTS.md (or CLAUDE.md / GEMINI.md, which point at it)
+/// and the skills in .claude/skills (linked as .agents/.agent/.gemini/.opencode skills).
+#[derive(Clone, Copy, PartialEq)]
+enum Agent {
+    Claude,
+    Gemini,
+    Antigravity,
+    OpenCode,
+    Codex,
+}
+
+const AGENTS: [Agent; 5] = [Agent::Claude, Agent::Gemini, Agent::Antigravity, Agent::OpenCode, Agent::Codex];
+
+impl Agent {
+    fn parse(s: &str) -> Agent {
+        match s {
+            "gemini" => Agent::Gemini,
+            "antigravity" | "agy" => Agent::Antigravity,
+            "opencode" => Agent::OpenCode,
+            "codex" => Agent::Codex,
+            _ => Agent::Claude,
+        }
+    }
+    fn id(self) -> &'static str {
+        match self {
+            Agent::Claude => "claude",
+            Agent::Gemini => "gemini",
+            Agent::Antigravity => "antigravity",
+            Agent::OpenCode => "opencode",
+            Agent::Codex => "codex",
+        }
+    }
+    fn label(self) -> &'static str {
+        match self {
+            Agent::Claude => "Claude Code",
+            Agent::Gemini => "Gemini CLI",
+            Agent::Antigravity => "Antigravity",
+            Agent::OpenCode => "OpenCode",
+            Agent::Codex => "Codex",
+        }
+    }
+    /// Executable. Antigravity's `agy` may be a TTY shim, so prefer the real `antigravity` binary.
+    fn bin(self) -> String {
+        match self {
+            Agent::Antigravity => {
+                let home = std::env::var("HOME").unwrap_or_default();
+                let real = format!("{home}/.local/bin/antigravity");
+                if Path::new(&real).exists() { real } else { "antigravity".into() }
+            }
+            a => a.id().into(),
+        }
+    }
+    fn version(self) -> Option<String> {
+        let o = Command::new(self.bin()).arg("--version").stdin(Stdio::null()).output().ok()?;
+        let txt = String::from_utf8_lossy(&o.stdout).trim().lines().next().unwrap_or("").to_string();
+        // Antigravity prints usage (exit 0/2) instead of a version: being runnable is what matters.
+        if o.status.success() || self == Agent::Antigravity { Some(if txt.is_empty() || txt.starts_with("Usage") { "installed".into() } else { txt }) } else { None }
+    }
+    /// Headless invocation: edits allowed, git/render/publish denied where the CLI supports it.
+    fn command(self, prompt: &str) -> Command {
+        let mut c = Command::new(self.bin());
+        match self {
+            Agent::Claude => {
+                c.args(["-p", prompt, "--output-format", "stream-json", "--verbose", "--permission-mode", "acceptEdits"])
+                    .args(["--allowedTools", "Read", "Write", "Edit", "Glob", "Grep", "Bash(vs trends:*)", "Bash(vs search:*)", "Bash(ls:*)", "Bash(cat:*)", "Bash(python3 -m json.tool:*)"])
+                    .args(["--disallowedTools", "Bash(git:*)", "Bash(vs post:*)", "Bash(vs make:*)", "Bash(vs render:*)", "Bash(vs build:*)"]);
+            }
+            // auto_edit: file edits are approved, shell commands are not (headless = denied).
+            Agent::Gemini => {
+                c.args(["-p", prompt, "--output-format", "stream-json", "--approval-mode", "auto_edit"]);
+            }
+            Agent::Antigravity => {
+                c.args(["-p", prompt, "--output-format", "stream-json", "--mode", "accept-edits", "--print-timeout", "20m"]);
+            }
+            // opencode.json in the repo denies git / vs make|render|build|post.
+            Agent::OpenCode => {
+                c.args(["run", "--format", "json", "--auto", prompt]);
+            }
+            Agent::Codex => {
+                c.args(["exec", "--json", "--full-auto", "--skip-git-repo-check", prompt]);
+            }
+        }
+        c
+    }
+    /// One JSON line of the agent's stream -> job events (text / tool / result / error).
+    fn events(self, v: &Value, acc: &mut String) -> Vec<(&'static str, String)> {
+        let s = |x: &Value| x.as_str().unwrap_or("").to_string();
+        let mut ev = vec![];
+        match self {
+            Agent::Claude => match v["type"].as_str() {
+                Some("assistant") => {
+                    for c in v["message"]["content"].as_array().cloned().unwrap_or_default() {
+                        match c["type"].as_str() {
+                            Some("text") => ev.push(("text", s(&c["text"]))),
+                            Some("tool_use") => ev.push(("tool", describe_tool(&c))),
+                            _ => {}
+                        }
+                    }
+                }
+                Some("result") => {
+                    let cost = v["total_cost_usd"].as_f64().map(|c| format!(" · ${c:.3}")).unwrap_or_default();
+                    let secs = v["duration_ms"].as_f64().map(|d| format!("{:.0}s", d / 1000.0)).unwrap_or_default();
+                    if v["is_error"].as_bool() == Some(true) {
+                        ev.push(("error", format!("Claude stopped: {}", v["result"].as_str().unwrap_or("error"))));
+                    } else {
+                        ev.push(("result", format!("script ready in {secs}{cost}")));
+                    }
+                }
+                _ => {}
+            },
+            Agent::Gemini => match v["type"].as_str() {
+                Some("message") if v["role"] == "assistant" => {
+                    acc.push_str(v["content"].as_str().unwrap_or(""));
+                    if v["delta"].as_bool() != Some(true) {
+                        ev.push(("text", std::mem::take(acc)));
+                    }
+                }
+                Some("tool_use") => {
+                    flush(acc, &mut ev);
+                    ev.push(("tool", format!("{} {}", s(&v["tool_name"]), brief(&v["parameters"]))));
+                }
+                Some("result") => {
+                    flush(acc, &mut ev);
+                    if v["status"] == "success" { ev.push(("result", "script ready".into())) } else { ev.push(("error", format!("Gemini stopped: {}", v["error"]))) }
+                }
+                _ => {}
+            },
+            Agent::Antigravity => match v["event"].as_str() {
+                Some("step_update") => {
+                    let u = &v["step_update"];
+                    if u["step_type"] == "agent_response" {
+                        acc.push_str(u["text_delta"].as_str().unwrap_or(""));
+                        if u["state"] == "DONE" {
+                            flush(acc, &mut ev);
+                        }
+                    } else if u["state"] == "DONE" && u["step_type"] != "user_input" {
+                        flush(acc, &mut ev);
+                        let name = [&u["tool_name"], &u["name"], &u["step_type"]].iter().find_map(|x| x.as_str()).unwrap_or("step").to_string();
+                        ev.push(("tool", name));
+                    }
+                }
+                Some("result") => {
+                    flush(acc, &mut ev);
+                    let r = &v["result"];
+                    let secs = r["duration_seconds"].as_f64().map(|d| format!(" in {d:.0}s")).unwrap_or_default();
+                    if r["status"] == "SUCCESS" { ev.push(("result", format!("script ready{secs}"))) } else { ev.push(("error", format!("Antigravity stopped: {}", s(&r["status"])))) }
+                }
+                _ => {}
+            },
+            Agent::OpenCode => match v["type"].as_str() {
+                Some("text") => ev.push(("text", s(&v["part"]["text"]))),
+                Some("tool_use") => ev.push(("tool", format!("{} {}", s(&v["part"]["tool"]), brief(&v["part"]["state"]["input"])))),
+                Some("error") => ev.push(("error", format!("OpenCode: {}", v["error"]))),
+                Some("step_finish") if v["part"]["reason"] == "stop" => ev.push(("result", "script ready".into())),
+                _ => {}
+            },
+            Agent::Codex => match v["type"].as_str() {
+                Some("item.completed") => {
+                    let it = &v["item"];
+                    match it["type"].as_str() {
+                        Some("agent_message") => ev.push(("text", s(&it["text"]))),
+                        Some("command_execution") => ev.push(("tool", format!("$ {}", s(&it["command"])))),
+                        Some("file_change") => ev.push(("tool", format!("edit {}", brief(&it["changes"])))),
+                        _ => {}
+                    }
+                }
+                Some("turn.completed") => ev.push(("result", "script ready".into())),
+                Some("turn.failed") | Some("error") => ev.push(("error", format!("Codex: {}", v))),
+                _ => {}
+            },
+        }
+        ev.retain(|(_, t)| !t.trim().is_empty());
+        ev
+    }
+}
+
+fn flush(acc: &mut String, ev: &mut Vec<(&'static str, String)>) {
+    if !acc.trim().is_empty() {
+        ev.push(("text", std::mem::take(acc)));
+    }
+    acc.clear();
+}
+
+/// Short one-line view of tool parameters (a path if there is one).
+fn brief(v: &Value) -> String {
+    for k in ["file_path", "path", "filePath", "absolute_path", "command", "pattern"] {
+        if let Some(x) = v[k].as_str() {
+            return x.chars().take(100).collect();
+        }
+    }
+    let t = v.to_string();
+    if t == "null" { String::new() } else { t.chars().take(100).collect() }
+}
+
+fn agents_status() -> Value {
+    let list: Vec<Value> = std::thread::scope(|sc| {
+        let hs: Vec<_> = AGENTS.iter().map(|a| sc.spawn(move || json!({ "id": a.id(), "label": a.label(), "version": a.version() }))).collect();
+        hs.into_iter().map(|h| h.join().unwrap_or(Value::Null)).collect()
+    });
+    Value::Array(list)
+}
+
+// ---------------------------------------------------------------- looks (palette + style)
+
+fn themes_json(st: &S) -> Value {
+    std::fs::read_to_string(st.root.join("studio/src/themes.json")).ok().and_then(|s| serde_json::from_str(&s).ok()).unwrap_or(json!({}))
+}
+
+/// Writes theme / palette / style chosen in the GUI into project.json. Fields absent from `look` are
+/// left to the agent; `null` or "" removes the field (agent's choice -> defaults).
+fn apply_look(st: &S, job: &str, pj: &Path, pv: &mut Value, look: &Value) {
+    let Some(m) = look.as_object() else { return };
+    if m.is_empty() {
+        return;
+    }
+    if let Err(e) = set_look(pv, look).and_then(|_| Ok(std::fs::write(pj, serde_json::to_string_pretty(pv)? + "\n")?)) {
+        st.push(job, "error", format!("look: {e:#}"));
+    } else {
+        st.push(job, "info", format!("look: palette {} · style {}", pv.get("palette").map(|p| if p.is_string() { s_or(p) } else { "custom".into() }).or(pv.get("theme").map(s_or)).unwrap_or("default".into()), pv.get("style").map(s_or).unwrap_or("default".into())));
+    }
+}
+
+fn s_or(v: &Value) -> String {
+    v.as_str().unwrap_or("").to_string()
+}
+
+fn set_look(pv: &mut Value, look: &Value) -> Result<()> {
+    let obj = pv.as_object_mut().context("project.json is not an object")?;
+    for k in ["theme", "palette", "style"] {
+        match look.get(k) {
+            None => {}
+            Some(Value::Null) => {
+                obj.remove(k);
+            }
+            Some(Value::String(x)) if x.is_empty() => {
+                obj.remove(k);
+            }
+            Some(v) => {
+                obj.insert(k.into(), v.clone());
+            }
+        }
+    }
+    // A named palette replaces any custom/auto one.
+    if look.get("theme").is_some_and(|t| t.as_str().is_some_and(|x| !x.is_empty())) && look.get("palette").is_none() {
+        obj.remove("palette");
+    }
+    Ok(())
+}
+
+/// Auto palette preview for a product folder (primary shot of each screen) or a built project.
+fn palette_preview(st: &S, q: &HashMap<String, String>) -> Result<Value> {
+    let mode = crate::palette::Mode::parse(q.get("mode").map(String::as_str).unwrap_or("auto")).unwrap_or(crate::palette::Mode::Match);
+    let mut files: Vec<PathBuf> = vec![];
+    if let Some(folder) = q.get("folder").filter(|f| !f.is_empty()) {
+        let dir = product::folder_path(folder)?;
+        let idx = product::scan(&dir)?;
+        files.extend(idx.screens.iter().map(|s| dir.join(&s.primary_shot().file)));
+    } else if let Some(id) = q.get("project").filter(|p| safe_id(p)) {
+        let tl: Value = serde_json::from_str(&std::fs::read_to_string(st.root.join("studio/public/p").join(id).join("timeline.json")).context("build the project first")?)?;
+        let mut rel = vec![];
+        tl["scenes"].as_array().into_iter().flatten().for_each(|s| crate::palette::collect_images(&s["visual"], &mut rel));
+        files.extend(rel.iter().map(|r| st.root.join("studio/public").join(r)));
+    }
+    crate::palette::from_images(&files, mode).context("no readable screenshots")
 }
 
 const PURPOSES: [(&str, &str); 7] = [
