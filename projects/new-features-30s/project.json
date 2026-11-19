@@ -91,3 +91,19 @@
           },
           {
             "id": "a",
+            "label": "Antigravity",
+            "cue": "Antigravity"
+          },
+          {
+            "id": "o",
+            "label": "OpenCode",
+            "cue": "OpenCode"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Just type video studio in your terminal, and it opens.",
+      "visual": {
+        "type": "terminal",
+        "title": "zsh",
