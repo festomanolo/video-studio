@@ -97,7 +97,7 @@ export async function build() {
   D(B, W.curve(ride, { w: 8 }), VO.s02, wt(s2, 'browser', 1));
   D(K, T('browser', 900, B_Y - 170, { h: 44, align: 'center' }), wt(s2, 'browser') - .1, wt(s2, 'browser', 1) + .25);
   D(K, T('website', 1500, B_Y - 170, { h: 44, align: 'center' }), wt(s2, 'website') - .05, wt(s2, 'website', 1) + .2);
-  D(O, T('a secret key', 1200, 1760, { h: 64, align: 'center' }), wt(s2, 'agree'), wt(s2, 'key', 1));
+  D(O, T('a secret key', 1200, 1860, { h: 64, align: 'center' }), wt(s2, 'agree'), wt(s2, 'key', 1));
 
   // ═════ s03 · private + public → the same key; the listener can't
   const s3 = 's03';
