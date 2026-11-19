@@ -32,6 +32,17 @@
           <div class="opt"><span>Language</span><div class="seg" data-name="language"><button type="button" data-v="English" class="on">English</button><button type="button" data-v="Kiswahili">Kiswahili</button></div></div>
           <div class="opt"><span>Host</span><div class="seg" data-name="avatar"><button type="button" data-v="on" class="on">Avatar</button><button type="button" data-v="off">Faceless</button></div></div>
           <div class="opt"><span>Quality</span><div class="seg" data-name="quality"><button type="button" data-v="final" class="on">Final · your voice</button><button type="button" data-v="draft">Draft · fast</button></div></div>
+          <div class="opt"><span>Writer</span><select id="agent" class="agent-pick" title="Which coding agent writes the script"><option value="claude">Claude Code</option></select></div>
+        </div>
+
+        <div class="look" id="look">
+          <button type="button" class="look-head" id="look-toggle" aria-expanded="false">
+            <span class="look-title">Look</span>
+            <span class="look-chip" id="look-chip"></span>
+            <span class="muted" id="look-sum">The writer picks colours and style</span>
+            <span class="chev">▾</span>
+          </button>
+          <div class="look-body" id="look-body" hidden></div>
         </div>
 
         <div class="product" id="product">
