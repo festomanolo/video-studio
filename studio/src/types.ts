@@ -28,6 +28,8 @@ export type Visual =
   | { type: 'quote'; text: string; author?: string }
   | { type: 'device'; screen?: string; image?: string; imageQuery?: string; caption?: string }
   | { type: 'outro'; title: string; cta?: string; handle?: string }
+  // three.js scene (scenes/scene3d.tsx): hero = screenshot on a floating device slab; orbit / cubes / globe = abstract tech
+  | { type: 'scene3d'; preset?: 'hero' | 'orbit' | 'cubes' | 'globe'; kicker?: string; title?: string; subtitle?: string; image?: string; imageQuery?: string }
   // Uploaded screenshots in a real 3D device; `vs build` fills `shots` (mockup-core renders).
   | {
       type: 'mockup';

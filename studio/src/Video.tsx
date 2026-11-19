@@ -4,6 +4,7 @@ import { Audio } from '@remotion/media';
 import './fonts';
 import { SceneProvider, StudioProvider, type Layout } from './context';
 import { getTheme } from './theme';
+import { Scene3D } from './scenes/scene3d';
 import type { Scene, Timeline } from './types';
 import { Ambient, PhotoBg } from './components/Background';
 import { Host } from './avatar/VideoAvatar';
@@ -47,6 +48,7 @@ const SceneView: React.FC<{ scene: Scene }> = ({ scene }) => {
     case 'wall': return <WallScene v={v} />;
     case 'quote': return <X.QuoteScene v={v} />;
     case 'outro': return <X.OutroScene v={v} />;
+    case 'scene3d': return <Scene3D v={v} />;
     case 'hook': return <T.HookScene v={v} />;
     case 'story': return <T.StoryScene v={v} />;
     case 'list': return <T.ListScene v={v} />;
