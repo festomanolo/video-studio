@@ -79,3 +79,7 @@ Lines s01..s05 placed back to back with 0.45 s gaps, 0.4 s lead-in, 1.6 s tail. 
 | opening | a map pin on a phone | a café Wi-Fi title and a phone, pushed in |
 | signature shot | final pull-back to the wall and pen tray | whip back up in the silence to the padlock, then the same line in gibberish |
 | camera path | horizontal board, 8000 × 4500 | vertical board, one ride down and one whip back up |
+| score | clockwork minimalism, sampled marimba / pizzicato | synth plucks, A minor → silence → bell → A major |
+| ending | end card under the title | padlock circled twice, pen capped, pull back over the whole board |
+
+Six of six differ. Shared on purpose: the style's own grammar (eraser, pens, subtitle label).
