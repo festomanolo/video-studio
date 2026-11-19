@@ -375,7 +375,7 @@ export const WalkthroughScene: React.FC<{ v: WV }> = ({ v }) => {
               padding: `${u * 0.8}px ${u * 2}px`,
               borderRadius: 999,
               background: theme.accent,
-              color: '#fff',
+              color: theme.onAccent,
               fontFamily: SANS,
               fontWeight: 850,
               fontSize: u * 2.8,
@@ -545,7 +545,7 @@ export const WallScene: React.FC<{ v: LV }> = ({ v }) => {
       <div style={{ position: 'absolute', inset: 0, background: `radial-gradient(70% 40% at 50% ${layout.vertical ? 30 : 50}%, ${theme.bg}E6, ${theme.bg}80 60%, transparent 100%)`, opacity: v.title ? 1 : 0 }} />
       {v.title && (
         <div style={{ position: 'absolute', left: u * 6, right: u * 6, top: layout.vertical ? layout.h * 0.22 : layout.h * 0.36, textAlign: 'center', fontFamily: SANS }}>
-          <div style={{ fontSize: u * (layout.vertical ? 8.5 : 7), fontWeight: 850, lineHeight: 1.04, letterSpacing: -u * 0.2, color: theme.ink, opacity: head, transform: `translateY(${(1 - head) * u * 5}px) scale(${mix(0.92, 1, head)})` }}>{v.title}</div>
+          <div style={{ fontSize: u * (layout.vertical ? 8.5 : 7), fontWeight: 850, lineHeight: 1.04, letterSpacing: -u * 0.2, color: theme.ink, opacity: head, transform: `translateY(${(1 - head) * u * 5}px) scale(${mix(0.92, 1, head)})`, ...display(theme) }}>{v.title}</div>
           {v.subtitle && <div style={{ marginTop: u * 2, fontSize: u * 3.6, fontWeight: 560, color: theme.muted, opacity: sub, transform: `translateY(${(1 - sub) * u * 3}px)` }}>{v.subtitle}</div>}
         </div>
       )}
