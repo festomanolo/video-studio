@@ -214,5 +214,5 @@ export async function build() {
     e.pan = +clamp((px - SCR.w / 2) / SCR.w, -.6, .6).toFixed(2); e.z = +c.z.toFixed(2);
     e.on = px > -50 && px < SCR.w + 50 && py > -50 && py < SCR.h + 50 ? 1 : 0;
   }
-  return { dur: END, render, ev, subs, cues: { VO, END, whip: [VO.s03 + dur.s03 + .1, VO.s04 - .12], pull: [ringT + .5, END - .3], silence: [VO.s03 + dur.s03, VO.s04], lock: wt(s4, 'padlock', 1) } };
+  return { dur: END, render, ev, subs, cues: { VO, END, whip: [VO.s03 + dur.s03 - .15, VO.s04 - .12], pull: [ringT + .5, END - .3], silence: [VO.s03 + dur.s03, VO.s04], lock: wt(s4, 'padlock', 1) } };
 }
