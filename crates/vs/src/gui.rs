@@ -249,6 +249,12 @@ fn handle(st: &S, mut req: Request) -> Result<()> {
         (Method::Get, ["files", rest @ ..]) => return serve_file(st, req, &rest.join("/")),
 
         (Method::Get, ["api", "health"]) => json_resp(&health(st), 200),
+        (Method::Get, ["api", "agents"]) => json_resp(&agents_status(), 200),
+        (Method::Get, ["api", "looks"]) => json_resp(&themes_json(st), 200),
+        (Method::Get, ["api", "palette"]) => match palette_preview(st, &query(&url)) {
+            Ok(v) => json_resp(&v, 200),
+            Err(e) => err(format!("{e:#}"), 400),
+        },
         (Method::Get, ["api", "jobs"]) => {
             let jobs = st.jobs.lock().unwrap();
             let order = st.order.lock().unwrap();
@@ -319,6 +325,19 @@ fn handle(st: &S, mut req: Request) -> Result<()> {
                     Ok(out) => json_resp(&json!({ "ok": true, "out": out }), 200),
                     Err(e) => err(e, 500),
                 },
+                "look" => {
+                    let pj = st.root.join("projects").join(id).join("project.json");
+                    let r = (|| -> Result<Value> {
+                        let mut pv: Value = serde_json::from_str(&std::fs::read_to_string(&pj)?)?;
+                        set_look(&mut pv, &b)?;
+                        std::fs::write(&pj, serde_json::to_string_pretty(&pv)? + "\n")?;
+                        Ok(pv)
+                    })();
+                    match r {
+                        Ok(pv) => json_resp(&json!({ "ok": true, "theme": pv["theme"], "palette": pv["palette"], "style": pv["style"] }), 200),
+                        Err(e) => err(format!("{e:#}"), 400),
+                    }
+                }
                 "delete-output" => {
                     let out = st.root.join("projects").join(id).join("out");
                     let mut n = 0;
