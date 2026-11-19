@@ -107,3 +107,6 @@ table re-flows from `public/voice/dur.json` (copy new takes there).
 Verdict on the first render was "ship after fixes". Fixed, then re-rendered and re-checked on frames and audio:
 1. S3 end stop 66% split the "16.8 tonnes / Lifted this month" read-out → fling 96, settle 91, scrub to 84.
 2. S4 reticle box sat ~25px left of the Half marathon card → `IMG_CARD` re-measured from the render; box now centred.
+3. S4 caption on busy rows → bottom scrim fades in with the lock.
+4. Last word ended 0.25 s before the cut → outro +1 beat (now 31 beats, 645f); voice ends 20.56 s, film 21.5 s.
+5. First 5 frames nearly black → flash starts at frame 0.
