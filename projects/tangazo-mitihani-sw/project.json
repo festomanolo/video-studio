@@ -6,7 +6,8 @@
  "theme": "midnight",
  "voice": {
   "timesteps": 10,
-  "clone": "fast"
+  "clone": "fast",
+  "sample": "sw"
  },
  "music": {
   "query": "upbeat corporate",
