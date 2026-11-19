@@ -70,3 +70,76 @@ export async function build() {
   const wifi = (x, y) => [0, 1, 2].map(i => W.arc(x, y, 22 + i * 26, -Math.PI * .78, -Math.PI * .22, { w: 8 })).concat([W.circle(x, y + 4, 5, { w: 8 })]);
 
   // layout
+  const PH = { x: 790, y: 730, w: 220, h: 400 }, SV = { x: 1390, y: 730, w: 220, h: 400 };
+  const LINE_Y = 930, EAV = [1200, 1260], LOCK = [1200, 650];
+  const B_Y = 2080;                                  // key-exchange row
+  const PW = 'sunflower7', GIB = 'Xq9fZ7kwR2';
+
+  // ═════ s01 · café Wi-Fi: the password in plain sight
+  const s1 = 's01';
+  D(K, T('café Wi-Fi', 880, 600, { h: 66 }), .2, wt(s1, 'Wi-Fi', 1));
+  D(B, wifi(1060, 640), .7, wt(s1, 'Wi-Fi', 1) + .15);
+  D(K, [W.roundRect(PH.x, PH.y, PH.w, PH.h, 30, { w: 10 }), W.line(PH.x + 80, PH.y + PH.h - 30, PH.x + 140, PH.y + PH.h - 30, { w: 8 })], wt(s1, 'Wi-Fi', 1) + .05, wt(s1, 'type', 1));
+  D(K, W.roundRect(PH.x + 18, PH.y + 140, PH.w - 36, 70, 12, { w: 6 }), wt(s1, 'type', 1) + .02, wt(s1, 'your', 1));
+  D(O, T(PW, PH.x + PH.w / 2, PH.y + 192, { h: 30, align: 'center' }), wt(s1, 'your'), wt(s1, 'password', 1));
+  D(K, [...W.rect(SV.x, SV.y, SV.w, SV.h, { w: 10 }), ...[0, 1, 2].flatMap(i => [W.line(SV.x + 30, SV.y + 80 + i * 110, SV.x + 150, SV.y + 80 + i * 110, { w: 7 }), W.circle(SV.x + 185, SV.y + 80 + i * 110, 9, { w: 7 })])],
+    wt(s1, 'and'), wt(s1, 'network', 1));
+  D(K, [T('you', PH.x + PH.w / 2, PH.y + PH.h + 70, { h: 44, align: 'center' }), T('site', SV.x + SV.w / 2, SV.y + SV.h + 70, { h: 44, align: 'center' })], wt(s1, 'network', 1) + .05, wt(s1, 'watch'));
+  D(B, W.dashed([[PH.x + PH.w + 15, LINE_Y], [1100, LINE_Y - 22], [1200, LINE_Y + 10], [1300, LINE_Y - 20], [SV.x - 15, LINE_Y]], { w: 8, dash: 30, gap: 20 }), wt(s1, 'anyone'), wt(s1, 'network', 1));
+  D(K2, face(EAV[0], EAV[1], 70), wt(s1, 'anyone'), wt(s1, 'network', 1) + .1);
+  D(O, T(PW, 1200, LINE_Y - 30, { h: 40, align: 'center' }), wt(s1, 'watch'), wt(s1, 'by', 1));
+  D(B, W.dashed([[1200, LINE_Y + 30], [1185, 1080], [1200, EAV[1] - 110]], { w: 6, dash: 16, gap: 14 }), wt(s1, 'watch'), wt(s1, 'go', 1));
+  D(K2, T(PW, EAV[0], EAV[1] + 140, { h: 40, align: 'center', color: INK.orange }), wt(s1, 'it'), wt(s1, 'by', 1) + .25);
+
+  // ═════ s02 · the pen leads the camera down to the handshake
+  const s2 = 's02';
+  const ride = [[SV.x + SV.w + 40, 1000], [1700, 1300], [1650, 1550], [1560, 1700]];
+  D(B, W.curve(ride, { w: 8 }), VO.s02, wt(s2, 'browser', 1));
+  D(K, T('browser', 900, B_Y - 170, { h: 44, align: 'center' }), wt(s2, 'browser') - .1, wt(s2, 'browser', 1) + .25);
+  D(K, T('website', 1500, B_Y - 170, { h: 44, align: 'center' }), wt(s2, 'website') - .05, wt(s2, 'website', 1) + .2);
+  D(O, T('a secret key', 1200, 1760, { h: 64, align: 'center' }), wt(s2, 'agree'), wt(s2, 'key', 1));
+
+  // ═════ s03 · private + public → the same key; the listener can't
+  const s3 = 's03';
+  const hatchC = (x, y, r) => W.hatch([...Array(10)].map((_, i) => [x + Math.cos(i / 10 * TAU) * r * .8, y + Math.sin(i / 10 * TAU) * r * .8]), { spacing: 16, w: 7 });
+  D(O, [W.circle(900, B_Y, 46, { w: 9 }), hatchC(900, B_Y, 46), W.circle(1500, B_Y, 46, { w: 9 }), hatchC(1500, B_Y, 46)], wt(s3, 'mixes'), wt(s3, 'number', 1));
+  D(K, [T('private', 900, B_Y + 100, { h: 32, align: 'center' }), T('private', 1500, B_Y + 100, { h: 32, align: 'center' })], wt(s3, 'private'), wt(s3, 'number', 1) + .2);
+  D(B, [W.circle(1200, B_Y, 46, { w: 9 }), hatchC(1200, B_Y, 46), ...W.arrow(1150, B_Y - 4, 965, B_Y - 4, { w: 7, head: 22 }), ...W.arrow(1250, B_Y - 4, 1435, B_Y - 4, { w: 7, head: 22 })], wt(s3, 'with'), wt(s3, 'one', 1));
+  D(K2, T('public', 1200, B_Y + 100, { h: 32, align: 'center' }), wt(s3, 'public'), wt(s3, 'one', 1) + .15);
+  D(K, [...W.arrow(900, B_Y + 130, 900, B_Y + 230, { w: 7, head: 22 }), ...W.arrow(1500, B_Y + 130, 1500, B_Y + 230, { w: 7, head: 22 })], wt(s3, 'Both'), wt(s3, 'up', 1));
+  D(O, [...key(905, B_Y + 290), ...key(1505, B_Y + 290)], wt(s3, 'with', 0, 1), wt(s3, 'key', 1));
+  D(K2, face(1200, B_Y + 470, 56), wt(s3, 'Someone') - .1, wt(s3, 'listening', 1));
+  D(B, W.dashed([[1200, B_Y + 60], [1200, B_Y + 360]], { w: 5, dash: 14, gap: 12 }), wt(s3, 'Someone'), wt(s3, 'listening', 1));
+  D(B, key(1215, B_Y + 640, .9, { alpha: .5 }), wt(s3, 'listening', 1), wt(s3, 'rebuild'));
+  D(K, [W.line(1110, B_Y + 590, 1310, B_Y + 690, { w: 10 }), W.line(1310, B_Y + 590, 1110, B_Y + 690, { w: 10 })], wt(s3, 'rebuild'), wt(s3, 'it', 1));
+
+  // ═════ s04 · whip back up: the padlock
+  const s4 = 's04';
+  D(O, padlock(...LOCK), VO.s04 - .05, wt(s4, 'padlock', 1));
+  tl.cue(wt(s4, 'padlock', 1), 'lock');
+
+  // ═════ s05 · the same journey, now gibberish
+  const s5 = 's05';
+  const er1 = VO.s05 + .05;
+  tl.erase(W.zigzag(1070, LINE_Y - 85, 260, 80, 5), er1, .55, { width: 70 });
+  const er2 = wt(s5, 'They') - .05;
+  tl.erase(W.zigzag(1070, EAV[1] + 85, 260, 80, 5), er2, .5, { width: 70 });
+  D(K, T(GIB, 1200, LINE_Y - 30, { h: 40, align: 'center' }), er1 + .6, wt(s5, 'gibberish', 1));
+  D(K2, T(GIB, EAV[0], EAV[1] + 140, { h: 40, align: 'center' }), er2 + .55, wt(s5, 'everything', 1) + .1);
+  D(B, T('?', EAV[0] + 130, EAV[1] - 30, { h: 110 }), wt(s5, 'learn'), wt(s5, 'nothing', 1));
+  const ringT = wt(s5, 'nothing', 1) + .25;
+  D(O, [W.circle(LOCK[0], LOCK[1] + 30, 110, { w: 9, lap: .5 }), W.circle(LOCK[0], LOCK[1] + 30, 122, { w: 8, lap: .3, a0: -1.6 })], ringT, ringT + .9);
+  tl.cue(ringT + 1.1, 'capOn');
+  tl.end();
+
+  // ───────── camera (world centre x, y, zoom). 1080-wide view at zoom 1.
+  const zA = 1.25;
+  const cam = new W.Camera([
+    [0, 920, 900, 1.75],
+    [wt(s1, 'password', 1) - .2, 930, 910, 1.62, 0, 's'],                // slow push on the phone
+    [wt(s1, 'watch'), 1200, 1000, zA, 0, 'io'],                           // pull back: the whole café line
+    [VO.s02 + .2, 1200, 1010, zA * 1.02, 0, 'l'],
+    [wt(s2, 'website'), 1300, 1650, zA * .98, -.015, 'io'],               // ride the blue line down
+    [wt(s2, 'key', 1) + .2, 1200, 2290, zA, 0, 'io'],
+    [VO.s03 + dur.s03 + .1, 1200, 2330, zA * 1.08, 0, 's'],               // hold and slow push: read the exchange
+    [VO.s04 - .12, 1200, 860, 1.5, 0, 'io'],                              // whip back up in the silence
