@@ -40,3 +40,17 @@ def eraser(d):
     x = bp(rng.standard_normal(n), 250, 2600) * .6 + bp(rng.standard_normal(n), 2500, 6000) * .15
     return x * (.45 + .55 * np.abs(np.sin(np.pi * t / d * 5))) * np.minimum(1, t / .04) * np.minimum(1, (d - t) / .06) * .5
 def whoosh(d, v=1.):
+    t = tt(d); return bp(rng.standard_normal(len(t)), 300, 2400) * np.sin(np.pi * t / d) ** 2 * .35 * v
+def cap_on():
+    x = np.zeros(int(.2 * SR))
+    for k, o in enumerate([0, .045]):
+        i = int(o * SR); c = bp(rng.standard_normal(int(.006 * SR)), 2500, 9000) * np.linspace(1, 0, int(.006 * SR)); x[i:i + len(c)] += c * (1 - .4 * k)
+    return x * .7
+
+for e in E:
+    ty, t = e['type'], e['t']; pan = e.get('pan', 0); z = e.get('z', 1); off = db(-9) if e.get('on', 1) == 0 else 1
+    if ty in ('stroke', 'write', 'dash'): put(fol, marker(e['dur'], e['len'], ty, e.get('pen'), z), t, off * (.8 if ty == 'write' else 1.), pan)
+    elif ty == 'tap': put(fol, bp(rng.standard_normal(int(.03 * SR)), 1800, 6000) * np.exp(-tt(.03) / .004) * .35, t, off, pan)
+    elif ty == 'erase': put(fol, eraser(e['dur']), t, 1.1, 0)
+    elif ty == 'capOn': put(fol, cap_on(), t, 1, .4)
+by_pen = {}
