@@ -141,6 +141,22 @@
     </div>
   </section>
 
+  <!-- SKILLS -->
+  <section class="view" id="view-skills">
+    <div class="lib-head"><h2>Skills</h2><div class="acts"><button class="ghost" id="sk-update">Update all from GitHub</button><button class="ghost" id="sk-refresh">Refresh</button></div></div>
+    <p class="muted">Engines are <b>specific</b>: each one makes a whole video of one kind of content with its own pipeline. Craft layers are <b>general</b>: rules that stack on top of any engine they apply to. Every coding agent sees the same skills in <span class="mono">.claude/skills</span>.</p>
+    <h3 class="sk-h">Engines · specific</h3>
+    <div class="grid skgrid" id="sk-engines"></div>
+    <h3 class="sk-h">Craft layers · general</h3>
+    <div class="sk-layers" id="sk-layers"></div>
+    <h3 class="sk-h" id="lemo-h">Lemo-Opuscar styles <span class="muted" id="lemo-count"></span></h3>
+    <div class="sk-filter"><input type="search" id="lemo-q" placeholder="Search styles, e.g. watercolor, news, pixel"><select id="lemo-cat"><option value="">All categories</option></select><span class="muted" id="lemo-pick"></span></div>
+    <div class="lemo-grid" id="lemo-grid"></div>
+    <h3 class="sk-h" id="cards-h">Shotcraft shot cards <span class="muted" id="cards-count"></span></h3>
+    <div class="sk-filter"><input type="search" id="cards-q" placeholder="Search cards (names are English, notes Chinese)"><select id="cards-group"><option value="">All groups</option></select><span class="muted" id="cards-pick"></span><button class="ghost" id="cards-clear" hidden>Clear picks</button></div>
+    <div class="cards-grid" id="cards-grid"></div>
+  </section>
+
   <!-- LIBRARY -->
   <section class="view" id="view-library">
     <div class="lib-head"><h2>Library</h2><button class="ghost" id="lib-refresh">Refresh</button></div>
@@ -174,5 +190,6 @@
 
 <div class="toast" id="toast" hidden></div>
 <script src="/app.js"></script>
+<script src="/skills.js"></script>
 </body>
 </html>
