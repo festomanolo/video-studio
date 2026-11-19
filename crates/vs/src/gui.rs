@@ -8,7 +8,7 @@
 //!      which the UI turns into the Voice → Media → Timeline → Render stage tracker.
 //! Only one production phase runs at a time (voice + render saturate the machine); scripts can overlap.
 
-use crate::{pipeline, post, product, util};
+use crate::{pipeline, post, product, skills, util};
 use anyhow::{Context, Result};
 use serde_json::{json, Value};
 use std::collections::HashMap;
@@ -23,6 +23,7 @@ use tiny_http::{Header, Method, Request, Response, Server, StatusCode};
 const INDEX: &str = include_str!("../gui/index.html");
 const APP_JS: &str = include_str!("../gui/app.js");
 const APP_CSS: &str = include_str!("../gui/app.css");
+const SKILLS_JS: &str = include_str!("../gui/skills.js");
 
 #[derive(Clone, serde::Serialize, serde::Deserialize)]
 struct Event {
