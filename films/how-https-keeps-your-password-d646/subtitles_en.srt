@@ -26,3 +26,7 @@ Each side mixes a private number with a public one.
 00:00:12,775 --> 00:00:14,485
 Both end up with the same key.
 
+8
+00:00:14,525 --> 00:00:16,900
+Someone listening can't rebuild it.
+
