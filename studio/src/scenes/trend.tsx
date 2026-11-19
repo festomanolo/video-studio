@@ -114,6 +114,7 @@ export const ListScene: React.FC<{ v: V<'list'> }> = ({ v }) => {
             paintOrder: 'stroke fill',
             transform: `scale(${mix(3, 1, p)}) rotate(${(1 - p) * 12}deg)`,
             textShadow: `${layout.u}px ${layout.u}px 0 #000`,
+            ...display(theme),
           }}
         >
           #{v.rank}
@@ -133,6 +134,7 @@ export const ListScene: React.FC<{ v: V<'list'> }> = ({ v }) => {
             paintOrder: 'stroke fill',
             opacity: t,
             transform: `translateY(${(1 - t) * 60}px)`,
+            ...display(theme),
           }}
         >
           {v.title}
