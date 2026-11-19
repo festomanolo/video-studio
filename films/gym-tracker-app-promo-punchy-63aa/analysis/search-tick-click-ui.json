@@ -41,3 +41,46 @@
       "license_label": "Creative Commons 0",
       "description": "Short click sound effect, with a mix of sharp, mechanical, digital and subtle clicks. Useful for games, UI sounds, buttons, switches, menus, Foley and general sound design. This loop is part of a larger collection of original audio resources. Explore the full pack for more sounds, loops. CC0 – Public Domain No credit or attribution is required. You can use, edit, remix and adapt this loop for personal or commercial projects without asking permission. I&#x27;d always love to see how my sounds are being used! Feel free to share your project with me, or add a link to Signature Sounds website or the original Freesound download in your game&#x27;s credits, description or project page. It&#x27;s not required, but it&#x27;s always appreciated and helps others discover more free sounds. Need more sounds? Explore thousands of free sound effects, field recordings, Foley, samples and loops at: https://signaturesounds.org Everything is released under a CC0 public domain licence. Happy creating!",
       "rating": 5.0,
+      "rating_count": 6
+    },
+    {
+      "id": "fs:528561",
+      "title": "Soft UI Button Click",
+      "author": "Jummit",
+      "duration_seconds": 0.238413,
+      "preview_url": "https://cdn.freesound.org/previews/528/528561_10360410-hq.mp3",
+      "downloads": 4887,
+      "page_url": "https://freesound.org/people/Jummit/sounds/528561/",
+      "license_label": "Creative Commons 0",
+      "description": "A soft sci fi button click. Can also be used as a hover sound. Made in Audacity.",
+      "rating": 4.8,
+      "rating_count": 82
+    },
+    {
+      "id": "fs:721514",
+      "title": "Points_Tick2",
+      "author": "BaggoNotes",
+      "duration_seconds": 0.5,
+      "preview_url": "https://cdn.freesound.org/previews/721/721514_15107322-hq.mp3",
+      "downloads": 762,
+      "page_url": "https://freesound.org/people/BaggoNotes/sounds/721514/",
+      "license_label": "Creative Commons 0",
+      "description": "This is a subtle sound used for a score counter in a game&#x27;s UI. Since the score counter ticks often, the sound was made quiet, leaving it present but not too obnoxious from within the soundscape. This sound is free to use and requires no credit. If you happen to use the sound, feel free to let me know what for!",
+      "rating": 4.8,
+      "rating_count": 19
+    },
+    {
+      "id": "fs:683048",
+      "title": "Click / Tick",
+      "author": "Squirrel_404",
+      "duration_seconds": 0.025941,
+      "preview_url": "https://cdn.freesound.org/previews/683/683048_13200806-hq.mp3",
+      "downloads": 857,
+      "page_url": "https://freesound.org/people/Squirrel_404/sounds/683048/",
+      "license_label": "Creative Commons 0",
+      "description": "Good sound for game UI stuff",
+      "rating": 5.0,
+      "rating_count": 14
+    }
+  ]
+}
