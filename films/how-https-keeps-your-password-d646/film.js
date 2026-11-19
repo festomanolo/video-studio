@@ -140,7 +140,7 @@ export async function build() {
     [wt(s1, 'watch'), 1200, 1000, zA, 0, 'io'],                           // pull back: the whole café line
     [VO.s02 + .2, 1200, 1010, zA * 1.02, 0, 'l'],
     [wt(s2, 'website'), 1300, 1750, zA * .98, -.015, 'io'],               // ride the blue line down
-    [wt(s2, 'key', 1) + .2, 1200, 2290, zA, 0, 'io'],
+    [wt(s2, 'key', 1) + .2, 1200, 2390, zA, 0, 'io'],
     [VO.s03 + dur.s03 + .1, 1200, 2330, zA * 1.08, 0, 's'],               // hold and slow push: read the exchange
     [VO.s04 - .12, 1200, 860, 1.5, 0, 'io'],                              // whip back up in the silence
     [VO.s04 + dur.s04 + .2, 1200, 830, 1.62, 0, 's'],                     // slow push into the padlock
