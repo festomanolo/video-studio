@@ -243,3 +243,84 @@ export class Timeline {
       const win = o.by - t, len = list.reduce((a, s) => a + s.len, 0), G = gap.reduce((a, b) => a + b, 0);
       if (win < .08 * list.length ** .5) console.warn(`pen ${pen.id}: window ${win.toFixed(2)}s tight at ${t.toFixed(2)} (${o.tag || list[0].kind})`);
       const gs = G > win * .35 ? win * .35 / G : 1; for (let i = 0; i < gap.length; i++) gap[i] *= gs;
+      const avail = win - G * gs; durs = list.map(s => s.len / len * avail);
+    } else durs = list.map(s => Math.max(s.kind === 'dash' ? .02 : s.len < 14 ? .05 : .09, s.len / (s.speed || (s.kind === 'text' ? (o.textSpeed ?? speed * .8) : speed))) * (o.slow ?? 1));
+    list.forEach((s, i) => {
+      if (!s.color || o.color) s.color = o.color || pen.color;
+      t += gap[i]; s.t0 = t; s.t1 = t + durs[i];
+      s.pen = pen; s.epoch = this.erasers.length;
+      this.strokes.push(s); const seg = { s, t0: s.t0, t1: s.t1 }; pen.segs.push(seg); prev = seg;
+      this.ev.push({ t: +s.t0.toFixed(3), type: s.len < 16 ? 'tap' : (s.kind === 'text' ? 'write' : s.kind === 'dash' ? 'dash' : 'stroke'), dur: +(s.t1 - s.t0).toFixed(3), len: Math.round(s.len), pen: pen.id, x: Math.round(s.start[0]), y: Math.round(s.start[1]) });
+      t = s.t1;
+    });
+    return t;
+  }
+  // eraser sweeping a zig-zag over the box [x,y,w,h] (or custom path) from t to t+dur
+  erase(path, t, dur, o = {}) {
+    const E = { path: new Stroke(path.flat ? path.flat() : path, { jitter: 0, w: 1, smooth: 2 }), t0: t, t1: t + dur, width: o.width ?? 150, strength: o.strength ?? .9, id: this.erasers.length };
+    this.erasers.push(E); this.ev.push({ t: +t.toFixed(3), type: 'erase', dur: +dur.toFixed(3), len: Math.round(E.path.len) });
+    return t + dur;
+  }
+  cue(t, type, extra = {}) { this.ev.push({ t: +t.toFixed(3), type, ...extra }); }
+  end() { this.strokes.sort((a, b) => a.t0 - b.t0); for (const p of new Set(this.strokes.map(s => s.pen))) p.segs.sort((a, b) => a.t0 - b.t0); this.ev.sort((a, b) => a.t - b.t); }
+}
+export function zigzag(x, y, w, h, n = 5, dir = 1) { // eraser path covering a box
+  const p = []; for (let i = 0; i <= n; i++) { const yy = y + h * i / n; p.push(dir > 0 ? (i % 2 ? [x + w, yy] : [x, yy]) : (i % 2 ? [x, yy] : [x + w, yy])); }
+  return p;
+}
+
+// pen pose at t: {x,y,lift(0..1),on(bool),vis}
+export function penPose(pen, t, cam) {
+  const S = pen.segs, parkAt = tt => cam.toWorld(pen.park[0], pen.park[1], tt);
+  if (!S.length) return null;
+  let i = S.findIndex(s => s.t1 >= t);
+  if (i >= 0 && t >= S[i].t0) { const s = S[i].s, p = s.at(s.prog(t) * s.len); return { x: p[0], y: p[1], lift: 0, on: true }; }
+  const a = i < 0 ? S[S.length - 1] : (i > 0 ? S[i - 1] : null), b = i < 0 ? null : S[i];
+  const IN = .42, OUT = .38;
+  const gap = a && b ? b.t0 - a.t1 : 1e9;
+  if (a && b && gap < .75) {                        // hop between strokes
+    const u = clamp((t - a.t1) / gap), e = u * u * (3 - 2 * u), [ax, ay] = a.s.end, [bx, by] = b.s.start;
+    const hop = Math.min(1, Math.hypot(bx - ax, by - ay) / 220 + .25);
+    return { x: lerp(ax, bx, e), y: lerp(ay, by, e), lift: Math.sin(Math.PI * u) * hop, on: false };
+  }
+  if (a && t - a.t1 < OUT) {                        // leave toward park
+    const u = (t - a.t1) / OUT, e = u * u, [ax, ay] = a.s.end, [px, py] = parkAt(t);
+    return { x: lerp(ax, px, e), y: lerp(ay, py, e), lift: Math.min(1, u * 3), on: false };
+  }
+  if (b && b.t0 - t < IN) {                         // come in from park
+    const u = 1 - (b.t0 - t) / IN, e = 1 - (1 - u) * (1 - u) * (1 - u), [bx, by] = b.s.start, [px, py] = parkAt(t);
+    return { x: lerp(px, bx, e), y: lerp(py, by, e), lift: Math.min(1, (1 - u) * 2.2), on: false };
+  }
+  return null;                                      // parked off-frame
+}
+
+// ───────────────────────── camera
+export class Camera {
+  // keys: [t, x, y, zoom, rot?, ease?]  ease: 'io' | 'i' | 'o' | 'l' | 'h' (hold then cut)
+  constructor(keys) { this.k = keys.map(k => ({ t: k[0], x: k[1], y: k[2], z: k[3], r: k[4] || 0, e: k[5] || 'io' })); }
+  at(t) {
+    const K = this.k; if (t <= K[0].t) return K[0]; if (t >= K[K.length - 1].t) return K[K.length - 1];
+    let i = 0; while (t > K[i + 1].t) i++;
+    const a = K[i], b = K[i + 1], u = (t - a.t) / (b.t - a.t);
+    const E = { io: u => u * u * u * (u * (u * 6 - 15) + 10), i: u => u * u * u, o: u => 1 - (1 - u) ** 3, l: u => u, s: u => u * u * (3 - 2 * u), h: () => 0 }[b.e] || (u => u);
+    const e = E(u), lz = lerp(Math.log(a.z), Math.log(b.z), e);
+    // keep the midpoint of a zoom move stable in screen space: interpolate position weighted by zoom
+    const za = a.z, zb = b.z, z = Math.exp(lz), wgt = Math.abs(zb - za) > 1e-4 ? (1 / za - 1 / z) / (1 / za - 1 / zb) : e;
+    return { x: lerp(a.x, b.x, wgt), y: lerp(a.y, b.y, wgt), z, r: lerp(a.r, b.r, e) };
+  }
+  toWorld(sx, sy, t) { const c = this.at(t), dx = (sx - SCR.w / 2) / (c.z * SCR.k), dy = (sy - SCR.h / 2) / (c.z * SCR.k), cs = Math.cos(-c.r), sn = Math.sin(-c.r); return [c.x + dx * cs - dy * sn, c.y + dx * sn + dy * cs]; }
+}
+export function applyCam(ctx, c) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.translate(SCR.w / 2, SCR.h / 2); ctx.rotate(c.r); ctx.scale(c.z * SCR.k, c.z * SCR.k); ctx.translate(-c.x, -c.y); }
+export function toScreen(c, x, y) { const dx = (x - c.x) * c.z * SCR.k, dy = (y - c.y) * c.z * SCR.k, cs = Math.cos(c.r), sn = Math.sin(c.r); return [SCR.w / 2 + dx * cs - dy * sn, SCR.h / 2 + dx * sn + dy * cs]; }
+
+// ───────────────────────── textures
+function noiseTile(seed) {                          // dry-marker speckle & streaks (used with destination-out)
+  const c = new OffscreenCanvas(512, 512), g = c.getContext('2d'), R = mulberry(seed);
+  for (let i = 0; i < 2600; i++) { g.fillStyle = `rgba(0,0,0,${R() * .35})`; const r = R() * 1.6 + .3; g.beginPath(); g.arc(R() * 512, R() * 512, r, 0, TAU); g.fill(); }
+  g.lineCap = 'round';
+  for (let i = 0; i < 260; i++) {
+    g.strokeStyle = `rgba(0,0,0,${R() * .22})`; g.lineWidth = R() * 1.4 + .4;
+    const x = R() * 512, y = R() * 512, a = (R() - .5) * .5, l = 20 + R() * 70;
+    g.beginPath(); g.moveTo(x, y); g.lineTo(x + Math.cos(a) * l, y + Math.sin(a) * l); g.stroke();
+  }
+  return c;
