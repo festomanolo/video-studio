@@ -406,3 +406,85 @@ export class Board {
     ctx.fillStyle = sh; ctx.fillRect(0, 0, SCR.w, SCR.h); ctx.restore();
     // world objects (magnets, pens, eraser)
     for (const o of this.objs) { ctx.save(); o.draw(ctx, t, c, cam); ctx.restore(); }
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    for (const o of this.overlays) { ctx.save(); o.draw(ctx, t, c, cam); ctx.restore(); }
+  }
+  frame(ctx, c) {                                   // aluminium frame + tray + wall shadow (wide shots)
+    const W = this.W, H = this.H, f = 70;
+    ctx.save();
+    ctx.fillStyle = 'rgba(60,50,40,.18)'; ctx.filter = `blur(${Math.max(2, 60 * c.z * SCR.k)}px)`; ctx.fillRect(40, 90, W + 60, H + 140); ctx.filter = 'none';
+    const g = ctx.createLinearGradient(0, -f, 0, H + f); g.addColorStop(0, '#e9ebee'); g.addColorStop(.5, '#b9bec6'); g.addColorStop(1, '#8f949c');
+    ctx.fillStyle = g; ctx.beginPath(); ctx.roundRect(-f, -f, W + 2 * f, H + 2 * f, 30); ctx.fill();
+    ctx.fillStyle = '#7d828a'; ctx.fillRect(-4, -4, W + 8, H + 8);
+    // tray
+    const tg = ctx.createLinearGradient(0, H + f - 10, 0, H + f + 110); tg.addColorStop(0, '#d7dadf'); tg.addColorStop(1, '#8e939b');
+    ctx.fillStyle = tg; ctx.beginPath(); ctx.roundRect(W * .08, H + f - 20, W * .84, 130, 18); ctx.fill();
+    ctx.restore();
+  }
+}
+
+// ───────────────────────── physical objects
+// dry-erase marker, drawn at its world tip. No hand: it floats, lifts, and parks off-frame.
+export function drawMarker(ctx, pen, pose, c, t) {
+  if (!pose) return;
+  const [sx, sy] = toScreen(c, pose.x, pose.y), z = Math.min(c.z, 1.25) * SCR.k, L = pen.len * z;
+  const lift = pose.lift, wob = Math.sin(t * 5.3 + pen.id.length) * .02;
+  const ang = pose.ang ?? (-0.95 + wob - lift * .06);              // body points up-right from the tip
+  const ca = Math.cos(ang), sa = Math.sin(ang);
+  const up = lift * 26 * z;
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  // shadow: projected body (height grows along the axis), shifted down-right when lifted
+  ctx.save(); ctx.filter = `blur(${(6 + lift * 10) * z}px)`; ctx.fillStyle = `rgba(40,40,50,${.26 - lift * .08})`;
+  ctx.translate(sx + up * .9 + 6 * z, sy + up * 1.2 + 8 * z); ctx.transform(ca * 1.06, sa * .85 + .22, -sa, ca, 0, 0);
+  ctx.beginPath(); ctx.roundRect(4 * z, -L * .06, L, L * .12, L * .05); ctx.fill(); ctx.restore();
+  ctx.save(); ctx.translate(sx - up * .15, sy - up); ctx.rotate(ang); const s = L / 430; ctx.scale(s, s);
+  // nib (felt bullet), collar, barrel, band, end cap
+  ctx.fillStyle = pen.color; ctx.beginPath(); ctx.moveTo(-2, -5); ctx.quadraticCurveTo(-8, 0, -2, 5); ctx.lineTo(20, 9); ctx.lineTo(20, -9); ctx.closePath(); ctx.fill();
+  const col = ctx.createLinearGradient(0, -22, 0, 22); col.addColorStop(0, '#dfe2e6'); col.addColorStop(.35, '#ffffff'); col.addColorStop(1, '#8b9099');
+  ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(20, -10); ctx.lineTo(50, -24); ctx.lineTo(50, 24); ctx.lineTo(20, 10); ctx.closePath(); ctx.fill();
+  const bar = ctx.createLinearGradient(0, -26, 0, 26); bar.addColorStop(0, '#e6e8eb'); bar.addColorStop(.3, '#ffffff'); bar.addColorStop(.62, '#e9ebee'); bar.addColorStop(1, '#9ea3ab');
+  ctx.fillStyle = bar; ctx.beginPath(); ctx.roundRect(48, -26, 300, 52, 6); ctx.fill();
+  const [r, g, b] = RGB(pen.color);
+  const band = ctx.createLinearGradient(0, -26, 0, 26); band.addColorStop(0, `rgb(${r * .8 | 0},${g * .8 | 0},${b * .8 | 0})`); band.addColorStop(.3, `rgb(${Math.min(255, r * 1.25) | 0},${Math.min(255, g * 1.25) | 0},${Math.min(255, b * 1.25) | 0})`); band.addColorStop(1, `rgb(${r * .55 | 0},${g * .55 | 0},${b * .55 | 0})`);
+  ctx.fillStyle = band; ctx.fillRect(150, -26, 110, 52);
+  ctx.fillStyle = 'rgba(255,255,255,.75)'; ctx.fillRect(166, -6, 78, 5); ctx.fillRect(166, 4, 50, 3);
+  ctx.fillStyle = band; ctx.beginPath(); ctx.roundRect(338, -29, 92, 58, 12); ctx.fill();
+  ctx.fillStyle = `rgba(0,0,0,.18)`; ctx.fillRect(338, -29, 6, 58);
+  ctx.fillStyle = 'rgba(255,255,255,.35)'; ctx.fillRect(350, -22, 70, 6);
+  ctx.restore();
+}
+// felt eraser following an erase path
+export function drawEraser(ctx, e, t, c) {
+  if (t < e.t0 - .45 || t > e.t1 + .45) return;
+  let x, y, lift = 0;
+  const P0 = e.path.start, P1 = e.path.end;
+  if (t < e.t0) { const u = (t - e.t0 + .45) / .45; [x, y] = [P0[0] + 500 * (1 - u), P0[1] + 700 * (1 - u) ** 2]; lift = 1 - u; }
+  else if (t > e.t1) { const u = (t - e.t1) / .45; [x, y] = [P1[0] + 500 * u, P1[1] + 700 * u * u]; lift = u; }
+  else[x, y] = e.path.at(e.path.len * (t - e.t0) / (e.t1 - e.t0));
+  const [sx, sy] = toScreen(c, x, y), z = c.z * SCR.k, w = e.width * 1.9 * z, h = e.width * 1.0 * z, up = lift * 30 * z;
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.save(); ctx.filter = `blur(${(8 + lift * 12) * z}px)`; ctx.fillStyle = `rgba(40,40,50,${.3 - lift * .1})`;
+  ctx.beginPath(); ctx.roundRect(sx - w / 2 + 10 * z + up, sy - h / 2 + 16 * z + up, w, h, 14 * z); ctx.fill(); ctx.restore();
+  ctx.save(); ctx.translate(sx, sy - up); ctx.rotate(-.08 + Math.sin(t * 17) * .02);
+  const g = ctx.createLinearGradient(0, -h / 2, 0, h / 2); g.addColorStop(0, '#4a4f58'); g.addColorStop(.5, '#2e3239'); g.addColorStop(1, '#1d2025');
+  ctx.fillStyle = '#c9c4ba'; ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2 + h * .72, w, h * .3, 8 * z); ctx.fill();   // felt
+  ctx.fillStyle = g; ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2, w, h * .78, 14 * z); ctx.fill();
+  ctx.fillStyle = 'rgba(255,255,255,.18)'; ctx.beginPath(); ctx.roundRect(-w / 2 + 12 * z, -h / 2 + 8 * z, w - 24 * z, h * .16, 8 * z); ctx.fill();
+  ctx.fillStyle = INK.orange; ctx.globalAlpha = .9; ctx.fillRect(-w * .18, -h * .12, w * .36, h * .2);
+  ctx.restore();
+}
+// flat map-pin magnet (the only glossy, physical object on the board)
+export function drawPinMagnet(ctx, x, y, c, o = {}) {
+  const [sx, sy] = toScreen(c, x, y), s = (o.size ?? 150) * c.z * SCR.k / 150, lift = o.lift ?? 0, up = lift * 40 * s;
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  const shape = (g) => { g.beginPath(); g.moveTo(0, 0); g.bezierCurveTo(-18, -40, -58, -70, -58, -112); g.arc(0, -112, 58, Math.PI, 0); g.bezierCurveTo(58, -70, 18, -40, 0, 0); g.closePath(); };
+  ctx.save(); ctx.translate(sx + (8 + up * .8) * s, sy + (12 + up) * s); ctx.scale(s, s); ctx.filter = `blur(${(7 + lift * 14) * s}px)`;
+  ctx.fillStyle = `rgba(60,30,20,${.36 - lift * .15})`; shape(ctx); ctx.fill(); ctx.restore();
+  ctx.save(); ctx.translate(sx, sy - up * s); ctx.scale(s * (1 + lift * .08), s * (1 + lift * .08)); ctx.rotate(o.rot ?? 0);
+  const g = ctx.createRadialGradient(-22, -132, 8, 0, -100, 110); g.addColorStop(0, '#f6a98c'); g.addColorStop(.45, o.color || INK.orange); g.addColorStop(1, '#a4492f');
+  ctx.fillStyle = g; shape(ctx); ctx.fill();
+  ctx.fillStyle = '#fff8f2'; ctx.beginPath(); ctx.arc(0, -112, 22, 0, TAU); ctx.fill();
+  ctx.fillStyle = 'rgba(255,255,255,.55)'; ctx.beginPath(); ctx.ellipse(-24, -140, 16, 8, -.6, 0, TAU); ctx.fill();
+  ctx.restore();
+}
+export { ribbon, resample, chaikin };
