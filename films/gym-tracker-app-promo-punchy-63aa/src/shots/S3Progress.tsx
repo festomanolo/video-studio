@@ -30,7 +30,7 @@ const posAt = (f: number): number => {
   if (f < T0) return mix(8, 6.5, ramp(f, PRE, T0 - PRE, EASE.smooth));
   if (f < FLING) return mix(6.5, 96, ramp(f, T0, FLING - T0, EASE.out));
   if (f < BOUNCE) return mix(96, 91, ramp(f, FLING, BOUNCE - FLING, EASE.smooth));
-  if (f < HOLD) return 86;
+  if (f < HOLD) return 91;
   return mix(86, 66, ramp(f, HOLD, SCRUB - HOLD, EASE.smooth));
 };
 // bar x on screen
