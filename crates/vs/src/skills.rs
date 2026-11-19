@@ -73,6 +73,7 @@ pub fn lemo_styles(root: &Path) -> Vec<Value> {
         .into_iter()
         .flatten()
         .flatten()
+        .filter(|e| !e.file_name().to_string_lossy().starts_with(['_', '.']))
         .filter_map(|e| {
             let v: Value = serde_json::from_str(&std::fs::read_to_string(e.path().join("style.json")).ok()?).ok()?;
             let slug = v["slug"].as_str()?.to_string();
