@@ -121,6 +121,7 @@ impl Default for VoiceSettings {
             engine: None,
             lang: None,
             preset: None,
+            tempo: None,
         }
     }
 }
