@@ -43,6 +43,8 @@ const useTexture = (src?: string) => {
   return tex;
 };
 
+/** Camera; `far` > 1 pulls back (tall frames need more distance to fit the subject's width). */
+const Far = React.createContext(1);
 const Rig: React.FC<{ pos: [number, number, number]; look?: [number, number, number] }> = ({ pos, look = [0, 0, 0] }) => {
   const camera = useThree((s) => s.camera);
   useLayoutEffect(() => {
