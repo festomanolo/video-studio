@@ -1,0 +1,86 @@
+{
+  "provider": "freesound",
+  "query": "lock click",
+  "license_policy": "cc0",
+  "ordering": "relevance; popularity is supporting evidence only",
+  "results": [
+    {
+      "id": "fs:371190",
+      "title": "Lock.wav",
+      "author": "Plutoniumisotop",
+      "duration_seconds": 0.461542,
+      "preview_url": "https://cdn.freesound.org/previews/371/371190_6901576-hq.mp3",
+      "downloads": 1360,
+      "page_url": "https://freesound.org/people/Plutoniumisotop/sounds/371190/",
+      "license_label": "Creative Commons 0",
+      "description": "A cupboard lock with a nice full sound.",
+      "rating": 4.9,
+      "rating_count": 13
+    },
+    {
+      "id": "fs:108333",
+      "title": "whip-click.wav",
+      "author": "Qat",
+      "duration_seconds": 0.306803,
+      "preview_url": "https://cdn.freesound.org/previews/108/108333_1855536-hq.mp3",
+      "downloads": 3849,
+      "page_url": "https://freesound.org/people/Qat/sounds/108333/",
+      "license_label": "Creative Commons 0",
+      "description": "A whippy sound finished with a locking into place from qubodup swosh_43 and LolJames Bolt_on_Gate_Open_Close",
+      "rating": 4.5,
+      "rating_count": 26
+    },
+    {
+      "id": "fs:381854",
+      "title": "suitcase_click_open_sqeeeek.wav",
+      "author": "sqeeeek",
+      "duration_seconds": 0.632292,
+      "preview_url": "https://cdn.freesound.org/previews/381/381854_4277312-hq.mp3",
+      "downloads": 1161,
+      "page_url": "https://freesound.org/people/sqeeeek/sounds/381854/",
+      "license_label": "Creative Commons 0",
+      "description": "suitcase opening click samsonC01 recording (double mono)",
+      "rating": 4.8,
+      "rating_count": 15
+    },
+    {
+      "id": "fs:389171",
+      "title": "Doorknob click.wav",
+      "author": "akennedybrewer",
+      "duration_seconds": 0.5,
+      "preview_url": "https://cdn.freesound.org/previews/389/389171_7268131-hq.mp3",
+      "downloads": 308,
+      "page_url": "https://freesound.org/people/akennedybrewer/sounds/389171/",
+      "license_label": "Creative Commons 0",
+      "description": "a quick clicking of a doornknob",
+      "rating": 4.4,
+      "rating_count": 7
+    },
+    {
+      "id": "fs:506912",
+      "title": "Key_Insert.mp3",
+      "author": "schoman3",
+      "duration_seconds": 0.966833,
+      "preview_url": "https://cdn.freesound.org/previews/506/506912_4129624-hq.mp3",
+      "downloads": 683,
+      "page_url": "https://freesound.org/people/schoman3/sounds/506912/",
+      "license_label": "Creative Commons 0",
+      "description": "Quick sound of a key being inserted into a lock.",
+      "rating": 4.9,
+      "rating_count": 9
+    },
+    {
+      "id": "fs:207507",
+      "title": "20131118_toilet lock_ZoomH2nXY.wav",
+      "author": "Soundscape_Leuphana",
+      "duration_seconds": 0.467324,
+      "preview_url": "https://cdn.freesound.org/previews/207/207507_3844637-hq.mp3",
+      "downloads": 175,
+      "page_url": "https://freesound.org/people/Soundscape_Leuphana/sounds/207507/",
+      "license_label": "Creative Commons 0",
+      "description": "Wave, 44.1kHz, 16bit, stereo Recording Device: Zoom H2n with xy-capsule Low-Cut: yes (80Hz) Normalized to -1dBFS Location: Leuphana Universität Lüneburg, Cantine Lat: 53.229336 Lon: 10.398366 Date: 2013-11-18, 13:10h Recorded and edited by: Malte Niepel This recording was created in the framework of the seminar &quot;Soundscape Leuphana (WS13/14)&quot;.",
+      "rating": null,
+      "rating_count": null
+    }
+  ]
+}
