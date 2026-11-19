@@ -12,3 +12,5 @@
     { "say": "Thousands of machines share the load, rising and falling with demand.", "visual": { "type": "scene3d", "preset": "cubes", "title": "Scale on demand" } },
     { "say": "Three things make it fast: caching, replication and smart routing.", "visual": { "type": "bullets", "title": "Why it is fast", "items": ["Caching", "Replication", "Smart routing"] } },
     { "say": "Follow for more.", "visual": { "type": "scene3d", "preset": "orbit", "title": "Follow for more" } }
+  ]
+}
