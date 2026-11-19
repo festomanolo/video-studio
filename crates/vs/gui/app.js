@@ -270,7 +270,7 @@ $('#composer').addEventListener('submit', async (e) => {
     const { id } = await api('/api/jobs', { method: 'POST', body: JSON.stringify(body) });
     watch(id);
     loadJobs();
-    toast(`Started — ${agentInfo()?.label || 'the agent'} is writing the script`);
+    toast(film ? `Started — ${agentInfo()?.label || 'the agent'} runs the ${engineLabel(body.engine)} engine` : `Started — ${agentInfo()?.label || 'the agent'} is writing the script`);
   } catch (err) {
     toast(err.message);
   } finally {
@@ -371,7 +371,8 @@ function apply(st, ev, job) {
     case 'stage':
       if (t === 'script') setStage(st, 'script', 'active');
       else if (t === 'render' && job.kind === 'render') { ['script', 'voice', 'media', 'timeline'].forEach((s) => (st.stage[s] = 'skip')); st.stage.render = 'active'; }
-      else if (t === 'voice') { if (job.kind !== 'create') st.stage.script = 'skip'; setStage(st, 'voice', 'active'); }
+      else if (t === 'voice') { if (job.kind !== 'create' && job.kind !== 'film') st.stage.script = 'skip'; setStage(st, 'voice', 'active'); }
+      else if (job.kind === 'film' && ['media', 'timeline', 'render'].includes(t)) setStage(st, t, 'active');
       else if (t === 'done') { STAGES.forEach((s) => { if (st.stage[s] !== 'skip') st.stage[s] = 'done'; }); }
       feed(ev, 'stage', `<p>${esc({ script: 'Writing the script', voice: 'Production started', render: 'Rendering', done: 'Finished' }[t] || t)}</p>`);
       break;
