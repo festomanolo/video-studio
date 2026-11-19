@@ -1,17 +1,7 @@
 import { Composition } from 'remotion';
-import { AIFL_TOTAL } from './aifl/Main';
-import { ThemedFilm } from './themes/ThemedFilm';
+import { Film } from './Film';
+import { FPS, H, TOTAL, W } from './timeline';
 
-export const Root: React.FC = () => {
-  return (
-    <Composition
-      id="AiflPromo"
-      component={ThemedFilm}
-      defaultProps={{theme: 'ink-press'}}
-      durationInFrames={AIFL_TOTAL}
-      fps={30}
-      width={1920}
-      height={1080}
-    />
-  );
-};
+export const Root: React.FC = () => (
+  <Composition id="GymPromo" component={Film} defaultProps={{ bgm: true }} durationInFrames={TOTAL} fps={FPS} width={W} height={H} />
+);
