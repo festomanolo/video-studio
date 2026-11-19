@@ -493,7 +493,11 @@ function paint(j, st) {
   // stage nodes + sub-progress
   const v = st.voice;
   const r = st.render;
-  const sub = {
+  const film = j.kind === 'film';
+  const sub = film ? {
+    script: 'research · treatment · script', voice: 'cloned narration', media: 'packages · captures · sound',
+    timeline: 'stills · self-checks', render: 'frames → MP4', done: 'ready to post',
+  } : {
     script: st.stage.script === 'done' ? 'scenes written' : 'agent writes scenes',
     voice: v.n ? `${v.chunks.length + v.cached}/${v.n} lines${v.chunks.length && st.stage.voice === 'active' ? ` · eta ${eta(v)}` : ''}` : 'cloned narration',
     media: 'music · images',
@@ -505,6 +509,8 @@ function paint(j, st) {
     const s = li.dataset.s;
     li.className = st.stage[s] || '';
     $('em', li).textContent = sub[s];
+    if (film) $('b', li).textContent = { script: 'Direct', voice: 'Voice', media: 'Build', timeline: 'Review', render: 'Render', done: 'Done' }[s];
+    else $('b', li).textContent = { script: 'Script', voice: 'Voice', media: 'Media', timeline: 'Timeline', render: 'Render', done: 'Done' }[s];
     if (s === 'voice' && st.stage.voice === 'active' && v.todo) li.style.setProperty('--p', `${Math.round((v.chunks.length / v.todo) * 100)}%`);
     if (s === 'render' && st.stage.render === 'active' && r.total) li.style.setProperty('--p', `${Math.round(((r.rendered + r.encoded) / (2 * r.total)) * 100)}%`);
   });
