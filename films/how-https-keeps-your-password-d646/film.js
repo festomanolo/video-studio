@@ -143,9 +143,9 @@ export async function build() {
     [wt(s2, 'key', 1) + .2, 1200, 2390, zA, 0, 'io'],
     [VO.s03 + dur.s03 + .1, 1200, 2420, zA * 1.06, 0, 's'],               // hold and slow push: read the exchange
     [VO.s04 - .12, 1200, 820, 1.4, 0, 'io'],                              // whip back up in the silence
-    [VO.s04 + dur.s04 + .2, 1200, 800, 1.55, 0, 's'],                     // slow push into the padlock
-    [wt(s5, 'They'), 1200, 1000, zA, 0, 'io'],                            // return: same line, now gibberish
-    [ringT + .5, 1200, 960, zA * 1.04, 0, 's'],
+    [VO.s04 + dur.s04 + .2, 1200, 750, 1.55, 0, 's'],                     // slow push into the padlock
+    [wt(s5, 'They'), 1200, 950, zA, 0, 'io'],                            // return: same line, now gibberish
+    [ringT + .5, 1200, 930, zA * 1.04, 0, 's'],
     [END - .3, 1200, 1700, .58, 0, 'io'],                                  // pull back: the whole lesson
   ]);
 
