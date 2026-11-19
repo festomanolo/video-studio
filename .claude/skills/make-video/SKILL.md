@@ -45,7 +45,9 @@ Run its scripts through `scripts/cine <script> ...` (venv, ffmpeg and ffprobe se
   "mode": "explainer",            // explainer | trend
   "format": "vertical",           // vertical 1080x1920 | landscape 1920x1080 | square
   "fps": 30,
-  "theme": "midnight",            // midnight | paper | neon | sunset
+  "theme": "midnight",            // palette: see "Look" below (midnight, ocean, paper, studio, night...)
+  "palette": "auto",              // optional: colours from the screenshots (auto | auto-dark | auto-light) or {bg, accent, ...}
+  "style": "clean",               // optional: glow | clean | editorial | bold | tech | cinematic
   "voice": { "timesteps": 10, "clone": "fast" },   // clone: fast (10 s reference) | full (whole sample + transcript, slower, closer)
                                                    // non-English: add "engine": "chatterbox", "lang": "sw" (Chatterbox Multilingual, MIT, same cloned voice; 23 languages incl. sw, fr, ar, hi; "preset": "fast" = 3x faster but sounds synthetic)
                                                    // "sample": "sw" clones voice/sw.wav (native Swahili recording) instead of me.wav; use it for Swahili videos with either engine
