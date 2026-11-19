@@ -1,0 +1,39 @@
+{
+  "palettes": {
+    "midnight":  { "label": "Midnight",  "group": "dark",  "bg": "#0A0C12", "bg2": "#151A2A", "surface": "#121622", "surface2": "#1A2030", "ink": "#F3F5FA", "muted": "#8D96AB", "accent": "#8B6CFF", "accent2": "#2DD4BF", "good": "#4ADE80", "bad": "#FB7185" },
+    "neon":      { "label": "Neon",      "group": "dark",  "bg": "#06060A", "bg2": "#1B0B2E", "surface": "#12101C", "surface2": "#1C1830", "ink": "#FFFFFF", "muted": "#A49FB8", "accent": "#C6FF3D", "accent2": "#FF3DCB", "good": "#C6FF3D", "bad": "#FF4D6D" },
+    "sunset":    { "label": "Sunset",    "group": "dark",  "bg": "#1A0E14", "bg2": "#3B1530", "surface": "#24121C", "surface2": "#331A28", "ink": "#FFF4EC", "muted": "#C9A9A6", "accent": "#FFB23F", "accent2": "#FF5E7E", "good": "#7CF29A", "bad": "#FF5E7E" },
+    "ocean":     { "label": "Ocean",     "group": "dark",  "bg": "#04141C", "bg2": "#0A2A3A", "surface": "#0B1F2A", "surface2": "#12303F", "ink": "#ECFAFF", "muted": "#8DB3C2", "accent": "#22D3EE", "accent2": "#60A5FA", "good": "#34D399", "bad": "#F87171" },
+    "forest":    { "label": "Forest",    "group": "dark",  "bg": "#0B140F", "bg2": "#16271C", "surface": "#122019", "surface2": "#1A2E22", "ink": "#F1F7EE", "muted": "#9DB2A2", "accent": "#E9C46A", "accent2": "#52B788", "good": "#52B788", "bad": "#E76F51" },
+    "ember":     { "label": "Ember",     "group": "dark",  "bg": "#0E0A08", "bg2": "#2A120A", "surface": "#1A110D", "surface2": "#261712", "ink": "#FFF5EE", "muted": "#B79C8E", "accent": "#FF6B2C", "accent2": "#FFC857", "good": "#9BE564", "bad": "#FF3B3B" },
+    "aurora":    { "label": "Aurora",    "group": "dark",  "bg": "#070B1A", "bg2": "#10203A", "surface": "#0E1530", "surface2": "#16203F", "ink": "#F4F7FF", "muted": "#94A0C4", "accent": "#5EEAD4", "accent2": "#F472B6", "good": "#5EEAD4", "bad": "#FB7185" },
+    "graphite":  { "label": "Graphite",  "group": "dark",  "bg": "#101113", "bg2": "#1C1E22", "surface": "#17191C", "surface2": "#202328", "ink": "#F5F6F7", "muted": "#9AA0A8", "accent": "#3B82F6", "accent2": "#E5E7EB", "good": "#22C55E", "bad": "#EF4444" },
+    "royal":     { "label": "Royal",     "group": "dark",  "bg": "#0E0820", "bg2": "#22144A", "surface": "#170F33", "surface2": "#221746", "ink": "#FBF8FF", "muted": "#AFA3CF", "accent": "#F5C451", "accent2": "#A78BFA", "good": "#6EE7B7", "bad": "#FB7185" },
+    "night":     { "label": "Night (cinematic)",    "group": "dark",  "bg": "#07080B", "bg2": "#141821", "surface": "#10131A", "surface2": "#181C26", "ink": "#EEF1F6", "muted": "#8C93A3", "accent": "#F2B544", "accent2": "#7DD3FC", "good": "#86EFAC", "bad": "#F87171" },
+    "charcoal":  { "label": "Charcoal (cinematic)", "group": "dark",  "bg": "#1B1B1D", "bg2": "#2A2A2D", "surface": "#232326", "surface2": "#2E2E32", "ink": "#F4F1EC", "muted": "#A9A49C", "accent": "#E63946", "accent2": "#F1FAEE", "good": "#8BD17C", "bad": "#E63946" },
+    "blueprint": { "label": "Blueprint (cinematic)","group": "dark",  "bg": "#0B2A4A", "bg2": "#123A63", "surface": "#0F3357", "surface2": "#164270", "ink": "#EAF4FF", "muted": "#9CC0E3", "accent": "#FFD166", "accent2": "#FFFFFF", "good": "#7BE0AD", "bad": "#FF7A7A" },
+    "slate":     { "label": "Slate (cinematic)",    "group": "dark",  "bg": "#1E2630", "bg2": "#2B3542", "surface": "#25303C", "surface2": "#2F3B49", "ink": "#F3EFE6", "muted": "#A7AFB8", "accent": "#D7263D", "accent2": "#F3EFE6", "good": "#8FD694", "bad": "#D7263D" },
+    "paper":     { "label": "Paper",     "group": "light", "bg": "#F4F1EA", "bg2": "#E9E3D6", "surface": "#FFFFFF", "surface2": "#F7F5F0", "ink": "#16161A", "muted": "#6E6A62", "accent": "#FF5A36", "accent2": "#2563EB", "good": "#16A34A", "bad": "#DC2626" },
+    "studio":    { "label": "Studio (cinematic)",   "group": "light", "bg": "#ECEAE6", "bg2": "#DEDBD5", "surface": "#FFFFFF", "surface2": "#F6F5F2", "ink": "#141414", "muted": "#6B6863", "accent": "#FFC400", "accent2": "#141414", "good": "#15803D", "bad": "#DC2626" },
+    "wall":      { "label": "Wall (cinematic)",     "group": "light", "bg": "#C9A877", "bg2": "#B8955F", "surface": "#F6EFE2", "surface2": "#EFE4D0", "ink": "#1C1814", "muted": "#5E5245", "accent": "#C1121F", "accent2": "#1C1814", "good": "#2D6A4F", "bad": "#C1121F" },
+    "mono":      { "label": "Mono",      "group": "light", "bg": "#FFFFFF", "bg2": "#F2F2F2", "surface": "#FFFFFF", "surface2": "#F6F6F6", "ink": "#0A0A0A", "muted": "#6B6B6B", "accent": "#2F6BFF", "accent2": "#0A0A0A", "good": "#16A34A", "bad": "#E11D48" },
+    "corporate": { "label": "Corporate", "group": "light", "bg": "#F3F7FC", "bg2": "#E1ECF8", "surface": "#FFFFFF", "surface2": "#F5F9FD", "ink": "#0B1F3A", "muted": "#5A6B82", "accent": "#0A66C2", "accent2": "#14B8A6", "good": "#16A34A", "bad": "#DC2626" },
+    "mint":      { "label": "Mint",      "group": "light", "bg": "#EEF8F3", "bg2": "#DBF0E5", "surface": "#FFFFFF", "surface2": "#F4FBF7", "ink": "#0F2A1F", "muted": "#557366", "accent": "#0E9F6E", "accent2": "#F59E0B", "good": "#0E9F6E", "bad": "#E11D48" },
+    "cream":     { "label": "Cream",     "group": "light", "bg": "#FBF5EA", "bg2": "#F2E6D0", "surface": "#FFFDF8", "surface2": "#F8F0E1", "ink": "#2B1D12", "muted": "#7A6652", "accent": "#C8553D", "accent2": "#2A6F6F", "good": "#3E8E41", "bad": "#C8553D" }
+  },
+  "styles": {
+    "glow":      { "label": "Glow",      "about": "Soft drifting colour fields, grid, gentle glow. The original look.", "body": "inter", "display": "inter", "displayWeight": 800, "uppercase": false, "background": "aurora", "glow": 1, "grain": 0.03, "vignette": 0, "letterbox": 0 },
+    "clean":     { "label": "Clean",     "about": "Flat, airy, product-site feel: solid background, dot texture, no glow.", "body": "manrope", "display": "manrope", "displayWeight": 800, "uppercase": false, "background": "dots", "glow": 0, "grain": 0, "vignette": 0, "letterbox": 0 },
+    "editorial": { "label": "Editorial", "about": "Magazine serif headlines on a paper texture, thin rules.", "body": "inter", "display": "fraunces", "displayWeight": 700, "uppercase": false, "background": "paper", "glow": 0.2, "grain": 0.06, "vignette": 0.25, "letterbox": 0 },
+    "bold":      { "label": "Bold",      "about": "Big condensed capitals over solid colour blocks. Loud, punchy.", "body": "inter", "display": "bebas", "displayWeight": 400, "uppercase": true, "background": "blocks", "glow": 0.3, "grain": 0.03, "vignette": 0, "letterbox": 0 },
+    "tech":      { "label": "Tech",      "about": "Engineering grid, geometric sans, mono details.", "body": "space", "display": "space", "displayWeight": 700, "uppercase": false, "background": "grid", "glow": 0.5, "grain": 0.02, "vignette": 0.15, "letterbox": 0 },
+    "cinematic": { "label": "Cinematic", "about": "Letterbox bars, spotlight, film grain and vignette (from cinematic-skill).", "body": "inter", "display": "bebas", "displayWeight": 400, "uppercase": true, "background": "spotlight", "glow": 0.4, "grain": 0.07, "vignette": 0.55, "letterbox": 0.07 }
+  },
+  "fonts": {
+    "inter":    "\"Inter Variable\", Inter, system-ui, sans-serif",
+    "manrope":  "\"Manrope Variable\", Manrope, system-ui, sans-serif",
+    "space":    "\"Space Grotesk Variable\", \"Space Grotesk\", system-ui, sans-serif",
+    "fraunces": "\"Fraunces Variable\", Fraunces, Georgia, serif",
+    "bebas":    "\"Bebas Neue\", \"Inter Variable\", Impact, sans-serif"
+  }
+}
