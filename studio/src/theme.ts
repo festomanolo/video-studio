@@ -41,16 +41,21 @@ export type Theme = Palette & {
   code: { plain: string; keyword: string; string: string; number: string; comment: string; fn: string; type: string; punct: string; op: string };
 };
 
-const darkCode = {
-  plain: '#E6E8EE',
-  keyword: '#C792EA',
-  string: '#A5E88B',
-  number: '#F9B26C',
-  comment: '#6B7489',
-  fn: '#82AAFF',
-  type: '#FFCB6B',
-  punct: '#8F98AE',
-  op: '#89DDFF',
+const darkCode = { plain: '#E6E8EE', keyword: '#C792EA', string: '#A5E88B', number: '#F9B26C', comment: '#6B7489', fn: '#82AAFF', type: '#FFCB6B', punct: '#8F98AE', op: '#89DDFF' };
+const lightCode = { plain: '#24292F', keyword: '#8250DF', string: '#0A7F3F', number: '#B35900', comment: '#8A8F98', fn: '#0550AE', type: '#953800', punct: '#57606A', op: '#0969DA' };
+
+export const PALETTES = data.palettes as Record<string, Palette>;
+export const STYLES = data.styles as Record<string, Style>;
+const FONTS = data.fonts as Record<string, string>;
+
+/** Relative luminance (0 black .. 1 white) of #RRGGBB. */
+export const luminance = (hex: string) => {
+  const n = parseInt(hex.replace('#', '').slice(0, 6), 16);
+  const c = [(n >> 16) & 255, (n >> 8) & 255, n & 255].map((v) => {
+    const s = v / 255;
+    return s <= 0.03928 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
 };
 
 export const THEMES: Record<string, Theme> = {
