@@ -22,6 +22,7 @@ To make a video, follow `.claude/skills/make-video/SKILL.md`, unless the content
 - Upstream repos live in `vendor/ext/` (gitignored) and are linked into `.claude/skills/`. Use `scripts/skills-sync.sh` to fetch
   them (no args), `update` to refresh them, `deps <engine>` to install an engine's tools, or `status`. Licences:
   anything2explainer is PolyForm Noncommercial, so commercial use needs the author's permission. Lemo's docs are CC BY-NC
+  (films you make are yours, but the docs can't be redistributed), and its `living-screencast` style is blocked.
 To make a video, follow `.claude/skills/make-video/SKILL.md`.
 
 ## Layout
