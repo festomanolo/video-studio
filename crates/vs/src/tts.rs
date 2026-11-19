@@ -47,7 +47,10 @@ impl Voice {
                 dir.join("voice").join(p)
             } else {
                 dir.join("voice").join(format!("{s}.wav"))
-        let text_path = std::env::var("VOICE_TXT")
+            }
+        });
+        let sample = chosen.clone().unwrap_or_else(|| std::env::var("VOICE_WAV").map(PathBuf::from).unwrap_or_else(|_| dir.join("voice/me.wav")));
+        let text_path = if chosen.is_some() {
             .map(PathBuf::from)
             .unwrap_or_else(|_| sample.with_extension("txt"));
         let cache = cache_root.join("tts");
