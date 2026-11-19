@@ -53,7 +53,7 @@ async function health() {
   try {
     const h = await api('/api/health');
     $('#health').innerHTML = [
-      `<span class="pill ${h.claude ? 'ok' : 'warn'}" title="${esc(h.claude || 'claude CLI not found')}">Claude</span>`,
+      `<span class="pill ${agentOk() ? 'ok' : 'warn'}" title="${esc(agentInfo()?.version || 'not found on PATH')}">${esc(agentInfo()?.label || 'Agent')}</span>`,
       `<span class="pill ${h.voxcpm ? 'ok' : 'warn'}">Voice clone</span>`,
       `<span class="pill ${h.autopost ? 'ok' : 'warn'}" title="${h.autopost ? '' : 'AUTOPOST_API_KEY not set'}">AutoPost</span>`,
       `<span class="pill ${h.busy ? 'busy' : 'ok'}">${h.busy ? 'Rendering' : 'Idle'}</span>`,
@@ -252,6 +252,8 @@ $('#composer').addEventListener('submit', async (e) => {
       language: segVal('language'),
       avatar: segVal('avatar') !== 'off',
       quality: segVal('quality'),
+      agent: $('#agent').value || 'claude',
+      look: composerLook.value(),
       uploads: uploads.map((u) => u.path).filter(Boolean),
       device: $('#device').value || 'galaxy-s24-ultra',
       orientation: $('#orientation').value || 'right',
