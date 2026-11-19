@@ -1,0 +1,34 @@
+{
+  "provider": "freesound",
+  "query": "finger tap glass",
+  "license_policy": "cc0",
+  "ordering": "relevance; popularity is supporting evidence only",
+  "results": [
+    {
+      "id": "fs:668383",
+      "title": "Glass Tap 2",
+      "author": "CJspellsfish",
+      "duration_seconds": 0.510839,
+      "preview_url": "https://cdn.freesound.org/previews/668/668383_13355471-hq.mp3",
+      "downloads": 109,
+      "page_url": "https://freesound.org/people/CJspellsfish/sounds/668383/",
+      "license_label": "Creative Commons 0",
+      "description": "tapping glass (now with 200% more fingers!!)",
+      "rating": 5.0,
+      "rating_count": 4
+    },
+    {
+      "id": "fs:610392",
+      "title": "Fingers nails on glass bottle - tap.wav",
+      "author": "ValentinPetiteau",
+      "duration_seconds": 1.0,
+      "preview_url": "https://cdn.freesound.org/previews/610/610392_10443988-hq.mp3",
+      "downloads": 965,
+      "page_url": "https://freesound.org/people/ValentinPetiteau/sounds/610392/",
+      "license_label": "Creative Commons 0",
+      "description": "Tapping on a big glass bottle with fingernails.",
+      "rating": 4.9,
+      "rating_count": 12
+    }
+  ]
+}
