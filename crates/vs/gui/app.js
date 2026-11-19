@@ -533,6 +533,7 @@ function paint(j, st) {
     j.status === 'failed' ? 'Something went wrong — see Activity and Log.' :
     j.status === 'cancelled' ? 'Cancelled.' :
     j.status === 'waiting' ? 'Waiting for the current render to finish…' :
+    film && j.status === 'producing' ? { script: 'The agent is researching and directing…', voice: 'Narrating in your voice… the slow part.', media: 'Building the film in code…', timeline: 'Checking stills…', render: 'Rendering frames…' }[active] || 'The engine is working…' :
     { script: 'The agent is writing your script…', voice: 'Narrating in your voice… this is the slow part.', media: 'Fetching music and images…', timeline: 'Building the timeline…', render: 'Rendering frames…' }[active] || 'Working…';
 
   if (j.status === 'done' && st.output && $('#player').hidden) showResult(j, st);
@@ -576,6 +577,7 @@ async function loadLibrary() {
   $('#library').innerHTML = list.length
     ? list
         .map((p) => {
+          if (p.kind === 'film') return typeof filmCard === 'function' ? filmCard(p) : '';
           const mp4 = p.outputs.find((o) => o.name.endsWith('.mp4') && !o.name.includes('-draft')) || p.outputs.find((o) => o.name.endsWith('.mp4'));
           return `<article class="pcard" data-id="${p.id}">
             <div class="media">${mp4 ? `<video src="${mp4.url}#t=1" preload="metadata" controls playsinline></video>` : 'not rendered yet'}</div>
