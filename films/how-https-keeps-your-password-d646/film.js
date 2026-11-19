@@ -93,7 +93,7 @@ export async function build() {
 
   // ═════ s02 · the pen leads the camera down to the handshake
   const s2 = 's02';
-  const ride = [[SV.x + SV.w + 40, 1000], [1700, 1300], [1650, 1550], [1560, 1700]];
+  const ride = [[SV.x + SV.w + 40, 1000], [1700, 1300], [1660, 1620], [1580, 1800]];
   D(B, W.curve(ride, { w: 8 }), VO.s02, wt(s2, 'browser', 1));
   D(K, T('browser', 900, B_Y - 170, { h: 44, align: 'center' }), wt(s2, 'browser') - .1, wt(s2, 'browser', 1) + .25);
   D(K, T('website', 1500, B_Y - 170, { h: 44, align: 'center' }), wt(s2, 'website') - .05, wt(s2, 'website', 1) + .2);
