@@ -311,7 +311,7 @@ pub fn env(root: &Path) -> Vec<(String, String)> {
 pub fn stage_of(cmd: &str) -> Option<&'static str> {
     let c = cmd.to_ascii_lowercase();
     let has = |xs: &[&str]| xs.iter().any(|x| c.contains(x));
-    if has(&["remotion render", "render.sh", "export-frames", "render/video.mjs", "cine render", "libx264"]) {
+    if has(&["remotion render", "render.sh", "build.sh", "export-frames", "render/video.mjs", "cine render", "libx264"]) {
         Some("render")
     } else if has(&["remotion still", "still.sh", "still.mjs", "snap.mjs", "preview.sh", "motion_check", "frame_metrics", "selfcheck", "sheet.py", "vs sheet"]) {
         Some("timeline")
