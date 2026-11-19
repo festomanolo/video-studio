@@ -15,3 +15,5 @@
     "shot-cards",
     "final-review"
   ],
+  "options": {
+    "bgm": "auto",
