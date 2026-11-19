@@ -1,0 +1,43 @@
+{
+  "provider": "freesound",
+  "query": "whoosh transition airy",
+  "license_policy": "cc0",
+  "ordering": "relevance; popularity is supporting evidence only",
+  "results": [
+    {
+      "id": "fs:877978",
+      "title": "Whoosh Fast Pass-By",
+      "author": "Qvantor",
+      "duration_seconds": 1.31137,
+      "preview_url": "https://cdn.freesound.org/previews/877/877978_19512113-hq.mp3",
+      "downloads": 90,
+      "page_url": "https://freesound.org/people/Qvantor/sounds/877978/",
+      "license_label": "Creative Commons 0",
+      "description": "Fast airy whoosh passing from left to right, for cuts, swipes, menus and title transitions. Open its preset in Chisper, a free browser synth, and tweak it to your needs: https://chisper.qvantor.org/?preset=b59cf13d-aeab-4e60-90bc-d9e5b10e03c2",
+      "rating": null,
+      "rating_count": null
+    },
+    {
+      "id": "fs:683096",
+      "title": "Woosh",
+      "author": "florianreichelt",
+      "duration_seconds": 1.71698,
+      "preview_url": "https://cdn.freesound.org/previews/683/683096_6253486-hq.mp3",
+      "downloads": 31196,
+      "page_url": "https://freesound.org/people/florianreichelt/sounds/683096/",
+      "license_label": "Creative Commons 0",
+      "description": "If you want to support me and my work or acknowledge that I provide my soundeffects for free - how about signing up to Epidemic Sound via the following link: http://share.epidemicsound.com/flo Epidemic Sound offers a massive library of sound effects and music and by using my link you not only get the first 30 DAYS FOR FREE but you can also CANCEL ANYTIME! Thus, if you only have one project right now you can literally get their entire Sound Library for free and then decide whether it suits your needs further. Alternatively, consider subscribing to my Youtube Channel: https://www.youtube.com/@florianreichelt Either way, I hope you have a good time with my sounds and can make your project work! All the best, Florian! Keywords: Sound effects, Whoosh, Swish, Rushing air, Fast motion, Wind, Flying, Transition, Movement, Speed, Airy, Swoosh, Zoom, Jet, Fast, Rush, Quick, Whip, Flurry, Rushing, Blowing, Swirl, Gust, Bluster, Sweep, Wooshing, Zipping, Flying by, Sailing, Flick.",
+      "rating": 4.6,
+      "rating_count": 509
+    },
+    {
+      "id": "fs:855733",
+      "title": "Whoosh - Weighted string - Airy whistle",
+      "author": "Sadiquecat",
+      "duration_seconds": 0.465917,
+      "preview_url": "https://cdn.freesound.org/previews/855/855733_5287430-hq.mp3",
+      "downloads": 26,
+      "page_url": "https://freesound.org/people/Sadiquecat/sounds/855733/",
+      "license_label": "Creative Commons 0",
+      "description": "Subject : Whoosh made by swinging some string with a small piece of wood at the end. Recorded with a mic under (Panned Left) and a mic infront (Panned right) Date YMD : 2026 May 24 Location : Gergueil France. Hardware : DJI Mic 3 onboard recording, with the windcover. Weather : Processing : Trimmed and normalised in Audacity. Being quiet originally, some denoised was due to get rid of background noise. Notes : Tips : Attribution is greatly appreciated but not required. Recommendation : X sound by Sadiquecat on Freesound.org in CC0 licence. Hope you enjoy :) PS: Id love to hear how you use this sound, feel free to link your creations or share how/why you listen to this :)",
+      "rating": null,
