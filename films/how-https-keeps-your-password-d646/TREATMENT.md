@@ -49,3 +49,13 @@ Setup (exposed) → turn (key exchange, padlock) → ending (same journey, gibbe
 Four+ moves: push, track, hold, push-in, return/pull-back.
 
 ## Beat sheet (driven from dur.json, not hard-coded)
+
+Lines s01..s05 placed back to back with 0.45 s gaps, 0.4 s lead-in, 1.6 s tail. Each drawing job's deadline window is the line it belongs to; words like "password", "secret key", "padlock", "gibberish" finish writing on their spoken words (estimated by word position within the take).
+
+## Cue map / sound
+
+- Synth arpeggio 104 bpm, A minor pentatonic plucks; tension pad during s01, arpeggio enters at s02, drops to **silence** right before s04 ("padlock"), first sound after the silence is the padlock click (magnet-like clack). Resolves to a major chord under s05.
+- Silences: before the padlock (0.45 s), and the final beat after "nothing" before the outro chord.
+- Sound transitions: marker squeak of the next region begins before the camera arrives (J-cut) on s02 and s05.
+
+| section | ambience | foley | music |
