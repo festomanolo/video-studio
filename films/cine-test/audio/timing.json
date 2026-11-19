@@ -1,0 +1,62 @@
+{
+  "total_duration": 23.76,
+  "lead_in": 0.9,
+  "tail_out": 3.0,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_open",
+      "caption": "Every cup of coffee starts as a cherry.",
+      "vo": "Every cup of coffee starts as a cherry.",
+      "start": 0.9,
+      "end": 2.872,
+      "duration": 1.972
+    },
+    {
+      "id": 2,
+      "scene": "T02_journey",
+      "caption": "It grows on a shrub, in a band around the equator called the Coffee Belt.",
+      "vo": "It grows on a shrub, in a band around the equator called the Coffee Belt.",
+      "start": 3.672,
+      "end": 7.326,
+      "duration": 3.655
+    },
+    {
+      "id": 3,
+      "scene": "T02_journey",
+      "caption": "Pickers take the ripe cherries, and the fruit is washed or dried away.",
+      "vo": "Pickers take the ripe cherries, and the fruit is washed or dried away.",
+      "start": 7.776,
+      "end": 11.215,
+      "duration": 3.439
+    },
+    {
+      "id": 4,
+      "scene": "T02_journey",
+      "caption": "The green seed inside is roasted at around 200 degrees.",
+      "vo": "The green seed inside is roasted at around two hundred degrees.",
+      "start": 11.665,
+      "end": 14.621,
+      "duration": 2.956
+    },
+    {
+      "id": 5,
+      "scene": "T02_journey",
+      "caption": "Then it is ground, brewed, and poured.",
+      "vo": "Then it is ground, brewed, and poured.",
+      "start": 15.071,
+      "end": 17.299,
+      "duration": 2.228
+    },
+    {
+      "id": 6,
+      "scene": "T03_close",
+      "caption": "Months of work, for a few minutes in a cup.",
+      "vo": "Months of work, for a few minutes in a cup.",
+      "start": 18.299,
+      "end": 20.76,
+      "duration": 2.46
+    }
+  ]
+}
