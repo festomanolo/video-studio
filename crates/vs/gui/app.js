@@ -459,6 +459,7 @@ function renderChunks(st) {
 async function loadScript(id) {
   try {
     const d = await api(`/api/projects/${id}`);
+    if (d.kind === 'film') { if (typeof renderFilmDocs === 'function') renderFilmDocs(d); if (cur?.st) cur.st.loadedProject = true; return; }
     const p = d.project;
     $('#run-title').textContent = firstTitle(p) || id;
     $('#scenes').innerHTML = (p.scenes || [])
@@ -477,8 +478,10 @@ const firstTitle = (p) => {
 };
 
 function paint(j, st) {
-  $('#run-kind').textContent = { create: 'New video', render: 'Re-render', make: 'Rebuild' }[j.kind] || 'Run';
-  if (!st.loadedProject && j.kind !== 'create') { st.loadedProject = true; loadScript(j.project); }
+  if (j.kind !== 'film') $('#run-kind').textContent = { create: 'New video', render: 'Re-render', make: 'Rebuild', install: 'Install skills' }[j.kind] || 'Run';
+  if (!st.loadedProject && j.kind !== 'create' && j.kind !== 'install') { st.loadedProject = true; loadScript(j.project); }
+  // A film's documents grow while the agent works: refresh them now and then.
+  if (j.kind === 'film' && !['done', 'failed', 'cancelled'].includes(j.status) && Date.now() - (st.docsAt || 0) > 15000) { st.docsAt = Date.now(); loadScript(j.project); }
   if (!$('#run-title').dataset.job || $('#run-title').dataset.job !== j.id) { $('#run-title').dataset.job = j.id; $('#run-title').textContent = j.prompt; }
   const el = ((j.ended || Date.now() / 1000) - j.started);
   $('#run-meta').textContent = `${j.project} · ${j.draft ? 'draft' : 'final'} · ${fmtTime(el)}`;
