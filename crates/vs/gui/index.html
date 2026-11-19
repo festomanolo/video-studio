@@ -27,8 +27,11 @@
         <label class="eyebrow" for="prompt">Prompt</label>
         <textarea id="prompt" rows="5" placeholder="e.g. Explain Rust lifetimes in 40 seconds with a code example&#10;or: Quiz video — 5 questions about famous programming languages"></textarea>
 
+        <div class="eng-head"><span class="eyebrow">Engine</span><span class="muted" id="eng-hint">What kind of video: each engine is a whole pipeline for one kind of content.</span><button type="button" class="linkish" id="eng-all">All skills →</button></div>
+        <div class="engines" id="engines"><span class="muted">Loading skills…</span></div>
+
         <div class="opts">
-          <div class="opt"><span>Mode</span><div class="seg" data-name="mode"><button type="button" data-v="auto" class="on">Auto</button><button type="button" data-v="explainer">Explainer</button><button type="button" data-v="trend">Trend</button></div></div>
+          <div class="opt studio-only"><span>Mode</span><div class="seg" data-name="mode"><button type="button" data-v="auto" class="on">Auto</button><button type="button" data-v="explainer">Explainer</button><button type="button" data-v="trend">Trend</button></div></div>
           <div class="opt"><span>Format</span><div class="seg" data-name="format"><button type="button" data-v="vertical" class="on">9:16</button><button type="button" data-v="landscape">16:9</button><button type="button" data-v="square">1:1</button></div></div>
           <div class="opt"><span>Language</span><div class="seg" data-name="language"><button type="button" data-v="English" class="on">English</button><button type="button" data-v="Kiswahili">Kiswahili</button></div></div>
           <div class="opt"><span>Host</span><div class="seg" data-name="avatar"><button type="button" data-v="on" class="on">Avatar</button><button type="button" data-v="off">Faceless</button></div></div>
