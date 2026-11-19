@@ -41,3 +41,46 @@
       "license_label": "Creative Commons 0",
       "description": "Subject : Whoosh made by swinging some string with a small piece of wood at the end. Recorded with a mic under (Panned Left) and a mic infront (Panned right) Date YMD : 2026 May 24 Location : Gergueil France. Hardware : DJI Mic 3 onboard recording, with the windcover. Weather : Processing : Trimmed and normalised in Audacity. Being quiet originally, some denoised was due to get rid of background noise. Notes : Tips : Attribution is greatly appreciated but not required. Recommendation : X sound by Sadiquecat on Freesound.org in CC0 licence. Hope you enjoy :) PS: Id love to hear how you use this sound, feel free to link your creations or share how/why you listen to this :)",
       "rating": null,
+      "rating_count": null
+    },
+    {
+      "id": "fs:807976",
+      "title": "bass rumble - deepwhoosh 1",
+      "author": "Logicogonist",
+      "duration_seconds": 1.84615,
+      "preview_url": "https://cdn.freesound.org/previews/807/807976_3797507-hq.mp3",
+      "downloads": 1203,
+      "page_url": "https://freesound.org/people/Logicogonist/sounds/807976/",
+      "license_label": "Creative Commons 0",
+      "description": "• sourcefile: https://freesound.org/people/Logicogonist/sounds/807446/ I maximally boosted it many times and I created digital distortion on FL Studio. I compressed and restored it using the namesake effects (built-in plug-ins) on WaveLab 11. _____________ WaveLab is a digital audio editor and recording computer software application for Windows and macOS, created by Steinberg (I also use many other companies&#x27; editors like Adobe Audition).",
+      "rating": 4.1,
+      "rating_count": 33
+    },
+    {
+      "id": "fs:850168",
+      "title": "swoosh_bamboo_05",
+      "author": "Evan_McLoud",
+      "duration_seconds": 0.65,
+      "preview_url": "https://cdn.freesound.org/previews/850/850168_3552348-hq.mp3",
+      "downloads": 194,
+      "page_url": "https://freesound.org/people/Evan_McLoud/sounds/850168/",
+      "license_label": "Creative Commons 0",
+      "description": "A sharp, high-pitched bamboo swish with a distinct hollow resonance. This crisp, airy &#x27;whoosh&#x27; is perfectly balanced for organic impact, making it an ideal choice for motion design and animation transitions. Recorded with a stick and Zoom H4N XY mics.",
+      "rating": 5.0,
+      "rating_count": 4
+    },
+    {
+      "id": "fs:850167",
+      "title": "swoosh_bamboo_04",
+      "author": "Evan_McLoud",
+      "duration_seconds": 0.640328,
+      "preview_url": "https://cdn.freesound.org/previews/850/850167_3552348-hq.mp3",
+      "downloads": 182,
+      "page_url": "https://freesound.org/people/Evan_McLoud/sounds/850167/",
+      "license_label": "Creative Commons 0",
+      "description": "A sharp, high-pitched bamboo swish with a distinct hollow resonance. This crisp, airy &#x27;whoosh&#x27; is perfectly balanced for organic impact, making it an ideal choice for motion design and animation transitions. Recorded with a stick and Zoom H4N XY mics.",
+      "rating": null,
+      "rating_count": null
+    }
+  ]
+}
