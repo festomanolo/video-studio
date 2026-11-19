@@ -101,6 +101,10 @@ export type Timeline = {
   durationInFrames: number;
   /** Palette id (themes.json). */
   theme?: string | null;
+  /** Custom palette (resolved from "auto" by vs build, or written by hand); overrides `theme`. */
+  palette?: Partial<import('./theme').Palette> | null;
+  /** Style id (themes.json): glow | clean | editorial | bold | tech | cinematic. */
+  style?: string | null;
   narration?: string | null;
   music?: { src: string; volume: number } | null;
   background?: string | null;
