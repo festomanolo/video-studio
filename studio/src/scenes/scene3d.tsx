@@ -52,7 +52,7 @@ const Rig: React.FC<{ pos: [number, number, number]; look?: [number, number, num
     camera.position.set(pos[0] * far, pos[1] * far, pos[2] * far);
     camera.lookAt(...look);
     camera.updateProjectionMatrix();
-  }, [camera, pos, look]);
+  }, [camera, pos, look, far]);
   return null;
 };
 
