@@ -1,0 +1,1 @@
+Typing your password on café Wi-Fi? Anyone on that network can see the traffic, but HTTPS has your browser and the site agree on a secret key first, so all they catch is gibberish. That's what the padlock means. 🔒
