@@ -29,3 +29,18 @@
         "preset": "hero",
         "image": "showcase/gui-look.png",
         "kicker": "Look",
+        "title": "20 palettes. 6 styles."
+      }
+    },
+    {
+      "say": "Or drop in your screenshots, and it builds a palette from your brand colours.",
+      "visual": {
+        "type": "bullets",
+        "title": "Brand colours, automatic",
+        "items": [
+          {
+            "text": "Reads your screenshots",
+            "cue": "screenshots",
+            "icon": "📸"
+          },
+          {
