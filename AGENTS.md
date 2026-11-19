@@ -18,6 +18,7 @@ To make a video, follow `.claude/skills/make-video/SKILL.md`, unless the content
 - **Layers are general**: rules that stack on any engine listed in their `applies` field (motion craft, anti-PPT, narration,
   directing, sound design, beat sync, shot cards, final review). `on` lists the engines where a layer is on by default.
 - The GUI (Create → Engine, and the Skills tab) builds the agent's brief with `skills::brief` in `crates/vs/src/skills.rs` and
+  runs the whole engine as one "film" job that holds the render lock.
 To make a video, follow `.claude/skills/make-video/SKILL.md`.
 
 ## Layout
