@@ -14,7 +14,7 @@ import { MockupScene } from './scenes/mockup';
 import { DuoScene, WalkthroughScene, WallScene } from './scenes/product';
 import { prog } from './lib/anim';
 import { planTransitions, SceneFrame, Transitions } from './effects/Transition';
-import { BgAccent, Grain } from './effects/Overlays';
+import { BgAccent, Finish, Grain } from './effects/Overlays';
 import { Effects } from './effects/Library';
 
 const layoutFor = (tl: Timeline): Layout => {
@@ -71,7 +71,8 @@ const Music: React.FC<{ tl: Timeline }> = ({ tl }) => {
 export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
   const { fps } = useVideoConfig();
   const frame = useCurrentFrame();
-  const theme = getTheme(tl.theme ?? (tl.mode === 'trend' ? 'neon' : 'midnight'));
+  const theme = getTheme(tl.theme ?? (tl.mode === 'trend' ? 'neon' : 'midnight'), tl.palette, tl.style);
+  const glow = theme.style.glow;
   const layout = layoutFor(tl);
   const explainer = tl.mode === 'explainer';
   const capVariant = explainer ? 'clean' : 'pop';
