@@ -39,3 +39,13 @@ Setup (exposed) → turn (key exchange, padlock) → ending (same journey, gibbe
 
 | # | t | framing | move | why |
 |---|---|---|---|---|
+| 1 | 0–5 | medium on region A | slow push in toward line as "password" written | hook: the password is visible |
+| 2 | 5–8.5 | medium | ride the pen up/down to region B (track) | one idea leads to the next |
+| 3 | 8.5–15.5 | wide on B | hold, then slight push on the key | read the exchange |
+| 4 | 15.5–17.5 | close | slow push into the padlock | "this is the point" |
+| 5 | 17.5–23 | pull back to region A's line (return) | callback: same line, gibberish | ending echoes |
+| 6 | 23–25.5 | pull back full board | the whole lesson as one picture | summary |
+
+Four+ moves: push, track, hold, push-in, return/pull-back.
+
+## Beat sheet (driven from dur.json, not hard-coded)
