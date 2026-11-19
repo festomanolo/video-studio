@@ -82,3 +82,17 @@ def pad(ms, d, v=1.):
 def bell(m, d=2.5, v=1.):
     t = tt(d); f = mf(m); return sum(a * np.sin(2 * np.pi * f * r * t) * np.exp(-t / tau) for r, a, tau in [(1, 1, .9), (2.76, .4, .4), (5.4, .2, .2), (.5, .5, 1.4)]) * v * .5
 sil0, sil1 = C['silence']; lock = C['lock']
+put(mus, pad([45, 52, 57, 60], VO['s02'] + .4, .8), .0)                      # tension pad under the café
+chords = [[57, 60, 64], [53, 57, 60], [48, 55, 60], [55, 59, 62]]           # Am F C G
+t = VO['s02'] - E8 * 2; k = 0
+while t < sil0 - .15:                                                        # arpeggio, one chord per bar
+    ch = chords[(k // 8) % 4]; m = ch[[0, 1, 2, 1, 0, 2, 1, 2][k % 8]] + 12
+    put(mus, pluck(m, .5, .55 + .15 * (k % 2 == 0)), t, 1, -.25 + .5 * ((k % 4) / 3))
+    if k % 8 == 0: put(mus, pluck(ch[0] - 12, 1.2, .8), t, 1, 0); put(mus, pad(ch, 8 * E8 + .2, .6), t)
+    t += E8; k += 1
+put(mus, bell(69, 2.8, 1.0), lock - .02); put(mus, bell(76, 2.4, .5), lock - .02, 1, .2)   # padlock hit after the silence
+t = VO['s05'] - .2; k = 0
+maj = [[57, 61, 64], [62, 66, 69], [57, 61, 64], [64, 68, 71]]              # A D A E
+while t < DUR - 2.4:
+    ch = maj[(k // 8) % 4]; m = ch[[0, 1, 2, 1, 0, 2, 1, 2][k % 8]] + 12
+    put(mus, pluck(m, .5, .55), t, 1, -.25 + .5 * ((k % 4) / 3))
