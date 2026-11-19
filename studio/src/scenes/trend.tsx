@@ -215,14 +215,14 @@ export const QuizScene: React.FC<{ v: V<'quiz'> }> = ({ v }) => {
 /** Would you rather: two halves, vote bars fill at the end. */
 export const WyrScene: React.FC<{ v: V<'wyr'> }> = ({ v }) => {
   const { frame, fps, speechEnd, exit } = useScene();
-  const { layout } = useStudio();
+  const { layout, theme } = useStudio();
   const a = v.aPct ?? 50;
   const votes = prog(frame, speechEnd + 4, speechEnd + 28, E.out);
   const half = (txt: string, pct: number, color: string, top: boolean, delay: number) => {
     const p = spr(frame, delay, fps, SPR.snap);
     return (
       <div style={{ position: 'absolute', left: 0, right: 0, [top ? 'top' : 'bottom']: 0, height: '50%', background: color, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', padding: layout.u * 6, transform: `translateX(${(1 - p) * (top ? -100 : 100)}%)` }}>
-        <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: layout.u * 6.2, color: '#fff', textAlign: 'center', lineHeight: 1.08, textShadow: '0 6px 0 rgba(0,0,0,0.25)' }}>{txt}</div>
+        <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: layout.u * 6.2, color: '#fff', textAlign: 'center', lineHeight: 1.08, textShadow: '0 6px 0 rgba(0,0,0,0.25)', ...display(theme) }}>{txt}</div>
         {votes > 0 && <div style={{ marginTop: layout.u * 3, fontFamily: SANS, fontWeight: 900, fontSize: layout.u * 9, color: '#fff' }}>{Math.round(pct * votes)}%</div>}
       </div>
     );
@@ -256,7 +256,7 @@ export const FactScene: React.FC<{ v: V<'fact'> }> = ({ v }) => {
             {v.label}
           </div>
         )}
-        <div style={{ fontFamily: SANS, fontWeight: 850, fontSize: layout.u * 6.4, lineHeight: 1.1, textAlign: 'center', color: '#fff', textShadow: '0 4px 30px rgba(0,0,0,0.6)', opacity: p, transform: `translateY(${(1 - p) * 50}px)` }}>
+        <div style={{ fontFamily: SANS, fontWeight: 850, fontSize: layout.u * 6.4, lineHeight: 1.1, textAlign: 'center', color: '#fff', textShadow: '0 4px 30px rgba(0,0,0,0.6)', opacity: p, transform: `translateY(${(1 - p) * 50}px)`, ...display(theme) }}>
           {v.text}
         </div>
       </AbsoluteFill>
