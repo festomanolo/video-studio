@@ -40,7 +40,7 @@ Two kinds of video, picked with `mode`:
   "fps": 30,
   "theme": "midnight",            // midnight | paper | neon | sunset
   "voice": { "timesteps": 10, "clone": "fast" },   // clone: fast (10 s reference) | full (whole sample + transcript, slower, closer)
-                                                   // non-English: add "engine": "chatterbox", "lang": "sw" (Chatterbox Multilingual, MIT, same cloned voice; 23 languages incl. sw, fr, ar, hi)
+                                                   // non-English: add "engine": "chatterbox", "lang": "sw" (Chatterbox Multilingual, MIT, same cloned voice; 23 languages incl. sw, fr, ar, hi; "preset": "best" = slower upstream quality path)
   "music": { "query": "lofi chill", "volume": 0.08 },   // or { "file": "track.mp3" }
   "backgroundQuery": "neon city night",                 // trend: full-frame photo
   "caption": "post text #hashtags",
