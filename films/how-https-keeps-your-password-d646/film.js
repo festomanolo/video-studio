@@ -197,7 +197,7 @@ export async function build() {
   function render(ctx, tt) {
     const dt = 1 / 24, a = cam.at(tt), b = cam.at(Math.max(0, tt - dt)), zk = a.z * SCR.k;
     const sp = Math.hypot((a.x - b.x) * zk, (a.y - b.y) * zk) + Math.abs(Math.log(a.z / b.z)) * SCR.w * .5;
-    const N = sp > 14 * SCR.k ? Math.min(10, Math.ceil(sp * .5 / (4 * SCR.k))) : 1;
+    const N = sp > 14 * SCR.k ? Math.min(32, Math.ceil(sp * .5 / (3 * SCR.k))) : 1;
     if (N === 1) { board.render(ctx, tt, cam); return; }
     const ov = board.overlays; board.overlays = [];
     for (let i = 0; i < N; i++) {
