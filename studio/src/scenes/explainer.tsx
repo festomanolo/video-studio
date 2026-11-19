@@ -73,7 +73,7 @@ const Heading: React.FC<{ text?: string }> = ({ text }) => {
   const { theme, layout } = useStudio();
   if (!text) return null;
   return (
-    <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: layout.u * 5.2, color: theme.ink, letterSpacing: '-0.03em', marginBottom: layout.u * 3, lineHeight: 1.05 }}>
+    <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: layout.u * 5.2, color: theme.ink, letterSpacing: '-0.03em', marginBottom: layout.u * 3, lineHeight: 1.05, ...display(theme) }}>
       {text}
     </div>
   );
@@ -109,7 +109,7 @@ export const TitleScene: React.FC<{ v: V<'title'> }> = ({ v }) => {
             {v.kicker}
           </div>
         )}
-        <div style={{ position: 'relative', fontFamily: SANS, fontWeight: 850, fontSize: layout.u * (layout.vertical ? 10 : 8.4), lineHeight: 0.98, letterSpacing: '-0.045em', color: theme.ink }}>
+        <div style={{ position: 'relative', fontFamily: SANS, fontWeight: 850, fontSize: layout.u * (layout.vertical ? 10 : 8.4), lineHeight: 0.98, letterSpacing: '-0.045em', color: theme.ink, ...display(theme) }}>
           <Shine at={landed} />
           {words.map((w, i) => {
             const p = spr(frame, 4 + i * 4, fps, SPR.snap);
