@@ -47,6 +47,7 @@ const useTexture = (src?: string) => {
 const Far = React.createContext(1);
 const Rig: React.FC<{ pos: [number, number, number]; look?: [number, number, number] }> = ({ pos, look = [0, 0, 0] }) => {
   const camera = useThree((s) => s.camera);
+  const far = React.useContext(Far);
   useLayoutEffect(() => {
     camera.position.set(...pos);
     camera.lookAt(...look);
