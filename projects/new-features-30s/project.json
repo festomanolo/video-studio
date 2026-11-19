@@ -13,3 +13,19 @@
     "volume": 0.1
   },
   "caption": "Video Studio just levelled up: 20 palettes, 6 styles, brand colours from your screenshots, real 3D scenes, cinematic films and any AI agent as your writer.",
+  "scenes": [
+    {
+      "say": "Video Studio just got a serious upgrade.",
+      "visual": {
+        "type": "title",
+        "kicker": "New in Video Studio",
+        "title": "Every video, its own look"
+      }
+    },
+    {
+      "say": "Pick from twenty colour palettes and six styles, right in the app.",
+      "visual": {
+        "type": "scene3d",
+        "preset": "hero",
+        "image": "showcase/gui-look.png",
+        "kicker": "Look",
