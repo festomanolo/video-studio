@@ -59,7 +59,7 @@ already matches; QA stills from the real render were used instead (out/qa/).
 
 Each technique is used once. Adaptations and kept "known pit" parameters are listed at the top of every
 `src/shots/S*.tsx`. Deviations: S1 card height 68% (not 86%) because 9:16 needs the copy under the card; S3 end stop
-66% (not 40%) so "16.8 tonnes" stays revealed; S5 hand-over 8–9f shorter than the demo so the lock-up lands on the
+84% (not 40%) so "16.8 tonnes / Lifted this month" stays fully revealed; S5 hand-over 8–9f shorter than the demo so the lock-up lands on the
 beat and still holds 2 s; tap ripple instead of a desktop cursor.
 
 ## Stage 3: storyboard (frame table; source of truth `src/timeline.ts`)
