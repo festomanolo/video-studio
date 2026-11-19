@@ -113,3 +113,6 @@ Verdict on the first render was "ship after fixes". Fixed, then re-rendered and 
 
 Not fixed (decided):
 - **No app name/store badge on the end card**: the material has no app name or logo, and a store badge would claim
+  a listing we cannot verify. The owner should add the name (one line under "Download now" in `S5Outro.tsx`) before
+  a real post.
+- Nits kept: S4 full-bleed (cropped title) is a deliberate push-in; the small "Start training" label during the
