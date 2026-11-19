@@ -91,6 +91,9 @@ enum Cmd {
     ///
     /// `--file takes.txt` speaks every non-empty line, with `--pause` ms of silence between lines
     /// (what cinematic-skill's tts_say.py --cmd expects). Lines are cached like project narration.
+    /// `--file lines.json` takes `[{"id": "s01", "text": "..."}]` (Lemo-Opuscar's tts.py format) or
+    /// a list of strings; `--split DIR` also writes one DIR/<id>.wav per line plus DIR/dur.json
+    /// (seconds per id), which is how the skill engines get per-line takes in the owner's voice.
     Say {
         text: Option<String>,
         #[arg(long, short, default_value = "say.wav")]
@@ -112,6 +115,12 @@ enum Cmd {
         /// Silence between lines, ms
         #[arg(long, default_value_t = 650)]
         pause: u32,
+        /// Also write one WAV per line into this folder (<id>.wav, or 001.wav... for text files) + dur.json
+        #[arg(long)]
+        split: Option<PathBuf>,
+        /// macOS `say` instead of the cloned voice (instant; for timing drafts)
+        #[arg(long)]
+        draft: bool,
     },
     /// Search Openverse: vs search audio "lofi beat" / vs search images "server room"
     Search { kind: String, query: String },
