@@ -96,3 +96,17 @@ maj = [[57, 61, 64], [62, 66, 69], [57, 61, 64], [64, 68, 71]]              # A 
 while t < DUR - 2.4:
     ch = maj[(k // 8) % 4]; m = ch[[0, 1, 2, 1, 0, 2, 1, 2][k % 8]] + 12
     put(mus, pluck(m, .5, .55), t, 1, -.25 + .5 * ((k % 4) / 3))
+    if k % 8 == 0: put(mus, pluck(ch[0] - 12, 1.2, .8), t, 1, 0)
+    t += E8; k += 1
+put(mus, pad([45, 57, 61, 64, 69], 2.6, 1.1), DUR - 2.6); put(mus, bell(81, 2.4, .35), DUR - 2.4)   # final chord on the pull-back
+
+# ───────── VO
+vo_mono = np.zeros(NS, np.float32)
+for i, vid in enumerate(VO):
+    y, sr = sf.read(os.path.join(HERE, 'voice', vid + '.wav'), dtype='float32')
+    if y.ndim > 1: y = y.mean(1)
+    if sr != SR: y = soxr.resample(y, sr, SR)
+    j = int(VO[vid] * SR); vo_mono[j:j + len(y)] += y[:NS - j]
+vo_mono = hp(vo_mono, 70); vo_mono = compress(vo_mono / (np.abs(vo_mono).max() + 1e-9) * .8, thr=.2, ratio=3.0, att=.004, rel=.1)
+vo = np.stack([vo_mono, vo_mono], 1)
+
