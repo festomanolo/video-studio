@@ -87,8 +87,11 @@ enum Cmd {
         every: f32,
     },
     /// Speak a line with the cloned voice into a WAV (voice test)
+    ///
+    /// `--file takes.txt` speaks every non-empty line, with `--pause` ms of silence between lines
+    /// (what cinematic-skill's tts_say.py --cmd expects). Lines are cached like project narration.
     Say {
-        text: String,
+        text: Option<String>,
         #[arg(long, short, default_value = "say.wav")]
         out: PathBuf,
         #[arg(long, default_value_t = 10)]
