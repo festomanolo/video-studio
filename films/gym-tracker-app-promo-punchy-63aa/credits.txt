@@ -1,0 +1,24 @@
+Credits: gym-tracker-app-promo-punchy-63aa
+
+App screens: the owner's own app (mockups from /Volumes/MacX/Ads/gym).
+
+Music:
+- "G Eazy NBA type" by Arulo, Mixkit Stock Music Free License (no attribution required), https://assets.mixkit.co/music/403/403.mp3 (bundled with video-shotcraft, assets/audio/bgm/g-eazy-nba-type.mp3)
+
+Sound effects (Freesound, all CC0 1.0, MP3 previews):
+- "achievement-sparkle" by SkySpeira, https://freesound.org/people/SkySpeira/sounds/715067/ (CC0-1.0)
+- "Woosh" by florianreichelt, https://freesound.org/people/florianreichelt/sounds/683096/ (CC0-1.0)
+- "Whoosh Fast Pass-By" by Qvantor, https://freesound.org/people/Qvantor/sounds/877978/ (CC0-1.0)
+- "Sound Design Elements Impact SFX PS 076" by AudioPapkin, https://freesound.org/people/AudioPapkin/sounds/812742/ (CC0-1.0)
+- "whip-click.wav" by Qat, https://freesound.org/people/Qat/sounds/108333/ (CC0-1.0)
+- "Click Tick.wav" by malle99, https://freesound.org/people/malle99/sounds/384187/ (CC0-1.0)
+- "Swipe Whoosh" by qubodup, https://freesound.org/people/qubodup/sounds/60007/ (CC0-1.0)
+- "Glass Tap 2" by CJspellsfish, https://freesound.org/people/CJspellsfish/sounds/668383/ (CC0-1.0)
+- "bass rumble - deepwhoosh 1" by Logicogonist, https://freesound.org/people/Logicogonist/sounds/807976/ (CC0-1.0)
+- "Riser Hit sfx 097" by AudioPapkin, https://freesound.org/people/AudioPapkin/sounds/754771/ (CC0-1.0)
+- "Fast swipe.wav" by ParadoxTheSock, https://freesound.org/people/ParadoxTheSock/sounds/412595/ (CC0-1.0)
+
+Font: Manrope (Mikhail Sharanda), SIL Open Font License 1.1, via @fontsource-variable/manrope.
+Shot recipes and demo code: video-shotcraft (MIT) cards magician-card-flourish, crash-zoom-punch, before-after-slider-scrub, fui-hud-moves, ui-strip-away-outro.
+Rendering: Remotion 4 (check Remotion's licence for company use).
+Voice: the owner's voice pipeline (vs say); this draft uses the macOS draft voice.
