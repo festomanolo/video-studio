@@ -88,7 +88,7 @@ pub fn lemo_styles(root: &Path) -> Vec<Value> {
             Some(json!({
                 "slug": slug, "num": v["num"], "name": v["en"], "cn": v["cn"], "category": v["category_en"],
                 "film": v["film"], "line": v["line"], "uses": v["uses"], "dur": v["dur"],
-                "poster": e.path().join("poster.jpg").exists().then(|| format!("/files/skill-media/lemo/{slug}/poster.jpg")),
+                "poster": e.path().join("poster.jpg").exists().then(|| format!("/files/skill-media/lemo/{dir}/poster.jpg")),
                 "blocked": blocked,
             }))
         })
