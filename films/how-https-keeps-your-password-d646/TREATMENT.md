@@ -73,3 +73,6 @@ Lines s01..s05 placed back to back with 0.45 s gaps, 0.4 s lead-in, 1.6 s tail. 
 
 ## Not the demo again (checked after reading DEMO.md)
 
+| | demo | this film |
+|---|---|---|
+| structure | hook on an object → scale reveal → mechanism → twist → joke → fix | one journey shown twice (before / after) on the same line |
