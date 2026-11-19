@@ -110,3 +110,17 @@ for i, vid in enumerate(VO):
 vo_mono = hp(vo_mono, 70); vo_mono = compress(vo_mono / (np.abs(vo_mono).max() + 1e-9) * .8, thr=.2, ratio=3.0, att=.004, rel=.1)
 vo = np.stack([vo_mono, vo_mono], 1)
 
+# duck the score under speech
+env = np.convolve(np.abs(vo_mono), np.ones(int(.05 * SR)) / int(.05 * SR), 'same'); on = (env > .02).astype(np.float32)
+dk = np.zeros(NS, np.float32); g = 0.
+for j in range(0, NS, 240):
+    tgt = on[j]; g += (tgt - g) * (240 / (.06 * SR) if tgt > g else 240 / (.35 * SR)); dk[j:j + 240] = g
+mus *= (1 - (1 - db(-8)) * dk)[:, None]
+
+def rms(x): m = np.abs(x).max(1) > 1e-4; return float(np.sqrt(np.mean(x[m] ** 2))) if m.any() else 1.
+vr, mr, fr = rms(vo), rms(mus), rms(fol)
+mix = vo + mus * (vr / mr) * db(-9) + fol * (vr / fr) * db(-11) + room
+mix = np.stack([limit(mix[:, c], .95) for c in range(2)], 1)
+os.makedirs(os.path.join(HERE, 'out'), exist_ok=True)
+sf.write(os.path.join(HERE, 'out', 'mix.wav'), mix[:int(DUR * SR)].astype(np.float32), SR)
+print('rms dB vo/music/foley', round(20 * np.log10(vr), 1), round(20 * np.log10(mr), 1), round(20 * np.log10(fr), 1))
