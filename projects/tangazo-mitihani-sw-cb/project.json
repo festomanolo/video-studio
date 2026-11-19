@@ -9,7 +9,7 @@
   "clone": "fast",
   "engine": "chatterbox",
   "lang": "sw",
-  "lang": "sw"
+  "tempo": 1.3
  },
  "music": {
   "query": "upbeat corporate",
