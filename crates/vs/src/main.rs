@@ -94,8 +94,23 @@ enum Cmd {
         text: Option<String>,
         #[arg(long, short, default_value = "say.wav")]
         out: PathBuf,
+        /// Read the text from a file, one line per utterance
+        #[arg(long)]
+        file: Option<PathBuf>,
         #[arg(long, default_value_t = 10)]
         timesteps: u32,
+        /// Voice sample name ("sw" -> voice/sw.wav) or path
+        #[arg(long)]
+        sample: Option<String>,
+        /// voxcpm (default) or chatterbox
+        #[arg(long)]
+        engine: Option<String>,
+        /// Language for chatterbox (sw, en, fr...)
+        #[arg(long)]
+        lang: Option<String>,
+        /// Silence between lines, ms
+        #[arg(long, default_value_t = 650)]
+        pause: u32,
     },
     /// Search Openverse: vs search audio "lofi beat" / vs search images "server room"
     Search { kind: String, query: String },
