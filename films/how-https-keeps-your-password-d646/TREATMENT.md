@@ -70,3 +70,6 @@ Lines s01..s05 placed back to back with 0.45 s gaps, 0.4 s lead-in, 1.6 s tail. 
 - Board text: single-line handwriting font from the engine, written in stroke order.
 - Burned subtitles: off-white rounded label, handwriting face, accent dash, bottom 12 % free; split at clauses.
 - Colours: black `#23262c` (things), blue `#2a5cb3` (signals/public), orange `#d97757` (the accent: the secret/key).
+
+## Not the demo again (checked after reading DEMO.md)
+
