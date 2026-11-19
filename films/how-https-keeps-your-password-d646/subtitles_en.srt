@@ -7,3 +7,8 @@ On café Wi-Fi,
 you type your password,
 
 3
+00:00:02,733 --> 00:00:05,825
+and anyone on that network can watch it go by.
+
+4
+00:00:05,875 --> 00:00:06,411
