@@ -17,6 +17,7 @@ pub struct Project {
     pub format: String,
     #[serde(default = "default_fps")]
     pub fps: u32,
+    /// Palette id from studio/src/themes.json ("midnight", "paper", "ocean", "studio"...).
     #[serde(default)]
     pub theme: Option<String>,
     /// Trend template: story | toplist | quiz | wyr | facts. Ignored for explainers.
