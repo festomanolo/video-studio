@@ -536,11 +536,11 @@ fn build_prompt(project: &str, prompt: &str, b: &Value) -> String {
     p
 }
 
-/// Phase 1: Claude Code writes the project. Returns true if a valid project.json exists afterwards.
+/// Phase 1: a coding agent (Claude Code, Gemini CLI, Antigravity, OpenCode or Codex) writes the project. Returns true if a valid project.json exists afterwards.
 fn script_phase(st: &S, job: &str, project: &str, prompt: &str, b: &Value) -> bool {
     st.set(job, |j| j.status = "script".into());
     st.push(job, "stage", "script");
-    st.push(job, "info", format!("Claude is writing the script for {project}"));
+    st.push(job, "info", format!("{} is writing the script for {project}", Agent::parse(b["agent"].as_str().unwrap_or("claude")).label()));
     let mut full = build_prompt(project, prompt, b);
     if b["product"]["folder"].as_str().is_some_and(|f| !f.is_empty()) {
         match product_prompt(st, job, project, b) {
@@ -551,14 +551,9 @@ fn script_phase(st: &S, job: &str, project: &str, prompt: &str, b: &Value) -> bo
             }
         }
     }
-    let mut cmd = Command::new("claude");
-    cmd.current_dir(&st.root)
-        .args(["-p", &full, "--output-format", "stream-json", "--verbose", "--permission-mode", "acceptEdits"])
-        .args(["--allowedTools", "Read", "Write", "Edit", "Glob", "Grep", "Bash(vs trends:*)", "Bash(vs search:*)", "Bash(ls:*)", "Bash(cat:*)", "Bash(python3 -m json.tool:*)"])
-        .args(["--disallowedTools", "Bash(git:*)", "Bash(vs post:*)", "Bash(vs make:*)", "Bash(vs render:*)", "Bash(vs build:*)"])
-        .stdin(Stdio::null())
-        .stdout(Stdio::piped())
-        .stderr(Stdio::piped());
+    let agent = Agent::parse(b["agent"].as_str().unwrap_or("claude"));
+    let mut cmd = agent.command(&full);
+    cmd.current_dir(&st.root).stdin(Stdio::null()).stdout(Stdio::piped()).stderr(Stdio::piped());
     let mut child = match cmd.spawn() {
         Ok(c) => c,
         Err(e) => {
