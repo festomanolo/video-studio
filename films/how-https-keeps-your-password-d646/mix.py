@@ -54,3 +54,17 @@ for e in E:
     elif ty == 'erase': put(fol, eraser(e['dur']), t, 1.1, 0)
     elif ty == 'capOn': put(fol, cap_on(), t, 1, .4)
 by_pen = {}
+for e in E:
+    if e['type'] in ('stroke', 'write', 'dash', 'tap'): by_pen.setdefault(e['pen'], []).append(e)
+for pen, L in by_pen.items():                                   # pens flying in from / out to their parking spot
+    L.sort(key=lambda e: e['t']); put(fol, whoosh(.42, .4), L[0]['t'] - .42, 1, .4)
+    for a, b in zip(L, L[1:]):
+        if b['t'] - (a['t'] + a['dur']) > .75: put(fol, whoosh(.38, .3), a['t'] + a['dur'], 1, .5); put(fol, whoosh(.42, .4), b['t'] - .42, 1, .4)
+w0, w1 = C['whip']; put(fol, whoosh(w1 - w0 + .2, 1.2), w0 - .05, 1, 0)       # the whip back up
+p0, p1 = C['pull']; put(fol, whoosh(p1 - p0, .5), p0, 1, 0)
+
+# ───────── room tone + a faint café murmur in the first section (J-cut out under s02)
+room_tone = lp(rng.standard_normal(NS), 900) * .010 + lp(rng.standard_normal(NS), 180) * .012
+room[:, 0] += room_tone; room[:, 1] += np.roll(room_tone, 311)
+caf = bp(rng.standard_normal(NS), 250, 1400) * .02 * (1 + .5 * lp(rng.standard_normal(NS), 3) * 30)
+cenv = np.clip(1 - (np.arange(NS) / SR - VO['s02'] + .6) / 1.2, 0, 1)
