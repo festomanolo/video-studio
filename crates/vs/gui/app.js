@@ -374,7 +374,7 @@ function apply(st, ev, job) {
       else if (t === 'voice') { if (job.kind !== 'create' && job.kind !== 'film') st.stage.script = 'skip'; setStage(st, 'voice', 'active'); }
       else if (job.kind === 'film' && ['media', 'timeline', 'render'].includes(t)) setStage(st, t, 'active');
       else if (t === 'done') { STAGES.forEach((s) => { if (st.stage[s] !== 'skip') st.stage[s] = 'done'; }); }
-      feed(ev, 'stage', `<p>${esc({ script: 'Writing the script', voice: 'Production started', render: 'Rendering', done: 'Finished' }[t] || t)}</p>`);
+      feed(ev, 'stage', `<p>${esc((job.kind === 'film' ? { script: 'Directing: research, treatment, script', voice: 'Voicing with your cloned voice', media: 'Building: packages, captures, sound', timeline: 'Reviewing stills and checks', render: 'Rendering', done: 'Finished' } : { script: 'Writing the script', voice: 'Production started', render: 'Rendering', done: 'Finished' })[t] || t)}</p>`);
       break;
     case 'text':
       feed(ev, 'text', `<p>${esc(t)}</p>`);
@@ -393,6 +393,9 @@ function apply(st, ev, job) {
     }
     case 'project':
       st.stage.script = 'done';
+      loadScript(t);
+      break;
+    case 'film':
       loadScript(t);
       break;
     case 'output':
