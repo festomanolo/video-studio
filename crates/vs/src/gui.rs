@@ -988,6 +988,32 @@ impl Agent {
         }
         c
     }
+    /// Headless invocation for a skill engine: the agent runs the whole pipeline (npm, node, python,
+    /// ffmpeg, `vs say`, renders) inside films/<id>/, so shell is allowed; git, gh and publishing are not.
+    fn command_engine(self, prompt: &str) -> Command {
+        let mut c = Command::new(self.bin());
+        match self {
+            Agent::Claude => {
+                c.args(["-p", prompt, "--output-format", "stream-json", "--verbose", "--permission-mode", "acceptEdits"])
+                    .args(["--allowedTools", "Read", "Write", "Edit", "MultiEdit", "Glob", "Grep", "Bash", "WebSearch", "WebFetch", "Task", "Agent", "TodoWrite"])
+                    .args(["--disallowedTools", "Bash(git:*)", "Bash(gh:*)", "Bash(vs post:*)", "Bash(sudo:*)", "Bash(brew:*)", "AskUserQuestion"]);
+            }
+            Agent::Gemini => {
+                c.args(["-p", prompt, "--output-format", "stream-json", "--approval-mode", "yolo"]);
+            }
+            Agent::Antigravity => {
+                c.args(["-p", prompt, "--output-format", "stream-json", "--mode", "auto", "--print-timeout", "360m"]);
+            }
+            // opencode.json still denies git / rm -rf / vs post; vs make|render|build aren't needed by engines.
+            Agent::OpenCode => {
+                c.args(["run", "--format", "json", "--auto", prompt]);
+            }
+            Agent::Codex => {
+                c.args(["exec", "--json", "--full-auto", "--skip-git-repo-check", "-c", "sandbox_workspace_write.network_access=true", prompt]);
+            }
+        }
+        c
+    }
     /// One JSON line of the agent's stream -> job events (text / tool / result / error).
     fn events(self, v: &Value, acc: &mut String) -> Vec<(&'static str, String)> {
         let s = |x: &Value| x.as_str().unwrap_or("").to_string();
@@ -1426,6 +1452,7 @@ fn list_projects(st: &S) -> Value {
             }));
         }
     }
+    list.extend(list_films(st));
     list.sort_by(|a, b| b["mtime"].as_f64().partial_cmp(&a["mtime"].as_f64()).unwrap_or(std::cmp::Ordering::Equal));
     json!(list)
 }
