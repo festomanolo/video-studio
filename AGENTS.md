@@ -23,7 +23,8 @@ To make a video, follow `.claude/skills/make-video/SKILL.md`, unless the content
   them (no args), `update` to refresh them, `deps <engine>` to install an engine's tools, or `status`. Licences:
   anything2explainer is PolyForm Noncommercial, so commercial use needs the author's permission. Lemo's docs are CC BY-NC
   (films you make are yours, but the docs can't be redistributed), and its `living-screencast` style is blocked.
-To make a video, follow `.claude/skills/make-video/SKILL.md`.
+- Every engine narrates with the cloned voice through `vs say --file lines.json --split DIR`, which writes one `<id>.wav` per
+  line plus `dur.json`.
 
 ## Layout
 
