@@ -627,7 +627,7 @@ async function loadPublish() {
   const rendered = list.filter((p) => p.outputs.some((o) => o.name.endsWith('.mp4')));
   const sel = $('#pub-project');
   sel.innerHTML = rendered
-    .flatMap((p) => p.outputs.filter((o) => o.name.endsWith('.mp4')).map((o) => `<option value="${p.id}|${o.name.includes('-draft') ? 1 : 0}">${esc(p.title || p.id)} — ${o.name.includes('-draft') ? 'draft' : 'final'}</option>`))
+    .flatMap((p) => p.outputs.filter((o) => (p.kind === 'film' ? o.name === `${p.id}.mp4` : o.name.endsWith('.mp4'))).map((o) => `<option value="${p.id}|${o.name.includes('-draft') ? 1 : 0}">${esc(p.title || p.id)} — ${o.name.includes('-draft') ? 'draft' : 'final'}</option>`))
     .join('') || '<option value="">No rendered videos yet</option>';
   const want = store.get('pubProject', '');
   const opt = [...sel.options].find((o) => o.value.startsWith(`${want}|0`)) || [...sel.options].find((o) => o.value.startsWith(`${want}|`));
@@ -676,7 +676,7 @@ health();
 setInterval(health, 8000);
 ensureDevices();
 loadJobs();
-const hashView = (location.hash.match(/^#(create|library|publish|devices)$/) || [])[1];
+const hashView = (location.hash.match(/^#(create|skills|library|publish|devices)$/) || [])[1];
 show(hashView || store.get('view', 'create'));
 const hashJob = (location.hash.match(/job=(\w+)/) || [])[1];
 const last = hashJob || store.get('job', null);
