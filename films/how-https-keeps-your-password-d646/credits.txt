@@ -2,3 +2,7 @@ How HTTPS keeps your password secret: credits
 
 Pictures: drawn entirely in code (engine/wb.js, adapted from the Lemo-Opuscar "Whiteboard Explainer" engine, github.com/lemomo-ai/lemo-opuscar). No images, footage or generated pictures.
 Board lettering: EMS Tech, SIL Open Font License 1.1 (Sheldon B. Michaels, derived from Architects Daughter by Kimberly Geswein; SVG conversion by Windell H. Oskay).
+Subtitles: Architects Daughter by Kimberly Geswein, SIL Open Font License 1.1 (fonts/OFL-ArchitectsDaughter.txt).
+Voice: the owner's narration via `vs say` (draft take: macOS system voice).
+Score, foley and sound design: original, synthesized in mix.py. No samples, no third-party music.
+No Openverse or other third-party media used.
