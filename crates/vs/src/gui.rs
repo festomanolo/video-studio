@@ -527,6 +527,13 @@ fn build_prompt(project: &str, prompt: &str, b: &Value) -> String {
             uploads.iter().map(|u| format!("\"{u}\"")).collect::<Vec<_>>().join(", ")
         ));
     }
+    let look = &b["look"];
+    let picked: Vec<String> = ["theme", "palette", "style"].iter().filter_map(|k| look.get(*k).filter(|v| !v.is_null()).map(|v| format!("\"{k}\": {v}"))).collect();
+    if picked.is_empty() {
+        p.push_str("- Look: choose `theme` (palette) and `style` to fit the topic and audience, following the \"Look\" section of the skill. Don't default to midnight.\n");
+    } else {
+        p.push_str(&format!("- Look: the user picked {} in the GUI; it is applied after you finish, so leave those fields out or set them to exactly that. Choose anything not picked to fit the topic.\n", picked.join(", ")));
+    }
     p.push_str(
         "- Write only the project file. Do NOT run `vs make`, `vs build`, `vs render`, `vs post`, git, or anything that renders, publishes or commits: the GUI runs production itself right after you finish.\n\
          - You may use `vs trends` or `vs search` for research, and Read files in the repo for reference (existing projects/*/project.json are good examples).\n\
