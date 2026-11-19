@@ -198,6 +198,8 @@ impl Voice {
     /// The chunk time-stretched by `tempo` (pitch kept), cached next to it; the chunk itself when tempo is ~1.
     fn tempo_chunk(&self, path: &Path, tempo: Option<f32>) -> Result<PathBuf> {
         let t = tempo.unwrap_or(1.0).clamp(0.5, 2.0);
+        if (t - 1.0).abs() < 0.005 {
+            return Ok(path.to_path_buf());
     }
 
     /// Normalize `<out>.raw.wav` to the house format: mono, 48 kHz, 16 bit, at `out`.
