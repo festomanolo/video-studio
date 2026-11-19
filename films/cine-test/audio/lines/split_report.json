@@ -1,0 +1,68 @@
+[
+ {
+  "id": 1,
+  "take": "T01_open",
+  "start": 0.0,
+  "end": 2.0,
+  "speech_s": 2.0,
+  "letters": 31,
+  "lps": 15.5,
+  "text": "Every cup of coffee starts as a cherry.",
+  "flag": false
+ },
+ {
+  "id": 2,
+  "take": "T02_journey",
+  "start": 0.0,
+  "end": 4.163,
+  "speech_s": 3.32,
+  "letters": 57,
+  "lps": 17.16,
+  "text": "It grows on a shrub, in a band around the equator called the Coffee Belt.",
+  "flag": false
+ },
+ {
+  "id": 3,
+  "take": "T02_journey",
+  "start": 4.163,
+  "end": 8.593,
+  "speech_s": 3.15,
+  "letters": 56,
+  "lps": 17.8,
+  "text": "Pickers take the ripe cherries, and the fruit is washed or dried away.",
+  "flag": false
+ },
+ {
+  "id": 4,
+  "take": "T02_journey",
+  "start": 8.593,
+  "end": 12.554,
+  "speech_s": 2.97,
+  "letters": 52,
+  "lps": 17.53,
+  "text": "The green seed inside is roasted at around 200 degrees.",
+  "flag": false
+ },
+ {
+  "id": 5,
+  "take": "T02_journey",
+  "start": 12.554,
+  "end": 15.344,
+  "speech_s": 1.64,
+  "letters": 29,
+  "lps": 17.63,
+  "text": "Then it is ground, brewed, and poured.",
+  "flag": false
+ },
+ {
+  "id": 6,
+  "take": "T03_close",
+  "start": 0.0,
+  "end": 2.491,
+  "speech_s": 2.15,
+  "letters": 32,
+  "lps": 14.88,
+  "text": "Months of work, for a few minutes in a cup.",
+  "flag": false
+ }
+]
