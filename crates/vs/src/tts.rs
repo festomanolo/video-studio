@@ -39,7 +39,10 @@ impl Voice {
     /// `sample`: the project's `voice.sample` (a name in the voice folder, or a path); None = default voice.
     pub fn with_sample(engine: Engine, cache_root: &Path, sample: Option<&str>) -> Result<Self> {
         let dir = util::voxcpm_dir();
-        let sample = std::env::var("VOICE_WAV")
+        let chosen = sample.map(|s| {
+            let p = PathBuf::from(s);
+            if p.is_absolute() || s.contains('/') {
+                p
             .map(PathBuf::from)
             .unwrap_or_else(|_| dir.join("voice/me.wav"));
         let text_path = std::env::var("VOICE_TXT")
