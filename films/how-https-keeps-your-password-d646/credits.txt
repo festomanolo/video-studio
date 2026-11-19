@@ -1,0 +1,4 @@
+How HTTPS keeps your password secret: credits
+
+Pictures: drawn entirely in code (engine/wb.js, adapted from the Lemo-Opuscar "Whiteboard Explainer" engine, github.com/lemomo-ai/lemo-opuscar). No images, footage or generated pictures.
+Board lettering: EMS Tech, SIL Open Font License 1.1 (Sheldon B. Michaels, derived from Architects Daughter by Kimberly Geswein; SVG conversion by Windell H. Oskay).
