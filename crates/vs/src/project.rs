@@ -116,6 +116,7 @@ impl Default for VoiceSettings {
             clone: default_clone(),
             engine: None,
             lang: None,
+            preset: None,
         }
     }
 }
