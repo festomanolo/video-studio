@@ -324,3 +324,85 @@ function noiseTile(seed) {                          // dry-marker speckle & stre
     g.beginPath(); g.moveTo(x, y); g.lineTo(x + Math.cos(a) * l, y + Math.sin(a) * l); g.stroke();
   }
   return c;
+}
+function boardTile(seed) {                          // faint scuffs / micro scratches on the board surface
+  const c = new OffscreenCanvas(1024, 1024), g = c.getContext('2d'), R = mulberry(seed);
+  for (let i = 0; i < 900; i++) { g.fillStyle = `rgba(90,95,105,${R() * .03})`; g.beginPath(); g.arc(R() * 1024, R() * 1024, R() * 2.5 + .5, 0, TAU); g.fill(); }
+  g.lineCap = 'round';
+  for (let i = 0; i < 70; i++) {                   // wrapped so the tile has no seams
+    const al = R() * .028, lw = R() * 12 + 4, x = R() * 1024, y = R() * 1024, a = (R() - .5) * .4, l = 40 + R() * 260;
+    g.strokeStyle = `rgba(80,86,96,${al})`; g.lineWidth = lw;
+    for (const ox of [-1024, 0, 1024]) for (const oy of [-1024, 0, 1024]) { g.beginPath(); g.moveTo(x + ox, y + oy); g.lineTo(x + ox + Math.cos(a) * l, y + oy + Math.sin(a) * l); g.stroke(); }
+  }
+  return c;
+}
+
+// ───────────────────────── board renderer
+export class Board {
+  // o: {W,H, frame, tray, ghosts:Stroke[], wall}
+  constructor(tl, o = {}) {
+    this.tl = tl; this.W = o.W ?? 8000; this.H = o.H ?? 4500; this.ghosts = o.ghosts || [];
+    this.ink = new OffscreenCanvas(SCR.w, SCR.h); this.ig = this.ink.getContext('2d');
+    this.nt = noiseTile(7); this.bt = boardTile(11);
+    this.objs = [];                                 // {draw(ctx, t, cam)} in world, drawn after ink
+    this.overlays = [];                             // {draw(ctx, t, cam)} in screen space
+  }
+  render(ctx, t, cam) {
+    const c = cam.at(t), W = this.W, H = this.H;
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    // wall (only visible on wide shots)
+    ctx.fillStyle = '#d8d3ca'; ctx.fillRect(0, 0, SCR.w, SCR.h);
+    applyCam(ctx, c);
+    if (c.z < .5) this.frame(ctx, c);
+    // board surface
+    const g = ctx.createLinearGradient(0, 0, W * .3, H);
+    g.addColorStop(0, '#fbfbf9'); g.addColorStop(1, '#eeede9');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    const pat = ctx.createPattern(this.bt, 'repeat'); pat.setTransform(new DOMMatrix().scale(1.6)); ctx.fillStyle = pat; ctx.fillRect(0, 0, W, H);
+    // ghosts of old lessons
+    ctx.save(); ctx.globalAlpha = 1;
+    for (const s of this.ghosts) { ctx.fillStyle = s.color || '#9aa0a8'; ctx.globalAlpha = s.alpha; ctx.beginPath(); ribbon(ctx, s, s.len, 1.5); ctx.fill(); }
+    ctx.restore();
+    // ink layer
+    const ig = this.ig; ig.setTransform(1, 0, 0, 1, 0, 0); ig.clearRect(0, 0, SCR.w, SCR.h); applyCam(ig, c);
+    const vw = Math.max(SCR.w, SCR.h) * .75 / (c.z * SCR.k), vx0 = c.x - vw, vx1 = c.x + vw, vy0 = c.y - vw, vy1 = c.y + vw;
+    const E = this.tl.erasers; let ep = 0;
+    const flushErasers = upto => {
+      while (ep < upto) {
+        const e = E[ep++]; if (t <= e.t0) continue;
+        const L = e.path.len * clamp((t - e.t0) / (e.t1 - e.t0));
+        ig.save(); ig.globalCompositeOperation = 'destination-out'; ig.globalAlpha = e.strength; ig.lineCap = 'round'; ig.lineJoin = 'round';
+        ig.lineWidth = e.width; ig.beginPath(); const p = e.path.pts; ig.moveTo(p[0], p[1]);
+        for (let i = 1; i < e.path.cum.length && e.path.cum[i] <= L; i++) ig.lineTo(p[2 * i], p[2 * i + 1]);
+        const q = e.path.at(L); ig.lineTo(q[0], q[1]); ig.stroke(); ig.restore();
+      }
+    };
+    for (const s of this.tl.strokes) {
+      if (s.t0 >= t) continue;
+      if (s.epoch > ep) flushErasers(s.epoch);
+      const b = s.box; if (b[2] < vx0 || b[0] > vx1 || b[3] < vy0 || b[1] > vy1) continue;
+      if (s.hide && s.hide(t)) continue;
+      const L = s.prog(t) * s.len;
+      if (s.clip) { ig.save(); ig.beginPath(); ig.roundRect(...s.clip); ig.clip(); }
+      ig.globalAlpha = s.alpha; ig.fillStyle = s.color || INK.black; ig.beginPath(); ribbon(ig, s, L, 1); ig.fill();
+      if (s.len > 30) { ig.globalAlpha = .3; ig.beginPath(); const [x, y] = s.at(s.w * .5); ig.arc(x, y, s.w * .33, 0, TAU); ig.fill(); }   // pooled ink where the nib landed
+      if (s.clip) ig.restore();
+    }
+    flushErasers(E.length);
+    ig.globalAlpha = 1;
+    if (c.z > .3) {                                 // dry-marker texture, locked to the board
+      ig.save(); ig.globalCompositeOperation = 'destination-out'; const np = ig.createPattern(this.nt, 'repeat');
+      np.setTransform(new DOMMatrix().scale(.9)); ig.fillStyle = np; ig.globalAlpha = clamp((c.z - .3) * 2) * .9;
+      ig.fillRect(vx0, vy0, vx1 - vx0, vy1 - vy0); ig.restore();
+    }
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.save(); ctx.globalCompositeOperation = 'multiply'; ctx.drawImage(this.ink, 0, 0); ctx.restore();
+    // specular sheen: a soft window reflection that drifts slower than the board (sells the gloss)
+    ctx.save(); applyCam(ctx, c); ctx.beginPath(); ctx.rect(0, 0, W, H); ctx.clip();
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    const sx = (-c.x * c.z * .35 + 900) * SCR.k, sh = ctx.createLinearGradient(sx - 700 * SCR.k, 0, sx + 700 * SCR.k, SCR.h);
+    sh.addColorStop(0, 'rgba(255,255,255,0)'); sh.addColorStop(.45, 'rgba(255,255,255,.10)'); sh.addColorStop(.5, 'rgba(255,255,255,.16)');
+    sh.addColorStop(.55, 'rgba(255,255,255,.10)'); sh.addColorStop(1, 'rgba(255,255,255,0)');
+    ctx.fillStyle = sh; ctx.fillRect(0, 0, SCR.w, SCR.h); ctx.restore();
+    // world objects (magnets, pens, eraser)
+    for (const o of this.objs) { ctx.save(); o.draw(ctx, t, c, cam); ctx.restore(); }
