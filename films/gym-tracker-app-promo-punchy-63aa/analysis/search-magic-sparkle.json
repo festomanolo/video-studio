@@ -1,0 +1,43 @@
+{
+  "provider": "freesound",
+  "query": "magic sparkle",
+  "license_policy": "cc0",
+  "ordering": "relevance; popularity is supporting evidence only",
+  "results": [
+    {
+      "id": "fs:511485",
+      "title": "cartoon_wink_magic_sparkle.wav",
+      "author": "MLaudio",
+      "duration_seconds": 1.27129,
+      "preview_url": "https://cdn.freesound.org/previews/511/511485_6890478-hq.mp3",
+      "downloads": 31450,
+      "page_url": "https://freesound.org/people/MLaudio/sounds/511485/",
+      "license_label": "Creative Commons 0",
+      "description": "A sparkle, wink sound. Great for games, cartoon type things.",
+      "rating": 4.7,
+      "rating_count": 471
+    },
+    {
+      "id": "fs:715067",
+      "title": "achievement-sparkle",
+      "author": "SkySpeira",
+      "duration_seconds": 1.75864,
+      "preview_url": "https://cdn.freesound.org/previews/715/715067_7155498-hq.mp3",
+      "downloads": 4514,
+      "page_url": "https://freesound.org/people/SkySpeira/sounds/715067/",
+      "license_label": "Creative Commons 0",
+      "description": "The sparkly sound of success!! Also good for magic.",
+      "rating": 4.9,
+      "rating_count": 109
+    },
+    {
+      "id": "fs:879801",
+      "title": "Celesta Chime Descending",
+      "author": "Qvantor",
+      "duration_seconds": 1.98231,
+      "preview_url": "https://cdn.freesound.org/previews/879/879801_19512113-hq.mp3",
+      "downloads": 21,
+      "page_url": "https://freesound.org/people/Qvantor/sounds/879801/",
+      "license_label": "Creative Commons 0",
+      "description": "Celesta chime: bell notes cascading down two octaves and settling on a soft chord, with echo. For notifications, magic and fairy-tale moments. Open its preset in Chisper, a free browser synth, play it and tweak it to your needs: https://chisper.qvantor.org/?preset=e9dfe6c7-b17a-4d1c-9fa7-0a48dcfa4443",
+      "rating": null,
