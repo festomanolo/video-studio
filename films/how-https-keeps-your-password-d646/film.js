@@ -143,3 +143,76 @@ export async function build() {
     [wt(s2, 'key', 1) + .2, 1200, 2290, zA, 0, 'io'],
     [VO.s03 + dur.s03 + .1, 1200, 2330, zA * 1.08, 0, 's'],               // hold and slow push: read the exchange
     [VO.s04 - .12, 1200, 860, 1.5, 0, 'io'],                              // whip back up in the silence
+    [VO.s04 + dur.s04 + .2, 1200, 830, 1.62, 0, 's'],                     // slow push into the padlock
+    [wt(s5, 'They'), 1200, 1000, zA, 0, 'io'],                            // return: same line, now gibberish
+    [ringT + .5, 1200, 960, zA * 1.04, 0, 's'],
+    [END - .3, 1200, 1650, .6, 0, 'io'],                                  // pull back: the whole lesson
+  ]);
+
+  const board = new W.Board(tl, { ghosts, W: 2400, H: 3400 });
+  board.objs.push({ draw: (ctx, tt, c) => { for (const e of tl.erasers) W.drawEraser(ctx, e, tt, c); } });
+  if (!new URLSearchParams(location.search).has('nopens')) board.objs.push({ draw: (ctx, tt, c) => { for (const p of PENS) W.drawMarker(ctx, p, W.penPose(p, tt, cam), c, tt); } });
+
+  // ───────── subtitles: clauses, ≤ 28 chars a row, two rows max, bottom 12 % kept free
+  const subs = [];
+  for (const L of lines) {
+    const parts = L.text.match(/[^,.]+[,.]*\s*/g).reduce((acc, p) => {
+      const last = acc[acc.length - 1];
+      if (last != null && (last + p).trim().length <= 34) acc[acc.length - 1] += p; else acc.push(p); return acc; }, []);
+    let c0 = 0;
+    for (const p of parts) {
+      const f0 = c0 / L.text.length, f1 = (c0 + p.trimEnd().length) / L.text.length; c0 += p.length;
+      subs.push({ t0: VO[L.id] + dur[L.id] * f0 - .05, t1: VO[L.id] + dur[L.id] * f1 + .35, text: p.trim() });
+    }
+  }
+  for (let i = 0; i < subs.length; i++) {           // hold ≥ 1.8 s unless the next caption needs the slot
+    const nx = subs[i + 1]?.t0 ?? END;
+    subs[i].t1 = Math.min(Math.max(subs[i].t1, subs[i].t0 + 1.8), nx - .04);
+  }
+  const noSubs = new URLSearchParams(location.search).has('nosubs');
+  if (!noSubs) board.overlays.push({
+    draw: (ctx, tt) => {
+      const s = subs.find(s => tt >= s.t0 && tt < s.t1); if (!s) return;
+      const a = Math.min(1, (tt - s.t0) / .12, (s.t1 - tt) / .12), k = SCR.k, fs = 50 * k;
+      ctx.font = `${fs}px AD`;
+      let rows = [s.text];
+      if (ctx.measureText(s.text).width > SCR.w * .82) {
+        const ws = s.text.split(' '); let best = 1, bd = 1e9;
+        for (let i = 1; i < ws.length; i++) { const d = Math.abs(ctx.measureText(ws.slice(0, i).join(' ')).width - ctx.measureText(ws.slice(i).join(' ')).width); if (d < bd) { bd = d; best = i; } }
+        rows = [ws.slice(0, best).join(' '), ws.slice(best).join(' ')];
+      }
+      const lh = fs * 1.2, w = Math.max(...rows.map(r => ctx.measureText(r).width)) + 70 * k, h = lh * rows.length + 34 * k;
+      const y0 = SCR.h * .965 - h, cx = SCR.w / 2;
+      ctx.globalAlpha = a * .9; ctx.fillStyle = '#fdfcf8'; ctx.shadowColor = 'rgba(30,30,40,.18)'; ctx.shadowBlur = 18 * k; ctx.shadowOffsetY = 4 * k;
+      ctx.beginPath(); ctx.roundRect(cx - w / 2, y0, w, h, 16 * k); ctx.fill();
+      ctx.shadowColor = 'transparent'; ctx.globalAlpha = a;
+      ctx.fillStyle = INK.orange; ctx.fillRect(cx - w / 2 + 24 * k, y0 + h - 12 * k, 40 * k, 4 * k);
+      ctx.fillStyle = '#23262c'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      rows.forEach((r, i) => ctx.fillText(r, cx, y0 + 17 * k + lh * (i + .5)));
+    }
+  });
+
+  // ───────── render with camera motion blur on fast moves
+  const off = new OffscreenCanvas(SCR.w, SCR.h), oc = off.getContext('2d');
+  function render(ctx, tt) {
+    const dt = 1 / 24, a = cam.at(tt), b = cam.at(Math.max(0, tt - dt)), zk = a.z * SCR.k;
+    const sp = Math.hypot((a.x - b.x) * zk, (a.y - b.y) * zk) + Math.abs(Math.log(a.z / b.z)) * SCR.w * .5;
+    const N = sp > 14 * SCR.k ? Math.min(10, Math.ceil(sp * .5 / (4 * SCR.k))) : 1;
+    if (N === 1) { board.render(ctx, tt, cam); return; }
+    const ov = board.overlays; board.overlays = [];
+    for (let i = 0; i < N; i++) {
+      board.render(oc, tt - dt * .5 * i / (N - 1), cam);
+      ctx.globalAlpha = 1 / (i + 1); ctx.drawImage(off, 0, 0);
+    }
+    ctx.globalAlpha = 1; board.overlays = ov;
+    for (const o of ov) { ctx.save(); o.draw(ctx, tt); ctx.restore(); }
+  }
+
+  const ev = [...tl.ev, ...Object.entries(VO).map(([id, t]) => ({ t, type: 'vo', id }))].sort((a, b) => a.t - b.t);
+  for (const e of ev) if (e.x != null) {
+    const c = cam.at(e.t), [px, py] = W.toScreen(c, e.x, e.y);
+    e.pan = +clamp((px - SCR.w / 2) / SCR.w, -.6, .6).toFixed(2); e.z = +c.z.toFixed(2);
+    e.on = px > -50 && px < SCR.w + 50 && py > -50 && py < SCR.h + 50 ? 1 : 0;
+  }
+  return { dur: END, render, ev, subs, cues: { VO, END, whip: [VO.s03 + dur.s03 + .1, VO.s04 - .12], pull: [ringT + .5, END - .3], silence: [VO.s03 + dur.s03, VO.s04], lock: wt(s4, 'padlock', 1) } };
+}
