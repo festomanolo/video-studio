@@ -194,6 +194,7 @@ impl Voice {
         }
         Ok(())
     }
+    }
 
     /// Normalize `<out>.raw.wav` to the house format: mono, 48 kHz, 16 bit, at `out`.
     fn normalize(out: &Path) -> Result<()> {
