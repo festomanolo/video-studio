@@ -1472,6 +1472,19 @@ fn project_detail(st: &S, id: &str) -> Result<Value> {
 }
 
 fn do_post(st: &S, id: &str, channels: &[String], when: &str, caption: &str, draft: bool) -> Result<Value> {
+    let film = skills::films_dir(&st.root).join(id);
+    if !st.root.join("projects").join(id).join("project.json").exists() && film.is_dir() {
+        let file = film.join("out").join(format!("{id}.mp4"));
+        anyhow::ensure!(file.exists(), "render the film first ({} is missing)", file.display());
+        let mut text = if caption.trim().is_empty() { std::fs::read_to_string(film.join("caption.txt")).unwrap_or_default().trim().to_string() } else { caption.to_string() };
+        if let Ok(credits) = std::fs::read_to_string(film.join("credits.txt")) {
+            if !credits.trim().is_empty() {
+                text.push_str("\n\nCredits:\n");
+                text.push_str(&credits);
+            }
+        }
+        return post::post(&file, &text, channels, when, &json!({}));
+    }
     let (p, paths) = pipeline::resolve(id)?;
     let name = if draft { format!("{}-draft", p.id) } else { p.id.clone() };
     let file = paths.project_dir.join("out").join(format!("{name}.mp4"));
@@ -1593,6 +1606,9 @@ fn serve_file(st: &S, req: Request, rel: &str) -> Result<()> {
         ["projects", id, "out", f] if safe_id(id) && ok_seg(f) => st.root.join("projects").join(id).join("out").join(f),
         ["projects", id, "credits.txt"] if safe_id(id) => st.root.join("projects").join(id).join("credits.txt"),
         ["uploads", b, f] if safe_id(b) && ok_seg(f) => st.root.join("studio/public/uploads").join(b).join(f),
+        ["films", id, "out", f] if safe_id(id) && ok_seg(f) => skills::films_dir(&st.root).join(id).join("out").join(f),
+        ["films", id, "credits.txt"] if safe_id(id) => skills::films_dir(&st.root).join(id).join("credits.txt"),
+        ["skill-media", "lemo", slug, "poster.jpg"] if safe_id(slug) => st.root.join("vendor/ext/lemo-opuscar/styles").join(slug).join("poster.jpg"),
         _ => return Ok(req.respond(err("not found", 404))?),
     };
     let Ok(mut file) = File::open(&path) else { return Ok(req.respond(err("not found", 404))?) };
