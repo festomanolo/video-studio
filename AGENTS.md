@@ -16,6 +16,8 @@ To make a video, follow `.claude/skills/make-video/SKILL.md`, unless the content
   topic explainers, 16:9), `bang` (HTML+GSAP openers, bumpers, kinetic type, explainers), `lemo` (99 art-directed film styles).
   Pick by the engine's `for` keywords. Every engine except `studio` writes `films/<id>/` and renders `films/<id>/out/<id>.mp4`.
 - **Layers are general**: rules that stack on any engine listed in their `applies` field (motion craft, anti-PPT, narration,
+  directing, sound design, beat sync, shot cards, final review). `on` lists the engines where a layer is on by default.
+- The GUI (Create → Engine, and the Skills tab) builds the agent's brief with `skills::brief` in `crates/vs/src/skills.rs` and
 To make a video, follow `.claude/skills/make-video/SKILL.md`.
 
 ## Layout
