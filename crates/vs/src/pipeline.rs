@@ -239,6 +239,8 @@ pub fn build(target: &str, engine: Engine, jobs: usize, offline: bool) -> Result
         height,
         duration_in_frames: frames,
         theme: project.theme.clone(),
+        palette,
+        style: project.style.clone(),
         narration: narration_file.as_ref().map(|f| rel(&paths, f)),
         music,
         background,
