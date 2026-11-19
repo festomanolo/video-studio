@@ -202,6 +202,8 @@ impl Voice {
             return Ok(path.to_path_buf());
         }
         let out = path.with_extension(format!("t{:.2}.wav", t));
+        if !out.exists() {
+            let tmp = out.with_extension("tmp.wav");
     }
 
     /// Normalize `<out>.raw.wav` to the house format: mono, 48 kHz, 16 bit, at `out`.
