@@ -140,4 +140,5 @@ The SFX kit is synthesised by `scripts/make-sfx.sh` into `studio/public/sfx/`; c
 ## Where things are
 - `crates/vs` (Rust): narration via VoxCPM2 (`/Volumes/MacX/Apps/VoxCPM2`, sample `voice/me.wav`), caching, lip-sync envelope, word timing, Openverse, render orchestration, AutoPost upload.
 - `studio/` (Remotion, React): `src/scenes/explainer.tsx`, `src/scenes/trend.tsx`, `src/avatar/` (host), `src/components/Captions.tsx`. New visual = add a type in `src/types.ts`, a component, and a case in `src/Video.tsx`.
-- Other skills here: `remotion-best-practices` (Remotion API), `motion-design`, `animate`, `choreograph`, `review-animations` (animation craft), `ig-*` (captions, hooks and plans for Instagram).
+- Look: `studio/src/themes.json` (palettes, styles, fonts) read by `src/theme.ts` and the GUI; `"palette": "auto"` is computed in `crates/vs/src/palette.rs`. 3D: `src/scenes/scene3d.tsx` (@remotion/three; renders add `--gl=angle`).
+- Other skills here: `cinematic-film` (MIT, github.com/moh4696/cinematic-skill: documentary-style Skia films), `remotion-best-practices` (Remotion API), `motion-design`, `animate`, `choreograph`, `review-animations` (animation craft), `ig-*` (captions, hooks and plans for Instagram).
