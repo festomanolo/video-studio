@@ -6,3 +6,6 @@
   "id": "how-https-keeps-your-password-d646",
   "language": "English",
   "layers": null,
+  "options": {
+    "length": "25",
+    "style": "whiteboard"
