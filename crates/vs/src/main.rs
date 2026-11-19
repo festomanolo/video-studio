@@ -243,10 +243,23 @@ fn main() -> Result<()> {
                 (None, Some(t)) => t,
                 (None, None) => anyhow::bail!("give a text or --file"),
             };
-            let lines: Vec<Option<String>> = if file.is_some() {
-                src.lines().map(str::trim).filter(|l| !l.is_empty()).map(|l| Some(l.to_string())).collect()
+            let is_json = file.as_ref().is_some_and(|f| f.extension().is_some_and(|x| x == "json"));
+            let items: Vec<(String, String)> = if is_json {
+                let v: serde_json::Value = serde_json::from_str(&src).context("lines.json is not valid JSON")?;
+                v.as_array()
+                    .context("lines.json must be a list")?
+                    .iter()
+                    .enumerate()
+                    .filter_map(|(i, x)| {
+                        let id = x["id"].as_str().map(String::from).or_else(|| x["id"].as_u64().map(|n| n.to_string())).unwrap_or_else(|| format!("{:03}", i + 1));
+                        let t = x.as_str().or(x["text"].as_str())?.trim().to_string();
+                        (!t.is_empty()).then_some((id, t))
+                    })
+                    .collect()
+            } else if file.is_some() {
+                src.lines().map(str::trim).filter(|l| !l.is_empty()).enumerate().map(|(i, l)| (format!("{:03}", i + 1), l.to_string())).collect()
             } else {
-                vec![Some(src)]
+                vec![("001".into(), src)]
             };
             anyhow::ensure!(!lines.is_empty(), "nothing to say");
             let voice = tts::Voice::with_sample(Engine::Clone, &root.join(".cache"), sample.as_deref())?;
