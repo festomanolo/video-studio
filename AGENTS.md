@@ -12,6 +12,7 @@ To make a video, follow `.claude/skills/make-video/SKILL.md`, unless the content
 ## Skill engines and craft layers (`skills.json`)
 
 - **Engines are specific**: each one is a whole pipeline for one kind of content. `studio` (this repo's scenes, explainers and trends),
+  `cinematic` (documentary/story), `shotcraft` (product promos from real page captures), `explainer2` (anything2explainer: 2-8 min
 To make a video, follow `.claude/skills/make-video/SKILL.md`.
 
 ## Layout
