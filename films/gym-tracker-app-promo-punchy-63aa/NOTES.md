@@ -110,3 +110,6 @@ Verdict on the first render was "ship after fixes". Fixed, then re-rendered and 
 3. S4 caption on busy rows → bottom scrim fades in with the lock.
 4. Last word ended 0.25 s before the cut → outro +1 beat (now 31 beats, 645f); voice ends 20.56 s, film 21.5 s.
 5. First 5 frames nearly black → flash starts at frame 0.
+
+Not fixed (decided):
+- **No app name/store badge on the end card**: the material has no app name or logo, and a store badge would claim
