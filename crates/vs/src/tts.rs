@@ -154,7 +154,7 @@ impl Voice {
                 }
                 let mut out: Mono = Vec::new();
                 for (i, c) in chunks.iter().enumerate() {
-                    let path = self.cache.join(format!("{}.wav", self.chunk_key(c, s)));
+                    let path = self.tempo_chunk(&self.cache.join(format!("{}.wav", self.chunk_key(c, s))), s.tempo)?;
                     let samples = audio::trim_silence(&audio::read_mono(&path)?);
                     if i > 0 {
                         out.extend(std::iter::repeat(0.0).take((s.sentence_gap * SR as f32) as usize));
