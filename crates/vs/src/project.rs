@@ -20,6 +20,13 @@ pub struct Project {
     /// Palette id from studio/src/themes.json ("midnight", "paper", "ocean", "studio"...).
     #[serde(default)]
     pub theme: Option<String>,
+    /// Custom colours: "auto" (derived from the product/mockup screenshots at build time) or an object
+    /// with any of bg, bg2, surface, surface2, ink, muted, accent, accent2, good, bad (overrides `theme`).
+    #[serde(default)]
+    pub palette: Option<Value>,
+    /// Look and feel from themes.json "styles": glow | clean | editorial | bold | tech | cinematic.
+    #[serde(default)]
+    pub style: Option<String>,
     /// Trend template: story | toplist | quiz | wyr | facts. Ignored for explainers.
     #[serde(default)]
     pub template: Option<String>,
