@@ -12,7 +12,7 @@ SIZE=540x960
 cd "$LIB"
 node core/render/events.mjs "$HERE" --size $SIZE
 "$LIB/.venv/bin/python" "$HERE/mix.py"
-node core/render/video.mjs "$HERE" --fps 24 --workers 2 --size $SIZE --out "$HERE/out/video.mp4"
+node core/render/video.mjs "$HERE" --fps 24 --workers 1 --size $SIZE --out "$HERE/out/video.mp4"
 sh core/render/mux.sh "$HERE/out/video.mp4" "$HERE/out/mix.wav" "$HERE/out/$NAME.mp4" 24
 "$LIB/.venv/bin/python" -c "import json,sys; e=json.load(open(sys.argv[1]))['ev']; json.dump(next(x for x in e if x['type']=='cues')['subs'], open(sys.argv[2],'w'))" "$HERE/events.json" "$HERE/out/subs.json"
 "$LIB/.venv/bin/python" core/render/srt.py "$HERE/out/subs.json" "$HERE/out/$NAME.srt"
