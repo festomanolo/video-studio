@@ -372,6 +372,7 @@ mod tests {
         assert_eq!(stage_of("cd x && npx remotion still src/index.ts A out/qa/1.png --frame 30"), Some("timeline"));
         assert_eq!(stage_of("vs say --file films/a/voice/lines.json --split films/a/voice/takes"), Some("voice"));
         assert_eq!(stage_of("python3 assets/scripts/sfx-source.py search whoosh"), Some("media"));
+        assert_eq!(stage_of("npx tsc --noEmit && ./build.sh 2>&1 | tail -15"), Some("render"));
         assert_eq!(stage_of("ls films"), None);
     }
 
