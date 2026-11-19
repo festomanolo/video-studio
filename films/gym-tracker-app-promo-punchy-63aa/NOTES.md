@@ -119,3 +119,7 @@ Not fixed (decided):
   glide and the ghosted tiles at the end of S2 are passing frames (<1 s).
 - SFX not auditioned by ear (headless). The macOS draft voice will be replaced; shot lengths re-flow from dur.json.
 
+Checks: motion-craft checklist (one subject per frame, eased entrances, motion blur only while moving, holds ≥1 s
+on every headline, no settled blur); anti-PPT bans 1–8 (no bullet slides, no centred title cards between shots,
+no fade-only cuts, no template countdown, camera always moving). Loudness −14.1 LUFS integrated. Delivered:
+`out/gym-tracker-app-promo-punchy-63aa.mp4` and `-nobgm.mp4` at 540×960.
