@@ -1,0 +1,43 @@
+{
+  "provider": "freesound",
+  "query": "swipe whoosh",
+  "license_policy": "cc0",
+  "ordering": "relevance; popularity is supporting evidence only",
+  "results": [
+    {
+      "id": "fs:60007",
+      "title": "Swipe Whoosh",
+      "author": "qubodup",
+      "duration_seconds": 0.447506,
+      "preview_url": "https://cdn.freesound.org/previews/60/60007_71257-hq.mp3",
+      "downloads": 25277,
+      "page_url": "https://freesound.org/people/qubodup/sounds/60007/",
+      "license_label": "Creative Commons 0",
+      "description": "I use a bamboo stick to generate some wind *swash* sounds. I used following bamboo stick: Find more similar sounds in the bamboo stick swosh, whoosh, whosh, swhoosh... sounds pack. This recording was made with a Zoom H2. I release it to the public domain.",
+      "rating": 4.6,
+      "rating_count": 161
+    },
+    {
+      "id": "fs:877976",
+      "title": "Swish Swipe Short",
+      "author": "Qvantor",
+      "duration_seconds": 0.871104,
+      "preview_url": "https://cdn.freesound.org/previews/877/877976_19512113-hq.mp3",
+      "downloads": 82,
+      "page_url": "https://freesound.org/people/Qvantor/sounds/877976/",
+      "license_label": "Creative Commons 0",
+      "description": "Short bright swish, like a swung stick or blade, for swings, swipes, sword moves and quick UI motion. Open its preset in Chisper, a free browser synth, and tweak it to your needs: https://chisper.qvantor.org/?preset=327f145a-e164-40da-89aa-131543130e5b",
+      "rating": null,
+      "rating_count": null
+    },
+    {
+      "id": "fs:441849",
+      "title": "BB_1 quick metallic swipe.wav",
+      "author": "Yarmonics",
+      "duration_seconds": 0.513719,
+      "preview_url": "https://cdn.freesound.org/previews/441/441849_9109395-hq.mp3",
+      "downloads": 129,
+      "page_url": "https://freesound.org/people/Yarmonics/sounds/441849/",
+      "license_label": "Creative Commons 0",
+      "description": "Recorded by Stuart Bowditch http://www.stuartbowditch.co.uk sound recordist, musician and artist. Swish swipe metallic. Part of the Yarmonics sound library. Sounds of Great Yarmouth, UK. Recorded as part of the Yarmonics sonic arts festival Sept 2018 by various contributors. Festival organised by the Norfolk and Norwich Sonic Arts Collective and originalprojects http://www.yarmonics.com",
+      "rating": 3.2,
