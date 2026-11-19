@@ -16,7 +16,7 @@ import { TIMER_LOCK } from '../timeline';
 const Z = 0.74;
 const ANCHOR = { x: 790, y: 1430 }; // image point placed at screen (540, 860)
 const toS = (ix: number, iy: number) => ({ x: 540 + (ix - ANCHOR.x) * Z, y: 860 + (iy - ANCHOR.y) * Z });
-const IMG_CARD = { x: 692, y: 1238, w: 652, h: 292 };
+const IMG_CARD = { x: 799, y: 1219, w: 650, h: 290 }; // re-measured from the render (review: box sat ~25px left)
 const tl = toS(IMG_CARD.x, IMG_CARD.y);
 const CARD_X = tl.x, CARD_Y = tl.y, CARD_W = IMG_CARD.w * Z, CARD_H = IMG_CARD.h * Z;
 const CARD_R = 34 * Z;
