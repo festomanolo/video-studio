@@ -60,3 +60,19 @@
       "say": "Real three D scenes now render inside your videos.",
       "visual": {
         "type": "scene3d",
+        "preset": "cubes",
+        "kicker": "three.js",
+        "title": "Real 3D scenes"
+      }
+    },
+    {
+      "say": "For stories and documentaries, there is a new cinematic film mode.",
+      "visual": {
+        "type": "image",
+        "image": "showcase/cinematic.png",
+        "caption": "Cinematic film mode"
+      }
+    },
+    {
+      "say": "And any AI agent can write the script: Claude, Gemini, Antigravity or OpenCode.",
+      "visual": {
