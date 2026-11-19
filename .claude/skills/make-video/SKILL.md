@@ -12,6 +12,13 @@ Two kinds of video, picked with `mode`:
 | `explainer` | the user's own tech/programming account | the owner's talking video avatar (real footage of them gesturing, lip-synced to the cloned voice) teaches; code, terminals, diagrams, bullets on top; clean captions |
 | `trend` | growth accounts | faceless viral formats (hook, quiz, would-you-rather, story card, countdown list, facts), Openverse photo backgrounds, big pop captions, progress bar, SFX |
 
+**Third kind: a cinematic film** (one continuous camera over a designed board of photos, documents, maps,
+stamps and big numbers; Python/Skia, not Remotion). Use the `cinematic-film` skill instead of this one when
+the request is a documentary, history, true crime, biography, founder/brand story or a "Vox-style" piece.
+Run its scripts through `scripts/cine <script> ...` (venv, ffmpeg and ffprobe set up) and keep films in
+`films/<id>/`. For the narration in the owner's cloned voice: `scripts/cine voice --project films/<id>`
+(`--sample sw` for Swahili); `scripts/cine tts_say --project films/<id>` is the fast macOS scratch voice.
+
 ## Workflow
 
 1. **Pick the angle.** For trend videos, run `vs trends` (Google Trends + Reddit top posts) for topics. Use titles as inspiration only: write the script fresh, never copy someone's post text.
