@@ -101,3 +101,6 @@ table re-flows from `public/voice/dur.json` (copy new takes there).
   the full narration is in `out/gym-tracker-app-promo-punchy-63aa.srt`.
 - Delivery chatter, workbench, JianYing export and publishing skipped as instructed. `src/workbench.ts` not written.
 - Demo/library sources kept for reference in `ref/` (not compiled).
+
+## Final review (independent subagent, one round: draft)
+
