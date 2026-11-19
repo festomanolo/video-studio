@@ -86,6 +86,10 @@ pub struct VoiceSettings {
     /// chunks as a derived file, so changing it never re-runs the voice model.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub tempo: Option<f32>,
+    /// Voice sample to clone: a name in the VoxCPM2 voice folder ("sw" = voice/sw.wav) or a path.
+    /// Default: env VOICE_WAV, else voice/me.wav. A `<sample>.txt` transcript next to it enables "full" cloning.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub sample: Option<String>,
 }
 
 impl VoiceSettings {
