@@ -59,3 +59,14 @@ Lines s01..s05 placed back to back with 0.45 s gaps, 0.4 s lead-in, 1.6 s tail. 
 - Sound transitions: marker squeak of the next region begins before the camera arrives (J-cut) on s02 and s05.
 
 | section | ambience | foley | music |
+|---|---|---|---|
+| s01 | low room tone + faint café murmur (filtered noise) | marker strokes | pad, low |
+| s02–s03 | room tone | marker strokes, magnet clack on key | arpeggio |
+| s04 | room tone | silence → padlock clack | stop, then hit |
+| s05 | room tone | marker strokes (gibberish scribble) | major resolve |
+
+## Subtitles and type
+
+- Board text: single-line handwriting font from the engine, written in stroke order.
+- Burned subtitles: off-white rounded label, handwriting face, accent dash, bottom 12 % free; split at clauses.
+- Colours: black `#23262c` (things), blue `#2a5cb3` (signals/public), orange `#d97757` (the accent: the secret/key).
