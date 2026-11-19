@@ -67,6 +67,7 @@ vs studio                             # Remotion Studio, live preview
 vs gui                                # web app on 127.0.0.1:4317: prompt → script (claude -p) → voice → render → AutoPost
 vs say "text" -o test.wav             # voice test
 vs say --file lines.txt -o take.wav [--sample sw] [--pause 650]   # one utterance per line (cinematic-film takes)
+vs say --file lines.json --split voice/ [--draft]    # [{id,text}] -> voice/<id>.wav + dur.json (skill engines)
 scripts/cine <script> [args]          # cinematic-film scripts (check_setup, new_project, voice, render...)
 vs fx [transitions|effects]           # OpenFilm library: names, durations, vars
 vs render <id> --loudness -14|off     # final renders: two-pass loudnorm to -14 LUFS (drafts skipped); every render writes out/<id>.srt
