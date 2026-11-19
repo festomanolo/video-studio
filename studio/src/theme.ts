@@ -76,6 +76,7 @@ export const getTheme = (name?: string | null, palette?: Partial<Palette> | null
     name: name ?? 'custom',
     dark,
     line: dark ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.09)',
+    onAccent: luminance(p.accent) > 0.45 ? '#0A0A0A' : '#FFFFFF',
     style: { ...st, id: sid, bodyFont: FONTS[st.body] ?? FONTS.inter, displayFont: FONTS[st.display] ?? FONTS.inter },
     code: dark ? darkCode : lightCode,
   };
@@ -83,3 +84,17 @@ export const getTheme = (name?: string | null, palette?: Partial<Palette> | null
 
 /** Back-compat: the old map of named themes (default style). */
 export const THEMES: Record<string, Theme> = Object.fromEntries(Object.keys(PALETTES).map((k) => [k, getTheme(k)]));
+
+/**
+ * Headline face of the theme's style, spread LAST into a headline's style object. Empty for the
+ * default Inter display so existing looks stay identical.
+ */
+export const display = (t: Theme): import('react').CSSProperties => {
+  const st = t.style;
+  if (st.display === 'inter') return {};
+  return {
+    fontFamily: 'var(--vs-display)',
+    fontWeight: st.displayWeight,
+    ...(st.uppercase ? { textTransform: 'uppercase', letterSpacing: '0.015em', lineHeight: 0.95 } : { letterSpacing: '-0.02em' }),
+  };
+};
