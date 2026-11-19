@@ -78,6 +78,9 @@ pub struct VoiceSettings {
     /// Language for engines that need one (chatterbox): "sw", "en", "fr"... Default "en".
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub lang: Option<String>,
+    /// Chatterbox only: "fast" (default: Turbo 2-step decoder, int8, ~3x faster) or "best" (upstream path).
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub preset: Option<String>,
 }
 
 impl VoiceSettings {
