@@ -789,7 +789,7 @@ const setLookOpen = (open) => {
   store.set('lookOpen', open ? '1' : '');
 };
 $('#look-toggle').addEventListener('click', () => setLookOpen($('#look-body').hidden));
-});
+if (location.hash === '#look' || store.get('lookOpen')) setLookOpen(true);
 $('#prod-folder').addEventListener('change', () => setTimeout(() => composerLook.refreshAuto(), 300));
 
 /** Library card: change an existing project's look, then re-render. */
