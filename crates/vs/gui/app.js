@@ -787,7 +787,7 @@ const setLookOpen = (open) => {
   $('#look-body').hidden = !open;
   $('#look-toggle').setAttribute('aria-expanded', String(open));
   store.set('lookOpen', open ? '1' : '');
-  body.hidden = !body.hidden;
+};
   $('#look-toggle').setAttribute('aria-expanded', String(!body.hidden));
 });
 $('#prod-folder').addEventListener('change', () => setTimeout(() => composerLook.refreshAuto(), 300));
