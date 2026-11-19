@@ -146,7 +146,7 @@ export async function build() {
     [VO.s04 + dur.s04 + .2, 1200, 800, 1.55, 0, 's'],                     // slow push into the padlock
     [wt(s5, 'They'), 1200, 1000, zA, 0, 'io'],                            // return: same line, now gibberish
     [ringT + .5, 1200, 960, zA * 1.04, 0, 's'],
-    [END - .3, 1200, 1650, .6, 0, 'io'],                                  // pull back: the whole lesson
+    [END - .3, 1200, 1700, .58, 0, 'io'],                                  // pull back: the whole lesson
   ]);
 
   const board = new W.Board(tl, { ghosts, W: 2400, H: 3400 });
