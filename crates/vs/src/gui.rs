@@ -380,7 +380,7 @@ fn handle(st: &S, mut req: Request) -> Result<()> {
             }
         }
         (Method::Get, ["api", "projects"]) => json_resp(&list_projects(st), 200),
-        (Method::Get, ["api", "projects", id]) => match project_detail(st, id) {
+        (Method::Get, ["api", "projects", id]) => match project_detail(st, id).or_else(|_| film_detail(st, id)) {
             Ok(v) => json_resp(&v, 200),
             Err(e) => err(e, 404),
         },
@@ -535,6 +535,10 @@ fn start_create(st: &S, b: &Value) -> Result<String> {
     let prompt = b["prompt"].as_str().unwrap_or("").trim().to_string();
     anyhow::ensure!(!prompt.is_empty(), "write a prompt first");
     let draft = b["quality"].as_str() == Some("draft");
+    let engine = b["engine"].as_str().unwrap_or("studio").to_string();
+    if engine != "studio" {
+        return start_film(st, &engine, &slug(&prompt), &prompt, b, false);
+    }
     let project = slug(&prompt);
     let id = new_job(st, "create", &project, &prompt, draft);
     let st2 = st.clone();
