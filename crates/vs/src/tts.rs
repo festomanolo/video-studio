@@ -43,8 +43,10 @@ impl Voice {
             let p = PathBuf::from(s);
             if p.is_absolute() || s.contains('/') {
                 p
-            .map(PathBuf::from)
-            .unwrap_or_else(|_| dir.join("voice/me.wav"));
+            } else if p.extension().is_some() {
+                dir.join("voice").join(p)
+            } else {
+                dir.join("voice").join(format!("{s}.wav"))
         let text_path = std::env::var("VOICE_TXT")
             .map(PathBuf::from)
             .unwrap_or_else(|_| sample.with_extension("txt"));
