@@ -58,67 +58,25 @@ export const luminance = (hex: string) => {
   return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
 };
 
-export const THEMES: Record<string, Theme> = {
-  midnight: {
-    name: 'midnight',
-    bg: '#0A0C12',
-    bg2: '#151A2A',
-    surface: '#121622',
-    surface2: '#1A2030',
-    line: 'rgba(255,255,255,0.08)',
-    ink: '#F3F5FA',
-    muted: '#8D96AB',
-    accent: '#8B6CFF',
-    accent2: '#2DD4BF',
-    good: '#4ADE80',
-    bad: '#FB7185',
-    code: darkCode,
-  },
-  paper: {
-    name: 'paper',
-    bg: '#F4F1EA',
-    bg2: '#E9E3D6',
-    surface: '#FFFFFF',
-    surface2: '#F7F5F0',
-    line: 'rgba(0,0,0,0.08)',
-    ink: '#16161A',
-    muted: '#6E6A62',
-    accent: '#FF5A36',
-    accent2: '#2563EB',
-    good: '#16A34A',
-    bad: '#DC2626',
-    code: { ...darkCode },
-  },
-  neon: {
-    name: 'neon',
-    bg: '#06060A',
-    bg2: '#1B0B2E',
-    surface: '#12101C',
-    surface2: '#1C1830',
-    line: 'rgba(255,255,255,0.1)',
-    ink: '#FFFFFF',
-    muted: '#A49FB8',
-    accent: '#C6FF3D',
-    accent2: '#FF3DCB',
-    good: '#C6FF3D',
-    bad: '#FF4D6D',
-    code: darkCode,
-  },
-  sunset: {
-    name: 'sunset',
-    bg: '#1A0E14',
-    bg2: '#3B1530',
-    surface: '#24121C',
-    surface2: '#331A28',
-    line: 'rgba(255,255,255,0.1)',
-    ink: '#FFF4EC',
-    muted: '#C9A9A6',
-    accent: '#FFB23F',
-    accent2: '#FF5E7E',
-    good: '#7CF29A',
-    bad: '#FF5E7E',
-    code: darkCode,
-  },
+/**
+ * Theme = palette (colours) + style (fonts, background, finish).
+ * `name`: a palette id; `palette`: a full custom palette object (e.g. "auto" resolved from screenshots by `vs build`),
+ * which wins over `name`; `style`: a style id.
+ */
+export const getTheme = (name?: string | null, palette?: Partial<Palette> | null, style?: string | null): Theme => {
+  const base = PALETTES[name ?? ''] ?? PALETTES.midnight;
+  const p = { ...base, ...(palette && typeof palette === 'object' ? palette : {}) } as Palette;
+  const dark = p.group ? p.group === 'dark' : luminance(p.bg) < 0.35;
+  const sid = style && STYLES[style] ? style : 'glow';
+  const st = STYLES[sid];
+  return {
+    ...p,
+    name: name ?? 'custom',
+    dark,
+    line: dark ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.09)',
+    style: { ...st, id: sid, bodyFont: FONTS[st.body] ?? FONTS.inter, displayFont: FONTS[st.display] ?? FONTS.inter },
+    code: dark ? darkCode : lightCode,
+  };
 };
 
 export const getTheme = (name?: string | null): Theme => THEMES[name ?? ''] ?? THEMES.midnight;
