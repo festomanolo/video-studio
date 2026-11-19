@@ -72,7 +72,7 @@ export async function build() {
   // layout
   const PH = { x: 790, y: 730, w: 220, h: 400 }, SV = { x: 1390, y: 730, w: 220, h: 400 };
   const LINE_Y = 930, EAV = [1200, 1260], LOCK = [1200, 650];
-  const B_Y = 2080;                                  // key-exchange row
+  const B_Y = 2200;                                  // key-exchange row
   const PW = 'sunflower7', GIB = 'Xq9fZ7kwR2';
 
   // ═════ s01 · café Wi-Fi: the password in plain sight
