@@ -13,6 +13,30 @@ export type Palette = {
   accent2: string;
   good: string;
   bad: string;
+};
+
+export type Style = {
+  label: string;
+  about: string;
+  body: string;
+  display: string;
+  displayWeight: number;
+  uppercase: boolean;
+  /** aurora | dots | paper | blocks | grid | spotlight */
+  background: string;
+  /** 0..1: drifting colour glow (blobs, accent shapes, glows on bars). */
+  glow: number;
+  grain: number;
+  vignette: number;
+  /** Bar height as a fraction of frame height (0 = none). */
+  letterbox: number;
+};
+
+export type Theme = Palette & {
+  name: string;
+  dark: boolean;
+  line: string;
+  style: Style & { id: string; bodyFont: string; displayFont: string };
   /** prism-react-renderer token colours */
   code: { plain: string; keyword: string; string: string; number: string; comment: string; fn: string; type: string; punct: string; op: string };
 };
