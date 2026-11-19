@@ -81,6 +81,7 @@ pub struct VoiceSettings {
     /// Chatterbox only: "fast" (default: Turbo 2-step decoder, int8, ~3x faster) or "best" (upstream path).
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub preset: Option<String>,
+    /// Speed up (>1) or slow down (<1) the narration, pitch kept (ffmpeg atempo, 0.5..2). Applied to cached
 }
 
 impl VoiceSettings {
