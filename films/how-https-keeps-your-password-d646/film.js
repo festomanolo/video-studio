@@ -133,7 +133,7 @@ export async function build() {
   tl.end();
 
   // ───────── camera (world centre x, y, zoom). 1080-wide view at zoom 1.
-  const zA = 1.25;
+  const zA = 1.08;
   const cam = new W.Camera([
     [0, 920, 900, 1.75],
     [wt(s1, 'password', 1) - .2, 930, 910, 1.62, 0, 's'],                // slow push on the phone
