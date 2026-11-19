@@ -1,0 +1,73 @@
+{
+  "provider": "freesound",
+  "query": "whoosh fast",
+  "license_policy": "cc0",
+  "ordering": "relevance; popularity is supporting evidence only",
+  "results": [
+    {
+      "id": "fs:877978",
+      "title": "Whoosh Fast Pass-By",
+      "author": "Qvantor",
+      "duration_seconds": 1.31137,
+      "preview_url": "https://cdn.freesound.org/previews/877/877978_19512113-hq.mp3",
+      "downloads": 90,
+      "page_url": "https://freesound.org/people/Qvantor/sounds/877978/",
+      "license_label": "Creative Commons 0",
+      "description": "Fast airy whoosh passing from left to right, for cuts, swipes, menus and title transitions. Open its preset in Chisper, a free browser synth, and tweak it to your needs: https://chisper.qvantor.org/?preset=b59cf13d-aeab-4e60-90bc-d9e5b10e03c2",
+      "rating": null,
+      "rating_count": null
+    },
+    {
+      "id": "fs:19307",
+      "title": "hi speed electronic whoosh 1.wav",
+      "author": "martian",
+      "duration_seconds": 0.926485,
+      "preview_url": "https://cdn.freesound.org/previews/19/19307_84709-hq.mp3",
+      "downloads": 4910,
+      "page_url": "https://freesound.org/people/martian/sounds/19307/",
+      "license_label": "Creative Commons 0",
+      "description": "cartoon fast electronic whoosh",
+      "rating": 4.3,
+      "rating_count": 72
+    },
+    {
+      "id": "fs:369011",
+      "title": "Whoosh 03 (Mouth Fx)",
+      "author": "Flying_Deer_Fx",
+      "duration_seconds": 1.1483,
+      "preview_url": "https://cdn.freesound.org/previews/369/369011_6812364-hq.mp3",
+      "downloads": 113,
+      "page_url": "https://freesound.org/people/Flying_Deer_Fx/sounds/369011/",
+      "license_label": "Creative Commons 0",
+      "description": "Just a whoosh sound. --- This sound is part of the \"Mouth Fx for Video Games\" pack.",
+      "rating": 1.0,
+      "rating_count": 7
+    },
+    {
+      "id": "fs:855844",
+      "title": "Whoosh - Long Bamboo stick - OS ST 13",
+      "author": "Sadiquecat",
+      "duration_seconds": 0.61975,
+      "preview_url": "https://cdn.freesound.org/previews/855/855844_5287430-hq.mp3",
+      "downloads": 2049,
+      "page_url": "https://freesound.org/people/Sadiquecat/sounds/855844/",
+      "license_label": "Creative Commons 0",
+      "description": "Subject : A whoosh made with a long bamboo stick. Recorded with a mic under (Panned Left) and a mic infront (Panned right) Date YMD : 2026 May 24 Location : Gergueil France. Hardware : DJI Mic 3 onboard recording, with the windcover. Weather : Processing : Trimmed and normalised in Audacity. Notes : Tips : Attribution is greatly appreciated but not required. Recommendation : X sound by Sadiquecat on Freesound.org in CC0 licence. Hope you enjoy :) PS: Id love to hear how you use this sound, feel free to link your creations or share how/why you listen to this.",
+      "rating": 4.7,
+      "rating_count": 76
+    },
+    {
+      "id": "fs:786323",
+      "title": "Kung-Fu punch SFX (A-B) (Edited)",
+      "author": "Sadiquecat",
+      "duration_seconds": 0.44626,
+      "preview_url": "https://cdn.freesound.org/previews/786/786323_5287430-hq.mp3",
+      "downloads": 614,
+      "page_url": "https://freesound.org/people/Sadiquecat/sounds/786323/",
+      "license_label": "Creative Commons 0",
+      "description": "Single take recording, of me moving a plastic coat hanger and probably hitting something. This is an edited version (faster whoosh/lead in, deeper impact) Resulting in this nice &quot;kung-fu punch&quot; sfx. Stereo 20cm A-B recording. Rode NT5 microphones with WS8 windcover, recorded on a Tascam FR-AV2. Normalized to -0.2db and fade in/out, speeded up the leading woosh by 1.15x and bassboosted and distorted the impact sound on audacity.",
+      "rating": 4.3,
+      "rating_count": 18
+    }
+  ]
+}
