@@ -252,3 +252,45 @@
       "label": "Foleni moja ya uchapishaji",
       "box": [
        0.07000000029802322,
+       0.23999999463558197,
+       0.8600000143051147,
+       0.3400000035762787
+      ]
+     },
+     {
+      "cue": "iliyochapishwa",
+      "focus": "Mark printed",
+      "label": "Mwalimu anajulishwa",
+      "action": "tap",
+      "box": [
+       0.09000000357627869,
+       0.5099999904632568,
+       0.38999998569488525,
+       0.07000000029802322
+      ]
+     }
+    ],
+    "shot": {
+     "angles": [
+      {
+       "h": 1393,
+       "o": "right",
+       "src": "p/tangazo-mitihani-sw/product/0ff0185c0770264daf40.png",
+       "w": 2000
+      },
+      {
+       "h": 1393,
+       "o": "left",
+       "src": "p/tangazo-mitihani-sw/product/3e99fad24088d0e3a8cc.png",
+       "w": 2000
+      }
+     ],
+     "cls": "mobile",
+     "flat": {
+      "h": 2880,
+      "src": "p/tangazo-mitihani-sw/product/8a1651e14c3495d4a3b9.png",
+      "w": 1417
+     },
+     "id": "08-secretary-print-queue-m",
+     "title": "Print queue"
+    }
