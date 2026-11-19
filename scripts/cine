@@ -1,0 +1,40 @@
+#!/bin/sh
+# Run a cinematic-film script (.claude/skills/cinematic-film/scripts/<name>.py) with its venv,
+# the bundled ffmpeg on PATH, and `vs` reachable for the owner's cloned voice.
+#
+#   scripts/cine check_setup
+#   scripts/cine new_project films/<id>
+#   scripts/cine voice --project films/<id> [--sample sw]   # tts_say.py with the cloned voice
+#   scripts/cine render --project films/<id> --size 1280x720 --out out/draft.mp4 --audio audio/narration.m4a
+set -e
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+SK="$ROOT/.claude/skills/cinematic-film/scripts"
+PY="${CINEMATIC_PY:-/Volumes/MacX/Apps/Cinematic/.venv/bin/python}"
+FF="${VOXCPM_DIR:-/Volumes/MacX/Apps/VoxCPM2}"
+# ffprobe: Remotion's copy (needs its dylibs) behind a small wrapper in .cache/bin.
+C="$ROOT/studio/node_modules/@remotion/compositor-darwin-x64"
+if ! command -v ffprobe >/dev/null 2>&1 && [ -x "$C/ffprobe" ] && [ ! -x "$ROOT/.cache/bin/ffprobe" ]; then
+  mkdir -p "$ROOT/.cache/bin"
+  printf '#!/bin/sh\nDYLD_LIBRARY_PATH="%s" exec "%s/ffprobe" "$@"\n' "$C" "$C" > "$ROOT/.cache/bin/ffprobe"
+  chmod +x "$ROOT/.cache/bin/ffprobe"
+fi
+export PATH="$ROOT/target/release:$FF:$ROOT/.cache/bin:$PATH"
+[ -x "$PY" ] || { echo "missing venv: python3 -m venv /Volumes/MacX/Apps/Cinematic/.venv && /Volumes/MacX/Apps/Cinematic/.venv/bin/pip install skia-python numpy pillow scipy" >&2; exit 1; }
+name="$1"; shift || true
+case "$name" in
+  voice)
+    # Cloned voice for every take: vs speaks each line, with the pause split_takes.py cuts on.
+    SAMPLE=""; ENGINE=""; ARGS=""
+    while [ $# -gt 0 ]; do
+      case "$1" in
+        --sample) SAMPLE="--sample $2"; shift 2 ;;
+        --engine) ENGINE="--engine $2"; shift 2 ;;
+        *) ARGS="$ARGS $1"; shift ;;
+      esac
+    done
+    # shellcheck disable=SC2086
+    exec "$PY" -I "$SK/tts_say.py" $ARGS --cmd "vs say --file {txt} -o {out} --pause 650 $SAMPLE $ENGINE"
+    ;;
+  ""|-h|--help) sed -n 2,9p "$0"; ls "$SK" | sed 's/\.py$//' ;;
+  *) exec "$PY" -I "$SK/$name.py" "$@" ;;
+esac
