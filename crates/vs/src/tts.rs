@@ -179,6 +179,9 @@ impl Voice {
             .args(["-r", reference.to_str().unwrap()])
             .args(["--lang", s.lang.as_deref().unwrap_or("en")])
             .args(["--seed", &s.seed.to_string()]);
+        if s.preset.as_deref() == Some("best") {
+            cmd.arg("--best");
+        }
         for (text, out) in todo {
             cmd.args(["-t", text]).args(["-o", out.with_extension("raw.wav").to_str().unwrap()]);
         }
