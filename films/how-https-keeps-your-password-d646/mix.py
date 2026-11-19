@@ -68,3 +68,17 @@ room_tone = lp(rng.standard_normal(NS), 900) * .010 + lp(rng.standard_normal(NS)
 room[:, 0] += room_tone; room[:, 1] += np.roll(room_tone, 311)
 caf = bp(rng.standard_normal(NS), 250, 1400) * .02 * (1 + .5 * lp(rng.standard_normal(NS), 3) * 30)
 cenv = np.clip(1 - (np.arange(NS) / SR - VO['s02'] + .6) / 1.2, 0, 1)
+room[:, 0] += caf * cenv; room[:, 1] += np.roll(caf, 997) * cenv
+
+# ───────── score: synth plucks, 104 bpm
+BPM = 104; Q = 60 / BPM; E8 = Q / 2
+mf = lambda m: 440 * 2 ** ((m - 69) / 12)
+def pluck(m, d=.45, v=1.):
+    t = tt(d); f = mf(m); x = sum(np.sin(2 * np.pi * f * h * t * (1 + .0015 * h)) / h ** 1.4 * np.exp(-t * (5 + 3 * h)) for h in range(1, 7))
+    return x * np.minimum(1, t / .003) * v
+def pad(ms, d, v=1.):
+    t = tt(d); x = sum(np.sin(2 * np.pi * mf(m) * t) + .3 * np.sin(4 * np.pi * mf(m) * t + .5) for m in ms)
+    return lp(x * np.minimum(1, t / .6) * np.minimum(1, (d - t) / .5), 1600) * .12 * v
+def bell(m, d=2.5, v=1.):
+    t = tt(d); f = mf(m); return sum(a * np.sin(2 * np.pi * f * r * t) * np.exp(-t / tau) for r, a, tau in [(1, 1, .9), (2.76, .4, .4), (5.4, .2, .2), (.5, .5, 1.4)]) * v * .5
+sil0, sil1 = C['silence']; lock = C['lock']
