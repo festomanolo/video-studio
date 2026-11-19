@@ -7,6 +7,7 @@ mod pipeline;
 mod post;
 mod product;
 mod project;
+mod skills;
 mod trends;
 mod tts;
 mod util;
