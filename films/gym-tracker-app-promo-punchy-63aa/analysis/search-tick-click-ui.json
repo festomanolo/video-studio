@@ -1,0 +1,43 @@
+{
+  "provider": "freesound",
+  "query": "tick click ui",
+  "license_policy": "cc0",
+  "ordering": "relevance; popularity is supporting evidence only",
+  "results": [
+    {
+      "id": "fs:384187",
+      "title": "Click Tick.wav",
+      "author": "malle99",
+      "duration_seconds": 0.15,
+      "preview_url": "https://cdn.freesound.org/previews/384/384187_6712901-hq.mp3",
+      "downloads": 3545,
+      "page_url": "https://freesound.org/people/malle99/sounds/384187/",
+      "license_label": "Creative Commons 0",
+      "description": "A clicking/ticking noise. Please leave a comment if you find a good use for it. :)",
+      "rating": 4.6,
+      "rating_count": 44
+    },
+    {
+      "id": "fs:496760",
+      "title": "Click Tick 2.wav",
+      "author": "malle99",
+      "duration_seconds": 0.466349,
+      "preview_url": "https://cdn.freesound.org/previews/496/496760_6712901-hq.mp3",
+      "downloads": 1349,
+      "page_url": "https://freesound.org/people/malle99/sounds/496760/",
+      "license_label": "Creative Commons 0",
+      "description": "A clicking/ticking noise. Please leave a comment if you find a good use for it. :)",
+      "rating": 4.7,
+      "rating_count": 25
+    },
+    {
+      "id": "fs:872341",
+      "title": "Click_9",
+      "author": "SignatureSoundsOrg",
+      "duration_seconds": 0.4735,
+      "preview_url": "https://cdn.freesound.org/previews/872/872341_19205925-hq.mp3",
+      "downloads": 414,
+      "page_url": "https://freesound.org/people/SignatureSoundsOrg/sounds/872341/",
+      "license_label": "Creative Commons 0",
+      "description": "Short click sound effect, with a mix of sharp, mechanical, digital and subtle clicks. Useful for games, UI sounds, buttons, switches, menus, Foley and general sound design. This loop is part of a larger collection of original audio resources. Explore the full pack for more sounds, loops. CC0 – Public Domain No credit or attribution is required. You can use, edit, remix and adapt this loop for personal or commercial projects without asking permission. I&#x27;d always love to see how my sounds are being used! Feel free to share your project with me, or add a link to Signature Sounds website or the original Freesound download in your game&#x27;s credits, description or project page. It&#x27;s not required, but it&#x27;s always appreciated and helps others discover more free sounds. Need more sounds? Explore thousands of free sound effects, field recordings, Foley, samples and loops at: https://signaturesounds.org Everything is released under a CC0 public domain licence. Happy creating!",
+      "rating": 5.0,
