@@ -178,3 +178,18 @@ export const shake = (frame: number, at: number, mag: number, dur = 12) => {
   const k = Math.exp(-f / (dur / 3.5)) * mag;
   return `translate(${Math.sin(f * 2.9) * k}px, ${Math.cos(f * 3.7) * k}px) rotate(${Math.sin(f * 2.1) * k * 0.02}deg)`;
 };
+
+/** Cinematic finish: edge vignette and letterbox bars (style "cinematic", "editorial"...). */
+export const Finish: React.FC<{ vignette: number; letterbox: number }> = ({ vignette, letterbox }) => (
+  <>
+    {vignette > 0 && (
+      <AbsoluteFill style={{ pointerEvents: 'none', background: `radial-gradient(ellipse at 50% 45%, transparent 45%, rgba(0,0,0,${vignette}) 100%)` }} />
+    )}
+    {letterbox > 0 && (
+      <>
+        <div style={{ position: 'absolute', left: 0, right: 0, top: 0, height: `${letterbox * 100}%`, background: '#000' }} />
+        <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: `${letterbox * 100}%`, background: '#000' }} />
+      </>
+    )}
+  </>
+);
