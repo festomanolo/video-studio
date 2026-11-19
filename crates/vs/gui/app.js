@@ -258,8 +258,10 @@ $('#composer').addEventListener('submit', async (e) => {
       uploads: uploads.map((u) => u.path).filter(Boolean),
       device: $('#device').value || 'galaxy-s24-ultra',
       orientation: $('#orientation').value || 'right',
+      ...(typeof engineBody === 'function' ? engineBody() : {}),
     };
-    if (prod.folder) {
+    const film = body.engine && body.engine !== 'studio';
+    if (prod.folder && !film) {
       const show = segVal('show') || 'both';
       const screens = prod.screens.filter((s) => !s.skip && prod.picked.has(s.id) && (show === 'both' || s.cls === show)).map((s) => s.id);
       if (!screens.length) throw new Error('Pick at least one screen (or set Product screens to None)');
