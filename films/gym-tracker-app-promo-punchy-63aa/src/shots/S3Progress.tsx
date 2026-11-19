@@ -4,7 +4,7 @@
 // Kept: 4f wind-up pull-back, 12f out-cubic fling with overshoot, 12f settle back, hold, slow scrub ≈1/5+ of the
 // fling speed, still ≥40f at the end, after layer revealed with clip-path following the bar, handle squash
 // from velocity (peak 1.18) + pinch while flung, directional SpeedBlur on bar + handle, tags living in their layers.
-// Adapted: the bar sweeps the phone screen (not the full frame); end stop at 66% instead of 40% so the whole
+// Adapted: the bar sweeps the phone screen (not the full frame); end stop at 84% instead of 40% (review: 66% split the "16.8 tonnes / Lifted this month" read-out) so the whole
 // "16.8 tonnes" read-out stays revealed; before keeps its real look (only slightly dimmed) — it is a true state,
 // not a degraded fake.
 import React from 'react';
