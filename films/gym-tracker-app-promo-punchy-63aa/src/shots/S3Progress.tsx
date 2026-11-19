@@ -31,7 +31,7 @@ const posAt = (f: number): number => {
   if (f < FLING) return mix(6.5, 96, ramp(f, T0, FLING - T0, EASE.out));
   if (f < BOUNCE) return mix(96, 91, ramp(f, FLING, BOUNCE - FLING, EASE.smooth));
   if (f < HOLD) return 91;
-  return mix(86, 66, ramp(f, HOLD, SCRUB - HOLD, EASE.smooth));
+  return mix(91, 84, ramp(f, HOLD, SCRUB - HOLD, EASE.smooth));
 };
 // bar x on screen
 const barX = (f: number) => PX + (SX0 + ((SX1 - SX0) * posAt(f)) / 100) * Z;
