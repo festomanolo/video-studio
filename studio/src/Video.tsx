@@ -119,14 +119,15 @@ export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
         )}
 
         {!explainer && (
-          <div style={{ position: 'absolute', top: 0, left: 0, height: layout.u * 0.7, width: `${(frame / Math.max(1, tl.durationInFrames)) * 100}%`, background: theme.accent, boxShadow: `0 0 20px ${theme.accent}` }} />
+          <div style={{ position: 'absolute', top: 0, left: 0, height: layout.u * 0.7, width: `${(frame / Math.max(1, tl.durationInFrames)) * 100}%`, background: theme.accent, boxShadow: glow > 0 ? `0 0 20px ${theme.accent}` : 'none' }} />
         )}
 
         {tl.narration && <Audio src={staticFile(tl.narration)} />}
         <Music tl={tl} />
         {/* Cut overlays (wipe/flash/whip lines) + varied cut sounds, then grain/vignette on top. */}
         <Transitions tl={tl} plan={plan} accent={theme.accent} />
-        <Grain strength={explainer ? 0.03 : 0.04} />
+        <Finish vignette={theme.style.vignette} letterbox={theme.style.letterbox} />
+        {theme.style.grain > 0 && <Grain strength={theme.style.grain * (explainer ? 1 : 1.3)} />}
       </AbsoluteFill>
     </StudioProvider>
   );
