@@ -35,3 +35,8 @@ Someone listening can't rebuild it.
 That's what the padlock means.
 
 10
+00:00:19,118 --> 00:00:21,064
+Your password leaves as gibberish.
+
+11
+00:00:21,104 --> 00:00:22,256
