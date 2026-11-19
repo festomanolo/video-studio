@@ -7,7 +7,6 @@ export type Palette = {
   bg2: string;
   surface: string;
   surface2: string;
-  line: string;
   ink: string;
   muted: string;
   accent: string;
