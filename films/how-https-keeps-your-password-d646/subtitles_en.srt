@@ -40,3 +40,8 @@ Your password leaves as gibberish.
 
 11
 00:00:21,104 --> 00:00:22,256
+They see everything,
+
+12
+00:00:22,296 --> 00:00:24,096
+and learn nothing.
