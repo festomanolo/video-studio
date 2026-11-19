@@ -16,3 +16,8 @@ So first,
 
 5
 00:00:06,451 --> 00:00:09,790
+your browser and the website agree on a secret key.
+
+6
+00:00:09,840 --> 00:00:12,735
+Each side mixes a private number with a public one.
