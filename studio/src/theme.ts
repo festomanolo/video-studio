@@ -1,5 +1,8 @@
-export type Theme = {
-  name: string;
+import data from './themes.json';
+
+export type Palette = {
+  label?: string;
+  group?: 'dark' | 'light';
   bg: string;
   bg2: string;
   surface: string;
