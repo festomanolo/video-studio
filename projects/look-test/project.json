@@ -8,3 +8,4 @@
   "avatar": { "style": "none" },
   "scenes": [
     { "say": "Every app you love runs on servers you never see.", "visual": { "type": "title", "kicker": "Infrastructure", "title": "The invisible internet", "subtitle": "What happens when you tap send" } },
+    { "say": "Your message hops across a global network in milliseconds.", "visual": { "type": "scene3d", "preset": "globe", "kicker": "Global", "title": "Around the world in 80 ms" } },
