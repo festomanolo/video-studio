@@ -32,10 +32,6 @@ pub struct Voice {
 }
 
 impl Voice {
-    pub fn new(engine: Engine, cache_root: &Path) -> Result<Self> {
-        Self::with_sample(engine, cache_root, None)
-    }
-
     /// `sample`: the project's `voice.sample` (a name in the voice folder, or a path); None = default voice.
     pub fn with_sample(engine: Engine, cache_root: &Path, sample: Option<&str>) -> Result<Self> {
         let dir = util::voxcpm_dir();

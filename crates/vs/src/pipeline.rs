@@ -315,6 +315,10 @@ pub fn render(target: &str, o: &RenderOpts) -> Result<PathBuf> {
         // @remotion/media otherwise reserves 50% of free RAM per tab; with N tabs Chrome runs out of memory.
         .arg("--media-cache-size-in-bytes=300000000")
         .args(["--codec=h264", "--image-format=jpeg", "--audio-codec=aac", "--audio-bitrate=192k"]);
+    // three.js scenes need a WebGL backend in headless Chrome.
+    if project.scenes.iter().any(|s| s.visual["type"] == "scene3d") {
+        cmd.arg("--gl=angle");
+    }
     if o.draft {
         // Half resolution, fast encode: for checking timing and layout.
         cmd.args(["--scale=0.5", "--jpeg-quality=70", "--x264-preset=ultrafast", "--crf=28"]);
