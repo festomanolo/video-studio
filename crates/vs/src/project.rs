@@ -183,6 +183,10 @@ pub struct Timeline {
     pub height: u32,
     pub duration_in_frames: u32,
     pub theme: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub palette: Option<Value>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub style: Option<String>,
     pub narration: Option<String>,
     pub music: Option<MusicTrack>,
     pub background: Option<String>,
