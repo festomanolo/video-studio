@@ -40,7 +40,9 @@ Two kinds of video, picked with `mode`:
   "fps": 30,
   "theme": "midnight",            // midnight | paper | neon | sunset
   "voice": { "timesteps": 10, "clone": "fast" },   // clone: fast (10 s reference) | full (whole sample + transcript, slower, closer)
-                                                   // non-English: add "engine": "chatterbox", "lang": "sw" (Chatterbox Multilingual, MIT, same cloned voice; 23 languages incl. sw, fr, ar, hi; "preset": "best" = slower upstream quality path)
+                                                   // non-English: add "engine": "chatterbox", "lang": "sw" (Chatterbox Multilingual, MIT, same cloned voice; 23 languages incl. sw, fr, ar, hi; "preset": "fast" = 3x faster but sounds synthetic)
+                                                   // "sample": "sw" clones voice/sw.wav (native Swahili recording) instead of me.wav; use it for Swahili videos with either engine
+                                                   // "tempo": 1.1 speeds narration up (pitch kept); avoid big values, it sounds processed
   "music": { "query": "lofi chill", "volume": 0.08 },   // or { "file": "track.mp3" }
   "backgroundQuery": "neon city night",                 // trend: full-frame photo
   "caption": "post text #hashtags",
