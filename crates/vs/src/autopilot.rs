@@ -463,7 +463,8 @@ pub fn start_plan(st: &S, monday: Option<i64>) -> Result<String> {
          {{\"items\": [{{\"channel\": \"<channel id>\", \"date\": \"YYYY-MM-DD\", \"slot\": \"HH:MM\", \"topic\": \"...\", \"hook\": \"first spoken line, a surprise in under 3 s\", \"facts\": \"...\", \"format\": \"<one of the channel's formats>\", \"engine\": \"studio|cinematic (optional)\", \"mode\": \"explainer|trend (optional)\"}}]}}\n\
          - One item for every channel slot on every day from {week} (Monday) to {sun} (Sunday): {} items in all.\n\
          - Pick topics that are interesting, inspiring and easy for anyone to follow; favour evergreen ideas, and use at most one news topic per channel.\n\
-         - `facts`: only well-established facts you are certain of, with every number, name and date the video may use. The video writer will use no others, so be precise. Leave out anything you are unsure of.\n\
+         - `facts`: only well-established facts you are certain of, with every number, name and date the video may use. The video writer will use no others, so be precise. Leave out anything you are unsure of. Popular stories that scientists or historians still debate go in `notes` with \"say: many experts think\".\n\
+         - Quizzes: every question has exactly one correct answer, and the answers differ from each other.\n\
          - Follow each channel's `weekly` rules and rotate through its formats.\n\
          - Do not run vs make/build/render/post or git, and do not edit any other file. The file must be valid JSON.\n\
          - Finish with one short line saying how many items you planned.\n",
