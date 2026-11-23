@@ -94,3 +94,15 @@
           },
           {
             "text": "3 satellites: latitude, longitude, altitude",
+            "cue": "cross"
+          },
+          {
+            "text": "4th satellite: syncs your phone's clock",
+            "cue": "four"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Up in weak gravity, Einstein's relativity makes satellite clocks tick thirty-eight microseconds fast every single day.",
+      "visual": {
