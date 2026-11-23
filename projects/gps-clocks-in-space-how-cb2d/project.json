@@ -70,3 +70,15 @@
           {
             "text": "Count the tiny signal delay",
             "cue": "counting"
+          },
+          {
+            "text": "Multiply by the speed of light",
+            "cue": "light"
+          },
+          {
+            "text": "Delay turns into exact distance",
+            "cue": "far"
+          }
+        ]
+      }
+    },
