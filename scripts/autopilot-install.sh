@@ -18,3 +18,5 @@ cat > "$PLIST" <<PL
 <plist version="1.0">
 <dict>
   <key>Label</key><string>$LABEL</string>
+  <key>ProgramArguments</key><array><string>$ROOT/scripts/vs</string><string>gui</string><string>--no-open</string></array>
+  <key>WorkingDirectory</key><string>$ROOT</string>
