@@ -126,38 +126,38 @@
     },
     {
       "channel": "tech",
-   "id": "c0013",
-   "channel": "tech",
-   "date": "2026-12-01",
-   "slot": "07:30",
-   "topic": "Quiz: this week's magic",
-   "hook": "Only 1 in 10 get all three right.",
-   "facts": "3 `quiz` scenes from videos 1-10",
-   "status": "planned",
-   "mode": "trend"
-  },
-  {
-   "id": "c0014",
-   "channel": "tech",
-   "date": "2026-12-01",
-   "slot": "19:30",
-   "topic": "Your fingerprint is a password you can't change",
-   "hook": "You can change a password. You can't change your finger.",
-   "facts": "sensors store a math template, not a picture; why passkeys plus a PIN matter",
-   "status": "planned"
-  },
-  {
-   "id": "c0015",
-   "channel": "tech",
-   "date": "2026-12-02",
-   "slot": "07:30",
-   "topic": "How tap-to-pay works",
-   "hook": "Your bank card has no battery, yet it talks to the machine.",
-   "facts": "NFC works within ~4 cm; the card has no battery and is powered by the reader's field; one-time codes (tokens)",
-   "status": "planned"
-  },
-  {
-   "id": "c0016",
+      "date": "2026-12-01",
+      "facts": "3 `quiz` scenes from videos 1-10",
+      "hook": "Only 1 in 10 get all three right.",
+      "id": "c0013",
+      "mode": "trend",
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "Quiz: this week's magic"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-01",
+      "facts": "sensors store a math template, not a picture; why passkeys plus a PIN matter",
+      "hook": "You can change a password. You can't change your finger.",
+      "id": "c0014",
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "Your fingerprint is a password you can't change"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-02",
+      "facts": "NFC works within ~4 cm; the card has no battery and is powered by the reader's field; one-time codes (tokens)",
+      "hook": "Your bank card has no battery, yet it talks to the machine.",
+      "id": "c0015",
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "How tap-to-pay works"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-02",
    "channel": "tech",
    "date": "2026-12-02",
    "slot": "19:30",
