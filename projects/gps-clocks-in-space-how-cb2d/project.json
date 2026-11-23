@@ -10,3 +10,15 @@
     "clone": "fast"
   },
   "music": {
+    "query": "ambient space synth",
+    "volume": 0.08
+  },
+  "caption": "Right now, your phone is listening to atomic clocks in space—and Einstein keeps you on the map. #gps #einstein #spacetech #everydaymagic",
+  "scenes": [
+    {
+      "say": "Right now, your phone is listening to clocks floating in space.",
+      "visual": {
+        "type": "title",
+        "kicker": "EVERYDAY MAGIC",
+        "title": "Clocks in Space",
+        "subtitle": "How your phone actually finds you"
