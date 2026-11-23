@@ -285,38 +285,38 @@
       "slot": "19:30",
       "status": "planned",
       "topic": "Open slot: this week's tech news, explained simply"
-   "status": "planned"
-  },
-  {
-   "id": "c0029",
-   "channel": "mix",
-   "date": "2026-11-25",
-   "slot": "12:00",
-   "topic": "Clever jokes for people who love words",
-   "hook": "Puns that make you groan, then grin.",
-   "facts": "Original one-liner wordplay jokes (write fresh); 5 jokes, a beat after each punchline",
-   "format": "jokes",
-   "status": "planned"
-  },
-  {
-   "id": "c0030",
-   "channel": "mix",
-   "date": "2026-11-25",
-   "slot": "21:00",
-   "topic": "The man who survived both atomic bombs",
-   "hook": "He survived Hiroshima. Then he went home to Nagasaki.",
-   "facts": "Tsutomu Yamaguchi; in Hiroshima on business 6 Aug 1945; returned to Nagasaki, bombed 9 Aug 1945; officially recognised as a survivor of both in 2009; died 2010 aged 93",
-   "format": "mini documentary",
-   "status": "planned",
-   "engine": "cinematic"
-  },
-  {
-   "id": "c0031",
-   "channel": "mix",
-   "date": "2026-11-26",
-   "slot": "12:00",
-   "topic": "Would you rather: superpowers with a catch",
-   "hook": "Pick fast. Every power has a catch.",
+    },
+    {
+      "channel": "mix",
+      "date": "2026-11-25",
+      "facts": "Original one-liner wordplay jokes (write fresh); 5 jokes, a beat after each punchline",
+      "format": "jokes",
+      "hook": "Puns that make you groan, then grin.",
+      "id": "c0029",
+      "slot": "12:00",
+      "status": "planned",
+      "topic": "Clever jokes for people who love words"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-11-25",
+      "engine": "cinematic",
+      "facts": "Tsutomu Yamaguchi; in Hiroshima on business 6 Aug 1945; returned to Nagasaki, bombed 9 Aug 1945; officially recognised as a survivor of both in 2009; died 2010 aged 93",
+      "format": "mini documentary",
+      "hook": "He survived Hiroshima. Then he went home to Nagasaki.",
+      "id": "c0030",
+      "slot": "21:00",
+      "status": "planned",
+      "topic": "The man who survived both atomic bombs"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-11-26",
+      "facts": "4 fresh would-you-rather pairs, each power with a funny downside",
+      "format": "would you rather",
+      "hook": "Pick fast. Every power has a catch.",
+      "id": "c0031",
+      "slot": "12:00",
    "facts": "4 fresh would-you-rather pairs, each power with a funny downside",
    "format": "would you rather",
    "status": "planned"
