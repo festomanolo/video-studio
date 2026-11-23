@@ -553,7 +553,7 @@ fn start_create(st: &S, b: &Value) -> Result<String> {
     // The calendar passes its own project id; the Create tab derives one from the prompt.
     let project = b["id"].as_str().filter(|i| safe_id(i)).map(String::from).unwrap_or_else(|| slug(&prompt));
     if engine != "studio" {
-        return start_film(st, &engine, &slug(&prompt), &prompt, b, false);
+        return start_film(st, &engine, &project, &prompt, b, false);
     }
     let project = slug(&prompt);
     let id = new_job(st, "create", &project, &prompt, draft);
