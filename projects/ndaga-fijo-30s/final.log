@@ -1,0 +1,302 @@
+[1;35m[vs][0m building ndaga-fijo-30s (explainer 1080x1920 @ 30 fps, 7 scenes)
+[1;35m[vs][0m voice (Clone): 7 chunk(s), 0 cached, 7 to synthesize with 2 job(s)
+[1;35m[vs][0m   [1/7] 161.6s  A Windows USB, from a Mac? Used to be impossible.
+[1;35m[vs][0m   [2/7] 161.7s  Pick your ISO, and it selects your drive automatically.
+[1;35m[vs][0m   [4/7] 178.2s  Set GPT, set NTFS, and hit write.
+[1;35m[vs][0m   [3/7] 178.3s  Meet Ndaga Fijo. A Rufus for your Mac.
+[1;35m[vs][0m   [5/7] 175.1s  Seven times faster than balenaEtcher. Etcher, please sit dow…
+[1;35m[vs][0m   [6/7] 175.6s  Windows ten in under three minutes. Your coffee won't even c…
+[1;35m[vs][0m   [7/7] 82.1s  Ndaga Fijo. Install it with pip install ndaga-fijo.
+[1;35m[vs][0m product: 4 scene(s) from /Volumes/MacX/Ads/ndaga-fijo
+[1;35m[vs][0m palette from 11 screenshots: accent #4788F5 on #0A0E14
+[1;35m[vs][0m timeline: /Volumes/MacX/projects/video-studio/studio/public/p/ndaga-fijo-30s/timeline.json (26.6s, 797 frames) in 599.0s
+[1;35m[vs][0m rendering /Volumes/MacX/projects/video-studio/projects/ndaga-fijo-30s/out/ndaga-fijo-30s.mp4 with 7 parallel tabs
+Bundling 6%
+Bundling 32%
+Bundling 54%
+Bundling 65%
+Bundling 71%
+Bundling 76%
+Bundling 81%
+Bundling 87%
+Bundling 92%
+Bundling 98%
+Bundling 100%
+Getting composition
+Composition          ndaga-fijo-30s
+Codec                h264
+Output               /Volumes/MacX/projects/video-studio/projects/ndaga-fijo-30s/out/ndaga-fijo-30s.mp4
+Concurrency          7x
+Rendered 0/797
+Rendered 1/797, time remaining: 1h 32m 13s
+Rendered 2/797, time remaining: 46m 6s
+Rendered 3/797, time remaining: 31m 0s
+Rendered 4/797, time remaining: 23m 26s
+Rendered 5/797, time remaining: 18m 49s
+Rendered 6/797, time remaining: 15m 50s
+Rendered 7/797, time remaining: 13m 35s
+Rendered 8/797, time remaining: 12m 30s
+Rendered 9/797, time remaining: 11m 21s
+Rendered 10/797, time remaining: 10m 20s
+Rendered 11/797, time remaining: 9m 40s
+Rendered 12/797, time remaining: 8m 53s
+Rendered 13/797, time remaining: 8m 26s
+Rendered 14/797, time remaining: 7m 53s
+Rendered 14/797, time remaining: 7m 53s
+Rendered 15/797, time remaining: 7m 48s
+Rendered 16/797, time remaining: 7m 23s
+Rendered 16/797, time remaining: 7m 23s
+Rendered 17/797, time remaining: 7m 10s
+Rendered 18/797, time remaining: 6m 46s
+Rendered 19/797, time remaining: 6m 27s
+Rendered 20/797, time remaining: 6m 8s
+Rendered 20/797, time remaining: 6m 8s
+Rendered 21/797, time remaining: 5m 59s
+Rendered 21/797, time remaining: 5m 59s
+Rendered 22/797, time remaining: 6m 11s
+Rendered 23/797, time remaining: 5m 55s
+Rendered 24/797, time remaining: 5m 40s
+Rendered 25/797, time remaining: 5m 26s
+Rendered 26/797, time remaining: 5m 15s
+Rendered 27/797, time remaining: 5m 3s
+Rendered 27/797, time remaining: 5m 3s
+Rendered 28/797, time remaining: 5m 0s
+Rendered 28/797, time remaining: 5m 0s
+Rendered 29/797, time remaining: 5m 8s
+Rendered 30/797, time remaining: 4m 57s
+Rendered 31/797, time remaining: 4m 47s
+Rendered 31/797, time remaining: 4m 47s
+Rendered 32/797, time remaining: 4m 41s
+Rendered 33/797, time remaining: 4m 33s
+Rendered 34/797, time remaining: 4m 24s
+Rendered 35/797, time remaining: 4m 22s
+Rendered 35/797, time remaining: 4m 22s
+Rendered 36/797, time remaining: 4m 26s
+Rendered 36/797, time remaining: 4m 26s
+Rendered 37/797, time remaining: 4m 25s
+Rendered 38/797, time remaining: 4m 18s
+Rendered 39/797, time remaining: 4m 11s
+Rendered 40/797, time remaining: 4m 5s
+Rendered 41/797, time remaining: 3m 58s
+Rendered 42/797, time remaining: 3m 56s
+Rendered 42/797, time remaining: 3m 56s
+Rendered 42/797, time remaining: 3m 56s
+Rendered 43/797, time remaining: 4m 1s
+Rendered 44/797, time remaining: 3m 57s
+Rendered 45/797, time remaining: 3m 52s
+Rendered 46/797, time remaining: 3m 46s
+Rendered 47/797, time remaining: 3m 41s
+Rendered 48/797, time remaining: 3m 37s
+Rendered 49/797, time remaining: 3m 36s
+Rendered 49/797, time remaining: 3m 36s
+Rendered 49/797, time remaining: 3m 36s
+Rendered 50/797, time remaining: 3m 40s
+Rendered 51/797, time remaining: 3m 35s
+Rendered 52/797, time remaining: 3m 32s
+Rendered 53/797, time remaining: 3m 29s
+Rendered 53/797, time remaining: 3m 29s
+Rendered 54/797, time remaining: 3m 30s
+Rendered 55/797, time remaining: 3m 26s
+Rendered 56/797, time remaining: 3m 23s
+Rendered 57/797, time remaining: 3m 22s
+Rendered 57/797, time remaining: 3m 22s
+Rendered 58/797, time remaining: 3m 21s
+Rendered 59/797, time remaining: 3m 17s
+Rendered 60/797, time remaining: 3m 15s
+Rendered 61/797, time remaining: 3m 12s
+Rendered 62/797, time remaining: 3m 10s
+Rendered 62/797, time remaining: 3m 10s
+Rendered 63/797, time remaining: 3m 11s
+Rendered 63/797, time remaining: 3m 11s
+Rendered 64/797, time remaining: 3m 16s
+Rendered 65/797, time remaining: 3m 13s
+Rendered 66/797, time remaining: 3m 10s
+Rendered 67/797, time remaining: 3m 7s
+Rendered 68/797, time remaining: 3m 5s
+Rendered 68/797, time remaining: 3m 5s
+Rendered 69/797, time remaining: 3m 3s
+Rendered 70/797, time remaining: 3m 3s
+Rendered 70/797, time remaining: 3m 3s
+Rendered 71/797, time remaining: 3m 8s
+Rendered 71/797, time remaining: 3m 8s
+Rendered 72/797, time remaining: 3m 5s
+Rendered 73/797, time remaining: 3m 7s
+Rendered 74/797, time remaining: 3m 4s
+Rendered 75/797, time remaining: 3m 2s
+Rendered 76/797, time remaining: 2m 59s
+Rendered 76/797, time remaining: 2m 59s
+Rendered 77/797, time remaining: 2m 59s
+Rendered 77/797, time remaining: 2m 59s
+Rendered 78/797, time remaining: 3m 2s
+Rendered 78/797, time remaining: 3m 2s
+Rendered 79/797, time remaining: 3m 3s
+Rendered 80/797, time remaining: 3m 0s
+Rendered 81/797, time remaining: 2m 59s
+Rendered 82/797, time remaining: 2m 57s
+Rendered 82/797, time remaining: 2m 57s
+Rendered 83/797, time remaining: 2m 56s
+Rendered 84/797, time remaining: 2m 55s
+Rendered 84/797, time remaining: 2m 55s
+Rendered 85/797, time remaining: 2m 59s
+Rendered 85/797, time remaining: 2m 59s
+Rendered 86/797, time remaining: 2m 58s
+Rendered 87/797, time remaining: 2m 56s
+Rendered 88/797, time remaining: 2m 54s
+Rendered 89/797, time remaining: 2m 53s
+Rendered 89/797, time remaining: 2m 53s
+Rendered 90/797, time remaining: 2m 53s
+Rendered 91/797, time remaining: 2m 51s
+Rendered 91/797, time remaining: 2m 51s
+Rendered 91/797, time remaining: 2m 51s
+Rendered 91/797, time remaining: 2m 51s
+Rendered 92/797, time remaining: 3m 3s
+Rendered 93/797, time remaining: 3m 1s
+Rendered 94/797, time remaining: 2m 59s
+Rendered 95/797, time remaining: 2m 57s
+Rendered 95/797, time remaining: 2m 57s
+Rendered 96/797, time remaining: 2m 56s
+Rendered 97/797, time remaining: 2m 55s
+Rendered 97/797, time remaining: 2m 55s
+Rendered 98/797, time remaining: 2m 55s
+Rendered 98/797, time remaining: 2m 55s
+Rendered 99/797, time remaining: 2m 59s
+Rendered 99/797, time remaining: 2m 59s
+Rendered 100/797, time remaining: 3m 0s
+Rendered 100/797, time remaining: 3m 0s
+Rendered 101/797, time remaining: 3m 0s
+Rendered 102/797, time remaining: 2m 58s
+Rendered 102/797, time remaining: 2m 58s
+Rendered 103/797, time remaining: 3m 0s
+Rendered 103/797, time remaining: 3m 0s
+Rendered 104/797, time remaining: 3m 1s
+Rendered 105/797, time remaining: 3m 0s
+Rendered 105/797, time remaining: 3m 0s
+Rendered 105/797, time remaining: 3m 0s
+Rendered 105/797, time remaining: 3m 0s
+Rendered 105/797, time remaining: 3m 0s
+Rendered 106/797, time remaining: 3m 9s
+Rendered 107/797, time remaining: 3m 7s
+Rendered 108/797, time remaining: 3m 7s
+Rendered 108/797, time remaining: 3m 7s
+Rendered 109/797, time remaining: 3m 7s
+Rendered 110/797, time remaining: 3m 5s
+Rendered 111/797, time remaining: 3m 4s
+Rendered 112/797, time remaining: 3m 2s
+Rendered 113/797, time remaining: 3m 2s
+Rendered 114/797, time remaining: 3m 0s
+Rendered 114/797, time remaining: 3m 0s
+Rendered 115/797, time remaining: 3m 0s
+Rendered 115/797, time remaining: 3m 0s
+Rendered 115/797, time remaining: 3m 0s
+Rendered 116/797, time remaining: 3m 2s
+Rendered 117/797, time remaining: 3m 2s
+Rendered 117/797, time remaining: 3m 2s
+Rendered 118/797, time remaining: 3m 2s
+Rendered 119/797, time remaining: 3m 1s
+Rendered 120/797, time remaining: 2m 59s
+Rendered 121/797, time remaining: 2m 58s
+Rendered 122/797, time remaining: 2m 57s
+Rendered 122/797, time remaining: 2m 57s
+Rendered 122/797, time remaining: 2m 57s
+Rendered 123/797, time remaining: 3m 0s
+Rendered 124/797, time remaining: 2m 58s
+Rendered 124/797, time remaining: 2m 58s
+Rendered 125/797, time remaining: 2m 58s
+Rendered 126/797, time remaining: 2m 57s
+Rendered 126/797, time remaining: 2m 57s
+Rendered 127/797, time remaining: 2m 57s
+Rendered 128/797, time remaining: 2m 56s
+Rendered 129/797, time remaining: 2m 55s
+Rendered 129/797, time remaining: 2m 55s
+Rendered 130/797, time remaining: 2m 57s
+Rendered 130/797, time remaining: 2m 57s
+Rendered 131/797, time remaining: 2m 56s
+Rendered 132/797, time remaining: 2m 56s
+Rendered 132/797, time remaining: 2m 56s
+Rendered 133/797, time remaining: 2m 55s
+Rendered 134/797, time remaining: 2m 54s
+Rendered 135/797, time remaining: 2m 53s
+Rendered 136/797, time remaining: 2m 52s
+Rendered 136/797, time remaining: 2m 52s
+Rendered 136/797, time remaining: 2m 52s
+Rendered 137/797, time remaining: 2m 55s
+Rendered 137/797, time remaining: 2m 55s
+Rendered 138/797, time remaining: 2m 56s
+Rendered 139/797, time remaining: 2m 54s
+Rendered 140/797, time remaining: 2m 53s
+Rendered 141/797, time remaining: 2m 52s
+Rendered 141/797, time remaining: 2m 52s
+Rendered 142/797, time remaining: 2m 51s
+Rendered 143/797, time remaining: 2m 51s
+Rendered 143/797, time remaining: 2m 51s
+Rendered 144/797, time remaining: 2m 53s
+Rendered 144/797, time remaining: 2m 53s
+Rendered 145/797, time remaining: 2m 51s
+Rendered 146/797, time remaining: 2m 51s
+Rendered 147/797, time remaining: 2m 50s
+Rendered 147/797, time remaining: 2m 50s
+Rendered 148/797, time remaining: 2m 50s
+Rendered 149/797, time remaining: 2m 49s
+Rendered 150/797, time remaining: 2m 48s
+Rendered 150/797, time remaining: 2m 48s
+Rendered 151/797, time remaining: 2m 21s
+Rendered 151/797, time remaining: 2m 21s
+Rendered 152/797, time remaining: 2m 22s
+Rendered 153/797, time remaining: 2m 22s
+Rendered 153/797, time remaining: 2m 22s
+Rendered 154/797, time remaining: 2m 22s
+Rendered 155/797, time remaining: 2m 23s
+Rendered 156/797, time remaining: 2m 22s
+Rendered 157/797, time remaining: 2m 22s
+Rendered 157/797, time remaining: 2m 22s
+Rendered 157/797, time remaining: 2m 22s
+Rendered 158/797, time remaining: 2m 25s
+Rendered 159/797, time remaining: 2m 24s
+Rendered 159/797, time remaining: 2m 24s
+Rendered 160/797, time remaining: 2m 25s
+Rendered 161/797, time remaining: 2m 24s
+Rendered 162/797, time remaining: 2m 24s
+Rendered 163/797, time remaining: 2m 23s
+Rendered 163/797, time remaining: 2m 23s
+Rendered 164/797, time remaining: 2m 23s
+Rendered 164/797, time remaining: 2m 23s
+Rendered 165/797, time remaining: 2m 24s
+Rendered 165/797, time remaining: 2m 24s
+Rendered 166/797, time remaining: 2m 25s
+Rendered 166/797, time remaining: 2m 25s
+Rendered 167/797, time remaining: 2m 25s
+Rendered 168/797, time remaining: 2m 25s
+Rendered 169/797, time remaining: 2m 24s
+Rendered 170/797, time remaining: 2m 24s
+Rendered 171/797, time remaining: 2m 23s
+Rendered 171/797, time remaining: 2m 23s
+Rendered 171/797, time remaining: 2m 23s
+Rendered 172/797, time remaining: 2m 23s
+Rendered 173/797, time remaining: 2m 24s
+Rendered 173/797, time remaining: 2m 24s
+Rendered 174/797, time remaining: 2m 25s
+Rendered 175/797, time remaining: 2m 25s
+Rendered 176/797, time remaining: 2m 25s
+Rendered 176/797, time remaining: 2m 25s
+Rendered 177/797, time remaining: 2m 25s
+Rendered 178/797, time remaining: 2m 24s
+Rendered 178/797, time remaining: 2m 24s
+Rendered 178/797, time remaining: 2m 24s
+Rendered 178/797, time remaining: 2m 24s
+Rendered 179/797, time remaining: 2m 28s
+Rendered 180/797, time remaining: 2m 28s
+Rendered 181/797, time remaining: 2m 27s
+Rendered 182/797, time remaining: 2m 27s
+Rendered 183/797, time remaining: 2m 26s
+Rendered 184/797, time remaining: 2m 26s
+Rendered 185/797, time remaining: 2m 25s
+Rendered 185/797, time remaining: 2m 25s
+Rendered 185/797, time remaining: 2m 25s
+Rendered 185/797, time remaining: 2m 25s
+Rendered 186/797, time remaining: 2m 27s
+Rendered 187/797, time remaining: 2m 26s
+Rendered 188/797, time remaining: 2m 26s
+Rendered 189/797, time remaining: 2m 26s
+Rendered 190/797, time remaining: 2m 26s
+Rendered 191/797, time remaining: 2m 26s
+Rendered 191/797, time remaining: 2m 26s
