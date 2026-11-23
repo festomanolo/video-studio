@@ -247,3 +247,24 @@
       "date": "2026-12-05",
       "slot": "12:00",
       "topic": "Quiz: human body myths",
+      "hook": "How many senses do you really have? It is not five.",
+      "facts": "3 quiz questions: 1) Smallest bone in the human body (stapes or stirrup in the middle ear, about 3 millimetres long); 2) Do fingernails keep growing after death? (False, the skin dehydrates and shrinks back); 3) Besides sight, hearing, smell, taste and touch, what sense lets you touch your nose with your eyes closed? (Proprioception, your body's sense of position)",
+      "format": "quiz",
+      "engine": "studio",
+      "mode": "trend"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-05",
+      "slot": "21:00",
+      "topic": "Crows remember human faces and hold grudges for years",
+      "hook": "If you upset a crow, it will warn its friends about your face.",
+      "facts": "At the University of Washington starting in 2006, researcher John Marzluff wore a caveman mask while trapping and banding 7 wild American crows; years later, crows on campus still scolded anyone wearing that mask, including young crows that were not even born in 2006",
+      "format": "did you know facts",
+      "engine": "studio",
+      "mode": "trend"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-06",
+      "slot": "07:30",
