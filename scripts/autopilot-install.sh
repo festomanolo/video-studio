@@ -25,3 +25,6 @@ cat > "$PLIST" <<PL
     <key>HOME</key><string>$HOME</string>
   </dict>
   <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>ThrottleInterval</key><integer>30</integer>
+  <key>ProcessType</key><string>Interactive</string>
