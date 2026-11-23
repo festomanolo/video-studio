@@ -1,0 +1,13 @@
+If you want to install Windows on a PC, you will need a Windows PC to make a bootable flash drive. And what if you have a Mac?
+That's a problem, because most tools fail to write the NTFS file system the way a Windows machine does, when you're on a Mac. Yes, even your Mac is judging you right now.
+Apart from the other tools you know, I introduce to you Ndaga Fijo, a Rufus for your Mac, which makes a bootable Windows flash drive seven times faster than balenaEtcher, or any other tool you've ever known. Etcher, please sit down.
+Let's dive in.
+Open up your terminal and type "ndaga-fijo".
+Then locate the ISO file you want to make bootable. Mine is Windows 10, approximately five point five four gigabytes.
+Ndaga Fijo will auto-select your USB pen drive.
+Then go to options, set the partition scheme to GPT, and the file system to NTFS.
+Then hit that "Write to drive" button.
+Confirm writing, confirm your password, and yes, this is surprisingly fast. I made a bootable USB of Windows 10 in under three minutes. That's faster than my coffee gets cold.
+If you want to save your time making a bootable flash drive, Ndaga Fijo supports every OS from your Mac.
+To install it, just type in your terminal: pip install ndaga-fijo.
+Comment below, and I will send you a direct download link. No, not a Windows PC.
