@@ -62,38 +62,38 @@
       "id": "c0006",
       "slot": "19:30",
       "status": "planned",
-   "facts": "2.4 / 5 GHz radio waves; same family as light, different colour; microwaves also use 2.4 GHz",
-   "status": "planned"
-  },
-  {
-   "id": "c0007",
-   "channel": "tech",
-   "date": "2026-11-28",
-   "slot": "07:30",
-   "topic": "How \"unlimited\" cloud storage works",
-   "hook": "Your photos aren't in the sky. They're in a building with a backup of a backup.",
-   "facts": "data centres; copies in multiple places; built for drives failing every day",
-   "status": "planned"
-  },
-  {
-   "id": "c0008",
-   "channel": "tech",
-   "date": "2026-11-28",
-   "slot": "19:30",
-   "topic": "The first computer bug was a real bug",
-   "hook": "The first computer bug had wings.",
-   "facts": "1947, Harvard Mark II, a moth taped into the logbook; Grace Hopper's team",
-   "status": "planned"
-  },
-  {
-   "id": "c0009",
-   "channel": "tech",
-   "date": "2026-11-29",
-   "slot": "07:30",
-   "topic": "How noise-cancelling works",
-   "hook": "Your headphones fight sound with more sound.",
-   "facts": "microphones hear noise; speaker plays the opposite wave; waves cancel",
-   "status": "planned"
+      "topic": "Why Wi-Fi is a radio"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-11-28",
+      "facts": "data centres; copies in multiple places; built for drives failing every day",
+      "hook": "Your photos aren't in the sky. They're in a building with a backup of a backup.",
+      "id": "c0007",
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "How \"unlimited\" cloud storage works"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-11-28",
+      "facts": "1947, Harvard Mark II, a moth taped into the logbook; Grace Hopper's team",
+      "hook": "The first computer bug had wings.",
+      "id": "c0008",
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "The first computer bug was a real bug"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-11-29",
+      "facts": "microphones hear noise; speaker plays the opposite wave; waves cancel",
+      "hook": "Your headphones fight sound with more sound.",
+      "id": "c0009",
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "How noise-cancelling works"
+    },
   },
   {
    "id": "c0010",
