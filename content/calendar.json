@@ -544,6 +544,19 @@
     },
     {
       "channel": "mix",
+      "date": "2026-12-05",
+      "engine": "studio",
+      "facts": "At the University of Washington starting in 2006, researcher John Marzluff wore a caveman mask while trapping and banding 7 wild American crows; years later, crows on campus still scolded anyone wearing that mask, including young crows that were not even born in 2006",
+      "format": "did you know facts",
+      "hook": "If you upset a crow, it will warn its friends about your face.",
+      "id": "c0051",
+      "mode": "trend",
+      "planned": true,
+      "slot": "21:00",
+      "status": "planned",
+      "topic": "Crows remember human faces and hold grudges for years"
+    },
+    {
     }
   ],
   "next": 44
