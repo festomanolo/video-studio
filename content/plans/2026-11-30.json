@@ -185,3 +185,24 @@
       "facts": "A MEMS accelerometer is etched into silicon; microscopic movable plates shift slightly when you tilt or shake the phone; the chip measures the tiny change in capacitance between the plates to rotate your screen or count your footsteps",
       "format": "how it works",
       "engine": "studio",
+      "mode": "explainer"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-04",
+      "slot": "19:30",
+      "topic": "The first webcam only existed to watch a coffee pot",
+      "hook": "The world's first webcam was built so scientists would not walk to an empty coffee pot.",
+      "facts": "In 1991 at the University of Cambridge Computer Laboratory, researchers pointed a camera at the Trojan Room coffee pot; it captured a 128 by 128 pixel greyscale picture three times a minute so people in other rooms could check if coffee was left; the camera was finally switched off in August 2001",
+      "format": "history of tech",
+      "engine": "studio",
+      "mode": "explainer"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-04",
+      "slot": "12:00",
+      "topic": "Would you rather: everyday inconveniences",
+      "hook": "Every choice here feels harmless until you think about it.",
+      "facts": "4 fresh would-you-rather dilemmas about mildly annoying everyday situations, clean and relatable (write fresh)",
+      "format": "would you rather",
