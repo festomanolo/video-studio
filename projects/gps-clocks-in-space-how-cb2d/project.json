@@ -106,3 +106,15 @@
     {
       "say": "Up in weak gravity, Einstein's relativity makes satellite clocks tick thirty-eight microseconds fast every single day.",
       "visual": {
+        "type": "stat",
+        "value": "38 μs",
+        "label": "faster every day in orbit",
+        "sub": "Einstein's relativity in action"
+      }
+    },
+    {
+      "say": "Skip Einstein's fix, and your map would drift ten kilometers off course in a single day.",
+      "visual": {
+        "type": "stat",
+        "value": "10 km",
+        "label": "daily GPS drift without relativity",
