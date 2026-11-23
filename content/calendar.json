@@ -158,38 +158,38 @@
     {
       "channel": "tech",
       "date": "2026-12-02",
-   "channel": "tech",
-   "date": "2026-12-02",
-   "slot": "19:30",
-   "topic": "Light carries the internet",
-   "hook": "The internet is mostly flashes of light.",
-   "facts": "fibre optics; total internal reflection; one fibre carries terabits per second",
-   "status": "planned"
-  },
-  {
-   "id": "c0017",
-   "channel": "tech",
-   "date": "2026-12-03",
-   "slot": "07:30",
-   "topic": "Why airplane mode exists",
-   "hook": "Airplane mode isn't really about the plane crashing.",
-   "facts": "interference on pilots' headsets; phones searching at full power",
-   "status": "planned"
-  },
-  {
-   "id": "c0018",
-   "channel": "tech",
-   "date": "2026-12-03",
-   "slot": "19:30",
-   "topic": "The James Webb telescope sees the past",
-   "hook": "This telescope is a time machine.",
-   "facts": "light takes time to travel; Webb sees galaxies as they were 13+ billion years ago; ~1.5 million km away at L2",
-   "status": "planned"
-  },
-  {
-   "id": "c0019",
-   "channel": "tech",
-   "date": "2026-12-04",
+      "facts": "fibre optics; total internal reflection; one fibre carries terabits per second",
+      "hook": "The internet is mostly flashes of light.",
+      "id": "c0016",
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "Light carries the internet"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-03",
+      "facts": "interference on pilots' headsets; phones searching at full power",
+      "hook": "Airplane mode isn't really about the plane crashing.",
+      "id": "c0017",
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "Why airplane mode exists"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-03",
+      "facts": "light takes time to travel; Webb sees galaxies as they were 13+ billion years ago; ~1.5 million km away at L2",
+      "hook": "This telescope is a time machine.",
+      "id": "c0018",
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "The James Webb telescope sees the past"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-04",
+      "facts": "on-device language model; personal dictionary",
+      "hook": "Your keyboard is quietly learning how you talk.",
    "slot": "07:30",
    "topic": "How your keyboard predicts your words",
    "hook": "Your keyboard is quietly learning how you talk.",
