@@ -10,3 +10,6 @@ LABEL=com.videostudio.gui
 PLIST="$HOME/Library/LaunchAgents/$LABEL.plist"
 launchctl bootout "gui/$(id -u)/$LABEL" 2>/dev/null || true
 if [ "${1:-}" = remove ]; then rm -f "$PLIST"; echo "removed $LABEL"; exit 0; fi
+pkill -f "target/release/vs gui" 2>/dev/null || true
+mkdir -p "$ROOT/.cache/gui" "$HOME/Library/LaunchAgents"
+cat > "$PLIST" <<PL
