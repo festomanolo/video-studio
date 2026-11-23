@@ -226,3 +226,24 @@
       "slot": "07:30",
       "topic": "Why deleting a file does not actually erase it",
       "hook": "When you empty the trash, your files are still sitting on the drive.",
+      "facts": "Deleting a file only removes its pointer in the file table and marks those storage blocks as free to overwrite later; that is why deleting a 10-gigabyte video takes less than a second; the data stays there until a new file writes over those exact blocks",
+      "format": "how it works",
+      "engine": "studio",
+      "mode": "explainer"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-05",
+      "slot": "19:30",
+      "topic": "Mindset: feeling confused means your brain is upgrading",
+      "hook": "If a new tech skill makes you feel lost, you are doing it right.",
+      "facts": "Short, encouraging personal piece: every senior programmer looks things up daily; confusion is the exact moment your brain is forming a new mental model; start by building one tiny thing today",
+      "format": "mindset (you can do this too)",
+      "engine": "studio",
+      "mode": "explainer"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-05",
+      "slot": "12:00",
+      "topic": "Quiz: human body myths",
