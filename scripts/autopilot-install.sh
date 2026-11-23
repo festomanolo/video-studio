@@ -28,3 +28,5 @@ cat > "$PLIST" <<PL
   <key>KeepAlive</key><true/>
   <key>ThrottleInterval</key><integer>30</integer>
   <key>ProcessType</key><string>Interactive</string>
+  <key>StandardOutPath</key><string>$ROOT/.cache/gui/server.log</string>
+  <key>StandardErrorPath</key><string>$ROOT/.cache/gui/server.log</string>
