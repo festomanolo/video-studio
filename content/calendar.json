@@ -493,6 +493,19 @@
       "format": "top 5 list",
       "hook": "The microwave oven was invented because a chocolate bar melted in a pocket.",
       "id": "c0047",
+      "mode": "trend",
+      "planned": true,
+      "slot": "21:00",
+      "status": "planned",
+      "topic": "Top 5 accidental inventions we use every day"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-04",
+      "engine": "studio",
+      "facts": "4 fresh would-you-rather dilemmas about mildly annoying everyday situations, clean and relatable (write fresh)",
+      "format": "would you rather",
+      "hook": "Every choice here feels harmless until you think about it.",
     }
   ],
   "next": 44
