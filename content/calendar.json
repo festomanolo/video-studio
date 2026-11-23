@@ -94,38 +94,38 @@
       "status": "planned",
       "topic": "How noise-cancelling works"
     },
-  },
-  {
-   "id": "c0010",
-   "channel": "tech",
-   "date": "2026-11-29",
-   "slot": "19:30",
-   "topic": "How AI chatbots \"think\"",
-   "hook": "AI doesn't know answers. It predicts the next word, very, very well.",
-   "facts": "trained on huge text; predicts the next token; can sound sure and still be wrong, so check the facts",
-   "status": "planned"
-  },
-  {
-   "id": "c0011",
-   "channel": "tech",
-   "date": "2026-11-30",
-   "slot": "07:30",
-   "topic": "Why your phone battery hates heat",
-   "hook": "The fastest way to kill your phone battery isn't using it.",
-   "facts": "lithium-ion ages faster when hot and when held at 100%; 20-80% is kinder",
-   "status": "planned"
-  },
-  {
-   "id": "c0012",
-   "channel": "tech",
-   "date": "2026-11-30",
-   "slot": "19:30",
-   "topic": "Mindset: everyone starts at zero",
-   "hook": "Every app on your phone started as one person typing one line.",
-   "facts": "short, personal, inspiring; your voice; CTA to start learning",
-   "status": "planned"
-  },
-  {
+    {
+      "channel": "tech",
+      "date": "2026-11-29",
+      "facts": "trained on huge text; predicts the next token; can sound sure and still be wrong, so check the facts",
+      "hook": "AI doesn't know answers. It predicts the next word, very, very well.",
+      "id": "c0010",
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "How AI chatbots \"think\""
+    },
+    {
+      "channel": "tech",
+      "date": "2026-11-30",
+      "facts": "lithium-ion ages faster when hot and when held at 100%; 20-80% is kinder",
+      "hook": "The fastest way to kill your phone battery isn't using it.",
+      "id": "c0011",
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "Why your phone battery hates heat"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-11-30",
+      "facts": "short, personal, inspiring; your voice; CTA to start learning",
+      "hook": "Every app on your phone started as one person typing one line.",
+      "id": "c0012",
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "Mindset: everyone starts at zero"
+    },
+    {
+      "channel": "tech",
    "id": "c0013",
    "channel": "tech",
    "date": "2026-12-01",
