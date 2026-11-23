@@ -289,3 +289,24 @@
     {
       "channel": "mix",
       "date": "2026-12-06",
+      "slot": "12:00",
+      "topic": "Animal jokes that are ridiculously wholesome",
+      "hook": "What do you call a sleeping dinosaur? Wait for it.",
+      "facts": "5 original, wholesome animal puns and one-liners for all ages (write fresh; pause one beat after each punchline)",
+      "format": "jokes",
+      "engine": "studio",
+      "mode": "trend"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-06",
+      "slot": "21:00",
+      "topic": "The man who planted a forest on a barren island for 40 years",
+      "hook": "One man planted a tree every single day for forty years.",
+      "facts": "Jadav Payeng in Assam, India began planting bamboo and trees on a barren sandbar of the Brahmaputra River in 1979 when he was 16; over four decades his hand-planted Molai forest grew to about 550 hectares (1,360 acres), now home to Bengal tigers, Indian rhinoceroses, deer and over 100 elephants",
+      "format": "short story",
+      "engine": "studio",
+      "mode": "trend"
+    }
+  ]
+}
