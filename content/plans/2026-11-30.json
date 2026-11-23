@@ -164,3 +164,24 @@
       "format": "jokes",
       "engine": "studio",
       "mode": "trend"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-03",
+      "slot": "21:00",
+      "topic": "Top 5 accidental inventions we use every day",
+      "hook": "The microwave oven was invented because a chocolate bar melted in a pocket.",
+      "facts": "1) Microwave oven: Percy Spencer in 1945 noticed a radar magnetron melted a snack bar in his pocket; 2) Post-it Notes: Spencer Silver in 1968 accidentally made a weak adhesive at 3M, and Art Fry used it for bookmarks; 3) Velcro: George de Mestral in 1941 examined burdock burrs stuck to his dog's fur; 4) Penicillin: Alexander Fleming in 1928 found mould killing bacteria in a petri dish; 5) Pacemaker: Wilson Greatbatch in 1956 reached into a box and installed the wrong resistor size",
+      "format": "top 5 list",
+      "engine": "studio",
+      "mode": "trend"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-04",
+      "slot": "07:30",
+      "topic": "How your phone knows which way is up",
+      "hook": "Inside your phone is a microscopic spring that feels gravity.",
+      "facts": "A MEMS accelerometer is etched into silicon; microscopic movable plates shift slightly when you tilt or shake the phone; the chip measures the tiny change in capacitance between the plates to rotate your screen or count your footsteps",
+      "format": "how it works",
+      "engine": "studio",
