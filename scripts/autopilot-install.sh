@@ -30,3 +30,6 @@ cat > "$PLIST" <<PL
   <key>ProcessType</key><string>Interactive</string>
   <key>StandardOutPath</key><string>$ROOT/.cache/gui/server.log</string>
   <key>StandardErrorPath</key><string>$ROOT/.cache/gui/server.log</string>
+</dict>
+</plist>
+PL
