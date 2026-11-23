@@ -467,6 +467,19 @@
       "id": "c0045",
       "mode": "trend",
       "planned": true,
+      "slot": "21:00",
+      "status": "planned",
+      "topic": "The Christmas Truce of 1914"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-03",
+      "engine": "studio",
+      "facts": "5 original, clean science and nature wordplay jokes (write fresh; keep every setup under 8 words)",
+      "format": "jokes",
+      "hook": "Never trust an atom. You know why.",
+      "id": "c0046",
+      "mode": "trend",
     }
   ],
   "next": 44
