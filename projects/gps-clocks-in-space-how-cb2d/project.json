@@ -1,0 +1,12 @@
+{
+  "id": "gps-clocks-in-space-how-cb2d",
+  "mode": "explainer",
+  "format": "vertical",
+  "fps": 30,
+  "theme": "aurora",
+  "style": "cinematic",
+  "voice": {
+    "timesteps": 10,
+    "clone": "fast"
+  },
+  "music": {
