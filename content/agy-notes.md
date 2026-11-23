@@ -17,3 +17,13 @@ quality **Draft** first). The job API is `POST /api/jobs` with the same fields (
 3. **Cues.** Every bullet/diagram `cue` must be a word from that scene's `say` (video 1: all OK).
 4. **Hook.** The first scene must say the surprise in under 3 s (video 1: OK).
 5. **Look.** It picks a palette and style itself. Vary them across the week so the feed doesn't look repetitive.
+6. Then run the draft, `vs sheet <id> --draft`, look at the PNG, and only then run the final with the cloned voice.
+
+## Brief template that works
+```
+<Topic>. CHANNEL: inspiring tech for everyone (non-tech viewers must follow every word).
+Length 30-40 s, 7-8 scenes, 8-16 words per line. Scene 1 hook under 3 s: "<hook>".
+Facts (use these, no other numbers): <facts>.
+One everyday analogy. Visuals: title, stat, diagram, bullets, at most one scene3d, outro.
+End on an inspiring line + "Follow for the magic hiding in your everyday tech". Caption with 3-5 hashtags.
+```
