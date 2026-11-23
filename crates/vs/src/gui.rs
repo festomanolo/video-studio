@@ -555,7 +555,6 @@ fn start_create(st: &S, b: &Value) -> Result<String> {
     if engine != "studio" {
         return start_film(st, &engine, &project, &prompt, b, false);
     }
-    let project = slug(&prompt);
     let id = new_job(st, "create", &project, &prompt, draft);
     let st2 = st.clone();
     let b = b.clone();
