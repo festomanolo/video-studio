@@ -22,3 +22,15 @@
         "kicker": "EVERYDAY MAGIC",
         "title": "Clocks in Space",
         "subtitle": "How your phone actually finds you"
+      }
+    },
+    {
+      "say": "Thirty-one satellites, two thousand times higher than a plane, broadcast the exact time from atomic clocks.",
+      "visual": {
+        "type": "scene3d",
+        "preset": "globe",
+        "kicker": "20,000 KM UP",
+        "title": "31 Atomic Clocks",
+        "subtitle": "Broadcasting time across Earth"
+      }
+    },
