@@ -506,6 +506,18 @@
       "facts": "4 fresh would-you-rather dilemmas about mildly annoying everyday situations, clean and relatable (write fresh)",
       "format": "would you rather",
       "hook": "Every choice here feels harmless until you think about it.",
+      "id": "c0048",
+      "mode": "trend",
+      "planned": true,
+      "slot": "12:00",
+      "status": "planned",
+      "topic": "Would you rather: everyday inconveniences"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-04",
+      "engine": "cinematic",
+      "facts": "Grey wolves were absent from Yellowstone National Park for nearly 70 years before 14 wolves were reintroduced in 1995 (and 17 more in 1996); elk stopped lingering along bare riverbanks; willow and aspen trees grew back, beavers returned to build dams, and stabilized riverbanks reduced erosion",
     }
   ],
   "next": 44
