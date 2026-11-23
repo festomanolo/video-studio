@@ -24,6 +24,10 @@ const INDEX: &str = include_str!("../gui/index.html");
 const APP_JS: &str = include_str!("../gui/app.js");
 const APP_CSS: &str = include_str!("../gui/app.css");
 const SKILLS_JS: &str = include_str!("../gui/skills.js");
+const CALENDAR_JS: &str = include_str!("../gui/calendar.js");
+
+#[path = "autopilot.rs"]
+mod autopilot;
 
 #[derive(Clone, serde::Serialize, serde::Deserialize)]
 struct Event {
