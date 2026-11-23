@@ -5,3 +5,6 @@
 # Waking a sleeping Mac before the window needs admin rights once (optional):
 #   sudo pmset repeat wakeorpoweron MTWRFSU 00:55:00
 set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+LABEL=com.videostudio.gui
+PLIST="$HOME/Library/LaunchAgents/$LABEL.plist"
