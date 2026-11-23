@@ -253,38 +253,38 @@
       "id": "c0025",
       "slot": "07:30",
       "status": "planned",
-   "facts": "computational photography: several frames merged (HDR, Night mode)",
-   "status": "planned"
-  },
-  {
-   "id": "c0026",
-   "channel": "tech",
-   "date": "2026-12-07",
-   "slot": "19:30",
-   "topic": "Mindset: curiosity is the skill",
-   "hook": "You don't need to be a genius. You need to ask how.",
-   "facts": "inspiring; links back to the series",
-   "status": "planned"
-  },
-  {
-   "id": "c0027",
-   "channel": "tech",
-   "date": "2026-12-08",
-   "slot": "07:30",
-   "topic": "Quiz: week 2",
-   "hook": "Bet you can't get the last one.",
-   "facts": "3 `quiz` scenes from videos 15-25",
-   "status": "planned",
-   "mode": "trend"
-  },
-  {
-   "id": "c0028",
-   "channel": "tech",
-   "date": "2026-12-08",
-   "slot": "19:30",
-   "topic": "Open slot: this week's tech news, explained simply",
-   "hook": "from `vs trends` or the news",
-   "facts": "only checked facts; for example, a big AI launch explained for your parents",
+      "topic": "Why your phone camera is a computer"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-07",
+      "facts": "inspiring; links back to the series",
+      "hook": "You don't need to be a genius. You need to ask how.",
+      "id": "c0026",
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "Mindset: curiosity is the skill"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-08",
+      "facts": "3 `quiz` scenes from videos 15-25",
+      "hook": "Bet you can't get the last one.",
+      "id": "c0027",
+      "mode": "trend",
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "Quiz: week 2"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-08",
+      "facts": "only checked facts; for example, a big AI launch explained for your parents",
+      "hook": "from `vs trends` or the news",
+      "id": "c0028",
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "Open slot: this week's tech news, explained simply"
    "status": "planned"
   },
   {
