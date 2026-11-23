@@ -18,3 +18,24 @@
       "topic": "Billions of switches smaller than a virus",
       "hook": "Inside your pocket are billions of switches smaller than a virus.",
       "facts": "A modern smartphone chip holds over 15 billion transistors; features are measured in nanometres (billionths of a metre); a human hair is about 80,000 to 100,000 nanometres wide; the first microprocessor, the Intel 4004 in 1971, had just 2,300 transistors",
+      "format": "mind-blowing scale",
+      "engine": "studio",
+      "mode": "explainer"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-11-30",
+      "slot": "12:00",
+      "topic": "Clever coffee and morning jokes",
+      "hook": "Do not talk to me until this video finishes.",
+      "facts": "5 original, kind one-liner jokes about morning routines, alarm clocks and coffee (write fresh; pause one beat after each punchline)",
+      "format": "jokes",
+      "engine": "studio",
+      "mode": "trend"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-11-30",
+      "slot": "21:00",
+      "topic": "Why flamingos are born grey, not pink",
+      "hook": "Flamingos are not actually born pink.",
