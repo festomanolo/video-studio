@@ -30,38 +30,38 @@
       "facts": "Face ID projects ~30,000 infrared dots; builds a depth map; the math stays on the device",
       "hook": "Your phone sprays your face with invisible dots.",
       "id": "c0003",
-   "topic": "How your phone recognises your face",
-   "hook": "Your phone sprays your face with invisible dots.",
-   "facts": "Face ID projects ~30,000 infrared dots; builds a depth map; the math stays on the device",
-   "status": "planned"
-  },
-  {
-   "id": "c0004",
-   "channel": "tech",
-   "date": "2026-11-26",
-   "slot": "19:30",
-   "topic": "Your phone vs the Moon landing",
-   "hook": "The computer that landed humans on the Moon is weaker than your phone's charger chip.",
-   "facts": "Apollo Guidance Computer ~4 KB RAM (2,048 words), ~0.043 MHz; women like Margaret Hamilton wrote the software",
-   "status": "planned"
-  },
-  {
-   "id": "c0005",
-   "channel": "tech",
-   "date": "2026-11-27",
-   "slot": "07:30",
-   "topic": "QR codes can survive damage",
-   "hook": "You can tear a QR code and it still works.",
-   "facts": "Reed-Solomon error correction; level H recovers ~30% damage; invented 1994 by Denso Wave to track car parts",
-   "status": "planned"
-  },
-  {
-   "id": "c0006",
-   "channel": "tech",
-   "date": "2026-11-27",
-   "slot": "19:30",
-   "topic": "Why Wi-Fi is a radio",
-   "hook": "Your Wi-Fi is a radio station that only plays to you.",
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "How your phone recognises your face"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-11-26",
+      "facts": "Apollo Guidance Computer ~4 KB RAM (2,048 words), ~0.043 MHz; women like Margaret Hamilton wrote the software",
+      "hook": "The computer that landed humans on the Moon is weaker than your phone's charger chip.",
+      "id": "c0004",
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "Your phone vs the Moon landing"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-11-27",
+      "facts": "Reed-Solomon error correction; level H recovers ~30% damage; invented 1994 by Denso Wave to track car parts",
+      "hook": "You can tear a QR code and it still works.",
+      "id": "c0005",
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "QR codes can survive damage"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-11-27",
+      "facts": "2.4 / 5 GHz radio waves; same family as light, different colour; microwaves also use 2.4 GHz",
+      "hook": "Your Wi-Fi is a radio station that only plays to you.",
+      "id": "c0006",
+      "slot": "19:30",
+      "status": "planned",
    "facts": "2.4 / 5 GHz radio waves; same family as light, different colour; microwaves also use 2.4 GHz",
    "status": "planned"
   },
