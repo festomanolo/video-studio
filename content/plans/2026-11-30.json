@@ -102,3 +102,23 @@
     {
       "channel": "tech",
       "date": "2026-12-02",
+      "slot": "19:30",
+      "topic": "DNA storage: a data centre in a coffee mug",
+      "hook": "Every movie ever made could fit inside a sugar cube of DNA.",
+      "facts": "Scientists encode binary 0s and 1s into the four DNA bases A, C, G and T; one gram of DNA can theoretically store up to 215 petabytes (215 million gigabytes); kept cool and dry inside synthetic fossils, DNA data can last thousands of years without electricity",
+      "format": "future",
+      "engine": "studio",
+      "mode": "explainer"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-02",
+      "slot": "12:00",
+      "topic": "Quiz: solar system surprises",
+      "hook": "Which planet spins backwards? Most people guess wrong.",
+      "facts": "3 quiz questions: 1) Hottest planet in our solar system (Venus, about 465 degrees Celsius due to its thick carbon dioxide atmosphere, hotter than Mercury); 2) Planet that rotates clockwise/retrograde (Venus); 3) Planet with the volcano Olympus Mons (Mars, about 21.9 kilometres high)",
+      "format": "quiz",
+      "engine": "studio",
+      "mode": "trend"
+    },
+    {
