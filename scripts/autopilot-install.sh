@@ -33,3 +33,6 @@ cat > "$PLIST" <<PL
 </dict>
 </plist>
 PL
+launchctl bootstrap "gui/$(id -u)" "$PLIST"
+sleep 3
+curl -s -m 5 http://127.0.0.1:4317/api/health >/dev/null && echo "Video Studio is running: http://127.0.0.1:4317 (Calendar tab)" || echo "started; check $ROOT/.cache/gui/server.log"
