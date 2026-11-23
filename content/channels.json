@@ -1,0 +1,38 @@
+{
+  "_doc": "Channels the autopilot makes videos for. Edited in the GUI (Calendar tab -> Channels). Per item, the calendar can override engine/mode/format. brief = rules sent to the writer agent for every video of the channel; formats = what the weekly planner rotates through; weekly = extra planner rules.",
+  "channels": [
+    {
+      "id": "tech",
+      "name": "Everyday Tech Magic",
+      "color": "#5ee6c1",
+      "account": "main Instagram / TikTok (your face)",
+      "engine": "studio",
+      "mode": "explainer",
+      "avatar": true,
+      "format": "vertical",
+      "language": "English",
+      "agent": "antigravity",
+      "slots": ["07:30", "19:30"],
+      "brief": "CHANNEL: inspiring tech for everyone, fronted by the owner's avatar and cloned voice. Non-tech viewers must follow every word: plain words, no jargon, one everyday analogy. Length 30-40 s, 7-8 scenes, 8-16 spoken words per line. Scene 1 says the surprising hook in under 3 s. Use ONLY the numbers given under Facts; invent no other figures or comparisons. In `stat` values spell units out (\"38\" + label \"millionths of a second\"), never symbols like μ: the display fonts are all caps. Visuals: title, stat, diagram, bullets, at most one scene3d, outro. End on an inspiring line plus \"Follow for the magic hiding in your everyday tech\". Caption with 3-5 hashtags. Vary theme and style from video to video.",
+      "formats": ["how it works", "mind-blowing scale", "history of tech", "future", "mindset (you can do this too)", "quiz recap"],
+      "weekly": "07:30 = how ordinary tech works (a quick 'whoa'); 19:30 = scale, history or the future, ending on an inspiring idea. Saturday 19:30 = mindset video. Sunday 07:30 = a quiz recap of the week (mode trend, quiz scenes). One slot a week may explain a big tech news story simply."
+    },
+    {
+      "id": "mix",
+      "name": "Daily Mix (faceless)",
+      "color": "#ff9f5a",
+      "account": "second Instagram (faceless growth account)",
+      "engine": "studio",
+      "mode": "trend",
+      "avatar": false,
+      "format": "vertical",
+      "language": "English",
+      "agent": "antigravity",
+      "slots": ["12:00", "21:00"],
+      "options": { "length": "short" },
+      "brief": "CHANNEL: faceless entertainment for everyone: jokes, quizzes, would-you-rather, surprising facts, short stories and mini documentaries. Hook in the first 1.5 s. 15-35 s for trend formats, 60-90 s for documentaries. Write everything fresh: never copy jokes, posts or comments from anywhere. Keep it kind: no jokes about religion, ethnicity, disability or real private people. Use ONLY the facts given; invent no numbers, names or dates. Caption with 3-5 hashtags and a question that invites comments.",
+      "formats": ["jokes", "quiz", "would you rather", "did you know facts", "mini documentary", "top 5 list", "short story"],
+      "weekly": "12:00 = a light format (jokes, would you rather, quiz). 21:00 = something to watch till the end (facts, short story, top 5). Two mini documentaries a week (engine cinematic, vertical) on well-documented history or nature."
+    }
+  ]
+}
