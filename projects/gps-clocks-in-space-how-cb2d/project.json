@@ -34,3 +34,15 @@
         "subtitle": "Broadcasting time across Earth"
       }
     },
+    {
+      "say": "Your phone never sends a single signal back to space. It just listens.",
+      "visual": {
+        "type": "diagram",
+        "title": "One-Way Listen",
+        "nodes": [
+          {
+            "id": "sat",
+            "label": "31 Satellites",
+            "sub": "broadcast time",
+            "cue": "signal"
+          },
