@@ -3,3 +3,5 @@
 #   scripts/autopilot-install.sh            install / reload
 #   scripts/autopilot-install.sh remove     uninstall
 # Waking a sleeping Mac before the window needs admin rights once (optional):
+#   sudo pmset repeat wakeorpoweron MTWRFSU 00:55:00
+set -euo pipefail
