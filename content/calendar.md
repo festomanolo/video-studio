@@ -1,5 +1,9 @@
 # Channel calendar: "The magic in your everyday tech"
 
+> The live calendar is now `content/calendar.json`, edited in the GUI (Calendar tab) and filled every Saturday night by the
+> weekly planner. This file is the original 2-week plan and the reasoning behind the niche; channel rules live in
+> `content/channels.json`.
+
 **Niche:** inspiring tech for everyone. Each video shows something ordinary (a phone, Wi-Fi, a QR code) and
 reveals the clever idea behind it, then ends on a line that makes the viewer feel bigger. Non-tech viewers must
 follow every word.
