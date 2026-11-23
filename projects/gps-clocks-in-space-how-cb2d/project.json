@@ -118,3 +118,16 @@
         "type": "stat",
         "value": "10 km",
         "label": "daily GPS drift without relativity",
+        "sub": "6+ miles off by bedtime"
+      }
+    },
+    {
+      "say": "The most ordinary thing in your pocket is powered by Einstein. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "type": "outro",
+        "title": "Powered by Einstein.",
+        "cta": "Follow for the magic hiding in your everyday tech"
+      }
+    }
+  ]
+}
