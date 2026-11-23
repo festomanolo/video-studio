@@ -31,3 +31,12 @@ Facts (use these, no other numbers): <facts>.
 One everyday analogy. Visuals: title, stat, diagram, bullets, at most one scene3d, outro.
 End on an inspiring line + "Follow for the magic hiding in your everyday tech". Caption with 3-5 hashtags.
 ```
+
+## Weekly planner (Calendar tab → "Plan next week now", or automatic on the planning night)
+First run (week of 2026-11-30): it filled exactly the 10 empty slots, with a good mix of formats and mostly correct facts. What I fixed:
+- A quiz where two of the three answers were the same (Venus), and one question had two right answers (Uranus also spins backwards).
+  Check that quiz questions have one clear answer each and different answers.
+- A popular science story stated as settled fact (Yellowstone wolves "changed the rivers", which scientists still debate). Add a note
+  telling the writer to say "many scientists think" for claims like that.
+- Spend 5 minutes every Sunday reading next week's items in the Calendar tab. That is your quality gate: the autopilot
+  makes whatever is planned.
