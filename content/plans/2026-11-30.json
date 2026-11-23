@@ -81,3 +81,24 @@
       "channel": "mix",
       "date": "2026-12-01",
       "slot": "21:00",
+      "topic": "Shackleton's impossible survival in Antarctica",
+      "hook": "Trapped in Antarctic ice for over a year, not a single man died.",
+      "facts": "Ernest Shackleton's ship Endurance was trapped in Antarctic pack ice in January 1915 and sank in November 1915; 28 crew members camped on drifting ice for months, rowed lifeboats to Elephant Island, and Shackleton with 5 men sailed the 7-metre lifeboat James Caird 1,300 kilometres across the Southern Ocean to South Georgia; all 28 men were rescued in August 1916",
+      "format": "mini documentary",
+      "engine": "cinematic",
+      "mode": "trend"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-02",
+      "slot": "07:30",
+      "topic": "How wireless charging sends power through air",
+      "hook": "Electricity jumps from the pad into your phone without a plug.",
+      "facts": "Uses electromagnetic induction; a copper coil in the charging pad creates an alternating magnetic field; a second coil inside the phone turns that magnetic field back into electrical current for the battery; only works across a few millimetres",
+      "format": "how it works",
+      "engine": "studio",
+      "mode": "explainer"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-02",
