@@ -480,6 +480,19 @@
       "hook": "Never trust an atom. You know why.",
       "id": "c0046",
       "mode": "trend",
+      "planned": true,
+      "slot": "12:00",
+      "status": "planned",
+      "topic": "Science jokes that actually make sense"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-03",
+      "engine": "studio",
+      "facts": "1) Microwave oven: Percy Spencer in 1945 noticed a radar magnetron melted a snack bar in his pocket; 2) Post-it Notes: Spencer Silver in 1968 accidentally made a weak adhesive at 3M, and Art Fry used it for bookmarks; 3) Velcro: George de Mestral in 1941 examined burdock burrs stuck to his dog's fur; 4) Penicillin: Alexander Fleming in 1928 found mould killing bacteria in a petri dish; 5) Pacemaker: Wilson Greatbatch in 1956 reached into a box and installed the wrong resistor size",
+      "format": "top 5 list",
+      "hook": "The microwave oven was invented because a chocolate bar melted in a pocket.",
+      "id": "c0047",
     }
   ],
   "next": 44
