@@ -107,7 +107,7 @@
       "say": "Up in weak gravity, Einstein's relativity makes satellite clocks tick thirty-eight microseconds fast every single day.",
       "visual": {
         "type": "stat",
-        "value": "38 μs",
+        "value": "38",
         "label": "faster every day in orbit",
         "sub": "Einstein's relativity in action"
       }
