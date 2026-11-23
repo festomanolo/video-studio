@@ -442,6 +442,18 @@
       "slot": "21:00",
       "status": "planned",
       "topic": "Top 5 sounds that changed history (facts)"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-02",
+      "engine": "studio",
+      "facts": "3 quiz questions: 1) Hottest planet (Venus, about 465 degrees Celsius, hotter than Mercury because of its thick carbon dioxide atmosphere); 2) Largest volcano in the solar system (Olympus Mons on Mars, about 22 km high, nearly 3 times Everests height); 3) How many Earths fit inside the Sun (about 1.3 million)",
+      "format": "quiz",
+      "hook": "Only 1 in 10 get all three right.",
+      "id": "c0044",
+      "mode": "trend",
+      "planned": true,
+      "slot": "12:00",
     }
   ],
   "next": 44
