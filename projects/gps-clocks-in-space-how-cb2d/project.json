@@ -46,3 +46,15 @@
             "sub": "broadcast time",
             "cue": "signal"
           },
+          {
+            "id": "air",
+            "label": "Radio Wave",
+            "sub": "speed of light",
+            "cue": "space"
+          },
+          {
+            "id": "phone",
+            "label": "Your Phone",
+            "sub": "only listens",
+            "cue": "listens"
+          }
