@@ -20,3 +20,6 @@ cat > "$PLIST" <<PL
   <key>Label</key><string>$LABEL</string>
   <key>ProgramArguments</key><array><string>$ROOT/scripts/vs</string><string>gui</string><string>--no-open</string></array>
   <key>WorkingDirectory</key><string>$ROOT</string>
+  <key>EnvironmentVariables</key><dict>
+    <key>PATH</key><string>$HOME/.local/bin:$HOME/.cargo/bin:$HOME/.opencode/bin:/usr/local/bin:/opt/local/bin:/Library/Frameworks/Python.framework/Versions/3.12/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    <key>HOME</key><string>$HOME</string>
