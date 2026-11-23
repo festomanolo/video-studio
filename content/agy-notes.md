@@ -7,3 +7,13 @@ quality **Draft** first). The job API is `POST /api/jobs` with the same fields (
 - agy needs a Google login once: run `~/.local/bin/antigravity` in Terminal and sign in. Headless runs can't log in, so they time out after 60 s.
 - agy talks to Google's servers. On a shaky connection it retries by itself (`cli.log`: "Run: attempt N failed"). Sometimes it ends with "Antigravity stopped: ERROR"
   even after it has written the file. The GUI still carries on when `project.json` is valid, so check the file rather than trusting that error.
+- Log: `~/.gemini/antigravity-cli/cli.log`.
+
+## Review checklist (agy's script, before the final render)
+1. **Numbers it made up.** Anything you didn't give it in the brief is suspect.
+   - Video 1: it wrote "thirty times higher than a plane". Satellites are at 20,000 km and planes at about 10 km, so it's **2,000×**. Fixed by hand.
+   - Lesson: put every number in the brief (the calendar's "Facts to use" column) and tell it "use no other numbers".
+2. **Line length.** The skill says 8-16 spoken words. agy wrote a 22-word line. Long lines feel rushed and the captions get crowded.
+3. **Cues.** Every bullet/diagram `cue` must be a word from that scene's `say` (video 1: all OK).
+4. **Hook.** The first scene must say the surprise in under 3 s (video 1: OK).
+5. **Look.** It picks a palette and style itself. Vary them across the week so the feed doesn't look repetitive.
