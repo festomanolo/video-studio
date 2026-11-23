@@ -1,35 +1,35 @@
 {
- "_doc": "Planned videos per channel. Written by vs gui (Calendar tab, autopilot, weekly planner). status: planned | making | ready | failed | skipped.",
- "next": 43,
- "items": [
-  {
-   "id": "c0001",
-   "channel": "tech",
-   "date": "2026-11-25",
-   "slot": "07:30",
-   "topic": "GPS: clocks in space",
-   "hook": "Right now, your phone is listening to clocks floating in space.",
-   "facts": "~31 satellites, ~20,000 km up, atomic clocks; phone only listens; needs 4; relativity ~38 µs/day, ~10 km/day error if uncorrected",
-   "status": "making",
-   "project": "gps-clocks-in-space-how-cb2d",
-   "engine": "studio",
-   "note": "made by hand while supervising agy"
-  },
-  {
-   "id": "c0002",
-   "channel": "tech",
-   "date": "2026-11-25",
-   "slot": "19:30",
-   "topic": "The internet lives under the ocean",
-   "hook": "Your messages don't fly through the sky. They swim.",
-   "facts": "~99% of intercontinental data goes through undersea cables; ~1.4 million km of cable; about garden-hose thick in deep water",
-   "status": "planned"
-  },
-  {
-   "id": "c0003",
-   "channel": "tech",
-   "date": "2026-11-26",
-   "slot": "07:30",
+  "_doc": "Planned videos per channel. Written by vs gui (Calendar tab, autopilot, weekly planner). status: planned | making | ready | failed | skipped.",
+  "items": [
+    {
+      "channel": "tech",
+      "date": "2026-11-25",
+      "engine": "studio",
+      "facts": "~31 satellites, ~20,000 km up, atomic clocks; phone only listens; needs 4; relativity ~38 µs/day, ~10 km/day error if uncorrected",
+      "hook": "Right now, your phone is listening to clocks floating in space.",
+      "id": "c0001",
+      "note": "made by hand while supervising agy",
+      "project": "gps-clocks-in-space-how-cb2d",
+      "slot": "07:30",
+      "status": "making",
+      "topic": "GPS: clocks in space"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-11-25",
+      "facts": "~99% of intercontinental data goes through undersea cables; ~1.4 million km of cable; about garden-hose thick in deep water",
+      "hook": "Your messages don't fly through the sky. They swim.",
+      "id": "c0002",
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "The internet lives under the ocean"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-11-26",
+      "facts": "Face ID projects ~30,000 infrared dots; builds a depth map; the math stays on the device",
+      "hook": "Your phone sprays your face with invisible dots.",
+      "id": "c0003",
    "topic": "How your phone recognises your face",
    "hook": "Your phone sprays your face with invisible dots.",
    "facts": "Face ID projects ~30,000 infrared dots; builds a depth map; the math stays on the device",
