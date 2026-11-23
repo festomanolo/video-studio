@@ -60,3 +60,24 @@
       "date": "2026-12-01",
       "slot": "19:30",
       "topic": "Why Bluetooth is named after a Viking king",
+      "hook": "Your wireless earbuds are named after a tenth-century Viking king.",
+      "facts": "Named after King Harald Bluetooth Gormsson of Denmark and Norway, who united Danish tribes in the 900s; engineer Jim Kardach at Intel proposed Bluetooth as a codename in 1997 because the radio standard united phones and computers; the Bluetooth logo combines the Younger Futhark runes Hagall and Bjarkan, Harald's initials",
+      "format": "history of tech",
+      "engine": "studio",
+      "mode": "explainer"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-01",
+      "slot": "12:00",
+      "topic": "Would you rather: time travel edition",
+      "hook": "Would you go back ten years or jump forward ten years?",
+      "facts": "4 fresh would-you-rather time-travel dilemmas with a twist on each choice (write fresh)",
+      "format": "would you rather",
+      "engine": "studio",
+      "mode": "trend"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-01",
+      "slot": "21:00",
