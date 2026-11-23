@@ -413,36 +413,36 @@
       "channel": "mix",
       "date": "2026-11-30",
       "engine": "cinematic",
-   "date": "2026-11-30",
-   "slot": "21:00",
-   "topic": "Why the Leaning Tower of Pisa never fell",
-   "hook": "It started leaning before it was even finished.",
-   "facts": "construction began 1173, leaning by 1178 (soft soil); built over ~199 years; closed 1990-2001 while engineers removed soil under the high side, straightening it by about 45 cm; expected to stay stable for at least 200 years",
-   "format": "mini documentary",
-   "status": "planned",
-   "engine": "cinematic"
-  },
-  {
-   "id": "c0041",
-   "channel": "mix",
-   "date": "2026-12-01",
-   "slot": "12:00",
-   "topic": "Jokes only introverts will get",
-   "hook": "If you've ever faked a phone call, this is for you.",
-   "facts": "5 original, kind jokes about introvert life (write fresh)",
-   "format": "jokes",
-   "status": "planned"
-  },
-  {
-   "id": "c0042",
-   "channel": "mix",
-   "date": "2026-12-01",
-   "slot": "21:00",
-   "topic": "Top 5 sounds that changed history (facts)",
-   "hook": "One beep scared the whole world.",
-   "facts": "1957 Sputnik's beep; 1876 first telephone call by Alexander Graham Bell ('Mr. Watson, come here'); 1877 Edison's phonograph recorded 'Mary had a little lamb'; 1969 Armstrong's 'one small step'; 1992 the first text message 'Merry Christmas'",
-   "format": "top 5 list",
-   "status": "planned"
-  }
- ]
+      "facts": "construction began 1173, leaning by 1178 (soft soil); built over ~199 years; closed 1990-2001 while engineers removed soil under the high side, straightening it by about 45 cm; expected to stay stable for at least 200 years",
+      "format": "mini documentary",
+      "hook": "It started leaning before it was even finished.",
+      "id": "c0040",
+      "slot": "21:00",
+      "status": "planned",
+      "topic": "Why the Leaning Tower of Pisa never fell"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-01",
+      "facts": "5 original, kind jokes about introvert life (write fresh)",
+      "format": "jokes",
+      "hook": "If you've ever faked a phone call, this is for you.",
+      "id": "c0041",
+      "slot": "12:00",
+      "status": "planned",
+      "topic": "Jokes only introverts will get"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-01",
+      "facts": "1957 Sputnik's beep; 1876 first telephone call by Alexander Graham Bell ('Mr. Watson, come here'); 1877 Edison's phonograph recorded 'Mary had a little lamb'; 1969 Armstrong's 'one small step'; 1992 the first text message 'Merry Christmas'",
+      "format": "top 5 list",
+      "hook": "One beep scared the whole world.",
+      "id": "c0042",
+      "slot": "21:00",
+      "status": "planned",
+      "topic": "Top 5 sounds that changed history (facts)"
+    }
+  ],
+  "next": 44
 }
