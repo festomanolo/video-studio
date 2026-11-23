@@ -557,6 +557,19 @@
       "topic": "Crows remember human faces and hold grudges for years"
     },
     {
+      "channel": "mix",
+      "date": "2026-12-06",
+      "engine": "studio",
+      "facts": "5 original, wholesome animal puns and one-liners for all ages (write fresh; pause one beat after each punchline)",
+      "format": "jokes",
+      "hook": "What do you call a sleeping dinosaur? Wait for it.",
+      "id": "c0052",
+      "mode": "trend",
+      "planned": true,
+      "slot": "12:00",
+      "status": "planned",
+      "topic": "Animal jokes that are ridiculously wholesome"
+    },
     }
   ],
   "next": 44
