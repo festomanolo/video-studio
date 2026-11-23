@@ -570,6 +570,19 @@
       "status": "planned",
       "topic": "Animal jokes that are ridiculously wholesome"
     },
+    {
+      "channel": "mix",
+      "date": "2026-12-06",
+      "engine": "studio",
+      "facts": "Jadav Payeng in Assam, India began planting bamboo and trees on a barren sandbar of the Brahmaputra River in 1979 when he was 16; over four decades his hand-planted Molai forest grew to about 550 hectares (1,360 acres), now home to Bengal tigers, Indian rhinoceroses, deer and over 100 elephants",
+      "format": "short story",
+      "hook": "One man planted a tree every single day for forty years.",
+      "id": "c0053",
+      "mode": "trend",
+      "planned": true,
+      "slot": "21:00",
+      "status": "planned",
+      "topic": "The man who planted a forest on a barren island for 40 years"
     }
   ],
   "next": 44
