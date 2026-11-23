@@ -13,3 +13,5 @@ if [ "${1:-}" = remove ]; then rm -f "$PLIST"; echo "removed $LABEL"; exit 0; fi
 pkill -f "target/release/vs gui" 2>/dev/null || true
 mkdir -p "$ROOT/.cache/gui" "$HOME/Library/LaunchAgents"
 cat > "$PLIST" <<PL
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
