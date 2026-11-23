@@ -253,6 +253,15 @@ fn handle(st: &S, mut req: Request) -> Result<()> {
         (Method::Get, ["app.js"]) => text_resp(APP_JS, "text/javascript; charset=utf-8"),
         (Method::Get, ["app.css"]) => text_resp(APP_CSS, "text/css; charset=utf-8"),
         (Method::Get, ["skills.js"]) => text_resp(SKILLS_JS, "text/javascript; charset=utf-8"),
+        (Method::Get, ["calendar.js"]) => text_resp(CALENDAR_JS, "text/javascript; charset=utf-8"),
+        (Method::Get, ["api", "calendar"]) => json_resp(&autopilot::api_get(st), 200),
+        (Method::Post, ["api", "calendar", rest @ ..]) => {
+            let b = body_json(&mut req)?;
+            match autopilot::api_post(st, rest, &b) {
+                Ok(v) => json_resp(&v, 200),
+                Err(e) => err(format!("{e:#}"), 400),
+            }
+        }
         (Method::Get, ["files", rest @ ..]) => return serve_file(st, req, &rest.join("/")),
 
         (Method::Get, ["api", "health"]) => json_resp(&health(st), 200),
