@@ -39,3 +39,24 @@
       "slot": "21:00",
       "topic": "Why flamingos are born grey, not pink",
       "hook": "Flamingos are not actually born pink.",
+      "facts": "Flamingo chicks hatch with grey or white feathers; their pink colour comes from beta-carotene and carotenoid pigments in the algae and brine shrimp they eat; without that diet in captivity, their feathers fade back toward pale white",
+      "format": "did you know facts",
+      "engine": "studio",
+      "mode": "trend"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-01",
+      "slot": "07:30",
+      "topic": "How songs recognise themselves in seconds",
+      "hook": "Your phone can name a song in noisy traffic in three seconds.",
+      "facts": "Audio recognition apps turn sound into a spectrogram (time versus frequency); they pick only the loudest peak frequencies to make a compact audio fingerprint like a constellation map; background chatter rarely hides those highest peaks",
+      "format": "how it works",
+      "engine": "studio",
+      "mode": "explainer"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-01",
+      "slot": "19:30",
+      "topic": "Why Bluetooth is named after a Viking king",
