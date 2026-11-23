@@ -454,6 +454,19 @@
       "mode": "trend",
       "planned": true,
       "slot": "12:00",
+      "status": "planned",
+      "topic": "Quiz: solar system surprises"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-02",
+      "engine": "studio",
+      "facts": "December 1914 on the Western Front of World War I in Flanders; British and German soldiers stopped firing on Christmas Eve; they sang carols across No Man's Land including Stille Nacht (Silent Night), exchanged small gifts like buttons and chocolate, and even kicked footballs together before returning to the trenches",
+      "format": "short story",
+      "hook": "On Christmas Eve, soldiers climbed out of their trenches to shake hands.",
+      "id": "c0045",
+      "mode": "trend",
+      "planned": true,
     }
   ],
   "next": 44
