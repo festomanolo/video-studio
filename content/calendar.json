@@ -518,6 +518,19 @@
       "date": "2026-12-04",
       "engine": "cinematic",
       "facts": "Grey wolves were absent from Yellowstone National Park for nearly 70 years before 14 wolves were reintroduced in 1995 (and 17 more in 1996); elk stopped lingering along bare riverbanks; willow and aspen trees grew back, beavers returned to build dams, and stabilized riverbanks reduced erosion",
+      "format": "mini documentary",
+      "hook": "Fourteen wolves came back to a park, and the whole valley started to change.",
+      "id": "c0049",
+      "mode": "trend",
+      "notes": "Scientists still debate how much of the change was the wolves (rivers and willows also depend on rain, beavers and elk hunting by people). Say many scientists think for the river and tree effects, and end on how one species can matter more than we expect; dont state the rivers claim as settled fact.",
+      "planned": true,
+      "slot": "21:00",
+      "status": "planned",
+      "topic": "How wolves changed the rivers of Yellowstone"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-05",
     }
   ],
   "next": 44
