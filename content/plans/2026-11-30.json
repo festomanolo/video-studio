@@ -268,3 +268,24 @@
       "channel": "tech",
       "date": "2026-12-06",
       "slot": "07:30",
+      "topic": "Quiz recap: can you pass this week's tech test?",
+      "hook": "Three quick questions from this week. Can you go three for three?",
+      "facts": "3 quiz scenes testing this week's videos: 1) How many transistors are on a modern smartphone chip? (Over 15 billion); 2) Who was Bluetooth named after? (10th-century Viking King Harald Bluetooth); 3) Why was the first webcam built at Cambridge in 1991? (To watch a coffee pot)",
+      "format": "quiz recap",
+      "engine": "studio",
+      "mode": "trend"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-06",
+      "slot": "19:30",
+      "topic": "Computers that calculate with light instead of electricity",
+      "hook": "Future computer chips might run on laser beams instead of electricity.",
+      "facts": "Photonic chips move photons (light) through microscopic waveguides on silicon instead of pushing electrons through copper wires; light produces far less heat than electrical resistance and travels fast, promising huge energy savings for future AI data centres",
+      "format": "future",
+      "engine": "studio",
+      "mode": "explainer"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-06",
