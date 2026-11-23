@@ -1,0 +1,22 @@
+{
+  "id": "ndaga-fijo-30s",
+  "mode": "explainer",
+  "format": "vertical",
+  "fps": 30,
+  "palette": "auto-dark",
+  "style": "cinematic",
+  "avatar": { "style": "none" },
+  "product": { "folder": "ndaga-fijo" },
+  "voice": { "timesteps": 10, "clone": "fast" },
+  "music": { "query": "upbeat electronic", "volume": 0.08 },
+  "caption": "Ndaga Fijo: a Rufus for your Mac. Bootable Windows USB, 7x faster. pip install ndaga-fijo",
+  "scenes": [
+    { "say": "A Windows USB, from a Mac? Used to be impossible.", "visual": { "type": "wall", "title": "Windows USB. On a Mac.", "subtitle": "Used to be impossible" } },
+    { "say": "Meet Ndaga Fijo. A Rufus for your Mac.", "visual": { "type": "scene3d", "preset": "hero", "image": "showcase/ndaga-fijo-main.png", "kicker": "Meet", "title": "Ndaga Fijo" } },
+    { "say": "Seven times faster than balenaEtcher. Etcher, please sit down.", "visual": { "type": "stat", "value": "7x", "label": "faster than balenaEtcher", "sub": "bootable Windows, NTFS" } },
+    { "say": "Pick your ISO, and it selects your drive automatically.", "visual": { "type": "walkthrough", "screen": "screenshot-2026-11-20-at-17-34-50", "steps": [ { "cue": "ISO", "focus": "iso", "label": "Pick your ISO", "action": "click" }, { "cue": "automatically", "focus": "usb drive", "label": "Drive auto-selected", "action": "point" } ] } },
+    { "say": "Set GPT, set NTFS, and hit write.", "visual": { "type": "walkthrough", "screen": "screenshot-2026-11-20-at-17-35-08", "numbered": true, "steps": [ { "cue": "GPT", "focus": "partition scheme", "label": "GPT", "action": "click" }, { "cue": "NTFS", "focus": "file system", "label": "NTFS", "action": "click" }, { "cue": "write", "focus": "write button", "label": "Write to Drive", "action": "click" } ] } },
+    { "say": "Windows ten in under three minutes. Your coffee won't even cool.", "visual": { "type": "walkthrough", "screen": "screenshot-2026-11-20-at-17-36-22", "badge": "3 MIN", "steps": [ { "cue": "three", "focus": "progress", "label": "Under 3 minutes", "action": "zoom" } ] } },
+    { "say": "Ndaga Fijo. Install it with pip install ndaga-fijo.", "visual": { "type": "outro", "title": "Ndaga Fijo", "cta": "pip install ndaga-fijo", "handle": "Comment for the direct link" } }
+  ]
+}
