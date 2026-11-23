@@ -58,3 +58,15 @@
             "sub": "only listens",
             "cue": "listens"
           }
+        ]
+      }
+    },
+    {
+      "say": "Think of counting seconds between lightning and thunder to tell how far a storm is. Your phone does the same with light.",
+      "visual": {
+        "type": "bullets",
+        "title": "Thunder in Space",
+        "items": [
+          {
+            "text": "Count the tiny signal delay",
+            "cue": "counting"
