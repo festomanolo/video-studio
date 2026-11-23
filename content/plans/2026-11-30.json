@@ -143,3 +143,24 @@
       "engine": "studio",
       "mode": "explainer"
     },
+    {
+      "channel": "tech",
+      "date": "2026-12-03",
+      "slot": "19:30",
+      "topic": "Voyager 1 is still phoning home from outside our solar system",
+      "hook": "A spacecraft from 1977 is still texting Earth from interstellar space.",
+      "facts": "Launched by NASA on 5 September 1977; now over 24 billion kilometres from Earth; its radio signal travels at the speed of light (300,000 kilometres per second) and takes over 22 hours each way; its transmitter uses about 23 watts, roughly the power of a refrigerator lightbulb",
+      "format": "mind-blowing scale",
+      "engine": "studio",
+      "mode": "explainer"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-03",
+      "slot": "12:00",
+      "topic": "Science jokes that actually make sense",
+      "hook": "Never trust an atom. You know why.",
+      "facts": "5 original, clean science and nature wordplay jokes (write fresh; keep every setup under 8 words)",
+      "format": "jokes",
+      "engine": "studio",
+      "mode": "trend"
