@@ -122,3 +122,24 @@
       "mode": "trend"
     },
     {
+      "channel": "mix",
+      "date": "2026-12-02",
+      "slot": "21:00",
+      "topic": "The Christmas Truce of 1914",
+      "hook": "On Christmas Eve, soldiers climbed out of their trenches to shake hands.",
+      "facts": "December 1914 on the Western Front of World War I in Flanders; British and German soldiers stopped firing on Christmas Eve; they sang carols across No Man's Land including Stille Nacht (Silent Night), exchanged small gifts like buttons and chocolate, and even kicked footballs together before returning to the trenches",
+      "format": "short story",
+      "engine": "studio",
+      "mode": "trend"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-03",
+      "slot": "07:30",
+      "topic": "Why barcodes have lines of different thickness",
+      "hook": "The scanner does not read the black bars. It reads the white spaces too.",
+      "facts": "First item ever scanned at a checkout was a pack of Wrigley's Juicy Fruit gum on 26 June 1974 in Troy, Ohio; the laser reflects off the white gaps and is absorbed by the black bars; guard bars at the start, middle and end tell the scanner whether the code is upside down",
+      "format": "how it works",
+      "engine": "studio",
+      "mode": "explainer"
+    },
