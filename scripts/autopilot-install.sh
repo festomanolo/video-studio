@@ -23,3 +23,5 @@ cat > "$PLIST" <<PL
   <key>EnvironmentVariables</key><dict>
     <key>PATH</key><string>$HOME/.local/bin:$HOME/.cargo/bin:$HOME/.opencode/bin:/usr/local/bin:/opt/local/bin:/Library/Frameworks/Python.framework/Versions/3.12/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
     <key>HOME</key><string>$HOME</string>
+  </dict>
+  <key>RunAtLoad</key><true/>
