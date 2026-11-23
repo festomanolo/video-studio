@@ -17,6 +17,7 @@ quality **Draft** first). The job API is `POST /api/jobs` with the same fields (
 3. **Cues.** Every bullet/diagram `cue` must be a word from that scene's `say` (video 1: all OK).
 4. **Hook.** The first scene must say the surprise in under 3 s (video 1: OK).
 5. **Look.** It picks a palette and style itself. Vary them across the week so the feed doesn't look repetitive.
+6. **Symbols in big text.** `bold`/`cinematic` styles use an all-caps font: "38 μs" rendered as "38 MS" (milliseconds, 1000×
 6. Then run the draft, `vs sheet <id> --draft`, look at the PNG, and only then run the final with the cloned voice.
 
 ## Brief template that works
