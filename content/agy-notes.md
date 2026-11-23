@@ -20,6 +20,7 @@ quality **Draft** first). The job API is `POST /api/jobs` with the same fields (
 6. **Symbols in big text.** `bold`/`cinematic` styles use an all-caps font: "38 μs" rendered as "38 MS" (milliseconds, 1000×
    wrong). Spell units out in `stat` values ("38" + "millionths of a second").
 7. **Don't run two builds of one project at once.** A second `vs make` rewrites narration.wav under the first render (416 errors,
+   delayRender timeout). Wait for the GUI job to finish before rebuilding.
 6. Then run the draft, `vs sheet <id> --draft`, look at the PNG, and only then run the final with the cloned voice.
 
 ## Brief template that works
