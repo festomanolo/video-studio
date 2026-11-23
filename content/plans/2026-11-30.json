@@ -206,3 +206,23 @@
       "hook": "Every choice here feels harmless until you think about it.",
       "facts": "4 fresh would-you-rather dilemmas about mildly annoying everyday situations, clean and relatable (write fresh)",
       "format": "would you rather",
+      "engine": "studio",
+      "mode": "trend"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-04",
+      "slot": "21:00",
+      "topic": "How wolves changed the rivers of Yellowstone",
+      "hook": "Bringing wolves back to a park actually changed how the rivers flowed.",
+      "facts": "Grey wolves were absent from Yellowstone National Park for nearly 70 years before 14 wolves were reintroduced in 1995 (and 17 more in 1996); elk stopped lingering along bare riverbanks; willow and aspen trees grew back, beavers returned to build dams, and stabilized riverbanks reduced erosion",
+      "format": "mini documentary",
+      "engine": "cinematic",
+      "mode": "trend"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-05",
+      "slot": "07:30",
+      "topic": "Why deleting a file does not actually erase it",
+      "hook": "When you empty the trash, your files are still sitting on the drive.",
