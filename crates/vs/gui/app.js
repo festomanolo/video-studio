@@ -29,6 +29,7 @@ function show(view) {
   if (view === 'library') loadLibrary();
   if (view === 'publish') loadPublish();
   if (view === 'devices') loadDevices();
+  if (view === 'calendar' && typeof loadCalendar === 'function') loadCalendar();
   if (view === 'skills' && typeof loadSkillsView === 'function') loadSkillsView();
 }
 $$('#tabs button').forEach((b) => b.addEventListener('click', () => show(b.dataset.view)));
