@@ -82,3 +82,15 @@
         ]
       }
     },
+    {
+      "say": "One satellite tells you how far you are. It takes at least four to cross those distances and pin your exact spot.",
+      "visual": {
+        "type": "bullets",
+        "title": "Why 4 Satellites?",
+        "items": [
+          {
+            "text": "1 satellite: distance sphere",
+            "cue": "One"
+          },
+          {
+            "text": "3 satellites: latitude, longitude, altitude",
