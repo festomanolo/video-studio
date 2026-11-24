@@ -63,7 +63,11 @@
       "visual": {
         "type": "quiz",
         "question": "Which country is shaped like a boot?",
-        "options": ["Vatican City", "Italy", "France"],
+        "options": [
+          "Greece",
+          "Italy",
+          "Portugal"
+        ],
         "answer": 1,
         "countdown": 3
       }
