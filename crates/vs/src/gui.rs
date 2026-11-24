@@ -50,6 +50,9 @@ struct Job {
     events: Vec<Event>,
     #[serde(skip, default)]
     pid: Option<u32>,
+    /// Unix seconds: production passes it as VS_DEADLINE, so a long cloned voice pauses (status "paused") and resumes later.
+    #[serde(skip, default)]
+    deadline: Option<f64>,
 }
 
 struct State {
