@@ -251,6 +251,9 @@ impl Voice {
         }
         let n = todo.len();
         for (b, batch) in todo.chunks(12).enumerate() {
+            if past_deadline() {
+                return Err(pause_or(anyhow::anyhow!(PAUSED), b * 12, n));
+            }
             let mut cmd = Command::new(&py);
             cmd.arg(dir.join("say.py")).args(["--voice", s.kokoro_speaker()]);
             for (text, out) in batch {
