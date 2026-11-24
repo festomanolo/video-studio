@@ -44,3 +44,49 @@
       "say": "I stopped inviting the apostrophe to parties. It always gets way too possessive.",
       "hold": 4.6,
       "visual": {
+        "type": "fact",
+        "label": "PUNCTUATION",
+        "text": "Never invite an apostrophe to a party.",
+        "imageQuery": "vintage typewriter keys"
+      }
+    },
+    {
+      "say": "Grammar nerds hate camping outdoors. Even a cosy tent feels way too tense.",
+      "hold": 4.6,
+      "visual": {
+        "type": "fact",
+        "label": "GRAMMAR",
+        "text": "Why grammar lovers hate camping...",
+        "imageQuery": "camping tent forest"
+      }
+    },
+    {
+      "say": "Silent letters are the introverts of the alphabet. They show up and never say a word.",
+      "hold": 4.8,
+      "visual": {
+        "type": "fact",
+        "label": "ALPHABET",
+        "text": "Silent letters are true introverts.",
+        "imageQuery": "wooden alphabet letters"
+      }
+    },
+    {
+      "say": "Palindromes never make any progress. They always end up right back where they started.",
+      "hold": 4.8,
+      "visual": {
+        "type": "fact",
+        "label": "WORDPLAY",
+        "text": "Palindromes never move forward.",
+        "imageQuery": "mirror symmetry reflection"
+      }
+    },
+    {
+      "say": "Which one made you groan the loudest? Drop your best pun in the comments.",
+      "visual": {
+        "type": "fact",
+        "label": "YOUR TURN",
+        "text": "Drop your best wordplay pun below 👇"
+      }
+    }
+  ]
+}
