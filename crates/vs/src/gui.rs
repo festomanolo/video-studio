@@ -267,6 +267,11 @@ fn handle(st: &S, mut req: Request) -> Result<()> {
         }
         (Method::Get, ["files", rest @ ..]) => return serve_file(st, req, &rest.join("/")),
 
+        (Method::Get, ["api", "voices"]) => json_resp(&voices(), 200),
+        (Method::Get, ["api", "voices", "sample"]) => match voice_sample(st, query(&url).get("v").map(String::as_str).unwrap_or("")) {
+            Ok(b) => Response::from_data(b).with_header(hdr("Content-Type", "audio/wav")).with_header(hdr("Cache-Control", "max-age=3600")),
+            Err(e) => err(format!("{e:#}"), 404),
+        },
         (Method::Get, ["api", "health"]) => json_resp(&health(st), 200),
         (Method::Get, ["api", "agents"]) => json_resp(&agents_status(), 200),
         (Method::Get, ["api", "looks"]) => json_resp(&themes_json(st), 200),
