@@ -236,6 +236,13 @@ impl Voice {
                 cmd.args(["-t", text]).args(["-o", out.with_extension("raw.wav").to_str().unwrap()]);
             }
             let o = cmd.output().with_context(|| format!("running {}", py.display()))?;
+            if !o.status.success() {
+                bail!("kokoro failed: {}", String::from_utf8_lossy(&o.stderr).lines().rev().take(15).collect::<Vec<_>>().into_iter().rev().collect::<Vec<_>>().join("\n"));
+            }
+            for (_, out) in batch {
+                Self::normalize(out)?;
+            }
+            log(format!("  [{}/{n}] kokoro", (b * 12 + batch.len()).min(n)));
         }
         Ok(())
     }
