@@ -20,3 +20,11 @@
   "backgroundQuery": "vintage library books",
   "caption": "Which pun made you groan the loudest, and what is your favourite wordplay joke? #wordplay #puns #cleverjokes #englishhumor",
   "scenes": [
+    {
+      "say": "Puns that make you groan, then grin.",
+      "visual": {
+        "type": "hook",
+        "text": "Puns that make you groan, then grin.",
+        "emoji": "😏"
+      }
+    },
