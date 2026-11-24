@@ -34,9 +34,13 @@
       "say": "Which country has the most time zones? Twelve, thanks to islands all over the world.",
       "visual": {
         "type": "quiz",
-        "question": "Most time zones (12, incl. overseas territories)?",
-        "options": ["France", "Vatican City", "Italy"],
-        "answer": 0,
+        "question": "Which country has the most time zones?",
+        "options": [
+          "Russia",
+          "France",
+          "USA"
+        ],
+        "answer": 1,
         "countdown": 3
       }
     },
