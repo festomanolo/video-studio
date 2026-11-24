@@ -104,6 +104,9 @@ impl Voice {
         if self.engine == Engine::Clone && s.is_chatterbox() {
             settings.push_str(&format!("|chatterbox|{}|{}", s.lang.as_deref().unwrap_or("en"), s.preset.as_deref().unwrap_or("best")));
         }
+        if self.engine == Engine::Clone && s.is_kokoro() {
+            settings.push_str(&format!("|kokoro|{}", s.kokoro_speaker()));
+        }
         util::sha(&[text.as_bytes(), self.voice_key.as_bytes(), settings.as_bytes(), b"v2"])
     }
 
