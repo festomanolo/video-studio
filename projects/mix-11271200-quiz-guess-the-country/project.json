@@ -6,10 +6,20 @@
   "fps": 30,
   "theme": "sunset",
   "style": "bold",
-  "avatar": { "style": "none" },
-  "voice": { "timesteps": 10, "clone": "fast" },
-  "music": { "query": "upbeat electronic", "volume": 0.09 },
-  "backgroundQuery": "world map travel",
+  "avatar": {
+    "style": "none"
+  },
+  "voice": {
+    "timesteps": 10,
+    "clone": "fast",
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  },
+  "music": {
+    "query": "upbeat electronic",
+    "volume": 0.09
+  },
+  "backgroundQuery": "world globe",
   "caption": "Only geniuses get all 3 right 🌍 Which clue stumped you? Comment your score out of 3! #quiz #geography #trivia #countries",
   "scenes": [
     {
