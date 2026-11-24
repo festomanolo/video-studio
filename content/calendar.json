@@ -78,6 +78,8 @@
     {
       "channel": "tech",
       "date": "2026-11-27",
+      "engine": "studio",
+      "error": null,
       "facts": "2.4 / 5 GHz radio waves; same family as light, different colour; microwaves also use 2.4 GHz",
       "hook": "Your Wi-Fi is a radio station that only plays to you.",
       "id": "c0006",
