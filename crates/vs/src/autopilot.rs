@@ -278,10 +278,20 @@ fn output_of(st: &S, project: &str) -> Option<String> {
 }
 
 /// Starts the job that makes one item and marks it `making`. `items` is the locked calendar.
-fn launch(st: &S, cal: &mut Value, idx: usize, s: &Value) -> Result<String> {
+fn launch(st: &S, cal: &mut Value, idx: usize, s: &Value, deadline: Option<f64>) -> Result<String> {
     let it = cal["items"][idx].clone();
     let ch = channel(st, it["channel"].as_str().unwrap_or("")).context("unknown channel")?;
     let engine = engine_of(&it, &ch);
+    if it["resume"] == true {
+        // the voice paused at last night's deadline: same project, cached lines, carry on
+        let project = it["project"].as_str().filter(|p| safe_id(p)).context("resume without a project")?.to_string();
+        let job = start_production_until(st, &project, "make", false, deadline);
+        let i = &mut cal["items"][idx];
+        i["status"] = json!("making");
+        i["job"] = json!(job);
+        i["error"] = Value::Null;
+        return Ok(job);
+    }
     let id = it["project"].as_str().filter(|p| safe_id(p) && it["status"] != "planned").map(String::from).unwrap_or_else(|| project_id(&it));
     let pick = |k: &str| if it[k].is_null() { ch[k].clone() } else { it[k].clone() };
     let mut b = json!({
