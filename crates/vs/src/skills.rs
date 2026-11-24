@@ -133,7 +133,14 @@ pub fn size_of(engine: &Value, format: &str, draft: bool) -> String {
 fn voice_section(b: &Value, draft: bool) -> String {
     let lang = b["language"].as_str().unwrap_or("English").to_ascii_lowercase();
     let sw = lang.starts_with("kiswahili") || lang.starts_with("swahili");
-    let flags = if sw { " --sample sw --engine chatterbox --lang sw" } else { "" };
+    let kokoro = crate::gui::kokoro_of(b);
+    let flags = if sw {
+        " --sample sw --engine chatterbox --lang sw".to_string()
+    } else if let Some(k) = &kokoro {
+        format!(" --engine kokoro --speaker {k}")
+    } else {
+        String::new()
+    };
     let mut s = format!(
         "VOICE (replaces the skill's own TTS: edge-tts, kokoro, piper, macOS say):\n\
          - Narrate in the owner's cloned voice. Write the lines as JSON [{{\"id\": \"s01\", \"text\": \"...\"}}] (or one line per row in a .txt) and run\n  `vs say --file <lines.json> --split <takes dir> -o <takes dir>/all.wav{flags}{}`\n  It writes <id>.wav per line (48 kHz mono, silence trimmed) and dur.json (seconds per id); all.wav has 650 ms between lines (--pause to change).\n\
