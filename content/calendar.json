@@ -357,7 +357,7 @@
       "job": "j1a20b303a46",
       "project": "mix-11261200-would-you-rather-superpowers",
       "slot": "12:00",
-      "status": "failed",
+      "status": "planned",
       "topic": "Would you rather: superpowers with a catch",
       "tries": 2
     },
