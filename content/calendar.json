@@ -87,7 +87,7 @@
       "output": "projects/tech-11271930-why-wi-fi-is/out/tech-11271930-why-wi-fi-is.mp4",
       "project": "tech-11271930-why-wi-fi-is",
       "slot": "19:30",
-      "status": "planned",
+      "status": "ready",
       "topic": "Why Wi-Fi is a radio"
     },
     {
@@ -333,7 +333,7 @@
       "channel": "mix",
       "date": "2026-11-25",
       "engine": "cinematic",
-      "error": null,
+      "error": "the agent exited with an error — see Activity and Log",
       "facts": "Tsutomu Yamaguchi; in Hiroshima on business 6 Aug 1945; returned to Nagasaki, bombed 9 Aug 1945; officially recognised as a survivor of both in 2009; died 2010 aged 93",
       "format": "mini documentary",
       "hook": "He survived Hiroshima. Then he went home to Nagasaki.",
