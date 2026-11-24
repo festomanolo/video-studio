@@ -53,9 +53,12 @@
       "facts": "Apollo Guidance Computer ~4 KB RAM (2,048 words), ~0.043 MHz; women like Margaret Hamilton wrote the software",
       "hook": "The computer that landed humans on the Moon is weaker than your phone's charger chip.",
       "id": "c0004",
+      "job": "j1a20b32fb9c",
+      "project": "tech-11261930-your-phone-vs-the",
       "slot": "19:30",
-      "status": "planned",
-      "topic": "Your phone vs the Moon landing"
+      "status": "failed",
+      "topic": "Your phone vs the Moon landing",
+      "tries": 2
     },
     {
       "channel": "tech",
