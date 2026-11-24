@@ -59,7 +59,7 @@
       }
     },
     {
-      "say": "And for the final clue, which country is shaped like a boot?",
+      "say": "And the final clue: which country is shaped like a boot?",
       "visual": {
         "type": "quiz",
         "question": "Which country is shaped like a boot?",
