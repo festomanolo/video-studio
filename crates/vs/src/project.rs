@@ -98,6 +98,9 @@ pub struct VoiceSettings {
     /// Default: env VOICE_WAV, else voice/me.wav. A `<sample>.txt` transcript next to it enables "full" cloning.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub sample: Option<String>,
+    /// Kokoro only: voice name ("af_heart", "am_michael", "bf_emma"...) or a blend "af_heart:0.7,af_bella:0.3".
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub speaker: Option<String>,
 }
 
 impl VoiceSettings {
