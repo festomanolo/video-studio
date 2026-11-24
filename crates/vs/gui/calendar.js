@@ -129,7 +129,10 @@ function itemCard(it) {
   const c = chanOf(it.channel);
   const out = it.output ? `<a href="/files/${esc(it.output)}" target="_blank" class="linkish">▶ Watch</a>` : '';
   const job = it.status === 'making' && it.job ? `<button class="linkish" onclick="show('create'); watch('${esc(it.job)}')">Follow</button>` : '';
-  const eng = it.engine && it.engine !== c.engine ? ` · ${esc(it.engine)}` : '';
+  const eng = (it.engine && it.engine !== c.engine ? ` · ${esc(it.engine)}` : '') +
+    (it.length && it.length !== 'short' ? ` · ${esc(LENGTHS[it.length] || it.length)}` : '') +
+    (it.voice && it.voice !== chanVoice(c) ? ` · ${esc(voiceLabel(it.voice).split(' · ')[0])}` : '') +
+    (it.resume ? ` · voice ${it.nights || 1} night(s) in, continues tonight` : '');
   return `<div class="cal-item s-${esc(it.status)}" data-id="${esc(it.id)}" style="--ch:${esc(c.color)}">
     <div class="cal-ih"><span class="mono">${esc(it.slot)}</span><span class="cal-cn">${esc(c.name)}</span><span class="cal-st">${STATUS[it.status] || esc(it.status)}</span></div>
     <div class="cal-t">${esc(it.topic)}</div>
