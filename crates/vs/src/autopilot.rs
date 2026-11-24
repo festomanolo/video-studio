@@ -477,12 +477,15 @@ fn tick(st: &S) -> Result<()> {
                     })
                     .collect();
                 due.sort();
-                if let Some(idx) = due.first().map(|(_, i)| *i) {
+                if let Some(idx) = due.first().map(|(_, _, i)| *i) {
                     let it = &cal["items"][idx];
                     let ch = channel(st, it["channel"].as_str().unwrap_or("")).unwrap_or(json!({}));
                     let engine = engine_of(it, &ch);
-                    let (m, _) = est_minutes(&s, &engine);
-                    let finish = if engine == "studio" {
+                    let resume = it["resume"] == true;
+                    let m = item_minutes(&s, it, &ch);
+                    let finish = if resume {
+                        f64::INFINITY
+                    } else if engine == "studio" {
                         (c.epoch + SCRIPT_MIN * 60.0).max(r.busy_until) + (m - SCRIPT_MIN).max(1.0) * 60.0
                     } else {
                         c.epoch.max(r.busy_until) + m * 60.0
