@@ -464,7 +464,16 @@ fn tick(st: &S) -> Result<()> {
                     .filter_map(|(i, it)| {
                         let date = it["date"].as_str()?;
                         let d = parse_day(date)?;
-                        (d >= c.day && d <= c.day + ahead).then(|| (format!("{date} {}", it["slot"].as_str().unwrap_or("")), i))
+                        let ch = channel(st, it["channel"].as_str().unwrap_or("")).unwrap_or(json!({}));
+                        let long = it["resume"] == true || length_mult(&length_of(it, &ch)) > 1.0;
+                        let key = format!("{date} {}", it["slot"].as_str().unwrap_or(""));
+                        if it["resume"] == true {
+                            Some((1, key, i))
+                        } else if long {
+                            (d >= c.day && d <= c.day + ahead + 4).then_some((1, key, i))
+                        } else {
+                            (d >= c.day && d <= c.day + ahead).then_some((if d <= c.day + 1 { 0 } else { 2 }, key, i))
+                        }
                     })
                     .collect();
                 due.sort();
