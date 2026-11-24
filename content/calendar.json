@@ -341,7 +341,7 @@
       "job": "j1a20af66b1e",
       "project": "mix-11252100-the-man-who-survived",
       "slot": "21:00",
-      "status": "failed",
+      "status": "planned",
       "topic": "The man who survived both atomic bombs",
       "tries": 1
     },
