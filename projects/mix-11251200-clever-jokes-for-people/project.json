@@ -11,7 +11,9 @@
   "voice": {
     "timesteps": 10,
     "clone": "fast",
-    "sentenceGap": 0.35
+    "sentenceGap": 0.35,
+    "engine": "kokoro",
+    "speaker": "af_heart"
   },
   "music": {
     "query": "playful upbeat quirky",
