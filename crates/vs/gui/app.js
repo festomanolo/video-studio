@@ -842,3 +842,26 @@ async function openProjectLook(card, id) {
     } catch (err) { toast(err.message); }
   });
 }
+
+// ---------------------------------------------------------------- voices (cloned voice + Kokoro narrators)
+let VOICES = [{ id: 'clone', label: 'Your cloned voice', kind: 'clone' }];
+const voiceLabel = (v) => VOICES.find((x) => x.id === (v || 'clone'))?.label || v || 'Your cloned voice';
+const voiceOptions = (cur, withDefault) =>
+  (withDefault ? `<option value="" ${!cur ? 'selected' : ''}>channel default</option>` : '') +
+  VOICES.map((v) => `<option value="${esc(v.id)}" ${v.id === cur ? 'selected' : ''}>${esc(v.label)}</option>`).join('');
+let voiceAudio = null;
+function playVoice(v) {
+  if (voiceAudio) voiceAudio.pause();
+  toast('Playing a voice preview (the first one takes a few seconds)');
+  voiceAudio = new Audio(`/api/voices/sample?v=${encodeURIComponent(v || 'clone')}`);
+  voiceAudio.play().catch(() => toast('Preview not ready, press ▶ again'));
+}
+(async () => {
+  try {
+    VOICES = (await api('/api/voices')).voices;
+    $('#voice').innerHTML = voiceOptions(store.get('voice', 'clone'));
+    if (typeof cal !== 'undefined' && cal.data) renderChans();
+  } catch {}
+})();
+$('#voice').onchange = () => store.set('voice', $('#voice').value);
+$('#voice-play').onclick = () => playVoice($('#voice').value);
