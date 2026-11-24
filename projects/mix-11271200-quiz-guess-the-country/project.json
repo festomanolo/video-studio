@@ -45,7 +45,7 @@
       }
     },
     {
-      "say": "From spanning the globe to the smallest country on Earth. Which one is it?",
+      "say": "Next: which is the smallest country on Earth?",
       "visual": {
         "type": "quiz",
         "question": "Which is the smallest country?",
