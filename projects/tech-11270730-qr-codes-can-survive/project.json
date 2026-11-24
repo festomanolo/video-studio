@@ -1,0 +1,152 @@
+{
+  "id": "tech-11270730-qr-codes-can-survive",
+  "mode": "explainer",
+  "format": "vertical",
+  "fps": 30,
+  "theme": "blueprint",
+  "style": "tech",
+  "voice": {
+    "timesteps": 10,
+    "clone": "fast"
+  },
+  "music": {
+    "query": "ambient electronic chill",
+    "volume": 0.08
+  },
+  "caption": "You can tear a QR code and it still scans—thanks to 1994 factory math. #tech #everydaytech #engineering #howitworks",
+  "scenes": [
+    {
+      "say": "You can tear a QR code and it still works.",
+      "visual": {
+        "type": "title",
+        "kicker": "EVERYDAY ENGINEERING",
+        "title": "Built to Survive Damage",
+        "subtitle": "Why broken QR codes still scan"
+      }
+    },
+    {
+      "say": "In 1994, Denso Wave built these codes to track car parts through messy factories.",
+      "visual": {
+        "type": "bullets",
+        "title": "Born on the Factory Floor",
+        "items": [
+          {
+            "text": "Invented in 1994 by Denso Wave",
+            "cue": "1994"
+          },
+          {
+            "text": "Built to track moving car parts",
+            "cue": "parts"
+          },
+          {
+            "text": "Had to survive grease and scratches",
+            "cue": "messy"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Grease hid ordinary labels, so engineers wove backup clues inside, like a crossword puzzle.",
+      "visual": {
+        "type": "diagram",
+        "title": "The Crossword Trick",
+        "nodes": [
+          {
+            "id": "stain",
+            "label": "Stained Label",
+            "sub": "missing squares",
+            "cue": "Grease"
+          },
+          {
+            "id": "clues",
+            "label": "Shared Clues",
+            "sub": "crossing patterns",
+            "cue": "clues"
+          },
+          {
+            "id": "solve",
+            "label": "Full Message",
+            "sub": "missing pieces solved",
+            "cue": "crossword"
+          }
+        ]
+      }
+    },
+    {
+      "say": "When a smudge hides a letter, crossing clues solve it using Reed-Solomon error correction.",
+      "visual": {
+        "type": "diagram",
+        "title": "Reed-Solomon Recovery",
+        "nodes": [
+          {
+            "id": "scan",
+            "label": "Read Survivors",
+            "sub": "intact squares",
+            "cue": "smudge"
+          },
+          {
+            "id": "math",
+            "label": "Cross-Check",
+            "sub": "Reed-Solomon math",
+            "cue": "crossing"
+          },
+          {
+            "id": "fix",
+            "label": "Rebuild Data",
+            "sub": "exact match",
+            "cue": "correction"
+          }
+        ]
+      }
+    },
+    {
+      "say": "At its toughest setting, level H, that error correction recovers roughly 30 percent damage.",
+      "visual": {
+        "type": "stat",
+        "value": "30",
+        "label": "percent damage recovered",
+        "sub": "Level H Reed-Solomon error correction"
+      }
+    },
+    {
+      "say": "That is why brands put a logo in the center and phones still read it.",
+      "visual": {
+        "type": "scene3d",
+        "preset": "cubes",
+        "kicker": "INTENTIONAL DAMAGE",
+        "title": "Logos Are Just Missing Clues",
+        "subtitle": "Your camera solves the covered squares"
+      }
+    },
+    {
+      "say": "Every paper ticket in your pocket carries clever math built to heal its own scars.",
+      "visual": {
+        "type": "bullets",
+        "title": "Built to Last",
+        "items": [
+          {
+            "text": "Torn corners heal automatically",
+            "cue": "ticket"
+          },
+          {
+            "text": "Logos count as recoverable damage",
+            "cue": "math"
+          },
+          {
+            "text": "Factory toughness in your pocket",
+            "cue": "scars"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "type": "outro",
+        "title": "Everyday Magic",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "handle": "@everydaytech"
+      }
+    }
+  ]
+}
