@@ -369,6 +369,15 @@ fn reconcile(st: &S, cal: &mut Value, s: &Value) -> bool {
                 it["error"] = Value::Null;
                 changed = true;
             }
+            "failed" | "cancelled" if status == "failed" && agent_login_lapsed(st, &job) => {
+                // agy's Google login sometimes lapses for a few minutes (token refresh on a shaky line):
+                // not the item's fault, so retry in 10 min without using up a try.
+                it["status"] = json!("planned");
+                it["retryAfter"] = json!(now() + 600.0);
+                it["error"] = json!("the writer agent's login lapsed; retrying in 10 min (if it keeps failing, sign in again: run ~/.local/bin/antigravity once)");
+                it["authFails"] = json!(it["authFails"].as_u64().unwrap_or(0) + 1);
+                changed = true;
+            }
             "failed" | "cancelled" => {
                 let tries = it["tries"].as_u64().unwrap_or(0) + 1;
                 it["tries"] = json!(tries);
