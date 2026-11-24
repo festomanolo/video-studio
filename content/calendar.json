@@ -364,6 +364,8 @@
     {
       "channel": "mix",
       "date": "2026-11-26",
+      "engine": "studio",
+      "error": "the agent exited with an error",
       "facts": "octopus: 3 hearts; copper-based blood looks blue; about two-thirds of its neurons are in its arms; can change colour and texture in a fraction of a second",
       "format": "did you know facts",
       "hook": "This animal has three hearts and blue blood.",
