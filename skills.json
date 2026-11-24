@@ -18,7 +18,10 @@
       "skill": ".claude/skills/make-video/SKILL.md",
       "output": "projects",
       "formats": ["vertical", "landscape", "square"],
-      "languages": ["English", "Kiswahili"]
+      "languages": ["English", "Kiswahili"],
+      "options": [
+        { "key": "length", "label": "Length", "type": "seg", "default": "short", "choices": [["short", "30-60 s"], ["medium", "1.5-3 min"], ["long", "5-8 min"], ["xl", "10-15 min"]] }
+      ]
     },
     {
       "id": "cinematic",
