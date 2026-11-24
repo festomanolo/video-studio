@@ -23,6 +23,8 @@
       "facts": "~99% of intercontinental data goes through undersea cables; ~1.4 million km of cable; about garden-hose thick in deep water",
       "hook": "Your messages don't fly through the sky. They swim.",
       "id": "c0002",
+      "job": "j1a20ae3f239",
+      "project": "tech-11251930-the-internet-lives-under",
       "slot": "19:30",
       "status": "planned",
       "topic": "The internet lives under the ocean"
