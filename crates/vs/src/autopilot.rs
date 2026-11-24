@@ -357,6 +357,8 @@ fn reconcile(st: &S, cal: &mut Value, s: &Value) -> bool {
                     }
                 }
                 it["resume"] = Value::Null;
+                it["retryAfter"] = Value::Null;
+                it["authFails"] = Value::Null;
                 changed = true;
             }
             "paused" => {
