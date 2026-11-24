@@ -137,7 +137,7 @@ function itemCard(it) {
     <div class="cal-ih"><span class="mono">${esc(it.slot)}</span><span class="cal-cn">${esc(c.name)}</span><span class="cal-st">${STATUS[it.status] || esc(it.status)}</span></div>
     <div class="cal-t">${esc(it.topic)}</div>
     ${it.format || eng ? `<div class="muted small">${esc(it.format || '')}${eng}</div>` : ''}
-    ${it.status === 'failed' && it.error ? `<div class="cal-err small" title="${esc(it.error)}">${esc(it.error).slice(0, 90)}</div>` : ''}
+    ${(it.status === 'failed' || it.retryAfter) && it.error ? `<div class="cal-err small" title="${esc(it.error)}">${esc(it.error).slice(0, 90)}</div>` : ''}
     <div class="cal-ia">${out}${job}<button class="linkish" data-edit>Edit</button>${it.status !== 'making' ? `<button class="linkish" data-make>${it.status === 'planned' ? 'Make now' : 'Remake'}</button>` : ''}</div>
   </div>`;
 }
