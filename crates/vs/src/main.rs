@@ -106,7 +106,7 @@ enum Cmd {
         /// Voice sample name ("sw" -> voice/sw.wav) or path
         #[arg(long)]
         sample: Option<String>,
-        /// voxcpm (default) or chatterbox
+        /// voxcpm (default, cloned voice), chatterbox (cloned, multilingual) or kokoro (natural stock voice, fast)
         #[arg(long)]
         engine: Option<String>,
         /// Language for chatterbox (sw, en, fr...)
