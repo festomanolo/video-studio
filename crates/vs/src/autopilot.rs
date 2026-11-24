@@ -303,6 +303,14 @@ fn launch(st: &S, cal: &mut Value, idx: usize, s: &Value, deadline: Option<f64>)
     if b["avatar"].is_null() {
         b["avatar"] = json!(b["mode"] != "trend");
     }
+    if !b["options"].is_object() {
+        b["options"] = json!({});
+    }
+    b["options"]["length"] = json!(length_of(&it, &ch));
+    b["voice"] = json!(voice_of(&it, &ch));
+    if let Some(d) = deadline {
+        b["deadline"] = json!(d);
+    }
     let job = start_create(st, &b)?;
     let i = &mut cal["items"][idx];
     i["status"] = json!("making");
