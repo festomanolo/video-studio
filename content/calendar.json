@@ -18,6 +18,8 @@
     {
       "channel": "tech",
       "date": "2026-11-25",
+      "engine": "studio",
+      "error": null,
       "facts": "~99% of intercontinental data goes through undersea cables; ~1.4 million km of cable; about garden-hose thick in deep water",
       "hook": "Your messages don't fly through the sky. They swim.",
       "id": "c0002",
