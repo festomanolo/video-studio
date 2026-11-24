@@ -348,10 +348,14 @@
     {
       "channel": "mix",
       "date": "2026-11-26",
+      "engine": "studio",
+      "error": "the agent exited with an error",
       "facts": "4 fresh would-you-rather pairs, each power with a funny downside",
       "format": "would you rather",
       "hook": "Pick fast. Every power has a catch.",
       "id": "c0031",
+      "job": "j1a20b303a46",
+      "project": "mix-11261200-would-you-rather-superpowers",
       "slot": "12:00",
       "status": "planned",
       "topic": "Would you rather: superpowers with a catch"
