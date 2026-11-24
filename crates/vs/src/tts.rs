@@ -180,6 +180,9 @@ impl Voice {
         let pool = rayon::ThreadPoolBuilder::new().num_threads(jobs.max(1)).build()?;
         pool.install(|| {
             todo.par_iter().try_for_each(|(text, path)| -> Result<()> {
+                if past_deadline() {
+                    bail!("{PAUSED}");
+                }
                 let t0 = std::time::Instant::now();
                 self.synthesize(text, s, path)?;
                 let k = done.fetch_add(1, Ordering::SeqCst) + 1;
