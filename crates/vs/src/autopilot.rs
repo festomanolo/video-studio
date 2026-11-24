@@ -394,6 +394,10 @@ fn reconcile(st: &S, cal: &mut Value, s: &Value) -> bool {
     changed
 }
 
+fn agent_login_lapsed(st: &S, job: &str) -> bool {
+    st.jobs.lock().unwrap().get(job).is_some_and(|j| j.events.iter().any(|e| e.text.contains("Authentication required") || e.text.contains("authentication failed or timed out")))
+}
+
 fn running(st: &S, cal: &Value) -> Vec<(String, String)> {
     let jobs = st.jobs.lock().unwrap();
     cal["items"]
