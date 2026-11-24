@@ -86,6 +86,7 @@ export const Captions: React.FC<{ variant: 'pop' | 'clean'; y: number; maxWidth:
         // uppercase heavy glyph) so a long active word never swallows the gap ("MYDICTIONARY").
         const room = (s: number) => `0 ${Math.max(0, (s - 1) * w.text.length * size * 0.31)}px`;
         if (variant === 'pop') {
+          const s = active ? 1 + (key ? 0.2 : 0.12) * pop : key ? 1.06 : 1;
           return (
             <span
               key={i}
