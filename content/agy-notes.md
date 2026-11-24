@@ -48,3 +48,24 @@ First run (week of 2026-11-30): it filled exactly the 10 empty slots, with a goo
   Lesson: always open the contact sheet. Some bugs come from the studio's code, not from the agent.
 - Undersea cables (tech): agy used only the facts it was given and spelled the stat out ("99" + "percent of intercontinental data").
   The rules in the channel brief work.
+- **agy's login lapsed partway through the night.** Five scripts failed with "Authentication required… timed out", and later
+  ones worked again. The autopilot now treats this as temporary: it retries the item after 10 min and doesn't count it
+  as a failed try (it gives up after 6 lapses). If the Calendar keeps showing "login lapsed", run `~/.local/bin/antigravity` once and sign in.
+- Country quiz (mix): agy reused the same three options (France, Vatican City, Italy) for every question, so viewers could
+  guess by elimination. It also hid the question in a bracket ("Most time zones (12, incl. …)?"), and its background
+  search ("world map travel") found a map labelled SCOTLAND. Fixed by hand. Lessons: tell it "each question gets its own three
+  options", and always check the background in the contact sheet.
+
+## Voices (from 2026-11-24)
+- **tech** channel: your cloned voice + your avatar (`"voice": "clone"` in channels.json).
+- **mix** and other faceless channels: a natural narrator voice, Kokoro-82M (Apache-2.0, local, `/Volumes/MacX/Apps/Kokoro`),
+  `"voice": "kokoro:af_heart"`. It's about 25× faster than the clone (7 lines in 50 s instead of about 20 min). Change it per channel
+  in the Calendar tab (Voice ▶ to listen), per video in the item editor, or per one-off video on the Create tab.
+- In project.json: `"voice": {"engine": "kokoro", "speaker": "am_michael"}`; on the CLI: `vs say … --engine kokoro --speaker bf_emma`.
+  Kokoro speaks English only, so Kiswahili videos keep the cloned voice (Chatterbox).
+
+## Long videos
+- Length is set per channel or per video: short 30-60 s, medium 1.5-3 min, long 5-8 min, xl 10-15 min (Create tab: Length).
+- In the cloned voice a 10-min video needs about 10 hours of voice. The autopilot starts it when 45+ min are left in
+  the window, the voice pauses at 06:00 (`VS_DEADLINE`, exit code 75, every finished line is cached), and it carries on the
+  next night until the video renders. Short videos due today or tomorrow are always made first.
