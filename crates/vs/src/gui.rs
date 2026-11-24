@@ -546,7 +546,7 @@ fn sanitize_name(s: &str) -> String {
 
 fn new_job(st: &S, kind: &str, project: &str, prompt: &str, draft: bool) -> String {
     let id = format!("j{:x}", (now() * 1000.0) as u64);
-    let job = Job { id: id.clone(), kind: kind.into(), project: project.into(), prompt: prompt.into(), status: "queued".into(), started: now(), ended: None, draft, events: vec![], pid: None };
+    let job = Job { id: id.clone(), kind: kind.into(), project: project.into(), prompt: prompt.into(), status: "queued".into(), started: now(), ended: None, draft, events: vec![], pid: None, deadline: None };
     st.save(&job);
     st.jobs.lock().unwrap().insert(id.clone(), job);
     st.order.lock().unwrap().push(id.clone());
@@ -554,6 +554,14 @@ fn new_job(st: &S, kind: &str, project: &str, prompt: &str, draft: bool) -> Stri
 }
 
 fn start_create(st: &S, b: &Value) -> Result<String> {
+    let id = start_create_inner(st, b)?;
+    if let Some(d) = b["deadline"].as_f64() {
+        st.set(&id, |j| j.deadline = Some(d));
+    }
+    Ok(id)
+}
+
+fn start_create_inner(st: &S, b: &Value) -> Result<String> {
     let prompt = b["prompt"].as_str().unwrap_or("").trim().to_string();
     anyhow::ensure!(!prompt.is_empty(), "write a prompt first");
     let draft = b["quality"].as_str() == Some("draft");
