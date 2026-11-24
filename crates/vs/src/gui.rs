@@ -1204,6 +1204,41 @@ fn themes_json(st: &S) -> Value {
 
 /// Writes theme / palette / style chosen in the GUI into project.json. Fields absent from `look` are
 /// left to the agent; `null` or "" removes the field (agent's choice -> defaults).
+/// Kokoro voice id from a job body: `"voice": "kokoro:af_heart"` -> Some("af_heart"); "clone" / missing -> None.
+/// Kokoro speaks English only, so Kiswahili always keeps the cloned voice.
+pub(crate) fn kokoro_of(b: &Value) -> Option<String> {
+    let sw = b["language"].as_str().is_some_and(|l| l.to_ascii_lowercase().contains("swahili"));
+    let v = b["voice"].as_str()?.strip_prefix("kokoro:")?.trim();
+    (!sw && !v.is_empty() && v.chars().all(|c| c.is_ascii_alphanumeric() || "_:.,".contains(c))).then(|| v.to_string())
+}
+
+/// The voice picked in the GUI / channel wins over whatever the writer put in project.json.
+fn apply_voice(st: &S, job: &str, pj: &Path, pv: &mut Value, b: &Value) {
+    if b["voice"].is_null() {
+        return;
+    }
+    if !pv["voice"].is_object() {
+        pv["voice"] = json!({});
+    }
+    let v = &mut pv["voice"];
+    match kokoro_of(b) {
+        Some(sp) => {
+            v["engine"] = json!("kokoro");
+            v["speaker"] = json!(sp);
+        }
+        None => {
+            if v["engine"] == "kokoro" {
+                v.as_object_mut().unwrap().remove("engine");
+            }
+            v.as_object_mut().unwrap().remove("speaker");
+        }
+    }
+    match serde_json::to_string_pretty(pv) {
+        Ok(t) if std::fs::write(pj, format!("{t}\n")).is_ok() => st.push(job, "info", format!("voice: {}", kokoro_of(b).map(|s| format!("natural voice {s}")).unwrap_or_else(|| "your cloned voice".into()))),
+        _ => st.push(job, "error", "could not set the voice in project.json"),
+    }
+}
+
 fn apply_look(st: &S, job: &str, pj: &Path, pv: &mut Value, look: &Value) {
     let Some(m) = look.as_object() else { return };
     if m.is_empty() {
