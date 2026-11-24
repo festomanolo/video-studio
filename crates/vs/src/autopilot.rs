@@ -475,7 +475,8 @@ fn tick(st: &S) -> Result<()> {
                     .into_iter()
                     .flatten()
                     .enumerate()
-                    .filter(|(_, it)| it["status"] == "planned")
+                    .filter(|(_, it)| it["status"] == "planned" && it["retryAfter"].as_f64().is_none_or(|t| t <= c.epoch))
+                    .filter(|(_, it)| it["authFails"].as_u64().unwrap_or(0) < 6)
                     .filter_map(|(i, it)| {
                         let date = it["date"].as_str()?;
                         let d = parse_day(date)?;
