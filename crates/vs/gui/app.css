@@ -429,3 +429,6 @@ video { width: 100%; max-height: 560px; border-radius: 14px; background: #000; b
 .cal-form { display: flex; flex-direction: column; gap: 12px; }
 .cal-form.wide textarea { width: 100%; }
 @media (max-width: 1100px) { .cal-top { grid-template-columns: 1fr; } .cal-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.cal-cv { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-top: 6px; }
+.cal-cv select { font-size: 12px; padding: 2px 6px; }
