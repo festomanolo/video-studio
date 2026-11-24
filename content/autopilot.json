@@ -1,6 +1,7 @@
 {
   "enabled": true,
   "minutes": {
+    "studio": [
   "plan": {
     "enabled": true,
     "lastWeek": "2026-11-30",
