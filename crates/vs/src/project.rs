@@ -109,6 +109,10 @@ impl VoiceSettings {
     }
     /// Kokoro-82M (Apache-2.0): a natural stock voice, not the owner's clone; ~10x faster than VoxCPM2.
     pub fn is_kokoro(&self) -> bool {
+        self.engine.as_deref().map(|e| e.eq_ignore_ascii_case("kokoro")).unwrap_or(false)
+    }
+    pub fn kokoro_speaker(&self) -> &str {
+        self.speaker.as_deref().filter(|s| !s.trim().is_empty()).unwrap_or("af_heart")
     }
 }
 
