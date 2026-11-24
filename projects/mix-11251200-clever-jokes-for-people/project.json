@@ -50,3 +50,11 @@
     },
     {
       "say": "Grammar nerds hate camping outdoors. Even a cosy tent feels way too tense.",
+      "hold": 4.6,
+      "visual": {
+        "type": "fact",
+        "label": "GRAMMAR",
+        "text": "Why grammar lovers hate camping...",
+        "imageQuery": "camping tent forest"
+      }
+    },
