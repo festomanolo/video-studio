@@ -43,3 +43,10 @@
       "hold": 4.6,
       "visual": {
         "type": "fact",
+        "label": "PUNCTUATION",
+        "text": "Never invite an apostrophe to a party.",
+        "imageQuery": "vintage typewriter keys"
+      }
+    },
+    {
+      "say": "Grammar nerds hate camping outdoors. Even a cosy tent feels way too tense.",
