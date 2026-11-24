@@ -89,6 +89,17 @@ function renderChans() {
     <button class="ghost small" id="cal-chedit">Edit channels</button>`;
   $$('#cal-chans .cal-chip').forEach((b) => (b.onclick = () => { cal.filter = b.dataset.ch; store.set('calFilter', cal.filter); renderChans(); renderWeek(); }));
   $('#cal-chedit').onclick = editChannels;
+  $$('#cal-chans [data-cplay]').forEach((b) => (b.onclick = () => playVoice($(`#cal-chans [data-cvoice="${b.dataset.cplay}"]`).value)));
+  const save = async (id, patch) => {
+    const channels = cal.data.channels.map((c) => (c.id === id ? { ...c, ...patch } : c));
+    try {
+      await api('/api/calendar/channels', { method: 'POST', body: JSON.stringify({ channels }) });
+      toast('Saved: new videos on this channel use it');
+      loadCalendar();
+    } catch (e) { toast(e.message); }
+  };
+  $$('#cal-chans [data-cvoice]').forEach((el) => (el.onchange = () => save(el.dataset.cvoice, { voice: el.value })));
+  $$('#cal-chans [data-clen]').forEach((el) => (el.onchange = () => save(el.dataset.clen, { length: el.value })));
 }
 
 function renderWeek() {
