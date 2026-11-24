@@ -68,8 +68,11 @@
       "facts": "Reed-Solomon error correction; level H recovers ~30% damage; invented 1994 by Denso Wave to track car parts",
       "hook": "You can tear a QR code and it still works.",
       "id": "c0005",
+      "job": "j1a20b371dd8",
+      "output": "projects/tech-11270730-qr-codes-can-survive/out/tech-11270730-qr-codes-can-survive.mp4",
+      "project": "tech-11270730-qr-codes-can-survive",
       "slot": "07:30",
-      "status": "planned",
+      "status": "ready",
       "topic": "QR codes can survive damage"
     },
     {
