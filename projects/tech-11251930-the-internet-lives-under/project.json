@@ -1,0 +1,60 @@
+{
+  "id": "tech-11251930-the-internet-lives-under",
+  "mode": "explainer",
+  "format": "vertical",
+  "fps": 30,
+  "theme": "ocean",
+  "style": "tech",
+  "voice": {
+    "timesteps": 10,
+    "clone": "fast"
+  },
+  "music": {
+    "query": "ambient electronic calm",
+    "volume": 0.08
+  },
+  "caption": "Your messages don't fly through the sky—they swim across the ocean floor. #underseacables #howitworks #everydaytech #internet",
+  "scenes": [
+    {
+      "say": "Your messages don't fly through the sky. They swim.",
+      "visual": {
+        "type": "title",
+        "kicker": "everyday magic",
+        "title": "The internet lives under the ocean",
+        "subtitle": "How your messages cross the sea"
+      }
+    },
+    {
+      "say": "Satellites are far away, so about ninety-nine percent of intercontinental data uses undersea cables.",
+      "visual": {
+        "type": "stat",
+        "value": "99",
+        "label": "percent of intercontinental data",
+        "sub": "travels through undersea cables"
+      }
+    },
+    {
+      "say": "Right now, about one point four million kilometers of cable wind across the ocean floor.",
+      "visual": {
+        "type": "scene3d",
+        "preset": "globe",
+        "kicker": "undersea network",
+        "title": "1.4 million kilometers",
+        "subtitle": "Winding across the ocean floor"
+      }
+    },
+    {
+      "say": "You might picture huge tunnels, yet in deep water they are about garden-hose thick.",
+      "visual": {
+        "type": "bullets",
+        "title": "Smaller than you think",
+        "items": [
+          {
+            "text": "About garden-hose thick in deep water",
+            "cue": "deep"
+          },
+          {
+            "text": "Rests quietly on the dark seabed",
+            "cue": "garden-hose"
+          }
+        ]
