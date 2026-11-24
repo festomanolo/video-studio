@@ -239,7 +239,7 @@ fn main() -> Result<()> {
             util::run_ffmpeg(&["-i", video.to_str().unwrap(), "-vf", &vf, "-frames:v", "1", out.to_str().unwrap()])?;
             println!("{}", out.display());
         }
-        Cmd::Say { text, out, file, timesteps, sample, engine, lang, pause, split, draft } => {
+        Cmd::Say { text, out, file, timesteps, sample, engine, lang, speaker, pause, split, draft } => {
             let root = util::root()?;
             let src = match (&file, text) {
                 (Some(f), _) => std::fs::read_to_string(f)?,
