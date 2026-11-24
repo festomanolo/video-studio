@@ -490,7 +490,12 @@ fn tick(st: &S) -> Result<()> {
                     } else {
                         c.epoch.max(r.busy_until) + m * 60.0
                     };
-                    if finish <= end {
+                    // A studio video too long for what is left of the window still starts when 45+ min remain: its
+                    // voice pauses at the window's end (lines stay cached) and resumes the next night.
+                    let spread = engine == "studio" && finish > end && left >= 45 && (resume || m > window_minutes(&s) as f64 * 0.5 || length_mult(&length_of(it, &ch)) > 1.0);
+                    let deadline = spread.then_some(end);
+                    if finish <= end || spread {
+                        let finish = if spread { end } else { finish };
                         if r.caffeine_until < end {
                             // keep the Mac awake (idle + system sleep on AC) through the window and the last render
                             let secs = (end - c.epoch + 3.0 * 3600.0).max(60.0) as u64;
