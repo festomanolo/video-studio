@@ -174,6 +174,11 @@ function editItem(it) {
       <label>Engine <select name="engine">${engines.map((e) => `<option value="${e}" ${e === (it.engine || '') ? 'selected' : ''}>${e || 'channel default'}</option>`).join('')}</select></label>
       <label>Mode <select name="mode">${['', 'explainer', 'trend'].map((m) => `<option value="${m}" ${m === (it.mode || '') ? 'selected' : ''}>${m || 'channel default'}</option>`).join('')}</select></label>
     </div>
+    <div class="cal-fields">
+      <label>Length <select name="length"><option value="">channel default</option>${Object.entries(LENGTHS).map(([k, v]) => `<option value="${k}" ${k === it.length ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
+      <label>Voice <select name="voice">${voiceOptions(it.voice || '', true)}</select></label>
+    </div>
+    <p class="muted small">Long videos in your cloned voice take more than one night: the voice pauses at the end of the window, keeps every finished line and carries on the next night. Natural voices are about 5× faster.</p>
     <label>Notes for the writer <input name="notes" value="${esc(it.notes || '')}"></label>
     <div class="go">${isNew ? '' : '<button type="button" class="ghost" data-del>Delete</button>'}<span class="hint"></span><button type="button" class="ghost" data-cancel>Cancel</button><button class="primary" data-save>Save</button></div>
   </form>`;
