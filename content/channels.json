@@ -46,8 +46,18 @@
       ],
       "options": {},
       "brief": "CHANNEL: faceless entertainment for everyone: jokes, quizzes, would-you-rather, surprising facts, short stories and mini documentaries. Hook in the first 1.5 s. 15-35 s for trend formats, 60-90 s for documentaries. Write everything fresh: never copy jokes, posts or comments from anywhere. Keep it kind: no jokes about religion, ethnicity, disability or real private people. Use ONLY the facts given; invent no numbers, names or dates. Caption with 3-5 hashtags and a question that invites comments.",
-      "formats": ["jokes", "quiz", "would you rather", "did you know facts", "mini documentary", "top 5 list", "short story"],
-      "weekly": "12:00 = a light format (jokes, would you rather, quiz). 21:00 = something to watch till the end (facts, short story, top 5). Two mini documentaries a week (engine cinematic, vertical) on well-documented history or nature."
+      "formats": [
+        "jokes",
+        "quiz",
+        "would you rather",
+        "did you know facts",
+        "mini documentary",
+        "top 5 list",
+        "short story"
+      ],
+      "weekly": "12:00 = a light format (jokes, would you rather, quiz). 21:00 = something to watch till the end (facts, short story, top 5). Two mini documentaries a week (engine cinematic, vertical) on well-documented history or nature.",
+      "voice": "kokoro:af_heart",
+      "length": "short"
     }
   ]
 }
