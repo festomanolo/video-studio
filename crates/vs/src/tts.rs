@@ -189,7 +189,8 @@ impl Voice {
                 log(format!("  [{k}/{n}] {:.1}s  {}", t0.elapsed().as_secs_f32(), preview(text)));
                 Ok(())
             })
-        })?;
+        })
+        .map_err(|e| pause_or(e, done.load(Ordering::SeqCst), n))?;
 
         per_scene
             .iter()
