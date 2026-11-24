@@ -347,9 +347,13 @@ fn reconcile(st: &S, cal: &mut Value, s: &Value) -> bool {
                 let project = it["project"].as_str().unwrap_or("").to_string();
                 it["status"] = json!("ready");
                 it["output"] = json!(output_of(st, &project));
+                let multi_night = it["nights"].as_u64().unwrap_or(0) > 0;
                 if let (Some(m), Some(e)) = (took, it["engine"].as_str()) {
-                    if it["manual"] != true {
-                        record_minutes(st, e, m);
+                    if it["manual"] != true && !multi_night {
+                        let ch = channel(st, it["channel"].as_str().unwrap_or("")).unwrap_or(json!({}));
+                        let k = length_mult(&length_of(it, &ch));
+                        let per = if e == "studio" { SCRIPT_MIN + (m - SCRIPT_MIN).max(1.0) / k } else { m / k };
+                        record_minutes(st, &minutes_key(e, &voice_of(it, &ch)), per);
                     }
                 }
                 changed = true;
