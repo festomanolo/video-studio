@@ -11,6 +11,23 @@ use std::path::{Path, PathBuf};
 use std::process::Command;
 use std::sync::atomic::{AtomicUsize, Ordering};
 
+/// Error text when `VS_DEADLINE` (unix seconds) passes mid-narration: finished chunks stay cached and
+/// `vs` exits with code 75 so the autopilot can resume the voice the next night.
+pub const PAUSED: &str = "paused: VS_DEADLINE reached";
+
+fn past_deadline() -> bool {
+    let d = std::env::var("VS_DEADLINE").ok().and_then(|v| v.parse::<f64>().ok());
+    let now = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map(|d| d.as_secs_f64()).unwrap_or(0.0);
+    d.is_some_and(|d| now >= d)
+}
+
+fn pause_or(e: anyhow::Error, done: usize, n: usize) -> anyhow::Error {
+    if e.to_string() == PAUSED {
+        log(format!("voice paused at the deadline: {done}/{n} new chunk(s) cached this run, the rest next time"));
+    }
+    e
+}
+
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 pub enum Engine {
     /// Your cloned voice (VoxCPM2, local, slow on CPU).
