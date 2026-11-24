@@ -220,6 +220,12 @@ impl Voice {
         Ok(())
     }
 
+    /// Kokoro-82M (`/Volumes/MacX/Apps/Kokoro`, env KOKORO_DIR): all chunks in one process, in batches so a
+    /// long video streams progress and a stopped run keeps what it finished.
+        }
+        Ok(())
+    }
+
     /// The chunk time-stretched by `tempo` (pitch kept), cached next to it; the chunk itself when tempo is ~1.
     fn tempo_chunk(&self, path: &Path, tempo: Option<f32>) -> Result<PathBuf> {
         let t = tempo.unwrap_or(1.0).clamp(0.5, 2.0);
