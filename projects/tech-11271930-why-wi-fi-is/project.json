@@ -1,0 +1,139 @@
+{
+  "id": "tech-11271930-why-wi-fi-is",
+  "mode": "explainer",
+  "format": "vertical",
+  "fps": 30,
+  "theme": "ocean",
+  "style": "tech",
+  "voice": {
+    "timesteps": 10,
+    "clone": "fast"
+  },
+  "music": {
+    "query": "ambient electronic",
+    "volume": 0.08
+  },
+  "caption": "Your Wi-Fi is a private radio station filling your room with invisible light. #wifi #everydaytech #howitworks #scienceexplained",
+  "scenes": [
+    {
+      "say": "Your Wi-Fi is a radio station that only plays to you.",
+      "visual": {
+        "type": "title",
+        "kicker": "everyday magic",
+        "title": "Wi-Fi is a private radio",
+        "subtitle": "How invisible waves carry your world"
+      }
+    },
+    {
+      "say": "Right now, your router is broadcasting silent waves across every room.",
+      "visual": {
+        "type": "scene3d",
+        "preset": "orbit",
+        "kicker": "invisible broadcast",
+        "title": "Silent radio waves",
+        "subtitle": "Streaming through walls and air"
+      }
+    },
+    {
+      "say": "These radio waves belong to the exact same family as the light you see.",
+      "visual": {
+        "type": "bullets",
+        "title": "The family of light",
+        "items": [
+          {
+            "text": "Same family as visible light",
+            "cue": "family",
+            "icon": "01"
+          },
+          {
+            "text": "Just a different hidden colour",
+            "cue": "light",
+            "icon": "02"
+          },
+          {
+            "text": "Passes straight through solid walls",
+            "cue": "see",
+            "icon": "03"
+          }
+        ]
+      }
+    },
+    {
+      "say": "They are simply a colour of light our eyes cannot see.",
+      "visual": {
+        "type": "diagram",
+        "title": "Your private station",
+        "nodes": [
+          {
+            "id": "router",
+            "label": "Router",
+            "sub": "radio tower",
+            "cue": "colour"
+          },
+          {
+            "id": "waves",
+            "label": "Radio Waves",
+            "sub": "hidden light",
+            "cue": "light"
+          },
+          {
+            "id": "phone",
+            "label": "Your Phone",
+            "sub": "tuned receiver",
+            "cue": "eyes"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Your router tunes that station to two point four or five gigahertz.",
+      "visual": {
+        "type": "stat",
+        "value": "2.4",
+        "label": "or 5 gigahertz",
+        "sub": "your router's two radio dials"
+      }
+    },
+    {
+      "say": "Why can heating dinner slow your video? Your microwave uses two point four gigahertz too.",
+      "visual": {
+        "type": "bullets",
+        "title": "Crowded airwaves",
+        "items": [
+          {
+            "text": "Microwaves use 2.4 gigahertz",
+            "cue": "microwave",
+            "icon": "01"
+          },
+          {
+            "text": "Same frequency as your router",
+            "cue": "two",
+            "icon": "02"
+          },
+          {
+            "text": "5 gigahertz avoids the kitchen jam",
+            "cue": "gigahertz",
+            "icon": "03"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Every message you send rides an invisible beam of light across your room.",
+      "visual": {
+        "type": "title",
+        "kicker": "hidden wonder",
+        "title": "Riding invisible light",
+        "subtitle": "A private broadcast in thin air"
+      }
+    },
+    {
+      "say": "Your room is glowing with unseen messages. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "type": "outro",
+        "title": "Unseen magic all around you.",
+        "cta": "Follow for everyday tech magic"
+      }
+    }
+  ]
+}
