@@ -301,7 +301,7 @@
       "slot": "12:00",
       "status": "making",
       "topic": "Clever jokes for people who love words",
-      "topic": "Clever jokes for people who love words"
+      "tries": 1
     },
     {
       "channel": "mix",
