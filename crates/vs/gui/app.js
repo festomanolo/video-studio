@@ -254,6 +254,7 @@ $('#composer').addEventListener('submit', async (e) => {
       language: segVal('language'),
       avatar: segVal('avatar') !== 'off',
       quality: segVal('quality'),
+      voice: $('#voice').value || 'clone',
       agent: $('#agent').value || 'claude',
       look: composerLook.value(),
       uploads: uploads.map((u) => u.path).filter(Boolean),
