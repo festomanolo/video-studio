@@ -13,3 +13,10 @@
     "clone": "fast",
     "sentenceGap": 0.35
   },
+  "music": {
+    "query": "playful upbeat quirky",
+    "volume": 0.08
+  },
+  "backgroundQuery": "vintage library books",
+  "caption": "Which pun made you groan the loudest, and what is your favourite wordplay joke? #wordplay #puns #cleverjokes #englishhumor",
+  "scenes": [
