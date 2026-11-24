@@ -146,6 +146,7 @@ impl Default for VoiceSettings {
             preset: None,
             tempo: None,
             sample: None,
+            speaker: None,
         }
     }
 }
