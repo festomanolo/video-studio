@@ -41,8 +41,9 @@
       "job": "j1a20b2d71e2",
       "project": "tech-11260730-how-your-phone-recognises",
       "slot": "07:30",
-      "status": "planned",
-      "topic": "How your phone recognises your face"
+      "status": "failed",
+      "topic": "How your phone recognises your face",
+      "tries": 2
     },
     {
       "channel": "tech",
