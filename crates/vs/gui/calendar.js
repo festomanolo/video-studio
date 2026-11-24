@@ -3,6 +3,9 @@
 const cal = { data: null, monday: null, filter: store.get('calFilter', '') };
 const WD = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
 const STATUS = { planned: 'Planned', making: 'Making', ready: 'Ready', failed: 'Failed', skipped: 'Skipped' };
+const LENGTHS = { short: '30-60 s', medium: '1.5-3 min', long: '5-8 min', xl: '10-15 min' };
+const chanVoice = (c) => c.voice || 'clone';
+const chanLength = (c) => c.length || c.options?.length || 'short';
 const dayNum = (s) => Math.round(Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10)) / 864e5);
 const dayStr = (n) => new Date(n * 864e5).toISOString().slice(0, 10);
 const chanOf = (id) => cal.data?.channels.find((c) => c.id === id) || { id, name: id, color: '#888' };
