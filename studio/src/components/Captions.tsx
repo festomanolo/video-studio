@@ -113,6 +113,7 @@ export const Captions: React.FC<{ variant: 'pop' | 'clean'; y: number; maxWidth:
               fontWeight: key ? 800 : undefined,
               opacity: said ? 1 : 0.55,
               transform: key && active ? `scale(${1 + 0.1 * pop})` : undefined,
+              margin: key ? room(1.1) : undefined,
               background: active ? `${theme.accent}33` : 'transparent',
               boxShadow: active ? `0 0 0 ${size * 0.12}px ${theme.accent}33` : 'none',
               borderRadius: size * 0.18,
