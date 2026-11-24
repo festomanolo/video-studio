@@ -374,6 +374,7 @@ fn reconcile(st: &S, cal: &mut Value, s: &Value) -> bool {
                 let msg = st.jobs.lock().unwrap().get(&job).and_then(|j| j.events.iter().rev().find(|e| e.kind == "error").map(|e| e.text.clone())).unwrap_or_else(|| status.clone());
                 it["error"] = json!(msg);
                 it["status"] = json!(if status == "failed" && !scripted && tries <= retries { "planned" } else { "failed" });
+                it["resume"] = Value::Null;
                 changed = true;
             }
             _ => {}
@@ -453,7 +454,8 @@ fn tick(st: &S) -> Result<()> {
             if active.len() < 2 && !scripting {
                 let end = c.epoch + left as f64 * 60.0 - c.secs as f64;
                 let ahead = s["aheadDays"].as_i64().unwrap_or(3);
-                let mut due: Vec<(String, usize)> = cal["items"]
+                // Order: shorts due today/tomorrow, then long videos (started early: they take several nights), then later shorts.
+                let mut due: Vec<(u8, String, usize)> = cal["items"]
                     .as_array()
                     .into_iter()
                     .flatten()
