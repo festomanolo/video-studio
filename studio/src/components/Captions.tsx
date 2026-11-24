@@ -94,7 +94,7 @@ export const Captions: React.FC<{ variant: 'pop' | 'clean'; y: number; maxWidth:
                 display: 'inline-block',
                 margin: room(key ? 1.2 : 1.12), // reserved up front: no reflow while words pop
                 color: active ? theme.accent : key ? theme.accent2 : '#FFFFFF',
-                transform: `scale(${active ? 1 + (key ? 0.2 : 0.12) * pop : key ? 1.06 : 1}) rotate(${active ? -2 * pop : 0}deg)`,
+                transform: `scale(${s}) rotate(${active ? -2 * pop : 0}deg)`,
                 WebkitTextStroke: `${size * 0.09}px #000`,
                 paintOrder: 'stroke fill',
                 textShadow: `0 ${size * 0.06}px 0 #000, 0 0 ${size * 0.5}px rgba(0,0,0,0.45)`,
