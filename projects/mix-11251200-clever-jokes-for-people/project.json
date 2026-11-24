@@ -58,3 +58,10 @@
         "imageQuery": "camping tent forest"
       }
     },
+    {
+      "say": "Silent letters are the introverts of the alphabet. They show up and never say a word.",
+      "hold": 4.8,
+      "visual": {
+        "type": "fact",
+        "label": "ALPHABET",
+        "text": "Silent letters are true introverts.",
