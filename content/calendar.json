@@ -33,9 +33,13 @@
     {
       "channel": "tech",
       "date": "2026-11-26",
+      "engine": "studio",
+      "error": "the agent exited with an error",
       "facts": "Face ID projects ~30,000 infrared dots; builds a depth map; the math stays on the device",
       "hook": "Your phone sprays your face with invisible dots.",
       "id": "c0003",
+      "job": "j1a20b2d71e2",
+      "project": "tech-11260730-how-your-phone-recognises",
       "slot": "07:30",
       "status": "planned",
       "topic": "How your phone recognises your face"
