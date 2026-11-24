@@ -107,6 +107,9 @@ impl VoiceSettings {
     pub fn is_chatterbox(&self) -> bool {
         self.engine.as_deref().map(|e| e.eq_ignore_ascii_case("chatterbox")).unwrap_or(false)
     }
+    /// Kokoro-82M (Apache-2.0): a natural stock voice, not the owner's clone; ~10x faster than VoxCPM2.
+    pub fn is_kokoro(&self) -> bool {
+    }
 }
 
 fn default_clone() -> String {
