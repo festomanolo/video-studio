@@ -73,3 +73,10 @@
       "hold": 4.8,
       "visual": {
         "type": "fact",
+        "label": "WORDPLAY",
+        "text": "Palindromes never move forward.",
+        "imageQuery": "mirror symmetry reflection"
+      }
+    },
+    {
+      "say": "Which one made you groan the loudest? Drop your best pun in the comments.",
