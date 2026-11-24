@@ -83,6 +83,9 @@
       "facts": "2.4 / 5 GHz radio waves; same family as light, different colour; microwaves also use 2.4 GHz",
       "hook": "Your Wi-Fi is a radio station that only plays to you.",
       "id": "c0006",
+      "job": "j1a20b57795c",
+      "output": "projects/tech-11271930-why-wi-fi-is/out/tech-11271930-why-wi-fi-is.mp4",
+      "project": "tech-11271930-why-wi-fi-is",
       "slot": "19:30",
       "status": "planned",
       "topic": "Why Wi-Fi is a radio"
