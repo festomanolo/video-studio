@@ -83,7 +83,9 @@ function renderChans() {
       <button class="cal-chip ${cal.filter ? '' : 'on'}" data-ch="">All</button>
       ${d.channels.map((c) => `<button class="cal-chip ${cal.filter === c.id ? 'on' : ''}" data-ch="${esc(c.id)}"><i style="background:${esc(c.color)}"></i>${esc(c.name)}<em>${counts[c.id] || 0} planned</em></button>`).join('')}
     </div>
-    ${d.channels.map((c) => `<div class="cal-chan"><i style="background:${esc(c.color)}"></i><div><b>${esc(c.name)}</b> <span class="muted small">${esc(c.account || '')}</span><div class="muted small">${esc(c.engine)} · ${esc(c.mode || '')} · ${c.avatar ? 'your avatar' : 'faceless'} · ${esc(c.language || 'English')} · ${(c.slots || []).map(esc).join(' & ')}</div></div></div>`).join('')}
+    ${d.channels.map((c) => `<div class="cal-chan"><i style="background:${esc(c.color)}"></i><div><b>${esc(c.name)}</b> <span class="muted small">${esc(c.account || '')}</span><div class="muted small">${esc(c.engine)} · ${esc(c.mode || '')} · ${c.avatar ? 'your avatar' : 'faceless'} · ${esc(c.language || 'English')} · ${(c.slots || []).map(esc).join(' & ')}</div>
+      <div class="cal-cv"><label class="small">Voice <select data-cvoice="${esc(c.id)}">${voiceOptions(chanVoice(c))}</select></label><button type="button" class="ghost small" data-cplay="${esc(c.id)}" title="Listen">▶</button>
+      <label class="small">Length <select data-clen="${esc(c.id)}">${Object.entries(LENGTHS).map(([k, v]) => `<option value="${k}" ${k === chanLength(c) ? 'selected' : ''}>${v}</option>`).join('')}</select></label></div></div></div>`).join('')}
     <button class="ghost small" id="cal-chedit">Edit channels</button>`;
   $$('#cal-chans .cal-chip').forEach((b) => (b.onclick = () => { cal.filter = b.dataset.ch; store.set('calFilter', cal.filter); renderChans(); renderWeek(); }));
   $('#cal-chedit').onclick = editChannels;
