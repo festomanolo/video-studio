@@ -370,9 +370,12 @@
       "format": "did you know facts",
       "hook": "This animal has three hearts and blue blood.",
       "id": "c0032",
+      "job": "j1a20b35bd00",
+      "project": "mix-11262100-octopuses-are-basically-aliens",
       "slot": "21:00",
-      "status": "planned",
-      "topic": "Octopuses are basically aliens"
+      "status": "failed",
+      "topic": "Octopuses are basically aliens",
+      "tries": 2
     },
     {
       "channel": "mix",
