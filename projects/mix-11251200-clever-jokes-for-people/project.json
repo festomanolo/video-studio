@@ -65,3 +65,11 @@
         "type": "fact",
         "label": "ALPHABET",
         "text": "Silent letters are true introverts.",
+        "imageQuery": "wooden alphabet letters"
+      }
+    },
+    {
+      "say": "Palindromes never make any progress. They always end up right back where they started.",
+      "hold": 4.8,
+      "visual": {
+        "type": "fact",
