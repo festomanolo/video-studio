@@ -28,3 +28,10 @@
         "emoji": "😏"
       }
     },
+    {
+      "say": "My dictionary divorced my thesaurus. One wanted real meaning, and the other just repeated itself.",
+      "hold": 4.8,
+      "visual": {
+        "type": "fact",
+        "label": "SYNONYMS",
+        "text": "My dictionary divorced my thesaurus...",
