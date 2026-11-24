@@ -640,6 +640,12 @@ fn build_prompt(project: &str, prompt: &str, b: &Value) -> String {
     if !avatar {
         p.push_str("- No host avatar: set \"avatar\": {\"style\": \"none\"}.\n");
     }
+    if let Some(l) = b["options"]["length"].as_str().and_then(length_rule) {
+        p.push_str(&format!("- Length: {l}\n"));
+    }
+    if kokoro_of(b).is_some() {
+        p.push_str("- Voice: a natural narrator voice is applied after you finish; leave `voice` out of project.json.\n");
+    }
     if !uploads.is_empty() {
         p.push_str(&format!(
             "- The user uploaded app screenshots (paths relative to studio/public): {}.\n  Show them in at least one scene of this shape, narrated: {{\"type\": \"mockup\", \"screens\": [...those paths...], \"device\": \"{device}\", \"orientation\": \"{orientation}\"}}. Look at the screenshots with Read (studio/public/<path>) so the narration describes what is on them.\n",
