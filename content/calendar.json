@@ -380,6 +380,8 @@
     {
       "channel": "mix",
       "date": "2026-11-27",
+      "engine": "studio",
+      "error": null,
       "facts": "3 quiz questions: country with the most time zones (France, 12 incl. overseas territories); smallest country (Vatican City); country shaped like a boot (Italy)",
       "format": "quiz",
       "hook": "Only geniuses get all three.",
