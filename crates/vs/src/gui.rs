@@ -595,10 +595,22 @@ fn start_production(st: &S, project: &str, action: &str, draft: bool) -> String 
 
 fn start_production_until(st: &S, project: &str, action: &str, draft: bool, deadline: Option<f64>) -> String {
     let id = new_job(st, action, project, &format!("{action} {project}"), draft);
+    st.set(&id, |j| j.deadline = deadline);
     let st2 = st.clone();
     let (jid, p, a) = (id.clone(), project.to_string(), action.to_string());
     std::thread::spawn(move || produce(&st2, &jid, &p, &a, draft));
     id
+}
+
+/// Studio length choices (skills.json, studio options).
+pub(crate) fn length_rule(l: &str) -> Option<&'static str> {
+    Some(match l {
+        "short" => "short, 30-60 s of narration (7-9 scenes).",
+        "medium" => "medium, 1.5-3 min of narration (18-30 scenes). Build it in 3-4 parts with a mini hook before each part so viewers stay.",
+        "long" => "long, 5-8 min of narration (50-80 scenes), in chapters (a `title` scene per chapter). Open with a promise of what they will learn, give every chapter its own payoff, recap at the end.",
+        "xl" => "very long, 10-15 min of narration (90-140 scenes), in 5-7 chapters with a `title` scene each. Open with a promise, re-hook at every chapter, vary the visuals a lot, recap at the end.",
+        _ => return None,
+    })
 }
 
 fn build_prompt(project: &str, prompt: &str, b: &Value) -> String {
