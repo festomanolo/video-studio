@@ -28,7 +28,8 @@ case "$name" in
     while [ $# -gt 0 ]; do
       case "$1" in
         --sample) SAMPLE="--sample $2"; shift 2 ;;
-        --engine) ENGINE="--engine $2"; shift 2 ;;
+        --engine) ENGINE="$ENGINE --engine $2"; shift 2 ;;
+        --speaker) ENGINE="$ENGINE --speaker $2"; shift 2 ;;
         *) ARGS="$ARGS $1"; shift ;;
       esac
     done
