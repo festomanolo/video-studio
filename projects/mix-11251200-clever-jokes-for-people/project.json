@@ -35,3 +35,11 @@
         "type": "fact",
         "label": "SYNONYMS",
         "text": "My dictionary divorced my thesaurus...",
+        "imageQuery": "open dictionary pages"
+      }
+    },
+    {
+      "say": "I stopped inviting the apostrophe to parties. It always gets way too possessive.",
+      "hold": 4.6,
+      "visual": {
+        "type": "fact",
