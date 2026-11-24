@@ -112,6 +112,9 @@ enum Cmd {
         /// Language for chatterbox (sw, en, fr...)
         #[arg(long)]
         lang: Option<String>,
+        /// Kokoro voice (with --engine kokoro): af_heart, am_michael, bf_emma... or a blend "af_heart:0.7,af_bella:0.3"
+        #[arg(long)]
+        speaker: Option<String>,
         /// Silence between lines, ms
         #[arg(long, default_value_t = 650)]
         pause: u32,
