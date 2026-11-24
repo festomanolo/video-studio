@@ -1,0 +1,13 @@
+{
+  "agent": "antigravity",
+  "created": 1795483688.376427,
+  "engine": "cinematic",
+  "format": "mini documentary",
+  "id": "mix-11252100-the-man-who-survived",
+  "language": "English",
+  "layers": null,
+  "options": {
+    "length": "short"
+  },
+  "prompt": "The man who survived both atomic bombs (format: mini documentary).\nCHANNEL: faceless entertainment for everyone: jokes, quizzes, would-you-rather, surprising facts, short stories and mini documentaries. Hook in the first 1.5 s. 15-35 s for trend formats, 60-90 s for documentaries. Write everything fresh: never copy jokes, posts or comments from anywhere. Keep it kind: no jokes about religion, ethnicity, disability or real private people. Use ONLY the facts given; invent no numbers, names or dates. Caption with 3-5 hashtags and a question that invites comments.\nHook (scene 1, say it in under 3 s): \"He survived Hiroshima. Then he went home to Nagasaki.\"\nFacts (use these; no other numbers, names or dates): Tsutomu Yamaguchi; in Hiroshima on business 6 Aug 1945; returned to Nagasaki, bombed 9 Aug 1945; officially recognised as a survivor of both in 2009; died 2010 aged 93\nNobody reviews this before it renders: re-read your project file once against these rules and fix it before you finish."
+}
