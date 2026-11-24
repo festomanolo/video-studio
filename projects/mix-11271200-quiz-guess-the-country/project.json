@@ -1,0 +1,62 @@
+{
+  "id": "mix-11271200-quiz-guess-the-country",
+  "mode": "trend",
+  "template": "quiz",
+  "format": "vertical",
+  "fps": 30,
+  "theme": "sunset",
+  "style": "bold",
+  "avatar": { "style": "none" },
+  "voice": { "timesteps": 10, "clone": "fast" },
+  "music": { "query": "upbeat electronic", "volume": 0.09 },
+  "backgroundQuery": "world map travel",
+  "caption": "Only geniuses get all 3 right 🌍 Which clue stumped you? Comment your score out of 3! #quiz #geography #trivia #countries",
+  "scenes": [
+    {
+      "say": "Only geniuses get all three.",
+      "visual": {
+        "type": "hook",
+        "text": "ONLY GENIUSES GET ALL 3",
+        "emoji": "🌍"
+      }
+    },
+    {
+      "say": "Its overseas territories span twelve time zones, more than any other country.",
+      "visual": {
+        "type": "quiz",
+        "question": "Most time zones (12, incl. overseas territories)?",
+        "options": ["France", "Vatican City", "Italy"],
+        "answer": 0,
+        "countdown": 3
+      }
+    },
+    {
+      "say": "From spanning the globe to the smallest country on Earth. Which one is it?",
+      "visual": {
+        "type": "quiz",
+        "question": "Which is the smallest country?",
+        "options": ["Italy", "France", "Vatican City"],
+        "answer": 2,
+        "countdown": 3
+      }
+    },
+    {
+      "say": "And for the final clue, which country is shaped like a boot?",
+      "visual": {
+        "type": "quiz",
+        "question": "Which country is shaped like a boot?",
+        "options": ["Vatican City", "Italy", "France"],
+        "answer": 1,
+        "countdown": 3
+      }
+    },
+    {
+      "say": "Did you prove you're a genius and get all three? Drop your score below!",
+      "visual": {
+        "type": "fact",
+        "label": "GENIUS SCORE?",
+        "text": "Comment your score out of 3 👇"
+      }
+    }
+  ]
+}
