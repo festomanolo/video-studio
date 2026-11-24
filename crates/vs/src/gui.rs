@@ -713,6 +713,7 @@ fn script_phase(st: &S, job: &str, project: &str, prompt: &str, b: &Value) -> bo
     match std::fs::read_to_string(&pj).ok().and_then(|s| serde_json::from_str::<Value>(&s).ok()) {
         Some(mut pv) => {
             apply_look(st, job, &pj, &mut pv, &b["look"]);
+            apply_voice(st, job, &pj, &mut pv, b);
             if let Some(folder) = b["product"]["folder"].as_str().filter(|f| !f.is_empty()) {
                 after_product_script(st, job, project, folder, &pj, &mut pv);
             }
