@@ -222,6 +222,13 @@ impl Voice {
 
     /// Kokoro-82M (`/Volumes/MacX/Apps/Kokoro`, env KOKORO_DIR): all chunks in one process, in batches so a
     /// long video streams progress and a stopped run keeps what it finished.
+    fn kokoro(&self, todo: &[(String, PathBuf)], s: &VoiceSettings) -> Result<()> {
+        let dir = std::env::var("KOKORO_DIR").map(PathBuf::from).unwrap_or_else(|_| PathBuf::from("/Volumes/MacX/Apps/Kokoro"));
+        let py = dir.join(".venv/bin/python");
+        if !py.exists() {
+            bail!("Kokoro not installed at {} (set KOKORO_DIR)", dir.display());
+        }
+        let n = todo.len();
         }
         Ok(())
     }
