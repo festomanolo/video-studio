@@ -590,6 +590,10 @@ fn start_create_inner(st: &S, b: &Value) -> Result<String> {
 }
 
 fn start_production(st: &S, project: &str, action: &str, draft: bool) -> String {
+    start_production_until(st, project, action, draft, None)
+}
+
+fn start_production_until(st: &S, project: &str, action: &str, draft: bool, deadline: Option<f64>) -> String {
     let id = new_job(st, action, project, &format!("{action} {project}"), draft);
     let st2 = st.clone();
     let (jid, p, a) = (id.clone(), project.to_string(), action.to_string());
