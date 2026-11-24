@@ -40,3 +40,11 @@ First run (week of 2026-11-30): it filled exactly the 10 empty slots, with a goo
   telling the writer to say "many scientists think" for claims like that.
 - Spend 5 minutes every Sunday reading next week's items in the Calendar tab. That is your quality gate: the autopilot
   makes whatever is planned.
+
+## Night 1 (2026-11-24) autopilot log
+- Jokes (mix): agy's script was clean (original wordplay, kind, ends with a question for comments). It took 27 min end to end.
+- **The render had a caption bug, not an agy bug:** the highlighted word scaled up and covered the spaces next to it ("MYDICTIONARY").
+  Fixed in `studio/src/components/Captions.tsx` (each word now has room for its pop), and the video was re-rendered.
+  Lesson: always open the contact sheet. Some bugs come from the studio's code, not from the agent.
+- Undersea cables (tech): agy used only the facts it was given and spelled the stat out ("99" + "percent of intercontinental data").
+  The rules in the channel brief work.
