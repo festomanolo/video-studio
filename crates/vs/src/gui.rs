@@ -1447,6 +1447,9 @@ fn produce(st: &S, job: &str, project: &str, action: &str, draft: bool) {
         cmd.arg("--draft");
     }
     cmd.env("FORCE_COLOR", "0").stdin(Stdio::null()).stdout(Stdio::piped()).stderr(Stdio::piped());
+    if let Some(d) = st.jobs.lock().unwrap().get(job).and_then(|j| j.deadline) {
+        cmd.env("VS_DEADLINE", format!("{d:.0}"));
+    }
     let mut child = match cmd.spawn() {
         Ok(c) => c,
         Err(e) => {
@@ -1487,6 +1490,55 @@ fn produce(st: &S, job: &str, project: &str, action: &str, draft: bool) {
         j.status = if ok { "done".into() } else { "failed".into() };
         j.ended = Some(now());
     });
+}
+
+// ---------------------------------------------------------------- voices
+
+/// Kokoro-82M English voices worth using (the A/B grades of its voice card), US and UK.
+const KOKORO: [(&str, &str); 14] = [
+    ("af_heart", "Heart · warm US woman"),
+    ("af_bella", "Bella · lively US woman"),
+    ("af_nicole", "Nicole · soft US woman, close mic"),
+    ("af_aoede", "Aoede · calm US woman"),
+    ("af_kore", "Kore · clear US woman"),
+    ("af_sarah", "Sarah · friendly US woman"),
+    ("am_michael", "Michael · steady US man"),
+    ("am_fenrir", "Fenrir · deep US man"),
+    ("am_puck", "Puck · playful US man"),
+    ("am_onyx", "Onyx · low US man, documentary"),
+    ("bf_emma", "Emma · UK woman"),
+    ("bf_isabella", "Isabella · UK woman"),
+    ("bm_george", "George · UK man, storyteller"),
+    ("bm_fable", "Fable · UK man, bright"),
+];
+
+fn kokoro_dir() -> PathBuf {
+    std::env::var("KOKORO_DIR").map(PathBuf::from).unwrap_or_else(|_| PathBuf::from("/Volumes/MacX/Apps/Kokoro"))
+}
+
+fn voices() -> Value {
+    let ok = kokoro_dir().join(".venv/bin/python").exists() && kokoro_dir().join("models/kokoro-v1.0.onnx").exists();
+    let mut v = vec![json!({ "id": "clone", "label": "Your cloned voice", "kind": "clone" })];
+    if ok {
+        v.extend(KOKORO.iter().map(|(id, l)| json!({ "id": format!("kokoro:{id}"), "label": l, "kind": "kokoro" })));
+    }
+    json!({ "voices": v, "kokoro": ok })
+}
+
+/// A short preview WAV of one voice ("clone" = the owner's sample), cached in .cache/voices/.
+fn voice_sample(st: &S, v: &str) -> Result<Vec<u8>> {
+    if v == "clone" {
+        return Ok(std::fs::read(util::voxcpm_dir().join("voice/me.wav"))?);
+    }
+    let sp = v.strip_prefix("kokoro:").unwrap_or(v);
+    anyhow::ensure!(KOKORO.iter().any(|(id, _)| *id == sp), "unknown voice {v}");
+    let out = st.root.join(".cache/voices").join(format!("{sp}.wav"));
+    if !out.exists() {
+        std::fs::create_dir_all(out.parent().unwrap())?;
+        let text = "Here is something most people never notice. Every single day, it quietly changes your life. Let me show you how.";
+        run_vs(st, &["say".into(), text.into(), "-o".into(), out.to_string_lossy().into(), "--engine".into(), "kokoro".into(), "--speaker".into(), sp.into()])?;
+    }
+    Ok(std::fs::read(out)?)
 }
 
 fn run_vs(st: &S, args: &[String]) -> Result<String> {
