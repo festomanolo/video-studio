@@ -49,7 +49,11 @@
       "visual": {
         "type": "quiz",
         "question": "Which is the smallest country?",
-        "options": ["Italy", "France", "Vatican City"],
+        "options": [
+          "Monaco",
+          "San Marino",
+          "Vatican City"
+        ],
         "answer": 2,
         "countdown": 3
       }
