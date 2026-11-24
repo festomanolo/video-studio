@@ -80,3 +80,11 @@
     },
     {
       "say": "Which one made you groan the loudest? Drop your best pun in the comments.",
+      "visual": {
+        "type": "fact",
+        "label": "YOUR TURN",
+        "text": "Drop your best wordplay pun below 👇"
+      }
+    }
+  ]
+}
