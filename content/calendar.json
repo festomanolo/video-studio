@@ -373,7 +373,7 @@
       "job": "j1a20b35bd00",
       "project": "mix-11262100-octopuses-are-basically-aliens",
       "slot": "21:00",
-      "status": "failed",
+      "status": "planned",
       "topic": "Octopuses are basically aliens",
       "tries": 2
     },
