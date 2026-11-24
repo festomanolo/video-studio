@@ -151,6 +151,11 @@ fn voice_section(b: &Value, draft: bool) -> String {
     if draft {
         s.push_str("- DRAFT quality: --draft uses the instant macOS voice; timings move when the final voice replaces it, so keep timing derived from dur.json, never hard-coded.\n");
     }
+    if let Some(k) = &kokoro {
+        s = s.replace("Narrate in the owner's cloned voice.", &format!("Narrate with the natural narrator voice `{k}` (Kokoro, not the owner's clone; the flags below select it)."));
+        s = s.replace("- The cloned voice runs on this Intel Mac's CPU, about 40 s of compute per second of speech.", "- This voice runs on the CPU at about 8 s of compute per second of speech.");
+        s.push_str("- Every `vs say` (and `scripts/cine voice`) call must carry those --engine/--speaker flags so the whole film has one voice.\n");
+    }
     if sw {
         s.push_str("- Kiswahili: the flags above select voice/sw.wav and the Chatterbox engine. Write natural, fluent everyday Kiswahili; keep code and technical names as they are.\n");
     }
