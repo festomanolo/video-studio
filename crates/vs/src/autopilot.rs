@@ -207,6 +207,39 @@ fn engine_of(it: &Value, ch: &Value) -> String {
     it["engine"].as_str().or(ch["engine"].as_str()).unwrap_or("studio").to_string()
 }
 
+/// "clone" (the owner's voice) or "kokoro:<speaker>"; item beats channel.
+fn voice_of(it: &Value, ch: &Value) -> String {
+    it["voice"].as_str().or(ch["voice"].as_str()).filter(|v| !v.is_empty()).unwrap_or("clone").to_string()
+}
+
+/// short | medium | long | xl (studio) or the engine's own length choice; item beats channel.
+fn length_of(it: &Value, ch: &Value) -> String {
+    it["length"].as_str().or(ch["length"].as_str()).or(ch["options"]["length"].as_str()).filter(|v| !v.is_empty()).unwrap_or("short").to_string()
+}
+
+/// How many short videos' worth of production one item is.
+fn length_mult(l: &str) -> f64 {
+    match l {
+        "medium" => 3.0,
+        "long" => 8.0,
+        "xl" => 15.0,
+        _ => 1.0,
+    }
+}
+
+/// Key of the minutes history: the natural voice is far faster than the clone, so it is timed apart.
+fn minutes_key(engine: &str, voice: &str) -> String {
+    if voice.starts_with("kokoro:") { format!("{engine}-natural") } else { engine.to_string() }
+}
+
+/// Minutes to make this item: per-short history x length (the script phase does not grow).
+fn item_minutes(s: &Value, it: &Value, ch: &Value) -> f64 {
+    let engine = engine_of(it, ch);
+    let (m, _) = est_minutes(s, &minutes_key(&engine, &voice_of(it, ch)));
+    let k = length_mult(&length_of(it, ch));
+    if engine == "studio" { SCRIPT_MIN + (m - SCRIPT_MIN).max(1.0) * k } else { m * k }
+}
+
 fn slugify(s: &str, n: usize) -> String {
     let w: Vec<String> = s.split(|c: char| !c.is_ascii_alphanumeric()).filter(|w| w.len() > 1).take(n).map(|w| w.to_ascii_lowercase()).collect();
     w.join("-")
