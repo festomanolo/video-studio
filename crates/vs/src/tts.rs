@@ -229,6 +229,13 @@ impl Voice {
             bail!("Kokoro not installed at {} (set KOKORO_DIR)", dir.display());
         }
         let n = todo.len();
+        for (b, batch) in todo.chunks(12).enumerate() {
+            let mut cmd = Command::new(&py);
+            cmd.arg(dir.join("say.py")).args(["--voice", s.kokoro_speaker()]);
+            for (text, out) in batch {
+                cmd.args(["-t", text]).args(["-o", out.with_extension("raw.wav").to_str().unwrap()]);
+            }
+            let o = cmd.output().with_context(|| format!("running {}", py.display()))?;
         }
         Ok(())
     }
