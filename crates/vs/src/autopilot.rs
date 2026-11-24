@@ -19,6 +19,8 @@ const SCRIPT_MIN: f64 = 6.0;
 fn default_minutes(engine: &str) -> f64 {
     match engine {
         "studio" => 40.0,
+        "studio-natural" => 14.0,
+        "cinematic-natural" => 45.0,
         "cinematic" => 75.0,
         "explainer2" => 120.0,
         _ => 60.0,
