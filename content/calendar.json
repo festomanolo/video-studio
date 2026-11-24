@@ -386,8 +386,11 @@
       "format": "quiz",
       "hook": "Only geniuses get all three.",
       "id": "c0033",
+      "job": "j1a20b4aff00",
+      "output": "projects/mix-11271200-quiz-guess-the-country/out/mix-11271200-quiz-guess-the-country.mp4",
+      "project": "mix-11271200-quiz-guess-the-country",
       "slot": "12:00",
-      "status": "planned",
+      "status": "ready",
       "topic": "Quiz: guess the country from one clue"
     },
     {
