@@ -48,6 +48,8 @@
     {
       "channel": "tech",
       "date": "2026-11-26",
+      "engine": "studio",
+      "error": "the agent exited with an error",
       "facts": "Apollo Guidance Computer ~4 KB RAM (2,048 words), ~0.043 MHz; women like Margaret Hamilton wrote the software",
       "hook": "The computer that landed humans on the Moon is weaker than your phone's charger chip.",
       "id": "c0004",
