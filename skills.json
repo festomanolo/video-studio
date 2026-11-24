@@ -44,7 +44,7 @@
         "Run its scripts through `scripts/cine <script>` (venv, bundled ffmpeg and `vs` on PATH). Start the project with `scripts/cine new_project {dir}`.",
         "Length: {opt.length}. Frame size: {size}.",
         "You are running headless from the GUI: nobody answers questions. Where the skill says to show the beat table or ask for approval, check it yourself against the skill's lints and continue.",
-        "Voice: narrate with `scripts/cine voice --project {dir}` (it already speaks with the owner's cloned voice through `vs say --file`); add the --sample / --engine flags from the VOICE section, if any.",
+        "Voice: narrate with `scripts/cine voice --project {dir}` (it already speaks with the owner's cloned voice through `vs say --file`); add the --sample / --engine / --speaker flags from the VOICE section, if any.",
         "Images: Openverse only CC0 / PDM / CC BY (`vs search images \"...\"`), list every credit in {dir}/credits.txt."
       ]
     },
