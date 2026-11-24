@@ -356,6 +356,15 @@ fn reconcile(st: &S, cal: &mut Value, s: &Value) -> bool {
                         record_minutes(st, &minutes_key(e, &voice_of(it, &ch)), per);
                     }
                 }
+                it["resume"] = Value::Null;
+                changed = true;
+            }
+            "paused" => {
+                // long cloned voice: finished lines are cached, the next window carries on
+                it["status"] = json!("planned");
+                it["resume"] = json!(true);
+                it["nights"] = json!(it["nights"].as_u64().unwrap_or(0) + 1);
+                it["error"] = Value::Null;
                 changed = true;
             }
             "failed" | "cancelled" => {
