@@ -270,7 +270,7 @@ fn main() -> Result<()> {
             }
             let lines: Vec<Option<String>> = items.iter().map(|(_, t)| Some(t.clone())).collect();
             let voice = tts::Voice::with_sample(if draft { Engine::Draft } else { Engine::Clone }, &root.join(".cache"), sample.as_deref())?;
-            let settings = project::VoiceSettings { timesteps, engine, lang, sample, ..Default::default() };
+            let settings = project::VoiceSettings { timesteps, engine, lang, sample, speaker, ..Default::default() };
             let bufs = voice.narrate(&lines, &settings, 1)?;
             let gap = vec![0.0f32; (audio::SR as u64 * pause as u64 / 1000) as usize];
             let mut all: Vec<f32> = vec![];
