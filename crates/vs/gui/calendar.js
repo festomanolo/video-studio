@@ -206,7 +206,7 @@ function editChannels() {
   const dlg = $('#cal-dlg');
   dlg.innerHTML = `<form method="dialog" class="cal-form wide">
     <h2>Channels</h2>
-    <p class="muted small">One object per channel: <span class="mono">id, name, color, account, engine (studio | cinematic …), mode (explainer | trend), avatar, format, language, agent, slots ["HH:MM"], brief</span> (rules for every video), <span class="mono">formats</span> and <span class="mono">weekly</span> (rules for the weekly planner).</p>
+    <p class="muted small">One object per channel: <span class="mono">id, name, color, account, engine (studio | cinematic …), mode (explainer | trend), avatar, voice ("clone" | "kokoro:af_heart" …), length (short | medium | long | xl), format, language, agent, slots ["HH:MM"], brief</span> (rules for every video), <span class="mono">formats</span> and <span class="mono">weekly</span> (rules for the weekly planner).</p>
     <textarea name="json" rows="22" class="mono" spellcheck="false">${esc(JSON.stringify(cal.data.channels, null, 2))}</textarea>
     <div class="go"><span class="hint"></span><button type="button" class="ghost" data-cancel>Cancel</button><button class="primary">Save channels</button></div>
   </form>`;
