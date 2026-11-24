@@ -642,6 +642,9 @@ fn merge_plan(st: &S, rel: &str, mon: i64) -> Result<usize> {
         if let Some(m) = it["mode"].as_str().filter(|m| matches!(*m, "explainer" | "trend")) {
             n["mode"] = json!(m);
         }
+        if let Some(l) = it["length"].as_str().filter(|l| matches!(*l, "short" | "medium" | "long" | "xl")) {
+            n["length"] = json!(l);
+        }
         push_item(&mut cal, n);
         added += 1;
     }
@@ -684,7 +687,7 @@ pub fn api_get(st: &S) -> Value {
     })
 }
 
-const EDITABLE: [&str; 11] = ["channel", "date", "slot", "topic", "hook", "facts", "format", "engine", "mode", "notes", "status"];
+const EDITABLE: [&str; 13] = ["channel", "date", "slot", "topic", "hook", "facts", "format", "engine", "mode", "notes", "status", "length", "voice"];
 
 fn clean_item(src: &Value, into: &mut Value) -> Result<()> {
     for k in EDITABLE {
