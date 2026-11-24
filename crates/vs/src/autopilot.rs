@@ -738,9 +738,11 @@ pub fn api_post(st: &S, parts: &[&str], b: &Value) -> Result<Value> {
                         // remake: fresh project id
                         cal["items"][idx]["status"] = json!("planned");
                         cal["items"][idx]["project"] = Value::Null;
+                        cal["items"][idx]["resume"] = Value::Null;
+                        cal["items"][idx]["nights"] = Value::Null;
                     }
                     let s = settings(st);
-                    let job = launch(st, &mut cal, idx, &s)?;
+                    let job = launch(st, &mut cal, idx, &s, None)?;
                     cal["items"][idx]["manual"] = json!(true);
                     json!({ "job": job })
                 }
