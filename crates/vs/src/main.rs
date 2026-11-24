@@ -197,6 +197,16 @@ enum Cmd {
 }
 
 fn main() -> Result<()> {
+    match run() {
+        Err(e) if e.chain().any(|c| c.to_string() == tts::PAUSED) => {
+            util::log(tts::PAUSED);
+            std::process::exit(75)
+        }
+        r => r,
+    }
+}
+
+fn run() -> Result<()> {
     let cli = Cli::parse();
     match cli.cmd {
         Cmd::Build { project, draft_voice, jobs, offline } => {
