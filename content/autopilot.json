@@ -2,7 +2,8 @@
   "enabled": true,
   "minutes": {
     "studio": [
-      46.0
+      46.0,
+      25.9
     ]
   },
   "plan": {
