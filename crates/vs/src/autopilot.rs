@@ -190,10 +190,11 @@ pub fn estimate(st: &S) -> Value {
     let s = settings(st);
     let w = window_minutes(&s) as f64;
     let mut per = serde_json::Map::new();
-    for e in ["studio", "cinematic", "explainer2", "bang", "lemo", "shotcraft"] {
+    for e in ["studio", "studio-natural", "cinematic", "cinematic-natural", "explainer2", "bang", "lemo", "shotcraft"] {
         let (m, n) = est_minutes(&s, e);
-        let produce = if e == "studio" { (m - SCRIPT_MIN).max(1.0) } else { m };
-        let first = if e == "studio" { SCRIPT_MIN } else { 0.0 };
+        let studio = e.starts_with("studio");
+        let produce = if studio { (m - SCRIPT_MIN).max(1.0) } else { m };
+        let first = if studio { SCRIPT_MIN } else { 0.0 };
         let fit = ((w - first) / produce).floor().max(0.0);
         per.insert(e.into(), json!({ "minutes": (m * 10.0).round() / 10.0, "samples": n, "perNight": fit }));
     }
