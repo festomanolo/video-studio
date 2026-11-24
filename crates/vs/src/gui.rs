@@ -819,10 +819,19 @@ fn film_run(st: &S, job: &str, id: &str, engine: &str, prompt: &str, b: &Value, 
             st.push(job, kind, text);
         }
     }
-    let ok = child.wait().map(|s| s.success()).unwrap_or(false);
+    let code = child.wait().ok().and_then(|s| s.code());
+    let ok = code == Some(0);
     st.set(job, |j| j.pid = None);
     if st.status(job) == "cancelled" {
         st.set(job, |j| j.ended = Some(now()));
+        return;
+    }
+    if code == Some(75) {
+        st.push(job, "info", "voice paused at the end of the window: finished lines are cached, the rest continues next time");
+        st.set(job, |j| {
+            j.status = "paused".into();
+            j.ended = Some(now());
+        });
         return;
     }
     match skills::settle_output(&st.root, id) {
