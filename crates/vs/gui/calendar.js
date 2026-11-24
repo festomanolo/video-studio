@@ -53,7 +53,7 @@ function renderAuto() {
       <span class="muted small">night${s.plan?.lastWeek ? ` · last planned: week of ${esc(s.plan.lastWeek)}` : ''}${d.planJob ? ' · <b>planning now…</b>' : ''}</span>
     </div>
     <div class="eyebrow" style="margin-top:12px">Videos per night (${Math.round(d.estimate.windowMinutes / 6) / 10} h window)</div>
-    <div class="cal-ests">${line('studio', 'Studio videos (avatar or trend)')}${line('cinematic', 'Mini documentaries')}</div>
+    <div class="cal-ests">${line('studio', 'Short videos · your voice')}${line('studio-natural', 'Short videos · natural voice')}${line('cinematic', 'Mini documentaries')}</div>
     <p class="muted small">Two videos a day per channel need ${2 * d.channels.length} a night. The Mac has to be awake and plugged in; the server keeps it awake during the window.</p>`;
   const save = async (patch) => {
     try {
