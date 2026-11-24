@@ -63,6 +63,8 @@
     {
       "channel": "tech",
       "date": "2026-11-27",
+      "engine": "studio",
+      "error": null,
       "facts": "Reed-Solomon error correction; level H recovers ~30% damage; invented 1994 by Denso Wave to track car parts",
       "hook": "You can tear a QR code and it still works.",
       "id": "c0005",
