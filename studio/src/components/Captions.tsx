@@ -82,6 +82,9 @@ export const Captions: React.FC<{ variant: 'pop' | 'clean'; y: number; maxWidth:
         const said = t >= w.start;
         const pop = prog(frame, w.start * fps - 1, w.start * fps + 5, E.out);
         const key = isKeyWord(w.text);
+        // A scaled word grows from its centre; push neighbours aside by the extra half-width (≈0.62 em per
+        // uppercase heavy glyph) so a long active word never swallows the gap ("MYDICTIONARY").
+        const room = (s: number) => `0 ${Math.max(0, (s - 1) * w.text.length * size * 0.31)}px`;
         if (variant === 'pop') {
           return (
             <span
