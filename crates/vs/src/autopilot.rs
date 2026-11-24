@@ -502,7 +502,7 @@ fn tick(st: &S) -> Result<()> {
                             let _ = Command::new("caffeinate").args(["-i", "-s", "-t", &secs.to_string()]).stdin(Stdio::null()).spawn();
                             r.caffeine_until = end;
                         }
-                        match launch(st, &mut cal, idx, &s) {
+                        match launch(st, &mut cal, idx, &s, deadline) {
                             Ok(job) => {
                                 r.busy_until = finish;
                                 r.note = format!("started {} ({job})", cal["items"][idx]["topic"].as_str().unwrap_or(""));
@@ -546,7 +546,7 @@ pub fn start_plan(st: &S, monday: Option<i64>) -> Result<String> {
          1. Read content/channels.json: each channel's audience, brief, slots, formats and weekly rules.\n\
          2. Read content/calendar.json: everything already planned or made. Never repeat a topic.\n\
          3. Write ONLY the file {rel} with this shape:\n\
-         {{\"items\": [{{\"channel\": \"<channel id>\", \"date\": \"YYYY-MM-DD\", \"slot\": \"HH:MM\", \"topic\": \"...\", \"hook\": \"first spoken line, a surprise in under 3 s\", \"facts\": \"...\", \"format\": \"<one of the channel's formats>\", \"engine\": \"studio|cinematic (optional)\", \"mode\": \"explainer|trend (optional)\"}}]}}\n\
+         {{\"items\": [{{\"channel\": \"<channel id>\", \"date\": \"YYYY-MM-DD\", \"slot\": \"HH:MM\", \"topic\": \"...\", \"hook\": \"first spoken line, a surprise in under 3 s\", \"facts\": \"...\", \"format\": \"<one of the channel's formats>\", \"engine\": \"studio|cinematic (optional)\", \"mode\": \"explainer|trend (optional)\", \"length\": \"short|medium|long|xl (optional, default the channel's)\"}}]}}\n\
          - One item for every channel slot on every day from {week} (Monday) to {sun} (Sunday): {} items in all.\n\
          - Pick topics that are interesting, inspiring and easy for anyone to follow; favour evergreen ideas, and use at most one news topic per channel.\n\
          - `facts`: only well-established facts you are certain of, with every number, name and date the video may use. The video writer will use no others, so be precise. Leave out anything you are unsure of. Popular stories that scientists or historians still debate go in `notes` with \"say: many experts think\".\n\
