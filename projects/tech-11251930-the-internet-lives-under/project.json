@@ -58,3 +58,63 @@
             "cue": "garden-hose"
           }
         ]
+      }
+    },
+    {
+      "say": "Instead of water, this slim hose carries rapid flashes of light through strands of glass.",
+      "visual": {
+        "type": "diagram",
+        "title": "Light through the hose",
+        "nodes": [
+          {
+            "id": "hose",
+            "label": "Slim Cable",
+            "sub": "garden-hose thick",
+            "cue": "hose"
+          },
+          {
+            "id": "light",
+            "label": "Laser Pulses",
+            "sub": "flashes of light",
+            "cue": "flashes"
+          },
+          {
+            "id": "glass",
+            "label": "Glass Strands",
+            "sub": "cross the ocean",
+            "cue": "glass"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Tough layers of steel and plastic wrap that glass so your words cross oceans safely.",
+      "visual": {
+        "type": "bullets",
+        "title": "Built for the deep",
+        "items": [
+          {
+            "text": "Steel armor guards against ocean pressure",
+            "cue": "steel"
+          },
+          {
+            "text": "Waterproof plastic keeps seawater out",
+            "cue": "plastic"
+          },
+          {
+            "text": "Pure glass core carries your messages",
+            "cue": "glass"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Every hello crosses the deep sea. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "type": "outro",
+        "title": "Light beneath the waves.",
+        "cta": "Follow for the magic hiding in your everyday tech"
+      }
+    }
+  ]
+}
