@@ -1,0 +1,46 @@
+{
+  "id": "test-natural-voice-jokes",
+  "mode": "trend",
+  "format": "vertical",
+  "fps": 30,
+  "theme": "sunset",
+  "style": "bold",
+  "avatar": {
+    "style": "none"
+  },
+  "voice": {
+    "timesteps": 10,
+    "clone": "fast",
+    "sentenceGap": 0.35,
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  },
+  "music": {
+    "query": "playful upbeat quirky",
+    "volume": 0.08
+  },
+  "backgroundQuery": "vintage library books",
+  "caption": "Which pun made you groan the loudest, and what is your favourite wordplay joke? #wordplay #puns #cleverjokes #englishhumor",
+  "scenes": [
+    {
+      "say": "Puns that make you groan, then grin.",
+      "visual": {
+        "type": "hook",
+        "text": "Puns that make you groan, then grin.",
+        "emoji": "😏"
+      }
+    },
+    {
+      "say": "My dictionary divorced my thesaurus. One wanted real meaning, and the other just repeated itself.",
+      "hold": 4.8,
+      "visual": {
+        "type": "fact",
+        "label": "SYNONYMS",
+        "text": "My dictionary divorced my thesaurus...",
+        "imageQuery": "open dictionary pages"
+      }
+    },
+    {
+      "say": "I stopped inviting the apostrophe to parties. It always gets way too possessive.",
+      "hold": 4.6,
+      "visual": {
