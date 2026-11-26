@@ -832,6 +832,24 @@ fn link_or_copy(from: &Path, to: &Path) {
     }
     let _ = std::fs::remove_file(to);
     if std::fs::hard_link(from, to).is_err() {
+        let _ = std::fs::copy(from, to);
+    }
+}
+
+/// Files a finished video under `output/<festomanolo|general>/<id>/` (hard links: no extra disk space).
+/// Safe to run any number of times; returns the folder, or None when there is no final render yet.
+pub fn shelve(root: &Path, id: &str) -> Option<PathBuf> {
+    let v = load(root, id).ok()?;
+    if !v.file.exists() {
+        return None;
+    }
+    let account = account_of(&v.project, v.film);
+    let dest = root.join("output").join(shelf_of(account)).join(id);
+    std::fs::create_dir_all(&dest).ok()?;
+    // a video that changed account leaves the other shelf
+    let other = root.join("output").join(shelf_of(if account == "owner" { "faceless" } else { "owner" })).join(id);
+    if other.is_dir() {
+        let _ = std::fs::remove_dir_all(&other);
 #[cfg(test)]
 mod tests {
     use super::*;
