@@ -1,0 +1,133 @@
+{
+  "caption": "The first computer bug was an actual moth taped into a logbook in 1947. #techhistory #computerscience #gracehopper #everydaytech #stem",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-11281930-the-first-computer-bug",
+  "mode": "explainer",
+  "music": {
+    "query": "lofi chill",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The first computer bug had wings.",
+      "visual": {
+        "kicker": "Tech History",
+        "subtitle": "A real moth inside the machine",
+        "title": "The First Computer Bug",
+        "type": "title"
+      }
+    },
+    {
+      "say": "In nineteen forty-seven, Grace Hopper's team ran the giant Harvard Mark two computer.",
+      "visual": {
+        "label": "Harvard Mark II",
+        "sub": "Grace Hopper's team",
+        "type": "stat",
+        "value": "1947"
+      }
+    },
+    {
+      "say": "Early computers used physical switches that clicked open and shut like tiny doors.",
+      "visual": {
+        "kicker": "Mechanical Switches",
+        "preset": "cubes",
+        "subtitle": "Physical relays inside the Harvard Mark II",
+        "title": "Clicking Like Tiny Doors",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "One day the math went wrong because a door could not close.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "math",
+            "id": "input",
+            "label": "Calculation",
+            "sub": "Signal enters"
+          },
+          {
+            "cue": "door",
+            "id": "jam",
+            "label": "Blocked Door",
+            "sub": "Switch stuck open"
+          },
+          {
+            "cue": "close",
+            "id": "fail",
+            "label": "Wrong Answer",
+            "sub": "Machine halts"
+          }
+        ],
+        "title": "Where the Math Stopped",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Engineers opened the machine and found a moth trapped inside the switch.",
+      "visual": {
+        "items": [
+          {
+            "cue": "opened",
+            "text": "Opened up the machine"
+          },
+          {
+            "cue": "moth",
+            "text": "Real moth blocking the door"
+          },
+          {
+            "cue": "switch",
+            "text": "Pulled it out with tweezers"
+          }
+        ],
+        "title": "Inside the Switch",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "They taped that moth into their logbook as the first real bug found.",
+      "visual": {
+        "items": [
+          {
+            "cue": "moth",
+            "text": "Moth taped into the logbook"
+          },
+          {
+            "cue": "first",
+            "text": "First real bug ever logged"
+          },
+          {
+            "cue": "bug",
+            "text": "Fixing errors became debugging"
+          }
+        ],
+        "title": "The Famous Logbook Entry",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Every computer problem has a real story inside it.",
+      "visual": {
+        "kicker": "Everyday Magic",
+        "subtitle": "From a real moth to modern software",
+        "title": "A Story Inside Every Glitch",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Stay Curious",
+        "type": "outro"
+      }
+    }
+  ],
+  "style": "editorial",
+  "theme": "paper",
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
