@@ -815,6 +815,23 @@ pub fn api_post(root: &Path, parts: &[&str], b: &Value) -> Result<Value> {
     }
 }
 
+// ---------------------------------------------------------------- library folders
+
+/// Library folder for an account: `output/festomanolo` (own avatar + cloned voice) or `output/general`.
+fn shelf_of(account: &str) -> &'static str {
+    if account == "owner" { "festomanolo" } else { "general" }
+}
+
+fn link_or_copy(from: &Path, to: &Path) {
+    let same = match (std::fs::metadata(from), std::fs::metadata(to)) {
+        (Ok(a), Ok(b)) => a.len() == b.len() && b.modified().ok() >= a.modified().ok(),
+        _ => false,
+    };
+    if same {
+        return;
+    }
+    let _ = std::fs::remove_file(to);
+    if std::fs::hard_link(from, to).is_err() {
 #[cfg(test)]
 mod tests {
     use super::*;
