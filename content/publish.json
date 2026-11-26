@@ -118,5 +118,8 @@
   "minLeadMinutes": 20,
   "mode": "schedule",
   "retryMinutes": 10,
-  "tzOffsetMinutes": 180
+  "tzOffsetMinutes": 180,
+  "cards": {
+    "enabled": true
+  }
 }
