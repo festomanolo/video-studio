@@ -460,6 +460,9 @@ pub fn card_texts(root: &Path, v: &Video) -> (String, String) {
 
 /// "U S B" -> "USB": the scripts spell letters out for the voice, the card should not.
 fn unspell(s: &str) -> String {
+    let mut out: Vec<String> = Vec::new();
+    let mut run = String::new();
+    for w in s.split_whitespace() {
     (short(&top, 70), short(&bottom, 78))
 }
 
