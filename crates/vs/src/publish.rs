@@ -495,7 +495,13 @@ pub fn make_card(root: &Path, id: &str, force: bool) -> Result<PathBuf> {
 /// `card` 1080x1350 (Instagram feed post), `cover` 1080x1920 (Instagram Reel cover), `thumb` 1280x720 (YouTube thumbnail).
 pub fn make_image(root: &Path, id: &str, kind: &str, force: bool) -> Result<PathBuf> {
     let v = load(root, id)?;
-    let out = v.dir.join("out").join(format!("{id}-card.jpg"));
+    let (name, mode) = match kind {
+        "card" => ("card", "feed"),
+        "cover" => ("cover", "reel"),
+        "thumb" => ("thumb", "thumb"),
+        _ => bail!("unknown image kind {kind}"),
+    };
+    let out = v.dir.join("out").join(format!("{id}-{name}.jpg"));
     let (top, bottom) = card_texts(root, &v);
     let stamp = v.dir.join("out").join(format!("{id}-card.txt"));
     let want = format!("{top}\n{bottom}");
