@@ -14,3 +14,11 @@
         },
         {
           "id": "youtube-faceless",
+          "platform": "youtube"
+        }
+      ]
+    },
+    "owner": {
+      "brandTags": [
+        "#EverydayTechMagic"
+      ],
