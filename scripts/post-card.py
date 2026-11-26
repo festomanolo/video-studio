@@ -2,7 +2,7 @@
 """Instagram feed card (1080x1350) from the owner's template: same artwork and size, new large text.
 
   scripts/post-card.py plate                       # rebuild assets/post-card/plate.png (template minus its text)
-  scripts/post-card.py render --top "..." --bottom "..." --out card.png
+  scripts/post-card.py render --top "..." --bottom "..." --out card.jpg
 
 The template (assets/post-card/template.png) has two text blocks on dark per-line bars over the illustration:
 an upright block top-left (the hook) and an italic block right-aligned below it (the payoff). `plate` removes
