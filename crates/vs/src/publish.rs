@@ -511,7 +511,7 @@ pub fn make_image(root: &Path, id: &str, kind: &str, force: bool) -> Result<Path
     std::fs::create_dir_all(v.dir.join("out"))?;
     let o = std::process::Command::new("python3")
         .arg(root.join("scripts/post-card.py"))
-        .args(["render", "--top", &top, "--bottom", &bottom, "--out"])
+        .args(["render", "--kind", mode, "--top", &top, "--bottom", &bottom, "--out"])
         .arg(&out)
         .current_dir(root)
         .output()
