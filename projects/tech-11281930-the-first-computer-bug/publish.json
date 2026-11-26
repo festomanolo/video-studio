@@ -10,3 +10,7 @@
   "queuedAt": 1795678899.627727,
   "status": "retry",
   "targets": {
+    "instagram-owner": {
+      "error": "upload failed: http://localhost:3000/public/v1/upload: status code 500",
+      "id": "instagram-owner",
+      "platform": "instagram",
