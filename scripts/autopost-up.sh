@@ -2,3 +2,4 @@
 # Starts AutoPost (backend :3000, orchestrator, frontend :4200) once Docker is up. Run by the com.autopost.stack LaunchAgent.
 export PATH=/Users/festomanolo/.local/bin:/opt/local/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin
 export HOME=/Users/festomanolo
+for i in $(seq 1 90); do docker info >/dev/null 2>&1 && break; sleep 5; done
