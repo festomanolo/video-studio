@@ -108,6 +108,79 @@ def layout(draw, top, bottom, size, max_w):
     return fa, fb, la, lb, lh, gap, h
 
 
+def save(img, out):
+    if out.lower().endswith((".jpg", ".jpeg")):
+        img.save(out, quality=92, subsampling=0)  # Instagram's API takes JPEG only
+    else:
+        img.save(out)
+
+
+def paper(w, h, ref_rows, seed=7):
+    """Paper background: the plate's own edge colour per column, plus matching grain, so it blends into the art."""
+    rng = np.random.default_rng(seed)
+    base = np.asarray(ref_rows, float).mean(axis=0)               # (W,3)
+    base = cv2.GaussianBlur(base[None, :, :], (0, 0), 25)[0]
+    xs = np.linspace(0, len(base) - 1, w)
+    col = np.stack([np.interp(xs, np.arange(len(base)), base[:, c]) for c in range(3)], axis=1)
+    grain = cv2.GaussianBlur(rng.normal(0, 6.5, (h, w)).astype(np.float32), (0, 0), 1.1)[:, :, None]
+    return np.clip(col[None, :, :] + grain, 0, 255).astype(np.uint8)
+
+
+def render_reel(top, bottom, out):
+    """1080x1920 Reel cover: the feed card centred (its content sits inside Instagram's 3:4 grid crop)."""
+    tmp = out + ".feed.png"
+    info = render(top, bottom, tmp)
+    feed = np.asarray(Image.open(tmp).convert("RGB"))
+    os.remove(tmp)
+    H, W = 1920, 1080
+    pad = (H - 1350) // 2
+    # extend the paper by mirroring the plate's own clean edge bands: same grain, no seam at the joins
+    band_t = feed[0:110, 100:1080]
+    top_bg = np.pad(band_t, ((pad, 0), (100, 0), (0, 0)), mode="symmetric")[:pad, :W]
+    band_b = feed[1240:1350, 0:880]
+    bot_bg = np.pad(band_b, ((0, H - 1350 - pad), (0, 200), (0, 0)), mode="symmetric")[-(H - 1350 - pad):, :W]
+    canvas = np.concatenate([top_bg, feed, bot_bg], axis=0)
+    # feather the two joins
+    save(Image.fromarray(canvas), out)
+    return {"kind": "reel", "size": info["size"], "out": out}
+
+
+ART = (0, 305, 935, 1212)       # the framed illustration inside the plate
+LINE = (112, 20, 36)            # frame line colour
+
+
+def render_thumb(top, out):
+    """1280x720 YouTube thumbnail: the plate's illustration on the right, the hook in big bars on the left."""
+    W, H = 1280, 720
+    plate = Image.open(PLATE).convert("RGB")
+    ref = np.asarray(plate)[0:6]
+    bg = Image.fromarray(paper(W, H, ref, seed=11))
+    art = plate.crop(ART)
+    ah = 648
+    aw = round(art.width * ah / art.height)
+    art = art.resize((aw, ah), Image.LANCZOS)
+    ax, ay = W - aw - 22, (H - ah) // 2
+    bg.paste(art, (ax, ay))
+    d = ImageDraw.Draw(bg)
+    d.rectangle([ax, ay, ax + 7, ay + ah], fill=LINE)       # the art is cut at the plate's left edge: close the frame
+    left_w = ax - 60
+    for size in range(96, 39, -2):
+        pad = round(size * 0.28)
+        fa = font(FONTS, size)
+        lines = wrap(d, top, fa, left_w - 2 * pad)
+        lh = round(size * 1.3)
+        if len(lines) <= 4 and len(lines) * lh <= H - 90:
+            break
+    y = (H - len(lines) * lh) // 2
+    for line in lines:
+        w = d.textlength(line, font=fa)
+        d.rectangle([28, y, 28 + w + 2 * pad, y + lh], fill=BAR)
+        d.text((28 + pad, y + lh / 2), line, font=fa, fill=INK, anchor="lm")
+        y += lh
+    save(bg, out)
+    return {"kind": "thumb", "size": size, "top": lines, "out": out}
+
+
 def render(top, bottom, out):
     img = Image.open(PLATE).convert("RGB")
     d = ImageDraw.Draw(img)
