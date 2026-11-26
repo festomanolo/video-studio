@@ -377,6 +377,12 @@ fn run() -> Result<()> {
                 }
             }
         }
+        Cmd::Shelve => {
+            let root = std::env::var("VS_ROOT").map(PathBuf::from).or_else(|_| std::env::current_dir())?;
+            for (id, shelf, d) in publish::shelve_all(&root) {
+                println!("{shelf:<12} {id}  {}", d.display());
+            }
+        }
         Cmd::Publish { project, dry_run } => {
             let root = std::env::var("VS_ROOT").map(PathBuf::from).or_else(|_| std::env::current_dir())?;
             if !dry_run {
