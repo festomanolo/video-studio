@@ -452,8 +452,8 @@ pub fn card_texts(root: &Path, v: &Video) -> (String, String) {
     let bottom = card["bottom"].as_str().map(unspell).or_else(|| sentences.iter().find(|l| (14..=78).contains(&l.chars().count())).cloned()).or_else(|| sentences.first().map(|l| social::trim_to(l, 78))).unwrap_or_default();
     let first = |s: &str, n: usize| {
         let s = s.trim();
-        let first = s.split_inclusive(['.', '!', '?']).next().unwrap_or(s).trim();
-        social::trim_to(if first.chars().count() >= 18 { first } else { s }, n)
+        let f = s.split_inclusive(['.', '!', '?']).next().unwrap_or(s).trim();
+        social::trim_to(if f.chars().count() >= 18 { f } else { s }, n)
     };
     (short(&top, 70), short(&bottom, 78))
 }
