@@ -232,4 +232,5 @@ if __name__ == "__main__":
     else:
         if not os.path.exists(PLATE):
             build_plate()
-        print(json.dumps(render(a.top.strip(), a.bottom.strip(), a.out)))
+        fn = {"feed": lambda: render(a.top.strip(), a.bottom.strip(), a.out), "reel": lambda: render_reel(a.top.strip(), a.bottom.strip(), a.out), "thumb": lambda: render_thumb(a.top.strip(), a.out)}[a.kind]
+        print(json.dumps(fn()))
