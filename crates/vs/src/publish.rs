@@ -437,6 +437,7 @@ pub fn card_texts(root: &Path, v: &Video) -> (String, String) {
         .unwrap_or_else(|| v.id.replace('-', " "));
     let calls = ["follow", "subscribe", "like and", "share this", "comment"];
     let first = |s: &str, n: usize| {
+        let s = s.trim();
     let top = unspell(&top);
     // the payoff: the latest complete sentence that is short enough to read at a glance (never cut mid-thought)
     let sentences: Vec<String> = says
