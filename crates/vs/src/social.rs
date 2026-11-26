@@ -309,6 +309,7 @@ fn hashtags(i: &Input, kind: &str) -> Vec<String> {
     // 2. brand tag (owner account), 3. keyword + format banks, 4. broad reach
     let hay = format!(" {} {} {} {} ", i.id.replace('-', " "), i.title.unwrap_or(""), i.topic.unwrap_or(""), i.says.join(" ")).to_lowercase();
     let mut cands: Vec<&str> = Vec::new();
+    let kt = kind_tags(kind);
     for (keys, tags) in BANK {
         if keys.iter().any(|k| hay.contains(k)) {
             cands.extend(tags.iter());
