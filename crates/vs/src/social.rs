@@ -313,7 +313,7 @@ fn hashtags(i: &Input, kind: &str) -> Vec<String> {
     cands.extend(kt.iter().take(2)); // the format's own tags first: they are what that audience searches
     for (keys, tags) in BANK {
         if keys.iter().any(|k| hay.contains(k)) {
-            cands.extend(tags.iter());
+            cands.extend(tags.iter().take(2));
         }
     }
     cands.extend(kind_tags(kind));
