@@ -25,7 +25,8 @@ Run its scripts through `scripts/cine <script> ...` (venv, ffmpeg and ffprobe se
 2. **Write `projects/<id>/project.json`** (id: lowercase letters, digits, dashes). Schema below; examples in `projects/how-hashmaps-work` and `projects/quiz-tech-trivia`.
 3. **Draft first:** `vs make <id> --draft` (macOS voice + half-res render, ~2 min). Then `vs sheet <id> --draft` and Read the PNG it prints (a frame every 2 s). Fix layout/timing in the JSON, repeat.
 4. **Final:** `vs make <id>` (cloned voice, full res). The voice is slow on this Intel Mac (roughly 1 min of compute per second of speech), so run it in the background; every sentence is cached, so later edits only re-voice the lines that changed. The final render is normalized to -14 LUFS (`--loudness -16` or `off` to change) and writes `out/<id>.srt` subtitles next to the MP4 (spelled-out letters like "H T T P" read as "HTTP").
-5. **Post (only when the user asks):** `vs channels` then `vs post <id> -c <integrationId> [--when now|2026-11-20T15:00:00Z]`. Default is a draft in AutoPost. Credits from credits.txt are appended to the caption automatically.
+5. **Auto-publish:** a finished final render is scheduled in AutoPost by itself (`content/publish.json`): the owner's avatar + cloned voice videos go to Instagram `_festomanolo`, every other video to Instagram `florah_vista` + YouTube, each at its best time with its own caption. Always write the `social` block so the post is hand-written, not templated. `vs publish <id> --dry-run` shows the plan (accounts, times, captions) without posting; set `"publish": {"skip": true}` in project.json to keep a video off social.
+6. **Post by hand (only when the user asks):** `vs channels` then `vs post <id> -c <integrationId> [--when now|2026-11-20T15:00:00Z]`. Default is a draft in AutoPost. Credits from credits.txt are appended to the caption automatically.
 
 `vs studio` opens Remotion Studio with every built project for live preview.
 
@@ -55,6 +56,14 @@ Run its scripts through `scripts/cine <script> ...` (venv, ffmpeg and ffprobe se
   "music": { "query": "lofi chill", "volume": 0.08 },   // or { "file": "track.mp3" }
   "backgroundQuery": "neon city night",                 // trend: full-frame photo
   "caption": "post text #hashtags",
+  "social": {                                           // how it is posted (crates/vs/src/social.rs fills any gap from the script)
+    "hook": "first line, <=110 chars, a curiosity gap or bold claim, no hashtags",
+    "caption": "1-3 short lines that pay off the hook, then ONE question that invites a comment (no hashtags)",
+    "hashtags": ["#specific", "#topic", "#tags"],       // 4-5, most specific first; Instagram favours few
+    "ytTitle": "<=90 chars, curiosity or number, no #Shorts (added automatically)",
+    "ytDescription": "2 sentences + what to watch next",
+    "ytTags": ["keyword", "phrases"]
+  },
   "scenes": [ { "say": "spoken line", "hold": 2.0, "visual": { "type": "title", ... } } ]
 }
 ```
