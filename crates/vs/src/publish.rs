@@ -441,6 +441,8 @@ pub fn card_texts(root: &Path, v: &Video) -> (String, String) {
     let sentences: Vec<String> = says
         .iter()
         .rev()
+        .filter(|l| !calls.iter().any(|c| l.to_lowercase().contains(c)))
+        .flat_map(|l| {
     let bottom = card["bottom"].as_str().map(String::from).or_else(|| payoff.cloned()).unwrap_or_default();
     let short = |s: &str, n: usize| {
         let s = s.trim();
