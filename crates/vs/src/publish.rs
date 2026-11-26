@@ -850,6 +850,23 @@ pub fn shelve(root: &Path, id: &str) -> Option<PathBuf> {
     let other = root.join("output").join(shelf_of(if account == "owner" { "faceless" } else { "owner" })).join(id);
     if other.is_dir() {
         let _ = std::fs::remove_dir_all(&other);
+    }
+    let out = v.dir.join("out");
+    for name in [format!("{id}.mp4"), format!("{id}.srt"), format!("{id}-card.jpg")] {
+        let f = out.join(&name);
+        if f.exists() {
+            link_or_copy(&f, &dest.join(&name));
+        }
+    }
+    for extra in ["credits.txt", "caption.txt"] {
+        let f = v.dir.join(extra);
+        if f.exists() {
+            link_or_copy(&f, &dest.join(extra));
+        }
+    }
+    Some(dest)
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
