@@ -454,7 +454,6 @@ pub fn card_texts(root: &Path, v: &Video) -> (String, String) {
         })
         .filter(|l| norm_text(l) != norm_text(&top))
         .collect();
-    let first = |s: &str, n: usize| {
         let s = s.trim();
         let f = s.split_inclusive(['.', '!', '?']).next().unwrap_or(s).trim();
         social::trim_to(if f.chars().count() >= 18 { f } else { s }, n)
