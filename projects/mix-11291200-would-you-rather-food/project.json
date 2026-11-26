@@ -1,0 +1,103 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "street food kitchen cooking",
+  "caption": "Everyone claims they're an easy eater until these show up on the menu 🍕 Which four downsides are you surviving with, and which choice is a total dealbreaker? #wouldyourather #fooddebate #foodie #foodtok",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-11291200-would-you-rather-food",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "This one will start arguments.",
+      "visual": {
+        "emoji": "🍕",
+        "text": "THIS ONE STARTS ARGUMENTS",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Would you rather eat every hot meal lukewarm, or sip every cold drink watered down?",
+      "visual": {
+        "a": "Hot meals always lukewarm",
+        "aPct": 46,
+        "b": "Cold drinks watered down",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Lukewarm soup is rough. Worse is when your teeth expect a crunch and hit mush.",
+      "visual": {
+        "imageQuery": "crispy golden french fries",
+        "label": "BITE TEST",
+        "text": "When Crunch Turns to Mush",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Pick your texture curse: crispy snacks go soggy, or every bread crust turns rock hard?",
+      "visual": {
+        "a": "Crispy snacks go soggy",
+        "aPct": 37,
+        "b": "Rock-hard bread crusts",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Good seasoning can rescue bad texture, which makes losing flavor way scarier.",
+      "visual": {
+        "imageQuery": "sea salt spices kitchen",
+        "label": "TASTE CLASH",
+        "text": "Savory Salt vs Sweet Treats",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Would you rather cook without salt forever, or give up sugar in every sweet treat?",
+      "visual": {
+        "a": "No salt on savory food",
+        "aPct": 28,
+        "b": "No sugar in sweet treats",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Even with full flavor back, a final trap remains. Pure boredom, or losing what you love.",
+      "visual": {
+        "imageQuery": "warm dinner table feast",
+        "label": "FINAL COURSE",
+        "text": "Forever Favorite vs Never Repeat",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Last call at the table: eat your favorite dinner nightly, or never repeat any dish?",
+      "visual": {
+        "a": "Same favorite meal nightly",
+        "aPct": 54,
+        "b": "Never repeat any dish",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Everyone thinks they're easy to feed until heat, crunch, salt, and comfort disappear. Drop your four picks below.",
+      "visual": {
+        "cta": "Comment your 4 picks below 👇",
+        "title": "DEFEND YOUR PLATE",
+        "type": "outro"
+      }
+    }
+  ],
+  "style": "bold",
+  "template": "wyr",
+  "theme": "ember",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
