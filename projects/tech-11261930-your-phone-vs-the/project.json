@@ -1,0 +1,133 @@
+{
+  "caption": "The computer that guided humans to the Moon had less power than your phone's charger chip. #apollo #moonlanding #everydaytech #margarethamilton",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-11261930-your-phone-vs-the",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient space synth",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The computer that landed humans on the Moon is weaker than your phone's charger chip.",
+      "visual": {
+        "kicker": "EVERYDAY MAGIC",
+        "subtitle": "More power in your charger than Apollo",
+        "title": "Phone vs the Moon",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Picture guiding a spacecraft to the Moon using only a tiny pocket notepad for memory.",
+      "visual": {
+        "kicker": "THE APOLLO CHALLENGE",
+        "preset": "orbit",
+        "subtitle": "Guiding astronauts to the lunar surface",
+        "title": "A Pocket Notepad in Space",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "The Apollo Guidance Computer held roughly four kilobytes of RAM, just two thousand forty-eight words.",
+      "visual": {
+        "label": "kilobytes of RAM",
+        "sub": "2,048 words inside the Apollo Guidance Computer",
+        "type": "stat",
+        "value": "4"
+      }
+    },
+    {
+      "say": "That tiny notepad ran at roughly point zero four three megahertz, far slower than your phone.",
+      "visual": {
+        "label": "megahertz clock speed",
+        "sub": "A tiny fraction of your phone charger",
+        "type": "stat",
+        "value": "0.043"
+      }
+    },
+    {
+      "say": "How did astronauts land safely when that tiny notepad filled up during landing?",
+      "visual": {
+        "items": [
+          {
+            "cue": "astronauts",
+            "text": "Tiny notepad had only 2,048 words"
+          },
+          {
+            "cue": "tiny",
+            "text": "Landing tasks flooded the limited memory"
+          },
+          {
+            "cue": "landing",
+            "text": "Zero room for the computer to freeze"
+          }
+        ],
+        "title": "The Landing Crunch",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Women like Margaret Hamilton wrote software that kept the tiny notepad focused on the landing.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Margaret",
+            "text": "Pioneering software led by Margaret Hamilton"
+          },
+          {
+            "cue": "software",
+            "text": "Protected the 2,048-word notepad from freezing"
+          },
+          {
+            "cue": "landing",
+            "text": "Kept every cycle focused on landing"
+          }
+        ],
+        "title": "Margaret Hamilton's Code",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "When the notepad filled up, her code erased extra notes and saved the landing page.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "notepad",
+            "id": "alarm",
+            "label": "Notepad Full",
+            "sub": "2,048 words fill up"
+          },
+          {
+            "cue": "erased",
+            "id": "drop",
+            "label": "Erase Extras",
+            "sub": "clear low-priority notes"
+          },
+          {
+            "cue": "landing",
+            "id": "land",
+            "label": "Save Landing",
+            "sub": "keep thrusters steady"
+          }
+        ],
+        "title": "Smart Notepad Triage",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Smart code turned tiny chips into giant leaps. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Giant Leaps in Your Pocket",
+        "type": "outro"
+      }
+    }
+  ],
+  "style": "cinematic",
+  "theme": "night",
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
