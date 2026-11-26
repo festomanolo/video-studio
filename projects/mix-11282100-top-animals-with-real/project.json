@@ -1,0 +1,94 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "wildlife nature",
+  "caption": "Number one survived the vacuum of open space 🤯 Which animal superpower would you pick? #animals #naturefacts #superpowers #wildlife",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-11282100-top-animals-with-real",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat electronic",
+    "volume": 0.09
+  },
+  "scenes": [
+    {
+      "say": "Number one can survive in space.",
+      "visual": {
+        "emoji": "🚀",
+        "text": "NUMBER ONE CAN SURVIVE IN SPACE",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Number five, the electric eel. Its body generates a shock of over six hundred volts to stun prey.",
+      "visual": {
+        "imageQuery": "electric eel underwater",
+        "rank": 5,
+        "title": "ELECTRIC EEL",
+        "type": "list"
+      }
+    },
+    {
+      "say": "Electricity turns water deadly, yet another animal fights an even faster physical battle. Number four, the mantis shrimp. It strikes with one of the fastest punches in nature.",
+      "visual": {
+        "imageQuery": "mantis shrimp coral reef",
+        "rank": 4,
+        "title": "MANTIS SHRIMP",
+        "type": "list"
+      }
+    },
+    {
+      "say": "Speed wins a fight, unless you take damage that never heals. Number three, the axolotl. Lose an arm or a leg, and this creature regrows whole limbs from scratch.",
+      "visual": {
+        "imageQuery": "axolotl salamander",
+        "rank": 3,
+        "title": "AXOLOTL",
+        "type": "list"
+      }
+    },
+    {
+      "say": "Regrowing tissue fixes an injury, while bitter cold usually stops life completely. Number two, the wood frog. It freezes solid in winter, then thaws alive in spring.",
+      "visual": {
+        "imageQuery": "wood frog forest",
+        "rank": 2,
+        "title": "WOOD FROG",
+        "type": "list"
+      }
+    },
+    {
+      "say": "Freezing solid beats an icy winter, so what happens when you leave Earth behind? Number one, the tardigrade.",
+      "visual": {
+        "imageQuery": "tardigrade water bear",
+        "rank": 1,
+        "title": "TARDIGRADE",
+        "type": "list"
+      }
+    },
+    {
+      "say": "In two thousand and seven, tardigrades survived real exposure to open space, where no human could last.",
+      "visual": {
+        "imageQuery": "outer space stars",
+        "label": "SURVIVED OPEN SPACE",
+        "text": "Tardigrades survived open space exposure in 2007",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "From freezing winters to open space, nature already built real superpowers. Which one would you pick?",
+      "visual": {
+        "cta": "Comment your pick below 👇",
+        "title": "WHICH SUPERPOWER?",
+        "type": "outro"
+      }
+    }
+  ],
+  "style": "bold",
+  "template": "toplist",
+  "theme": "ember",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
