@@ -609,7 +609,7 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
             let mut out = json!({
                 "id": tid, "platform": platform, "integration": iid, "channel": integ["profile"].as_str().filter(|s| !s.is_empty()).unwrap_or(integ["name"].as_str().unwrap_or("")),
                 "date": iso(when), "local": local_label(when, tz), "caption": content, "settings": settings,
-                "kind": if draft { "draft" } else { "schedule" },
+                "kind": if draft { "draft" } else if live { "now" } else { "schedule" },
             });
             chosen.push((iid.clone(), when));
             if is_card {
