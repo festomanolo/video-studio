@@ -439,6 +439,7 @@ pub fn card_texts(root: &Path, v: &Video) -> (String, String) {
     let first = |s: &str, n: usize| {
         let s = s.trim();
         let f = s.split_inclusive(['.', '!', '?']).next().unwrap_or(s).trim();
+        social::trim_to(if f.chars().count() >= 18 { f } else { s }, n)
     let top = unspell(&top);
     // the payoff: the latest complete sentence that is short enough to read at a glance (never cut mid-thought)
     let sentences: Vec<String> = says
