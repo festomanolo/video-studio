@@ -567,6 +567,8 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
             // what this very run (or an earlier one) put on the channel is already in `posts` only after it is
             // created, so add the other targets' slots of the same channel from the state files too
             occupied.extend(local_slots(root, &iid, &v.id));
+            occupied.extend(chosen.iter().filter(|(i, _)| *i == iid).map(|(_, d)| *d));
+            occupied.extend(state["targets"].as_object().into_iter().flat_map(|m| m.values()).filter(|x| x["integration"].as_str() == Some(&iid) && x["status"] == "scheduled").filter_map(|x| x["date"].as_str().and_then(parse_iso)));
             let when = if draft { t0 } else { best_slot(&cfg, &platform, t0 + lead, &occupied, preferred) };
             let (content, settings) = (if platform == "youtube" { composed.yt_description.clone() } else { cap_len(&composed.instagram, 2150) }, settings_for(&platform, &composed));
             let mut out = json!({
