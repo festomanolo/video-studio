@@ -6,3 +6,11 @@
       "handle": "florah_vista",
       "label": "All other videos",
       "promise": "a new one every day",
+      "targets": [
+        {
+          "id": "instagram-faceless",
+          "platform": "instagram",
+          "profile": "florah_vista"
+        },
+        {
+          "id": "youtube-faceless",
