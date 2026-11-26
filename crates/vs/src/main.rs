@@ -159,6 +159,14 @@ enum Cmd {
         #[arg(long)]
         dry_run: bool,
     },
+    /// Render the Instagram feed card (template artwork + large text) for a video, or for every owner video
+    Cards {
+        /// one project id; omit for every project that posts to the owner account
+        project: Option<String>,
+        /// re-render even when the text is unchanged
+        #[arg(long)]
+        force: bool,
+    },
     /// Upload the rendered video to AutoPost as a draft (or --when now / ISO date)
     Post {
         project: String,
