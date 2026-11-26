@@ -536,7 +536,9 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
 
     let mut report = Vec::new();
     let mut all_done = true;
-    let mut media: Option<Value> = state["media"].as_object().map(|_| state["media"].clone());
+    // the owner's Instagram also gets the feed card (template artwork + large text) as its own image post
+    let cards_on = cfg["cards"]["enabled"] == true && cfg["cards"]["accounts"].as_array().is_some_and(|a| a.iter().any(|x| x.as_str() == Some(account)));
+    let mut jobs: Vec<(Value, bool)> = Vec::new();
     for t in &targets {
         let tid = t["id"].as_str().unwrap_or("target").to_string();
         let platform = t["platform"].as_str().unwrap_or("instagram").to_string();
