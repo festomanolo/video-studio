@@ -167,6 +167,8 @@ enum Cmd {
         #[arg(long)]
         force: bool,
     },
+    /// File every finished video under output/festomanolo (own voice + avatar) or output/general
+    Shelve,
     /// Upload the rendered video to AutoPost as a draft (or --when now / ISO date)
     Post {
         project: String,
