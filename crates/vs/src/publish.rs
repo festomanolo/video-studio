@@ -543,6 +543,7 @@ pub fn make_all_cards(root: &Path, only: Option<&str>, force: bool) -> Vec<(Stri
             if kind == "card" && !owner && only.is_none() {
                 continue;
             }
+            out.push((format!("{id} [{kind}]"), make_image(root, &id, kind, force)));
         out.push((id, r));
     }
     out
