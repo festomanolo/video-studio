@@ -116,7 +116,7 @@
   "maxPerDay": 3,
   "minGapMinutes": 150,
   "minLeadMinutes": 20,
-  "mode": "draft",
+  "mode": "schedule",
   "retryMinutes": 10,
   "tzOffsetMinutes": 180
 }
