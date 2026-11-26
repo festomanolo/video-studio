@@ -140,7 +140,10 @@ def render(top, bottom, out):
     for line in lb:
         bar(line, fb, y, True)
         y += lh
-    img.save(out)
+    if out.lower().endswith((".jpg", ".jpeg")):
+        img.save(out, quality=95, subsampling=0)  # Instagram's API takes JPEG only
+    else:
+        img.save(out)
     return {"size": size, "top": la, "bottom": lb, "out": out}
 
 
