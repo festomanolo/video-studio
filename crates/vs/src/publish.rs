@@ -535,7 +535,7 @@ pub fn make_all_cards(root: &Path, only: Option<&str>, force: bool) -> Vec<(Stri
     let mut out = Vec::new();
     for id in ids {
         let Ok(v) = load(root, &id) else { continue };
-        if only.is_none() && (v.film || account_of(&v.project, false) != "owner") {
+        if only.is_none() && v.film {
             continue;
         }
         let r = make_card(root, &id, force);
