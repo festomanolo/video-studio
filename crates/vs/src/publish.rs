@@ -33,6 +33,8 @@ const DEFAULTS: &str = r##"{
   "retryMinutes": 10,
   "maxHashtags": 5,
   "cards": { "enabled": true, "accounts": ["owner"] },
+  "covers": { "enabled": true, "accounts": ["owner", "faceless"] },
+  "thumbnails": { "enabled": true, "accounts": ["owner", "faceless"] },
   "accounts": {
     "owner": {
       "label": "Owner videos (own avatar + cloned voice)",
