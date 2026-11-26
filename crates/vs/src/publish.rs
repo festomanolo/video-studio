@@ -540,6 +540,16 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
     let cards_on = cfg["cards"]["enabled"] == true && cfg["cards"]["accounts"].as_array().is_some_and(|a| a.iter().any(|x| x.as_str() == Some(account)));
     let mut jobs: Vec<(Value, bool)> = Vec::new();
     for t in &targets {
+        jobs.push((t.clone(), false));
+        if cards_on && t["platform"].as_str() == Some("instagram") {
+            let mut c = t.clone();
+            c["id"] = json!(format!("{}-card", t["id"].as_str().unwrap_or("instagram")));
+            jobs.push((c, true));
+        }
+    }
+    let mut chosen: Vec<(String, f64)> = Vec::new(); // slots this run already gave to a channel
+    for (t, is_card) in &jobs {
+        let is_card = *is_card;
         let tid = t["id"].as_str().unwrap_or("target").to_string();
         let platform = t["platform"].as_str().unwrap_or("instagram").to_string();
         if state["targets"][&tid]["status"] == "scheduled" {
