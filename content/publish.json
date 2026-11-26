@@ -14,7 +14,8 @@
         },
         {
           "id": "youtube-faceless",
-          "platform": "youtube"
+          "platform": "youtube",
+          "profile": "Templars Channel"
         }
       ]
     },
