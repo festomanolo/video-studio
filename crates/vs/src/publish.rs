@@ -466,6 +466,8 @@ fn unspell(s: &str) -> String {
         let single = w.chars().count() == 1 && w.chars().all(|c| c.is_ascii_uppercase()) && w != "A" && w != "I";
         if single {
             run.push_str(w);
+        } else {
+            if !run.is_empty() {
     (short(&top, 70), short(&bottom, 78))
 }
 
