@@ -97,7 +97,7 @@ pub fn schedule_one(media: &Value, content: &str, integration_id: &str, date_iso
         "type": kind, "date": date_iso, "shortLink": false, "tags": [],
         "posts": [{
             "integration": { "id": integration_id },
-            "value": [{ "content": content, "image": [{ "id": media["id"], "path": media["path"] }] }],
+            "value": [{ "content": content, "image": [image] }],
             "settings": settings
         }]
     });
