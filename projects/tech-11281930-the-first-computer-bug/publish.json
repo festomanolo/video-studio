@@ -11,8 +11,9 @@
     "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/5jM9r9tg5P.mp4"
   },
   "nextAttempt": 0,
-  "queuedAt": 1795678899.627727,
-  "status": "retry",
+  "publishedAt": 1795681256.280484,
+  "queuedAt": 1795681256.163173,
+  "status": "done",
   "targets": {
     "instagram-owner": {
       "error": "upload failed: http://localhost:3000/public/v1/upload: status code 500",
