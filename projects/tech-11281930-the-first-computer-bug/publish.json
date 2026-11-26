@@ -4,3 +4,6 @@
   "cardMedia": {
     "id": "6fe26341-dfe0-40f2-805e-88a9b163199a",
     "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/5ZwNB16W9S.jpg"
+  },
+  "error": "upload failed: http://localhost:3000/public/v1/upload: status code 500",
+  "nextAttempt": 0,
