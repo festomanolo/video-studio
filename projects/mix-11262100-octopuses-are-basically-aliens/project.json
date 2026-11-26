@@ -1,0 +1,115 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "deep ocean underwater dark",
+  "caption": "Octopuses have three hearts, blue blood, and thinking arms 🐙 Which octopus trait blows your mind the most? #octopus #oceanfacts #didyouknow #nature",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-11262100-octopuses-are-basically-aliens",
+  "mode": "trend",
+  "music": {
+    "query": "mysterious deep ocean ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "This animal has three hearts and blue blood.",
+      "visual": {
+        "emoji": "🐙",
+        "text": "THREE HEARTS & BLUE BLOOD",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Deep under the waves lives a creature that breaks almost every rule of our biology: the octopus.",
+      "visual": {
+        "imageQuery": "octopus underwater close up",
+        "label": "REAL-LIFE ALIEN",
+        "text": "The Octopus Defies Our Biology",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Surviving cold, crushing depths takes intense circulation, so an octopus has three hearts.",
+      "visual": {
+        "label": "hearts inside one octopus",
+        "sub": "built for deep-sea survival",
+        "type": "stat",
+        "value": "3"
+      }
+    },
+    {
+      "say": "What those three hearts pump looks strange too, because its copper-based blood actually looks bright blue.",
+      "visual": {
+        "imageQuery": "blue underwater ocean glow",
+        "label": "BLUE BLOOD",
+        "text": "Copper-Based Blood Looks Blue",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Blue blood is just the start; instead of locking all its intelligence in its head, an octopus spreads its mind out.",
+      "visual": {
+        "left": {
+          "items": [
+            "Locked inside the skull",
+            "Central command only"
+          ],
+          "title": "Human Brain"
+        },
+        "right": {
+          "items": [
+            "Spread through the body",
+            "Arms think on their own"
+          ],
+          "title": "Octopus Mind"
+        },
+        "title": "Where the mind lives",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "In fact, about two-thirds of its neurons live right inside its arms, letting them explore and react on their own.",
+      "visual": {
+        "imageQuery": "octopus tentacles suckers",
+        "label": "THINKING ARMS",
+        "text": "About Two-Thirds of Its Neurons Are in Its Arms",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "With a soft body and no shell to hide in, that fast nervous system powers the ultimate vanish act.",
+      "visual": {
+        "imageQuery": "coral reef underwater shadow",
+        "label": "NO SHELL NEEDED",
+        "text": "Built for the Ultimate Vanish Act",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "An octopus can change its colour and texture in a fraction of a second, blending straight into rock or coral.",
+      "visual": {
+        "imageQuery": "camouflaged octopus coral reef",
+        "label": "SHAPESHIFTER",
+        "text": "Changes Colour & Texture in a Fraction of a Second",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Three hearts, blue blood, thinking arms, and instant camouflage. Which trait blows your mind the most? Tell us in the comments!",
+      "visual": {
+        "cta": "Comment the wildest trait below 👇",
+        "title": "Basically an Alien.",
+        "type": "outro"
+      }
+    }
+  ],
+  "style": "bold",
+  "template": "facts",
+  "theme": "ocean",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
