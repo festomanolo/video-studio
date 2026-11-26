@@ -21,7 +21,7 @@ use std::sync::Mutex;
 const CONFIG: &str = "content/publish.json";
 
 const DEFAULTS: &str = r##"{
-  "_doc": "Auto-publish rules. A finished video is scheduled in AutoPost by `vs gui` (or `vs publish <id>`). mode: schedule | draft. Best times are Gaussian peaks [hour, weight, spread] in the audience's local time (tzOffsetMinutes; East Africa = 180); edit them when your analytics say otherwise.",
+  "_doc": "Auto-publish rules. A finished video is scheduled in AutoPost by `vs gui` (or `vs publish <id>`). mode: schedule | draft | now (post immediately). Best times are Gaussian peaks [hour, weight, spread] in the audience's local time (tzOffsetMinutes; East Africa = 180); edit them when your analytics say otherwise.",
   "enabled": true,
   "mode": "schedule",
   "tzOffsetMinutes": 180,
