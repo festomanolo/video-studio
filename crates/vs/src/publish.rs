@@ -593,7 +593,7 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
                 state[key] = json!({ "id": m["id"], "path": m["path"] });
                 write_state(&v, &state);
             }
-            let r = post::schedule_one(media.as_ref().unwrap(), &content, &iid, &iso(when), if draft { "draft" } else { "schedule" }, &settings)?;
+            let r = post::schedule_one(&state[key].clone(), &content, &iid, &iso(when), if draft { "draft" } else { "schedule" }, &settings)?;
             out["status"] = json!("scheduled");
             out["result"] = r;
             out["scheduledAt"] = json!(now());
