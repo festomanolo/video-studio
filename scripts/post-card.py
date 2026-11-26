@@ -222,6 +222,7 @@ if __name__ == "__main__":
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("plate")
     r = sub.add_parser("render")
+    r.add_argument("--kind", choices=["feed", "reel", "thumb"], default="feed")
     r.add_argument("--top", required=True)
     r.add_argument("--bottom", default="")
     r.add_argument("--out", required=True)
