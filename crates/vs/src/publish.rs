@@ -867,6 +867,24 @@ pub fn shelve(root: &Path, id: &str) -> Option<PathBuf> {
     Some(dest)
 }
 
+pub fn shelve_all(root: &Path) -> Vec<(String, &'static str, PathBuf)> {
+    let mut ids = Vec::new();
+    for sub in ["projects", "films"] {
+        if let Ok(rd) = std::fs::read_dir(root.join(sub)) {
+            ids.extend(rd.flatten().map(|e| e.file_name().to_string_lossy().to_string()));
+        }
+    }
+    ids.sort();
+    ids.dedup();
+    ids.into_iter()
+        .filter_map(|id| {
+            let d = shelve(root, &id)?;
+            let shelf = if d.to_string_lossy().contains("/festomanolo/") { "festomanolo" } else { "general" };
+            Some((id, shelf, d))
+        })
+        .collect()
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
