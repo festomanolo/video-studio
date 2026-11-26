@@ -12,3 +12,4 @@ films/*/node_modules
 films/*/out/
 films/*/frames/
 films/*/renders/
+/output/
