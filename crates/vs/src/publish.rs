@@ -894,7 +894,7 @@ pub fn shelve(root: &Path, id: &str) -> Option<PathBuf> {
         let _ = std::fs::remove_dir_all(&other);
     }
     let out = v.dir.join("out");
-    for name in [format!("{id}.mp4"), format!("{id}.srt"), format!("{id}-card.jpg")] {
+    for name in [format!("{id}.mp4"), format!("{id}.srt"), format!("{id}-card.jpg"), format!("{id}-cover.jpg"), format!("{id}-thumb.jpg")] {
         let f = out.join(&name);
         if f.exists() {
             link_or_copy(&f, &dest.join(&name));
