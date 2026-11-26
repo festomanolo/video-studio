@@ -446,6 +446,8 @@ pub fn card_texts(root: &Path, v: &Video) -> (String, String) {
             let mut v: Vec<String> = l.split_inclusive(['.', '!', '?']).map(|x| unspell(x.trim())).filter(|x| !x.is_empty()).collect();
             v.reverse();
             v
+        })
+        .filter(|l| norm_text(l) != norm_text(&top))
     let short = |s: &str, n: usize| {
         let s = s.trim();
         let first = s.split_inclusive(['.', '!', '?']).next().unwrap_or(s).trim();
