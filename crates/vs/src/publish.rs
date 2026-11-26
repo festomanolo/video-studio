@@ -474,7 +474,9 @@ fn unspell(s: &str) -> String {
         }
     }
     if !run.is_empty() {
-    (short(&top, 70), short(&bottom, 78))
+        out.push(run);
+    }
+    out.join(" ")
 }
 
 fn norm_text(s: &str) -> String {
