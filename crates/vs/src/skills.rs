@@ -288,7 +288,7 @@ pub fn brief(root: &Path, engine_id: &str, id: &str, prompt: &str, b: &Value) ->
          - The disk is nearly full: check `df -h .` before big steps, never copy node_modules, delete frame dumps and superseded renders when done.\n\
          - ffmpeg and ffprobe are on PATH (bundled builds); `vs` is on PATH.\n\
          - Images, footage and music: CC0, public domain or CC BY only (`vs search images|audio \"...\"` searches Openverse with that filter); no share-alike or noncommercial material. Every credit goes in {dir}/credits.txt.\n\
-         - Write a 1-3 sentence social caption for the video to {dir}/caption.txt.\n\
+         - Write the social caption to {dir}/caption.txt: line 1 a hook under 110 characters (curiosity gap, no hashtags), then 1-2 short lines that pay it off, then one question that invites a comment, then 4-5 specific hashtags. It is auto-published (Instagram + YouTube), so write it fresh and make it worth stopping for.\n\
          - Finish with one short line describing the video and where it is.\n"
     ));
     Ok(p)
