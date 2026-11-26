@@ -538,6 +538,7 @@ pub fn make_all_cards(root: &Path, only: Option<&str>, force: bool) -> Vec<(Stri
         if only.is_none() && v.film {
             continue;
         }
+        let owner = account_of(&v.project, v.film) == "owner";
         let r = make_card(root, &id, force);
         out.push((id, r));
     }
