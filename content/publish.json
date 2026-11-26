@@ -22,3 +22,11 @@
       "brandTags": [
         "#EverydayTechMagic"
       ],
+      "handle": "_festomanolo",
+      "label": "Owner videos (own avatar + cloned voice)",
+      "promise": "the magic hiding in your everyday tech",
+      "targets": [
+        {
+          "id": "instagram-owner",
+          "platform": "instagram",
+          "profile": "_festomanolo"
