@@ -1,0 +1,13 @@
+{
+  "agent": "antigravity",
+  "created": 1795565879.803124,
+  "engine": "cinematic",
+  "format": "mini documentary",
+  "id": "mix-11272100-the-great-molasses-flood",
+  "language": "English",
+  "layers": null,
+  "options": {
+    "length": "short"
+  },
+  "prompt": "The Great Molasses Flood (format: mini documentary).\nCHANNEL: faceless entertainment for everyone: jokes, quizzes, would-you-rather, surprising facts, short stories and mini documentaries. Hook in the first 1.5 s. 15-35 s for trend formats, 60-90 s for documentaries. Write everything fresh: never copy jokes, posts or comments from anywhere. Keep it kind: no jokes about religion, ethnicity, disability or real private people. Use ONLY the facts given; invent no numbers, names or dates. Caption with 3-5 hashtags and a question that invites comments.\nHook (scene 1, say it in under 3 s): \"In 1919, a wave of syrup swept through Boston.\"\nFacts (use these; no other numbers, names or dates): Boston, 15 Jan 1919; a tank of about 8.7 million litres of molasses burst; wave up to ~7.6 m high moving about 56 km/h; 21 people died, ~150 injured; people say the area smelled sweet for decades\nNobody reviews this before it renders: re-read your project file once against these rules and fix it before you finish."
+}
