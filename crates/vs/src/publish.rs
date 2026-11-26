@@ -468,6 +468,9 @@ fn unspell(s: &str) -> String {
             run.push_str(w);
         } else {
             if !run.is_empty() {
+                out.push(std::mem::take(&mut run));
+            }
+            out.push(w.to_string());
     (short(&top, 70), short(&bottom, 78))
 }
 
