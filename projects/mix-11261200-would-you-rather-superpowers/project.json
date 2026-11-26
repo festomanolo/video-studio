@@ -1,0 +1,100 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "comic book lightning",
+  "caption": "Every superpower comes with an awkward downside ⚡ Which four are you surviving with? Drop your picks below! #wouldyourather #superpowers #poll #fun",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-11261200-would-you-rather-superpowers",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Pick fast. Every power has a catch.",
+      "visual": {
+        "emoji": "⚡",
+        "text": "Every Power Has A Catch",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Would you rather soar through the sky at the speed of a tired turtle, or turn completely invisible only when you hold your breath?",
+      "visual": {
+        "a": "Fly at walking speed",
+        "aPct": 44,
+        "b": "Invisible while holding breath",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Sneaking around sounds clever until you run out of air, and trading stealth for muscle gets even messier.",
+      "visual": {
+        "label": "ROUND UP",
+        "text": "Stealth vs Strength",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Would you rather have super strength except your hands are always covered in butter, or pause time whenever you want while you stay frozen too?",
+      "visual": {
+        "a": "Super strength + butter hands",
+        "aPct": 58,
+        "b": "Pause time + you freeze too",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Freezing time just to think is tempting, unless you want a power that talks back.",
+      "visual": {
+        "label": "LEVEL UP",
+        "text": "Mind vs Nature",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Would you rather understand every animal even though they only roast your outfit, or teleport anywhere on earth and always arrive soaking wet?",
+      "visual": {
+        "a": "Animals roast your outfit",
+        "aPct": 63,
+        "b": "Teleport soaking wet",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Drying off beats getting insulted by a squirrel, which leaves one last dilemma for your brain.",
+      "visual": {
+        "label": "FINAL PICK",
+        "text": "The Brain Catch",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Would you rather read minds when you cannot block out the stuck songs in their heads, or see the future only while you are actively sneezing?",
+      "visual": {
+        "a": "Mind reading + stuck songs",
+        "aPct": 49,
+        "b": "Future vision while sneezing",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Every single power came with a catch. Tell me in the comments which four downsides you could actually live with.",
+      "visual": {
+        "cta": "Comment your loadout below 👇",
+        "title": "Pick Your Powers",
+        "type": "outro"
+      }
+    }
+  ],
+  "style": "bold",
+  "template": "wyr",
+  "theme": "sunset",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
