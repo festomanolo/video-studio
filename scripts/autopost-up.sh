@@ -3,3 +3,4 @@
 export PATH=/Users/festomanolo/.local/bin:/opt/local/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin
 export HOME=/Users/festomanolo
 for i in $(seq 1 90); do docker info >/dev/null 2>&1 && break; sleep 5; done
+for c in temporal temporal-postgresql postiz-redis postiz-postgres; do docker start "$c" >/dev/null 2>&1; done
