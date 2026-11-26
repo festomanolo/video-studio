@@ -438,7 +438,9 @@ pub fn card_texts(root: &Path, v: &Video) -> (String, String) {
     let calls = ["follow", "subscribe", "like and", "share this", "comment"];
     let top = unspell(&top);
     // the payoff: the latest complete sentence that is short enough to read at a glance (never cut mid-thought)
-    let payoff = says.iter().rev().find(|l| !calls.iter().any(|c| l.to_lowercase().contains(c)) && norm_text(l) != norm_text(&top));
+    let sentences: Vec<String> = says
+        .iter()
+        .rev()
     let bottom = card["bottom"].as_str().map(String::from).or_else(|| payoff.cloned()).unwrap_or_default();
     let short = |s: &str, n: usize| {
         let s = s.trim();
