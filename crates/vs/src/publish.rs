@@ -344,6 +344,7 @@ pub fn enqueue(root: &Path, id: &str, force: bool) -> Result<()> {
         return Ok(());
     }
     let v = load(root, id)?;
+    shelve(root, id);
     if v.project["publish"]["skip"] == true {
         return Ok(());
     }
