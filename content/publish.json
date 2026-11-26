@@ -110,3 +110,12 @@
   },
   "enabled": true,
   "horizonHours": 48,
+  "maxAttempts": 12,
+  "maxHashtags": 5,
+  "maxPerDay": 3,
+  "minGapMinutes": 150,
+  "minLeadMinutes": 20,
+  "mode": "schedule",
+  "retryMinutes": 10,
+  "tzOffsetMinutes": 180
+}
