@@ -288,7 +288,7 @@ fn broad(account: &str) -> &'static [&'static str] {
 
 fn hashtags(i: &Input, kind: &str) -> Vec<String> {
     let mut out: Vec<String> = Vec::new();
-    let mut add = |t: &str, out: &mut Vec<String>| {
+    let add = |t: &str, out: &mut Vec<String>| {
         if let Some(t) = clean_tag(t) {
             if !out.iter().any(|o| o.eq_ignore_ascii_case(&t)) {
                 out.push(t);
