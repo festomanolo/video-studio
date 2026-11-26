@@ -503,7 +503,7 @@ pub fn make_image(root: &Path, id: &str, kind: &str, force: bool) -> Result<Path
     };
     let out = v.dir.join("out").join(format!("{id}-{name}.jpg"));
     let (top, bottom) = card_texts(root, &v);
-    let stamp = v.dir.join("out").join(format!("{id}-card.txt"));
+    let stamp = v.dir.join("out").join(format!("{id}-{name}.txt"));
     let want = format!("{top}\n{bottom}");
     if !force && out.exists() && std::fs::read_to_string(&stamp).ok().as_deref() == Some(want.as_str()) {
         return Ok(out);
