@@ -455,7 +455,6 @@ pub fn card_texts(root: &Path, v: &Video) -> (String, String) {
         .filter(|l| norm_text(l) != norm_text(&top))
         .collect();
     let bottom = card["bottom"].as_str().map(unspell).or_else(|| sentences.iter().find(|l| (14..=78).contains(&l.chars().count())).cloned()).or_else(|| sentences.iter().find(|l| (14..=105).contains(&l.chars().count())).cloned()).or_else(|| sentences.first().map(|l| social::trim_to(l, 105))).unwrap_or_default();
-    };
     (first(&top, 90), bottom)
 }
 
