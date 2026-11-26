@@ -310,6 +310,7 @@ fn hashtags(i: &Input, kind: &str) -> Vec<String> {
     let hay = format!(" {} {} {} {} ", i.id.replace('-', " "), i.title.unwrap_or(""), i.topic.unwrap_or(""), i.says.join(" ")).to_lowercase();
     let mut cands: Vec<&str> = Vec::new();
     let kt = kind_tags(kind);
+    cands.extend(kt.iter().take(2)); // the format's own tags first: they are what that audience searches
     for (keys, tags) in BANK {
         if keys.iter().any(|k| hay.contains(k)) {
             cands.extend(tags.iter());
