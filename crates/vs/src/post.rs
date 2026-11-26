@@ -68,7 +68,12 @@ pub fn upload(file: &Path) -> Result<Value> {
     let name = file.file_name().unwrap().to_string_lossy();
     let boundary = format!("----vs{}", std::process::id());
     let mut body = Vec::with_capacity(bytes.len() + 512);
-    body.extend(format!("--{boundary}\r\nContent-Disposition: form-data; name=\"file\"; filename=\"{name}\"\r\nContent-Type: video/mp4\r\n\r\n").as_bytes());
+    let mime = match file.extension().and_then(|e| e.to_str()).map(|e| e.to_lowercase()).as_deref() {
+        Some("png") => "image/png",
+        Some("jpg" | "jpeg") => "image/jpeg",
+        _ => "video/mp4",
+    };
+    body.extend(format!("--{boundary}\r\nContent-Disposition: form-data; name=\"file\"; filename=\"{name}\"\r\nContent-Type: {mime}\r\n\r\n").as_bytes());
     body.extend(&bytes);
     body.extend(format!("\r\n--{boundary}--\r\n").as_bytes());
     log(format!("uploading {} ({:.1} MB) to AutoPost", name, bytes.len() as f32 / 1e6));
