@@ -484,7 +484,7 @@ fn norm_text(s: &str) -> String {
     s.chars().filter(|c| c.is_alphanumeric()).collect::<String>().to_lowercase()
 }
 
-/// Render `projects/<id>/out/<id>-card.png` (1080x1350, the template's size) with scripts/post-card.py.
+/// Render `projects/<id>/out/<id>-card.jpg` (1080x1350, the template's size) with scripts/post-card.py.
 pub fn make_card(root: &Path, id: &str, force: bool) -> Result<PathBuf> {
     let v = load(root, id)?;
     let out = v.dir.join("out").join(format!("{id}-card.png"));
