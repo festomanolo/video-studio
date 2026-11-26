@@ -542,6 +542,7 @@ pub fn make_all_cards(root: &Path, only: Option<&str>, force: bool) -> Vec<(Stri
         for kind in ["card", "cover", "thumb"] {
             if kind == "card" && !owner && only.is_none() {
                 continue;
+            }
         out.push((id, r));
     }
     out
