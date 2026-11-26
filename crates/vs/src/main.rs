@@ -7,7 +7,9 @@ mod pipeline;
 mod post;
 mod product;
 mod project;
+mod publish;
 mod skills;
+mod social;
 mod trends;
 mod tts;
 mod util;
@@ -149,6 +151,14 @@ enum Cmd {
     },
     /// List AutoPost channels (integration ids for `vs post`)
     Channels,
+    /// Schedule a rendered video in AutoPost by the routing rules in content/publish.json
+    /// (own avatar + voice -> Instagram _festomanolo; everything else -> Instagram florah_vista + YouTube),
+    /// each at its best time with a platform-specific caption. --dry-run only prints the plan.
+    Publish {
+        project: String,
+        #[arg(long)]
+        dry_run: bool,
+    },
     /// Upload the rendered video to AutoPost as a draft (or --when now / ISO date)
     Post {
         project: String,
@@ -347,6 +357,14 @@ fn run() -> Result<()> {
             for i in v.as_array().cloned().unwrap_or_default() {
                 println!("{}  {}  {}", i["id"].as_str().unwrap_or(""), i["identifier"].as_str().unwrap_or(""), i["name"].as_str().unwrap_or(""));
             }
+        }
+        Cmd::Publish { project, dry_run } => {
+            let root = std::env::var("VS_ROOT").map(PathBuf::from).or_else(|_| std::env::current_dir())?;
+            if !dry_run {
+                publish::enqueue(&root, &project, true)?;
+            }
+            let r = publish::publish_one(&root, &project, dry_run)?;
+            println!("{}", serde_json::to_string_pretty(&r)?);
         }
         Cmd::Post { project, channels, when, caption, settings } => {
             let (p, paths) = pipeline::resolve(&project)?;
