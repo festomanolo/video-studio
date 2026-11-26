@@ -366,6 +366,15 @@ fn run() -> Result<()> {
                 println!("{}  {}  {}", i["id"].as_str().unwrap_or(""), i["identifier"].as_str().unwrap_or(""), i["name"].as_str().unwrap_or(""));
             }
         }
+        Cmd::Cards { project, force } => {
+            let root = std::env::var("VS_ROOT").map(PathBuf::from).or_else(|_| std::env::current_dir())?;
+            for (id, r) in publish::make_all_cards(&root, project.as_deref(), force) {
+                match r {
+                    Ok(p) => println!("{id}  {}", p.display()),
+                    Err(e) => println!("{id}  FAILED: {e:#}"),
+                }
+            }
+        }
         Cmd::Publish { project, dry_run } => {
             let root = std::env::var("VS_ROOT").map(PathBuf::from).or_else(|_| std::env::current_dir())?;
             if !dry_run {
