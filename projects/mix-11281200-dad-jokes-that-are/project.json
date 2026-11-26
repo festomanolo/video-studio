@@ -1,0 +1,98 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "warm cozy living room lamp",
+  "caption": "Warning: these dad jokes are secretly clever 🤣 Which one made you groan the loudest? Drop your best dad joke below! #dadjokes #cleverhumor #puns #wordplay",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-11281200-dad-jokes-that-are",
+  "mode": "trend",
+  "music": {
+    "query": "playful upbeat quirky",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Warning: these jokes are so bad they're good.",
+      "visual": {
+        "emoji": "🤣",
+        "text": "SO BAD THEY'RE GOOD",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "A dad joke looks clunky on purpose, hiding a sharp double meaning right inside the groan.",
+      "visual": {
+        "imageQuery": "magnifying glass mystery clue",
+        "label": "THE SECRET",
+        "text": "Clunky Setup. Sharp Double Meaning.",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 4.8,
+      "say": "Start right in the kitchen: my fridge stopped running, so now it just chills in the corner.",
+      "visual": {
+        "imageQuery": "retro kitchen refrigerator",
+        "label": "KITCHEN LOGIC",
+        "text": "Why the Fridge Stopped Running",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 4.8,
+      "say": "Stepping outside gets no better. My lawnmower quit on me, saying it couldn't make the cut.",
+      "visual": {
+        "imageQuery": "green lawn grass backyard",
+        "label": "YARD WORK",
+        "text": "When the Lawnmower Quits on You",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 4.8,
+      "say": "Back indoors, even the tools have an excuse. My tape measure retired early because it went to great lengths.",
+      "visual": {
+        "imageQuery": "yellow tape measure tools",
+        "label": "WORKSHOP WIT",
+        "text": "Why the Tape Measure Retired Early",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 4.8,
+      "say": "Look up at the wall and the attitude spreads: our mirror never panics, it just stops and reflects.",
+      "visual": {
+        "imageQuery": "vintage mirror frame reflection",
+        "label": "PURE CALM",
+        "text": "Why the Wall Mirror Never Panics",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 5.0,
+      "say": "Finally, in the study, my desk lamp got promoted. Everyone agreed it was way too bright for the corner.",
+      "visual": {
+        "imageQuery": "warm desk lamp study",
+        "label": "BRIGHT IDEA",
+        "text": "How the Desk Lamp Got Promoted",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Bad enough to make you wince, smart enough to make you smile. Which one earned the loudest groan? Drop your best dad joke below.",
+      "visual": {
+        "cta": "Drop your best dad joke in the comments 👇",
+        "title": "Groan First. Grin Second.",
+        "type": "outro"
+      }
+    }
+  ],
+  "style": "bold",
+  "theme": "ember",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
