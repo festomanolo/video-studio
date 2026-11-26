@@ -88,7 +88,11 @@ pub fn upload(file: &Path) -> Result<Value> {
 
 /// One post to one channel at `date_iso` (type "schedule"), with already-uploaded `media` ({id, path}).
 /// Returns AutoPost's answer (`[{postId, integration}]`).
-pub fn schedule_one(media: &Value, content: &str, integration_id: &str, date_iso: &str, kind: &str, settings: &Value) -> Result<Value> {
+pub fn schedule_one(media: &Value, content: &str, integration_id: &str, date_iso: &str, kind: &str, settings: &Value, cover: Option<&str>) -> Result<Value> {
+    let mut image = json!({ "id": media["id"], "path": media["path"] });
+    if let Some(c) = cover {
+        image["thumbnail"] = json!(c); // Instagram Reel cover (cover_url)
+    }
     let body = json!({
         "type": kind, "date": date_iso, "shortLink": false, "tags": [],
         "posts": [{
