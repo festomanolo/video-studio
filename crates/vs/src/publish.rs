@@ -551,6 +551,7 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
     let tz = cfg["tzOffsetMinutes"].as_f64().unwrap_or(180.0);
     let lead = cfg["minLeadMinutes"].as_f64().unwrap_or(20.0) * 60.0;
     let draft = cfg["mode"].as_str() == Some("draft");
+    let live = cfg["mode"].as_str() == Some("now"); // post immediately instead of at the best time
     let composed = compose_for(root, &v, &cfg, account);
     let mut state = read_state(&v);
     state["account"] = json!(account);
