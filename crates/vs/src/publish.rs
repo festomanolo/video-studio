@@ -443,7 +443,9 @@ pub fn card_texts(root: &Path, v: &Video) -> (String, String) {
         .rev()
         .filter(|l| !calls.iter().any(|c| l.to_lowercase().contains(c)))
         .flat_map(|l| {
-    let bottom = card["bottom"].as_str().map(String::from).or_else(|| payoff.cloned()).unwrap_or_default();
+            let mut v: Vec<String> = l.split_inclusive(['.', '!', '?']).map(|x| unspell(x.trim())).filter(|x| !x.is_empty()).collect();
+            v.reverse();
+            v
     let short = |s: &str, n: usize| {
         let s = s.trim();
         let first = s.split_inclusive(['.', '!', '?']).next().unwrap_or(s).trim();
