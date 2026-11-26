@@ -647,7 +647,25 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
                 state[key] = json!({ "id": m["id"], "path": m["path"] });
                 write_state(&v, &state);
             }
-            let r = post::schedule_one(&state[key].clone(), &content, &iid, &iso(when), if draft { "draft" } else if live { "now" } else { "schedule" }, &settings)?;
+            let mut settings = settings;
+            let mut cover: Option<String> = None;
+            if !is_card && platform == "instagram" && feature_on(&cfg, "covers", account) {
+                if !state["coverMedia"].is_object() {
+                    let m = post::upload(&make_image(root, &v.id, "cover", false)?)?;
+                    state["coverMedia"] = json!({ "id": m["id"], "path": m["path"] });
+                    write_state(&v, &state);
+                }
+                cover = state["coverMedia"]["path"].as_str().map(String::from);
+            }
+            if platform == "youtube" && feature_on(&cfg, "thumbnails", account) {
+                if !state["thumbMedia"].is_object() {
+                    let m = post::upload(&make_image(root, &v.id, "thumb", false)?)?;
+                    state["thumbMedia"] = json!({ "id": m["id"], "path": m["path"] });
+                    write_state(&v, &state);
+                }
+                settings["thumbnail"] = state["thumbMedia"].clone();
+            }
+            let r = post::schedule_one(&state[key].clone(), &content, &iid, &iso(when), if draft { "draft" } else if live { "now" } else { "schedule" }, &settings, cover.as_deref())?;
             out["status"] = json!("scheduled");
             out["result"] = r;
             out["scheduledAt"] = json!(now());
