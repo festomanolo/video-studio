@@ -467,7 +467,7 @@ fn handle(st: &S, mut req: Request) -> Result<()> {
                 json_resp(&json!({ "error": "AUTOPOST_API_KEY is not set. In AutoPost open Settings > Public API, copy the key, then start the GUI with: AUTOPOST_API_KEY=... vs gui", "channels": [] }), 200)
             } else {
                 match post::integrations() {
-                    Ok(v) => json_resp(&json!({ "channels": v, "url": std::env::var("AUTOPOST_URL").unwrap_or_else(|_| "http://localhost:3000".into()) }), 200),
+                    Ok(v) => json_resp(&json!({ "channels": v, "url": post::base() }), 200),
                     Err(e) => json_resp(&json!({ "error": format!("AutoPost not reachable: {e:#}"), "channels": [] }), 200),
                 }
             }
@@ -538,7 +538,7 @@ fn health(st: &S) -> Value {
     json!({
         "root": st.root,
         "claude": claude,
-        "autopost": std::env::var("AUTOPOST_API_KEY").is_ok(),
+        "autopost": post::has_key(),
         "voxcpm": util::voxcpm_dir().exists(),
         "busy": st.produce.try_lock().is_err(),
     })
@@ -847,12 +847,25 @@ fn film_run(st: &S, job: &str, id: &str, engine: &str, prompt: &str, b: &Value, 
         Some(rel) => {
             st.push(job, "stage", "done");
             st.push(job, "output", rel);
+            queue_publish(st, job, id);
             st.set(job, |j| {
                 j.status = "done".into();
                 j.ended = Some(now());
             });
         }
         None => fail(if ok { format!("the agent finished but no video was rendered in films/{id}/") } else { "the agent exited with an error — see Activity and Log".into() }),
+    }
+}
+
+/// A finished final render goes to the auto-publisher (content/publish.json decides where and when).
+fn queue_publish(st: &S, job: &str, id: &str) {
+    match publish::enqueue(&st.root, id, false) {
+        Ok(()) => {
+            if publish::config(&st.root)["enabled"] == true {
+                st.push(job, "info", "queued for AutoPost: it will be scheduled at its best time (see the Publish status in the Calendar tab, or `vs publish <id> --dry-run`)");
+            }
+        }
+        Err(e) => st.push(job, "log", format!("auto-publish skipped: {e:#}")),
     }
 }
 
@@ -1492,6 +1505,9 @@ fn produce(st: &S, job: &str, project: &str, action: &str, draft: bool) {
         }
         st.push(job, "stage", "done");
         st.push(job, "output", format!("projects/{project}/out/{name}.mp4"));
+        if !draft {
+            queue_publish(st, job, project);
+        }
     } else {
         st.push(job, "error", "production failed — see the log above");
     }
