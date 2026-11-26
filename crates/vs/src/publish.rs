@@ -576,6 +576,12 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
                 "date": iso(when), "local": local_label(when, tz), "caption": content, "settings": settings,
                 "kind": if draft { "draft" } else { "schedule" },
             });
+            chosen.push((iid.clone(), when));
+            if is_card {
+                out["kind"] = json!(if draft { "draft card" } else { "card" });
+                let (top, bottom) = card_texts(root, &v);
+                out["card"] = json!({ "top": top, "bottom": bottom });
+            }
             if dry {
                 out["status"] = json!("dry-run");
                 return Ok(out);
