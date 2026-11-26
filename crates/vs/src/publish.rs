@@ -174,7 +174,7 @@ pub fn save_config(root: &Path, patch: &Value) -> Result<Value> {
 
 // ---------------------------------------------------------------- what a video is
 
-struct Video {
+pub struct Video {
     id: String,
     dir: PathBuf,
     file: PathBuf,
