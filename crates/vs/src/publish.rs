@@ -521,6 +521,10 @@ pub fn make_image(root: &Path, id: &str, kind: &str, force: bool) -> Result<Path
     Ok(out)
 }
 
+fn feature_on(cfg: &Value, key: &str, account: &str) -> bool {
+    cfg[key]["enabled"] == true && cfg[key]["accounts"].as_array().is_some_and(|a| a.iter().any(|x| x.as_str() == Some(account)))
+}
+
 /// Cards for every owner video that exists (`id` limits it to one). Returns (id, path or error).
 pub fn make_all_cards(root: &Path, only: Option<&str>, force: bool) -> Vec<(String, Result<PathBuf>)> {
     let mut ids: Vec<String> = match only {
