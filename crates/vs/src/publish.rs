@@ -516,7 +516,7 @@ pub fn make_image(root: &Path, id: &str, kind: &str, force: bool) -> Result<Path
         .current_dir(root)
         .output()
         .context("python3 scripts/post-card.py")?;
-    anyhow::ensure!(o.status.success(), "card render failed: {}", String::from_utf8_lossy(&o.stderr));
+    anyhow::ensure!(o.status.success(), "{name} render failed: {}", String::from_utf8_lossy(&o.stderr));
     std::fs::write(&stamp, want)?;
     Ok(out)
 }
