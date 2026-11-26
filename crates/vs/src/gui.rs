@@ -8,7 +8,7 @@
 //!      which the UI turns into the Voice → Media → Timeline → Render stage tracker.
 //! Only one production phase runs at a time (voice + render saturate the machine); scripts can overlap.
 
-use crate::{pipeline, post, product, skills, util};
+use crate::{pipeline, post, product, publish, skills, util};
 use anyhow::{Context, Result};
 use serde_json::{json, Value};
 use std::collections::HashMap;
@@ -175,6 +175,7 @@ pub fn serve(port: u16, open: bool) -> Result<()> {
     let state: S = Arc::new(State { root, jobs: Mutex::new(HashMap::new()), order: Mutex::new(vec![]), produce: Mutex::new(()) });
     state.load();
     autopilot::start(state.clone());
+    publish::start(state.root.clone());
     let url = format!("http://{addr}");
     util::log(format!("Video Studio GUI on {url}  (Ctrl+C to stop)"));
     if open {
@@ -257,6 +258,14 @@ fn handle(st: &S, mut req: Request) -> Result<()> {
         (Method::Get, ["app.css"]) => text_resp(APP_CSS, "text/css; charset=utf-8"),
         (Method::Get, ["skills.js"]) => text_resp(SKILLS_JS, "text/javascript; charset=utf-8"),
         (Method::Get, ["calendar.js"]) => text_resp(CALENDAR_JS, "text/javascript; charset=utf-8"),
+        (Method::Get, ["api", "publish"]) => json_resp(&publish::api_get(&st.root), 200),
+        (Method::Post, ["api", "publish", rest @ ..]) => {
+            let b = body_json(&mut req)?;
+            match publish::api_post(&st.root, rest, &b) {
+                Ok(v) => json_resp(&v, 200),
+                Err(e) => err(format!("{e:#}"), 400),
+            }
+        }
         (Method::Get, ["api", "calendar"]) => json_resp(&autopilot::api_get(st), 200),
         (Method::Post, ["api", "calendar", rest @ ..]) => {
             let b = body_json(&mut req)?;
@@ -454,7 +463,7 @@ fn handle(st: &S, mut req: Request) -> Result<()> {
             }
         }
         (Method::Get, ["api", "channels"]) => {
-            if std::env::var("AUTOPOST_API_KEY").is_err() {
+            if !post::has_key() {
                 json_resp(&json!({ "error": "AUTOPOST_API_KEY is not set. In AutoPost open Settings > Public API, copy the key, then start the GUI with: AUTOPOST_API_KEY=... vs gui", "channels": [] }), 200)
             } else {
                 match post::integrations() {
