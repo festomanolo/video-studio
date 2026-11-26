@@ -1,0 +1,151 @@
+{
+  "caption": "Your photos aren't floating in the sky—they live inside giant buildings designed for hard drives failing every day. #cloudstorage #datacenter #everydaytech #howitworks",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-11280730-how-unlimited-cloud-storage",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient electronic chill",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Your photos aren't in the sky. They're in a building with a backup of a backup.",
+      "visual": {
+        "kicker": "EVERYDAY MAGIC",
+        "subtitle": "How your memories stay safe forever",
+        "title": "The Cloud Is a Building",
+        "type": "title"
+      }
+    },
+    {
+      "say": "What we call the cloud is really a network of warehouse-sized buildings called data centres.",
+      "visual": {
+        "kicker": "ON SOLID GROUND",
+        "preset": "cubes",
+        "subtitle": "Rows of computers humming day and night",
+        "title": "Inside Data Centres",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Inside those data centres, hard drives work so hard that drives are failing every day.",
+      "visual": {
+        "items": [
+          {
+            "cue": "centres",
+            "text": "Packed inside huge data centres"
+          },
+          {
+            "cue": "hard",
+            "text": "Spinning and working nonstop"
+          },
+          {
+            "cue": "failing",
+            "text": "Built for drives failing every day"
+          }
+        ],
+        "title": "Built for Failure",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "If drives break daily, how do your childhood photos survive without a single missing piece?",
+      "visual": {
+        "label": "drive failures expected",
+        "sub": "Yet your photos stay completely safe",
+        "type": "stat",
+        "value": "DAILY"
+      }
+    },
+    {
+      "say": "Imagine keeping a family recipe book safe by leaving duplicate copies at different relatives' houses.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "recipe",
+            "id": "book",
+            "label": "Family Recipe Book",
+            "sub": "your precious photo"
+          },
+          {
+            "cue": "copies",
+            "id": "copies",
+            "label": "Duplicate Copies",
+            "sub": "identical backups"
+          },
+          {
+            "cue": "houses",
+            "id": "houses",
+            "label": "Relatives' Houses",
+            "sub": "copies in multiple places"
+          }
+        ],
+        "title": "The Recipe Book Trick",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Data centres do the exact same thing, automatically storing copies in multiple places right away.",
+      "visual": {
+        "items": [
+          {
+            "cue": "centres",
+            "text": "Photo arrives at the data centre"
+          },
+          {
+            "cue": "storing",
+            "text": "Duplicated like the recipe book"
+          },
+          {
+            "cue": "places",
+            "text": "Saved as copies in multiple places"
+          }
+        ],
+        "title": "Safety in Copies",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "When one drive fails, another house hands over its recipe book and prints a fresh backup.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "fails",
+            "id": "fail",
+            "label": "One Drive Fails",
+            "sub": "broken hardware"
+          },
+          {
+            "cue": "house",
+            "id": "hand",
+            "label": "Another House Steps In",
+            "sub": "reads surviving copy"
+          },
+          {
+            "cue": "backup",
+            "id": "fresh",
+            "label": "Fresh Backup Printed",
+            "sub": "new copy stored"
+          }
+        ],
+        "title": "Instant Self-Healing",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Your memories outlive the machines holding them. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Memories That Outlive Machines",
+        "type": "outro"
+      }
+    }
+  ],
+  "style": "glow",
+  "theme": "aurora",
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
