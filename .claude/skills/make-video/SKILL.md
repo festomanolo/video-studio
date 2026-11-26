@@ -63,7 +63,7 @@ Run its scripts through `scripts/cine <script> ...` (venv, ffmpeg and ffprobe se
     "ytTitle": "<=90 chars, curiosity or number, no #Shorts (added automatically)",
     "ytDescription": "2 sentences + what to watch next",
     "ytTags": ["keyword", "phrases"],
-    "ytTags": ["keyword", "phrases"]
+    "card": { "top": "<=70 chars hook for the feed card", "bottom": "<=78 chars complete payoff sentence" }   // owner videos only
   },
   "scenes": [ { "say": "spoken line", "hold": 2.0, "visual": { "type": "title", ... } } ]
 }
