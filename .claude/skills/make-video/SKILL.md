@@ -62,6 +62,7 @@ Run its scripts through `scripts/cine <script> ...` (venv, ffmpeg and ffprobe se
     "hashtags": ["#specific", "#topic", "#tags"],       // 4-5, most specific first; Instagram favours few
     "ytTitle": "<=90 chars, curiosity or number, no #Shorts (added automatically)",
     "ytDescription": "2 sentences + what to watch next",
+    "ytTags": ["keyword", "phrases"],
     "ytTags": ["keyword", "phrases"]
   },
   "scenes": [ { "say": "spoken line", "hold": 2.0, "visual": { "type": "title", ... } } ]
