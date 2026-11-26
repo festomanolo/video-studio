@@ -457,6 +457,9 @@ pub fn card_texts(root: &Path, v: &Video) -> (String, String) {
     };
     (first(&top, 90), bottom)
 }
+
+/// "U S B" -> "USB": the scripts spell letters out for the voice, the card should not.
+fn unspell(s: &str) -> String {
     (short(&top, 70), short(&bottom, 78))
 }
 
