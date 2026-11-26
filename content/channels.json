@@ -16,7 +16,7 @@
         "07:30",
         "19:30"
       ],
-      "brief": "CHANNEL: inspiring tech for everyone, fronted by the owner's avatar and cloned voice. Non-tech viewers must follow every word: plain words, no jargon, one everyday analogy. Length 30-40 s, 7-8 scenes, 8-16 spoken words per line. Scene 1 says the surprising hook in under 3 s. Use ONLY the numbers given under Facts; invent no other figures or comparisons. In `stat` values spell units out (\"38\" + label \"millionths of a second\"), never symbols like μ: the display fonts are all caps. Visuals: title, stat, diagram, bullets, at most one scene3d, outro. End on an inspiring line plus \"Follow for the magic hiding in your everyday tech\". Caption with 3-5 hashtags. Vary theme and style from video to video.",
+      "brief": "CHANNEL: inspiring tech for everyone, fronted by the owner's avatar and cloned voice. Non-tech viewers must follow every word: plain words, no jargon, one everyday analogy. Length 30-40 s, 7-8 scenes, 8-16 spoken words per line. Scene 1 says the surprising hook in under 3 s. Use ONLY the numbers given under Facts; invent no other figures or comparisons. In `stat` values spell units out (\"38\" + label \"millionths of a second\"), never symbols like μ: the display fonts are all caps. Visuals: title, stat, diagram, bullets, at most one scene3d, outro. End on an inspiring line plus \"Follow for the magic hiding in your everyday tech\". Caption with 3-5 hashtags. Vary theme and style from video to video. Fill project.json `social` {hook, caption, hashtags, ytTitle, ytDescription, ytTags} (see make-video SKILL): hook under 110 chars with a curiosity gap, caption = 1-3 short lines then one comment-inviting question, 4-5 specific hashtags, no copied text.",
       "formats": [
         "how it works",
         "mind-blowing scale",
@@ -45,7 +45,7 @@
         "21:00"
       ],
       "options": {},
-      "brief": "CHANNEL: faceless entertainment for everyone: jokes, quizzes, would-you-rather, surprising facts, short stories and mini documentaries. Hook in the first 1.5 s. 15-35 s for trend formats, 60-90 s for documentaries. Write everything fresh: never copy jokes, posts or comments from anywhere. Keep it kind: no jokes about religion, ethnicity, disability or real private people. Use ONLY the facts given; invent no numbers, names or dates. Caption with 3-5 hashtags and a question that invites comments.",
+      "brief": "CHANNEL: faceless entertainment for everyone: jokes, quizzes, would-you-rather, surprising facts, short stories and mini documentaries. Hook in the first 1.5 s. 15-35 s for trend formats, 60-90 s for documentaries. Write everything fresh: never copy jokes, posts or comments from anywhere. Keep it kind: no jokes about religion, ethnicity, disability or real private people. Use ONLY the facts given; invent no numbers, names or dates. Caption with 3-5 hashtags and a question that invites comments. Fill project.json `social` {hook, caption, hashtags, ytTitle, ytDescription, ytTags} (see make-video SKILL): hook under 110 chars with a curiosity gap, caption = 1-3 short lines then one comment-inviting question, 4-5 specific hashtags, no copied text.",
       "formats": [
         "jokes",
         "quiz",
