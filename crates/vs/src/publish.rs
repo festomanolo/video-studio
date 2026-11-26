@@ -623,6 +623,7 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
             let key = if is_card { "cardMedia" } else { "media" };
             if !state[key].is_object() {
                 let file = if is_card { make_card(root, &v.id, false)? } else { v.file.clone() };
+                shelve(root, &v.id);
                 let m = post::upload(&file)?;
                 state[key] = json!({ "id": m["id"], "path": m["path"] });
                 write_state(&v, &state);
