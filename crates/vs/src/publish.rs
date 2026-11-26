@@ -417,6 +417,81 @@ fn preferred_epoch(root: &Path, id: &str, tz_min: f64) -> Option<f64> {
     parse_iso(&format!("{d}T{s}:00")).map(|e| e - tz_min * 60.0)
 }
 
+// ---------------------------------------------------------------- feed cards
+
+/// The two lines of the owner's feed card: a hook and a short payoff (project.json `social.card` wins).
+pub fn card_texts(root: &Path, v: &Video) -> (String, String) {
+    let card = &v.project["social"]["card"];
+    let item = calendar_item(root, &v.id);
+    let says: Vec<String> = if v.film {
+        std::fs::read_to_string(v.dir.join("script/narration.txt")).unwrap_or_default().lines().map(|l| l.trim().to_string()).filter(|l| !l.is_empty()).collect()
+    } else {
+        v.project["scenes"].as_array().cloned().unwrap_or_default().iter().filter_map(|s| s["say"].as_str().map(String::from)).collect()
+    };
+    let top = card["top"]
+        .as_str()
+        .map(String::from)
+        .or_else(|| v.project["social"]["hook"].as_str().map(String::from))
+        .or_else(|| item.as_ref().and_then(|i| i["hook"].as_str().map(String::from)))
+        .or_else(|| says.first().cloned())
+        .unwrap_or_else(|| v.id.replace('-', " "));
+    let calls = ["follow", "subscribe", "like and", "share this", "comment"];
+    let payoff = says.iter().rev().find(|l| !calls.iter().any(|c| l.to_lowercase().contains(c)) && norm_text(l) != norm_text(&top));
+    let bottom = card["bottom"].as_str().map(String::from).or_else(|| payoff.cloned()).unwrap_or_default();
+    let short = |s: &str, n: usize| {
+        let s = s.trim();
+        let first = s.split_inclusive(['.', '!', '?']).next().unwrap_or(s).trim();
+        social::trim_to(if first.chars().count() >= 18 { first } else { s }, n)
+    };
+    (short(&top, 70), short(&bottom, 78))
+}
+
+fn norm_text(s: &str) -> String {
+    s.chars().filter(|c| c.is_alphanumeric()).collect::<String>().to_lowercase()
+}
+
+/// Render `projects/<id>/out/<id>-card.png` (1080x1350, the template's size) with scripts/post-card.py.
+pub fn make_card(root: &Path, id: &str, force: bool) -> Result<PathBuf> {
+    let v = load(root, id)?;
+    let out = v.dir.join("out").join(format!("{id}-card.png"));
+    let (top, bottom) = card_texts(root, &v);
+    let stamp = v.dir.join("out").join(format!("{id}-card.txt"));
+    let want = format!("{top}\n{bottom}");
+    if !force && out.exists() && std::fs::read_to_string(&stamp).ok().as_deref() == Some(want.as_str()) {
+        return Ok(out);
+    }
+    std::fs::create_dir_all(v.dir.join("out"))?;
+    let o = std::process::Command::new("python3")
+        .arg(root.join("scripts/post-card.py"))
+        .args(["render", "--top", &top, "--bottom", &bottom, "--out"])
+        .arg(&out)
+        .current_dir(root)
+        .output()
+        .context("python3 scripts/post-card.py")?;
+    anyhow::ensure!(o.status.success(), "card render failed: {}", String::from_utf8_lossy(&o.stderr));
+    std::fs::write(&stamp, want)?;
+    Ok(out)
+}
+
+/// Cards for every owner video that exists (`id` limits it to one). Returns (id, path or error).
+pub fn make_all_cards(root: &Path, only: Option<&str>, force: bool) -> Vec<(String, Result<PathBuf>)> {
+    let mut ids: Vec<String> = match only {
+        Some(i) => vec![i.to_string()],
+        None => std::fs::read_dir(root.join("projects")).map(|rd| rd.flatten().map(|e| e.file_name().to_string_lossy().to_string()).collect()).unwrap_or_default(),
+    };
+    ids.sort();
+    let mut out = Vec::new();
+    for id in ids {
+        let Ok(v) = load(root, &id) else { continue };
+        if only.is_none() && (v.film || account_of(&v.project, false) != "owner") {
+            continue;
+        }
+        let r = make_card(root, &id, force);
+        out.push((id, r));
+    }
+    out
+}
+
 fn settings_for(platform: &str, c: &social::Composed) -> Value {
     match platform {
         "youtube" => json!({
