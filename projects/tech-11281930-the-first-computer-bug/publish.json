@@ -5,7 +5,11 @@
     "id": "6fe26341-dfe0-40f2-805e-88a9b163199a",
     "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/5ZwNB16W9S.jpg"
   },
-  "error": "upload failed: http://localhost:3000/public/v1/upload: status code 500",
+  "error": null,
+  "media": {
+    "id": "068a7c0e-2299-4533-9e23-ae41c3c84101",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/5jM9r9tg5P.mp4"
+  },
   "nextAttempt": 0,
   "queuedAt": 1795678899.627727,
   "status": "retry",
