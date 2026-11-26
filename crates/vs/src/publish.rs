@@ -488,6 +488,12 @@ fn norm_text(s: &str) -> String {
 
 /// Render `projects/<id>/out/<id>-card.jpg` (1080x1350, the template's size) with scripts/post-card.py.
 pub fn make_card(root: &Path, id: &str, force: bool) -> Result<PathBuf> {
+    make_image(root, id, "card", force)
+}
+
+/// One of the video's art images, all from `assets/post-card/plate.png` by scripts/post-card.py:
+/// `card` 1080x1350 (Instagram feed post), `cover` 1080x1920 (Instagram Reel cover), `thumb` 1280x720 (YouTube thumbnail).
+pub fn make_image(root: &Path, id: &str, kind: &str, force: bool) -> Result<PathBuf> {
     let v = load(root, id)?;
     let out = v.dir.join("out").join(format!("{id}-card.jpg"));
     let (top, bottom) = card_texts(root, &v);
