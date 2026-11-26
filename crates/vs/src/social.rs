@@ -316,7 +316,7 @@ fn hashtags(i: &Input, kind: &str) -> Vec<String> {
             cands.extend(tags.iter().take(2));
         }
     }
-    cands.extend(kind_tags(kind));
+    cands.extend(kt.iter().skip(2));
     cands.extend(broad(i.account));
     let max = i.max_tags.max(1);
     // keep room for the brand tag(s) even when the writer sent a full set
