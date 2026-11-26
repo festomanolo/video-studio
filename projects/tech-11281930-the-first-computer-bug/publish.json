@@ -7,3 +7,6 @@
   },
   "error": "upload failed: http://localhost:3000/public/v1/upload: status code 500",
   "nextAttempt": 0,
+  "queuedAt": 1795678899.627727,
+  "status": "retry",
+  "targets": {
