@@ -240,66 +240,67 @@
    "facts": "light takes time to travel; Webb sees galaxies as they were 13+ billion years ago; ~1.5 million km away at L2",
    "hook": "This telescope is a time machine.",
    "id": "c0018",
-      "facts": "light takes time to travel; Webb sees galaxies as they were 13+ billion years ago; ~1.5 million km away at L2",
-      "hook": "This telescope is a time machine.",
-      "id": "c0018",
-      "slot": "19:30",
-      "status": "planned",
-      "topic": "The James Webb telescope sees the past"
-    },
-    {
-      "channel": "tech",
-      "date": "2026-12-04",
-      "facts": "on-device language model; personal dictionary",
-      "hook": "Your keyboard is quietly learning how you talk.",
-      "id": "c0019",
-      "slot": "07:30",
-      "status": "planned",
-      "topic": "How your keyboard predicts your words"
-    },
-    {
-      "channel": "tech",
-      "date": "2026-12-04",
-      "facts": "July 2024 CrowdStrike update; ~8.5 million Windows machines; lesson: test small, roll out slowly",
-      "hook": "One update took down airports, banks and hospitals in a single morning.",
-      "id": "c0020",
-      "slot": "19:30",
-      "status": "planned",
-      "topic": "One line of code that broke the world"
-    },
-    {
-      "channel": "tech",
-      "date": "2026-12-05",
-      "facts": "anonymous speed data from phones; a slow cluster means a jam",
-      "hook": "You are the traffic report.",
-      "id": "c0021",
-      "slot": "07:30",
-      "status": "planned",
-      "topic": "How maps know there's traffic"
-    },
-    {
-      "channel": "tech",
-      "date": "2026-12-05",
-      "facts": "Hedy Lamarr, 1942 frequency-hopping patent with George Antheil; the same idea is used in Bluetooth and Wi-Fi",
-      "hook": "A Hollywood star helped invent the idea behind your Wi-Fi.",
-      "id": "c0022",
-      "slot": "19:30",
-      "status": "planned",
-      "topic": "The woman behind Wi-Fi's idea"
-    },
-    {
-      "channel": "tech",
-      "date": "2026-12-06",
-      "facts": "hashing; checking a hash; why leaks of plain passwords are bad; use a password manager",
-      "hook": "A good website doesn't know your password.",
-      "id": "c0023",
-      "slot": "07:30",
-      "status": "planned",
-      "topic": "How passwords are stored"
-    },
-    {
-      "channel": "tech",
-      "date": "2026-12-06",
+   "slot": "19:30",
+   "status": "planned",
+   "topic": "The James Webb telescope sees the past"
+  },
+  {
+   "channel": "tech",
+   "date": "2026-12-04",
+   "facts": "on-device language model; personal dictionary",
+   "hook": "Your keyboard is quietly learning how you talk.",
+   "id": "c0019",
+   "slot": "07:30",
+   "status": "planned",
+   "topic": "How your keyboard predicts your words"
+  },
+  {
+   "channel": "tech",
+   "date": "2026-12-04",
+   "facts": "July 2024 CrowdStrike update; ~8.5 million Windows machines; lesson: test small, roll out slowly",
+   "hook": "One update took down airports, banks and hospitals in a single morning.",
+   "id": "c0020",
+   "slot": "19:30",
+   "status": "planned",
+   "topic": "One line of code that broke the world"
+  },
+  {
+   "channel": "tech",
+   "date": "2026-12-05",
+   "facts": "anonymous speed data from phones; a slow cluster means a jam",
+   "hook": "You are the traffic report.",
+   "id": "c0021",
+   "slot": "07:30",
+   "status": "planned",
+   "topic": "How maps know there's traffic"
+  },
+  {
+   "channel": "tech",
+   "date": "2026-12-05",
+   "facts": "Hedy Lamarr, 1942 frequency-hopping patent with George Antheil; the same idea is used in Bluetooth and Wi-Fi",
+   "hook": "A Hollywood star helped invent the idea behind your Wi-Fi.",
+   "id": "c0022",
+   "slot": "19:30",
+   "status": "planned",
+   "topic": "The woman behind Wi-Fi's idea"
+  },
+  {
+   "channel": "tech",
+   "date": "2026-12-06",
+   "facts": "hashing; checking a hash; why leaks of plain passwords are bad; use a password manager",
+   "hook": "A good website doesn't know your password.",
+   "id": "c0023",
+   "slot": "07:30",
+   "status": "planned",
+   "topic": "How passwords are stored"
+  },
+  {
+   "channel": "tech",
+   "date": "2026-12-06",
+   "facts": "Moravec's paradox; hard things are easy for AI, easy things are hard",
+   "hook": "A robot can beat you at chess, but not fold your laundry.",
+   "id": "c0024",
+   "slot": "19:30",
       "facts": "Moravec's paradox; hard things are easy for AI, easy things are hard",
       "hook": "A robot can beat you at chess, but not fold your laundry.",
       "id": "c0024",
