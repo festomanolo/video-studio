@@ -32,6 +32,7 @@ const DEFAULTS: &str = r##"{
   "maxAttempts": 12,
   "retryMinutes": 10,
   "maxHashtags": 5,
+  "cards": { "enabled": true, "accounts": ["owner"] },
   "accounts": {
     "owner": {
       "label": "Owner videos (own avatar + cloned voice)",
