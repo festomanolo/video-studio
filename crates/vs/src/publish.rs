@@ -487,7 +487,7 @@ fn norm_text(s: &str) -> String {
 /// Render `projects/<id>/out/<id>-card.jpg` (1080x1350, the template's size) with scripts/post-card.py.
 pub fn make_card(root: &Path, id: &str, force: bool) -> Result<PathBuf> {
     let v = load(root, id)?;
-    let out = v.dir.join("out").join(format!("{id}-card.png"));
+    let out = v.dir.join("out").join(format!("{id}-card.jpg"));
     let (top, bottom) = card_texts(root, &v);
     let stamp = v.dir.join("out").join(format!("{id}-card.txt"));
     let want = format!("{top}\n{bottom}");
