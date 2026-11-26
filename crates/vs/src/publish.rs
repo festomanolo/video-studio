@@ -586,10 +586,11 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
                 out["status"] = json!("dry-run");
                 return Ok(out);
             }
-            if media.is_none() {
-                let m = post::upload(&v.file)?;
-                media = Some(json!({ "id": m["id"], "path": m["path"] }));
-                state["media"] = media.clone().unwrap();
+            let key = if is_card { "cardMedia" } else { "media" };
+            if !state[key].is_object() {
+                let file = if is_card { make_card(root, &v.id, false)? } else { v.file.clone() };
+                let m = post::upload(&file)?;
+                state[key] = json!({ "id": m["id"], "path": m["path"] });
                 write_state(&v, &state);
             }
             let r = post::schedule_one(media.as_ref().unwrap(), &content, &iid, &iso(when), if draft { "draft" } else { "schedule" }, &settings)?;
