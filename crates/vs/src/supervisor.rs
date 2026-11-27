@@ -37,3 +37,16 @@ fn state(root: &Path) -> Value {
 }
 
 /// Epoch of the most recent configured slot that is already in the past.
+fn latest_slot(c: &Value, now: f64) -> Option<f64> {
+    let tz = c["tzOffsetMinutes"].as_f64().unwrap_or(180.0) * 60.0;
+    let day0 = ((now + tz) / 86400.0).floor() * 86400.0 - tz;
+    let mut best: Option<f64> = None;
+    for d in [-1.0, 0.0] {
+        for t in c["times"].as_array().into_iter().flatten().filter_map(|t| t.as_str()) {
+            let Some((h, m)) = t.split_once(':') else { continue };
+            let (Ok(h), Ok(m)) = (h.parse::<f64>(), m.parse::<f64>()) else { continue };
+            let e = day0 + d * 86400.0 + h * 3600.0 + m * 60.0;
+            if e <= now && best.is_none_or(|b| e > b) {
+                best = Some(e);
+            }
+        }
