@@ -927,6 +927,10 @@ pub fn shelve_all(root: &Path) -> Vec<(String, &'static str, PathBuf)> {
         .collect()
 }
 
+// ---------------------------------------------------------------- status (for supervising agents)
+
+/// One JSON health report of production + publishing, meant for a supervising agent (Antigravity, Claude, ...):
+/// calendar counts, failed items with their errors, per-video publish state, and what AutoPost holds ahead.
 #[cfg(test)]
 mod tests {
     use super::*;
