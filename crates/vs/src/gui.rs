@@ -176,6 +176,7 @@ pub fn serve(port: u16, open: bool) -> Result<()> {
     state.load();
     autopilot::start(state.clone());
     publish::start(state.root.clone());
+    supervisor::start(state.root.clone());
     let url = format!("http://{addr}");
     util::log(format!("Video Studio GUI on {url}  (Ctrl+C to stop)"));
     if open {
