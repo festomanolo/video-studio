@@ -116,3 +116,17 @@ pub fn start(root: PathBuf) {
             let c = cfg(&root);
             if c["enabled"] != true {
                 continue;
+            }
+            let now = super::publish::now();
+            let delay = c["startupDelayMinutes"].as_f64().unwrap_or(4.0) * 60.0;
+            if now - boot < delay {
+                continue; // after a restart give AutoPost and the studio a few minutes to come up
+            }
+            let Some(slot) = latest_slot(&c, now) else { continue };
+            let last = state(&root)["lastRun"].as_f64().unwrap_or(0.0);
+            if last < slot {
+                run_once(&root, if now - slot > 3600.0 { "catch-up after the computer was off" } else { "scheduled" });
+            }
+        }
+    });
+}
