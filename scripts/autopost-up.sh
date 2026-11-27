@@ -10,6 +10,6 @@ while true; do
     for c in temporal temporal-postgresql postiz-redis postiz-postgres; do docker start "$c" >/dev/null 2>&1; done
     sleep 10
     echo "[$(date)] starting AutoPost"
-sleep 10
+    (cd /Volumes/MacX/projects/auto-post && corepack pnpm run --parallel --filter ./apps/backend --filter ./apps/orchestrator --filter ./apps/frontend start) &
 cd /Volumes/MacX/projects/auto-post || exit 1
 exec corepack pnpm run --parallel --filter ./apps/backend --filter ./apps/orchestrator --filter ./apps/frontend start
