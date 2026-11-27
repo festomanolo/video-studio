@@ -1063,6 +1063,9 @@ impl Agent {
             }
             Agent::Antigravity => {
                 c.args(["-p", prompt, "--output-format", "stream-json", "--mode", "accept-edits", "--print-timeout", "20m"]);
+                // Newer Antigravity builds verify their own writes with a shell command, which headless mode auto-denies and
+                // counts as "no output". Allow read-only commands (and mkdir) for this session only; git, vs make/render/publish stay denied.
+                c.args(["--settings", r#"{"permissions":{"allow":["command(test)","command(cat)","command(ls)","command(mkdir)","command(grep)","command(head)","command(wc)","command(python3 -m json.tool)","command(vs trends)","command(vs search)"]}}"#]);
             }
             // opencode.json in the repo denies git / vs make|render|build|post.
             Agent::OpenCode => {
