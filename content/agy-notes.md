@@ -69,3 +69,6 @@ First run (week of 2026-11-30): it filled exactly the 10 empty slots, with a goo
 - In the cloned voice a 10-min video needs about 10 hours of voice. The autopilot starts it when 45+ min are left in
   the window, the voice pauses at 06:00 (`VS_DEADLINE`, exit code 75, every finished line is cached), and it carries on the
   next night until the video renders. Short videos due today or tomorrow are always made first.
+
+## Supervisor loop (Antigravity or any agent) - production + AutoPost
+Run `vs status` (JSON): AutoPost reachability and what is scheduled ahead, calendar counts, failed items with their errors, per-video publish state.
