@@ -103,3 +103,16 @@ fn run_once(root: &Path, reason: &str) {
 pub fn api_get(root: &Path) -> Value {
     json!({ "config": cfg(root), "state": state(root), "report": std::fs::read_to_string(root.join("content/supervisor-log.md")).unwrap_or_default().lines().rev().take(25).collect::<Vec<_>>().into_iter().rev().collect::<Vec<_>>().join("\n") })
 }
+
+pub fn run_now(root: PathBuf) {
+    std::thread::spawn(move || run_once(&root, "manual"));
+}
+
+pub fn start(root: PathBuf) {
+    std::thread::spawn(move || {
+        let boot = super::publish::now();
+        loop {
+            std::thread::sleep(std::time::Duration::from_secs(60));
+            let c = cfg(&root);
+            if c["enabled"] != true {
+                continue;
