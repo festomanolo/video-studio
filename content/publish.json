@@ -110,7 +110,7 @@
     }
   },
   "enabled": true,
-  "horizonHours": 48,
+  "horizonHours": 240,
   "maxAttempts": 12,
   "maxHashtags": 5,
   "maxPerDay": 3,
