@@ -259,6 +259,11 @@ fn handle(st: &S, mut req: Request) -> Result<()> {
         (Method::Get, ["app.css"]) => text_resp(APP_CSS, "text/css; charset=utf-8"),
         (Method::Get, ["skills.js"]) => text_resp(SKILLS_JS, "text/javascript; charset=utf-8"),
         (Method::Get, ["calendar.js"]) => text_resp(CALENDAR_JS, "text/javascript; charset=utf-8"),
+        (Method::Get, ["api", "supervisor"]) => json_resp(&supervisor::api_get(&st.root), 200),
+        (Method::Post, ["api", "supervisor", "run"]) => {
+            supervisor::run_now(st.root.clone());
+            json_resp(&json!({ "started": true }), 200)
+        }
         (Method::Get, ["api", "publish"]) => json_resp(&publish::api_get(&st.root), 200),
         (Method::Post, ["api", "publish", rest @ ..]) => {
             let b = body_json(&mut req)?;
