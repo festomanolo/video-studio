@@ -6,7 +6,88 @@
     "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/rEg1atR39B.jpg"
   },
   "error": null,
+  "media": {
+    "id": "23cbc579-b25a-4357-a1ff-01fd5a385f49",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Z1OqhrPSo0.mp4"
+  },
   "nextAttempt": 0,
+  "publishedAt": 1795764087.446922,
   "queuedAt": 1795763117.323813,
-  "status": "pending"
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Number one can survive in space.\n\nNumber one survived the vacuum of open space 🤯 Which animal superpower would you pick?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#animals #naturefacts #superpowers #wildlife #top5\n\nCredits:\nmusic \"Wah Wah Wah Wah\" by percypersimmon (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/percypersimmon/sounds/156592\nimage \"Indian paradise flycatcher bird.. Wildlife&nature IMG 9480\" by Khairul Biswas (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://commons.wikimedia.org/w/index.php?curid=177063682\nimage \"Electric Eel\" by Elizabeth/Table4Five (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/92382806@N00/1285873218\nimage \"Mantis Shrimp - Odontodactylus scyllarus\" by prilfish (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/37707866@N00/2276197031\nimage \"A pale, aquatic creature resembling a small salamander, with a rounded head and a smooth, elongated body\" by stevenchacon06 (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/1206a70b59/\nimage \"Frog wildlife animal\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6033483/photo-image-public-domain-woods-nature\nimage \"Parachela\" by Thomas Gyselinck (BY 4.0, http://creativecommons.org/licenses/by/4.0/) https://www.inaturalist.org/photos/247081208\nimage \"Original public domain image Flickr\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6079509/original-public-domain-image-from-flickr",
+      "channel": "florah_vista",
+      "date": "2026-11-29T17:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "20:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmwynkkdz000etlw5d6vomoy8"
+        }
+      ],
+      "scheduledAt": 1795764085.666568,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Number one can survive in space.\n\nNumber one survived the vacuum of open space 🤯 Which animal superpower would you pick?\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#animals #naturefacts #superpowers #wildlife #top5 #Shorts\n\nCredits:\nmusic \"Wah Wah Wah Wah\" by percypersimmon (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/percypersimmon/sounds/156592\nimage \"Indian paradise flycatcher bird.. Wildlife&nature IMG 9480\" by Khairul Biswas (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://commons.wikimedia.org/w/index.php?curid=177063682\nimage \"Electric Eel\" by Elizabeth/Table4Five (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/92382806@N00/1285873218\nimage \"Mantis Shrimp - Odontodactylus scyllarus\" by prilfish (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/37707866@N00/2276197031\nimage \"A pale, aquatic creature resembling a small salamander, with a rounded head and a smooth, elongated body\" by stevenchacon06 (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/1206a70b59/\nimage \"Frog wildlife animal\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6033483/photo-image-public-domain-woods-nature\nimage \"Parachela\" by Thomas Gyselinck (BY 4.0, http://creativecommons.org/licenses/by/4.0/) https://www.inaturalist.org/photos/247081208\nimage \"Original public domain image Flickr\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6079509/original-public-domain-image-from-flickr",
+      "channel": "@the-templars",
+      "date": "2026-11-29T07:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "10:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmwynkltc000ftlw5n0spsjgd"
+        }
+      ],
+      "scheduledAt": 1795764087.446896,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "animals",
+            "value": "animals"
+          },
+          {
+            "label": "naturefacts",
+            "value": "naturefacts"
+          },
+          {
+            "label": "superpowers",
+            "value": "superpowers"
+          },
+          {
+            "label": "wildlife",
+            "value": "wildlife"
+          },
+          {
+            "label": "top5",
+            "value": "top5"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Number one can survive in space #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  },
+  "thumbMedia": {
+    "id": "fc27883e-f574-4553-bf08-e9ef6df42d15",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/scLaBSCfuo.jpg"
+  }
 }
