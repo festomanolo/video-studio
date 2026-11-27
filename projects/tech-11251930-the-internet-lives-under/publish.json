@@ -1,5 +1,14 @@
 {
+  "account": "owner",
   "attempts": 0,
+  "cardMedia": {
+    "id": "ad0ac026-6642-40d2-880a-e04688409b45",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/u6gavh1FkH.jpg"
+  },
+  "coverMedia": {
+    "id": "dadd4108-f315-41c9-ac7d-b5283a404e85",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/7npW1yS87X.jpg"
+  },
   "error": null,
   "nextAttempt": 0,
   "queuedAt": 1795763112.190871,
