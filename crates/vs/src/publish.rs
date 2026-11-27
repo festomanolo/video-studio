@@ -939,6 +939,10 @@ pub fn status(root: &Path) -> Value {
         let st = it["status"].as_str().unwrap_or("?").to_string();
         *counts.entry(st.clone()).or_insert(json!(0)) = json!(counts.get(&st).and_then(|v| v.as_i64()).unwrap_or(0) + 1);
         if st == "failed" {
+            failed.push(json!({ "id": it["id"], "date": it["date"], "topic": it["topic"], "tries": it["tries"], "error": it["error"] }));
+        }
+    }
+    let mut publish = Vec::new();
 #[cfg(test)]
 mod tests {
     use super::*;
