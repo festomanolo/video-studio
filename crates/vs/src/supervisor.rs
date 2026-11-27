@@ -77,3 +77,16 @@ fn run_once(root: &Path, reason: &str) {
     let c = cfg(root);
     let epoch = super::publish::now();
     let log = dir(root).join(format!("{}.log", epoch as i64));
+    let settings = r#"{"permissions":{"allow":["command(vs status)","command(curl -s -X POST http://127.0.0.1:4317/api/publish/retry)","command(cat)","command(ls)","command(test)","command(grep)","command(head)","command(tail)","command(wc)"]}}"#;
+    let home = std::env::var("HOME").unwrap_or_default();
+    let real = format!("{home}/.local/bin/antigravity");
+    let bin = if Path::new(&real).exists() { real } else { "antigravity".into() };
+    let out = std::fs::File::create(&log).ok();
+    let mins = c["timeoutMinutes"].as_i64().unwrap_or(15);
+    eprintln!("[vs] supervisor ({reason}): Antigravity is checking production and AutoPost, log {}", log.display());
+    let mut cmd = Command::new(bin);
+    cmd.current_dir(root)
+        .args(["-p", &prompt(root), "--output-format", "text", "--mode", "accept-edits", "--print-timeout", &format!("{mins}m"), "--settings", settings])
+        .stdin(Stdio::null());
+    if let Some(f) = out {
+        cmd.stdout(f.try_clone().unwrap_or_else(|_| std::fs::File::create("/dev/null").unwrap())).stderr(f);
