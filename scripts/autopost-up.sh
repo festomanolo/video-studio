@@ -12,5 +12,6 @@ while true; do
     echo "[$(date)] starting AutoPost"
     (cd /Volumes/MacX/projects/auto-post && corepack pnpm run --parallel --filter ./apps/backend --filter ./apps/orchestrator --filter ./apps/frontend start) &
     wait $!
+    echo "[$(date)] AutoPost stopped"
 cd /Volumes/MacX/projects/auto-post || exit 1
 exec corepack pnpm run --parallel --filter ./apps/backend --filter ./apps/orchestrator --filter ./apps/frontend start
