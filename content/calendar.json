@@ -574,6 +574,7 @@
       "channel": "mix",
       "date": "2026-12-01",
       "engine": "studio",
+      "error": "the agent finished but projects/mix-12012100-knights-templar-part-the/project.json is missing or invalid",
       "facts": "Hidden History: Knights Templar (part 2 of 3). Facts: the order received land and gifts across Europe; a pilgrim could leave money at a Templar house at home and take it out in the Holy Land using a written document, a kind of early traveller's cheque (historians debate how far this went); the Templars kept royal treasure in their strongholds, including in Paris and London; they were monks who took vows of poverty yet became very wealthy as an organisation; kings and nobles borrowed from them, including the French crown. Tone: calm documentary narrator, end on a teaser for part 3 (the arrests).",
       "format": "mini documentary",
       "hook": "The Templars never needed to carry gold across Europe.",
