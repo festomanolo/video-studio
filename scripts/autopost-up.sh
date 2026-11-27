@@ -15,4 +15,4 @@ while true; do
     echo "[$(date)] AutoPost stopped"
   fi
   sleep 30
-exec corepack pnpm run --parallel --filter ./apps/backend --filter ./apps/orchestrator --filter ./apps/frontend start
+done
