@@ -931,6 +931,10 @@ pub fn shelve_all(root: &Path) -> Vec<(String, &'static str, PathBuf)> {
 
 /// One JSON health report of production + publishing, meant for a supervising agent (Antigravity, Claude, ...):
 /// calendar counts, failed items with their errors, per-video publish state, and what AutoPost holds ahead.
+pub fn status(root: &Path) -> Value {
+    let cal: Value = std::fs::read_to_string(root.join("content/calendar.json")).ok().and_then(|t| serde_json::from_str(&t).ok()).unwrap_or(Value::Null);
+    let mut counts = serde_json::Map::new();
+    let mut failed = Vec::new();
 #[cfg(test)]
 mod tests {
     use super::*;
