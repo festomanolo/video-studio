@@ -16,7 +16,7 @@
   "status": "done",
   "targets": {
     "instagram-owner": {
-      "caption": "Your photos aren't in the sky. They're in a building with a backup of a backup.\n\nYour photos aren't floating in the sky—they live inside giant buildings designed for hard drives failing every day.\n\n💡 What everyday tech should I explain next? 👇\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#cloudstorage #datacenter #everydaytech #howitworks #EverydayTechMagic\n\nCredits:\nmusic \"hypno5.mp3\" by harri (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/harri/sounds/17967",
+      "caption": "Your photos aren't in the sky. They're in a building with a backup of a backup.\n\nYour photos aren't floating in the sky\u2014they live inside giant buildings designed for hard drives failing every day.\n\n\ud83d\udca1 What everyday tech should I explain next? \ud83d\udc47\n\n\ud83d\udcbe Save this for later  \u00b7  \ud83d\udce4 Send it to someone who'd love it\n\u2795 Follow @_festomanolo for the magic hiding in your everyday tech\n\n#cloudstorage #datacenter #everydaytech #howitworks #EverydayTechMagic\n\nCredits:\nmusic \"hypno5.mp3\" by harri (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/harri/sounds/17967",
       "channel": "_festomanolo",
       "date": "2026-12-01T16:30:00Z",
       "id": "instagram-owner",
@@ -31,31 +31,6 @@
         }
       ],
       "scheduledAt": 1795764496.14419,
-      "settings": {
-        "post_type": "post"
-      },
-      "status": "scheduled"
-    },
-    "instagram-owner-card": {
-      "caption": "Your photos aren't in the sky. They're in a building with a backup of a backup.\n\nYour photos aren't floating in the sky—they live inside giant buildings designed for hard drives failing every day.\n\n💡 What everyday tech should I explain next? 👇\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#cloudstorage #datacenter #everydaytech #howitworks #EverydayTechMagic\n\nCredits:\nmusic \"hypno5.mp3\" by harri (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/harri/sounds/17967",
-      "card": {
-        "bottom": "They're in a building with a backup of a backup.",
-        "top": "Your photos aren't in the sky."
-      },
-      "channel": "_festomanolo",
-      "date": "2026-11-29T07:00:00Z",
-      "id": "instagram-owner-card",
-      "integration": "cmwwpcd200001tlufhpeh3ubo",
-      "kind": "card",
-      "local": "10:00 local, weekend",
-      "platform": "instagram",
-      "result": [
-        {
-          "integration": "cmwwpcd200001tlufhpeh3ubo",
-          "postId": "cmwynter8000ntlw5co7rtyl0"
-        }
-      ],
-      "scheduledAt": 1795764498.210266,
       "settings": {
         "post_type": "post"
       },
