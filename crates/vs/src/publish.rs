@@ -963,6 +963,10 @@ pub fn status(root: &Path) -> Value {
             "agent denied a command": "headless Antigravity auto-denies unlisted shell commands: see the --settings allow list in crates/vs/src/gui.rs",
             "retry a video's publish": "POST http://127.0.0.1:4317/api/publish/retry/<id>",
             "reset a failed calendar item": "set its status to planned and tries to 0 in content/calendar.json",
+        }
+    })
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
