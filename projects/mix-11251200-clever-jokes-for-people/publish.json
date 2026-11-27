@@ -11,6 +11,83 @@
     "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/2CtQloNdP9.mp4"
   },
   "nextAttempt": 0,
+  "publishedAt": 1795764286.258183,
   "queuedAt": 1795763114.803834,
-  "status": "pending"
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Puns that make you groan, then grin.\n\nWhich pun made you groan the loudest, and what is your favourite wordplay joke?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#wordplay #puns #cleverjokes #englishhumor #jokes\n\nCredits:\nimage \"Spanish dictionary pages up into the air\" by Horia Varlan (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/10361931@N06/4268897748\nimage \"Close-up view of vintage typewriter keys resting on a wooden table\" by nenadstojkovicart (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/202846129@N03/54570976735\nimage \"Beautiful camping destination background\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6043224/photo-image-background-public-domain-mountain\nimage \"Wooden letter block, alphabet illustration\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6333235/image-public-domain-blue-illustrations",
+      "channel": "florah_vista",
+      "date": "2026-11-30T04:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmwynotrk000itlw5glqocdi5"
+        }
+      ],
+      "scheduledAt": 1795764284.40107,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Puns that make you groan, then grin.\n\nWhich pun made you groan the loudest, and what is your favourite wordplay joke?\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#wordplay #puns #cleverjokes #englishhumor #jokes #Shorts\n\nCredits:\nimage \"Spanish dictionary pages up into the air\" by Horia Varlan (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/10361931@N06/4268897748\nimage \"Close-up view of vintage typewriter keys resting on a wooden table\" by nenadstojkovicart (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/202846129@N03/54570976735\nimage \"Beautiful camping destination background\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6043224/photo-image-background-public-domain-mountain\nimage \"Wooden letter block, alphabet illustration\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6333235/image-public-domain-blue-illustrations",
+      "channel": "@the-templars",
+      "date": "2026-11-28T14:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "17:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmwynov53000jtlw51ae6s9pe"
+        }
+      ],
+      "scheduledAt": 1795764286.2579,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "wordplay",
+            "value": "wordplay"
+          },
+          {
+            "label": "puns",
+            "value": "puns"
+          },
+          {
+            "label": "cleverjokes",
+            "value": "cleverjokes"
+          },
+          {
+            "label": "englishhumor",
+            "value": "englishhumor"
+          },
+          {
+            "label": "jokes",
+            "value": "jokes"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Puns that make you groan, then grin #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  },
+  "thumbMedia": {
+    "id": "9b6923c0-6b77-4b91-b094-5390bf2929e1",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/5FzIyJ4gg8.jpg"
+  }
 }
