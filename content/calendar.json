@@ -439,7 +439,7 @@
       "channel": "mix",
       "date": "2026-11-27",
       "engine": "cinematic",
-      "error": null,
+      "error": "the agent finished but no video was rendered in films/mix-11272100-the-great-molasses-flood/",
       "facts": "Boston, 15 Jan 1919; a tank of about 8.7 million litres of molasses burst; wave up to ~7.6 m high moving about 56 km/h; 21 people died, ~150 injured; people say the area smelled sweet for decades",
       "format": "mini documentary",
       "hook": "In 1919, a wave of syrup swept through Boston.",
