@@ -10,7 +10,60 @@
     "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/kOKWgGN9cj.jpg"
   },
   "error": null,
+  "media": {
+    "id": "ce88c923-a7cc-4975-b30f-45ec8fbb0e6e",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Kw9MhjtDYl.mp4"
+  },
   "nextAttempt": 0,
+  "publishedAt": 1795764868.212116,
   "queuedAt": 1795763112.968685,
-  "status": "pending"
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "The computer that landed humans on the Moon is weaker than your phone's charger chip.\n\nThe computer that guided humans to the Moon had less power than your phone's charger chip.\n\n💡 Which part surprised you most? Tell me below 👇\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#apollo #moonlanding #everydaytech #margarethamilton #EverydayTechMagic\n\nCredits:\nmusic \"sparkles.wav\" by LS (BY 3.0, https://creativecommons.org/licenses/by/3.0/) https://freesound.org/people/LS/sounds/39048",
+      "channel": "_festomanolo",
+      "date": "2026-12-02T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmwyo18uv000qtlw5zt894lwh"
+        }
+      ],
+      "scheduledAt": 1795764865.04661,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "instagram-owner-card": {
+      "caption": "The computer that landed humans on the Moon is weaker than your phone's charger chip.\n\nThe computer that guided humans to the Moon had less power than your phone's charger chip.\n\n💡 Which part surprised you most? Tell me below 👇\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#apollo #moonlanding #everydaytech #margarethamilton #EverydayTechMagic\n\nCredits:\nmusic \"sparkles.wav\" by LS (BY 3.0, https://creativecommons.org/licenses/by/3.0/) https://freesound.org/people/LS/sounds/39048",
+      "card": {
+        "bottom": "When the notepad filled up, her code erased extra notes and saved the landing page.",
+        "top": "The computer that landed humans on the Moon is weaker than your phone's charger chip."
+      },
+      "channel": "_festomanolo",
+      "date": "2026-12-02T16:30:00Z",
+      "id": "instagram-owner-card",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "card",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmwyo1bv1000rtlw53rd0c0ik"
+        }
+      ],
+      "scheduledAt": 1795764868.212087,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
 }
