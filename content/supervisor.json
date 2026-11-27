@@ -1,3 +1,4 @@
 {
   "agent": "antigravity",
   "enabled": true,
+  "startupDelayMinutes": 4,
