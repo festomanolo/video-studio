@@ -64,3 +64,16 @@ Steps:\n\
 2. Calendar items with status failed: if the error says project.json is missing or invalid, or the agent finished without output, and tries is 3 or less, \
 reset ONLY that item in content/calendar.json: status planned, tries 0, delete its error and job fields. If the same item has already been reset by an earlier supervisor run \
 (see content/supervisor-log.md), leave it and report it. Never edit other items, other files, scripts or code.\n\
+3. Publish entries with status retry or pending for a long time: run `curl -s -X POST http://127.0.0.1:4317/api/publish/retry/<id>` for that video id. \
+If autopost.reachable is false, do not retry; report that AutoPost needs to be started (its LaunchAgents are com.autopost.colima and com.autopost.stack).\n\
+4. Also report anything odd: planned items dated today or earlier, autopost.recentErrors, many failures in a row.\n\
+5. Append a report to content/supervisor-log.md: a heading with the date and time, then 3 to 6 short lines: healthy / fixed / needs a human.\n\
+Rules: you may only run `vs status`, the curl retry above, and read-only commands (cat, ls, test, grep, head). No git, no vs make/render/build/publish, no code edits, no deleting files. Be brief.",
+        root = root.display()
+    )
+}
+
+fn run_once(root: &Path, reason: &str) {
+    let c = cfg(root);
+    let epoch = super::publish::now();
+    let log = dir(root).join(format!("{}.log", epoch as i64));
