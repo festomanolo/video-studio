@@ -544,7 +544,7 @@
       "channel": "mix",
       "date": "2026-11-30",
       "engine": "studio",
-      "error": null,
+      "error": "the agent finished but projects/mix-11302100-knights-templar-part-nine/project.json is missing or invalid",
       "facts": "Hidden History: Knights Templar (part 1 of 3). Facts: founded around 1119 in Jerusalem by Hugh de Payns and a small band of knights (traditionally nine) to protect Christian pilgrims; King Baldwin II gave them quarters on the Temple Mount, which is why they were called the Poor Knights of the Temple of Solomon; their seal showed two knights riding one horse, a sign of poverty and brotherhood; the Church recognised the order at the Council of Troyes in 1129 with support from Bernard of Clairvaux; a papal bull in 1139 made them answer only to the Pope. Tone: calm documentary narrator, end on a teaser for part 2 (their money).",
       "format": "mini documentary",
       "hook": "Nine knights, and a seal of two on one horse.",
