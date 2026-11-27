@@ -1,7 +1,19 @@
 {
   "account": "owner",
   "attempts": 0,
+  "cardMedia": {
+    "id": "b0c31de1-aefd-41e1-a3b3-1e9857f9859c",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/oAA5N6jOcR.jpg"
+  },
+  "coverMedia": {
+    "id": "8b4a2d61-bfb4-41aa-95ae-cbf891242f76",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Hzs3MwqpjQ.jpg"
+  },
   "error": null,
+  "media": {
+    "id": "3670b66e-471c-45f1-94f6-7928fbb3feab",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/vIVjhjfm6f.mp4"
+  },
   "nextAttempt": 0,
   "queuedAt": 1795763111.213295,
   "status": "pending"
