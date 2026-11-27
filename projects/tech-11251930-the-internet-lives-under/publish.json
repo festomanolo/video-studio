@@ -10,7 +10,60 @@
     "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/7npW1yS87X.jpg"
   },
   "error": null,
+  "media": {
+    "id": "f852b7d9-4fb5-4461-b986-12d9ab44c8bb",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/H78tAieuGq.mp4"
+  },
   "nextAttempt": 0,
+  "publishedAt": 1795764381.919184,
   "queuedAt": 1795763112.190871,
-  "status": "pending"
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "Your messages don't fly through the sky. They swim.\n\nYour messages don't fly through the sky—they swim across the ocean floor.\n\n💡 What everyday tech should I explain next? 👇\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#underseacables #howitworks #everydaytech #internet #EverydayTechMagic\n\nCredits:\nmusic \"yolk bangin FFT.wav\" by Saltbearer (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/Saltbearer/sounds/533532",
+      "channel": "_festomanolo",
+      "date": "2026-12-01T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmwynqvfs000ktlw59eh7g8xa"
+        }
+      ],
+      "scheduledAt": 1795764379.891492,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "instagram-owner-card": {
+      "caption": "Your messages don't fly through the sky. They swim.\n\nYour messages don't fly through the sky—they swim across the ocean floor.\n\n💡 What everyday tech should I explain next? 👇\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#underseacables #howitworks #everydaytech #internet #EverydayTechMagic\n\nCredits:\nmusic \"yolk bangin FFT.wav\" by Saltbearer (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/Saltbearer/sounds/533532",
+      "card": {
+        "bottom": "Tough layers of steel and plastic wrap that glass so your words cross oceans safely.",
+        "top": "Your messages don't fly through the sky."
+      },
+      "channel": "_festomanolo",
+      "date": "2026-11-27T09:30:00Z",
+      "id": "instagram-owner-card",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "card",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmwynqx08000ltlw5xriw2xu7"
+        }
+      ],
+      "scheduledAt": 1795764381.919157,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
 }
