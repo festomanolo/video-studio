@@ -72,3 +72,7 @@ First run (week of 2026-11-30): it filled exactly the 10 empty slots, with a goo
 
 ## Supervisor loop (Antigravity or any agent) - production + AutoPost
 Run `vs status` (JSON): AutoPost reachability and what is scheduled ahead, calendar counts, failed items with their errors, per-video publish state.
+- Nightly window 01:00-06:00 makes the planned items; `vs gui` publishes each finished video to AutoPost by itself.
+- A failed item "the agent finished but project.json is missing or invalid" with a log line "no output produced - a tool required the command permission" means the headless agent ran a shell command that was auto-denied (2026-11-26: newer Antigravity builds verify their writes with `test`/`cat`). The GUI now passes a session-only read-only allow list with `--settings`; if a new command is denied, add it there (never git, vs make/render/build/publish).
+- Fix an item: set `status` to `planned` and `tries` to 0 in content/calendar.json. Re-queue a publish: `POST /api/publish/retry/<id>`.
+- Talk to the AutoPost session: it owns AutoPost (backend :3000, UI :4200, R2 storage); it must be asked to restart it. The studio never edits AutoPost code.
