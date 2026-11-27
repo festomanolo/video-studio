@@ -24,3 +24,16 @@ fn cfg(root: &Path) -> Value {
         let _ = std::fs::write(root.join("content/supervisor.json"), serde_json::to_string_pretty(&c).unwrap_or_default());
     }
     c
+}
+
+fn dir(root: &Path) -> PathBuf {
+    let d = root.join(".cache/supervisor");
+    let _ = std::fs::create_dir_all(&d);
+    d
+}
+
+fn state(root: &Path) -> Value {
+    std::fs::read_to_string(dir(root).join("state.json")).ok().and_then(|t| serde_json::from_str(&t).ok()).unwrap_or_else(|| json!({}))
+}
+
+/// Epoch of the most recent configured slot that is already in the past.
