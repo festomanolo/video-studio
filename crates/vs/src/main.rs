@@ -379,6 +379,8 @@ fn run() -> Result<()> {
                 }
             }
         }
+        Cmd::Status => {
+            let root = std::env::var("VS_ROOT").map(PathBuf::from).or_else(|_| std::env::current_dir())?;
         Cmd::Shelve => {
             let root = std::env::var("VS_ROOT").map(PathBuf::from).or_else(|_| std::env::current_dir())?;
             for (id, shelf, d) in publish::shelve_all(&root) {
