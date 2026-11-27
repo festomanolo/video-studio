@@ -11,6 +11,83 @@
     "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/kOJhnMNyUN.mp4"
   },
   "nextAttempt": 0,
+  "publishedAt": 1795763571.449388,
   "queuedAt": 1795763116.625955,
-  "status": "pending"
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Warning: these jokes are so bad they're good.\n\nWarning: these dad jokes are secretly clever 🤣 Which one made you groan the loudest? Drop your best dad joke below!\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#dadjokes #cleverhumor #puns #wordplay #jokes\n\nCredits:\nimage \"Modern living room apartment\" by Foto Miki Digital (PDM 1.0, https://creativecommons.org/publicdomain/mark/1.0/) https://www.flickr.com/photos/96511847@N04/9199967533\nimage \"Hubble Investigates an Enigmatic Star Cluster\" by NASA Hubble (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/144614754@N02/52136202246\nimage \"Vintage Yellow Pyrex Refrigerator Container - Small\" by GranniesKitchen (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/47600671@N04/4749527077\nimage \"Compost 06/08/2007\" by suavehouse113 (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/94513428@N00/536902862",
+      "channel": "florah_vista",
+      "date": "2026-11-28T17:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "20:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmwyn9ijl0008tlw5xo3rduo3"
+        }
+      ],
+      "scheduledAt": 1795763570.015639,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Warning: these jokes are so bad they're good.\n\nWarning: these dad jokes are secretly clever 🤣 Which one made you groan the loudest? Drop your best dad joke below!\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#dadjokes #cleverhumor #puns #wordplay #jokes #Shorts\n\nCredits:\nimage \"Modern living room apartment\" by Foto Miki Digital (PDM 1.0, https://creativecommons.org/publicdomain/mark/1.0/) https://www.flickr.com/photos/96511847@N04/9199967533\nimage \"Hubble Investigates an Enigmatic Star Cluster\" by NASA Hubble (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/144614754@N02/52136202246\nimage \"Vintage Yellow Pyrex Refrigerator Container - Small\" by GranniesKitchen (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/47600671@N04/4749527077\nimage \"Compost 06/08/2007\" by suavehouse113 (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/94513428@N00/536902862",
+      "channel": "@the-templars",
+      "date": "2026-11-28T07:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "10:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmwyn9jnv0009tlw5h6wpk9yo"
+        }
+      ],
+      "scheduledAt": 1795763571.449362,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "dadjokes",
+            "value": "dadjokes"
+          },
+          {
+            "label": "cleverhumor",
+            "value": "cleverhumor"
+          },
+          {
+            "label": "puns",
+            "value": "puns"
+          },
+          {
+            "label": "wordplay",
+            "value": "wordplay"
+          },
+          {
+            "label": "jokes",
+            "value": "jokes"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Warning: these jokes are so bad they're good #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  },
+  "thumbMedia": {
+    "id": "f3912f4a-8008-444b-a7ca-bf53b5de17d6",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/NxZPaU8UBu.jpg"
+  }
 }
