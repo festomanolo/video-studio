@@ -9,6 +9,7 @@ mod product;
 mod project;
 mod publish;
 mod skills;
+mod supervisor;
 mod social;
 mod trends;
 mod tts;
