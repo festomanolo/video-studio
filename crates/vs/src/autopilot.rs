@@ -447,7 +447,17 @@ fn tick(st: &S) -> Result<()> {
         changed = false;
     }
 
-    let inside = window_left(&s, c);
+    let mut inside = window_left(&s, c);
+    // Catch-up: if the computer was off (or the night failed) and an item due today or earlier is still planned,
+    // make it now instead of waiting for tomorrow night's window.
+    if inside.is_none() && s["enabled"] == true && s["catchUp"] != false {
+        let overdue = cal["items"].as_array().into_iter().flatten().any(|it| {
+            it["status"] == "planned" && it["retryAfter"].as_f64().is_none_or(|t| t <= c.epoch) && it["authFails"].as_u64().unwrap_or(0) < 6 && it["date"].as_str().and_then(parse_day).is_some_and(|d| d <= c.day)
+        });
+        if overdue {
+            inside = Some(240);
+        }
+    }
     if s["enabled"] == true {
         if let Some(left) = inside {
             // weekly planning (once per target week), alongside making
