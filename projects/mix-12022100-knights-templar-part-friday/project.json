@@ -1,0 +1,351 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "medieval stone castle night",
+  "caption": "At dawn on Friday the 13th of October 1307, France arrested the Knights Templar in one coordinated move. King Philip IV owed them large debts, yet historians still debate whether that raid inspired the Friday the 13th superstition. Did you think Friday the 13th came from the Templars, or modern folklore? #knightstemplar #fridaythe13th #hiddenhistory #medievalhistory #documentary",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12022100-knights-templar-part-friday",
+  "mode": "trend",
+  "music": {
+    "query": "dark cinematic strings ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "At dawn on Friday the 13th of October 1307, the king of France struck.",
+      "visual": {
+        "kicker": "HIDDEN HISTORY · PART 3 OF 3",
+        "subtitle": "Knights Templar · Part 3 of 3",
+        "title": "Friday the 13th, 1307",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Across France, royal officers moved against the Knights Templar in one coordinated move.",
+      "visual": {
+        "imageQuery": "medieval stone castle dawn fog",
+        "label": "13 OCTOBER 1307",
+        "text": "Templars Arrested Across France in One Coordinated Move",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Striking everywhere at dawn meant no Templar house could warn its neighbors.",
+      "visual": {
+        "label": "October 1307 at dawn",
+        "sub": "One coordinated arrest across France",
+        "type": "stat",
+        "value": "13th"
+      }
+    },
+    {
+      "say": "Proud knights of the order suddenly woke up in chains.",
+      "visual": {
+        "imageQuery": "medieval stone fortress iron gate",
+        "label": "DAWN SWEEP",
+        "text": "The Order Seized Without Warning",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "King Philip the Fourth planned the sweep carefully so nobody could resist.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Philip",
+            "text": "Ordered by King Philip IV of France"
+          },
+          {
+            "cue": "planned",
+            "text": "Coordinated arrests across France"
+          },
+          {
+            "cue": "resist",
+            "text": "Struck before the order could react"
+          }
+        ],
+        "title": "King Philip IV Strikes",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Why would a Christian king destroy a famous religious order overnight?",
+      "visual": {
+        "kicker": "CHAPTER · THE MOTIVE",
+        "subtitle": "Why King Philip IV turned on the Templars",
+        "title": "Follow the Royal Debt",
+        "type": "title"
+      }
+    },
+    {
+      "say": "The answer sat in royal ledgers: Philip owed the Templars large debts.",
+      "visual": {
+        "imageQuery": "medieval gold coins treasure",
+        "label": "ROYAL DEBTS",
+        "text": "King Philip IV Owed the Order Large Debts",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Paying back those large debts would drain the crown, while seizing creditors erased them.",
+      "visual": {
+        "left": {
+          "items": [
+            "Crown owes large debts",
+            "Templars keep financial leverage"
+          ],
+          "title": "Repay the Order"
+        },
+        "right": {
+          "items": [
+            "Arrest Templars across France",
+            "Escape what the crown owed"
+          ],
+          "title": "Seize the Creditor"
+        },
+        "title": "The Crown's Calculation",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "Yet even a king could not openly rob a religious order.",
+      "visual": {
+        "imageQuery": "gothic cathedral arches france",
+        "label": "THE OBSTACLE",
+        "text": "Royal Debt Alone Could Not Justify Arrests",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Philip needed a crime that turned public faith against the knights: heresy.",
+      "visual": {
+        "imageQuery": "medieval illuminated manuscript parchment",
+        "label": "THE ACCUSATION",
+        "text": "Templars Accused of Heresy",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Charging the Templars with betraying the faith silenced every royal critic.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Charging",
+            "text": "Accused of betraying Christian belief"
+          },
+          {
+            "cue": "betraying",
+            "text": "Turned a powerful order into suspects"
+          },
+          {
+            "cue": "silenced",
+            "text": "Hid royal debts behind a religious trial"
+          }
+        ],
+        "title": "Why Heresy Worked",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Behind prison walls, interrogators broke men down, and many confessions came under torture.",
+      "visual": {
+        "imageQuery": "dark medieval stone dungeon corridor",
+        "label": "UNDER TORTURE",
+        "text": "Many Confessions Were Extracted Under Torture",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Pain produced heresy confessions on paper, yet only the Pope ruled the order.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "Pain",
+            "id": "pain",
+            "label": "Torture",
+            "sub": "Interrogations across France"
+          },
+          {
+            "cue": "heresy",
+            "id": "heresy",
+            "label": "Confessions",
+            "sub": "Heresy recorded on paper"
+          },
+          {
+            "cue": "Pope",
+            "id": "pope",
+            "label": "The Pope",
+            "sub": "Final authority over the order"
+          }
+        ],
+        "title": "From Prison to Papal Verdict",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Would the Pope defend the knights, or bow to the French king?",
+      "visual": {
+        "kicker": "CHAPTER · THE VERDICT",
+        "subtitle": "Pope Clement V and Paris",
+        "title": "Dissolved and Burned",
+        "type": "title"
+      }
+    },
+    {
+      "say": "In 1312, Pope Clement the Fifth officially dissolved the Knights Templar.",
+      "visual": {
+        "imageQuery": "medieval papal palace stone architecture",
+        "label": "DISSOLVED · 1312",
+        "text": "Pope Clement V Dissolved the Order in 1312",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "That single papal decree ended the order for good.",
+      "visual": {
+        "items": [
+          {
+            "cue": "papal",
+            "text": "Issued by Pope Clement V in 1312"
+          },
+          {
+            "cue": "ended",
+            "text": "The Knights Templar ceased to exist"
+          },
+          {
+            "cue": "good",
+            "text": "Ended as a Church order in 1312"
+          }
+        ],
+        "title": "1312 Papal Dissolution",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Dissolving the order settled its status, yet its highest leader still lived.",
+      "visual": {
+        "imageQuery": "medieval stone fortress tower paris",
+        "label": "STILL IN CUSTODY",
+        "text": "The Order's Last Leader Awaited Judgment",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "That prisoner was Jacques de Molay, the last Grand Master of the Templars.",
+      "visual": {
+        "imageQuery": "medieval knight stone carving",
+        "label": "LAST GRAND MASTER",
+        "text": "Jacques de Molay",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "In 1314, Jacques de Molay was burned at the stake in Paris.",
+      "visual": {
+        "imageQuery": "bonfire flames dark night",
+        "label": "PARIS · 1314",
+        "text": "Jacques de Molay Burned at the Stake in Paris",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Did that dark dawn in 1307 curse our modern calendar?",
+      "visual": {
+        "kicker": "CHAPTER · MYTH VS HISTORY",
+        "subtitle": "Popular story vs historical record",
+        "title": "Friday the 13th",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Popular folklore claims the October 1307 arrests made Friday the 13th unlucky.",
+      "visual": {
+        "left": {
+          "items": [
+            "1307 raid caused the superstition",
+            "Told today as settled history"
+          ],
+          "title": "Popular Story"
+        },
+        "right": {
+          "items": [
+            "Popular story rather than proven",
+            "Historians still debate the link"
+          ],
+          "title": "What Historians Say"
+        },
+        "title": "The Superstition Question",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "Historians still debate that link; it remains a popular story, not proven fact.",
+      "visual": {
+        "imageQuery": "old parchment books library",
+        "label": "HISTORIANS DEBATE",
+        "text": "A Popular Story Rather Than Proven Fact",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "What truly survived King Philip's fire are stone Templar buildings and enduring legends.",
+      "visual": {
+        "items": [
+          {
+            "cue": "survived",
+            "text": "Outlasted King Philip IV and his debts"
+          },
+          {
+            "cue": "buildings",
+            "text": "Templar stone buildings still standing"
+          },
+          {
+            "cue": "legends",
+            "text": "Enduring legends that never faded"
+          }
+        ],
+        "title": "What Survives Today",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Dawn in 1307 ended the knights, never their legend. Why do their mysteries still fascinate us?",
+      "visual": {
+        "cta": "Share your thoughts below",
+        "title": "Buildings & Legends Remain",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "King Philip IV owed the Templars large debts, so his dawn raid turned royal creditors into accused heretics.\nBy 1314 the order was gone, yet historians still debate whether that morning inspired the Friday the 13th superstition.\nDid you think Friday the 13th came from the Templars, or from modern folklore?",
+    "hashtags": [
+      "#knightstemplar",
+      "#fridaythe13th",
+      "#hiddenhistory",
+      "#medievalhistory",
+      "#documentary"
+    ],
+    "hook": "At dawn on Friday the 13th of October 1307, France arrested the Knights Templar all at once.",
+    "ytDescription": "At dawn on Friday, 13 October 1307, King Philip IV of France had the Knights Templar arrested across France in one coordinated move, leading to heresy accusations, papal dissolution in 1312, and the burning of Jacques de Molay in Paris in 1314. Historians still debate the popular Friday the 13th superstition story, and you can watch the rest of the Hidden History series next on the channel.",
+    "ytTags": [
+      "knights templar",
+      "friday the 13th 1307",
+      "hidden history",
+      "king philip iv",
+      "jacques de molay",
+      "pope clement v",
+      "medieval history",
+      "mini documentary"
+    ],
+    "ytTitle": "Knights Templar (Part 3 of 3): What Happened on Friday the 13th, 1307?"
+  },
+  "style": "cinematic",
+  "theme": "night",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
