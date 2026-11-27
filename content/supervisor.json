@@ -3,3 +3,4 @@
   "enabled": true,
   "startupDelayMinutes": 4,
   "timeoutMinutes": 15,
+  "times": [
