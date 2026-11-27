@@ -1,3 +1,7 @@
 {
   "attempts": 0,
   "error": null,
+  "nextAttempt": 0,
+  "queuedAt": 1795763114.803834,
+  "status": "pending"
+}
