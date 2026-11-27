@@ -955,6 +955,10 @@ pub fn status(root: &Path) -> Value {
     let recent = post::posts_between(&iso(t0 - 86400.0 * 2.0), &iso(t0)).unwrap_or_default();
     let errors: Vec<Value> = recent.iter().filter(|p| p["status"].as_str().is_some_and(|s| s.eq_ignore_ascii_case("error"))).map(|p| json!({ "channel": p["integration"]["name"], "at": p["publishDate"] })).collect();
     json!({
+        "time": iso(t0),
+        "autopost": { "keyConfigured": post::has_key(), "reachable": ahead.is_some(), "scheduledAhead": ahead, "recentErrors": errors },
+        "calendar": { "counts": counts, "failed": failed },
+        "publish": publish,
 #[cfg(test)]
 mod tests {
     use super::*;
