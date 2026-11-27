@@ -90,3 +90,16 @@ fn run_once(root: &Path, reason: &str) {
         .stdin(Stdio::null());
     if let Some(f) = out {
         cmd.stdout(f.try_clone().unwrap_or_else(|_| std::fs::File::create("/dev/null").unwrap())).stderr(f);
+    }
+    let status = cmd.status();
+    let mut s = state(root);
+    s["lastRun"] = json!(epoch);
+    s["lastReason"] = json!(reason);
+    s["lastOk"] = json!(status.map(|x| x.success()).unwrap_or(false));
+    s["lastLog"] = json!(log.to_string_lossy());
+    let _ = std::fs::write(dir(root).join("state.json"), serde_json::to_string_pretty(&s).unwrap_or_default());
+}
+
+pub fn api_get(root: &Path) -> Value {
+    json!({ "config": cfg(root), "state": state(root), "report": std::fs::read_to_string(root.join("content/supervisor-log.md")).unwrap_or_default().lines().rev().take(25).collect::<Vec<_>>().into_iter().rev().collect::<Vec<_>>().join("\n") })
+}
