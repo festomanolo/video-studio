@@ -211,59 +211,59 @@
       "date": "2026-12-02",
       "facts": "NFC works within ~4 cm; the card has no battery and is powered by the reader's field; one-time codes (tokens)",
       "hook": "Your bank card has no battery, yet it talks to the machine.",
-   "hook": "Your bank card has no battery, yet it talks to the machine.",
-   "id": "c0015",
-   "slot": "07:30",
-   "status": "planned",
-   "topic": "How tap-to-pay works"
-  },
-  {
-   "channel": "tech",
-   "date": "2026-12-02",
-   "facts": "fibre optics; total internal reflection; one fibre carries terabits per second",
-   "hook": "The internet is mostly flashes of light.",
-   "id": "c0016",
-   "slot": "19:30",
-   "status": "planned",
-   "topic": "Light carries the internet"
-  },
-  {
-   "channel": "tech",
-   "date": "2026-12-03",
-   "facts": "interference on pilots' headsets; phones searching at full power",
-   "hook": "Airplane mode isn't really about the plane crashing.",
-   "id": "c0017",
-   "slot": "07:30",
-   "status": "planned",
-   "topic": "Why airplane mode exists"
-  },
-  {
-   "channel": "tech",
-   "date": "2026-12-03",
-   "facts": "light takes time to travel; Webb sees galaxies as they were 13+ billion years ago; ~1.5 million km away at L2",
-   "hook": "This telescope is a time machine.",
-   "id": "c0018",
-   "slot": "19:30",
-   "status": "planned",
-   "topic": "The James Webb telescope sees the past"
-  },
-  {
-   "channel": "tech",
-   "date": "2026-12-04",
-   "facts": "on-device language model; personal dictionary",
-   "hook": "Your keyboard is quietly learning how you talk.",
-   "id": "c0019",
-   "slot": "07:30",
-   "status": "planned",
-   "topic": "How your keyboard predicts your words"
-  },
-  {
-   "channel": "tech",
-   "date": "2026-12-04",
-   "facts": "July 2024 CrowdStrike update; ~8.5 million Windows machines; lesson: test small, roll out slowly",
-   "hook": "One update took down airports, banks and hospitals in a single morning.",
-   "id": "c0020",
-   "slot": "19:30",
+      "id": "c0015",
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "How tap-to-pay works"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-02",
+      "facts": "fibre optics; total internal reflection; one fibre carries terabits per second",
+      "hook": "The internet is mostly flashes of light.",
+      "id": "c0016",
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "Light carries the internet"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-03",
+      "facts": "interference on pilots' headsets; phones searching at full power",
+      "hook": "Airplane mode isn't really about the plane crashing.",
+      "id": "c0017",
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "Why airplane mode exists"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-03",
+      "facts": "light takes time to travel; Webb sees galaxies as they were 13+ billion years ago; ~1.5 million km away at L2",
+      "hook": "This telescope is a time machine.",
+      "id": "c0018",
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "The James Webb telescope sees the past"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-04",
+      "facts": "on-device language model; personal dictionary",
+      "hook": "Your keyboard is quietly learning how you talk.",
+      "id": "c0019",
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "How your keyboard predicts your words"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-04",
+      "facts": "July 2024 CrowdStrike update; ~8.5 million Windows machines; lesson: test small, roll out slowly",
+      "hook": "One update took down airports, banks and hospitals in a single morning.",
+      "id": "c0020",
+      "slot": "19:30",
+      "status": "planned",
    "status": "planned",
    "topic": "One line of code that broke the world"
   },
