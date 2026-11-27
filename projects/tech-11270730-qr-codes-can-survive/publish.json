@@ -16,7 +16,7 @@
   "status": "done",
   "targets": {
     "instagram-owner": {
-      "caption": "You can tear a QR code and it still works.\n\nYou can tear a QR code and it still scans—thanks to 1994 factory math.\n\n💡 Which part surprised you most? Tell me below 👇\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#tech #everydaytech #engineering #howitworks #EverydayTechMagic",
+      "caption": "You can tear a QR code and it still works.\n\nYou can tear a QR code and it still scans\u2014thanks to 1994 factory math.\n\n\ud83d\udca1 Which part surprised you most? Tell me below \ud83d\udc47\n\n\ud83d\udcbe Save this for later  \u00b7  \ud83d\udce4 Send it to someone who'd love it\n\u2795 Follow @_festomanolo for the magic hiding in your everyday tech\n\n#tech #everydaytech #engineering #howitworks #EverydayTechMagic",
       "channel": "_festomanolo",
       "date": "2026-11-30T16:30:00Z",
       "id": "instagram-owner",
@@ -31,31 +31,6 @@
         }
       ],
       "scheduledAt": 1795764168.543617,
-      "settings": {
-        "post_type": "post"
-      },
-      "status": "scheduled"
-    },
-    "instagram-owner-card": {
-      "caption": "You can tear a QR code and it still works.\n\nYou can tear a QR code and it still scans—thanks to 1994 factory math.\n\n💡 Which part surprised you most? Tell me below 👇\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#tech #everydaytech #engineering #howitworks #EverydayTechMagic",
-      "card": {
-        "bottom": "That is why brands put a logo in the center and phones still read it.",
-        "top": "You can tear a QR code and it still works."
-      },
-      "channel": "_festomanolo",
-      "date": "2026-11-28T07:00:00Z",
-      "id": "instagram-owner-card",
-      "integration": "cmwwpcd200001tlufhpeh3ubo",
-      "kind": "card",
-      "local": "10:00 local, weekend",
-      "platform": "instagram",
-      "result": [
-        {
-          "integration": "cmwwpcd200001tlufhpeh3ubo",
-          "postId": "cmwynmdxy000htlw5y1i7gasf"
-        }
-      ],
-      "scheduledAt": 1795764170.591381,
       "settings": {
         "post_type": "post"
       },
