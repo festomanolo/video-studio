@@ -50,3 +50,17 @@ fn latest_slot(c: &Value, now: f64) -> Option<f64> {
                 best = Some(e);
             }
         }
+    }
+    best
+}
+
+fn prompt(root: &Path) -> String {
+    format!(
+        "You are the SUPERVISOR of this video studio's two automations: (1) nightly video production (calendar items in \
+content/calendar.json made by the autopilot between 01:00 and 06:00) and (2) publishing every finished video to AutoPost \
+(state in projects/<id>/publish.json). Working directory: {root}. Read AGENTS.md and content/agy-notes.md (section 'Supervisor loop') first.\n\
+Steps:\n\
+1. Run `vs status` and read the JSON.\n\
+2. Calendar items with status failed: if the error says project.json is missing or invalid, or the agent finished without output, and tries is 3 or less, \
+reset ONLY that item in content/calendar.json: status planned, tries 0, delete its error and job fields. If the same item has already been reset by an earlier supervisor run \
+(see content/supervisor-log.md), leave it and report it. Never edit other items, other files, scripts or code.\n\
