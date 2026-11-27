@@ -943,6 +943,10 @@ pub fn status(root: &Path) -> Value {
         }
     }
     let mut publish = Vec::new();
+    if let Ok(rd) = std::fs::read_dir(root.join("projects")) {
+        for e in rd.flatten() {
+            if let Some(s) = std::fs::read_to_string(e.path().join("publish.json")).ok().and_then(|t| serde_json::from_str::<Value>(&t).ok()) {
+                publish.push(json!({ "video": e.file_name().to_string_lossy(), "status": s["status"], "attempts": s["attempts"], "error": s["error"] }));
 #[cfg(test)]
 mod tests {
     use super::*;
