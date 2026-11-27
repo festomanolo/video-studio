@@ -450,7 +450,7 @@
       "slot": "21:00",
       "status": "failed",
       "topic": "The Great Molasses Flood",
-      "tries": 0
+      "tries": 1
     },
     {
       "authFails": null,
