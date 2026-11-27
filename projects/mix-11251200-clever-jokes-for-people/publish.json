@@ -1,7 +1,15 @@
 {
   "account": "faceless",
   "attempts": 0,
+  "coverMedia": {
+    "id": "652c55d3-db3c-423e-bf3e-69d8667716ff",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/BVQCuugmIa.jpg"
+  },
   "error": null,
+  "media": {
+    "id": "15f047d5-a5d1-445c-b781-93e870790a69",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/2CtQloNdP9.mp4"
+  },
   "nextAttempt": 0,
   "queuedAt": 1795763114.803834,
   "status": "pending"
