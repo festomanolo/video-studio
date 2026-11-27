@@ -935,6 +935,10 @@ pub fn status(root: &Path) -> Value {
     let cal: Value = std::fs::read_to_string(root.join("content/calendar.json")).ok().and_then(|t| serde_json::from_str(&t).ok()).unwrap_or(Value::Null);
     let mut counts = serde_json::Map::new();
     let mut failed = Vec::new();
+    for it in cal["items"].as_array().into_iter().flatten() {
+        let st = it["status"].as_str().unwrap_or("?").to_string();
+        *counts.entry(st.clone()).or_insert(json!(0)) = json!(counts.get(&st).and_then(|v| v.as_i64()).unwrap_or(0) + 1);
+        if st == "failed" {
 #[cfg(test)]
 mod tests {
     use super::*;
