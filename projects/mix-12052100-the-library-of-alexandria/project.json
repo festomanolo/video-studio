@@ -1,0 +1,345 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "ancient parchment scrolls candle dark",
+  "caption": "Founded in the 3rd century BC under the Ptolemies in Egypt, the Library of Alexandria gathered scrolls from across the known world. A fire during Julius Caesar's war in Alexandria in 48 BC damaged part of the city's collections, yet historians say the library faded slowly over centuries through lost funding and political upheaval, not one dramatic blaze. Had you heard the myth that it burned in one night? #libraryofalexandria #hiddenhistory #ancientegypt #historymyths #minidocumentary",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12052100-the-library-of-alexandria",
+  "mode": "trend",
+  "music": {
+    "query": "calm ambient strings historical",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The great library did not vanish in a single fire.",
+      "visual": {
+        "kicker": "HIDDEN HISTORY · ANCIENT EGYPT",
+        "subtitle": "Myth vs Historical Reality",
+        "title": "Library of Alexandria",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Picture flames roaring through ancient halls while human memory turns to ash overnight.",
+      "visual": {
+        "imageQuery": "bonfire flames embers dark night",
+        "label": "THE FAMOUS IMAGE",
+        "text": "Flames Consuming Ancient Scrolls Overnight",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Popular retellings treat that single catastrophic night as settled history. That's a myth.",
+      "visual": {
+        "imageQuery": "ancient parchment scroll candle",
+        "label": "POPULAR MYTH",
+        "text": "No Single Night Erased the Library",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Why does losing Alexandria still haunt us? Because scattered scrolls once stayed locked apart.",
+      "visual": {
+        "imageQuery": "ancient stone temple columns egypt",
+        "label": "BEFORE ALEXANDRIA",
+        "text": "Ancient Knowledge Sat Scattered Far Apart",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "In the 3rd century BC, under the Ptolemies in Egypt, Alexandria changed that.",
+      "visual": {
+        "imageQuery": "ancient egypt stone relief carvings",
+        "label": "3RD CENTURY BC · EGYPT",
+        "text": "Founded Under the Ptolemies in Alexandria",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Under Egypt's Ptolemies, scholars collected scrolls from across the known world.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "Ptolemies",
+            "id": "ptolemies",
+            "label": "The Ptolemies",
+            "sub": "3rd century BC · Egypt"
+          },
+          {
+            "cue": "scholars",
+            "id": "scholars",
+            "label": "Scholars",
+            "sub": "Gathered distant works"
+          },
+          {
+            "cue": "scrolls",
+            "id": "scrolls",
+            "label": "World's Scrolls",
+            "sub": "From across the known world"
+          }
+        ],
+        "title": "Birth of the Great Collection",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "With scrolls gathered from across the known world, why do people remember a fire?",
+      "visual": {
+        "kicker": "CHAPTER · WAR IN ALEXANDRIA",
+        "subtitle": "Julius Caesar's War in the City",
+        "title": "The Fire of 48 BC",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Because flames really did strike Alexandria during Julius Caesar's war in 48 BC.",
+      "visual": {
+        "label": "Julius Caesar's War in Alexandria",
+        "sub": "Fire damaged part of the city's collections",
+        "type": "stat",
+        "value": "48 BC"
+      }
+    },
+    {
+      "say": "War tore through a city where precious scrolls sat vulnerable.",
+      "visual": {
+        "imageQuery": "ancient roman marble bust statue",
+        "label": "JULIUS CAESAR'S WAR",
+        "text": "Conflict Reached a City Built Around Scrolls",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "During Caesar's war in 48 BC, fire damaged part of the city's collections.",
+      "visual": {
+        "imageQuery": "charred burnt paper ash dark",
+        "label": "PARTIAL LOSS · 48 BC",
+        "text": "Fire Damaged Part of Alexandria's Collections",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Notice that word: part. Flames hurt the collections, yet the library outlived 48 BC.",
+      "visual": {
+        "items": [
+          {
+            "cue": "part",
+            "text": "Only part of the city's collections was damaged"
+          },
+          {
+            "cue": "Flames",
+            "text": "Caused by fire during Julius Caesar's war"
+          },
+          {
+            "cue": "outlived",
+            "text": "Did not erase the library in a single blaze"
+          }
+        ],
+        "title": "What Happened in 48 BC",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Popular legend inflated partial wartime damage into total overnight ruin.",
+      "visual": {
+        "left": {
+          "items": [
+            "Entire library burned in one night",
+            "All scrolls lost in Caesar's war"
+          ],
+          "title": "Popular Myth"
+        },
+        "right": {
+          "items": [
+            "48 BC fire hit part of collections",
+            "Library survived beyond that blaze"
+          ],
+          "title": "Historical Fact"
+        },
+        "title": "Alexandria in 48 BC",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "If 48 BC damaged only part of Alexandria's collections, what emptied the shelves?",
+      "visual": {
+        "kicker": "CHAPTER · CENTURIES OF DECLINE",
+        "subtitle": "Lost Funding and Political Upheaval",
+        "title": "A Slow, Quiet Fade",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Ask what keeps any living collection alive: steady backing for scholars and their scrolls.",
+      "visual": {
+        "imageQuery": "ancient manuscript ink quill desk",
+        "label": "WHAT SUSTAINS KNOWLEDGE",
+        "text": "Scholars and Scrolls Depend on Steady Support",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Historians say the library faded slowly over centuries, not in one dramatic blaze.",
+      "visual": {
+        "imageQuery": "ancient stone corridor shadow light",
+        "label": "WHAT HISTORIANS SAY",
+        "text": "Faded Slowly Over Centuries, Not One Blaze",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Political upheaval shook Alexandria, pulling rulers from quiet scholarship toward urgent survival.",
+      "visual": {
+        "imageQuery": "ruined ancient stone columns dusk",
+        "label": "POLITICAL UPHEAVAL",
+        "text": "Turmoil Pulled Focus Away From Scholarship",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Alongside political upheaval came lost funding. Without support, scholarly work slowly starved.",
+      "visual": {
+        "imageQuery": "empty stone archway ancient ruins",
+        "label": "LOST FUNDING",
+        "text": "Dwindling Support Starved Scholarly Work",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Political upheaval bred lost funding, and across centuries Alexandria's famed collection quietly thinned.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "upheaval",
+            "id": "upheaval",
+            "label": "Political Upheaval",
+            "sub": "Instability in Alexandria"
+          },
+          {
+            "cue": "funding",
+            "id": "funding",
+            "label": "Lost Funding",
+            "sub": "Support for scholars dried up"
+          },
+          {
+            "cue": "centuries",
+            "id": "centuries",
+            "label": "Slow Fade",
+            "sub": "Declined slowly over centuries"
+          }
+        ],
+        "title": "How Alexandria Really Faded",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "When historians trace centuries of decline, why do we still picture one dramatic blaze?",
+      "visual": {
+        "kicker": "CHAPTER · MEMORY VS HISTORY",
+        "subtitle": "One Blaze vs Slow Neglect",
+        "title": "Why the Myth Wins",
+        "type": "title"
+      }
+    },
+    {
+      "say": "One blaze makes an easy story: smoke, panic, and wisdom gone by dawn.",
+      "visual": {
+        "imageQuery": "flickering candle flame dark shadow",
+        "label": "DRAMATIC STORYTELLING",
+        "text": "A Single Tragedy Is Easy to Picture",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Lost funding and political upheaval never look dramatic, yet cut deeper.",
+      "visual": {
+        "imageQuery": "dusty old books shelves shadow",
+        "label": "QUIET EROSION",
+        "text": "Neglect Rarely Makes a Dramatic Legend",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Blaming one night hides the harder lesson: neglect destroys what fire spares.",
+      "visual": {
+        "left": {
+          "items": [
+            "Destroyed in one dramatic blaze",
+            "Vanished overnight in flames"
+          ],
+          "title": "The Legend"
+        },
+        "right": {
+          "items": [
+            "48 BC fire damaged part",
+            "Faded over centuries via lost funding & upheaval"
+          ],
+          "title": "What Historians Say"
+        },
+        "title": "The Fate of Alexandria's Library",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "Founded under Egypt's Ptolemies, Alexandria's world scrolls survived 48 BC yet faded through neglect.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Ptolemies",
+            "text": "Founded in 3rd century BC under the Ptolemies"
+          },
+          {
+            "cue": "48",
+            "text": "48 BC war fire damaged part of collections"
+          },
+          {
+            "cue": "faded",
+            "text": "Faded over centuries via upheaval and lost funding"
+          }
+        ],
+        "title": "The Full Historical Arc",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Neglect, not one blaze, emptied the great library. Which threatens knowledge more: disaster, or slow neglect?",
+      "visual": {
+        "cta": "Share your thoughts in the comments",
+        "title": "Faded Over Centuries, Not One Night",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Founded in the 3rd century BC under the Ptolemies in Egypt, Alexandria gathered scrolls from across the known world.\nFire during Julius Caesar's war in 48 BC damaged part of the city's collections, yet historians say the library faded slowly over centuries through lost funding and political upheaval.\nHad you heard the myth that the Library of Alexandria burned in a single night?",
+    "hashtags": [
+      "#libraryofalexandria",
+      "#hiddenhistory",
+      "#ancientegypt",
+      "#historymyths",
+      "#minidocumentary"
+    ],
+    "hook": "Everyone pictures the Library of Alexandria burning in one night, until they check what historians say.",
+    "ytDescription": "Founded in the 3rd century BC under the Ptolemies in Egypt, where scholars collected scrolls from across the known world, the Library of Alexandria suffered partial damage to the city's collections during a fire in Julius Caesar's war in 48 BC. Historians say the library actually faded slowly over centuries through lost funding and political upheaval rather than one dramatic blaze; watch more Hidden History episodes on our channel next.",
+    "ytTags": [
+      "library of alexandria",
+      "alexandria 48 bc",
+      "julius caesar alexandria",
+      "ptolemies egypt",
+      "hidden history",
+      "ancient egypt history",
+      "history myths",
+      "mini documentary"
+    ],
+    "ytTitle": "Library of Alexandria: Why It Did Not Burn in One Night"
+  },
+  "style": "editorial",
+  "theme": "night",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
