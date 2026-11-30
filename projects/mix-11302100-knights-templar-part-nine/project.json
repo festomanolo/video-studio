@@ -1,0 +1,345 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "ancient jerusalem stone archway",
+  "caption": "Around 1119 in Jerusalem, Hugh de Payns and a small band of knights, traditionally nine, set out to protect Christian pilgrims on the road. Housed on the Temple Mount by King Baldwin II and stamped with a seal of two knights riding one horse, they won Church recognition at Troyes in 1129 and answered only to the Pope by 1139. Before Part 2 explores their money, what surprised you most about how the Knights Templar began? #knightstemplar #hiddenhistory #medievalhistory #templemount #minidocumentary",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-11302100-knights-templar-part-nine",
+  "mode": "trend",
+  "music": {
+    "query": "calm cinematic strings historical ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Nine knights, and a seal of two on one horse.",
+      "visual": {
+        "kicker": "HIDDEN HISTORY · PART 1 OF 3",
+        "subtitle": "Nine Knights Who Guarded the Road",
+        "title": "Knights Templar: Part 1 of 3",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Forget the legends of vast Templar wealth at first.",
+      "visual": {
+        "imageQuery": "medieval stone fortress archway",
+        "label": "BEFORE THE LEGENDS",
+        "text": "The Order Did Not Begin With Wealth",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Around 1119, Christian pilgrims walking toward Jerusalem faced danger on the open road.",
+      "visual": {
+        "imageQuery": "ancient stone road hills desert",
+        "label": "AROUND 1119",
+        "text": "Christian Pilgrims Needed Protection on the Road",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "To protect those pilgrims, Hugh de Payns formed a small band of knights in Jerusalem.",
+      "visual": {
+        "imageQuery": "ancient jerusalem old city stone walls",
+        "label": "JERUSALEM · AROUND 1119",
+        "text": "Founded by Hugh de Payns to Guard Pilgrims",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Tradition counts just nine knights guarding that Jerusalem road.",
+      "visual": {
+        "label": "Knights in tradition",
+        "sub": "Hugh de Payns's small band around 1119",
+        "type": "stat",
+        "value": "9"
+      }
+    },
+    {
+      "say": "They kept pilgrims safer, yet those knights didn't even own quarters in Jerusalem.",
+      "visual": {
+        "items": [
+          {
+            "cue": "pilgrims",
+            "text": "Protected Christian pilgrims on the road"
+          },
+          {
+            "cue": "knights",
+            "text": "A small band, traditionally nine"
+          },
+          {
+            "cue": "quarters",
+            "text": "No headquarters of their own yet"
+          }
+        ],
+        "title": "A Humble Beginning",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Guarding pilgrims solved the road, yet where could poor knights live in Jerusalem?",
+      "visual": {
+        "kicker": "CHAPTER · NAME AND SEAL",
+        "subtitle": "Quarters, Poverty, and Brotherhood",
+        "title": "The Temple Mount",
+        "type": "title"
+      }
+    },
+    {
+      "say": "King Baldwin the Second gave them quarters on the Temple Mount.",
+      "visual": {
+        "imageQuery": "jerusalem temple mount stone walls",
+        "label": "KING BALDWIN II",
+        "text": "Granted Quarters on Jerusalem's Temple Mount",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Living on the Temple Mount gave them their name: Poor Knights of the Temple of Solomon.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "Temple",
+            "id": "mount",
+            "label": "Temple Mount",
+            "sub": "Quarters from King Baldwin II"
+          },
+          {
+            "cue": "Poor",
+            "id": "poor",
+            "label": "Poor Knights",
+            "sub": "Of the Temple of Solomon"
+          },
+          {
+            "cue": "Solomon",
+            "id": "templars",
+            "label": "Knights Templar",
+            "sub": "Named for those quarters"
+          }
+        ],
+        "title": "How the Templars Got Their Name",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Popular tales imagine riches; their name said poor.",
+      "visual": {
+        "left": {
+          "items": [
+            "Rich and powerful from day one",
+            "Grand halls and vast treasure"
+          ],
+          "title": "Popular Image"
+        },
+        "right": {
+          "items": [
+            "Poor Knights of Solomon's Temple",
+            "Housed by King Baldwin II"
+          ],
+          "title": "Around 1119"
+        },
+        "title": "Legend vs Founding Reality",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "Even their seal showed two knights riding one horse together.",
+      "visual": {
+        "label": "Knights riding one horse",
+        "sub": "Shown on the order's seal",
+        "type": "stat",
+        "value": "2"
+      }
+    },
+    {
+      "say": "Sharing one horse stood for poverty and brotherhood, yet the band lacked Church recognition.",
+      "visual": {
+        "items": [
+          {
+            "cue": "horse",
+            "text": "Two knights riding one horse"
+          },
+          {
+            "cue": "poverty",
+            "text": "A sign of poverty and brotherhood"
+          },
+          {
+            "cue": "recognition",
+            "text": "Still lacked formal Church recognition"
+          }
+        ],
+        "title": "The Two-Rider Seal",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Brotherhood bound those poor knights together, so how did they win Church recognition?",
+      "visual": {
+        "kicker": "CHAPTER · OFFICIAL ORDER",
+        "subtitle": "Bernard of Clairvaux and the Church",
+        "title": "Council of Troyes, 1129",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Without official Church backing, that small band couldn't endure on its own.",
+      "visual": {
+        "imageQuery": "medieval stone monastery cloister arches",
+        "label": "FRAGILE BAND",
+        "text": "Informal Guards Needed Official Church Backing",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Crucial support came from Bernard of Clairvaux.",
+      "visual": {
+        "imageQuery": "medieval illuminated manuscript parchment",
+        "label": "KEY SUPPORTER",
+        "text": "Backed by Bernard of Clairvaux",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "With support from Bernard of Clairvaux, the Council of Troyes met in 1129.",
+      "visual": {
+        "imageQuery": "gothic stone cathedral nave arches",
+        "label": "TROYES · 1129",
+        "text": "The Council of Troyes Gathered in 1129",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "There in 1129, the Church officially recognised the order.",
+      "visual": {
+        "imageQuery": "stained glass church window light",
+        "label": "RECOGNISED · 1129",
+        "text": "The Church Officially Recognised the Order",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Bernard of Clairvaux backed them, Troyes recognised them, yet local authorities could still interfere.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "Bernard",
+            "id": "bernard",
+            "label": "Bernard of Clairvaux",
+            "sub": "Supported the knights"
+          },
+          {
+            "cue": "Troyes",
+            "id": "troyes",
+            "label": "Council of Troyes",
+            "sub": "Church recognition in 1129"
+          },
+          {
+            "cue": "authorities",
+            "id": "next",
+            "label": "Open Question",
+            "sub": "Who commanded the order?"
+          }
+        ],
+        "title": "Path to Church Recognition",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Troyes made the Templars official, yet who held power over them now?",
+      "visual": {
+        "kicker": "CHAPTER · PAPAL AUTHORITY",
+        "subtitle": "Independence and What Came Next",
+        "title": "Only the Pope, 1139",
+        "type": "title"
+      }
+    },
+    {
+      "say": "If local rulers or bishops commanded them, pilgrim guards could serve rival quarrels.",
+      "visual": {
+        "imageQuery": "medieval castle stone tower shadow",
+        "label": "RIVAL CLAIMS",
+        "text": "Outside Control Threatened Their Mission",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "A papal bull in 1139 changed everything.",
+      "visual": {
+        "imageQuery": "ancient parchment wax seal scroll",
+        "label": "PAPAL BULL · 1139",
+        "text": "A Papal Bull Redefined Their Authority",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "That 1139 papal bull made the order answer only to the Pope.",
+      "visual": {
+        "imageQuery": "historic stone basilica dome light",
+        "label": "1139 DECREE",
+        "text": "The Templars Answered Only to the Pope",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "From around 1119 to 1139, poor road guards became knights answering solely to the Pope.",
+      "visual": {
+        "items": [
+          {
+            "cue": "1119",
+            "text": "Around 1119: guarded Jerusalem's pilgrim road"
+          },
+          {
+            "cue": "knights",
+            "text": "1129: recognised at the Council of Troyes"
+          },
+          {
+            "cue": "Pope",
+            "text": "1139: answered only to the Pope"
+          }
+        ],
+        "title": "From Pilgrim Road to Rome",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Next in Part Two, their money: how did two knights on one horse grow so rich?",
+      "visual": {
+        "cta": "Share your guess in the comments",
+        "title": "Part 2 Next: Their Money",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Around 1119 in Jerusalem, Hugh de Payns and a small band of knights (traditionally nine) guarded Christian pilgrims and lived on the Temple Mount in quarters from King Baldwin II.\nRecognised at the Council of Troyes in 1129 with Bernard of Clairvaux's support, they answered only to the Pope after a papal bull in 1139, setting up Part 2 on their money.\nWhat surprised you most about how the Poor Knights of the Temple of Solomon began?",
+    "hashtags": [
+      "#knightstemplar",
+      "#hiddenhistory",
+      "#medievalhistory",
+      "#templemount",
+      "#minidocumentary"
+    ],
+    "hook": "Before the Knights Templar held vast money, their seal showed two poor knights sharing one horse.",
+    "ytDescription": "Founded around 1119 in Jerusalem by Hugh de Payns and a small band of knights (traditionally nine) to protect Christian pilgrims, the Poor Knights of the Temple of Solomon took their name from Temple Mount quarters granted by King Baldwin II and stamped a seal of two knights riding one horse for poverty and brotherhood. Recognised at the Council of Troyes in 1129 with support from Bernard of Clairvaux and made answerable only to the Pope by a papal bull in 1139, their story continues in Part 2 of Hidden History, where we follow their money.",
+    "ytTags": [
+      "knights templar",
+      "poor knights of the temple of solomon",
+      "hugh de payns",
+      "hidden history",
+      "council of troyes 1129",
+      "bernard of clairvaux",
+      "medieval history",
+      "mini documentary"
+    ],
+    "ytTitle": "Knights Templar (Part 1 of 3): How Nine Poor Knights Guarded the Road"
+  },
+  "style": "cinematic",
+  "theme": "charcoal",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
