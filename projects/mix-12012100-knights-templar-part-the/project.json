@@ -1,0 +1,369 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "medieval stone stronghold vault arches",
+  "caption": "Monks sworn to poverty received land and gifts across Europe, kept royal treasure in strongholds like Paris and London, and lent to kings including the French crown. Pilgrims could even deposit money at home and withdraw it in the Holy Land with a written document, though historians debate how far that early traveller's cheque went. Before Part 3 covers the arrests, what surprises you most about Templar banking? #knightstemplar #medievalbanking #hiddenhistory #medievalhistory #minidocumentary",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12012100-knights-templar-part-the",
+  "mode": "trend",
+  "music": {
+    "query": "calm cinematic strings historical ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The Templars never needed to carry gold across Europe.",
+      "visual": {
+        "kicker": "HIDDEN HISTORY · PART 2 OF 3",
+        "subtitle": "The Monks Who Invented Medieval Banking",
+        "title": "Knights Templar: Part 2 of 3",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Picture setting out for the Holy Land with your life savings heavy on your belt.",
+      "visual": {
+        "imageQuery": "ancient stone road hills mist",
+        "label": "THE PILGRIM'S RISK",
+        "text": "Carrying Coin Across Distant Roads Invited Danger",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Bandits knew travellers carried coin, turning every lonely road into a trap.",
+      "visual": {
+        "imageQuery": "medieval stone bridge forest fog",
+        "label": "OPEN ROAD",
+        "text": "Heavy Bags of Coin Made Travellers Easy Targets",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So a pilgrim could leave money safely at a Templar house at home.",
+      "visual": {
+        "imageQuery": "medieval stone monastery courtyard",
+        "label": "DEPOSIT AT HOME",
+        "text": "Pilgrims Left Money at a Local Templar House",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "From that home deposit, a written document unlocked money in the Holy Land.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "home",
+            "id": "home",
+            "label": "House at Home",
+            "sub": "Pilgrim leaves money"
+          },
+          {
+            "cue": "written",
+            "id": "doc",
+            "label": "Written Document",
+            "sub": "Carried instead of coin"
+          },
+          {
+            "cue": "Holy",
+            "id": "holy",
+            "label": "Holy Land",
+            "sub": "Money taken out"
+          }
+        ],
+        "title": "Money Without Moving Gold",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "It worked like an early traveller's cheque, yet historians debate how far this system went.",
+      "visual": {
+        "left": {
+          "items": [
+            "Uniform modern banking everywhere",
+            "Treated as settled beyond doubt"
+          ],
+          "title": "Popular Assumption"
+        },
+        "right": {
+          "items": [
+            "Kind of early traveller's cheque",
+            "Historians debate how far it went"
+          ],
+          "title": "Historical Record"
+        },
+        "title": "Early Traveller's Cheque",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "Paying out money abroad took deep reserves, yet weren't the Templars sworn to poverty?",
+      "visual": {
+        "kicker": "CHAPTER · VOWS AND WEALTH",
+        "subtitle": "How Poverty Built Institutional Wealth",
+        "title": "Poor Monks, Rich Order",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Every Templar was a monk who took vows of poverty.",
+      "visual": {
+        "imageQuery": "medieval monastery stone cloister arches",
+        "label": "MONASTIC VOWS",
+        "text": "Individual Templars Took Strict Vows of Poverty",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Popular legend pictures knights keeping private riches. That is a myth.",
+      "visual": {
+        "left": {
+          "items": [
+            "Knights held private riches",
+            "Personal wealth for members"
+          ],
+          "title": "Popular Myth"
+        },
+        "right": {
+          "items": [
+            "Monks bound by vows of poverty",
+            "Wealth belonged to the order"
+          ],
+          "title": "Monastic Reality"
+        },
+        "title": "Brother vs Organisation",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "Across Europe, supporters gave the order land and gifts.",
+      "visual": {
+        "imageQuery": "medieval european countryside stone abbey",
+        "label": "ACROSS EUROPE",
+        "text": "The Order Received Land and Gifts Across Europe",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Because monks owned nothing personally, land and gifts stayed locked inside the order.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "monks",
+            "id": "vows",
+            "label": "Vows of Poverty",
+            "sub": "Monks owned nothing"
+          },
+          {
+            "cue": "land",
+            "id": "gifts",
+            "label": "Land & Gifts",
+            "sub": "Given across Europe"
+          },
+          {
+            "cue": "order",
+            "id": "order",
+            "label": "Wealthy Order",
+            "sub": "Held in common"
+          }
+        ],
+        "title": "How the Order Grew Wealthy",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Individual brothers stayed poor, yet as an organisation they grew very wealthy.",
+      "visual": {
+        "items": [
+          {
+            "cue": "poor",
+            "text": "Monks bound by vows of poverty"
+          },
+          {
+            "cue": "organisation",
+            "text": "Land and gifts pooled in the organisation"
+          },
+          {
+            "cue": "wealthy",
+            "text": "Became very wealthy across Europe"
+          }
+        ],
+        "title": "Wealth Without Private Owners",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "With guarded Templar strongholds standing across Europe, who trusted them with royal treasure?",
+      "visual": {
+        "kicker": "CHAPTER · THE STRONGHOLDS",
+        "subtitle": "Where Rulers Kept Their Treasure",
+        "title": "Vaults of Paris and London",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Medieval rulers faced a constant problem: keeping royal treasure safe from theft and rivals.",
+      "visual": {
+        "imageQuery": "medieval stone fortress tower walls",
+        "label": "ROYAL SECURITY",
+        "text": "Rulers Needed Fortified Vaults Beyond Rival Reach",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Templar strongholds paired thick stone walls with monks sworn against personal greed.",
+      "visual": {
+        "imageQuery": "ancient stone vault archway shadow",
+        "label": "TRUSTED GUARDIANS",
+        "text": "Fortified Strongholds Run by Monks Under Vows",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Rulers began keeping royal treasure inside Templar strongholds.",
+      "visual": {
+        "imageQuery": "medieval treasure chest iron lock",
+        "label": "ROYAL TREASURE",
+        "text": "Templar Strongholds Guarded Royal Treasure",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Those guarded vaults included major strongholds in Paris and London.",
+      "visual": {
+        "items": [
+          {
+            "cue": "vaults",
+            "text": "Royal treasure kept under Templar guard"
+          },
+          {
+            "cue": "Paris",
+            "text": "Stronghold vaults in Paris"
+          },
+          {
+            "cue": "London",
+            "text": "Stronghold vaults in London"
+          }
+        ],
+        "title": "Strongholds Holding Royal Treasure",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "In Paris and London alike, poor monks now guarded the wealth of crowns.",
+      "visual": {
+        "imageQuery": "historic stone round church london",
+        "label": "PARIS & LONDON",
+        "text": "From Pilgrim Houses to Keepers of Royal Treasure",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Guarding royal treasure built deep trust, yet what happened when rulers ran short of coin?",
+      "visual": {
+        "kicker": "CHAPTER · ROYAL CREDITORS",
+        "subtitle": "Why Templar Wealth Turned Dangerous",
+        "title": "Lending to the Crown",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Needing ready money, kings and nobles borrowed directly from the Templars.",
+      "visual": {
+        "imageQuery": "medieval royal crown gold velvet",
+        "label": "ROYAL BORROWERS",
+        "text": "Kings and Nobles Borrowed From the Order",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Among those royal borrowers stood the powerful French crown.",
+      "visual": {
+        "imageQuery": "gothic stone cathedral paris",
+        "label": "THE FRENCH CROWN",
+        "text": "Borrowers Included the French Crown",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Ordinary borrowers must repay; a sovereign crown commands soldiers and prisons.",
+      "visual": {
+        "left": {
+          "items": [
+            "Debtor commands armed force",
+            "Owed money creates political danger"
+          ],
+          "title": "Lending to Crowns"
+        },
+        "right": {
+          "items": [
+            "Deposits left at Templar houses",
+            "Written documents for safe travel"
+          ],
+          "title": "Serving Pilgrims"
+        },
+        "title": "The Risk of Royal Debt",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "Monks who moved pilgrim money without carrying gold now held debts over the French crown.",
+      "visual": {
+        "items": [
+          {
+            "cue": "pilgrim",
+            "text": "Pilgrim deposits and written documents"
+          },
+          {
+            "cue": "gold",
+            "text": "Royal treasure kept in Paris and London"
+          },
+          {
+            "cue": "French",
+            "text": "Loans to nobles and the French crown"
+          }
+        ],
+        "title": "The Templar Financial Network",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Next in Part Three, the arrests: what happens when a crown owes monks too much?",
+      "visual": {
+        "cta": "Share your thoughts in the comments",
+        "title": "Part 3 Next: The Arrests",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Backed by land and gifts across Europe, Templar strongholds in Paris and London kept royal treasure while kings borrowed from them.\nPilgrims also used written documents like an early traveller's cheque in the Holy Land, though historians debate how far this went.\nBefore Part 3 covers the arrests, what surprises you most about Templar banking?",
+    "hashtags": [
+      "#knightstemplar",
+      "#medievalbanking",
+      "#hiddenhistory",
+      "#medievalhistory",
+      "#minidocumentary"
+    ],
+    "hook": "Monks sworn to personal poverty ended up guarding royal treasure and lending to the French crown.",
+    "ytDescription": "Sworn to personal poverty yet enriched by land and gifts across Europe, the Knights Templar kept royal treasure in strongholds including Paris and London, lent to kings and nobles including the French crown, and let pilgrims draw money in the Holy Land with a written document like an early traveller's cheque (though historians debate how far this went). Watch Part 3 of Hidden History next to see how those royal debts led to the Templar arrests.",
+    "ytTags": [
+      "knights templar",
+      "medieval banking",
+      "hidden history",
+      "templar treasure",
+      "early travellers cheque",
+      "paris and london strongholds",
+      "medieval history",
+      "mini documentary"
+    ],
+    "ytTitle": "Knights Templar (Part 2 of 3): The Monks Who Built Medieval Banking"
+  },
+  "style": "cinematic",
+  "theme": "royal",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
