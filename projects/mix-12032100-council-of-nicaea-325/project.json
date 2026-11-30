@@ -1,0 +1,345 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "ancient byzantine church mosaic arches",
+  "caption": "In 325, Emperor Constantine called roughly 300 bishops to the Council of Nicaea in what is now Turkey. They produced the Nicene Creed and agreed a common way to fix the date of Easter, yet never chose which books belong in the Bible. Had you heard that popular myth about Nicaea before? #councilofnicaea #nicenecreed #hiddenhistory #earlychurch #historymyth",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12032100-council-of-nicaea-325",
+  "mode": "trend",
+  "music": {
+    "query": "calm ambient strings historical",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Nicaea did not choose the books of the Bible. That is a myth.",
+      "visual": {
+        "kicker": "HIDDEN HISTORY · EARLY CHURCH",
+        "subtitle": "What It Really Decided",
+        "title": "Council of Nicaea, 325",
+        "type": "title"
+      }
+    },
+    {
+      "say": "People picture ancient bishops voting books into the Bible, yet Nicaea held no such vote.",
+      "visual": {
+        "imageQuery": "ancient parchment scroll candle",
+        "label": "POPULAR MYTH",
+        "text": "No Vote on Bible Books at Nicaea",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "What actually troubled the early Church was division across scattered Christian communities.",
+      "visual": {
+        "imageQuery": "ancient roman stone ruins columns",
+        "label": "EARLY CHURCH",
+        "text": "Scattered Communities Facing Deep Division",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Congregations argued over core Christian belief, and couldn't even agree when to celebrate Easter.",
+      "visual": {
+        "items": [
+          {
+            "cue": "argued",
+            "text": "Disputes over shared Christian belief"
+          },
+          {
+            "cue": "agree",
+            "text": "Different ways to date Easter"
+          },
+          {
+            "cue": "Easter",
+            "text": "No common council to settle both"
+          }
+        ],
+        "title": "What Divided the Churches",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Distant bishops trading letters only deepened the arguments.",
+      "visual": {
+        "imageQuery": "ancient stone archway shadow",
+        "label": "DEADLOCK",
+        "text": "Local Letters Could Not Heal the Split",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Bringing the early Church under a single roof took imperial authority.",
+      "visual": {
+        "imageQuery": "ancient roman marble statue emperor",
+        "label": "TURNING POINT",
+        "text": "Imperial Reach Steps Into Church Disputes",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Imperial power stepped in: so who summoned the bishops in 325, and where?",
+      "visual": {
+        "kicker": "CHAPTER · THE SUMMONS",
+        "subtitle": "In What Is Now Turkey · 325",
+        "title": "Constantine Calls Nicaea",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Emperor Constantine called the Council of Nicaea in 325, in what is now Turkey.",
+      "visual": {
+        "imageQuery": "ancient roman ruins turkey columns",
+        "label": "NICAEA · 325",
+        "text": "Called by Emperor Constantine in Modern-Day Turkey",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Constantine wanted a united Church, not rival factions pulling Christian cities apart.",
+      "visual": {
+        "imageQuery": "byzantine mosaic gold arch",
+        "label": "IMPERIAL GOAL",
+        "text": "Shared Peace Across the Early Church",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Church leaders traveled from distant cities until roughly 300 bishops filled the council.",
+      "visual": {
+        "label": "Roughly 300 bishops attended",
+        "sub": "Gathered at Nicaea in 325",
+        "type": "stat",
+        "value": "300"
+      }
+    },
+    {
+      "say": "Historians count roughly 300 bishops there, while early Church tradition says 318.",
+      "visual": {
+        "imageQuery": "ancient stone cathedral interior arches",
+        "label": "TRADITION SAYS 318",
+        "text": "Roughly 300 Bishops Gathered Face to Face",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Constantine summoned them to Nicaea, roughly 300 bishops arrived, and urgent debates immediately began.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "Constantine",
+            "id": "constantine",
+            "label": "Constantine",
+            "sub": "Calls council in 325"
+          },
+          {
+            "cue": "Nicaea",
+            "id": "nicaea",
+            "label": "Nicaea",
+            "sub": "In what is now Turkey"
+          },
+          {
+            "cue": "bishops",
+            "id": "bishops",
+            "label": "~300 Bishops",
+            "sub": "Tradition says 318"
+          }
+        ],
+        "title": "Road to the Council Floor",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Once those bishops sat down together, what did Nicaea actually decide?",
+      "visual": {
+        "kicker": "CHAPTER · REAL DECISIONS",
+        "subtitle": "The Actual Work of 325",
+        "title": "Creed and Calendar",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Scattered churches needed clear, shared words defining what Christians actually believed together.",
+      "visual": {
+        "imageQuery": "ancient greek manuscript text parchment",
+        "label": "SHARED BELIEF",
+        "text": "Defining Core Faith in Common Words",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "To answer that need, the council produced the Nicene Creed.",
+      "visual": {
+        "imageQuery": "stained glass cathedral light",
+        "label": "THE CREED",
+        "text": "Nicaea Produced the Nicene Creed",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "With the Nicene Creed written down, distant bishops could confess the same core faith.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Nicene",
+            "text": "Produced at the Council of Nicaea"
+          },
+          {
+            "cue": "distant",
+            "text": "Shared across scattered communities"
+          },
+          {
+            "cue": "faith",
+            "text": "Anchored common Christian belief"
+          }
+        ],
+        "title": "Why the Nicene Creed Mattered",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Yet Christian communities still celebrated Easter on different dates.",
+      "visual": {
+        "imageQuery": "sunrise stone church courtyard",
+        "label": "DIVIDED CALENDAR",
+        "text": "Churches Celebrated Easter on Different Dates",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Some Christians fasted while neighbors feasted, so Nicaea agreed a common way to fix Easter.",
+      "visual": {
+        "imageQuery": "ancient sundial stone courtyard",
+        "label": "DATE OF EASTER",
+        "text": "Agreed a Common Way to Fix Easter",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Nicaea left a shared creed and a shared Easter behind.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "Nicaea",
+            "id": "council",
+            "label": "Council of 325",
+            "sub": "Called by Constantine"
+          },
+          {
+            "cue": "creed",
+            "id": "creed",
+            "label": "Nicene Creed",
+            "sub": "Shared Christian belief"
+          },
+          {
+            "cue": "Easter",
+            "id": "easter",
+            "label": "Date of Easter",
+            "sub": "Common way to fix it"
+          }
+        ],
+        "title": "What Nicaea Decided in 325",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "If Nicaea settled belief and Easter, why do people think it chose the Bible?",
+      "visual": {
+        "kicker": "CHAPTER · MYTH VS FACT",
+        "subtitle": "What Never Happened in 325",
+        "title": "The Bible Myth",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Popular legend claims Constantine's council picked which books belong in the Bible. It didn't.",
+      "visual": {
+        "left": {
+          "items": [
+            "Chose the books of the Bible",
+            "Settled the Bible in a council vote"
+          ],
+          "title": "Popular Myth"
+        },
+        "right": {
+          "items": [
+            "Produced the Nicene Creed",
+            "Agreed how to fix Easter's date"
+          ],
+          "title": "Historical Fact"
+        },
+        "title": "Council of Nicaea, 325",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "A single dramatic vote makes a tidy legend, so popular retellings attach the Bible to 325.",
+      "visual": {
+        "imageQuery": "old leather bound bible open",
+        "label": "WHY MYTHS STICK",
+        "text": "A Tidy Legend Replaces Real History",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Yet Nicaea wasn't solving a library problem; Constantine called bishops together to heal living divisions.",
+      "visual": {
+        "items": [
+          {
+            "cue": "library",
+            "text": "Did not choose which books belong in the Bible"
+          },
+          {
+            "cue": "Constantine",
+            "text": "Gathered roughly 300 bishops in Turkey"
+          },
+          {
+            "cue": "divisions",
+            "text": "United the Creed and the Easter calendar"
+          }
+        ],
+        "title": "Unity Over a Book List",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Nicaea united the Creed and Easter, never the Bible's books. Had you heard that myth before?",
+      "visual": {
+        "cta": "Share your thoughts in the comments",
+        "title": "Creed & Easter, Not the Bible",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Emperor Constantine gathered roughly 300 bishops in what is now Turkey to unite a divided early Church, not to pick Bible books.\nThey produced the Nicene Creed and agreed a common way to fix the date of Easter, while the popular Bible story is a myth.\nHad you heard the myth that Nicaea chose the books of the Bible?",
+    "hashtags": [
+      "#councilofnicaea",
+      "#nicenecreed",
+      "#hiddenhistory",
+      "#earlychurch",
+      "#historymyth"
+    ],
+    "hook": "Most people think the Council of Nicaea chose the books of the Bible in 325, until they check the record.",
+    "ytDescription": "In 325, Emperor Constantine called roughly 300 bishops (tradition says 318) to the Council of Nicaea in what is now Turkey, where they produced the Nicene Creed and agreed a common way to fix the date of Easter. Contrary to the popular myth, Nicaea did not decide which books belong in the Bible; watch more Hidden History episodes on our channel next.",
+    "ytTags": [
+      "council of nicaea",
+      "council of nicaea 325",
+      "nicene creed",
+      "emperor constantine",
+      "hidden history",
+      "early church history",
+      "bible myths",
+      "mini documentary"
+    ],
+    "ytTitle": "Council of Nicaea, 325: What Those 300 Bishops Really Decided"
+  },
+  "style": "editorial",
+  "theme": "royal",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
