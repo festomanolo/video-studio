@@ -1,0 +1,176 @@
+{
+  "caption": "Every app on your phone began with one person starting at zero and typing one line. #startatzero #techforbeginners #startlearning #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-11301930-mindset-everyone-starts-at",
+  "mode": "explainer",
+  "music": {
+    "query": "warm ambient electronic minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Every app on your phone started as one person typing one line.",
+      "visual": {
+        "kicker": "EVERYDAY MINDSET",
+        "subtitle": "How every piece of tech begins",
+        "title": "Everyone Starts at Zero",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Why does tech still feel locked away? Polished apps hide every messy mistake.",
+      "visual": {
+        "items": [
+          {
+            "cue": "locked",
+            "text": "Finished tools feel locked to outsiders"
+          },
+          {
+            "cue": "Polished",
+            "text": "Polished screens hide rough early drafts"
+          },
+          {
+            "cue": "mistake",
+            "text": "Every builder's mistakes stay unseen"
+          }
+        ],
+        "title": "The Polished Illusion",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "I started at zero too, staring at blank screens.",
+      "visual": {
+        "label": "where every builder begins",
+        "sub": "Nobody is born knowing how tech works",
+        "type": "stat",
+        "value": "ZERO"
+      }
+    },
+    {
+      "say": "Picture a kitchen instead: nobody begins by baking a tall wedding cake.",
+      "visual": {
+        "items": [
+          {
+            "cue": "kitchen",
+            "text": "Every cook starts in an unfamiliar kitchen"
+          },
+          {
+            "cue": "begins",
+            "text": "Simple habits come before big recipes"
+          },
+          {
+            "cue": "cake",
+            "text": "Masterpieces never happen at the start"
+          }
+        ],
+        "title": "The Kitchen Rule",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "You boil water, burn some toast, taste what went wrong, and try again.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "boil",
+            "id": "boil",
+            "label": "Boil Water",
+            "sub": "start simple"
+          },
+          {
+            "cue": "burn",
+            "id": "burn",
+            "label": "Burn Some Toast",
+            "sub": "spot what went wrong"
+          },
+          {
+            "cue": "try",
+            "id": "retry",
+            "label": "Taste and Retry",
+            "sub": "adjust the next try"
+          }
+        ],
+        "title": "How Cooks Actually Learn",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Tech works the exact same way, because every mistake simply shows what to try next.",
+      "visual": {
+        "kicker": "MISTAKES ARE GUIDES",
+        "preset": "orbit",
+        "subtitle": "Every slip points to the next step",
+        "title": "Try, Learn, Adjust",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "So pick one small skill today, stay curious, and start learning.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "pick",
+            "id": "pick",
+            "label": "Pick One Skill",
+            "sub": "follow your curiosity"
+          },
+          {
+            "cue": "curious",
+            "id": "curious",
+            "label": "Play and Test",
+            "sub": "mistakes break nothing"
+          },
+          {
+            "cue": "learning",
+            "id": "start",
+            "label": "Start Learning",
+            "sub": "one small step today"
+          }
+        ],
+        "title": "Your Path From Zero",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Your first line is waiting. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Your First Line Is Waiting",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Polished apps hide every messy mistake, making builders look born knowing it all.\nIn reality, everyone starts at zero, learning like a new cook burning toast before baking a cake.\nWhat is one tech skill you have always wanted to try?",
+    "card": {
+      "bottom": "Everyone starts at zero, so pick one small skill today and start learning.",
+      "top": "Every app started as one person typing one line."
+    },
+    "hashtags": [
+      "#startatzero",
+      "#techforbeginners",
+      "#codingmindset",
+      "#startlearning",
+      "#everydaytech"
+    ],
+    "hook": "The hardest part of learning tech has nothing to do with how smart you are.",
+    "ytDescription": "Every app on your phone started as one person at zero typing a single line, learning from small mistakes just like cooking in a kitchen. Pick one small skill today, stay curious, and take your first step. Subscribe and watch our next everyday tech explainer on the channel.",
+    "ytTags": [
+      "everyone starts at zero",
+      "tech for beginners",
+      "start learning tech",
+      "beginner mindset",
+      "everyday tech",
+      "how tech works"
+    ],
+    "ytTitle": "Why Every Tech Builder Starts at Zero (And You Can Too)"
+  },
+  "style": "editorial",
+  "theme": "sunset",
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
