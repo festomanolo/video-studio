@@ -1,0 +1,333 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "bonfire embers flames dark night",
+  "caption": "On 2 September 1666, a fire began in a bakery on Pudding Lane, burned for about four days, and destroyed roughly 13,000 houses and 87 parish churches including old St Paul's Cathedral. Only six deaths were officially recorded, though historians think the real number was higher, and the disaster led to new building rules and the rise of fire insurance. Which detail about the Great Fire of London surprised you most? #greatfireoflondon #puddinglane #hiddenhistory #london1666 #minidocumentary",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12042100-the-great-fire-of",
+  "mode": "trend",
+  "music": {
+    "query": "dark cinematic strings ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "A fire that burned for days killed, officially, six people.",
+      "visual": {
+        "kicker": "HIDDEN HISTORY · LONDON, 1666",
+        "subtitle": "2 September 1666 · Pudding Lane",
+        "title": "The Great Fire of London",
+        "type": "title"
+      }
+    },
+    {
+      "say": "It began on 2 September 1666, inside a bakery on London's Pudding Lane.",
+      "visual": {
+        "imageQuery": "wood fired brick bakery oven flames",
+        "label": "2 SEPTEMBER 1666",
+        "text": "Started in a Bakery on Pudding Lane",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "A working bakery lived on heat, yet escaped flames quickly outgrew that Pudding Lane shop.",
+      "visual": {
+        "imageQuery": "narrow historic cobblestone alley night",
+        "label": "PUDDING LANE",
+        "text": "An Everyday Oven Turned Into a Citywide Blaze",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "What started on Pudding Lane didn't die out by morning; it burned for about four days.",
+      "visual": {
+        "label": "Burned for about four days",
+        "sub": "Beginning 2 September 1666 on Pudding Lane",
+        "type": "stat",
+        "value": "~4 days"
+      }
+    },
+    {
+      "say": "Picture about four days of fire: fleeing home, waking under smoke, and watching London still burn.",
+      "visual": {
+        "items": [
+          {
+            "cue": "fleeing",
+            "text": "Families forced out into smoky streets"
+          },
+          {
+            "cue": "waking",
+            "text": "Daybreak after daybreak with no relief"
+          },
+          {
+            "cue": "watching",
+            "text": "Flames advancing across London"
+          }
+        ],
+        "title": "About Four Days Under Fire",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "By the time the smoke finally thinned, familiar neighborhoods had vanished into ash.",
+      "visual": {
+        "imageQuery": "smoldering wood embers ash dark",
+        "label": "UNCHECKED SPREAD",
+        "text": "Whole Districts Reduced to Ash",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "After about four days of fire, how much of London had actually disappeared?",
+      "visual": {
+        "kicker": "CHAPTER · THE RUIN",
+        "subtitle": "Houses, Parish Churches, and Old St Paul's",
+        "title": "A City Hollowed Out",
+        "type": "title"
+      }
+    },
+    {
+      "say": "The flames destroyed roughly 13,000 houses across London.",
+      "visual": {
+        "label": "Roughly 13,000 houses destroyed",
+        "sub": "Lost in the Great Fire of London",
+        "type": "stat",
+        "value": "~13,000"
+      }
+    },
+    {
+      "say": "Roughly 13,000 houses isn't a ruined street; it's family roof after family roof, gone.",
+      "visual": {
+        "imageQuery": "charred burnt timber wood texture",
+        "label": "HUMAN SCALE",
+        "text": "Doorway After Doorway Erased Across the City",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Community life burned alongside those homes, taking 87 parish churches with it.",
+      "visual": {
+        "label": "Parish churches destroyed",
+        "sub": "Neighborhood churches lost across London",
+        "type": "stat",
+        "value": "87"
+      }
+    },
+    {
+      "say": "Every parish church held a neighborhood's memories, and even towering old St Paul's Cathedral fell.",
+      "visual": {
+        "imageQuery": "historic stone cathedral ruins arches",
+        "label": "OLD ST PAUL'S CATHEDRAL",
+        "text": "Included Among the 87 Destroyed Churches",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Pudding Lane cost London roughly 13,000 houses and old St Paul's, making the death count baffling.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "Pudding",
+            "id": "lane",
+            "label": "Pudding Lane",
+            "sub": "Bakery · 2 Sept 1666"
+          },
+          {
+            "cue": "houses",
+            "id": "houses",
+            "label": "~13,000 Houses",
+            "sub": "Plus 87 parish churches"
+          },
+          {
+            "cue": "Paul",
+            "id": "pauls",
+            "label": "Old St Paul's",
+            "sub": "Cathedral destroyed"
+          }
+        ],
+        "title": "Scale of Destruction in 1666",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "How can a fire destroy roughly 13,000 houses while the official record lists six deaths?",
+      "visual": {
+        "kicker": "CHAPTER · THE PARADOX",
+        "subtitle": "Official Tally vs Historical Reality",
+        "title": "Only Six Recorded",
+        "type": "title"
+      }
+    },
+    {
+      "say": "On paper, only six deaths were officially recorded.",
+      "visual": {
+        "label": "Officially recorded deaths",
+        "sub": "Historians think the real number was higher",
+        "type": "stat",
+        "value": "6"
+      }
+    },
+    {
+      "say": "Six people wouldn't even fill that Pudding Lane bakery on a busy morning.",
+      "visual": {
+        "imageQuery": "old handwritten ledger book candle",
+        "label": "STARTLING CONTRAST",
+        "text": "Six Recorded Lives Against ~13,000 Lost Homes",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Popular retellings treat six deaths as miraculous proof that almost everyone escaped. That's a myth.",
+      "visual": {
+        "left": {
+          "items": [
+            "Only six people actually died",
+            "Official record captured everyone"
+          ],
+          "title": "Popular Myth"
+        },
+        "right": {
+          "items": [
+            "Only six officially recorded",
+            "Real number thought higher"
+          ],
+          "title": "Historical View"
+        },
+        "title": "The Death Toll of 1666",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "Historians think the real number was higher, and historians debate how many deaths went unrecorded.",
+      "visual": {
+        "imageQuery": "archive parchment manuscripts library",
+        "label": "HISTORIANS DEBATE",
+        "text": "Historians Think the Real Toll Was Higher",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Whatever the unrecorded toll, survivors stood amid ashes knowing London couldn't risk rebuilding the old way.",
+      "visual": {
+        "items": [
+          {
+            "cue": "toll",
+            "text": "Six recorded deaths; real toll thought higher"
+          },
+          {
+            "cue": "ashes",
+            "text": "Roughly 13,000 homes reduced to rubble"
+          },
+          {
+            "cue": "rebuilding",
+            "text": "Urgent need to prevent another disaster"
+          }
+        ],
+        "title": "What Survivors Faced",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Once fire levels a city, how do you stop the next bakery spark from repeating it?",
+      "visual": {
+        "kicker": "CHAPTER · THE LEGACY",
+        "subtitle": "What Changed After 1666",
+        "title": "Rules and Fire Insurance",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Putting the same vulnerable streets back up would only invite another citywide blaze.",
+      "visual": {
+        "imageQuery": "historic london brick street architecture",
+        "label": "WHY LONDON CHANGED",
+        "text": "Rebuilding the Old Way Invited Disaster Again",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So the disaster led directly to new building rules for rebuilding London.",
+      "visual": {
+        "imageQuery": "classic stone brick facade london",
+        "label": "NEW BUILDING RULES",
+        "text": "Reshaped How London Rebuilt Its Streets",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Safer construction slowed future flames, yet rules couldn't repay a family whose house still burned.",
+      "visual": {
+        "imageQuery": "vintage brass scale ledger desk",
+        "label": "THE MISSING PIECE",
+        "text": "Safer Streets Could Not Replace Lost Savings",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "That painful lesson reshaped cities through new building rules and the rise of fire insurance.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "painful",
+            "id": "disaster",
+            "label": "1666 Disaster",
+            "sub": "~13,000 houses destroyed"
+          },
+          {
+            "cue": "building",
+            "id": "rules",
+            "label": "Building Rules",
+            "sub": "Safer ways to build"
+          },
+          {
+            "cue": "insurance",
+            "id": "insurance",
+            "label": "Fire Insurance",
+            "sub": "Rise of shared protection"
+          }
+        ],
+        "title": "What 1666 Left Behind",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Six recorded deaths masked a ruined city that reshaped safety. Which detail from 1666 surprised you most?",
+      "visual": {
+        "cta": "Share your thoughts in the comments",
+        "title": "From Ashes to Safer Cities",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Starting on 2 September 1666 in a Pudding Lane bakery, flames burned for about four days and took 87 parish churches including old St Paul's Cathedral.\nOnly six deaths were officially recorded, though historians think the real number was higher, and the disaster sparked new building rules and the rise of fire insurance.\nWhich detail about the Great Fire of London surprised you most?",
+    "hashtags": [
+      "#greatfireoflondon",
+      "#puddinglane",
+      "#hiddenhistory",
+      "#london1666",
+      "#minidocumentary"
+    ],
+    "hook": "A fire destroyed roughly 13,000 London houses in 1666, yet the official death count stopped at six.",
+    "ytDescription": "Beginning on 2 September 1666 in a bakery on Pudding Lane, the Great Fire of London burned for about four days and destroyed roughly 13,000 houses and 87 parish churches, including old St Paul's Cathedral. Only six deaths were officially recorded, though historians think the real number was higher, and the disaster led to new building rules and the rise of fire insurance, so watch more Hidden History episodes on our channel next.",
+    "ytTags": [
+      "great fire of london",
+      "great fire of london 1666",
+      "pudding lane",
+      "old st pauls cathedral",
+      "hidden history",
+      "fire insurance history",
+      "london history",
+      "mini documentary"
+    ],
+    "ytTitle": "The Great Fire of London, 1666: Roughly 13,000 Houses Lost, Only 6 Recorded Deaths"
+  },
+  "style": "cinematic",
+  "theme": "ember",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
