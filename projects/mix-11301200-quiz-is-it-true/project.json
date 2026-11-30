@@ -1,0 +1,127 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "golden bokeh lights dark",
+  "caption": "One of these three claims is a popular myth while the two strangest ones are actually true. Which of the three caught you off guard? #trueorfalse #mythbusting #quiztime #funtrivia #brainteaser",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-11301200-quiz-is-it-true",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Most people get number two wrong.",
+      "visual": {
+        "emoji": "🧠",
+        "text": "MOST PEOPLE GET #2 WRONG",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Imagine opening a jar from an Egyptian tomb. Was that honey still edible?",
+      "visual": {
+        "answer": 0,
+        "countdown": 3,
+        "options": [
+          "True",
+          "False"
+        ],
+        "question": "Honey found in Egyptian tombs was still edible.",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Kitchen leftovers spoil fast, yet Egyptian tomb honey stayed edible. What about sayings everyone repeats?",
+      "visual": {
+        "imageQuery": "golden honey jar",
+        "label": "TRUE · STILL EDIBLE",
+        "text": "Tomb Honey Stayed Edible",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "You've heard goldfish have a three-second memory. Is that true or false?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "True",
+          "False"
+        ],
+        "question": "Goldfish have a 3-second memory.",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "That popular story is a myth. Goldfish remember for months, proving common wisdom fools us.",
+      "visual": {
+        "imageQuery": "orange goldfish swimming",
+        "label": "FALSE · POPULAR MYTH",
+        "text": "Goldfish Remember for Months",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Check your kitchen counter before you guess: are bananas actually berries?",
+      "visual": {
+        "answer": 0,
+        "countdown": 3,
+        "options": [
+          "True",
+          "False"
+        ],
+        "question": "Bananas are berries.",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Nobody pictures peeling a berry, yet bananas really are berries. Appearances mislead us too.",
+      "visual": {
+        "imageQuery": "fresh yellow bananas",
+        "label": "TRUE · REAL BERRY",
+        "text": "Bananas Really Are Berries",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Wild truths sound fake while neat myths stick, so number two fools people. What's your score?",
+      "visual": {
+        "cta": "Comment your score out of 3 👇",
+        "title": "HOW MANY DID YOU GET?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Tomb honey that stayed edible and bananas counting as berries sound wild, yet both are true.\nMeanwhile, the popular story about goldfish having a three-second memory is a myth, because they remember for months.\nWhich of the three surprised you most?",
+    "hashtags": [
+      "#trueorfalse",
+      "#mythbusting",
+      "#quiztime",
+      "#funtrivia",
+      "#brainteaser"
+    ],
+    "hook": "One of these three everyday facts is a total myth, and number two fools almost everyone.",
+    "ytDescription": "Test your instincts on three true-or-false claims about Egyptian tomb honey, goldfish memory, and bananas. Two strange-sounding claims are true while the famous three-second goldfish story is a myth, so watch our next quiz Short on the channel to test your streak.",
+    "ytTags": [
+      "true or false quiz",
+      "myth busting trivia",
+      "goldfish memory myth",
+      "bananas are berries",
+      "egyptian tomb honey",
+      "quick trivia quiz"
+    ],
+    "ytTitle": "True or False: Why Question 2 Fools Almost Everyone"
+  },
+  "style": "bold",
+  "template": "quiz",
+  "theme": "sunset",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
