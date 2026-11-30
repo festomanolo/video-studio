@@ -1,0 +1,7 @@
+{
+  "attempts": 0,
+  "error": "AutoPost: http://localhost:3000/public/v1/integrations: Connection Failed: Connect error: Connection refused (os error 61)",
+  "nextAttempt": 1796059694.367266,
+  "queuedAt": 1795800322.156376,
+  "status": "failed"
+}
