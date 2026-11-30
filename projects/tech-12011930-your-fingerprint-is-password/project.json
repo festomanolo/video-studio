@@ -1,0 +1,176 @@
+{
+  "caption": "Your phone sensor never saves a picture of your finger, just a local math template unlocking replaceable passkeys. #passkeys #fingerprintsensor #digitalprivacy #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12011930-your-fingerprint-is-password",
+  "mode": "explainer",
+  "music": {
+    "query": "warm ambient electronic minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "You can change a password. You can't change your finger.",
+      "visual": {
+        "kicker": "EVERYDAY MAGIC",
+        "subtitle": "How your phone protects your touch",
+        "title": "The Key You Keep Forever",
+        "type": "title"
+      }
+    },
+    {
+      "say": "If a website gets robbed, could thieves steal your fingerprint?",
+      "visual": {
+        "items": [
+          {
+            "cue": "website",
+            "text": "Websites get breached all the time"
+          },
+          {
+            "cue": "thieves",
+            "text": "Stolen passwords can always be reset"
+          },
+          {
+            "cue": "fingerprint",
+            "text": "Your real finger can never be swapped"
+          }
+        ],
+        "title": "Why A Finger Leak Scares Us",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "They can't, because the sensor never saves a picture of your finger.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "can't",
+            "id": "touch",
+            "label": "Your Finger",
+            "sub": "touches the sensor"
+          },
+          {
+            "cue": "sensor",
+            "id": "sensor",
+            "label": "Phone Sensor",
+            "sub": "skips camera photos"
+          },
+          {
+            "cue": "picture",
+            "id": "safe",
+            "label": "No Picture Saved",
+            "sub": "nothing to print out"
+          }
+        ],
+        "title": "What Happens At Touch",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "It maps where ridges turn and split into a local math template.",
+      "visual": {
+        "label": "template, not a picture",
+        "sub": "Ridge turns and gaps mapped on your phone",
+        "type": "stat",
+        "value": "MATH"
+      }
+    },
+    {
+      "say": "That math template stays offline. Picture your phone as a home safe.",
+      "visual": {
+        "kicker": "LOCKED AT HOME",
+        "preset": "orbit",
+        "subtitle": "Your math template never goes online",
+        "title": "Your Personal Safe",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Your touch opens that safe, unlocking replaceable app keys called passkeys.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "touch",
+            "id": "touch",
+            "label": "Your Touch",
+            "sub": "opens the safe"
+          },
+          {
+            "cue": "safe",
+            "id": "safe",
+            "label": "Home Safe",
+            "sub": "stays in your pocket"
+          },
+          {
+            "cue": "passkeys",
+            "id": "passkeys",
+            "label": "App Passkeys",
+            "sub": "replaceable digital keys"
+          }
+        ],
+        "title": "Inside The Home Safe",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Passkeys get swapped anytime, while a changeable PIN in your head guards the safe.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Passkeys",
+            "text": "Passkeys can be replaced for any app"
+          },
+          {
+            "cue": "changeable",
+            "text": "Your PIN lives safely inside your head"
+          },
+          {
+            "cue": "guards",
+            "text": "Both change anytime while your finger stays home"
+          }
+        ],
+        "title": "Why Passkeys Plus A PIN Matter",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Your permanent touch stays safely yours. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Forever Safely Yours",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Your sensor never saves a picture of your skin, only a math template that stays offline inside your phone.\nLike a home safe, your touch unlocks replaceable passkeys for apps while a changeable PIN in your head guards the door.\nDo you unlock your apps with passkeys yet, or still type passwords?",
+    "card": {
+      "bottom": "Sensors keep a math template offline, while passkeys and a PIN can change.",
+      "top": "You can change a password. You can't change your finger."
+    },
+    "hashtags": [
+      "#passkeys",
+      "#fingerprintsensor",
+      "#digitalprivacy",
+      "#howitworks",
+      "#everydaytech"
+    ],
+    "hook": "You can reset a leaked password in seconds, so why is touching your fingerprint sensor safe?",
+    "ytDescription": "Your phone sensor never stores a picture of your finger, only a local math template that unlocks replaceable passkeys like keys inside a home safe. Paired with a changeable PIN in your head, your accounts stay replaceable even though your finger never changes. Subscribe and watch our next everyday tech explainer on the channel.",
+    "ytTags": [
+      "fingerprint sensor",
+      "how passkeys work",
+      "passkeys and pin",
+      "math template",
+      "everyday tech",
+      "how tech works"
+    ],
+    "ytTitle": "Why Your Fingerprint Is Safe Even Though You Can Never Change It"
+  },
+  "style": "glow",
+  "theme": "royal",
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
