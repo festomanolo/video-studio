@@ -1,0 +1,158 @@
+{
+  "caption": "Using your phone isn't what ages your battery fastest, trapped heat and sitting at 100% are the real culprits. #phonebattery #lithiumion #batteryhealth #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-11300730-why-your-phone-battery",
+  "mode": "explainer",
+  "music": {
+    "query": "warm ambient electronic minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The fastest way to kill your phone battery isn't using it.",
+      "visual": {
+        "kicker": "EVERYDAY MAGIC",
+        "subtitle": "Screen time isn't the real culprit",
+        "title": "Why Batteries Hate Heat",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Why would sitting on a sunny dashboard or overnight charger hurt a resting phone?",
+      "visual": {
+        "items": [
+          {
+            "cue": "sunny",
+            "text": "Sunlit car dashboards trap intense warmth"
+          },
+          {
+            "cue": "overnight",
+            "text": "Overnight chargers hold peak capacity"
+          },
+          {
+            "cue": "resting",
+            "text": "Silent wear happens while sitting still"
+          }
+        ],
+        "title": "Idle Yet Aging",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Storing energy inside works like stretching a rubber band. That's a lithium-ion battery.",
+      "visual": {
+        "kicker": "STORED TENSION",
+        "preset": "orbit",
+        "subtitle": "How a lithium-ion battery holds power",
+        "title": "Like a Rubber Band",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Held at one hundred percent, that band stays pulled tight and ages faster.",
+      "visual": {
+        "label": "percent full charge",
+        "sub": "Constant peak tension ages lithium-ion faster",
+        "type": "stat",
+        "value": "100"
+      }
+    },
+    {
+      "say": "Now add heat. Like a warm rubber band, lithium-ion loses its snap.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "heat",
+            "id": "heat",
+            "label": "High Heat",
+            "sub": "sun or trapped warmth"
+          },
+          {
+            "cue": "warm",
+            "id": "strain",
+            "label": "Softened Band",
+            "sub": "faster internal wear"
+          },
+          {
+            "cue": "loses",
+            "id": "fade",
+            "label": "Fading Capacity",
+            "sub": "lithium-ion ages faster"
+          }
+        ],
+        "title": "How Heat Speeds Up Aging",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "A pillow over a charging phone traps heat right when that band is tightest.",
+      "visual": {
+        "items": [
+          {
+            "cue": "pillow",
+            "text": "Bedding and cushions block airflow"
+          },
+          {
+            "cue": "traps",
+            "text": "Charging warmth builds up with nowhere to go"
+          },
+          {
+            "cue": "tightest",
+            "text": "Heat plus full charge strains the battery most"
+          }
+        ],
+        "title": "Where Heat Sneaks In",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Shade helps most, and twenty to eighty percent is kinder on that band.",
+      "visual": {
+        "label": "to 80 percent",
+        "sub": "The kinder zone where lithium-ion relaxes",
+        "type": "stat",
+        "value": "20"
+      }
+    },
+    {
+      "say": "Your battery loves life, not heat. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Built for Life, Not Heat",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Inside, a lithium-ion battery stores power like a stretched rubber band.\nHeat and sitting at 100% wear that band out fast, while staying cool between 20% and 80% lets it relax.\nDo you unplug before 100% or charge overnight?",
+    "card": {
+      "bottom": "Heat and sitting at 100% strain batteries; cool 20-80% is kinder.",
+      "top": "The fastest way to kill your phone battery isn't using it."
+    },
+    "hashtags": [
+      "#phonebattery",
+      "#lithiumion",
+      "#batteryhealth",
+      "#howitworks",
+      "#everydaytech"
+    ],
+    "hook": "The habit aging your phone battery fastest happens when you aren't even touching your screen.",
+    "ytDescription": "A lithium-ion battery holds energy like a stretched rubber band, so trapped heat and sitting at 100% wear it down faster than normal screen time. Keeping your phone cool and staying between 20% and 80% is much kinder over time. Subscribe and watch our next everyday tech explainer on the channel.",
+    "ytTags": [
+      "phone battery heat",
+      "lithium ion battery care",
+      "battery health tips",
+      "20 to 80 battery rule",
+      "everyday tech",
+      "how it works"
+    ],
+    "ytTitle": "Why Heat Ages Your Phone Battery Faster Than Using It"
+  },
+  "style": "tech",
+  "theme": "ember",
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
