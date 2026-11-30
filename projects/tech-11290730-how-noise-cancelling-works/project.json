@@ -1,0 +1,176 @@
+{
+  "caption": "Your headphones don't just block noise, they play an opposite sound wave to erase it into quiet. #noisecancelling #headphones #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-11290730-how-noise-cancelling-works",
+  "mode": "explainer",
+  "music": {
+    "query": "calm ambient electronic minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Your headphones fight sound with more sound.",
+      "visual": {
+        "kicker": "EVERYDAY MAGIC",
+        "subtitle": "How headphones build instant quiet",
+        "title": "Fighting Sound With Sound",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Ear cushions muffle sharp chatter, yet deep engine rumbles push right through.",
+      "visual": {
+        "items": [
+          {
+            "cue": "cushions",
+            "text": "Ear cushions block sharp chatter"
+          },
+          {
+            "cue": "engine",
+            "text": "Deep engine rumbles slip past foam"
+          },
+          {
+            "cue": "push",
+            "text": "Low noise pushes right through"
+          }
+        ],
+        "title": "Why Padding Alone Fails",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "That rumble is air pushing and pulling, like someone pushing a playground swing.",
+      "visual": {
+        "kicker": "INVISIBLE WAVES",
+        "preset": "cubes",
+        "subtitle": "Every sound wave moves like a swing",
+        "title": "Air Pushing and Pulling",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Outside microphones hear noise early, catching every push before it reaches you.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "microphones",
+            "id": "mic",
+            "label": "Outside Microphones",
+            "sub": "listen to the room"
+          },
+          {
+            "cue": "noise",
+            "id": "noise",
+            "label": "Hear Noise Early",
+            "sub": "spot incoming rumble"
+          },
+          {
+            "cue": "catching",
+            "id": "catch",
+            "label": "Catch Every Push",
+            "sub": "ahead of your ear"
+          }
+        ],
+        "title": "Listening Ahead",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "To freeze a moving swing, you pull back. Inside, a speaker plays the opposite wave.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "swing",
+            "id": "swing",
+            "label": "Pull Back Mid-Swing",
+            "sub": "equal opposite motion"
+          },
+          {
+            "cue": "speaker",
+            "id": "speaker",
+            "label": "Inside Speaker",
+            "sub": "answers in real time"
+          },
+          {
+            "cue": "opposite",
+            "id": "wave",
+            "label": "Opposite Wave",
+            "sub": "mirrors incoming rumble"
+          }
+        ],
+        "title": "Mirroring the Motion",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Push meets pull at your eardrum, so the waves cancel.",
+      "visual": {
+        "label": "when opposite waves meet",
+        "sub": "Push and pull erase each other",
+        "type": "stat",
+        "value": "FLAT"
+      }
+    },
+    {
+      "say": "Because microphones target outside noise alone, your music flows clearly into the quiet.",
+      "visual": {
+        "items": [
+          {
+            "cue": "microphones",
+            "text": "Microphones track outside sound only"
+          },
+          {
+            "cue": "noise",
+            "text": "Opposite wave erases room rumble"
+          },
+          {
+            "cue": "music",
+            "text": "Your music plays through untouched"
+          }
+        ],
+        "title": "Only Outside Noise Vanishes",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Peaceful silence is built from sound. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Silence Built From Sound",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Outside microphones catch engine rumble early, and the speaker plays the exact opposite wave so both waves cancel.\nBecause it only targets outside noise, your music plays clearly through the calm.\nWhere do noise-cancelling headphones save your sanity the most?",
+    "card": {
+      "bottom": "Outside microphones hear rumble early so an opposite wave cancels it out.",
+      "top": "Your headphones fight sound with more sound."
+    },
+    "hashtags": [
+      "#noisecancelling",
+      "#headphones",
+      "#soundwaves",
+      "#howitworks",
+      "#everydaytech"
+    ],
+    "hook": "Your headphones create silence by adding even more sound into your ears.",
+    "ytDescription": "Outside microphones hear incoming noise before it reaches you, and your headphone speaker plays the exact opposite wave so the waves cancel into calm air. Subscribe and watch our next everyday tech explainer on the channel.",
+    "ytTags": [
+      "noise cancelling headphones",
+      "how noise cancelling works",
+      "sound waves explained",
+      "everyday tech",
+      "how it works",
+      "audio tech"
+    ],
+    "ytTitle": "How Your Headphones Fight Sound With More Sound"
+  },
+  "style": "clean",
+  "theme": "forest",
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
