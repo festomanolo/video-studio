@@ -67,12 +67,12 @@
             "sub": "kept on your phone"
           }
         ],
-        "title": "What Happens At Touch",
+        "title": "Math, Not a Picture",
         "type": "diagram"
       }
     },
     {
-      "say": "It maps where ridges turn and split into a local math template.",
+      "say": "Think of your phone as a key cabinet. Your finger only opens the cabinet.",
       "visual": {
         "label": "template, not a picture",
         "sub": "Ridge turns and gaps mapped on your phone",
