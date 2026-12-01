@@ -1,4 +1,5 @@
 {
+  "agent": "claude",
   "enabled": true,
   "minutes": {
     "studio": [
