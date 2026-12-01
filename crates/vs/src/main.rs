@@ -503,3 +503,4 @@ fn timeline_secs(timeline: &std::path::Path) -> Option<f64> {
     Some(v["durationInFrames"].as_f64()? / v["fps"].as_f64()?)
 }
 
+/// A language version that runs longer than the main video gets its narration sped up (pitch kept) toward the
