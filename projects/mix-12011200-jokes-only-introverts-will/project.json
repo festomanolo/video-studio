@@ -64,3 +64,11 @@
       "hold": 4.6,
       "say": "Later, a party. I found the host's dog right away. Best conversation I've had all month.",
       "visual": {
+        "imageQuery": "happy dog sitting on sofa",
+        "label": "THE PARTY",
+        "text": "My Favourite Guest Had Four Paws",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 4.8,
