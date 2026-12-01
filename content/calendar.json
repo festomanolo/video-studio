@@ -239,6 +239,7 @@
       "tries": 2
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-02",
       "engine": "studio",
