@@ -37,7 +37,9 @@
       "status": "scheduled"
     },
     "youtube-faceless": {
-      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
+      "caption": "One introvert's day, from a ringing phone to the best cancelled plan ever, told in five original jokes. Watch next: more relatable jokes and would-you-rather questions on the channel.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#introvertjokes #introvertlife #introvertproblems #relatablehumor #jokes #Shorts",
+      "channel": "@the-templars",
+      "date": "2026-12-01T15:00:00Z",
       "id": "youtube-faceless",
       "platform": "youtube",
       "status": "error"
