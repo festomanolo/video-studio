@@ -45,7 +45,81 @@
       "kind": "schedule",
       "local": "18:00 local, weekday",
       "platform": "youtube",
-      "status": "error"
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmx4d3t8a000ntlk3pbcitczv"
+        }
+      ],
+      "scheduledAt": 1796109304.85515,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "council of nicaea",
+            "value": "council of nicaea"
+          },
+          {
+            "label": "council of nicaea 325",
+            "value": "council of nicaea 325"
+          },
+          {
+            "label": "nicene creed",
+            "value": "nicene creed"
+          },
+          {
+            "label": "emperor constantine",
+            "value": "emperor constantine"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "early church history",
+            "value": "early church history"
+          },
+          {
+            "label": "bible myths",
+            "value": "bible myths"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "councilofnicaea",
+            "value": "councilofnicaea"
+          },
+          {
+            "label": "nicenecreed",
+            "value": "nicenecreed"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "earlychurch",
+            "value": "earlychurch"
+          },
+          {
+            "label": "historymyth",
+            "value": "historymyth"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Council of Nicaea, 325: What Those 300 Bishops Really Decided #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
     }
+  },
+  "thumbMedia": {
+    "id": "2780aeef-89c8-41ef-a606-53cd37980be4",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/3tgxAxLKxO.jpg"
   }
 }
