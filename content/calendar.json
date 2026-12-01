@@ -635,7 +635,7 @@
       "tries": 0
     },
     {
-      "authFails": 1,
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-01",
       "engine": "studio",
