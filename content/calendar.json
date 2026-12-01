@@ -223,7 +223,7 @@
       "channel": "tech",
       "date": "2026-12-01",
       "engine": "studio",
-      "error": "production failed — see the log above",
+      "error": null,
       "facts": "sensors store a math template, not a picture; why passkeys plus a PIN matter",
       "hook": "You can change a password. You can't change your finger.",
       "id": "c0014",
