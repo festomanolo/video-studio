@@ -120,22 +120,22 @@
       "visual": {
         "nodes": [
           {
-            "cue": "Pain",
+            "cue": "words",
+            "id": "conf",
+            "label": "Confessions",
+            "sub": "Words on paper"
+          },
+          {
+            "cue": "pain",
             "id": "pain",
             "label": "Torture",
-            "sub": "Interrogations across France"
+            "sub": "How many were made"
           },
           {
-            "cue": "heresy",
-            "id": "heresy",
-            "label": "Confessions",
-            "sub": "Heresy recorded on paper"
-          },
-          {
-            "cue": "Pope",
-            "id": "pope",
-            "label": "The Pope",
-            "sub": "Final authority over the order"
+            "cue": "truth",
+            "id": "truth",
+            "label": "The Truth?",
+            "sub": "Proven by very little"
           }
         ],
         "title": "From Prison to Papal Verdict",
