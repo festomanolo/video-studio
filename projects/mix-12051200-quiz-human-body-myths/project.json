@@ -56,3 +56,15 @@
         "question": "Fingernails keep growing after death.",
         "type": "quiz"
       }
+    },
+    {
+      "say": "False. It's a myth. The skin dries out and shrinks back, so the nails only look longer.",
+      "visual": {
+        "imageQuery": "hands fingernails close up",
+        "label": "FALSE · MYTH",
+        "text": "The skin shrinks back, the nails don't grow",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Close your eyes and touch your nose. Which sense guides your finger there?",
