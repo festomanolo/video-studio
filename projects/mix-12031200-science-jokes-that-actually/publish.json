@@ -13,7 +13,7 @@
   "nextAttempt": 1796103797.505724,
   "publishedAt": 1796104329.265635,
   "queuedAt": 1796102227.357652,
-  "status": "retry",
+  "status": "done",
   "targets": {
     "instagram-faceless": {
       "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 408",
