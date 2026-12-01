@@ -1,0 +1,51 @@
+{
+  "caption": "Your keyboard learns which words you reach for next, right on your phone. #predictivetext #smartphonekeyboard #autocorrect #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12040730-how-your-keyboard-predicts",
+  "mode": "explainer",
+  "music": {
+    "query": "soft playful ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Your keyboard is quietly learning how you talk.",
+      "visual": {
+        "kicker": "EVERYDAY MAGIC",
+        "subtitle": "Quietly learning how you talk",
+        "title": "Your Keyboard Is Listening",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Every time you type, it notices which words usually come next.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "type",
+            "id": "type",
+            "label": "You Type",
+            "sub": "\"see you\""
+          },
+          {
+            "cue": "notices",
+            "id": "notice",
+            "label": "It Notices",
+            "sub": "what you pick"
+          },
+          {
+            "cue": "next",
+            "id": "next",
+            "label": "What Comes Next",
+            "sub": "\"tomorrow\""
+          }
+        ],
+        "title": "Watching You Type",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "It's like an old friend who finishes your sentences before you do.",
+      "visual": {
+        "kicker": "THINK OF IT LIKE",
