@@ -277,7 +277,7 @@
       "channel": "tech",
       "date": "2026-12-03",
       "engine": "studio",
-      "error": "could not start `antigravity` (is Antigravity installed and on PATH?): No such file or directory (os error 2)",
+      "error": null,
       "facts": "interference on pilots' headsets; phones searching at full power",
       "hook": "Airplane mode isn't really about the plane crashing.",
       "id": "c0017",
