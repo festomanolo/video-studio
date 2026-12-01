@@ -2,7 +2,7 @@
   "account": "owner",
   "attempts": 2,
   "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
-  "nextAttempt": 1796098980.233721,
+  "nextAttempt": 1796100225.647779,
   "queuedAt": 1796098051.862618,
   "status": "retry",
   "targets": {
