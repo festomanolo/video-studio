@@ -47,3 +47,11 @@
         "imageQuery": "front door wooden house",
         "label": "NOON",
         "text": "An Unannounced Knock",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 4.6,
+      "say": "Dinner. I rehearsed my pizza order like a job interview. Then I ordered online anyway.",
+      "visual": {
+        "imageQuery": "pizza box delivery",
