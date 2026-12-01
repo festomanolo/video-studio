@@ -1,8 +1,17 @@
 {
   "account": "faceless",
   "attempts": 6,
-  "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: Network Error: Broken pipe (os error 32) | upload failed: http://127.0.0.1:3000/public/v1/upload: Network Error: Broken pipe (os error 32)",
+  "coverMedia": {
+    "id": "d5e27192-31ea-4f4c-87fb-4093bc1ad3e9",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/MeoB18h1N2.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "149425e7-7d23-4384-8921-ae41e50db545",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/7D3eEkXuSt.mp4"
+  },
   "nextAttempt": 1796115941.688287,
+  "publishedAt": 1796116651.317629,
   "queuedAt": 1796099946.907028,
   "status": "retry",
   "targets": {
