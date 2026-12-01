@@ -49,3 +49,55 @@
       "say": "It's like an old friend who finishes your sentences before you do.",
       "visual": {
         "kicker": "THINK OF IT LIKE",
+        "preset": "orbit",
+        "subtitle": "One step ahead of your thumbs",
+        "title": "A Friend Who Finishes Your Sentences",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "That friend lives on your phone. People call it an on-device language model.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "friend",
+            "id": "friend",
+            "label": "The Friend",
+            "sub": "guesses your next word"
+          },
+          {
+            "cue": "phone",
+            "id": "phone",
+            "label": "Your Phone",
+            "sub": "right in your hand"
+          },
+          {
+            "cue": "model",
+            "id": "model",
+            "label": "On-Device Language Model",
+            "sub": "its real name"
+          }
+        ],
+        "title": "Where the Friend Lives",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Because it's on-device, your typing doesn't have to leave your phone.",
+      "visual": {
+        "label": "where the guessing happens",
+        "sub": "Your typing can stay in your hand",
+        "type": "stat",
+        "value": "ON-DEVICE"
+      }
+    },
+    {
+      "say": "Your nicknames and slang get saved in a personal dictionary, so it stops fixing them.",
+      "visual": {
+        "items": [
+          {
+            "cue": "nicknames",
+            "text": "Nicknames you use"
+          },
+          {
+            "cue": "slang",
