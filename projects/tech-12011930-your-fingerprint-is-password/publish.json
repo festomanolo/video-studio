@@ -33,5 +33,7 @@
       "settings": {
         "post_type": "post"
       },
-  "status": "pending"
+      "status": "scheduled"
+    }
+  }
 }
