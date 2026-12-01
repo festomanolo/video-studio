@@ -46,9 +46,18 @@
         "top 5 list",
         "short story"
       ],
-      "weekly": "12:00 = a light format (jokes, would you rather, quiz). 21:00 = the 'Hidden History' documentary series, one 60-90 s episode a night (engine studio, vertical, calm narrator): surprising history people don't know, myth versus fact. Current arc: Knights Templar in three parts, the early Church (Nicaea), then great events. Use only the facts the planner gives.",
+      "id": "mix",
+      "language": "English",
+      "length": "short",
+      "mode": "trend",
+      "name": "Daily Mix (faceless)",
+      "options": {},
+      "slots": [
+        "12:00",
+        "21:00"
+      ],
       "voice": "kokoro:af_heart",
-      "length": "short"
+      "weekly": "12:00 = a light format (jokes, would you rather, quiz). 21:00 = the 'Hidden History' documentary series, one 60-90 s episode a night (engine studio, vertical, calm narrator): surprising history people don't know, myth versus fact. Current arc: Knights Templar in three parts, the early Church (Nicaea), then great events. Use only the facts the planner gives."
     }
   ]
 }
