@@ -88,12 +88,7 @@ impl Client {
     }
 
     pub fn download(&self, item: &Item, dest_dir: &Path, stem: &str) -> Result<PathBuf> {
-        let ext = item
-            .filetype
-            .clone()
-            .or_else(|| item.url.rsplit('.').next().map(|e| e.to_lowercase()))
-            .filter(|e| e.len() <= 4 && e.chars().all(|c| c.is_ascii_alphanumeric()))
-            .unwrap_or_else(|| "bin".into());
+        let ext = ext_of(item);
         let cached = self.cache.join(format!("{}.{ext}", item.id));
         if !cached.exists() {
             log(format!("downloading {} ({})", item.title.as_deref().unwrap_or(&item.id), item.license));
