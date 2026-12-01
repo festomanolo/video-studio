@@ -88,3 +88,12 @@
     },
     {
       "say": "So, which joke is secretly about you? Tell us in the comments. No phone call needed.",
+      "visual": {
+        "cta": "Tell us in the comments 👇 (no call needed)",
+        "title": "Which One Is You?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "One introvert's whole day, told in five tiny jokes.\nThe ending is everyone's favourite kind of text.\nWhich joke is secretly about you?",
