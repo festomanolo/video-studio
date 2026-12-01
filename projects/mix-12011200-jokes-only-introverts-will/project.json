@@ -72,3 +72,11 @@
     },
     {
       "hold": 4.8,
+      "say": "Then my phone buzzed with the best text of all. Plans are cancelled. I was already in pajamas.",
+      "visual": {
+        "fx": [
+          {
+            "name": "sparkles",
+            "opacity": 0.6
+          }
+        ],
