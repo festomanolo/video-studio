@@ -258,6 +258,7 @@
       "tries": 2
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-02",
       "engine": "studio",
@@ -266,6 +267,7 @@
       "hook": "The internet is mostly flashes of light.",
       "id": "c0016",
       "job": "j1a23078d3c9",
+      "output": "projects/tech-12021930-light-carries-the-internet/out/tech-12021930-light-carries-the-internet.mp4",
       "project": "tech-12021930-light-carries-the-internet",
       "resume": null,
       "slot": "19:30",
