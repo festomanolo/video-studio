@@ -24,7 +24,17 @@
       "kind": "schedule",
       "local": "07:30 local, weekday",
       "platform": "instagram",
-      "status": "error"
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmx4a55rs000atlk3i83gairz"
+        }
+      ],
+      "scheduledAt": 1796104329.265561,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
     },
     "youtube-faceless": {
       "caption": "Five original science puns about atoms, photons, mitochondria, leaves and gravity, each followed by the real science that makes it work. Watch next: more quizzes and surprising facts on the channel.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#sciencejokes #sciencepuns #nerdhumor #physicsjokes #biologyjokes #Shorts\n\nCredits:\nimage \"Novel Coronavirus SARS-CoV-2–This scanning electron\" by  (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/2294191/free-photo-image-virus-awareness-background-covid\nimage \"Forest Tree\" by Sergei Gussev (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/forest-tree-DFVOPIB0BN\nimage \"Thanksgiving Autumn\" by Element5 Digital (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/thanksgiving-autumn-AMSC0RDEDB",
