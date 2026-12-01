@@ -1,8 +1,40 @@
 {
   "account": "owner",
   "attempts": 0,
-  "error": "AutoPost: http://localhost:3000/public/v1/integrations: Connection Failed: Connect error: Connection refused (os error 61)",
-  "nextAttempt": 1796047720.441445,
-  "queuedAt": 1795788331.728266,
-  "status": "failed"
+  "coverMedia": {
+    "id": "2ee2d999-d1e2-4ba8-b79d-f015feaa3180",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/TpvfoVke3f.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "4b23d6fb-7ae8-44e1-b62b-27d49848c0c1",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/6ICxlqr2fi.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1796108221.218322,
+  "queuedAt": 1796106966.447613,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "The habit aging your phone battery fastest happens when you aren't even touching your screen.\n\nInside, a lithium-ion battery stores power like a stretched rubber band. Heat and sitting at 100% wear that band out fast, while staying cool between 20% and 80% lets it relax. Do you unplug before 100% or charge overnight?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#phonebattery #lithiumion #batteryhealth #howitworks #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-07T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmx4cgl2b000gtlk3rtpa9yl8"
+        }
+      ],
+      "scheduledAt": 1796108221.218295,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
 }
