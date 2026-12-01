@@ -267,16 +267,16 @@
       "visual": {
         "items": [
           {
-            "cue": "survived",
-            "text": "Outlasted King Philip IV and his debts"
-          },
-          {
-            "cue": "buildings",
-            "text": "Templar stone buildings still standing"
-          },
-          {
             "cue": "legends",
-            "text": "Enduring legends that never faded"
+            "text": "Templar buildings in stone"
+          },
+          {
+            "cue": "outlived",
+            "text": "Legends that never faded"
+          },
+          {
+            "cue": "centuries",
+            "text": "An order gone for centuries"
           }
         ],
         "title": "What Survives Today",
