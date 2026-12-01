@@ -343,8 +343,9 @@
       "output": "projects/tech-12041930-one-line-of-code/out/tech-12041930-one-line-of-code.mp4",
       "project": "tech-12041930-one-line-of-code",
       "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
-      "status": "making",
+      "status": "ready",
       "topic": "One line of code that broke the world",
       "tries": 2
     },
@@ -781,6 +782,7 @@
       "tries": 1
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-04",
       "engine": "studio",
