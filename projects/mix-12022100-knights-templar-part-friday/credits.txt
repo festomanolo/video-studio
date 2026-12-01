@@ -1,7 +1,8 @@
 music "scaryscape_voicestringcalling.wav" by suonho (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/suonho/sounds/58962
 image "Hot Havana Night, Castello di Amorosa Winery, Napa Valley, California, USA" by jimg944 (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/21203533@N00/16882153342
+image "Queensland State Emblem, Ceremonial Mace" by Queensland State Archives (PDM 1.0, https://creativecommons.org/publicdomain/mark/1.0/) https://www.flickr.com/photos/60455048@N02/28545570688
 image "<div class='fn'> KENT-3B507F</div>" by Kent County Council, Jen Jackson, 2015-10-06 14:26:20 (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://commons.wikimedia.org/w/index.php?curid=76702152
-image "<div class='fn'> Funeral for Marie-Thérèse of Spain, Dauphine of France, in the Church of Nôtre Dame, Paris, on November 24, 1746</div>" by Charles-Nicolas Cochin (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/deed.en/) https://commons.wikimedia.org/w/index.php?curid=76325946
+image "<div class='fn'> Madonna and Child with Saints Catherine and John the Baptist</div>" by Giovanni di Agostino (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/deed.en/) https://commons.wikimedia.org/w/index.php?curid=76000512
 image "Manuscript Leaf Foliated Initial A" by themet (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/9087731/manuscript-leaf-with-foliated-initial-from-antiphonary-italian
 image "Evian-les-Bains (Haute-Savoie)" by sybarite48 (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/26082117@N07/10051013113
 image "Fountain Beautiful in the Rain , Nurenberg, Germany" by moonjazz (PDM 1.0, https://creativecommons.org/publicdomain/mark/1.0/) https://www.flickr.com/photos/8398907@N02/4070226931
