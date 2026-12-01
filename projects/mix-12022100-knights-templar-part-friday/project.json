@@ -306,17 +306,17 @@
     "ytTags": [
       "knights templar",
       "friday the 13th 1307",
-      "hidden history",
-      "king philip iv",
       "jacques de molay",
+      "king philip iv",
       "pope clement v",
+      "hidden history",
       "medieval history",
       "mini documentary"
     ],
-    "ytTitle": "Knights Templar (Part 3 of 3): What Happened on Friday the 13th, 1307?"
+    "ytTitle": "Knights Templar (Part 3 of 3): Friday the 13th, 1307"
   },
   "style": "cinematic",
-  "theme": "night",
+  "theme": "charcoal",
   "voice": {
     "engine": "kokoro",
     "speaker": "af_heart"
