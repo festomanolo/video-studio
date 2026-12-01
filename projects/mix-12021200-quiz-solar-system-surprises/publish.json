@@ -45,7 +45,69 @@
       "kind": "schedule",
       "local": "18:00 local, weekday",
       "platform": "youtube",
-      "status": "error"
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmx47cdlf0005tlk3a7b2uye2"
+        }
+      ],
+      "scheduledAt": 1796099627.117654,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "solar system quiz",
+            "value": "solar system quiz"
+          },
+          {
+            "label": "space trivia",
+            "value": "space trivia"
+          },
+          {
+            "label": "hottest planet",
+            "value": "hottest planet"
+          },
+          {
+            "label": "Olympus Mons",
+            "value": "Olympus Mons"
+          },
+          {
+            "label": "how many Earths fit in the Sun",
+            "value": "how many Earths fit in the Sun"
+          },
+          {
+            "label": "astronomy facts",
+            "value": "astronomy facts"
+          },
+          {
+            "label": "spacequiz",
+            "value": "spacequiz"
+          },
+          {
+            "label": "solarsystem",
+            "value": "solarsystem"
+          },
+          {
+            "label": "astronomyfacts",
+            "value": "astronomyfacts"
+          },
+          {
+            "label": "triviatime",
+            "value": "triviatime"
+          },
+          {
+            "label": "quiz",
+            "value": "quiz"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "3 Solar System Questions Only 1 in 10 Get Right #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
     }
   }
 }
