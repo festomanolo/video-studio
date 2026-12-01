@@ -1,0 +1,89 @@
+{
+  "caption": "Your phone quietly helps paint the traffic on your map. #trafficmaps #trafficjam #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12050730-how-maps-know-there",
+  "mode": "explainer",
+  "music": {
+    "query": "light upbeat ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "You are the traffic report.",
+      "visual": {
+        "kicker": "EVERYDAY MAGIC",
+        "subtitle": "Yes, you",
+        "title": "You Are the Traffic Report",
+        "type": "title"
+      }
+    },
+    {
+      "say": "So where does that red line on your map come from? Your pocket.",
+      "visual": {
+        "kicker": "THE SOURCE",
+        "preset": "globe",
+        "subtitle": "Where the red line comes from",
+        "title": "It Starts in Your Pocket",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Phones with maps open quietly tell the map one thing: how fast they're moving.",
+      "visual": {
+        "edges": [
+          [
+            "phone",
+            "map",
+            "speed only"
+          ],
+          [
+            "map",
+            "speed"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "Phones",
+            "id": "phone",
+            "label": "Your Phone",
+            "sub": "map open"
+          },
+          {
+            "cue": "map",
+            "id": "map",
+            "label": "The Map",
+            "sub": "listening"
+          },
+          {
+            "cue": "fast",
+            "id": "speed",
+            "label": "Speed",
+            "sub": "how fast you move"
+          }
+        ],
+        "title": "One Thing Shared",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "No names, no faces. Just anonymous speed, mixed in with everyone else's.",
+      "visual": {
+        "label": "speed only",
+        "sub": "No names, no faces",
+        "type": "stat",
+        "value": "ANONYMOUS"
+      }
+    },
+    {
+      "say": "Think of a queue at a shop: when everyone stands still, you know it's busy.",
+      "visual": {
+        "kicker": "THINK OF IT LIKE",
+        "subtitle": "Everyone still means busy",
+        "title": "A Queue at the Shop",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Roads work the same way. A slow cluster of phones means one thing: a jam.",
+      "visual": {
