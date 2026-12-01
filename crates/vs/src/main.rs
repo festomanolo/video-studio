@@ -250,6 +250,7 @@ fn run() -> Result<()> {
                     for f in files {
                         let t = f.to_string_lossy().to_string();
                         let made = pipeline::build(&t, engine(draft), jobs, offline)
+                            .and_then(|tl| match_length(&f, &tl, main_secs, || pipeline::build(&t, engine(draft), jobs, offline)))
                             .and_then(|_| pipeline::render(&t, &pipeline::RenderOpts { concurrency, draft, frames: None, loudness }));
                         if let Err(e) = made {
                             util::log(format!("language version {} failed: {e:#}", f.display()));
