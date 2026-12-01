@@ -115,3 +115,15 @@
       "smallest bone in the body",
       "fingernails after death myth",
       "proprioception",
+      "anatomy trivia"
+    ],
+    "ytTitle": "Human Body Quiz: 3 Myths Most People Still Believe"
+  },
+  "style": "bold",
+  "template": "quiz",
+  "theme": "aurora",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
