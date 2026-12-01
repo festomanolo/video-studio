@@ -8,5 +8,90 @@
   },
   "nextAttempt": 1796103797.505724,
   "queuedAt": 1796102227.357652,
-  "status": "pending"
+  "status": "retry",
+  "targets": {
+    "instagram-faceless": {
+      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 408",
+      "id": "instagram-faceless",
+      "platform": "instagram",
+      "status": "error"
+    },
+    "youtube-faceless": {
+      "caption": "Five original science puns about atoms, photons, mitochondria, leaves and gravity, each followed by the real science that makes it work. Watch next: more quizzes and surprising facts on the channel.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#sciencejokes #sciencepuns #nerdhumor #physicsjokes #biologyjokes #Shorts\n\nCredits:\nimage \"Novel Coronavirus SARS-CoV-2–This scanning electron\" by  (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/2294191/free-photo-image-virus-awareness-background-covid\nimage \"Forest Tree\" by Sergei Gussev (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/forest-tree-DFVOPIB0BN\nimage \"Thanksgiving Autumn\" by Element5 Digital (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/thanksgiving-autumn-AMSC0RDEDB",
+      "channel": "@the-templars",
+      "date": "2026-12-03T15:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "18:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmx49agyg0008tlk3xej2agb3"
+        }
+      ],
+      "scheduledAt": 1796102897.499052,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "science jokes",
+            "value": "science jokes"
+          },
+          {
+            "label": "science puns",
+            "value": "science puns"
+          },
+          {
+            "label": "nerd humor",
+            "value": "nerd humor"
+          },
+          {
+            "label": "physics jokes",
+            "value": "physics jokes"
+          },
+          {
+            "label": "biology jokes",
+            "value": "biology jokes"
+          },
+          {
+            "label": "funny science shorts",
+            "value": "funny science shorts"
+          },
+          {
+            "label": "sciencejokes",
+            "value": "sciencejokes"
+          },
+          {
+            "label": "sciencepuns",
+            "value": "sciencepuns"
+          },
+          {
+            "label": "nerdhumor",
+            "value": "nerdhumor"
+          },
+          {
+            "label": "physicsjokes",
+            "value": "physicsjokes"
+          },
+          {
+            "label": "biologyjokes",
+            "value": "biologyjokes"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Science Jokes That Actually Make Sense (The Science Checks Out) #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  },
+  "thumbMedia": {
+    "id": "7a5aca2d-617f-4997-a8cb-7755941587ae",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/svC3ktT2wJ.jpg"
+  }
 }
