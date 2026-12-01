@@ -261,7 +261,7 @@
       "channel": "tech",
       "date": "2026-12-02",
       "engine": "studio",
-      "error": "could not start `antigravity` (is Antigravity installed and on PATH?): No such file or directory (os error 2)",
+      "error": "the agent exited with an error",
       "facts": "fibre optics; total internal reflection; one fibre carries terabits per second",
       "hook": "The internet is mostly flashes of light.",
       "id": "c0016",
