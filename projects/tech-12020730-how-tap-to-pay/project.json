@@ -33,3 +33,38 @@
           [
             "reader",
             "coil",
+            "power"
+          ],
+          [
+            "coil",
+            "chip"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "machine",
+            "id": "reader",
+            "label": "Card Machine",
+            "sub": "sends an invisible field"
+          },
+          {
+            "cue": "coil",
+            "id": "coil",
+            "label": "Coil in Your Card",
+            "sub": "catches the field"
+          },
+          {
+            "cue": "catches",
+            "id": "chip",
+            "label": "Tiny Chip",
+            "sub": "wakes up"
+          }
+        ],
+        "title": "The Machine Powers Your Card",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "That's why you have to tap: the field only reaches about four centimetres.",
+      "visual": {
+        "label": "centimetres",
