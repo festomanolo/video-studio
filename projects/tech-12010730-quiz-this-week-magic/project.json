@@ -1,0 +1,163 @@
+{
+  "avatar": {
+    "style": "video"
+  },
+  "backgroundQuery": "colorful neon lights dark",
+  "caption": "Three questions from this week's videos. Only one in ten get all three. How many did you get? #techquiz #everydaytech #techtrivia #funfacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12010730-quiz-this-week-magic",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat playful electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Only one in ten get all three right.",
+      "visual": {
+        "kicker": "THIS WEEK'S QUIZ",
+        "title": "Only 1 in 10 get all three",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Your message crosses an ocean in seconds. So how does it travel?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "Satellites in space",
+          "Cables under the sea",
+          "Radio towers on boats"
+        ],
+        "question": "How do your messages cross the ocean?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Under the sea! Roughly ninety-nine percent of it rides cables thick as a garden hose.",
+      "visual": {
+        "label": "percent of data between continents",
+        "sub": "travels through cables on the seabed",
+        "type": "stat",
+        "value": "99"
+      }
+    },
+    {
+      "say": "Next, in nineteen forty-seven, engineers found the very first computer bug. What was it?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "A typo",
+          "A real moth",
+          "A blown fuse"
+        ],
+        "question": "The first computer bug, in 1947, was...",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "A real moth! Grace Hopper's team taped it into the logbook.",
+      "visual": {
+        "items": [
+          {
+            "cue": "moth",
+            "text": "A real moth inside the machine"
+          },
+          {
+            "cue": "team",
+            "text": "Found by Grace Hopper's team"
+          },
+          {
+            "cue": "logbook",
+            "text": "Taped into the logbook"
+          }
+        ],
+        "title": "The first bug had wings",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Last one. Which kitchen machine uses the same radio waves as your Wi-Fi?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "The fridge",
+          "The microwave",
+          "The toaster"
+        ],
+        "question": "Which kitchen machine shares your Wi-Fi's radio waves?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "The microwave! Both use radio waves at two point four gigahertz.",
+      "visual": {
+        "edges": [
+          [
+            "wifi",
+            "wave"
+          ],
+          [
+            "wave",
+            "oven"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "Both",
+            "id": "wifi",
+            "label": "Your Wi-Fi"
+          },
+          {
+            "cue": "radio",
+            "id": "wave",
+            "label": "Radio waves",
+            "sub": "2.4 gigahertz"
+          },
+          {
+            "cue": "gigahertz",
+            "id": "oven",
+            "label": "Microwave oven"
+          }
+        ],
+        "title": "Same radio waves",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Curious minds are the one in ten. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Curious minds win",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Your messages swim under the sea.\nThe first computer bug had wings.\nYour microwave and your Wi-Fi share the same radio waves.\nHow many did you get right before the reveal?",
+    "hashtags": [
+      "#techquiz",
+      "#everydaytech",
+      "#techtrivia",
+      "#funfacts"
+    ],
+    "hook": "Only 1 in 10 people get all three of these everyday tech questions right. Can you?",
+    "ytDescription": "Three quick questions about undersea internet cables, the first computer bug and the radio waves your Wi-Fi shares with your kitchen. Watch the full videos on each one next to see how the magic works.",
+    "ytTags": [
+      "tech quiz",
+      "everyday tech trivia",
+      "undersea internet cables",
+      "first computer bug moth",
+      "wifi and microwave",
+      "how wifi works"
+    ],
+    "ytTitle": "Only 1 in 10 Get All Three: This Week's Everyday Tech Quiz"
+  },
+  "style": "bold",
+  "theme": "neon",
+  "voice": {}
+}
