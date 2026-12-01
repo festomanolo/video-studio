@@ -1,0 +1,35 @@
+{
+  "caption": "Your card has no battery. The card machine powers it, and every tap sends a code that works only once. #tapandpay #contactless #nfc #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12020730-how-tap-to-pay",
+  "mode": "explainer",
+  "music": {
+    "query": "warm minimal electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Your bank card has no battery, yet it talks to the machine.",
+      "visual": {
+        "kicker": "EVERYDAY MAGIC",
+        "subtitle": "How tap-to-pay works",
+        "title": "No Battery. Still Talks.",
+        "type": "title"
+      }
+    },
+    {
+      "say": "No battery, no charger. So where does its power come from?",
+      "visual": {
+        "kicker": "THE PUZZLE",
+        "title": "Where Does the Power Come From?",
+        "type": "title"
+      }
+    },
+    {
+      "say": "The machine sends out an invisible field. A thin coil in your card catches it.",
+      "visual": {
+        "edges": [
+          [
+            "reader",
+            "coil",
