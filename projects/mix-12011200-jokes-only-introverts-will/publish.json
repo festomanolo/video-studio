@@ -13,7 +13,7 @@
   "nextAttempt": 1796096783.740717,
   "publishedAt": 1796096937.756414,
   "queuedAt": 1796095870.877728,
-  "status": "retry",
+  "status": "done",
   "targets": {
     "instagram-faceless": {
       "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
