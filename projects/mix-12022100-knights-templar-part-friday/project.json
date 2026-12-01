@@ -107,37 +107,16 @@
       }
     },
     {
-      "say": "Charging the Templars with betraying the faith silenced every royal critic.",
-      "visual": {
-        "items": [
-          {
-            "cue": "Charging",
-            "text": "Accused of betraying Christian belief"
-          },
-          {
-            "cue": "betraying",
-            "text": "Turned a powerful order into suspects"
-          },
-          {
-            "cue": "silenced",
-            "text": "Hid royal debts behind a religious trial"
-          }
-        ],
-        "title": "Why Heresy Worked",
-        "type": "bullets"
-      }
-    },
-    {
-      "say": "Behind prison walls, interrogators broke men down, and many confessions came under torture.",
+      "say": "Then came the confessions. Many of them were made under torture.",
       "visual": {
         "imageQuery": "dark medieval stone dungeon corridor",
         "label": "UNDER TORTURE",
-        "text": "Many Confessions Were Extracted Under Torture",
+        "text": "Many Confessions Came Under Torture",
         "type": "fact"
       }
     },
     {
-      "say": "Pain produced heresy confessions on paper, yet only the Pope ruled the order.",
+      "say": "And words forced out by pain prove very little about the truth.",
       "visual": {
         "nodes": [
           {
