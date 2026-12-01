@@ -117,12 +117,12 @@
             "text": "Stolen passkey: make a new one"
           },
           {
-            "cue": "changeable",
-            "text": "Your PIN lives safely inside your head"
+            "cue": "PIN",
+            "text": "PIN: a spare code you can change"
           },
           {
-            "cue": "guards",
-            "text": "Both change anytime while your finger stays home"
+            "cue": "change",
+            "text": "Your finger never has to change"
           }
         ],
         "title": "Why Passkeys Plus A PIN Matter",
