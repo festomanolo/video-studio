@@ -728,14 +728,14 @@
       "format": "mini documentary",
       "hook": "At dawn on Friday the 13th of October 1307, the king of France struck.",
       "id": "c0045",
-      "job": "j1a22fcda25c",
+      "job": "j1a230be91e8",
       "length": "medium",
       "mode": "trend",
       "planned": true,
       "project": "mix-12022100-knights-templar-part-friday",
       "resume": null,
       "slot": "21:00",
-      "status": "failed",
+      "status": "making",
       "topic": "Knights Templar, part 3: Friday the 13th, 1307",
       "tries": 2
     },
@@ -881,6 +881,7 @@
       "topic": "Animal jokes that are ridiculously wholesome"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-06",
       "engine": "studio",
