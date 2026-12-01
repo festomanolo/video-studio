@@ -72,17 +72,17 @@
       "visual": {
         "left": {
           "items": [
-            "Crown owes large debts",
-            "Templars keep financial leverage"
+            "Large debts to settle",
+            "Lender keeps its power"
           ],
           "title": "Repay the Order"
         },
         "right": {
           "items": [
-            "Arrest Templars across France",
-            "Escape what the crown owed"
+            "Arrest the lender",
+            "The debt goes with it"
           ],
-          "title": "Seize the Creditor"
+          "title": "Destroy the Order"
         },
         "title": "The Crown's Calculation",
         "type": "compare"
