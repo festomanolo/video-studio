@@ -1,4 +1,14 @@
 {
+  "account": "owner",
+  "coverMedia": {
+    "id": "660d9531-7d26-43a5-8a13-d5697fccc4bc",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/7Q4izYoqaB.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "57ed3f3c-f5c2-4ea6-9cb3-26d9b51b9f25",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/yQ54XGDyYL.mp4"
+  },
   "nextAttempt": 0,
   "queuedAt": 1796103385.830139,
   "status": "pending"
