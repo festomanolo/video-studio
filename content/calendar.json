@@ -251,6 +251,7 @@
       "output": "projects/tech-12020730-how-tap-to-pay/out/tech-12020730-how-tap-to-pay.mp4",
       "project": "tech-12020730-how-tap-to-pay",
       "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How tap-to-pay works",
