@@ -199,3 +199,23 @@
           {
             "cue": "same",
             "id": "same",
+            "label": "Same Decree",
+            "sub": "One message"
+          },
+          {
+            "cue": "hieroglyphs",
+            "id": "hiero",
+            "label": "Hieroglyphs",
+            "sub": "Unknown"
+          }
+        ],
+        "title": "Reading the Unknown",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "In 1822, Jean-François Champollion announced he had deciphered the hieroglyphs.",
+      "visual": {
+        "label": "Jean-François Champollion",
+        "sub": "Announces the decipherment of hieroglyphs",
+        "type": "stat",
