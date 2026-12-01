@@ -104,12 +104,12 @@
             "sub": "sees only the key"
           }
         ],
-        "title": "Inside The Home Safe",
+        "title": "Who Sees What",
         "type": "diagram"
       }
     },
     {
-      "say": "Passkeys get swapped anytime, while a changeable PIN in your head guards the safe.",
+      "say": "Key stolen? Make a new one. And your PIN is a spare combination you can change.",
       "visual": {
         "items": [
           {
