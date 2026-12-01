@@ -13,5 +13,109 @@
   "nextAttempt": 1796115689.308482,
   "publishedAt": 1796115733.354512,
   "queuedAt": 1796114082.03451,
-  "status": "pending"
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Egypt's lost writing wasn't unlocked by a royal secret. It was a decree about taxes.\n\nIn 196 BC, one decree was carved in three scripts: hieroglyphic, Demotic and ancient Greek. French soldiers found it near Rosetta in 1799, and in 1822 Champollion used the Greek to decipher the hieroglyphs. What everyday document from today might explain us to the future?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#rosettastone #hieroglyphs #hiddenhistory #ancientegypt #minidocumentary\n\nCredits:\nimage \"Thoth\" by Thad Zajdowicz (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.flickr.com/photos/40632439@N00/27727234260\nimage \"Rosetta Stone hieroglyphic, demotic Greek\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/8774937/the-rosetta-stone-with-hieroglyphic-demotic-and-greek-inscriptions\nimage \"Ruins of a Tower Tomb at Palmyra, Syria.\" by isawnyu (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/34561917@N04/5514616829\nimage \"Relief of Akhty-hotep\" by unknown (BY 3.0, https://creativecommons.org/licenses/by/3.0/) https://www.brooklynmuseum.org/opencollection/objects/3639\nimage \"Egypt\" by NASA Goddard Photo and Video (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/24662369@N07/5635018418\nimage \"Amunhotep, Son of Nebiry\" by unknown (BY 3.0, https://creativecommons.org/licenses/by/3.0/) https://www.brooklynmuseum.org/opencollection/objects/3940\nimage \"Wooden figure of A'a British Museum (2082156178)\" by Paul Hudson from United Kingdom (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://commons.wikimedia.org/w/index.php?curid=83257610\nimage \"Attendants of Hatshepsut\" by unknown (BY 3.0, https://creativecommons.org/licenses/by/3.0/) https://www.brooklynmuseum.org/opencollection/objects/3836\nimage \"Grave Naiskos of Apollonia\" by thegetty (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/14245445/grave-naiskos-apollonia\nimage \"Rosetta Stone hieroglyphic, demotic Greek",
+      "channel": "florah_vista",
+      "date": "2026-12-07T16:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmx4gxljf000ttlk3wl4mlok1"
+        }
+      ],
+      "scheduledAt": 1796115733.354488,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Carved in 196 BC, the Rosetta Stone repeats one tax-relief decree in hieroglyphic, Demotic and ancient Greek, and Champollion used the Greek as his guide to announce the decipherment of hieroglyphs in 1822. Watch more Hidden History episodes on our channel next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#rosettastone #hieroglyphs #hiddenhistory #ancientegypt #minidocumentary #Shorts\n\nCredits:\nimage \"Thoth\" by Thad Zajdowicz (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.flickr.com/photos/40632439@N00/27727234260\nimage \"Rosetta Stone hieroglyphic, demotic Greek\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/8774937/the-rosetta-stone-with-hieroglyphic-demotic-and-greek-inscriptions\nimage \"Ruins of a Tower Tomb at Palmyra, Syria.\" by isawnyu (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/34561917@N04/5514616829\nimage \"Relief of Akhty-hotep\" by unknown (BY 3.0, https://creativecommons.org/licenses/by/3.0/) https://www.brooklynmuseum.org/opencollection/objects/3639\nimage \"Egypt\" by NASA Goddard Photo and Video (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/24662369@N07/5635018418\nimage \"Amunhotep, Son of Nebiry\" by unknown (BY 3.0, https://creativecommons.org/licenses/by/3.0/) https://www.brooklynmuseum.org/opencollection/objects/3940\nimage \"Wooden figure of A'a British Museum (2082156178)\" by Paul Hudson from United Kingdom (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://commons.wikimedia.org/w/index.php?curid=83257610\nimage \"Attendants of Hatshepsut\" by unknown (BY 3.0, https://creativecommons.org/licenses/by/3.0/) https://www.brooklynmuseum.org/opencollection/objects/3836\nimage \"Grave Naiskos of Apollonia\" by thegetty (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/14245445/grave-naiskos-apollonia\nimage \"Rosetta Stone hieroglyphic, demotic Greek\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/8774937/the-rosetta-stone-with-hieroglyphic-demotic-and-greek-inscriptions",
+      "channel": "@the-templars",
+      "date": "2026-12-06T14:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "17:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmx4gdcq7000qtlk3hnjh4uro"
+        }
+      ],
+      "scheduledAt": 1796114789.3066,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "rosetta stone",
+            "value": "rosetta stone"
+          },
+          {
+            "label": "hieroglyphs",
+            "value": "hieroglyphs"
+          },
+          {
+            "label": "champollion",
+            "value": "champollion"
+          },
+          {
+            "label": "demotic",
+            "value": "demotic"
+          },
+          {
+            "label": "ancient egypt",
+            "value": "ancient egypt"
+          },
+          {
+            "label": "british museum",
+            "value": "british museum"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "rosettastone",
+            "value": "rosettastone"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "ancientegypt",
+            "value": "ancientegypt"
+          },
+          {
+            "label": "minidocumentary",
+            "value": "minidocumentary"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "The Rosetta Stone: How a Tax Decree Unlocked Egypt's Lost Writing #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  },
+  "thumbMedia": {
+    "id": "151ed370-6c6e-47c7-ae7c-1fa30ae4bbbf",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/EYanT9jLBY.jpg"
+  }
 }
