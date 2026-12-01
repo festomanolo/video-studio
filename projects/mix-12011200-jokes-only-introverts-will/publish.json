@@ -1,0 +1,22 @@
+{
+  "account": "faceless",
+  "attempts": 1,
+  "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500 | upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
+  "nextAttempt": 1796096783.740717,
+  "queuedAt": 1796095870.877728,
+  "status": "retry",
+  "targets": {
+    "instagram-faceless": {
+      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
+      "id": "instagram-faceless",
+      "platform": "instagram",
+      "status": "error"
+    },
+    "youtube-faceless": {
+      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
+      "id": "youtube-faceless",
+      "platform": "youtube",
+      "status": "error"
+    }
+  }
+}
