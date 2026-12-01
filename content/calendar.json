@@ -286,6 +286,7 @@
       "output": "projects/tech-12030730-why-airplane-mode-exists/out/tech-12030730-why-airplane-mode-exists.mp4",
       "project": "tech-12030730-why-airplane-mode-exists",
       "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "Why airplane mode exists",
