@@ -65,7 +65,14 @@ Run its scripts through `scripts/cine <script> ...` (venv, ffmpeg and ffprobe se
     "ytTags": ["keyword", "phrases"],
     "card": { "top": "<=70 chars hook for the feed card", "bottom": "<=78 chars complete payoff sentence" }   // owner videos only
   },
-  "scenes": [ { "say": "spoken line", "hold": 2.0, "visual": { "type": "title", ... } } ]
+  "scenes": [ { "say": "spoken line", "hold": 2.0, "visual": { "type": "title", ... } } ],
+  "translations": {                                     // optional: a second video in another language, posted with the main one
+    "sw": {
+      "scenes": [ { "say": "Swahili line", "visual": { "title": "Swahili on-screen text" } } ],   // SAME count and order as scenes
+      "social": { "hook": "...", "caption": "...", "hashtags": ["#..."] },                         // Swahili caption, same rules
+      "voice": { }                                      // optional overrides; default is the voice/sw.wav sample
+    }
+  }
 }
 ```
 
