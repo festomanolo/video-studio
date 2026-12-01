@@ -269,7 +269,7 @@
       "project": "tech-12021930-light-carries-the-internet",
       "resume": null,
       "slot": "19:30",
-      "status": "failed",
+      "status": "making",
       "topic": "Light carries the internet",
       "tries": 3
     },
@@ -331,6 +331,7 @@
       "tries": 2
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-04",
       "engine": "studio",
@@ -339,6 +340,7 @@
       "hook": "One update took down airports, banks and hospitals in a single morning.",
       "id": "c0020",
       "job": "j1a2302a13f9",
+      "output": "projects/tech-12041930-one-line-of-code/out/tech-12041930-one-line-of-code.mp4",
       "project": "tech-12041930-one-line-of-code",
       "resume": null,
       "slot": "19:30",
