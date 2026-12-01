@@ -893,11 +893,13 @@
       "job": "j1a2307aae7b",
       "length": "medium",
       "mode": "trend",
+      "output": "projects/mix-12062100-the-rosetta-stone-one/out/mix-12062100-the-rosetta-stone-one.mp4",
       "planned": true,
       "project": "mix-12062100-the-rosetta-stone-one",
       "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
-      "status": "making",
+      "status": "ready",
       "topic": "The Rosetta Stone: one decree, three scripts",
       "tries": 3
     }
