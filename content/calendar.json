@@ -239,7 +239,7 @@
       "channel": "tech",
       "date": "2026-12-02",
       "engine": "studio",
-      "error": "could not start `antigravity` (is Antigravity installed and on PATH?): No such file or directory (os error 2)",
+      "error": null,
       "facts": "NFC works within ~4 cm; the card has no battery and is powered by the reader's field; one-time codes (tokens)",
       "hook": "Your bank card has no battery, yet it talks to the machine.",
       "id": "c0015",
