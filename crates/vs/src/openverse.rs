@@ -129,7 +129,8 @@ impl Client {
         if items.is_empty() {
             items = self.search("images", q, "")?;
         }
-        for item in items {
+        // Remotion renders in Chromium, which can't decode TIFF/BMP/etc.: one such image fails the whole render.
+        for item in items.into_iter().filter(|i| matches!(ext_of(i).to_lowercase().as_str(), "jpg" | "jpeg" | "png" | "webp" | "gif" | "avif")) {
             match self.download(&item, dest_dir, stem) {
                 Ok(p) => return Ok((p.clone(), credit("image", &item, &p))),
                 Err(e) => log(format!("skipping image {}: {e}", item.id)),
@@ -137,6 +138,14 @@ impl Client {
         }
         bail!("no usable Openverse image for {q:?}")
     }
+}
+
+fn ext_of(item: &Item) -> String {
+    item.filetype
+        .clone()
+        .or_else(|| item.url.rsplit('.').next().map(|e| e.to_lowercase()))
+        .filter(|e| e.len() <= 4 && e.chars().all(|c| c.is_ascii_alphanumeric()))
+        .unwrap_or_else(|| "bin".into())
 }
 
 fn credit(kind: &str, i: &Item, file: &Path) -> Credit {
