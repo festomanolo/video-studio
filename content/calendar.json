@@ -736,8 +736,9 @@
       "planned": true,
       "project": "mix-12022100-knights-templar-part-friday",
       "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
-      "status": "making",
+      "status": "ready",
       "topic": "Knights Templar, part 3: Friday the 13th, 1307",
       "tries": 2
     },
