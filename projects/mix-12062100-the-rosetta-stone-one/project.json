@@ -259,3 +259,23 @@
         "label": "THE TWIST",
         "text": "An Ordinary Decree Opened a Lost Script",
         "type": "fact"
+      }
+    },
+    {
+      "say": "So here's the question: what ordinary document from today might explain us someday?",
+      "visual": {
+        "cta": "Tell us in the comments",
+        "title": "One Decree, Three Scripts",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "In 196 BC, one decree was carved in three scripts: hieroglyphic, Demotic and ancient Greek.\nFrench soldiers found it near Rosetta in 1799, and in 1822 Champollion used the Greek to decipher the hieroglyphs.\nWhat everyday document from today might explain us to the future?",
+    "hashtags": [
+      "#rosettastone",
+      "#hieroglyphs",
+      "#hiddenhistory",
+      "#ancientegypt",
+      "#minidocumentary"
+    ],
