@@ -179,3 +179,23 @@
     },
     {
       "say": "The trick was the Greek. Scholars could still read ancient Greek.",
+      "visual": {
+        "imageQuery": "ancient greek inscription stone",
+        "label": "THE KNOWN LANGUAGE",
+        "text": "Ancient Greek Could Still Be Read",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "If the Greek says one thing, the hieroglyphs must say the same.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "Greek",
+            "id": "greek",
+            "label": "Greek Text",
+            "sub": "Readable"
+          },
+          {
+            "cue": "same",
+            "id": "same",
