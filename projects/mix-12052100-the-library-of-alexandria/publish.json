@@ -13,10 +13,12 @@
   "nextAttempt": 1796115941.688287,
   "publishedAt": 1796116651.317629,
   "queuedAt": 1796099946.907028,
-  "status": "retry",
+  "status": "done",
   "targets": {
     "instagram-faceless": {
-      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: Network Error: Broken pipe (os error 32)",
+      "caption": "Everyone pictures the Library of Alexandria burning in one night, until they check what historians say.\n\nFounded in the 3rd century BC under the Ptolemies in Egypt, Alexandria gathered scrolls from across the known world. Fire during Julius Caesar's war in 48 BC damaged part of the city's collections, yet historians say the library faded slowly over centuries through lost funding and political upheaval. Had you heard the myth that the Library of Alexandria burned in a single night?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#libraryofalexandria #hiddenhistory #ancientegypt #historymyths #minidocumentary\n\nCredits:\nmusic \"Renaissance Strings\" by TheoJT (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/TheoJT/sounds/510806",
+      "channel": "florah_vista",
+      "date": "2026-12-08T04:30:00Z",
       "id": "instagram-faceless",
       "platform": "instagram",
       "status": "error"
