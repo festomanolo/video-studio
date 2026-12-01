@@ -1,0 +1,145 @@
+{
+  "caption": "Your keyboard learns which words you reach for next, right on your phone. #predictivetext #smartphonekeyboard #autocorrect #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "swtest-keyboard-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "soft playful ambient electronic",
+    "volume": 0.08
+  },
+  "publish": {
+    "skip": true
+  },
+  "scenes": [
+    {
+      "say": "Kibodi ya simu yako inajifunza kimyakimya jinsi unavyoongea.",
+      "visual": {
+        "kicker": "MAAJABU YA KILA SIKU",
+        "subtitle": "Inajifunza jinsi unavyoongea",
+        "title": "Kibodi Yako Inakusikiliza",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Kila unapoandika, inaangalia neno gani huwa linafuata.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "unapoandika",
+            "id": "type",
+            "label": "Unaandika",
+            "sub": "\"tuonane\""
+          },
+          {
+            "cue": "inaangalia",
+            "id": "notice",
+            "label": "Inaangalia",
+            "sub": "unachochagua"
+          },
+          {
+            "cue": "linafuata",
+            "id": "next",
+            "label": "Neno Linalofuata",
+            "sub": "\"kesho\""
+          }
+        ],
+        "title": "Inakutazama Ukiandika",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Ni kama rafiki wa zamani anayemalizia sentensi zako kabla hujamaliza.",
+      "visual": {
+        "kicker": "FIKIRIA HIVI",
+        "preset": "orbit",
+        "subtitle": "Yuko hatua moja mbele ya vidole vyako",
+        "title": "Rafiki Anayemalizia Sentensi Zako",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Rafiki huyo anaishi ndani ya simu yako. Jina lake halisi ni modeli ya lugha ndani ya kifaa.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "rafiki",
+            "id": "friend",
+            "label": "Rafiki",
+            "sub": "anakisia neno lako lijalo"
+          },
+          {
+            "cue": "simu",
+            "id": "phone",
+            "label": "Simu Yako",
+            "sub": "mkononi mwako"
+          },
+          {
+            "cue": "modeli",
+            "id": "model",
+            "label": "Modeli ya Lugha Ndani ya Kifaa",
+            "sub": "jina lake halisi"
+          }
+        ],
+        "title": "Rafiki Anaishi Wapi",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kwa sababu iko ndani ya kifaa, unachoandika hakihitaji kutoka nje ya simu yako.",
+      "visual": {
+        "label": "ukisiaji unafanyika wapi",
+        "sub": "Unachoandika kinabaki mkononi mwako",
+        "type": "stat",
+        "value": "NDANI YA SIMU"
+      }
+    },
+    {
+      "say": "Majina yako ya utani na misimu yako huhifadhiwa kwenye kamusi yako binafsi, hivyo inaacha kuyabadilisha.",
+      "visual": {
+        "items": [
+          {
+            "cue": "utani",
+            "text": "Majina ya utani unayotumia"
+          },
+          {
+            "cue": "misimu",
+            "text": "Misimu unayoisema wewe tu"
+          },
+          {
+            "cue": "kuyabadilisha",
+            "text": "Haiyabadilishi tena"
+          }
+        ],
+        "title": "Kamusi Yako Binafsi",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kila ujumbe unaifanya ikujue zaidi. Nifuatilie ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifuatilie kwa maajabu ya teknolojia ya kila siku",
+        "title": "Kila Ujumbe Unaifanya Ikujue Zaidi",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kila neno unalochagua linaifundisha kibodi yako neno linalofuata.\nUkisiaji unafanyika ndani ya simu yako, na misimu yako inahifadhiwa kwenye kamusi binafsi.\nNi neno gani kibodi yako hukosea kila mara?",
+    "hashtags": [
+      "#teknolojia",
+      "#Kiswahili",
+      "#simu",
+      "#maarifa"
+    ],
+    "hook": "Kibodi yako inajifunza jinsi unavyoongea, kimyakimya. Hapa ndipo inapohifadhi inachojifunza."
+  },
+  "style": "tech",
+  "theme": "studio",
+  "voice": {
+    "clone": "fast",
+    "lang": "sw",
+    "sample": "sw",
+    "timesteps": 10
+  }
+}
