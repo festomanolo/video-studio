@@ -1,0 +1,59 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "busy city morning commute",
+  "caption": "Four tiny annoyances. Each one sounds easy to live with, until you picture it every single day. Which one would break you first? #wouldyourather #everydaystruggles #relatable #thisorthat",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12041200-would-you-rather-everyday",
+  "mode": "trend",
+  "music": {
+    "query": "playful upbeat",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Every choice here feels harmless until you think about it.",
+      "visual": {
+        "emoji": "😤",
+        "text": "HARMLESS... UNTIL IT ISN'T",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Would you rather have a charger cable that's always a bit too short, or earbuds that tangle every time?",
+      "visual": {
+        "a": "Charger always too short",
+        "b": "Earbuds always tangled",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Those steal a few seconds. The road steals minutes, every single day.",
+      "visual": {
+        "imageQuery": "traffic light city street",
+        "label": "LEVEL UP",
+        "text": "Now It Costs You Time",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Would you rather hit every red light, or always pick the slowest checkout line?",
+      "visual": {
+        "a": "Hit every red light",
+        "b": "Slowest checkout line",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Waiting ends eventually. Some annoyances follow you around all day.",
+      "visual": {
+        "imageQuery": "sneakers walking sidewalk",
+        "label": "ALL DAY",
+        "text": "Annoyances That Follow You",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Would you rather have a sock that slowly slides off inside your shoe, or a tiny pebble you can never find?",
