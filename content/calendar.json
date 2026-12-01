@@ -698,6 +698,7 @@
       "planned": true,
       "project": "mix-12021200-quiz-solar-system-surprises",
       "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Quiz: solar system surprises",
