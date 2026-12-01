@@ -227,11 +227,11 @@
       "facts": "sensors store a math template, not a picture; why passkeys plus a PIN matter",
       "hook": "You can change a password. You can't change your finger.",
       "id": "c0014",
-      "job": "j1a2226f52a5",
+      "job": "j1a22fa29d4a",
       "project": "tech-12011930-your-fingerprint-is-password",
       "resume": null,
       "slot": "19:30",
-      "status": "planned",
+      "status": "making",
       "topic": "Your fingerprint is a password you can't change",
       "tries": 2
     },
