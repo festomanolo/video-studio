@@ -1,0 +1,146 @@
+{
+  "caption": "Every Webb picture is a letter from the past. #jameswebb #space #astronomy #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12031930-the-james-webb-telescope",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient space cinematic calm",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "This telescope is a time machine.",
+      "visual": {
+        "kicker": "JAMES WEBB",
+        "subtitle": "It sees the past",
+        "title": "A Real Time Machine",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Light isn't instant. It takes time to travel from anything to your eyes.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "Light",
+            "id": "star",
+            "label": "A Star",
+            "sub": "sends light"
+          },
+          {
+            "cue": "travel",
+            "id": "trip",
+            "label": "The Trip",
+            "sub": "takes time"
+          },
+          {
+            "cue": "eyes",
+            "id": "eyes",
+            "label": "Your Eyes",
+            "sub": "see it later"
+          }
+        ],
+        "title": "Light Takes Time",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "It's like a letter mailed long ago. It shows the sender as they were.",
+      "visual": {
+        "items": [
+          {
+            "cue": "mailed",
+            "text": "Mailed long ago"
+          },
+          {
+            "cue": "sender",
+            "text": "Shows the sender back then"
+          },
+          {
+            "cue": "were",
+            "text": "Not how they are today"
+          }
+        ],
+        "title": "Like an Old Letter",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Webb reads the oldest letters of all, galaxies from over thirteen billion years ago.",
+      "visual": {
+        "label": "billion years ago",
+        "sub": "Galaxies as they looked back then",
+        "type": "stat",
+        "value": "13+"
+      }
+    },
+    {
+      "say": "Letters that old arrive very faint, so Webb waits for them far from home.",
+      "visual": {
+        "kicker": "DEEP SPACE",
+        "preset": "orbit",
+        "subtitle": "Catching the faintest light",
+        "title": "Waiting Far From Home",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "It sits about one and a half million kilometres from Earth, in a calm spot.",
+      "visual": {
+        "label": "million kilometres away",
+        "sub": "A calm spot called L2",
+        "type": "stat",
+        "value": "1.5"
+      }
+    },
+    {
+      "say": "Every picture it sends home isn't a photo of now. It's a letter from the past.",
+      "visual": {
+        "kicker": "EVERY WEBB PICTURE",
+        "subtitle": "Not a photo of now",
+        "title": "A Letter From The Past",
+        "type": "title"
+      }
+    },
+    {
+      "say": "When you look up tonight, you're reading the past too. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "You're Reading The Past",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Light takes time to reach us, so it shows things as they were.\nWebb catches light from galaxies over 13 billion years old.\nWhat would you want to see from the distant past?",
+    "card": {
+      "bottom": "Light takes time to travel, so Webb sees galaxies as they were long ago.",
+      "top": "This telescope is a time machine."
+    },
+    "hashtags": [
+      "#jameswebb",
+      "#webbtelescope",
+      "#space",
+      "#astronomy",
+      "#everydaytech"
+    ],
+    "hook": "This telescope is a time machine, and you own a tiny one too.",
+    "ytDescription": "Light takes time to travel, so Webb sees galaxies as they were over 13 billion years ago, from about 1.5 million km away. Watch next: why the night sky is full of old light.",
+    "ytTags": [
+      "james webb telescope",
+      "webb sees the past",
+      "light travel time",
+      "space explained simply",
+      "astronomy for beginners",
+      "everyday tech"
+    ],
+    "ytTitle": "The James Webb Telescope Is a Time Machine (Here's Why)"
+  },
+  "style": "cinematic",
+  "theme": "aurora",
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
