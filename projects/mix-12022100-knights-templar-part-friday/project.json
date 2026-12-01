@@ -43,30 +43,18 @@
     {
       "say": "The order came from the top: King Philip the Fourth of France.",
       "visual": {
-        "items": [
-          {
-            "cue": "Philip",
-            "text": "Ordered by King Philip IV of France"
-          },
-          {
-            "cue": "planned",
-            "text": "Coordinated arrests across France"
-          },
-          {
-            "cue": "resist",
-            "text": "Struck before the order could react"
-          }
-        ],
-        "title": "King Philip IV Strikes",
-        "type": "bullets"
+        "imageQuery": "medieval royal crown gold",
+        "label": "THE KING",
+        "text": "King Philip IV of France",
+        "type": "fact"
       }
     },
     {
-      "say": "Why would a Christian king destroy a famous religious order overnight?",
+      "say": "But why would a Christian king turn on an order of monks?",
       "visual": {
-        "kicker": "CHAPTER · THE MOTIVE",
-        "subtitle": "Why King Philip IV turned on the Templars",
-        "title": "Follow the Royal Debt",
+        "kicker": "CHAPTER 1 · THE MOTIVE",
+        "subtitle": "Why Philip IV moved against the Templars",
+        "title": "Follow the Debt",
         "type": "title"
       }
     },
