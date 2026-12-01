@@ -68,3 +68,38 @@
       "say": "That's why you have to tap: the field only reaches about four centimetres.",
       "visual": {
         "label": "centimetres",
+        "sub": "About how far the field reaches",
+        "type": "stat",
+        "value": "4"
+      }
+    },
+    {
+      "say": "Once awake, the chip talks back, and every tap carries a brand-new secret code.",
+      "visual": {
+        "edges": [
+          [
+            "card",
+            "machine",
+            "new secret code"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "chip",
+            "id": "card",
+            "label": "Your Card",
+            "sub": "awake for a moment"
+          },
+          {
+            "cue": "tap",
+            "id": "machine",
+            "label": "Card Machine",
+            "sub": "passes it to your bank"
+          }
+        ],
+        "title": "The Card Talks Back",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Think of a coat-check ticket that works only once, then turns into scrap.",
