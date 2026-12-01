@@ -1,8 +1,17 @@
 {
   "account": "faceless",
   "attempts": 4,
-  "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500 | upload failed: http://127.0.0.1:3000/public/v1/upload: Network Error: Broken pipe (os error 32)",
+  "coverMedia": {
+    "id": "8e5e5231-d06a-4042-bae4-6e9186a0cd92",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/LgjOda24oC.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "800e8ffa-88ae-4d5b-a618-2902d20334cb",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/TP8rsGvB07.mp4"
+  },
   "nextAttempt": 1796115882.034169,
+  "publishedAt": 1796116259.904785,
   "queuedAt": 1796106960.118503,
   "status": "retry",
   "targets": {
