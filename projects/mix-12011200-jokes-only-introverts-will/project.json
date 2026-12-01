@@ -22,3 +22,12 @@
       }
     },
     {
+      "say": "Here's one introvert's whole day, told in five tiny jokes.",
+      "visual": {
+        "imageQuery": "cozy armchair window morning",
+        "label": "A QUIET DAY",
+        "text": "One Introvert. Five Jokes.",
+        "type": "fact"
+      }
+    },
+    {
