@@ -779,7 +779,7 @@
       "channel": "mix",
       "date": "2026-12-04",
       "engine": "studio",
-      "error": "could not start `antigravity` (is Antigravity installed and on PATH?): No such file or directory (os error 2)",
+      "error": null,
       "facts": "4 fresh would-you-rather dilemmas about mildly annoying everyday situations, clean and relatable (write fresh)",
       "format": "would you rather",
       "hook": "Every choice here feels harmless until you think about it.",
