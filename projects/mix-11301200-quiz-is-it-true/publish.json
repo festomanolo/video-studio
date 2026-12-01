@@ -1,7 +1,117 @@
 {
-  "attempts": 0,
-  "error": "AutoPost: http://localhost:3000/public/v1/integrations: Connection Failed: Connect error: Connection refused (os error 61)",
-  "nextAttempt": 1796048980.77515,
-  "queuedAt": 1795789340.633341,
-  "status": "failed"
+  "account": "faceless",
+  "attempts": 1,
+  "coverMedia": {
+    "id": "259cf679-3374-438f-95d7-a226ac08a3e6",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Hwh3WwdHMP.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "edf9cf92-b911-4e6e-a05a-f65bf9e00c7c",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/9tSsbLIXXA.mp4"
+  },
+  "nextAttempt": 1796108902.120948,
+  "publishedAt": 1796109509.699652,
+  "queuedAt": 1796107002.482232,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "One of these three everyday facts is a total myth, and number two fools almost everyone.\n\nTomb honey that stayed edible and bananas counting as berries sound wild, yet both are true. Meanwhile, the popular story about goldfish having a three-second memory is a myth, because they remember for months. Which of the three surprised you most?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#trueorfalse #mythbusting #quiztime #funtrivia #brainteaser\n\nCredits:\nmusic \"Wah Wah Wah Wah\" by percypersimmon (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/percypersimmon/sounds/156592\nimage \"THE GOLDEN LIGHTS, THE LOVING PRAYERS.\" by Neal. (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/31878512@N06/4685762766\nimage \"Honey, honey, honey\" by storebukkebruse (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/8536261@N07/10756093044\nimage \"An orange goldfish swims in a clear aquarium, surrounded by smooth black rocks and white gravel.\" by Dorcus Nalubega (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/903699238b/\nimage \"A large bunch of ripe yellow bananas hanging from a rope, showing natural spots and texture. This fresh harvest scene was photographed at home in Perumanna, Kozhikode, Kerala.\" by Bigul Malayi (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/48769bd8d8/",
+      "channel": "florah_vista",
+      "date": "2026-12-06T17:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "20:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmx4d87a2000otlk3zsgpzh0c"
+        }
+      ],
+      "scheduledAt": 1796109509.699521,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Test your instincts on three true-or-false claims about Egyptian tomb honey, goldfish memory, and bananas. Two strange-sounding claims are true while the famous three-second goldfish story is a myth, so watch our next quiz Short on the channel to test your streak.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#trueorfalse #mythbusting #quiztime #funtrivia #brainteaser #Shorts\n\nCredits:\nmusic \"Wah Wah Wah Wah\" by percypersimmon (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/percypersimmon/sounds/156592\nimage \"THE GOLDEN LIGHTS, THE LOVING PRAYERS.\" by Neal. (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/31878512@N06/4685762766\nimage \"Honey, honey, honey\" by storebukkebruse (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/8536261@N07/10756093044\nimage \"An orange goldfish swims in a clear aquarium, surrounded by smooth black rocks and white gravel.\" by Dorcus Nalubega (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/903699238b/\nimage \"A large bunch of ripe yellow bananas hanging from a rope, showing natural spots and texture. This fresh harvest scene was photographed at home in Perumanna, Kozhikode, Kerala.\" by Bigul Malayi (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/48769bd8d8/",
+      "channel": "@the-templars",
+      "date": "2026-12-05T07:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "10:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmx4cbuje000ftlk3zhy925nv"
+        }
+      ],
+      "scheduledAt": 1796108002.117406,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "true or false quiz",
+            "value": "true or false quiz"
+          },
+          {
+            "label": "myth busting trivia",
+            "value": "myth busting trivia"
+          },
+          {
+            "label": "goldfish memory myth",
+            "value": "goldfish memory myth"
+          },
+          {
+            "label": "bananas are berries",
+            "value": "bananas are berries"
+          },
+          {
+            "label": "egyptian tomb honey",
+            "value": "egyptian tomb honey"
+          },
+          {
+            "label": "quick trivia quiz",
+            "value": "quick trivia quiz"
+          },
+          {
+            "label": "trueorfalse",
+            "value": "trueorfalse"
+          },
+          {
+            "label": "mythbusting",
+            "value": "mythbusting"
+          },
+          {
+            "label": "quiztime",
+            "value": "quiztime"
+          },
+          {
+            "label": "funtrivia",
+            "value": "funtrivia"
+          },
+          {
+            "label": "brainteaser",
+            "value": "brainteaser"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "True or False: Why Question 2 Fools Almost Everyone #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  },
+  "thumbMedia": {
+    "id": "75d212b0-d675-4266-8c0b-88de9435ef98",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/lumP8QFiQR.jpg"
+  }
 }
