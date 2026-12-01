@@ -91,3 +91,15 @@
     },
     {
       "say": "How many did you get? And which myth did you believe the longest?",
+      "visual": {
+        "cta": "Comment your score out of 3 👇",
+        "title": "HOW MANY DID YOU GET?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "The smallest bone in your body hides in your middle ear.\nFingernails growing after death? A myth: the skin just shrinks back.\nWhich of these did you believe the longest?",
+    "hashtags": [
+      "#humanbody",
+      "#bodyfacts",
