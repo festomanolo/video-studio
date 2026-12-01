@@ -1,5 +1,17 @@
 {
-  "nextAttempt": 0,
+  "account": "faceless",
+  "attempts": 1,
+  "coverMedia": {
+    "id": "e8e9c924-4daf-4be7-95ec-f47416eba7f4",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/HaYayvH2Vf.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "4e22879d-65d2-491e-b53e-0d8471a9dd94",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/xtFWgn9YNy.mp4"
+  },
+  "nextAttempt": 1796115689.308482,
+  "publishedAt": 1796115733.354512,
   "queuedAt": 1796114082.03451,
   "status": "pending"
 }
