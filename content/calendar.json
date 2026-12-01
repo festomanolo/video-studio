@@ -243,7 +243,7 @@
       "facts": "NFC works within ~4 cm; the card has no battery and is powered by the reader's field; one-time codes (tokens)",
       "hook": "Your bank card has no battery, yet it talks to the machine.",
       "id": "c0015",
-      "job": "j1a22c1f10cc",
+      "job": "j1a22fa82c50",
       "project": "tech-12020730-how-tap-to-pay",
       "resume": null,
       "slot": "07:30",
