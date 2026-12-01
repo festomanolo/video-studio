@@ -496,3 +496,4 @@ fn parse_lufs(s: &str) -> anyhow::Result<Option<f32>> {
     anyhow::ensure!((-40.0..=-5.0).contains(&v), "--loudness {v} is out of range (-40..-5 LUFS)");
     Ok(Some(v))
 }
+
