@@ -12,5 +12,28 @@
   "nextAttempt": 0,
   "publishedAt": 1796103582.531656,
   "queuedAt": 1796103385.830139,
-  "status": "pending"
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "This telescope is a time machine, and you own a tiny one too.\n\nLight takes time to reach us, so it shows things as they were. Webb catches light from galaxies over 13 billion years old. What would you want to see from the distant past?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#jameswebb #webbtelescope #space #astronomy #EverydayTechMagic\n\nCredits:\nmusic \"Ambience3.ogg\" by Isaac200000 (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/Isaac200000/sounds/260572",
+      "channel": "_festomanolo",
+      "date": "2026-12-04T16:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmx49p5u90009tlk3bpxomrzm"
+        }
+      ],
+      "scheduledAt": 1796103582.531617,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
 }
