@@ -138,3 +138,24 @@
         "kicker": "HIDDEN HISTORY · CHAPTER 3",
         "subtitle": "The British Museum, 1802",
         "title": "A New Home",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Since 1802, the Rosetta Stone has been in the British Museum.",
+      "visual": {
+        "label": "In the British Museum ever since",
+        "sub": "More than two centuries",
+        "type": "stat",
+        "value": "1802"
+      }
+    },
+    {
+      "say": "That's more than two centuries in the same museum.",
+      "visual": {
+        "imageQuery": "british museum",
+        "label": "SINCE 1802",
+        "text": "More Than Two Centuries in One Museum",
+        "type": "fact"
+      }
+    },
