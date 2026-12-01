@@ -20,8 +20,21 @@
       "channel": "florah_vista",
       "date": "2026-12-05T17:00:00Z",
       "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "20:00 local, weekend",
       "platform": "instagram",
-      "status": "error"
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmx4d3os3000mtlk3d7tm15sn"
+        }
+      ],
+      "scheduledAt": 1796109299.169748,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
     },
     "youtube-faceless": {
       "error": "upload failed: http://localhost:3000/public/v1/upload: Network Error: Broken pipe (os error 32)",
