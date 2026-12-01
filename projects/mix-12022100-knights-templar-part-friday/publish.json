@@ -1,0 +1,124 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "97484f2a-35ce-454c-bbcf-29337521c1e6",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/hYIOHqJwkY.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "83aba705-2e2e-472b-b278-14903b0d4c46",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/P605hto3ii.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1796115593.857808,
+  "queuedAt": 1796115312.034043,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "One morning in 1307, a king arrested an entire order of knights. Did it curse Friday the 13th?\n\nKing Philip IV owed the Templars large debts. On 13 October 1307 he had them arrested across France. By 1314 their last Grand Master was burned in Paris, but the Friday the 13th curse is a popular story, not proven. Did you think Friday the 13th was unlucky because of the Templars?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#knightstemplar #fridaythe13th #jacquesdemolay #hiddenhistory #medievalhistory\n\nCredits:\nmusic \"scaryscape_voicestringcalling.wav\" by suonho (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/suonho/sounds/58962\nimage \"Hot Havana Night, Castello di Amorosa Winery, Napa Valley, California, USA\" by jimg944 (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/21203533@N00/16882153342\nimage \"Queensland State Emblem, Ceremonial Mace\" by Queensland State Archives (PDM 1.0, https://creativecommons.org/publicdomain/mark/1.0/) https://www.flickr.com/photos/60455048@N02/28545570688\nimage \"<div class='fn'> KENT-3B507F</div>\" by Kent County Council, Jen Jackson, 2015-10-06 14:26:20 (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://commons.wikimedia.org/w/index.php?curid=76702152\nimage \"<div class='fn'> Madonna and Child with Saints Catherine and John the Baptist</div>\" by Giovanni di Agostino (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/deed.en/) https://commons.wikimedia.org/w/index.php?curid=76000512\nimage \"Manuscript Leaf Foliated Initial A\" by themet (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/9087731/manuscript-leaf-with-foliated-initial-from-antiphonary-italian\nimage \"Fountain Beautiful in the Rain , Nurenberg, Germany\" by moonjazz (PDM 1.0, https://creativecommons.org/publicdomain/mark/1.0/) https://www.flickr.com/photos/8398907@N02/4070226931\nimage \"Fire Flame\" by Mohamed Nohassi (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/fire-flame-ZMWBABIUFL\nimage \"Ha",
+      "channel": "florah_vista",
+      "date": "2026-12-07T04:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmx4gujxg000rtlk3ehcc7yae"
+        }
+      ],
+      "scheduledAt": 1796115591.299969,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "On 13 October 1307, King Philip IV of France had the Knights Templar arrested across France; Pope Clement V dissolved the order in 1312 and Jacques de Molay was burned in Paris in 1314. Is that why Friday the 13th is unlucky? Watch Parts 1 and 2 of Hidden History for how the order rose.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#knightstemplar #fridaythe13th #jacquesdemolay #hiddenhistory #medievalhistory #Shorts\n\nCredits:\nmusic \"scaryscape_voicestringcalling.wav\" by suonho (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/suonho/sounds/58962\nimage \"Hot Havana Night, Castello di Amorosa Winery, Napa Valley, California, USA\" by jimg944 (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/21203533@N00/16882153342\nimage \"Queensland State Emblem, Ceremonial Mace\" by Queensland State Archives (PDM 1.0, https://creativecommons.org/publicdomain/mark/1.0/) https://www.flickr.com/photos/60455048@N02/28545570688\nimage \"<div class='fn'> KENT-3B507F</div>\" by Kent County Council, Jen Jackson, 2015-10-06 14:26:20 (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://commons.wikimedia.org/w/index.php?curid=76702152\nimage \"<div class='fn'> Madonna and Child with Saints Catherine and John the Baptist</div>\" by Giovanni di Agostino (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/deed.en/) https://commons.wikimedia.org/w/index.php?curid=76000512\nimage \"Manuscript Leaf Foliated Initial A\" by themet (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/9087731/manuscript-leaf-with-foliated-initial-from-antiphonary-italian\nimage \"Fountain Beautiful in the Rain , Nurenberg, Germany\" by moonjazz (PDM 1.0, https://creativecommons.org/publicdomain/mark/1.0/) https://www.flickr.com/photos/8398907@N02/4070226931\nimage \"Fire Flame\" by Mohamed Nohassi (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/fire-flame-ZMWBABIUFL\nimage \"Harry Houdini Scrapbook [James Hanley Brewing Co. Challenge Letter to Harry Houdini, March 1, 1915]\" by Boston Public Library (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/24029425@N06/4046162067\nimage \"The Temple Church\" by SLR Jester (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/16549191@N00/192685613",
+      "channel": "@the-templars",
+      "date": "2026-12-08T15:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "18:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmx4gulwq000stlk3ygoraifi"
+        }
+      ],
+      "scheduledAt": 1796115593.85779,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "knights templar",
+            "value": "knights templar"
+          },
+          {
+            "label": "friday the 13th 1307",
+            "value": "friday the 13th 1307"
+          },
+          {
+            "label": "jacques de molay",
+            "value": "jacques de molay"
+          },
+          {
+            "label": "king philip iv",
+            "value": "king philip iv"
+          },
+          {
+            "label": "pope clement v",
+            "value": "pope clement v"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "medieval history",
+            "value": "medieval history"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "knightstemplar",
+            "value": "knightstemplar"
+          },
+          {
+            "label": "fridaythe13th",
+            "value": "fridaythe13th"
+          },
+          {
+            "label": "jacquesdemolay",
+            "value": "jacquesdemolay"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "medievalhistory",
+            "value": "medievalhistory"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Knights Templar (Part 3 of 3): Friday the 13th, 1307 #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  },
+  "thumbMedia": {
+    "id": "56db0e7c-ae7c-4f45-b1bb-1bd9b7a6ae2e",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/bvklm6KUb5.jpg"
+  }
+}
