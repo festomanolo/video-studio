@@ -215,21 +215,21 @@
       }
     },
     {
-      "say": "Popular folklore claims the October 1307 arrests made Friday the 13th unlucky.",
+      "say": "You'll often hear that this raid gave Friday the 13th its bad name.",
       "visual": {
         "left": {
           "items": [
-            "1307 raid caused the superstition",
-            "Told today as settled history"
+            "The 1307 raid made the day unlucky",
+            "Told as settled history"
           ],
           "title": "Popular Story"
         },
         "right": {
           "items": [
-            "Popular story rather than proven",
-            "Historians still debate the link"
+            "Not proven",
+            "Historians still debate it"
           ],
-          "title": "What Historians Say"
+          "title": "The Record"
         },
         "title": "The Superstition Question",
         "type": "compare"
