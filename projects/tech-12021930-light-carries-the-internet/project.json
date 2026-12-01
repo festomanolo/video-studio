@@ -1,0 +1,175 @@
+{
+  "caption": "The internet travels as blinks of light through glass thread. #fiberoptics #totalinternalreflection #howtheinternetworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12021930-light-carries-the-internet",
+  "mode": "explainer",
+  "music": {
+    "query": "dreamy ambient electronic shimmer",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The internet is mostly flashes of light, racing through glass.",
+      "visual": {
+        "kicker": "EVERYDAY MAGIC",
+        "subtitle": "Flashes racing through glass",
+        "title": "The Internet Is Light",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Every photo you send becomes blinks: light on, light off, over and over.",
+      "visual": {
+        "items": [
+          {
+            "cue": "photo",
+            "text": "Your photo"
+          },
+          {
+            "cue": "on",
+            "text": "Light on"
+          },
+          {
+            "cue": "off",
+            "text": "Light off"
+          }
+        ],
+        "title": "Your Photo, As Light",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Those blinks race down a thin thread of glass. That's fibre optics.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "blinks",
+            "id": "blinks",
+            "label": "Blinks",
+            "sub": "on, off, on"
+          },
+          {
+            "cue": "glass",
+            "id": "glass",
+            "label": "Glass Thread",
+            "sub": "thin and long"
+          },
+          {
+            "cue": "optics",
+            "id": "name",
+            "label": "Fibre Optics",
+            "sub": "its real name"
+          }
+        ],
+        "title": "Down The Glass",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "But these cables bend and twist around the world. Why doesn't the light leak out?",
+      "visual": {
+        "kicker": "THE PUZZLE",
+        "preset": "globe",
+        "subtitle": "Cables bend, light goes straight",
+        "title": "Why Doesn't It Leak?",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Picture a skipping stone. Thrown low and flat, it bounces instead of sinking.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "flat",
+            "id": "flat",
+            "label": "Low And Flat",
+            "sub": "a gentle angle"
+          },
+          {
+            "cue": "bounces",
+            "id": "bounce",
+            "label": "It Bounces",
+            "sub": "off the surface"
+          },
+          {
+            "cue": "sinking",
+            "id": "sink",
+            "label": "No Sinking",
+            "sub": "stays on top"
+          }
+        ],
+        "title": "A Skipping Stone",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Light does the same inside the glass, bouncing off the walls. That's total internal reflection.",
+      "visual": {
+        "items": [
+          {
+            "cue": "same",
+            "text": "Hits the wall at a low angle"
+          },
+          {
+            "cue": "bouncing",
+            "text": "Bounces back inside"
+          },
+          {
+            "cue": "reflection",
+            "text": "Total internal reflection"
+          }
+        ],
+        "title": "Light Skips Too",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Skip after skip, one fibre carries terabits of data every second.",
+      "visual": {
+        "label": "every second, in one fibre",
+        "sub": "Skip after skip, never leaking",
+        "type": "stat",
+        "value": "TERABITS"
+      }
+    },
+    {
+      "say": "Every video call is light skipping home. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Every Call Is Light",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Your photos travel as blinks of light down threads of glass.\nThe light skips off the glass walls like a stone on a pond, so it never escapes.\nDid you know your video calls were made of light?",
+    "card": {
+      "bottom": "Light skips off the walls of glass threads, carrying terabits every second.",
+      "top": "The internet is mostly flashes of light."
+    },
+    "hashtags": [
+      "#fiberoptics",
+      "#totalinternalreflection",
+      "#howtheinternetworks",
+      "#everydaytech"
+    ],
+    "hook": "The internet is mostly flashes of light. So why doesn't the light leak out of the cable?",
+    "ytDescription": "Your data becomes blinks of light that skip down glass fibres thanks to total internal reflection, and one fibre carries terabits every second. Watch next: how your keyboard predicts your next word.",
+    "ytTags": [
+      "fiber optics explained",
+      "total internal reflection",
+      "how the internet works",
+      "fibre optic cable",
+      "light and data",
+      "everyday tech"
+    ],
+    "ytTitle": "The Internet Is Made of Light (Here's How It Stays in the Cable)"
+  },
+  "style": "glow",
+  "theme": "night",
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
