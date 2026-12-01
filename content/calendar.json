@@ -829,7 +829,7 @@
       "resume": null,
       "retryAfter": 1795874346.137609,
       "slot": "21:00",
-      "status": "failed",
+      "status": "planned",
       "topic": "The Library of Alexandria did not burn in one night",
       "tries": 1
     },
@@ -863,7 +863,7 @@
       "project": "mix-12062100-the-rosetta-stone-one",
       "resume": null,
       "slot": "21:00",
-      "status": "failed",
+      "status": "planned",
       "topic": "The Rosetta Stone: one decree, three scripts",
       "tries": 2
     }
