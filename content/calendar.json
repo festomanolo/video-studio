@@ -324,6 +324,7 @@
       "output": "projects/tech-12040730-how-your-keyboard-predicts/out/tech-12040730-how-your-keyboard-predicts.mp4",
       "project": "tech-12040730-how-your-keyboard-predicts",
       "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How your keyboard predicts your words",
