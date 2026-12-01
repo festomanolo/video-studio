@@ -1,0 +1,116 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "8b049275-5528-4cc6-84f1-9e1e4ed7b4dd",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/HPHUSBw1x4.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "ace88daa-76b5-43b4-aff0-11983f0d9114",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/PDjqWklQeK.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1796104899.989537,
+  "queuedAt": 1796104741.70603,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Four tiny annoyances that sound harmless, until you imagine living with one forever.\n\nShort cables, red lights, sliding socks, a song stuck on one line. Each sounds easy to survive, until it's every day. Which one would break you first?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#wouldyourather #everydaystruggles #relatable #thisorthat #internet",
+      "channel": "florah_vista",
+      "date": "2026-12-02T16:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmx4ah9kv000ctlk3jrt0cfkg"
+        }
+      ],
+      "scheduledAt": 1796104893.741398,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Four small daily annoyances, and you have to keep one of each pair for life. Pick yours, then watch our would-you-rather food edition next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#wouldyourather #everydaystruggles #relatable #thisorthat #internet #Shorts",
+      "channel": "@the-templars",
+      "date": "2026-12-04T15:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "18:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmx4ahefl000dtlk3fkvgmeu6"
+        }
+      ],
+      "scheduledAt": 1796104899.989488,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "would you rather",
+            "value": "would you rather"
+          },
+          {
+            "label": "would you rather everyday",
+            "value": "would you rather everyday"
+          },
+          {
+            "label": "everyday annoyances",
+            "value": "everyday annoyances"
+          },
+          {
+            "label": "this or that",
+            "value": "this or that"
+          },
+          {
+            "label": "relatable dilemmas",
+            "value": "relatable dilemmas"
+          },
+          {
+            "label": "would you rather questions",
+            "value": "would you rather questions"
+          },
+          {
+            "label": "wouldyourather",
+            "value": "wouldyourather"
+          },
+          {
+            "label": "everydaystruggles",
+            "value": "everydaystruggles"
+          },
+          {
+            "label": "relatable",
+            "value": "relatable"
+          },
+          {
+            "label": "thisorthat",
+            "value": "thisorthat"
+          },
+          {
+            "label": "internet",
+            "value": "internet"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Would You Rather: 4 Everyday Annoyances You'd Have to Live With Forever #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  },
+  "thumbMedia": {
+    "id": "c05a8283-4f09-40db-ab64-149df3a78593",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/g1pWXiuyAk.jpg"
+  }
+}
