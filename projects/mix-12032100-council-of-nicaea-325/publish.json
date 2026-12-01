@@ -37,8 +37,13 @@
       "status": "scheduled"
     },
     "youtube-faceless": {
-      "error": "upload failed: http://localhost:3000/public/v1/upload: Network Error: Broken pipe (os error 32)",
+      "caption": "In 325, Emperor Constantine called roughly 300 bishops (tradition says 318) to the Council of Nicaea in what is now Turkey, where they produced the Nicene Creed and agreed a common way to fix the date of Easter. Contrary to the popular myth, Nicaea did not decide which books belong in the Bible; watch more Hidden History episodes on our channel next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#councilofnicaea #nicenecreed #hiddenhistory #earlychurch #historymyth #Shorts\n\nCredits:\nmusic \"Renaissance Strings\" by TheoJT (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/TheoJT/sounds/510806\nimage \"La Bonne Mère\" by decar66 (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/74776159@N00/10613852876\nimage \"Sloping archway\" by Paul Stevenson (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/53496815@N00/259619430\nimage \"Bust of Emperor Caracalla\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/9079640/bust-emperor-caracalla\nimage \"475_efeso_biblioteca_celso\" by queulat00 (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/72378228@N00/6267671863\nimage \"L'arche de Noé (mosaïques de la Chapelle palatine, Palerme)\" by dalbera (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/72746018@N00/7026706823\nimage \"Diary of 494 Sergeant Joseph Cecil Thompson, Gallipoli 1915. Pages eighteen and nineteen.\" by thompsoe (PDM 1.0, https://creativecommons.org/publicdomain/mark/1.0/) https://www.flickr.com/photos/8158623@N05/2142755305\nimage \"724afc7c-5e38-4c6f-ac60-7b0dfb38441d\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6049724/free-public-domain-cc0-photo\nimage \"Floor of Atlantic Pavilion, WWII Memorial\" by A.M. Kuchling (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/44165698@N00/66637196\nimage \"Free open old book photo\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/5906624/photo-image-books-public-domain-free",
+      "channel": "@the-templars",
+      "date": "2026-12-07T15:00:00Z",
       "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "18:00 local, weekday",
       "platform": "youtube",
       "status": "error"
     }
