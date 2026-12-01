@@ -21,3 +21,15 @@
         "type": "hook"
       }
     },
+    {
+      "say": "Start inside your ear. Which is the smallest bone in your whole body?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "Tip of the tailbone",
+          "The stirrup (stapes)",
+          "Pinky toe bone"
+        ],
+        "question": "The smallest bone in the human body?",
+        "type": "quiz"
