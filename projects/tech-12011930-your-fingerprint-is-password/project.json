@@ -113,8 +113,8 @@
       "visual": {
         "items": [
           {
-            "cue": "Passkeys",
-            "text": "Passkeys can be replaced for any app"
+            "cue": "new",
+            "text": "Stolen passkey: make a new one"
           },
           {
             "cue": "changeable",
