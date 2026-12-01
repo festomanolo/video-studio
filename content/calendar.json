@@ -213,9 +213,9 @@
       "output": "projects/tech-12010730-quiz-this-week-magic/out/tech-12010730-quiz-this-week-magic.mp4",
       "project": "tech-12010730-quiz-this-week-magic",
       "resume": null,
-      "retryAfter": 1795874436.837367,
+      "retryAfter": null,
       "slot": "07:30",
-      "status": "making",
+      "status": "ready",
       "topic": "Quiz: this week's magic",
       "tries": 2
     },
