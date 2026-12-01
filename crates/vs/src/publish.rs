@@ -184,6 +184,20 @@ pub struct Video {
     project: Value,
 }
 
+/// Language versions rendered next to a video: `out/<id>-<lang>.mp4` from `project.<lang>.json` (pipeline::write_variants).
+fn variants(v: &Video) -> Vec<Video> {
+    let mut out = Vec::new();
+    for lang in v.project["translations"].as_object().into_iter().flat_map(|m| m.keys()) {
+        let id = format!("{}-{lang}", v.id);
+        let file = v.dir.join("out").join(format!("{id}.mp4"));
+        let project = std::fs::read(v.dir.join(format!("project.{lang}.json"))).ok().and_then(|b| serde_json::from_slice(&b).ok());
+        if let (Some(project), true, false) = (project, file.exists(), v.film) {
+            out.push(Video { id, dir: v.dir.clone(), file, film: false, project });
+        }
+    }
+    out
+}
+
 fn safe_id(s: &str) -> bool {
     !s.is_empty() && s.len() < 120 && s.chars().all(|c| c.is_ascii_alphanumeric() || c == '-' || c == '_')
 }
@@ -632,7 +646,9 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
     let mut all_done = true;
     // the owner's Instagram also gets the feed card (template artwork + large text) as its own image post
     let cards_on = feature_on(&cfg, "cards", account);
-    let mut jobs: Vec<(Value, bool)> = Vec::new();
+    // language versions (`<id>-<lang>.mp4`) go to the same channels, at the same time as the main video
+    let langs = variants(&v);
+    let mut jobs: Vec<(Value, bool, Option<&Video>)> = Vec::new();
     for t in &targets {
         jobs.push((t.clone(), false));
         if cards_on && t["platform"].as_str() == Some("instagram") {
