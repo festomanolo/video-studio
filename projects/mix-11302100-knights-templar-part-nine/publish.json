@@ -1,8 +1,125 @@
 {
   "account": "faceless",
   "attempts": 0,
-  "error": "AutoPost: http://localhost:3000/public/v1/integrations: Connection Failed: Connect error: Connection refused (os error 61)",
-  "nextAttempt": 1796057173.738154,
-  "queuedAt": 1795797967.834908,
-  "status": "failed"
+  "coverMedia": {
+    "id": "8b0f02f0-3e88-4d77-a511-8d34843d8435",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/bpDz8KIG0F.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "e8939083-9d25-4f8b-84a1-3b8a97dbd2b0",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/buXIWdVIqy.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1796108611.33028,
+  "queuedAt": 1796107659.960086,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Before the Knights Templar held vast money, their seal showed two poor knights sharing one horse.\n\nAround 1119 in Jerusalem, Hugh de Payns and a small band of knights (traditionally nine) guarded Christian pilgrims and lived on the Temple Mount in quarters from King Baldwin II. Recognised at the Council of Troyes in 1129 with Bernard of Clairvaux's support, they answered only to the Pope after a papal bull in 1139, setting up Part 2 on their money. What surprised you most about how the Poor…\n\n💬 What do you think? Tell me in the comments 👇\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#knightstemplar #hiddenhistory #medievalhistory #templemount #minidocumentary\n\nCredits:\nimage \"ANCIENT EGYPT entered into the CONTRACT of the ARCH\" by arthur.strathearn (PDM 1.0, https://creativecommons.org/publicdomain/mark/1.0/) https://www.flickr.com/photos/142603527@N02/51698898139\nimage \"Castle Tower at Pena Palace, Sintra, Portugal (54876827882)\" by Dale Cruse - 10M views from San Francisco, CA, USA (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://commons.wikimedia.org/w/index.php?curid=179476944\nimage \"Beni Hasan (I)\" by isawnyu (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/34561917@N04/7746960404\nimage \"Armenian Patriarchate Jerusalem Avney Moreshet c441e7e9\" by Shlomo Rodad (שלמה רודד) (BY 2.5, https://creativecommons.org/licenses/by/2.5/) https://commons.wikimedia.org/wiki/Special:Redirect/page/203224288\nimage \"140828 jerusalem - chain gate to the temple mount PikiWiki Israel\" by Unknown authorUnknown author (BY 2.5, https://creativecommons.org/licenses/by/2.5/) https://commons.wikimedia.org/w/index.php?curid=179664124\nimage \"1395-Santiago de Compostela\" by jl.cernadas (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/38035878@N07/4721661233\nimage \"Manuscript Leaf Foliated Initial A\" by themet (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/9087731/manuscript-leaf-with-foliated-initial-from-antiphonary-italian\nimage \"salisbury cat",
+      "channel": "florah_vista",
+      "date": "2026-12-03T04:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmx4cotaf000htlk3ilydrbqg"
+        }
+      ],
+      "scheduledAt": 1796108605.164888,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Founded around 1119 in Jerusalem by Hugh de Payns and a small band of knights (traditionally nine) to protect Christian pilgrims, the Poor Knights of the Temple of Solomon took their name from Temple Mount quarters granted by King Baldwin II and stamped a seal of two knights riding one horse for poverty and brotherhood. Recognised at the Council of Troyes in 1129 with support from Bernard of Clairvaux and made answerable only to the Pope by a papal bull in 1139, their story continues in Part 2 of Hidden History, where we follow their money.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#knightstemplar #hiddenhistory #medievalhistory #templemount #minidocumentary #Shorts\n\nCredits:\nimage \"ANCIENT EGYPT entered into the CONTRACT of the ARCH\" by arthur.strathearn (PDM 1.0, https://creativecommons.org/publicdomain/mark/1.0/) https://www.flickr.com/photos/142603527@N02/51698898139\nimage \"Castle Tower at Pena Palace, Sintra, Portugal (54876827882)\" by Dale Cruse - 10M views from San Francisco, CA, USA (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://commons.wikimedia.org/w/index.php?curid=179476944\nimage \"Beni Hasan (I)\" by isawnyu (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/34561917@N04/7746960404\nimage \"Armenian Patriarchate Jerusalem Avney Moreshet c441e7e9\" by Shlomo Rodad (שלמה רודד) (BY 2.5, https://creativecommons.org/licenses/by/2.5/) https://commons.wikimedia.org/wiki/Special:Redirect/page/203224288\nimage \"140828 jerusalem - chain gate to the temple mount PikiWiki Israel\" by Unknown authorUnknown author (BY 2.5, https://creativecommons.org/licenses/by/2.5/) https://commons.wikimedia.org/w/index.php?curid=179664124\nimage \"1395-Santiago de Compostela\" by jl.cernadas (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/38035878@N07/4721661233\nimage \"Manuscript Leaf Foliated Initial A\" by themet (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/9087731/manuscript-leaf-with-foliated-initial-from-antiphonary-italian\nimage \"salisbury cathedral, trinity chapel 1225. vertical panorama.\" by seier+seier (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/94852245@N00/5423513738\nimage \"Jacob Holzer Stained-Glass, Window of Light, Central Congregational Church, Providence, RI\" by NateBergin (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://commons.wikimedia.org/w/index.php?curid=164318186\nimage \"Carpenters' Tower along the Fortress Street\" by Horia Varlan (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/10361931@N06/4261395549\nimage \"Secret Parchment\" by Filter Forge (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/93421824@N06/8591591203",
+      "channel": "@the-templars",
+      "date": "2026-12-06T07:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "10:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmx4coy2s000itlk3wulge2ac"
+        }
+      ],
+      "scheduledAt": 1796108611.330212,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "knights templar",
+            "value": "knights templar"
+          },
+          {
+            "label": "poor knights of the temple of solomon",
+            "value": "poor knights of the temple of solomon"
+          },
+          {
+            "label": "hugh de payns",
+            "value": "hugh de payns"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "council of troyes 1129",
+            "value": "council of troyes 1129"
+          },
+          {
+            "label": "bernard of clairvaux",
+            "value": "bernard of clairvaux"
+          },
+          {
+            "label": "medieval history",
+            "value": "medieval history"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "knightstemplar",
+            "value": "knightstemplar"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "medievalhistory",
+            "value": "medievalhistory"
+          },
+          {
+            "label": "templemount",
+            "value": "templemount"
+          },
+          {
+            "label": "minidocumentary",
+            "value": "minidocumentary"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Knights Templar (Part 1 of 3): How Nine Poor Knights Guarded the Road #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  },
+  "thumbMedia": {
+    "id": "897b90cf-7c7c-4186-b307-8ef42f907438",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/zscyCLcv0w.jpg"
+  }
 }
