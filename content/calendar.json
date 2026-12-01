@@ -728,7 +728,7 @@
       "channel": "mix",
       "date": "2026-12-03",
       "engine": "studio",
-      "error": "could not start `antigravity` (is Antigravity installed and on PATH?): No such file or directory (os error 2)",
+      "error": null,
       "facts": "5 original, clean science and nature wordplay jokes (write fresh; keep every setup under 8 words)",
       "format": "jokes",
       "hook": "Never trust an atom. You know why.",
