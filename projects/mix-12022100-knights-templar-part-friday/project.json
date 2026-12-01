@@ -84,21 +84,21 @@
           ],
           "title": "Destroy the Order"
         },
-        "title": "The Crown's Calculation",
+        "title": "The King's Choice",
         "type": "compare"
       }
     },
     {
-      "say": "Yet even a king could not openly rob a religious order.",
+      "say": "Yet you can't arrest monks for being owed money. Philip needed a charge.",
       "visual": {
         "imageQuery": "gothic cathedral arches france",
-        "label": "THE OBSTACLE",
-        "text": "Royal Debt Alone Could Not Justify Arrests",
+        "label": "THE PROBLEM",
+        "text": "Debt Alone Was No Crime",
         "type": "fact"
       }
     },
     {
-      "say": "Philip needed a crime that turned public faith against the knights: heresy.",
+      "say": "He chose the gravest one a religious order could face: heresy.",
       "visual": {
         "imageQuery": "medieval illuminated manuscript parchment",
         "label": "THE ACCUSATION",
