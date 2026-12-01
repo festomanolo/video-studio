@@ -26,14 +26,16 @@ start_all() {
 }
 bad=0
 while true; do
-  if ! up; then
-    for i in $(seq 1 90); do docker info >/dev/null 2>&1 && break; sleep 5; done
-    for c in temporal temporal-postgresql postiz-redis postiz-postgres; do docker start "$c" >/dev/null 2>&1; done
-    sleep 10
-    echo "[$(date)] starting AutoPost"
-    (cd /Volumes/MacX/projects/auto-post && corepack pnpm run --parallel --filter ./apps/backend --filter ./apps/orchestrator --filter ./apps/frontend start) &
-    wait $!
-    echo "[$(date)] AutoPost stopped"
+  if healthy; then
+    bad=0
+  else
+    bad=$((bad + 1))
+    if [ "$bad" -ge 2 ]; then
+      echo "[$(date)] unhealthy (backend:$(listening 3000 && echo up || echo down) frontend:$(listening 4200 && echo up || echo down) orchestrator:$(pgrep -f 'dist/apps/orchestrator/src/main.js' >/dev/null && echo up || echo down)), restarting"
+      stop_all
+      start_all
+      bad=0
+    fi
   fi
   sleep 30
 done
