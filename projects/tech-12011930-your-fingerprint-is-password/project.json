@@ -161,10 +161,10 @@
       "phone security explained",
       "everyday tech"
     ],
-    "ytTitle": "Why Your Fingerprint Is Safe Even Though You Can Never Change It"
+    "ytTitle": "Your Fingerprint Is a Password You Can't Change. Here's Why It's Still Safe"
   },
-  "style": "glow",
-  "theme": "royal",
+  "style": "clean",
+  "theme": "mint",
   "voice": {
     "clone": "fast",
     "timesteps": 10
