@@ -1,0 +1,165 @@
+{
+  "caption": "One small update froze millions of computers in a single morning. #crowdstrike #techoutage #windows #softwareupdate #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12041930-one-line-of-code",
+  "mode": "explainer",
+  "music": {
+    "query": "tense cinematic ambient pulse",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "One update took down airports, banks and hospitals in a single morning.",
+      "visual": {
+        "kicker": "ONE MORNING",
+        "subtitle": "Airports. Banks. Hospitals.",
+        "title": "One Update Broke the World",
+        "type": "title"
+      }
+    },
+    {
+      "say": "In July twenty twenty-four, CrowdStrike sent a routine update to protect Windows computers.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "CrowdStrike",
+            "id": "cs",
+            "label": "CrowdStrike",
+            "sub": "a security company"
+          },
+          {
+            "cue": "update",
+            "id": "update",
+            "label": "Routine Update",
+            "sub": "meant to protect"
+          },
+          {
+            "cue": "Windows",
+            "id": "pcs",
+            "label": "Windows Computers",
+            "sub": "all at once"
+          }
+        ],
+        "title": "July 2024",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "But it hid one tiny flaw, and every computer that installed it crashed.",
+      "visual": {
+        "kicker": "THE MISTAKE",
+        "subtitle": "Install it, and the computer crashes",
+        "title": "One Tiny Flaw",
+        "type": "title"
+      }
+    },
+    {
+      "say": "About eight and a half million Windows machines froze on a blue error screen.",
+      "visual": {
+        "label": "million Windows machines",
+        "sub": "frozen on a blue error screen",
+        "type": "stat",
+        "value": "8.5"
+      }
+    },
+    {
+      "say": "Check-in desks, cash machines and hospital screens went dark at the same moment.",
+      "visual": {
+        "kicker": "THE SAME MOMENT",
+        "preset": "globe",
+        "subtitle": "Airports, banks and hospitals",
+        "title": "Everywhere Went Dark",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Why everywhere at once? Picture a new recipe sent to every kitchen, untasted.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "recipe",
+            "id": "recipe",
+            "label": "New Recipe",
+            "sub": "the update"
+          },
+          {
+            "cue": "kitchen",
+            "id": "kitchens",
+            "label": "Every Kitchen",
+            "sub": "at the same time"
+          },
+          {
+            "cue": "untasted",
+            "id": "untasted",
+            "label": "Nobody Tasted It",
+            "sub": "no early warning"
+          }
+        ],
+        "title": "Like a Recipe Nobody Tasted",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "The fix is simple: taste it in one kitchen first, then roll out slowly.",
+      "visual": {
+        "items": [
+          {
+            "cue": "taste",
+            "text": "Test small"
+          },
+          {
+            "cue": "kitchen",
+            "text": "One kitchen first"
+          },
+          {
+            "cue": "slowly",
+            "text": "Roll out slowly"
+          }
+        ],
+        "title": "The Lesson",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Careful steps keep the whole world running. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Careful Steps Keep the World Running",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "In July 2024, one CrowdStrike update crashed about 8.5 million Windows machines.\nIt went everywhere at once, like a recipe sent to every kitchen before anyone tasted it.\nWould you rather get updates first, or wait until others have tried them?",
+    "card": {
+      "bottom": "A tiny flaw went everywhere at once. Test small, roll out slowly.",
+      "top": "One update took down airports, banks and hospitals in a morning."
+    },
+    "hashtags": [
+      "#crowdstrike",
+      "#techoutage",
+      "#softwareupdate",
+      "#windows",
+      "#everydaytech"
+    ],
+    "hook": "One routine update froze airports, banks and hospitals in a single morning. Here's how.",
+    "ytDescription": "In July 2024, a routine CrowdStrike update crashed about 8.5 million Windows machines in one morning. The lesson: test small, then roll out slowly. Watch next: how your keyboard predicts your next word.",
+    "ytTags": [
+      "crowdstrike outage",
+      "july 2024 outage",
+      "blue screen",
+      "windows crash",
+      "software update",
+      "staged rollout",
+      "everyday tech"
+    ],
+    "ytTitle": "One Tiny Update That Froze Airports, Banks and Hospitals"
+  },
+  "style": "cinematic",
+  "theme": "charcoal",
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
