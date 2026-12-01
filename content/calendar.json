@@ -296,7 +296,7 @@
       "channel": "tech",
       "date": "2026-12-03",
       "engine": "studio",
-      "error": "could not start `antigravity` (is Antigravity installed and on PATH?): No such file or directory (os error 2)",
+      "error": null,
       "facts": "light takes time to travel; Webb sees galaxies as they were 13+ billion years ago; ~1.5 million km away at L2",
       "hook": "This telescope is a time machine.",
       "id": "c0018",
