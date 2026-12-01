@@ -49,6 +49,51 @@ pub fn resolve(target: &str) -> Result<(Project, Paths)> {
     Ok((project, paths))
 }
 
+/// Language versions of a project: project.json `translations` {"sw": {scenes: [{say?, visual?}], social?, caption?, voice?}}
+/// becomes `project.<lang>.json` next to it (id `<id>-<lang>`, so it renders to `out/<id>-<lang>.mp4`). Scenes keep their
+/// order and visuals; `say` is replaced and the given `visual` keys override the original ones. The voice is the
+/// `voice/<lang>.wav` sample unless `voice` says otherwise. Returns the written files.
+pub fn write_variants(target: &str) -> Result<Vec<PathBuf>> {
+    let (_, paths) = resolve(target)?;
+    let file = paths.project_dir.join("project.json");
+    let base: Value = serde_json::from_slice(&std::fs::read(&file)?)?;
+    let mut out = Vec::new();
+    for (lang, tr) in base["translations"].as_object().into_iter().flatten() {
+        anyhow::ensure!(!lang.is_empty() && lang.chars().all(|c| c.is_ascii_lowercase()), "translation key must be a language code like \"sw\": {lang:?}");
+        let scenes = base["scenes"].as_array().cloned().unwrap_or_default();
+        let tr_scenes = tr["scenes"].as_array().cloned().unwrap_or_default();
+        anyhow::ensure!(tr_scenes.len() == scenes.len(), "translations.{lang} has {} scenes, the project has {}", tr_scenes.len(), scenes.len());
+        let mut v = base.clone();
+        v.as_object_mut().unwrap().remove("translations");
+        v["id"] = json!(format!("{}-{lang}", base["id"].as_str().unwrap_or("")));
+        for (s, t) in v["scenes"].as_array_mut().unwrap().iter_mut().zip(&tr_scenes) {
+            if let Some(say) = t.get("say") {
+                s["say"] = say.clone();
+            }
+            for (k, x) in t["visual"].as_object().into_iter().flatten() {
+                s["visual"][k] = x.clone();
+            }
+        }
+        if !v["voice"].is_object() {
+            v["voice"] = json!({});
+        }
+        v["voice"]["sample"] = json!(lang);
+        v["voice"]["lang"] = json!(lang);
+        for (k, x) in tr["voice"].as_object().into_iter().flatten() {
+            v["voice"][k] = x.clone();
+        }
+        for k in ["social", "caption"] {
+            if let Some(x) = tr.get(k) {
+                v[k] = x.clone();
+            }
+        }
+        let dest = paths.project_dir.join(format!("project.{lang}.json"));
+        std::fs::write(&dest, serde_json::to_vec_pretty(&v)?)?;
+        out.push(dest);
+    }
+    Ok(out)
+}
+
 pub fn build(target: &str, engine: Engine, jobs: usize, offline: bool) -> Result<PathBuf> {
     let t0 = Instant::now();
     let (project, paths) = resolve(target)?;
