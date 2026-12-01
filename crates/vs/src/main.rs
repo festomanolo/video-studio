@@ -241,7 +241,7 @@ fn run() -> Result<()> {
         }
         Cmd::Make { project, draft, jobs, concurrency, offline, loudness } => {
             let loudness = parse_lufs(&loudness)?;
-            pipeline::build(&project, engine(draft), jobs, offline)?;
+            let main_secs = timeline_secs(&pipeline::build(&project, engine(draft), jobs, offline)?);
             pipeline::render(&project, &pipeline::RenderOpts { concurrency, draft, frames: None, loudness })?;
             // Language versions (project.json `translations`) render next to it as `<id>-<lang>.mp4`.
             // A failed translation is logged, never fatal: the main video still gets published.
