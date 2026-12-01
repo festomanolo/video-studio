@@ -16,7 +16,9 @@
   "status": "done",
   "targets": {
     "instagram-owner": {
-      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
+      "caption": "Only 1 in 10 people get all three of these everyday tech questions right. Can you?\n\nYour messages swim under the sea. The first computer bug had wings. Your microwave and your Wi-Fi share the same radio waves. How many did you get right before the reveal?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#techquiz #everydaytech #techtrivia #funfacts #EverydayTechMagic\n\nCredits:\nimage \"A clear plastic cup containing a light-colored drink with ice and a lime wedge sits next to a second clear plastic cup filled with a golden amber beverage. Both cups are placed on a dark table surface, with a colorful, vibrant mural featuring leaf patterns in the background and subtle neon lighting adding an atmospheric glow.\" by Alina Kakshapati (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/82168aaae3/",
+      "channel": "_festomanolo",
+      "date": "2026-12-02T16:30:00Z",
       "id": "instagram-owner",
       "platform": "instagram",
       "status": "error"
