@@ -45,7 +45,69 @@
       "kind": "schedule",
       "local": "18:00 local, weekday",
       "platform": "youtube",
-      "status": "error"
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmx45qqr00002tlk34ve5bb2l"
+        }
+      ],
+      "scheduledAt": 1796096937.756381,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "introvert jokes",
+            "value": "introvert jokes"
+          },
+          {
+            "label": "introvert humor",
+            "value": "introvert humor"
+          },
+          {
+            "label": "relatable jokes",
+            "value": "relatable jokes"
+          },
+          {
+            "label": "introvert life",
+            "value": "introvert life"
+          },
+          {
+            "label": "funny shorts",
+            "value": "funny shorts"
+          },
+          {
+            "label": "jokes only introverts get",
+            "value": "jokes only introverts get"
+          },
+          {
+            "label": "introvertjokes",
+            "value": "introvertjokes"
+          },
+          {
+            "label": "introvertlife",
+            "value": "introvertlife"
+          },
+          {
+            "label": "introvertproblems",
+            "value": "introvertproblems"
+          },
+          {
+            "label": "relatablehumor",
+            "value": "relatablehumor"
+          },
+          {
+            "label": "jokes",
+            "value": "jokes"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Jokes Only Introverts Will Get (The Last One Is Too Real) #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
     }
   }
 }
