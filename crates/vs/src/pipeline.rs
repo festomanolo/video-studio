@@ -51,7 +51,7 @@ pub fn resolve(target: &str) -> Result<(Project, Paths)> {
 
 /// Language versions of a project: project.json `translations` {"sw": {scenes: [{say?, visual?}], social?, caption?, voice?}}
 /// becomes `project.<lang>.json` next to it (id `<id>-<lang>`, so it renders to `out/<id>-<lang>.mp4`). Scenes keep their
-/// order and visuals; `say` is replaced and the given `visual` keys override the original ones. The voice is the
+/// order and visuals; `say` is replaced and the given `visual` keys override the original ones. The voice is Chatterbox
 /// `voice/<lang>.wav` sample unless `voice` says otherwise. Returns the written files.
 pub fn write_variants(target: &str) -> Result<Vec<PathBuf>> {
     let (_, paths) = resolve(target)?;
