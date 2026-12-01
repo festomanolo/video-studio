@@ -51,14 +51,14 @@
           {
             "cue": "saves",
             "id": "touch",
-            "label": "Your Finger",
-            "sub": "touches the sensor"
+            "label": "Your Touch",
+            "sub": "ridges on the sensor"
           },
           {
-            "cue": "sensor",
-            "id": "sensor",
-            "label": "Phone Sensor",
-            "sub": "skips camera photos"
+            "cue": "ridges",
+            "id": "points",
+            "label": "Ridge Points",
+            "sub": "where lines split and end"
           },
           {
             "cue": "picture",
