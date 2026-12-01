@@ -10,6 +10,30 @@
     "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/tZcDxIEZy2.mp4"
   },
   "nextAttempt": 0,
+  "publishedAt": 1796104529.246502,
   "queuedAt": 1796104376.93324,
-  "status": "pending"
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "Your keyboard is quietly learning how you talk. Here's where it keeps what it learns.\n\nEvery word you pick teaches your keyboard what usually comes next. The guessing happens on your phone, and your own slang lands in a personal dictionary. What word does your keyboard always guess wrong?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#predictivetext #smartphonekeyboard #autocorrect #howitworks #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-05T17:00:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "20:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmx4a9g0k000btlk35sb7ax4x"
+        }
+      ],
+      "scheduledAt": 1796104529.246475,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
 }
