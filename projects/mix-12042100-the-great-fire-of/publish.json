@@ -45,7 +45,81 @@
       "kind": "schedule",
       "local": "18:00 local, weekday",
       "platform": "youtube",
-      "status": "error"
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmx4h8vs1000vtlk3f7sassba"
+        }
+      ],
+      "scheduledAt": 1796116259.904727,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "great fire of london",
+            "value": "great fire of london"
+          },
+          {
+            "label": "great fire of london 1666",
+            "value": "great fire of london 1666"
+          },
+          {
+            "label": "pudding lane",
+            "value": "pudding lane"
+          },
+          {
+            "label": "old st pauls cathedral",
+            "value": "old st pauls cathedral"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "fire insurance history",
+            "value": "fire insurance history"
+          },
+          {
+            "label": "london history",
+            "value": "london history"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "greatfireoflondon",
+            "value": "greatfireoflondon"
+          },
+          {
+            "label": "puddinglane",
+            "value": "puddinglane"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "london1666",
+            "value": "london1666"
+          },
+          {
+            "label": "minidocumentary",
+            "value": "minidocumentary"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "The Great Fire of London, 1666: Roughly 13,000 Houses Lost, Only 6 Recorded Deaths #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
     }
+  },
+  "thumbMedia": {
+    "id": "4476eef6-50e6-456c-b653-8777931bda45",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/AllNMC9mqS.jpg"
   }
 }
