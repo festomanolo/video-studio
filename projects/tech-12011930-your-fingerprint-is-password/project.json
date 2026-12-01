@@ -5,7 +5,7 @@
   "id": "tech-12011930-your-fingerprint-is-password",
   "mode": "explainer",
   "music": {
-    "query": "warm ambient electronic minimal",
+    "query": "calm minimal electronic",
     "volume": 0.08
   },
   "scenes": [
@@ -13,8 +13,8 @@
       "say": "You can change a password. You can't change your finger.",
       "visual": {
         "kicker": "EVERYDAY MAGIC",
-        "subtitle": "How your phone protects your touch",
-        "title": "The Key You Keep Forever",
+        "subtitle": "Your fingerprint",
+        "title": "The Password You Can't Change",
         "type": "title"
       }
     },
