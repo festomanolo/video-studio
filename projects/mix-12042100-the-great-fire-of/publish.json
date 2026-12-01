@@ -13,7 +13,7 @@
       "status": "error"
     },
     "youtube-faceless": {
-      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
+      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: Network Error: Broken pipe (os error 32)",
       "id": "youtube-faceless",
       "platform": "youtube",
       "status": "error"
