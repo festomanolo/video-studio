@@ -23,16 +23,12 @@
       "visual": {
         "items": [
           {
-            "cue": "website",
-            "text": "Websites get breached all the time"
+            "cue": "leaked",
+            "text": "Password leaks: make a new one"
           },
           {
-            "cue": "thieves",
-            "text": "Stolen passwords can always be reset"
-          },
-          {
-            "cue": "fingerprint",
-            "text": "Your real finger can never be swapped"
+            "cue": "life",
+            "text": "Finger leaks: stuck for life"
           }
         ],
         "title": "Why A Finger Leak Scares Us",
