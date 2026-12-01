@@ -848,6 +848,7 @@
       "job": "j1a2336a3dce",
       "mode": "trend",
       "planned": true,
+      "project": "mix-12051200-quiz-human-body-myths",
       "slot": "12:00",
       "status": "planned",
       "topic": "Quiz: human body myths"
