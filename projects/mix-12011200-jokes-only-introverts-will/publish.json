@@ -16,7 +16,9 @@
   "status": "done",
   "targets": {
     "instagram-faceless": {
-      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
+      "caption": "If you've ever pretended to be on a call to dodge someone, these five jokes will feel personal.\n\nOne introvert's whole day, told in five tiny jokes. The ending is everyone's favourite kind of text. Which joke is secretly about you?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#introvertjokes #introvertlife #introvertproblems #relatablehumor #jokes",
+      "channel": "florah_vista",
+      "date": "2026-12-01T04:30:00Z",
       "id": "instagram-faceless",
       "platform": "instagram",
       "status": "error"
