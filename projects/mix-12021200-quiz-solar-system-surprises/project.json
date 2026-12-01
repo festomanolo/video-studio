@@ -1,0 +1,128 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "starry night sky milky way",
+  "caption": "The hottest planet isn't Mercury.Mars hides a giant. The Sun swallows Earths by the million. How many did you get? #spacequiz #solarsystem #astronomyfacts #triviatime",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12021200-quiz-solar-system-surprises",
+  "mode": "trend",
+  "music": {
+    "query": "playful ambient space electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Only one in ten get all three right.",
+      "visual": {
+        "emoji": "🪐",
+        "text": "Only 1 in 10 get all 3 right",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "First one. Which planet is the hottest in our solar system?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "Mercury",
+          "Venus",
+          "Mars"
+        ],
+        "question": "Which planet is the hottest?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Not Mercury. It's Venus, at about four hundred sixty-five degrees Celsius. Its thick carbon dioxide atmosphere traps the heat like a lid.",
+      "visual": {
+        "label": "Venus, the hottest planet",
+        "sub": "a thick carbon dioxide atmosphere traps the heat",
+        "type": "stat",
+        "value": "465°C"
+      }
+    },
+    {
+      "say": "Next. Where is the biggest volcano in the whole solar system?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "Earth",
+          "Mars",
+          "Venus"
+        ],
+        "question": "Where is the biggest volcano?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "On Mars! Olympus Mons rises about twenty-two kilometers. That's nearly three Mount Everests, stacked.",
+      "visual": {
+        "label": "Olympus Mons on Mars",
+        "sub": "nearly 3 times as tall as Everest",
+        "type": "stat",
+        "value": "22 km"
+      }
+    },
+    {
+      "say": "Last one, and it's the hardest. How many Earths could fit inside the Sun?",
+      "visual": {
+        "answer": 2,
+        "countdown": 3,
+        "options": [
+          "About 1,300",
+          "About 130,000",
+          "About 1.3 million"
+        ],
+        "question": "How many Earths fit inside the Sun?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "About one point three million. Next to the Sun, our whole world is a grain of sand.",
+      "visual": {
+        "label": "Earths could fit inside the Sun",
+        "sub": "our planet is a grain of sand beside it",
+        "type": "stat",
+        "value": "1.3 million"
+      }
+    },
+    {
+      "say": "So, are you the one in ten? Tell us your score, and follow for more space surprises.",
+      "visual": {
+        "cta": "Follow for more space surprises",
+        "title": "Are you the 1 in 10?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "The hottest planet isn't Mercury.\nMars hides a volcano nearly three Everests tall.\nAnd the Sun could swallow about 1.3 million Earths.\nWhich answer surprised you most?",
+    "hashtags": [
+      "#spacequiz",
+      "#solarsystem",
+      "#astronomyfacts",
+      "#triviatime"
+    ],
+    "hook": "Only 1 in 10 people get all three of these solar system questions right. Can you?",
+    "ytDescription": "Three quick questions about the hottest planet, the biggest volcano in the solar system and just how huge the Sun really is. Test yourself, then watch our next quiz for more surprising facts.",
+    "ytTags": [
+      "solar system quiz",
+      "space trivia",
+      "hottest planet",
+      "Olympus Mons",
+      "how many Earths fit in the Sun",
+      "astronomy facts"
+    ],
+    "ytTitle": "3 Solar System Questions Only 1 in 10 Get Right"
+  },
+  "style": "bold",
+  "theme": "aurora",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
