@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "b1ad6afb-4f72-4c43-beea-96bac955a296",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/kIaUexuV11.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "26304568-4e34-469f-bbc0-fb891345105d",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/K55bSVw6l3.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1796112696.882772,
+  "queuedAt": 1796112451.809035,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "The internet is mostly flashes of light. So why doesn't the light leak out of the cable?\n\nYour photos travel as blinks of light down threads of glass. The light skips off the glass walls like a stone on a pond, so it never escapes. Did you know your video calls were made of light?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#fiberoptics #totalinternalreflection #howtheinternetworks #everydaytech #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-05T07:00:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "10:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmx4f4ika000ptlk3cpybv3ua"
+        }
+      ],
+      "scheduledAt": 1796112696.882762,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
