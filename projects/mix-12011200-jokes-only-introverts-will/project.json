@@ -39,3 +39,11 @@
         "text": "The Phone Rang. I Waited It Out.",
         "type": "fact"
       }
+    },
+    {
+      "hold": 4.6,
+      "say": "Noon. Someone knocked without texting first. I'm still lying on the floor, waiting for them to leave.",
+      "visual": {
+        "imageQuery": "front door wooden house",
+        "label": "NOON",
+        "text": "An Unannounced Knock",
