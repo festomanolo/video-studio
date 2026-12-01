@@ -1,7 +1,40 @@
 {
-  "attempts": 0,
-  "error": "AutoPost: http://localhost:3000/public/v1/integrations: Connection Failed: Connect error: Connection refused (os error 61)",
-  "nextAttempt": 1796053392.830998,
-  "queuedAt": 1795793908.389843,
-  "status": "failed"
+  "account": "owner",
+  "attempts": 1,
+  "coverMedia": {
+    "id": "f3d3daa2-82f4-49f7-9efc-ac4441ae77ba",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/g7dylxuuTP.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "e7dcb54a-8d62-4cef-b37d-420c4b00a37a",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/oWa7X2YsZ0.mp4"
+  },
+  "nextAttempt": 1796108259.030362,
+  "publishedAt": 1796108703.763047,
+  "queuedAt": 1796106969.155579,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "The hardest part of learning tech has nothing to do with how smart you are.\n\nPolished apps hide every messy mistake, making builders look born knowing it all. In reality, everyone starts at zero, learning like a new cook burning toast before baking a cake. What is one tech skill you have always wanted to try?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#startatzero #techforbeginners #codingmindset #startlearning #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-07T16:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmx4cqxew000jtlk3utwh8jb8"
+        }
+      ],
+      "scheduledAt": 1796108703.763018,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
 }
