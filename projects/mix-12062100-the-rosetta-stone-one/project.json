@@ -118,3 +118,23 @@
       "say": "That town gave the stone the name we still use today.",
       "visual": {
         "imageQuery": "rosetta stone british museum",
+        "label": "THE NAME",
+        "text": "Rosetta Town → Rosetta Stone",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Finding it was one thing. Reading it was a different problem entirely.",
+      "visual": {
+        "imageQuery": "egyptian hieroglyphs papyrus",
+        "label": "THE PROBLEM",
+        "text": "Found, but Not Yet Read",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "And before anyone could read it, the stone found a new home.",
+      "visual": {
+        "kicker": "HIDDEN HISTORY · CHAPTER 3",
+        "subtitle": "The British Museum, 1802",
+        "title": "A New Home",
