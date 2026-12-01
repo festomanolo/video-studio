@@ -38,3 +38,23 @@
         "title": "One Decree",
         "type": "title"
       }
+    },
+    {
+      "say": "It was carved in 196 BC, more than two thousand years ago.",
+      "visual": {
+        "label": "The decree is carved in stone",
+        "sub": "More than two thousand years ago",
+        "type": "stat",
+        "value": "196 BC"
+      }
+    },
+    {
+      "say": "And that one decree was written out not once, but three times.",
+      "visual": {
+        "imageQuery": "ancient inscription carved stone close up",
+        "label": "ONE TEXT",
+        "text": "The Same Decree, Written Three Times",
+        "type": "fact"
+      }
+    },
+    {
