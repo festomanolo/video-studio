@@ -101,3 +101,55 @@
           },
           {
             "cue": "slang",
+            "text": "Slang only you say"
+          },
+          {
+            "cue": "fixing",
+            "text": "No more fixing them"
+          }
+        ],
+        "title": "Your Personal Dictionary",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Every message makes it more you. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Every Message Makes It More You",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Every word you pick teaches your keyboard what usually comes next.\nThe guessing happens on your phone, and your own slang lands in a personal dictionary.\nWhat word does your keyboard always guess wrong?",
+    "card": {
+      "bottom": "It guesses your next word on your phone and saves your slang as its own.",
+      "top": "Your keyboard is quietly learning how you talk."
+    },
+    "hashtags": [
+      "#predictivetext",
+      "#smartphonekeyboard",
+      "#autocorrect",
+      "#howitworks",
+      "#everydaytech"
+    ],
+    "hook": "Your keyboard is quietly learning how you talk. Here's where it keeps what it learns.",
+    "ytDescription": "Your phone's keyboard learns which words you usually type next, using a language model that runs right on your phone. Watch next: why your phone battery behaves the way it does.",
+    "ytTags": [
+      "predictive text",
+      "how keyboard predictions work",
+      "on-device language model",
+      "personal dictionary",
+      "autocorrect explained",
+      "everyday tech"
+    ],
+    "ytTitle": "How Your Keyboard Predicts Your Next Word"
+  },
+  "style": "tech",
+  "theme": "studio",
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
