@@ -236,16 +236,34 @@
       }
     },
     {
-      "say": "Historians still debate that link; it remains a popular story, not proven fact.",
+      "say": "Here's the plain answer: it's a popular story, not a proven fact.",
       "visual": {
         "imageQuery": "old parchment books library",
-        "label": "HISTORIANS DEBATE",
-        "text": "A Popular Story Rather Than Proven Fact",
+        "label": "MYTH CHECK",
+        "text": "A Popular Story, Not Proven",
         "type": "fact"
       }
     },
     {
-      "say": "What truly survived King Philip's fire are stone Templar buildings and enduring legends.",
+      "say": "Historians still debate the link, so enjoy it as legend, not history.",
+      "visual": {
+        "imageQuery": "candle old manuscript dark",
+        "label": "HISTORIANS DEBATE",
+        "text": "Legend, Not History",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So what did survive the Templars? Their buildings, still standing in stone today.",
+      "visual": {
+        "imageQuery": "templar church stone round",
+        "label": "WHAT SURVIVES",
+        "text": "Templar Buildings Still Stand",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "And their legends, which have outlived the order by centuries.",
       "visual": {
         "items": [
           {
