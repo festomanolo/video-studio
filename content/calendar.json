@@ -253,7 +253,7 @@
       "resume": null,
       "retryAfter": null,
       "slot": "07:30",
-      "status": "making",
+      "status": "ready",
       "topic": "How tap-to-pay works",
       "tries": 2
     },
