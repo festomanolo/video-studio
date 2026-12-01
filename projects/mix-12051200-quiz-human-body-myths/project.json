@@ -9,3 +9,15 @@
   "id": "mix-12051200-quiz-human-body-myths",
   "mode": "trend",
   "music": {
+    "query": "upbeat playful electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "How many senses do you really have? It is not five.",
+      "visual": {
+        "emoji": "🧠",
+        "text": "YOU HAVE MORE THAN 5 SENSES",
+        "type": "hook"
+      }
+    },
