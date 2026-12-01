@@ -7,7 +7,7 @@ use crate::project::*;
 use crate::tts::{Engine, Voice};
 use crate::util::{self, log};
 use anyhow::{bail, Context, Result};
-use serde_json::Value;
+use serde_json::{json, Value};
 use std::path::{Path, PathBuf};
 use std::process::Command;
 use std::time::Instant;
