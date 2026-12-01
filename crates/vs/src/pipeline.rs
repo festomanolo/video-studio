@@ -78,6 +78,7 @@ pub fn write_variants(target: &str) -> Result<Vec<PathBuf>> {
             v["voice"] = json!({});
         }
         // Chatterbox Multilingual (has a language setting) sounded better than VoxCPM2 for Swahili in a side-by-side test.
+        v["voice"]["engine"] = json!("chatterbox");
         v["voice"]["sample"] = json!(lang);
         v["voice"]["lang"] = json!(lang);
         for (k, x) in tr["voice"].as_object().into_iter().flatten() {
