@@ -151,15 +151,15 @@
       "#howitworks",
       "#everydaytech"
     ],
-    "hook": "You can reset a leaked password in seconds, so why is touching your fingerprint sensor safe?",
-    "ytDescription": "Your phone sensor never stores a picture of your finger, only a local math template that unlocks replaceable passkeys like keys inside a home safe. Paired with a changeable PIN in your head, your accounts stay replaceable even though your finger never changes. Subscribe and watch our next everyday tech explainer on the channel.",
+    "hook": "You can change a password. You can't change your finger. So why is unlocking with it safe?",
+    "ytDescription": "Your fingerprint sensor never stores a picture, only a math template that stays on your phone and unlocks passkeys you can replace. Watch next: more of the magic hiding in your everyday tech.",
     "ytTags": [
       "fingerprint sensor",
       "how passkeys work",
-      "passkeys and pin",
-      "math template",
-      "everyday tech",
-      "how tech works"
+      "passkey and pin",
+      "fingerprint math template",
+      "phone security explained",
+      "everyday tech"
     ],
     "ytTitle": "Why Your Fingerprint Is Safe Even Though You Can Never Change It"
   },
