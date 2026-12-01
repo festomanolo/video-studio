@@ -32,25 +32,16 @@
       }
     },
     {
-      "say": "Striking everywhere at dawn meant no Templar house could warn its neighbors.",
-      "visual": {
-        "label": "October 1307 at dawn",
-        "sub": "One coordinated arrest across France",
-        "type": "stat",
-        "value": "13th"
-      }
-    },
-    {
-      "say": "Proud knights of the order suddenly woke up in chains.",
+      "say": "Striking everywhere at once left no time for a warning to travel.",
       "visual": {
         "imageQuery": "medieval stone fortress iron gate",
-        "label": "DAWN SWEEP",
-        "text": "The Order Seized Without Warning",
+        "label": "ONE COORDINATED MOVE",
+        "text": "No Time for a Warning",
         "type": "fact"
       }
     },
     {
-      "say": "King Philip the Fourth planned the sweep carefully so nobody could resist.",
+      "say": "The order came from the top: King Philip the Fourth of France.",
       "visual": {
         "items": [
           {
