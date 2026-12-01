@@ -78,3 +78,23 @@
         "type": "bullets"
       }
     },
+    {
+      "say": "Three scripts saying one thing. Centuries later, that repetition would become a gift.",
+      "visual": {
+        "imageQuery": "egyptian hieroglyphs wall",
+        "label": "WHY IT MATTERS",
+        "text": "Repetition Became the Clue",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "But a gift is useless until someone finds it.",
+      "visual": {
+        "kicker": "HIDDEN HISTORY · CHAPTER 2",
+        "subtitle": "Egypt, 1799",
+        "title": "Found by Soldiers",
+        "type": "title"
+      }
+    },
+    {
+      "say": "In 1799, French soldiers came across the stone in Egypt.",
