@@ -841,7 +841,7 @@
       "resume": null,
       "retryAfter": null,
       "slot": "21:00",
-      "status": "making",
+      "status": "ready",
       "topic": "The Library of Alexandria did not burn in one night",
       "tries": 1
     },
