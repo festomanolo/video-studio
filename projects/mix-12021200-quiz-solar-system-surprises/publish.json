@@ -109,5 +109,9 @@
       },
       "status": "scheduled"
     }
+  },
+  "thumbMedia": {
+    "id": "1f413332-2d5f-448f-9c04-203bb9e0e535",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/f8E19xcdNm.jpg"
   }
 }
