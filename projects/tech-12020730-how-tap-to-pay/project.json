@@ -138,3 +138,38 @@
         "cta": "Follow for the magic hiding in your everyday tech",
         "title": "Tiny Card, Big Magic",
         "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "The card machine powers your card through the air, but only within about 4 cm.\nEvery tap sends a brand-new code that works once, so a copy is useless.\nDid you know your card had no battery?",
+    "card": {
+      "bottom": "The machine powers it, and every tap sends a code that works only once.",
+      "top": "Your bank card has no battery, yet it talks to the machine."
+    },
+    "hashtags": [
+      "#tapandpay",
+      "#contactless",
+      "#nfc",
+      "#howitworks",
+      "#everydaytech"
+    ],
+    "hook": "Your bank card has no battery, yet it talks to the card machine. So where does the power come from?",
+    "ytDescription": "Your card is powered by the card machine's invisible field, which only reaches about four centimetres, and every tap sends a one-time code called a token. Watch next: more of the magic hiding in your everyday tech.",
+    "ytTags": [
+      "how tap to pay works",
+      "contactless payment explained",
+      "nfc explained",
+      "how contactless cards work",
+      "payment tokens",
+      "everyday tech"
+    ],
+    "ytTitle": "Your Bank Card Has No Battery. So How Does Tap-to-Pay Work?"
+  },
+  "style": "glow",
+  "theme": "royal",
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
