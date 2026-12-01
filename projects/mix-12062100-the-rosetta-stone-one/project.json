@@ -279,3 +279,24 @@
       "#ancientegypt",
       "#minidocumentary"
     ],
+    "hook": "Egypt's lost writing wasn't unlocked by a royal secret. It was a decree about taxes.",
+    "ytDescription": "Carved in 196 BC, the Rosetta Stone repeats one tax-relief decree in hieroglyphic, Demotic and ancient Greek, and Champollion used the Greek as his guide to announce the decipherment of hieroglyphs in 1822. Watch more Hidden History episodes on our channel next.",
+    "ytTags": [
+      "rosetta stone",
+      "hieroglyphs",
+      "champollion",
+      "demotic",
+      "ancient egypt",
+      "british museum",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "The Rosetta Stone: How a Tax Decree Unlocked Egypt's Lost Writing"
+  },
+  "style": "editorial",
+  "theme": "wall",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
