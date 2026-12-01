@@ -1,13 +1,24 @@
 {
   "account": "faceless",
-  "attempts": 12,
-  "error": "upload failed: http://localhost:3000/public/v1/upload: Network Error: Broken pipe (os error 32) | upload failed: http://localhost:3000/public/v1/upload: Network Error: Broken pipe (os error 32)",
-  "nextAttempt": 1795809137.744834,
-  "queuedAt": 1795777844.588784,
-  "status": "failed",
+  "attempts": 1,
+  "coverMedia": {
+    "id": "2f02046b-12e9-4b87-8c60-95bdd39f1f38",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/xaFjivwR0r.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "9dbdae75-d826-49d5-a39b-1571d3dfe487",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/xoPtjKgzoE.mp4"
+  },
+  "nextAttempt": 1796107878.88387,
+  "publishedAt": 1796109304.855215,
+  "queuedAt": 1796106952.961074,
+  "status": "done",
   "targets": {
     "instagram-faceless": {
-      "error": "upload failed: http://localhost:3000/public/v1/upload: Network Error: Broken pipe (os error 32)",
+      "caption": "Most people think the Council of Nicaea chose the books of the Bible in 325, until they check the record.\n\nEmperor Constantine gathered roughly 300 bishops in what is now Turkey to unite a divided early Church, not to pick Bible books. They produced the Nicene Creed and agreed a common way to fix the date of Easter, while the popular Bible story is a myth. Had you heard the myth that Nicaea chose the books of the Bible?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#councilofnicaea #nicenecreed #hiddenhistory #earlychurch #historymyth\n\nCredits:\nmusic \"Renaissance Strings\" by TheoJT (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/TheoJT/sounds/510806\nimage \"La Bonne Mère\" by decar66 (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/74776159@N00/10613852876\nimage \"Sloping archway\" by Paul Stevenson (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/53496815@N00/259619430\nimage \"Bust of Emperor Caracalla\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/9079640/bust-emperor-caracalla\nimage \"475_efeso_biblioteca_celso\" by queulat00 (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/72378228@N00/6267671863\nimage \"L'arche de Noé (mosaïques de la Chapelle palatine, Palerme)\" by dalbera (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/72746018@N00/7026706823\nimage \"Diary of 494 Sergeant Joseph Cecil Thompson, Gallipoli 1915. Pages eighteen and nineteen.\" by thompsoe (PDM 1.0, https://creativecommons.org/publicdomain/mark/1.0/) https://www.flickr.com/photos/8158623@N05/2142755305\nimage \"724afc7c-5e38-4c6f-ac60-7b0dfb38441d\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6049724/free-public-domain-cc0-photo\nimage \"Floor of Atlantic Pavilion, WWII Memorial\" by A.M. Kuchling (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/44165698@N00/66637196\n",
+      "channel": "florah_vista",
+      "date": "2026-12-05T17:00:00Z",
       "id": "instagram-faceless",
       "platform": "instagram",
       "status": "error"
