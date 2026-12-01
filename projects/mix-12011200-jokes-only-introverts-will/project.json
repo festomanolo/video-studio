@@ -113,3 +113,12 @@
       "funny shorts",
       "jokes only introverts get"
     ],
+    "ytTitle": "Jokes Only Introverts Will Get (The Last One Is Too Real)"
+  },
+  "style": "bold",
+  "theme": "aurora",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
