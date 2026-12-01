@@ -57,3 +57,63 @@
     },
     {
       "say": "Would you rather have a sock that slowly slides off inside your shoe, or a tiny pebble you can never find?",
+      "visual": {
+        "a": "Sock slowly sliding off",
+        "b": "Pebble you can't find",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Those live in your shoe. The last one lives in your head.",
+      "visual": {
+        "imageQuery": "person thinking hallway home",
+        "label": "FINAL ROUND",
+        "text": "This One Lives in Your Head",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Would you rather forget why you walked into every room, or have one line of a song stuck on repeat?",
+      "visual": {
+        "a": "Forget why you walked in",
+        "b": "One song line on repeat",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Harmless, right? Now picture all four on the same Monday. Which one breaks you first?",
+      "visual": {
+        "cta": "Comment your picks below 👇",
+        "title": "WHICH BREAKS YOU?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Short cables, red lights, sliding socks, a song stuck on one line.\nEach sounds easy to survive, until it's every day.\nWhich one would break you first?",
+    "hashtags": [
+      "#wouldyourather",
+      "#everydaystruggles",
+      "#relatable",
+      "#thisorthat"
+    ],
+    "hook": "Four tiny annoyances that sound harmless, until you imagine living with one forever.",
+    "ytDescription": "Four small daily annoyances, and you have to keep one of each pair for life. Pick yours, then watch our would-you-rather food edition next.",
+    "ytTags": [
+      "would you rather",
+      "would you rather everyday",
+      "everyday annoyances",
+      "this or that",
+      "relatable dilemmas",
+      "would you rather questions"
+    ],
+    "ytTitle": "Would You Rather: 4 Everyday Annoyances You'd Have to Live With Forever"
+  },
+  "style": "bold",
+  "template": "wyr",
+  "theme": "sunset",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
