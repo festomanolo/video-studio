@@ -31,12 +31,21 @@
             "text": "Finger leaks: stuck for life"
           }
         ],
-        "title": "Why A Finger Leak Scares Us",
+        "title": "The Scary Part",
         "type": "bullets"
       }
     },
     {
-      "say": "They can't, because the sensor never saves a picture of your finger.",
+      "say": "Here's the good news: the sensor never keeps a picture of your finger.",
+      "visual": {
+        "label": "pictures of your finger kept",
+        "sub": "Only math gets stored",
+        "type": "stat",
+        "value": "0"
+      }
+    },
+    {
+      "say": "It saves a math template instead, a list of where your ridges split and end.",
       "visual": {
         "nodes": [
           {
