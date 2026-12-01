@@ -1,7 +1,15 @@
 {
   "account": "owner",
   "attempts": 2,
-  "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
+  "coverMedia": {
+    "id": "193860de-e3a9-4e5c-aef6-80f6c975ccef",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/4jyutnnC0f.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "c056e4a2-3be5-4420-b67f-6808f6096f79",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/5uB5J4Qj8T.mp4"
+  },
   "nextAttempt": 1796100225.647779,
   "queuedAt": 1796098051.862618,
   "status": "retry",
