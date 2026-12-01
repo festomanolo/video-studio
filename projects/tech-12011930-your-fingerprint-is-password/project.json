@@ -74,19 +74,10 @@
     {
       "say": "Think of your phone as a key cabinet. Your finger only opens the cabinet.",
       "visual": {
-        "label": "template, not a picture",
-        "sub": "Ridge turns and gaps mapped on your phone",
-        "type": "stat",
-        "value": "MATH"
-      }
-    },
-    {
-      "say": "That math template stays offline. Picture your phone as a home safe.",
-      "visual": {
-        "kicker": "LOCKED AT HOME",
+        "kicker": "THE TRICK",
         "preset": "orbit",
-        "subtitle": "Your math template never goes online",
-        "title": "Your Personal Safe",
+        "subtitle": "Your finger opens it. It never leaves.",
+        "title": "A Key Cabinet",
         "type": "scene3d"
       }
     },
