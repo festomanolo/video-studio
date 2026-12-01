@@ -49,7 +49,7 @@
       "visual": {
         "nodes": [
           {
-            "cue": "can't",
+            "cue": "saves",
             "id": "touch",
             "label": "Your Finger",
             "sub": "touches the sensor"
