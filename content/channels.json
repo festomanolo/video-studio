@@ -37,14 +37,6 @@
       "color": "#ff9f5a",
       "engine": "studio",
       "format": "vertical",
-      "language": "English",
-      "agent": "antigravity",
-      "slots": [
-        "12:00",
-        "21:00"
-      ],
-      "options": {},
-      "brief": "CHANNEL: faceless entertainment for everyone: jokes, quizzes, would-you-rather, surprising facts, short stories and mini documentaries. Hook in the first 1.5 s. 15-35 s for trend formats, 60-90 s for documentaries. Write everything fresh: never copy jokes, posts or comments from anywhere. Keep it kind: no jokes about religion, ethnicity, disability or real private people. Use ONLY the facts given; invent no numbers, names or dates. Caption with 3-5 hashtags and a question that invites comments. Fill project.json `social` {hook, caption, hashtags, ytTitle, ytDescription, ytTags} (see make-video SKILL): hook under 110 chars with a curiosity gap, caption = 1-3 short lines then one comment-inviting question, 4-5 specific hashtags, no copied text. SERIES 'Hidden History' (21:00): documentary narrator, calm and curious, 60-90 s, 9-11 scenes. Open with the surprising fact in under 3 s, then context, then the little-known detail, then a closing line that raises one question. Multi-part stories say 'Part n of N' in the title and on the first scene and end with a teaser for the next part. Where a popular story is a myth, say so plainly. Stick strictly to the facts listed; if a claim is debated, say 'historians debate'.",
       "formats": [
         "jokes",
         "quiz",
