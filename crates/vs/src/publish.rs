@@ -650,16 +650,22 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
     let langs = variants(&v);
     let mut jobs: Vec<(Value, bool, Option<&Video>)> = Vec::new();
     for t in &targets {
-        jobs.push((t.clone(), false));
+        jobs.push((t.clone(), false, None));
+        for var in &langs {
+            let mut l = t.clone();
+            l["base"] = t["id"].clone();
+            l["id"] = json!(format!("{}-{}", t["id"].as_str().unwrap_or("target"), &var.id[v.id.len() + 1..]));
+            jobs.push((l, false, Some(var)));
+        }
         if cards_on && t["platform"].as_str() == Some("instagram") {
             let mut c = t.clone();
             c["id"] = json!(format!("{}-card", t["id"].as_str().unwrap_or("instagram")));
-            jobs.push((c, true));
+            jobs.push((c, true, None));
         }
     }
     let mut chosen: Vec<(String, f64)> = Vec::new(); // slots this run already gave to a channel
-    for (t, is_card) in &jobs {
-        let is_card = *is_card;
+    for (t, is_card, var) in &jobs {
+        let (is_card, var) = (*is_card, *var);
         let tid = t["id"].as_str().unwrap_or("target").to_string();
         let platform = t["platform"].as_str().unwrap_or("instagram").to_string();
         if state["targets"][&tid]["status"] == "scheduled" {
