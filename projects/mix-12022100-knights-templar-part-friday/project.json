@@ -174,16 +174,43 @@
       "visual": {
         "imageQuery": "bonfire flames dark night",
         "label": "PARIS · 1314",
-        "text": "Jacques de Molay Burned at the Stake in Paris",
+        "text": "Burned at the Stake in Paris",
         "type": "fact"
       }
     },
     {
-      "say": "Did that dark dawn in 1307 curse our modern calendar?",
+      "say": "A dawn arrest, a papal decree, a fire in Paris. That's how the order ended.",
       "visual": {
-        "kicker": "CHAPTER · MYTH VS HISTORY",
-        "subtitle": "Popular story vs historical record",
-        "title": "Friday the 13th",
+        "nodes": [
+          {
+            "cue": "arrest",
+            "id": "a",
+            "label": "1307",
+            "sub": "Arrests across France"
+          },
+          {
+            "cue": "decree",
+            "id": "b",
+            "label": "1312",
+            "sub": "Order dissolved"
+          },
+          {
+            "cue": "Paris",
+            "id": "c",
+            "label": "1314",
+            "sub": "De Molay burned"
+          }
+        ],
+        "title": "The Fall of the Templars",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "So is that dawn the reason Friday the 13th feels unlucky?",
+      "visual": {
+        "kicker": "CHAPTER 3 · MYTH VS HISTORY",
+        "subtitle": "Popular story or proven fact?",
+        "title": "The Unlucky Day",
         "type": "title"
       }
     },
