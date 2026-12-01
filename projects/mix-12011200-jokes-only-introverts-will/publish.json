@@ -1,7 +1,15 @@
 {
   "account": "faceless",
   "attempts": 1,
-  "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500 | upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
+  "coverMedia": {
+    "id": "ed626155-414f-45fb-b7c1-8c14a2471326",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/cX36xoanb8.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "81a985a0-f49a-475d-98e0-db768169e821",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/9JxpctUOzS.mp4"
+  },
   "nextAttempt": 1796096783.740717,
   "queuedAt": 1796095870.877728,
   "status": "retry",
