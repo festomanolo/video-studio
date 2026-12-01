@@ -18,3 +18,23 @@
       "visual": {
         "emoji": "🪨",
         "text": "Egypt's lost writing was unlocked by a TAX decree",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Not a poem, not a prophecy. A government notice about easing taxes.",
+      "visual": {
+        "imageQuery": "rosetta stone",
+        "label": "WHAT IT SAYS",
+        "text": "A Decree About Tax Relief",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So how did a notice about taxes unlock a whole lost script?",
+      "visual": {
+        "kicker": "HIDDEN HISTORY · CHAPTER 1",
+        "subtitle": "Carved in 196 BC",
+        "title": "One Decree",
+        "type": "title"
+      }
