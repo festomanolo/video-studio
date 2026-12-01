@@ -305,6 +305,7 @@
       "output": "projects/tech-12031930-the-james-webb-telescope/out/tech-12031930-the-james-webb-telescope.mp4",
       "project": "tech-12031930-the-james-webb-telescope",
       "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "The James Webb telescope sees the past",
