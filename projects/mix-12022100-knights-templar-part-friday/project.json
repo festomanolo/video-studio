@@ -152,46 +152,16 @@
       }
     },
     {
-      "say": "In 1312, Pope Clement the Fifth officially dissolved the Knights Templar.",
+      "say": "He didn't. In 1312, Pope Clement the Fifth dissolved the order.",
       "visual": {
         "imageQuery": "medieval papal palace stone architecture",
         "label": "DISSOLVED · 1312",
-        "text": "Pope Clement V Dissolved the Order in 1312",
+        "text": "Pope Clement V Dissolved the Order",
         "type": "fact"
       }
     },
     {
-      "say": "That single papal decree ended the order for good.",
-      "visual": {
-        "items": [
-          {
-            "cue": "papal",
-            "text": "Issued by Pope Clement V in 1312"
-          },
-          {
-            "cue": "ended",
-            "text": "The Knights Templar ceased to exist"
-          },
-          {
-            "cue": "good",
-            "text": "Ended as a Church order in 1312"
-          }
-        ],
-        "title": "1312 Papal Dissolution",
-        "type": "bullets"
-      }
-    },
-    {
-      "say": "Dissolving the order settled its status, yet its highest leader still lived.",
-      "visual": {
-        "imageQuery": "medieval stone fortress tower paris",
-        "label": "STILL IN CUSTODY",
-        "text": "The Order's Last Leader Awaited Judgment",
-        "type": "fact"
-      }
-    },
-    {
-      "say": "That prisoner was Jacques de Molay, the last Grand Master of the Templars.",
+      "say": "The order was gone, but its last Grand Master was still a prisoner.",
       "visual": {
         "imageQuery": "medieval knight stone carving",
         "label": "LAST GRAND MASTER",
