@@ -176,3 +176,93 @@
               [
                 "map",
                 "speed"
+              ]
+            ],
+            "nodes": [
+              {
+                "cue": "Simu",
+                "id": "phone",
+                "label": "Simu Yako",
+                "sub": "ramani imefunguliwa"
+              },
+              {
+                "cue": "ramani",
+                "id": "map",
+                "label": "Ramani",
+                "sub": "inasikiliza"
+              },
+              {
+                "cue": "kasi",
+                "id": "speed",
+                "label": "Kasi",
+                "sub": "unavyokwenda"
+              }
+            ],
+            "title": "Kitu Kimoja Tu"
+          }
+        },
+        {
+          "say": "Hakuna majina, hakuna sura. Ni kasi tu, bila kujulikana, imechanganywa na ya wengine wote.",
+          "visual": {
+            "label": "kasi tu",
+            "sub": "Hakuna majina, hakuna sura",
+            "value": "BILA JINA"
+          }
+        },
+        {
+          "say": "Ni kama foleni dukani: kila mtu akisimama tuli, unajua kuna watu wengi.",
+          "visual": {
+            "kicker": "NI KAMA",
+            "subtitle": "Wote wametulia, kuna watu wengi",
+            "title": "Foleni ya Dukani"
+          }
+        },
+        {
+          "say": "Barabarani ni hivyo hivyo. Kundi la simu zinazokwenda polepole maana yake ni foleni.",
+          "visual": {
+            "label": "kundi la simu",
+            "sub": "maana yake foleni",
+            "value": "POLEPOLE"
+          }
+        },
+        {
+          "say": "Simu zinazokwenda kasi zinapaka barabara rangi ya kijani. Za polepole zinaigeuza nyekundu.",
+          "visual": {
+            "items": [
+              {
+                "cue": "kasi",
+                "text": "Simu za kasi: barabara kijani"
+              },
+              {
+                "cue": "polepole",
+                "text": "Simu za polepole: barabara nyekundu"
+              }
+            ],
+            "title": "Rangi Zinavyotokea"
+          }
+        },
+        {
+          "say": "Ukiikwepa foleni siku nyingine, washukuru watu usiowajua waliokwama ndani yake. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Washukuru Waliokwama Ndani Yake"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Simu zenye ramani zinashiriki kitu kimoja: kasi yake, bila majina.\nSimu nyingi zikienda polepole sehemu moja, barabara inakuwa nyekundu.\nUmewahi kukwepa foleni kwa sababu ya ule mstari mwekundu?",
+        "hashtags": [
+          "#ramani",
+          "#foleni",
+          "#teknolojia",
+          "#jifunze"
+        ],
+        "hook": "Wewe ndiye ripoti ya foleni. Hivi ndivyo ramani yako inavyojua barabara imejaa."
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
