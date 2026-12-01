@@ -68,3 +68,15 @@
     },
     {
       "say": "Close your eyes and touch your nose. Which sense guides your finger there?",
+      "visual": {
+        "answer": 2,
+        "countdown": 3,
+        "options": [
+          "Hearing",
+          "Taste",
+          "Proprioception"
+        ],
+        "question": "Eyes closed, you can touch your nose. Which sense?",
+        "type": "quiz"
+      }
+    },
