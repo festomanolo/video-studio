@@ -497,3 +497,5 @@ fn parse_lufs(s: &str) -> anyhow::Result<Option<f32>> {
     Ok(Some(v))
 }
 
+/// Seconds of video in a timeline.json written by `vs build`.
+fn timeline_secs(timeline: &std::path::Path) -> Option<f64> {
