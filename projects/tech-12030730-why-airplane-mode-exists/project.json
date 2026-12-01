@@ -1,0 +1,164 @@
+{
+  "caption": "Airplane mode is less about danger and more about letting pilots hear clearly. #airplanemode #aviation #smartphone #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12030730-why-airplane-mode-exists",
+  "mode": "explainer",
+  "music": {
+    "query": "calm airy ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Airplane mode isn't really about the plane crashing.",
+      "visual": {
+        "kicker": "EVERYDAY MAGIC",
+        "subtitle": "It's not what you think",
+        "title": "The Real Reason for Airplane Mode",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Up high, your phone can't find a tower, so it keeps calling out.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "phone",
+            "id": "phone",
+            "label": "Your Phone",
+            "sub": "way up high"
+          },
+          {
+            "cue": "tower",
+            "id": "tower",
+            "label": "No Tower Nearby",
+            "sub": "nothing answers"
+          },
+          {
+            "cue": "calling",
+            "id": "call",
+            "label": "Keeps Calling Out",
+            "sub": "again and again"
+          }
+        ],
+        "title": "Lost in the Sky",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Like shouting for a lost friend, it searches at full power, again and again.",
+      "visual": {
+        "label": "power while it searches",
+        "sub": "Shouting for a friend who isn't there",
+        "type": "stat",
+        "value": "FULL"
+      }
+    },
+    {
+      "say": "Now picture a whole cabin of phones, all shouting at once.",
+      "visual": {
+        "kicker": "ONE CABIN",
+        "preset": "globe",
+        "subtitle": "All searching at the same time",
+        "title": "Every Phone Shouting",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Pilots hear that shouting as buzzing in their headsets, called interference.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "shouting",
+            "id": "phones",
+            "label": "Phones Shouting",
+            "sub": "full power"
+          },
+          {
+            "cue": "headsets",
+            "id": "headset",
+            "label": "Pilot Headsets",
+            "sub": "pick it up"
+          },
+          {
+            "cue": "interference",
+            "id": "buzz",
+            "label": "Interference",
+            "sub": "a steady buzzing"
+          }
+        ],
+        "title": "Where the Noise Lands",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "That interference can bury instructions from the ground, right when pilots need them.",
+      "visual": {
+        "label": "instructions from the ground",
+        "sub": "Lost under the buzzing",
+        "type": "stat",
+        "value": "BURIED"
+      }
+    },
+    {
+      "say": "So airplane mode isn't about crashing. It hushes the shouting so pilots hear clearly.",
+      "visual": {
+        "items": [
+          {
+            "cue": "crashing",
+            "text": "Not about crashing"
+          },
+          {
+            "cue": "hushes",
+            "text": "Hushes every phone's shouting"
+          },
+          {
+            "cue": "clearly",
+            "text": "Pilots hear every word"
+          }
+        ],
+        "title": "What the Switch Really Does",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "One tiny switch keeps the sky quiet. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "One Switch, A Quieter Sky",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Up high, your phone can't find a tower, so it searches at full power.\nA cabin full of searching phones can buzz in the pilots' headsets.\nDo you actually switch on airplane mode when you fly?",
+    "card": {
+      "bottom": "Searching phones buzz in pilots' headsets; the switch keeps them clear.",
+      "top": "Airplane mode isn't really about the plane crashing."
+    },
+    "hashtags": [
+      "#airplanemode",
+      "#aviation",
+      "#smartphone",
+      "#howitworks",
+      "#everydaytech"
+    ],
+    "hook": "Airplane mode isn't really about the plane crashing. The real reason is in the cockpit.",
+    "ytDescription": "Your phone searches for a tower at full power when you fly, and all that searching can buzz in the pilots' headsets. Watch next: how noise-cancelling headphones fight sound with sound.",
+    "ytTags": [
+      "airplane mode",
+      "why airplane mode exists",
+      "phones on planes",
+      "pilot headset interference",
+      "everyday tech",
+      "how it works"
+    ],
+    "ytTitle": "Why Airplane Mode Really Exists (It's Not About Crashing)"
+  },
+  "style": "clean",
+  "theme": "slate",
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
