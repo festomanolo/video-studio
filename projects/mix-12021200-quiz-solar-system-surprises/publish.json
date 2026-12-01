@@ -7,3 +7,4 @@
   "status": "retry",
   "targets": {
     "instagram-faceless": {
+      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
