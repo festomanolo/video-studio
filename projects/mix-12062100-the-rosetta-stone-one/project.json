@@ -239,3 +239,23 @@
             "Hieroglyphs unread",
             "Three scripts, one unknown"
           ],
+          "title": "Before 1822"
+        },
+        "right": {
+          "items": [
+            "Hieroglyphs deciphered",
+            "Greek text as the guide"
+          ],
+          "title": "After 1822"
+        },
+        "title": "What the Stone Changed",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "And all of it hung on an ordinary tax-relief decree, carved three times over.",
+      "visual": {
+        "imageQuery": "rosetta stone",
+        "label": "THE TWIST",
+        "text": "An Ordinary Decree Opened a Lost Script",
+        "type": "fact"
