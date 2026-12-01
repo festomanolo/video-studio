@@ -511,3 +511,5 @@ fn match_length(file: &std::path::Path, timeline: &std::path::Path, main_secs: O
     let mut p: serde_json::Value = serde_json::from_slice(&std::fs::read(file)?)?;
     let ratio = this / main;
     if ratio < 1.03 || !p["voice"]["tempo"].is_null() {
+        return Ok(timeline.to_path_buf());
+    }
