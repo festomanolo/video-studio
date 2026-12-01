@@ -700,7 +700,7 @@
       "resume": null,
       "retryAfter": null,
       "slot": "12:00",
-      "status": "making",
+      "status": "ready",
       "topic": "Quiz: solar system surprises",
       "tries": 2
     },
