@@ -37,8 +37,13 @@
       "status": "scheduled"
     },
     "youtube-faceless": {
-      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: Network Error: Broken pipe (os error 32)",
+      "caption": "Founded in the 3rd century BC under the Ptolemies in Egypt, where scholars collected scrolls from across the known world, the Library of Alexandria suffered partial damage to the city's collections during a fire in Julius Caesar's war in 48 BC. Historians say the library actually faded slowly over centuries through lost funding and political upheaval rather than one dramatic blaze; watch more Hidden History episodes on our channel next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#libraryofalexandria #hiddenhistory #ancientegypt #historymyths #minidocumentary #Shorts\n\nCredits:\nmusic \"Renaissance Strings\" by TheoJT (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/TheoJT/sounds/510806",
+      "channel": "@the-templars",
+      "date": "2026-12-10T15:00:00Z",
       "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "18:00 local, weekday",
       "platform": "youtube",
       "status": "error"
     }
