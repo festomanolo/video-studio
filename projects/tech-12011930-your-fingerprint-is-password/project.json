@@ -82,7 +82,7 @@
       }
     },
     {
-      "say": "Your touch opens that safe, unlocking replaceable app keys called passkeys.",
+      "say": "Inside sit passkeys, one for each app. Apps see the key, never your finger.",
       "visual": {
         "nodes": [
           {
