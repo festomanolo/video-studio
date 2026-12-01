@@ -334,7 +334,7 @@
       "channel": "tech",
       "date": "2026-12-04",
       "engine": "studio",
-      "error": "could not start `antigravity` (is Antigravity installed and on PATH?): No such file or directory (os error 2)",
+      "error": null,
       "facts": "July 2024 CrowdStrike update; ~8.5 million Windows machines; lesson: test small, roll out slowly",
       "hook": "One update took down airports, banks and hospitals in a single morning.",
       "id": "c0020",
