@@ -31,3 +31,11 @@
       }
     },
     {
+      "hold": 4.6,
+      "say": "Morning. My phone rang, so I did what calm adults do. I stared at it until it stopped.",
+      "visual": {
+        "imageQuery": "smartphone on wooden table",
+        "label": "MORNING",
+        "text": "The Phone Rang. I Waited It Out.",
+        "type": "fact"
+      }
