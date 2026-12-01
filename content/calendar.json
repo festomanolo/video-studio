@@ -840,6 +840,7 @@
       "channel": "mix",
       "date": "2026-12-05",
       "engine": "studio",
+      "error": null,
       "facts": "3 quiz questions: 1) Smallest bone in the human body (stapes or stirrup in the middle ear, about 3 millimetres long); 2) Do fingernails keep growing after death? (False, the skin dehydrates and shrinks back); 3) Besides sight, hearing, smell, taste and touch, what sense lets you touch your nose with your eyes closed? (Proprioception, your body's sense of position)",
       "format": "quiz",
       "hook": "How many senses do you really have? It is not five.",
