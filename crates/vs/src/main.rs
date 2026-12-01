@@ -243,6 +243,21 @@ fn run() -> Result<()> {
             let loudness = parse_lufs(&loudness)?;
             pipeline::build(&project, engine(draft), jobs, offline)?;
             pipeline::render(&project, &pipeline::RenderOpts { concurrency, draft, frames: None, loudness })?;
+            // Language versions (project.json `translations`) render next to it as `<id>-<lang>.mp4`.
+            // A failed translation is logged, never fatal: the main video still gets published.
+            match pipeline::write_variants(&project) {
+                Ok(files) => {
+                    for f in files {
+                        let t = f.to_string_lossy().to_string();
+                        let made = pipeline::build(&t, engine(draft), jobs, offline)
+                            .and_then(|_| pipeline::render(&t, &pipeline::RenderOpts { concurrency, draft, frames: None, loudness }));
+                        if let Err(e) = made {
+                            util::log(format!("language version {} failed: {e:#}", f.display()));
+                        }
+                    }
+                }
+                Err(e) => util::log(format!("translations skipped: {e:#}")),
+            }
         }
         Cmd::Fx { kind } => {
             let root = util::root()?;
