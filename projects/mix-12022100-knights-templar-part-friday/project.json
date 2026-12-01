@@ -3,7 +3,7 @@
     "style": "none"
   },
   "backgroundQuery": "medieval stone castle night",
-  "caption": "At dawn on Friday the 13th of October 1307, France arrested the Knights Templar in one coordinated move. King Philip IV owed them large debts, yet historians still debate whether that raid inspired the Friday the 13th superstition. Did you think Friday the 13th came from the Templars, or modern folklore? #knightstemplar #fridaythe13th #hiddenhistory #medievalhistory #documentary",
+  "caption": "One morning in October 1307, the Knights Templar were arrested across France. Did you think Friday the 13th was unlucky because of the Templars? #knightstemplar #fridaythe13th #hiddenhistory #jacquesdemolay #medievalhistory",
   "format": "vertical",
   "fps": 30,
   "id": "mix-12022100-knights-templar-part-friday",
@@ -23,11 +23,11 @@
       }
     },
     {
-      "say": "Across France, royal officers moved against the Knights Templar in one coordinated move.",
+      "say": "Templars all across France were arrested in one coordinated move.",
       "visual": {
         "imageQuery": "medieval stone castle dawn fog",
         "label": "13 OCTOBER 1307",
-        "text": "Templars Arrested Across France in One Coordinated Move",
+        "text": "Templars Arrested Across France at Once",
         "type": "fact"
       }
     },
