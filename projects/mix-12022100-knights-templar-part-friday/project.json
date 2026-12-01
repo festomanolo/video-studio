@@ -59,16 +59,16 @@
       }
     },
     {
-      "say": "The answer sat in royal ledgers: Philip owed the Templars large debts.",
+      "say": "Remember who lent money to the French crown? Philip owed the Templars large debts.",
       "visual": {
         "imageQuery": "medieval gold coins treasure",
         "label": "ROYAL DEBTS",
-        "text": "King Philip IV Owed the Order Large Debts",
+        "text": "Philip IV Owed the Order Large Debts",
         "type": "fact"
       }
     },
     {
-      "say": "Paying back those large debts would drain the crown, while seizing creditors erased them.",
+      "say": "Historians debate his motives. Still, a king who destroys his lender stops owing him.",
       "visual": {
         "left": {
           "items": [
