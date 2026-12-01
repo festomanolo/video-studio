@@ -234,7 +234,7 @@
       "resume": null,
       "retryAfter": null,
       "slot": "19:30",
-      "status": "making",
+      "status": "ready",
       "topic": "Your fingerprint is a password you can't change",
       "tries": 2
     },
