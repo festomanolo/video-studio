@@ -1,5 +1,12 @@
 {
-  "nextAttempt": 0,
+  "account": "faceless",
+  "attempts": 1,
+  "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 408",
+  "media": {
+    "id": "e9888b2f-5c09-4a5c-9e18-6d2366c8676e",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/qCxtMRQBjN.mp4"
+  },
+  "nextAttempt": 1796103797.505724,
   "queuedAt": 1796102227.357652,
   "status": "pending"
 }
