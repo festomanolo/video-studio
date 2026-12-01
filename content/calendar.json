@@ -355,6 +355,8 @@
     {
       "channel": "tech",
       "date": "2026-12-05",
+      "engine": "studio",
+      "error": null,
       "facts": "anonymous speed data from phones; a slow cluster means a jam",
       "hook": "You are the traffic report.",
       "id": "c0021",
