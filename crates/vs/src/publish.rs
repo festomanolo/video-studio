@@ -728,7 +728,11 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
             };
             let key = key.as_str();
             if !state[key].is_object() {
-                let file = if is_card { make_card(root, &v.id, false)? } else { upload_copy(&v) };
+                let file = match var {
+                    Some(var) => upload_copy(var),
+                    None if is_card => make_card(root, &v.id, false)?,
+                    None => upload_copy(&v),
+                };
                 shelve(root, &v.id);
                 let m = post::upload(&file)?;
                 state[key] = json!({ "id": m["id"], "path": m["path"] });
@@ -736,7 +740,8 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
             }
             let mut settings = settings;
             let mut cover: Option<String> = None;
-            if !is_card && platform == "instagram" && feature_on(&cfg, "covers", account) {
+            // the cover and thumbnail art carry the English hook, so language versions keep the platform's own frame
+            if !is_card && var.is_none() && platform == "instagram" && feature_on(&cfg, "covers", account) {
                 if !state["coverMedia"].is_object() {
                     let m = post::upload(&make_image(root, &v.id, "cover", false)?)?;
                     state["coverMedia"] = json!({ "id": m["id"], "path": m["path"] });
@@ -744,7 +749,7 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
                 }
                 cover = state["coverMedia"]["path"].as_str().map(String::from);
             }
-            if platform == "youtube" && feature_on(&cfg, "thumbnails", account) {
+            if var.is_none() && platform == "youtube" && feature_on(&cfg, "thumbnails", account) {
                 if !state["thumbMedia"].is_object() {
                     let m = post::upload(&make_image(root, &v.id, "thumb", false)?)?;
                     state["thumbMedia"] = json!({ "id": m["id"], "path": m["path"] });
