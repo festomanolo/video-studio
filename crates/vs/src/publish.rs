@@ -486,6 +486,42 @@ fn norm_text(s: &str) -> String {
     s.chars().filter(|c| c.is_alphanumeric()).collect::<String>().to_lowercase()
 }
 
+/// Renders above this size go up as a 3.5 Mbps copy (`out/<id>-upload.mp4`): AutoPost stores media on Cloudflare R2,
+/// so every upload crosses the home uplink (~1.3 Mbps), and 16 Mbps masters outlast the 600 s upload timeout.
+/// Instagram and YouTube re-encode to about this bitrate anyway. The master is never touched.
+const UPLOAD_MAX_BYTES: u64 = 75_000_000;
+
+fn upload_copy(v: &Video) -> PathBuf {
+    let size = std::fs::metadata(&v.file).map(|m| m.len()).unwrap_or(0);
+    if size <= UPLOAD_MAX_BYTES {
+        return v.file.clone();
+    }
+    let out = v.dir.join("out").join(format!("{}-upload.mp4", v.id));
+    let mtime = |p: &Path| std::fs::metadata(p).and_then(|m| m.modified()).ok();
+    if out.exists() && mtime(&out) >= mtime(&v.file) {
+        return out;
+    }
+    let tmp = v.dir.join("out").join(format!(".{}-upload.mp4", v.id));
+    let (src, dst) = (v.file.to_string_lossy(), tmp.to_string_lossy());
+    let made = crate::util::run_ffmpeg(&[
+        "-i", &src, "-map", "0", "-c:v", "h264_videotoolbox", "-b:v", "3500k", "-maxrate", "4500k", "-bufsize", "7000k",
+        "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", &dst,
+    ])
+    .and_then(|_| Ok(std::fs::rename(&tmp, &out)?));
+    match made {
+        Ok(()) => {
+            let new = std::fs::metadata(&out).map(|m| m.len()).unwrap_or(0);
+            crate::util::log(format!("upload copy {} ({:.0} -> {:.0} MB)", v.id, size as f64 / 1e6, new as f64 / 1e6));
+            out
+        }
+        Err(e) => {
+            crate::util::log(format!("upload copy of {} failed, sending the master: {e}", v.id));
+            let _ = std::fs::remove_file(&tmp);
+            v.file.clone()
+        }
+    }
+}
+
 /// Render `projects/<id>/out/<id>-card.jpg` (1080x1350, the template's size) with scripts/post-card.py.
 pub fn make_card(root: &Path, id: &str, force: bool) -> Result<PathBuf> {
     make_image(root, id, "card", force)
