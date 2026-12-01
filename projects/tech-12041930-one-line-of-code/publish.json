@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "fe9abe8d-dc21-4702-8ab8-ae77d5517f33",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/U5LqsU6dK9.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "2d0ecbd2-a69f-4190-a084-5b3e525c4941",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/h71qEa1iGB.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1796106696.731575,
+  "queuedAt": 1796106459.020177,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "One routine update froze airports, banks and hospitals in a single morning. Here's how.\n\nIn July 2024, one CrowdStrike update crashed about 8.5 million Windows machines. It went everywhere at once, like a recipe sent to every kitchen before anyone tasted it. Would you rather get updates first, or wait until others have tried them?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#crowdstrike #techoutage #softwareupdate #windows #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-06T17:00:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "20:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmx4bjwtq000etlk3ajkap1ba"
+        }
+      ],
+      "scheduledAt": 1796106696.731567,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
