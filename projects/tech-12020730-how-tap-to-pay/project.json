@@ -103,3 +103,38 @@
     },
     {
       "say": "Think of a coat-check ticket that works only once, then turns into scrap.",
+      "visual": {
+        "kicker": "THINK OF IT LIKE",
+        "preset": "orbit",
+        "subtitle": "Use it, and it turns into scrap",
+        "title": "A Ticket That Works Once",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "That one-time ticket is called a token. Copy it and reuse it, and the bank refuses.",
+      "visual": {
+        "items": [
+          {
+            "cue": "token",
+            "text": "Every tap: a brand-new token"
+          },
+          {
+            "cue": "Copy",
+            "text": "Copied token: already used"
+          },
+          {
+            "cue": "refuses",
+            "text": "Reused token: the bank says no"
+          }
+        ],
+        "title": "Why a Copy Is Useless",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "No battery, yet it guards your money. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Tiny Card, Big Magic",
+        "type": "outro"
