@@ -87,3 +87,92 @@
     {
       "say": "Roads work the same way. A slow cluster of phones means one thing: a jam.",
       "visual": {
+        "label": "cluster of phones",
+        "sub": "means a jam",
+        "type": "stat",
+        "value": "SLOW"
+      }
+    },
+    {
+      "say": "Fast phones paint the road green. Slow ones turn it red.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Fast",
+            "text": "Fast phones: green road"
+          },
+          {
+            "cue": "Slow",
+            "text": "Slow phones: red road"
+          }
+        ],
+        "title": "How the Colours Happen",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Next time you dodge a jam, thank the strangers stuck in it. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Thank the Strangers Stuck in It",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Phones with maps open share one thing: how fast they're moving, with no names attached.\nWhen lots of them slow down in one spot, the road turns red.\nHave you ever dodged a jam because of that red line?",
+    "card": {
+      "bottom": "Phones share their speed, no names. A slow cluster of them means a jam.",
+      "top": "You are the traffic report."
+    },
+    "hashtags": [
+      "#trafficmaps",
+      "#trafficjam",
+      "#howitworks",
+      "#everydaytech"
+    ],
+    "hook": "You are the traffic report. Here's how your map knows the road ahead is jammed.",
+    "ytDescription": "Your map learns about traffic from anonymous speed data shared by phones on the road, and a slow cluster of phones means a jam. Watch next: how your keyboard predicts your next word.",
+    "ytTags": [
+      "how maps know traffic",
+      "traffic map explained",
+      "anonymous speed data",
+      "traffic jam",
+      "everyday tech",
+      "how it works"
+    ],
+    "ytTitle": "How Your Map Knows There's Traffic (It's You)"
+  },
+  "style": "clean",
+  "theme": "ember",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Wewe ndiye ripoti ya foleni.",
+          "visual": {
+            "kicker": "MAAJABU YA KILA SIKU",
+            "subtitle": "Ndiyo, wewe",
+            "title": "Wewe Ndiye Ripoti ya Foleni"
+          }
+        },
+        {
+          "say": "Ule mstari mwekundu kwenye ramani yako unatoka wapi? Mfukoni mwako.",
+          "visual": {
+            "kicker": "CHANZO",
+            "subtitle": "Mstari mwekundu unapotoka",
+            "title": "Inaanzia Mfukoni Mwako"
+          }
+        },
+        {
+          "say": "Simu zenye ramani zilizofunguliwa zinaiambia ramani kitu kimoja: zinakwenda kasi gani.",
+          "visual": {
+            "edges": [
+              [
+                "phone",
+                "map",
+                "kasi tu"
+              ],
+              [
+                "map",
+                "speed"
