@@ -1,7 +1,22 @@
 {
-  "attempts": 0,
-  "error": "AutoPost: http://localhost:3000/public/v1/integrations: Connection Failed: Connect error: Connection refused (os error 61)",
-  "nextAttempt": 1796062214.778672,
-  "queuedAt": 1795802472.694891,
-  "status": "failed"
+  "account": "faceless",
+  "attempts": 1,
+  "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500 | upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
+  "nextAttempt": 1796107886.108174,
+  "queuedAt": 1796106960.118503,
+  "status": "retry",
+  "targets": {
+    "instagram-faceless": {
+      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
+      "id": "instagram-faceless",
+      "platform": "instagram",
+      "status": "error"
+    },
+    "youtube-faceless": {
+      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
+      "id": "youtube-faceless",
+      "platform": "youtube",
+      "status": "error"
+    }
+  }
 }
