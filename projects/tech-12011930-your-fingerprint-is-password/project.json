@@ -61,10 +61,10 @@
             "sub": "where lines split and end"
           },
           {
-            "cue": "picture",
-            "id": "safe",
-            "label": "No Picture Saved",
-            "sub": "nothing to print out"
+            "cue": "end",
+            "id": "template",
+            "label": "Math Template",
+            "sub": "kept on your phone"
           }
         ],
         "title": "What Happens At Touch",
