@@ -58,3 +58,23 @@
       }
     },
     {
+      "say": "Once in hieroglyphs, once in Demotic, and once in ancient Greek.",
+      "visual": {
+        "items": [
+          {
+            "cue": "hieroglyphs",
+            "text": "Hieroglyphic"
+          },
+          {
+            "cue": "Demotic",
+            "text": "Demotic"
+          },
+          {
+            "cue": "Greek",
+            "text": "Ancient Greek"
+          }
+        ],
+        "title": "Three Scripts, One Message",
+        "type": "bullets"
+      }
+    },
