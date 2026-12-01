@@ -45,7 +45,81 @@
       "kind": "schedule",
       "local": "18:00 local, weekday",
       "platform": "youtube",
-      "status": "error"
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmx4hh9sx000xtlk3b85wqfag"
+        }
+      ],
+      "scheduledAt": 1796116651.317566,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "library of alexandria",
+            "value": "library of alexandria"
+          },
+          {
+            "label": "alexandria 48 bc",
+            "value": "alexandria 48 bc"
+          },
+          {
+            "label": "julius caesar alexandria",
+            "value": "julius caesar alexandria"
+          },
+          {
+            "label": "ptolemies egypt",
+            "value": "ptolemies egypt"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "ancient egypt history",
+            "value": "ancient egypt history"
+          },
+          {
+            "label": "history myths",
+            "value": "history myths"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "libraryofalexandria",
+            "value": "libraryofalexandria"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "ancientegypt",
+            "value": "ancientegypt"
+          },
+          {
+            "label": "historymyths",
+            "value": "historymyths"
+          },
+          {
+            "label": "minidocumentary",
+            "value": "minidocumentary"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Library of Alexandria: Why It Did Not Burn in One Night #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
     }
+  },
+  "thumbMedia": {
+    "id": "33a8637d-077d-4c41-b5e1-2887c920889e",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/2XyGUXYZ8V.jpg"
   }
 }
