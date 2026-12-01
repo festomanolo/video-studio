@@ -745,7 +745,7 @@
       "resume": null,
       "retryAfter": null,
       "slot": "12:00",
-      "status": "making",
+      "status": "ready",
       "topic": "Science jokes that actually make sense",
       "tries": 2
     },
