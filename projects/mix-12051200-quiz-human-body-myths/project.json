@@ -33,3 +33,14 @@
         ],
         "question": "The smallest bone in the human body?",
         "type": "quiz"
+      }
+    },
+    {
+      "say": "It's the stirrup, also called the stapes, in your middle ear. Just about three millimetres long.",
+      "visual": {
+        "imageQuery": "human ear anatomy model",
+        "label": "STIRRUP · STAPES",
+        "text": "About 3 mm, in your middle ear",
+        "type": "fact"
+      }
+    },
