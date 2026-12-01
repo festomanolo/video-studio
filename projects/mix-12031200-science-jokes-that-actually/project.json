@@ -1,0 +1,112 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "colorful laboratory glassware",
+  "caption": "Five science jokes, and the real science that makes each one land. Which one got the biggest groan from you? #sciencejokes #sciencepuns #nerdhumor #physicsjokes",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12031200-science-jokes-that-actually",
+  "mode": "trend",
+  "music": {
+    "query": "playful quirky upbeat",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Never trust an atom. You know why?",
+      "visual": {
+        "emoji": "⚛️",
+        "fx": "speed-lines",
+        "text": "NEVER TRUST AN ATOM",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "They make up everything. That's not even a stretch. You, your phone, the air you breathe. All atoms.",
+      "visual": {
+        "imageQuery": "atom model science",
+        "label": "JOKE 1 OF 5",
+        "text": "They Make Up Everything",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Why don't photons ever pack a suitcase? They're always travelling light. And it checks out: a photon has no mass to carry.",
+      "visual": {
+        "imageQuery": "sunlight beam through window",
+        "label": "JOKE 2 OF 5",
+        "text": "Why Don't Photons Pack a Suitcase?",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Why do cells love their mitochondria? They always bring the energy. That's their real job: turning food into power your cells can use.",
+      "visual": {
+        "imageQuery": "cells under microscope",
+        "label": "JOKE 3 OF 5",
+        "text": "Why Do Cells Love Mitochondria?",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Why do leaves never order takeout? They cook their own food with sunlight. Biologists call that photosynthesis.",
+      "visual": {
+        "imageQuery": "green leaf sunlight",
+        "label": "JOKE 4 OF 5",
+        "text": "Why Don't Leaves Order Takeout?",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Why is gravity so bad at parties? It brings everyone down. Drop anything, anywhere on Earth, and gravity wins.",
+      "visual": {
+        "imageQuery": "falling apple",
+        "label": "JOKE 5 OF 5",
+        "text": "Why Is Gravity Bad at Parties?",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So maybe trust the atom a little. After all, it made you up too. Which joke got the biggest groan from you?",
+      "visual": {
+        "cta": "Tell us in the comments 👇",
+        "fx": [
+          {
+            "name": "sparkles",
+            "opacity": 0.6
+          }
+        ],
+        "title": "Which One Made You Groan?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Five science jokes, each one backed by real science.\nAtoms, light, cells, leaves and gravity all get roasted.\nWhich one got the biggest groan from you?",
+    "hashtags": [
+      "#sciencejokes",
+      "#sciencepuns",
+      "#nerdhumor",
+      "#physicsjokes",
+      "#biologyjokes"
+    ],
+    "hook": "Never trust an atom. The reason is a pun, but it's also completely true.",
+    "ytDescription": "Five original science puns about atoms, photons, mitochondria, leaves and gravity, each followed by the real science that makes it work. Watch next: more quizzes and surprising facts on the channel.",
+    "ytTags": [
+      "science jokes",
+      "science puns",
+      "nerd humor",
+      "physics jokes",
+      "biology jokes",
+      "funny science shorts"
+    ],
+    "ytTitle": "Science Jokes That Actually Make Sense (The Science Checks Out)"
+  },
+  "style": "bold",
+  "theme": "neon",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
