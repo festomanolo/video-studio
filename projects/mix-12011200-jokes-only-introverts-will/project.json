@@ -55,3 +55,12 @@
       "say": "Dinner. I rehearsed my pizza order like a job interview. Then I ordered online anyway.",
       "visual": {
         "imageQuery": "pizza box delivery",
+        "label": "DINNER",
+        "text": "Practised Order. Never Used.",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 4.6,
+      "say": "Later, a party. I found the host's dog right away. Best conversation I've had all month.",
+      "visual": {
