@@ -44,3 +44,15 @@
         "type": "fact"
       }
     },
+    {
+      "say": "That one's real. Now a famous creepy claim: do fingernails keep growing after death?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "True",
+          "False"
+        ],
+        "question": "Fingernails keep growing after death.",
+        "type": "quiz"
+      }
