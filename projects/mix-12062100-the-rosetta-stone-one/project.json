@@ -98,3 +98,23 @@
     },
     {
       "say": "In 1799, French soldiers came across the stone in Egypt.",
+      "visual": {
+        "label": "Found by French soldiers",
+        "sub": "Egypt",
+        "type": "stat",
+        "value": "1799"
+      }
+    },
+    {
+      "say": "They found it near a town called Rosetta, also known as Rashid.",
+      "visual": {
+        "imageQuery": "nile delta egypt landscape",
+        "label": "ROSETTA · RASHID",
+        "text": "Found Near the Town of Rosetta",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "That town gave the stone the name we still use today.",
+      "visual": {
+        "imageQuery": "rosetta stone british museum",
