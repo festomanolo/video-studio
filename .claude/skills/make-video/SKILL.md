@@ -70,7 +70,7 @@ Run its scripts through `scripts/cine <script> ...` (venv, ffmpeg and ffprobe se
     "sw": {
       "scenes": [ { "say": "Swahili line", "visual": { "title": "Swahili on-screen text" } } ],   // SAME count and order as scenes
       "social": { "hook": "...", "caption": "...", "hashtags": ["#..."] },                         // Swahili caption, same rules
-      "voice": { }                                      // optional overrides; default is the voice/sw.wav sample
+      "voice": { }                                      // optional overrides; default is Chatterbox cloning voice/sw.wav
     }
   }
 }
