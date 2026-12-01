@@ -506,3 +506,5 @@ fn timeline_secs(timeline: &std::path::Path) -> Option<f64> {
 /// A language version that runs longer than the main video gets its narration sped up (pitch kept) toward the
 /// main length, at most 1.2x so it still sounds natural, then is rebuilt; the voice chunks are cached, so only
 /// the time-stretch and the timing are redone. A `voice.tempo` already set in the file is left alone.
+fn match_length(file: &std::path::Path, timeline: &std::path::Path, main_secs: Option<f64>, rebuild: impl FnOnce() -> anyhow::Result<std::path::PathBuf>) -> anyhow::Result<std::path::PathBuf> {
+    let (Some(main), Some(this)) = (main_secs, timeline_secs(timeline)) else { return Ok(timeline.to_path_buf()) };
