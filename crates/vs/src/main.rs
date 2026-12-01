@@ -513,3 +513,5 @@ fn match_length(file: &std::path::Path, timeline: &std::path::Path, main_secs: O
     if ratio < 1.03 || !p["voice"]["tempo"].is_null() {
         return Ok(timeline.to_path_buf());
     }
+    let tempo = (ratio.min(1.2) * 100.0).round() / 100.0;
+    p["voice"]["tempo"] = serde_json::json!(tempo);
