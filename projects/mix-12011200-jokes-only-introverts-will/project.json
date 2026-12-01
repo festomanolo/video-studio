@@ -80,3 +80,11 @@
             "opacity": 0.6
           }
         ],
+        "imageQuery": "cozy socks blanket tea",
+        "label": "THE BEST PART",
+        "text": "\"Plans Are Cancelled\"",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So, which joke is secretly about you? Tell us in the comments. No phone call needed.",
