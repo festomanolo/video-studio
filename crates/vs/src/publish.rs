@@ -685,7 +685,26 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
             occupied.extend(local_slots(root, &iid, &v.id));
             occupied.extend(chosen.iter().filter(|(i, _)| *i == iid).map(|(_, d)| *d));
             occupied.extend(state["targets"].as_object().into_iter().flat_map(|m| m.values()).filter(|x| x["integration"].as_str() == Some(&iid) && x["status"] == "scheduled").filter_map(|x| x["date"].as_str().and_then(parse_iso)));
-            let when = if draft || live { t0 } else { best_slot(&cfg, &platform, t0 + lead, &occupied, preferred) };
+            // a video and its language versions share one time: count that slot once
+            occupied.sort_by(f64::total_cmp);
+            occupied.dedup();
+            let when = match var {
+                _ if draft || live => t0,
+                Some(_) => {
+                    let base = t["base"].as_str().unwrap_or("");
+                    match (state["targets"][base]["status"].as_str(), state["targets"][base]["date"].as_str().and_then(parse_iso)) {
+                        (Some("scheduled"), Some(d)) => d,
+                        // a dry run plans the main video first in this same report
+                        _ if dry => report.iter().find(|r| r["id"].as_str() == Some(base)).and_then(|r| r["date"].as_str()).and_then(parse_iso).unwrap_or(t0),
+                        _ => bail!("waiting for {base} to be scheduled (this version posts at the same time)"),
+                    }
+                }
+                None => best_slot(&cfg, &platform, t0 + lead, &occupied, preferred),
+            };
+            let composed = match var {
+                Some(var) => compose_for(root, var, &cfg, account),
+                None => composed.clone(),
+            };
             let (content, settings) = (if platform == "youtube" { composed.yt_description.clone() } else { cap_len(&composed.instagram, 2150) }, settings_for(&platform, &composed));
             let mut out = json!({
                 "id": tid, "platform": platform, "integration": iid, "channel": integ["profile"].as_str().filter(|s| !s.is_empty()).unwrap_or(integ["name"].as_str().unwrap_or("")),
@@ -702,7 +721,12 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
                 out["status"] = json!("dry-run");
                 return Ok(out);
             }
-            let key = if is_card { "cardMedia" } else { "media" };
+            let key = match var {
+                Some(var) => format!("media:{}", var.id),
+                None if is_card => "cardMedia".to_string(),
+                None => "media".to_string(),
+            };
+            let key = key.as_str();
             if !state[key].is_object() {
                 let file = if is_card { make_card(root, &v.id, false)? } else { upload_copy(&v) };
                 shelve(root, &v.id);
