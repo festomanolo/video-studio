@@ -1,7 +1,7 @@
 {
   "account": "faceless",
   "attempts": 2,
-  "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500 | upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
+  "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: Network Error: Broken pipe (os error 32) | upload failed: http://127.0.0.1:3000/public/v1/upload: Network Error: Broken pipe (os error 32)",
   "nextAttempt": 1796107886.108174,
   "queuedAt": 1796106960.118503,
   "status": "retry",
