@@ -501,3 +501,5 @@ fn parse_lufs(s: &str) -> anyhow::Result<Option<f32>> {
 fn timeline_secs(timeline: &std::path::Path) -> Option<f64> {
     let v: serde_json::Value = serde_json::from_slice(&std::fs::read(timeline).ok()?).ok()?;
     Some(v["durationInFrames"].as_f64()? / v["fps"].as_f64()?)
+}
+
