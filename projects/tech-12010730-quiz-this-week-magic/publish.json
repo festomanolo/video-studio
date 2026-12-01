@@ -20,6 +20,9 @@
       "channel": "_festomanolo",
       "date": "2026-12-02T16:30:00Z",
       "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
       "platform": "instagram",
       "status": "error"
     }
