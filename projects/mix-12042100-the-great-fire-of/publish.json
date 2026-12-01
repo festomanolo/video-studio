@@ -37,8 +37,13 @@
       "status": "scheduled"
     },
     "youtube-faceless": {
-      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: Network Error: Broken pipe (os error 32)",
+      "caption": "Beginning on 2 September 1666 in a bakery on Pudding Lane, the Great Fire of London burned for about four days and destroyed roughly 13,000 houses and 87 parish churches, including old St Paul's Cathedral. Only six deaths were officially recorded, though historians think the real number was higher, and the disaster led to new building rules and the rise of fire insurance, so watch more Hidden History episodes on our channel next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#greatfireoflondon #puddinglane #hiddenhistory #london1666 #minidocumentary #Shorts\n\nCredits:\nmusic \"scaryscape_voicestringcalling.wav\" by suonho (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/suonho/sounds/58962\nimage \"Floating embers streak the sky.\" by Slipshod Photog (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/44182113@N03/6549186045\nimage \"Hidden Alleys of Old Japan\" by dalecruse (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/91873384@N04/54378829431\nimage \"The dragon's tooth\" by kewl (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/58411470@N00/54229571917\nimage \"Visby, Gotland, Sweden\" by Ben124. (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/9298216@N08/6126619340\nimage \"Ordinance relating to regulation and collection of licenses, 1872 (laarc-10 37 58~13)\" by Fæ (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/50398299@N08/16554168046\nimage \"Georgetown Library on Lee's Hill\" by dbking (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/65193799@N00/215130339",
+      "channel": "@the-templars",
+      "date": "2026-12-09T15:00:00Z",
       "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "18:00 local, weekday",
       "platform": "youtube",
       "status": "error"
     }
