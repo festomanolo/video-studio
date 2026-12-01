@@ -138,6 +138,7 @@
   "theme": "studio",
   "voice": {
     "clone": "fast",
+    "engine": "chatterbox",
     "lang": "sw",
     "sample": "sw",
     "timesteps": 10
