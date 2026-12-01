@@ -80,3 +80,14 @@
         "type": "quiz"
       }
     },
+    {
+      "say": "Proprioception: your body's sense of its own position. So five senses? You've got more than that.",
+      "visual": {
+        "imageQuery": "person eyes closed touching nose",
+        "label": "PROPRIOCEPTION",
+        "text": "Your body's sense of position",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "How many did you get? And which myth did you believe the longest?",
