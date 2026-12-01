@@ -862,7 +862,7 @@
       "channel": "mix",
       "date": "2026-12-06",
       "engine": "studio",
-      "error": "could not start `antigravity` (is Antigravity installed and on PATH?): No such file or directory (os error 2)",
+      "error": null,
       "facts": "Hidden History: Rosetta Stone. Facts: carved in 196 BC with one decree written in three scripts: hieroglyphic, Demotic and ancient Greek; found in 1799 by French soldiers near the town of Rosetta (Rashid) in Egypt; it has been in the British Museum since 1802; Jean-Francois Champollion announced the decipherment of hieroglyphs in 1822, using the Greek text as a guide. Tone: calm documentary narrator.",
       "format": "mini documentary",
       "hook": "The key to Egypt's lost writing was a tax-relief decree.",
