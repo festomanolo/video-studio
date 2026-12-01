@@ -508,3 +508,5 @@ fn timeline_secs(timeline: &std::path::Path) -> Option<f64> {
 /// the time-stretch and the timing are redone. A `voice.tempo` already set in the file is left alone.
 fn match_length(file: &std::path::Path, timeline: &std::path::Path, main_secs: Option<f64>, rebuild: impl FnOnce() -> anyhow::Result<std::path::PathBuf>) -> anyhow::Result<std::path::PathBuf> {
     let (Some(main), Some(this)) = (main_secs, timeline_secs(timeline)) else { return Ok(timeline.to_path_buf()) };
+    let mut p: serde_json::Value = serde_json::from_slice(&std::fs::read(file)?)?;
+    let ratio = this / main;
