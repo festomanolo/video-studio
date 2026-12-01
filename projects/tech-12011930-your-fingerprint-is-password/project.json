@@ -86,22 +86,22 @@
       "visual": {
         "nodes": [
           {
-            "cue": "touch",
-            "id": "touch",
-            "label": "Your Touch",
-            "sub": "opens the safe"
-          },
-          {
-            "cue": "safe",
-            "id": "safe",
-            "label": "Home Safe",
-            "sub": "stays in your pocket"
+            "cue": "Inside",
+            "id": "finger",
+            "label": "Your Finger",
+            "sub": "opens the cabinet"
           },
           {
             "cue": "passkeys",
-            "id": "passkeys",
-            "label": "App Passkeys",
-            "sub": "replaceable digital keys"
+            "id": "passkey",
+            "label": "Passkey",
+            "sub": "one for each app"
+          },
+          {
+            "cue": "see",
+            "id": "app",
+            "label": "The App",
+            "sub": "sees only the key"
           }
         ],
         "title": "Inside The Home Safe",
