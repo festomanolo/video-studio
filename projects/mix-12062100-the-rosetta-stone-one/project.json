@@ -219,3 +219,23 @@
         "label": "Jean-François Champollion",
         "sub": "Announces the decipherment of hieroglyphs",
         "type": "stat",
+        "value": "1822"
+      }
+    },
+    {
+      "say": "He used the Greek text as his guide, a known language leading into an unknown one.",
+      "visual": {
+        "imageQuery": "old manuscript desk candle",
+        "label": "CHAMPOLLION'S GUIDE",
+        "text": "The Greek Text Showed the Way",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Before 1822, the signs were silent pictures. After, they could finally speak again.",
+      "visual": {
+        "left": {
+          "items": [
+            "Hieroglyphs unread",
+            "Three scripts, one unknown"
+          ],
