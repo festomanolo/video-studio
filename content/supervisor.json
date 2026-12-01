@@ -1,5 +1,5 @@
 {
-  "agent": "antigravity",
+  "agent": "claude",
   "enabled": true,
   "startupDelayMinutes": 4,
   "timeoutMinutes": 15,
