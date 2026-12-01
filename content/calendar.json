@@ -720,6 +720,7 @@
       "tries": 2
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-02",
       "engine": "studio",
@@ -731,6 +732,7 @@
       "job": "j1a230be91e8",
       "length": "medium",
       "mode": "trend",
+      "output": "projects/mix-12022100-knights-templar-part-friday/out/mix-12022100-knights-templar-part-friday.mp4",
       "planned": true,
       "project": "mix-12022100-knights-templar-part-friday",
       "resume": null,
