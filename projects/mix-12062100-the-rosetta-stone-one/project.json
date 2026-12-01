@@ -159,3 +159,23 @@
         "type": "fact"
       }
     },
+    {
+      "say": "Yet when it arrived, nobody could read its hieroglyphs.",
+      "visual": {
+        "imageQuery": "hieroglyphs carving temple egypt",
+        "label": "STILL A MYSTERY",
+        "text": "The Hieroglyphs Stayed Silent",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So who finally cracked them? And how did a tax decree help?",
+      "visual": {
+        "kicker": "HIDDEN HISTORY · CHAPTER 4",
+        "subtitle": "1822",
+        "title": "The Breakthrough",
+        "type": "title"
+      }
+    },
+    {
+      "say": "The trick was the Greek. Scholars could still read ancient Greek.",
