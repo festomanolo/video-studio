@@ -1,4 +1,6 @@
 {
+  "account": "owner",
+  "coverMedia": {
   "nextAttempt": 0,
   "queuedAt": 1796096948.50822,
   "status": "pending"
