@@ -37,7 +37,9 @@
       "status": "scheduled"
     },
     "youtube-faceless": {
-      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
+      "caption": "Three quick questions about the hottest planet, the biggest volcano in the solar system and just how huge the Sun really is. Test yourself, then watch our next quiz for more surprising facts.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#spacequiz #solarsystem #astronomyfacts #triviatime #quiz #Shorts",
+      "channel": "@the-templars",
+      "date": "2026-12-02T15:00:00Z",
       "id": "youtube-faceless",
       "platform": "youtube",
       "status": "error"
