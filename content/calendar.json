@@ -214,7 +214,7 @@
       "resume": null,
       "retryAfter": 1795874436.837367,
       "slot": "07:30",
-      "status": "failed",
+      "status": "making",
       "topic": "Quiz: this week's magic",
       "tries": 2
     },
