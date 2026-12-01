@@ -1,0 +1,20 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "ancient egyptian hieroglyphs carved stone",
+  "caption": "The Rosetta Stone carries one decree, carved in 196 BC in three scripts: hieroglyphic, Demotic and ancient Greek. Using the Greek as a guide, Champollion announced the decipherment of hieroglyphs in 1822. What everyday document from today might explain us to the future? #rosettastone #hieroglyphs #hiddenhistory #ancientegypt #minidocumentary",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12062100-the-rosetta-stone-one",
+  "mode": "trend",
+  "music": {
+    "query": "calm ambient documentary strings",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The key to Egypt's lost writing was a tax-relief decree.",
+      "visual": {
+        "emoji": "🪨",
+        "text": "Egypt's lost writing was unlocked by a TAX decree",
