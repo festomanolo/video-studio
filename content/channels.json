@@ -17,9 +17,17 @@
         "mindset (you can do this too)",
         "quiz recap"
       ],
-      "weekly": "07:30 = how ordinary tech works (a quick 'whoa'); 19:30 = scale, history or the future, ending on an inspiring idea. Saturday 19:30 = mindset video. Sunday 07:30 = a quiz recap of the week (mode trend, quiz scenes). One slot a week may explain a big tech news story simply.",
+      "id": "tech",
+      "language": "English",
+      "length": "short",
+      "mode": "explainer",
+      "name": "Everyday Tech Magic",
+      "slots": [
+        "07:30",
+        "19:30"
+      ],
       "voice": "clone",
-      "length": "short"
+      "weekly": "07:30 = how ordinary tech works (a quick 'whoa'); 19:30 = scale, history or the future, ending on an inspiring idea. Saturday 19:30 = mindset video. Sunday 07:30 = a quiz recap of the week (mode trend, quiz scenes). One slot a week may explain a big tech news story simply."
     },
     {
       "id": "mix",
