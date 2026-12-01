@@ -232,6 +232,7 @@
       "output": "projects/tech-12011930-your-fingerprint-is-password/out/tech-12011930-your-fingerprint-is-password.mp4",
       "project": "tech-12011930-your-fingerprint-is-password",
       "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "Your fingerprint is a password you can't change",
