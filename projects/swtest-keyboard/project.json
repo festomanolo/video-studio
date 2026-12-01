@@ -1,0 +1,277 @@
+{
+  "caption": "Your keyboard learns which words you reach for next, right on your phone. #predictivetext #smartphonekeyboard #autocorrect #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "swtest-keyboard",
+  "mode": "explainer",
+  "music": {
+    "query": "soft playful ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Your keyboard is quietly learning how you talk.",
+      "visual": {
+        "kicker": "EVERYDAY MAGIC",
+        "subtitle": "Quietly learning how you talk",
+        "title": "Your Keyboard Is Listening",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Every time you type, it notices which words usually come next.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "type",
+            "id": "type",
+            "label": "You Type",
+            "sub": "\"see you\""
+          },
+          {
+            "cue": "notices",
+            "id": "notice",
+            "label": "It Notices",
+            "sub": "what you pick"
+          },
+          {
+            "cue": "next",
+            "id": "next",
+            "label": "What Comes Next",
+            "sub": "\"tomorrow\""
+          }
+        ],
+        "title": "Watching You Type",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "It's like an old friend who finishes your sentences before you do.",
+      "visual": {
+        "kicker": "THINK OF IT LIKE",
+        "preset": "orbit",
+        "subtitle": "One step ahead of your thumbs",
+        "title": "A Friend Who Finishes Your Sentences",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "That friend lives on your phone. People call it an on-device language model.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "friend",
+            "id": "friend",
+            "label": "The Friend",
+            "sub": "guesses your next word"
+          },
+          {
+            "cue": "phone",
+            "id": "phone",
+            "label": "Your Phone",
+            "sub": "right in your hand"
+          },
+          {
+            "cue": "model",
+            "id": "model",
+            "label": "On-Device Language Model",
+            "sub": "its real name"
+          }
+        ],
+        "title": "Where the Friend Lives",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Because it's on-device, your typing doesn't have to leave your phone.",
+      "visual": {
+        "label": "where the guessing happens",
+        "sub": "Your typing can stay in your hand",
+        "type": "stat",
+        "value": "ON-DEVICE"
+      }
+    },
+    {
+      "say": "Your nicknames and slang get saved in a personal dictionary, so it stops fixing them.",
+      "visual": {
+        "items": [
+          {
+            "cue": "nicknames",
+            "text": "Nicknames you use"
+          },
+          {
+            "cue": "slang",
+            "text": "Slang only you say"
+          },
+          {
+            "cue": "fixing",
+            "text": "No more fixing them"
+          }
+        ],
+        "title": "Your Personal Dictionary",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Every message makes it more you. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Every Message Makes It More You",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Every word you pick teaches your keyboard what usually comes next.\nThe guessing happens on your phone, and your own slang lands in a personal dictionary.\nWhat word does your keyboard always guess wrong?",
+    "card": {
+      "bottom": "It guesses your next word on your phone and saves your slang as its own.",
+      "top": "Your keyboard is quietly learning how you talk."
+    },
+    "hashtags": [
+      "#predictivetext",
+      "#smartphonekeyboard",
+      "#autocorrect",
+      "#howitworks",
+      "#everydaytech"
+    ],
+    "hook": "Your keyboard is quietly learning how you talk. Here's where it keeps what it learns.",
+    "ytDescription": "Your phone's keyboard learns which words you usually type next, using a language model that runs right on your phone. Watch next: why your phone battery behaves the way it does.",
+    "ytTags": [
+      "predictive text",
+      "how keyboard predictions work",
+      "on-device language model",
+      "personal dictionary",
+      "autocorrect explained",
+      "everyday tech"
+    ],
+    "ytTitle": "How Your Keyboard Predicts Your Next Word"
+  },
+  "style": "tech",
+  "theme": "studio",
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  },
+  "publish": {
+    "skip": true
+  },
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Kibodi ya simu yako inajifunza kimyakimya jinsi unavyoongea.",
+          "visual": {
+            "kicker": "MAAJABU YA KILA SIKU",
+            "title": "Kibodi Yako Inakusikiliza",
+            "subtitle": "Inajifunza jinsi unavyoongea"
+          }
+        },
+        {
+          "say": "Kila unapoandika, inaangalia neno gani huwa linafuata.",
+          "visual": {
+            "title": "Inakutazama Ukiandika",
+            "nodes": [
+              {
+                "cue": "unapoandika",
+                "id": "type",
+                "label": "Unaandika",
+                "sub": "\"tuonane\""
+              },
+              {
+                "cue": "inaangalia",
+                "id": "notice",
+                "label": "Inaangalia",
+                "sub": "unachochagua"
+              },
+              {
+                "cue": "linafuata",
+                "id": "next",
+                "label": "Neno Linalofuata",
+                "sub": "\"kesho\""
+              }
+            ]
+          }
+        },
+        {
+          "say": "Ni kama rafiki wa zamani anayemalizia sentensi zako kabla hujamaliza.",
+          "visual": {
+            "kicker": "FIKIRIA HIVI",
+            "title": "Rafiki Anayemalizia Sentensi Zako",
+            "subtitle": "Yuko hatua moja mbele ya vidole vyako"
+          }
+        },
+        {
+          "say": "Rafiki huyo anaishi ndani ya simu yako. Jina lake halisi ni modeli ya lugha ndani ya kifaa.",
+          "visual": {
+            "title": "Rafiki Anaishi Wapi",
+            "nodes": [
+              {
+                "cue": "rafiki",
+                "id": "friend",
+                "label": "Rafiki",
+                "sub": "anakisia neno lako lijalo"
+              },
+              {
+                "cue": "simu",
+                "id": "phone",
+                "label": "Simu Yako",
+                "sub": "mkononi mwako"
+              },
+              {
+                "cue": "modeli",
+                "id": "model",
+                "label": "Modeli ya Lugha Ndani ya Kifaa",
+                "sub": "jina lake halisi"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Kwa sababu iko ndani ya kifaa, unachoandika hakihitaji kutoka nje ya simu yako.",
+          "visual": {
+            "value": "NDANI YA SIMU",
+            "label": "ukisiaji unafanyika wapi",
+            "sub": "Unachoandika kinabaki mkononi mwako"
+          }
+        },
+        {
+          "say": "Majina yako ya utani na misimu yako huhifadhiwa kwenye kamusi yako binafsi, hivyo inaacha kuyabadilisha.",
+          "visual": {
+            "title": "Kamusi Yako Binafsi",
+            "items": [
+              {
+                "cue": "utani",
+                "text": "Majina ya utani unayotumia"
+              },
+              {
+                "cue": "misimu",
+                "text": "Misimu unayoisema wewe tu"
+              },
+              {
+                "cue": "kuyabadilisha",
+                "text": "Haiyabadilishi tena"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Kila ujumbe unaifanya ikujue zaidi. Nifuatilie ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "title": "Kila Ujumbe Unaifanya Ikujue Zaidi",
+            "cta": "Nifuatilie kwa maajabu ya teknolojia ya kila siku"
+          }
+        }
+      ],
+      "social": {
+        "hook": "Kibodi yako inajifunza jinsi unavyoongea, kimyakimya. Hapa ndipo inapohifadhi inachojifunza.",
+        "caption": "Kila neno unalochagua linaifundisha kibodi yako neno linalofuata.\nUkisiaji unafanyika ndani ya simu yako, na misimu yako inahifadhiwa kwenye kamusi binafsi.\nNi neno gani kibodi yako hukosea kila mara?",
+        "hashtags": [
+          "#teknolojia",
+          "#Kiswahili",
+          "#simu",
+          "#maarifa"
+        ]
+      }
+    }
+  }
+}
