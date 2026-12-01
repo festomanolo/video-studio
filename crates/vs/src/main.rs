@@ -504,3 +504,5 @@ fn timeline_secs(timeline: &std::path::Path) -> Option<f64> {
 }
 
 /// A language version that runs longer than the main video gets its narration sped up (pitch kept) toward the
+/// main length, at most 1.2x so it still sounds natural, then is rebuilt; the voice chunks are cached, so only
+/// the time-stretch and the timing are redone. A `voice.tempo` already set in the file is left alone.
