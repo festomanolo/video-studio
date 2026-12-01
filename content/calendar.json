@@ -312,7 +312,7 @@
       "channel": "tech",
       "date": "2026-12-04",
       "engine": "studio",
-      "error": "could not start `antigravity` (is Antigravity installed and on PATH?): No such file or directory (os error 2)",
+      "error": null,
       "facts": "on-device language model; personal dictionary",
       "hook": "Your keyboard is quietly learning how you talk.",
       "id": "c0019",
