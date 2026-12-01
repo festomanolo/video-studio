@@ -517,3 +517,5 @@ fn match_length(file: &std::path::Path, timeline: &std::path::Path, main_secs: O
     p["voice"]["tempo"] = serde_json::json!(tempo);
     std::fs::write(file, serde_json::to_vec_pretty(&p)?)?;
     util::log(format!("{}: {this:.1}s vs {main:.1}s, narration tempo {tempo}x", file.display()));
+    rebuild()
+}
