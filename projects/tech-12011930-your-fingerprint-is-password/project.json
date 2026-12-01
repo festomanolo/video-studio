@@ -139,9 +139,9 @@
     }
   ],
   "social": {
-    "caption": "Your sensor never saves a picture of your skin, only a math template that stays offline inside your phone.\nLike a home safe, your touch unlocks replaceable passkeys for apps while a changeable PIN in your head guards the door.\nDo you unlock your apps with passkeys yet, or still type passwords?",
+    "caption": "Your phone never keeps a picture of your finger, only a math template.\nYour touch opens a cabinet of passkeys, and a stolen key can be replaced.\nDo you log in with passkeys yet, or still type passwords?",
     "card": {
-      "bottom": "Sensors keep a math template offline, while passkeys and a PIN can change.",
+      "bottom": "Your phone keeps math, not a picture, and hands out keys you can replace.",
       "top": "You can change a password. You can't change your finger."
     },
     "hashtags": [
