@@ -19,5 +19,7 @@
       "channel": "_festomanolo",
       "date": "2026-12-03T04:30:00Z",
       "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
   "status": "pending"
 }
