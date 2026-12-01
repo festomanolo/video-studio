@@ -823,7 +823,7 @@
       "topic": "Quiz: human body myths"
     },
     {
-      "authFails": 1,
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-05",
       "engine": "studio",
