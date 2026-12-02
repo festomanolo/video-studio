@@ -1,0 +1,142 @@
+{
+  "caption": "A movie star helped invent the idea behind your Wi-Fi. #hedylamarr #wifi #womenintech #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12051930-the-woman-behind-wi-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "warm hopeful piano ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Nyota wa filamu za Hollywood alisaidia kubuni wazo lililo nyuma ya Wi-Fi yako.",
+      "visual": {
+        "kicker": "MAAJABU YA KILA SIKU",
+        "subtitle": "Hadithi ya kweli",
+        "title": "Nyota wa Filamu Nyuma ya Wi-Fi",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Aliitwa Hedy Lamarr, mwigizaji wa filamu mwenye akili ya mvumbuzi.",
+      "visual": {
+        "kicker": "KUTANA NA",
+        "subtitle": "Mwigizaji. Mvumbuzi.",
+        "title": "Hedy Lamarr",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Tatizo lake: ujumbe wa redio kwenye chaneli moja ni rahisi kuzuiwa.",
+      "visual": {
+        "items": [
+          {
+            "cue": "chaneli",
+            "text": "Ujumbe kwenye chaneli moja"
+          },
+          {
+            "cue": "kuzuiwa",
+            "text": "Rahisi kuzuiwa"
+          }
+        ],
+        "title": "Tatizo",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Yeye na mtunzi wa muziki George Antheil walisajili suluhisho mwaka elfu moja mia tisa arobaini na mbili.",
+      "visual": {
+        "label": "mwaka wa usajili",
+        "sub": "Hedy Lamarr na George Antheil",
+        "type": "stat",
+        "value": "1942"
+      }
+    },
+    {
+      "say": "Suluhisho: kuruka-ruka kati ya chaneli, kwa mpangilio wanaoujua wawili tu.",
+      "visual": {
+        "edges": [
+          [
+            "send",
+            "order"
+          ],
+          [
+            "order",
+            "get"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "kuruka",
+            "id": "send",
+            "label": "Mtumaji",
+            "sub": "anaruka chaneli"
+          },
+          {
+            "cue": "mpangilio",
+            "id": "order",
+            "label": "Mpangilio wa Siri",
+            "sub": "wanaujua wote wawili"
+          },
+          {
+            "cue": "wawili",
+            "id": "get",
+            "label": "Mpokeaji",
+            "sub": "anaruka pamoja naye"
+          }
+        ],
+        "title": "Suluhisho",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Ni kama marafiki wawili wanaohama vyumba vyenye kelele kwa siri. Hakuna anayeweza kuwafuata.",
+      "visual": {
+        "kicker": "NI KAMA",
+        "subtitle": "Hakuna anayeweza kuwafuata",
+        "title": "Marafiki Wanaohama Vyumba",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Hiyo inaitwa frequency hopping, na bado iko ndani ya Bluetooth na Wi-Fi yako.",
+      "visual": {
+        "kicker": "FREQUENCY HOPPING",
+        "preset": "globe",
+        "subtitle": "Wazo lake liko kila mahali",
+        "title": "Ndani ya Bluetooth na Wi-Fi",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Wi-Fi yako ikiunganika tena, mkumbuke nyota wa filamu mwenye udadisi. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Mkumbuke Mwenye Udadisi",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Hedy Lamarr na George Antheil walisajili wazo la frequency hopping mwaka 1942.\nWazo hilo hilo bado liko ndani ya Bluetooth na Wi-Fi yako.\nUnadhani ni mvumbuzi gani anastahili kujulikana zaidi?",
+    "hashtags": [
+      "#hedylamarr",
+      "#wifi",
+      "#teknolojia",
+      "#wanawakenateknolojia",
+      "#jifunze"
+    ],
+    "hook": "Nyota wa filamu za Hollywood alisaidia kubuni wazo linaloendesha Wi-Fi yako. Hii ndiyo mbinu yake."
+  },
+  "style": "editorial",
+  "theme": "cream",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
