@@ -56,3 +56,15 @@
     {
       "hold": 4.5,
       "say": "How do hedgehogs hug? Very, very carefully. But they never skip one.",
+      "visual": {
+        "imageQuery": "hedgehog cute",
+        "label": "JOKE 4 OF 5",
+        "text": "How Do Hedgehogs Hug?",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 5.0,
+      "say": "A bee leaves a note on a flower. Thanks for lunch. You're un-bee-lievably sweet.",
+      "visual": {
+        "imageQuery": "bee on flower",
