@@ -905,6 +905,7 @@
       "format": "jokes",
       "hook": "What do you call a sleeping dinosaur? Wait for it.",
       "id": "c0052",
+      "job": "j1a23890dab1",
       "mode": "trend",
       "planned": true,
       "slot": "12:00",
