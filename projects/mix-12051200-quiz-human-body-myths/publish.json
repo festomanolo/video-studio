@@ -1,0 +1,116 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "74ece144-b33f-4ce2-9eb2-0673f7076038",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/hmyH2x0TKZ.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "44d72430-f0cc-49b2-8ffd-d1ab4c2294a8",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/aH1aMtnoYJ.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1796164231.795025,
+  "queuedAt": 1796164024.984081,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "You were taught you have five senses. There's one more nobody counts.\n\nThe smallest bone in your body hides in your middle ear. Fingernails growing after death? A myth: the skin just shrinks back. Which of these did you believe the longest?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#humanbody #bodyfacts #mythbusting #anatomyquiz #quiztime\n\nCredits:\nimage \"atlas human anatomy : illustrating\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/13987464/image-face-hand-person\nimage \"Close up of a woman painting her nails\" by simpleinsomnia (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/95329455@N02/25128717624\nimage \"Myself :)\" by ~ilawar (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/24598205@N08/5402779488",
+      "channel": "florah_vista",
+      "date": "2026-12-04T16:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmx59sz440002tl29r7ae2is8"
+        }
+      ],
+      "scheduledAt": 1796164226.680308,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Find the smallest bone in your body, bust the fingernails-after-death myth, and meet the sense nobody counts. Watch our next quiz Short to keep your streak going.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#humanbody #bodyfacts #mythbusting #anatomyquiz #quiztime #Shorts\n\nCredits:\nimage \"atlas human anatomy : illustrating\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/13987464/image-face-hand-person\nimage \"Close up of a woman painting her nails\" by simpleinsomnia (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/95329455@N02/25128717624\nimage \"Myself :)\" by ~ilawar (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/24598205@N08/5402779488",
+      "channel": "@the-templars",
+      "date": "2026-12-02T17:30:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "20:30 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmx59t34q0003tl29m3hmeb4s"
+        }
+      ],
+      "scheduledAt": 1796164231.794946,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "human body quiz",
+            "value": "human body quiz"
+          },
+          {
+            "label": "body myths",
+            "value": "body myths"
+          },
+          {
+            "label": "smallest bone in the body",
+            "value": "smallest bone in the body"
+          },
+          {
+            "label": "fingernails after death myth",
+            "value": "fingernails after death myth"
+          },
+          {
+            "label": "proprioception",
+            "value": "proprioception"
+          },
+          {
+            "label": "anatomy trivia",
+            "value": "anatomy trivia"
+          },
+          {
+            "label": "humanbody",
+            "value": "humanbody"
+          },
+          {
+            "label": "bodyfacts",
+            "value": "bodyfacts"
+          },
+          {
+            "label": "mythbusting",
+            "value": "mythbusting"
+          },
+          {
+            "label": "anatomyquiz",
+            "value": "anatomyquiz"
+          },
+          {
+            "label": "quiztime",
+            "value": "quiztime"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Human Body Quiz: 3 Myths Most People Still Believe #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  },
+  "thumbMedia": {
+    "id": "94cecf6a-e4dd-4b3b-8897-cda8167accab",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/W1hGrbOHbN.jpg"
+  }
+}
