@@ -4,6 +4,9 @@
 # down for two checks in a row, the whole stack is stopped and started again, after making sure Docker is up.
 export PATH=/Users/festomanolo/.local/bin:/opt/local/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin
 export HOME=/Users/festomanolo
+# Home uplink is ~165 KB/s: send R2 upload parts one at a time so connections don't time out
+# (dotenv does not override variables that are already set, so a value in .env would need removing to take effect from here)
+export CLOUDFLARE_UPLOAD_QUEUE_SIZE=1
 APP=/Volumes/MacX/projects/auto-post
 listening() { lsof -iTCP:"$1" -sTCP:LISTEN >/dev/null 2>&1; }
 healthy() { listening 3000 && listening 4200 && pgrep -f "dist/apps/orchestrator/src/main.js" >/dev/null; }
