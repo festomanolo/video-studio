@@ -867,6 +867,8 @@
       "output": "projects/mix-12051200-quiz-human-body-myths/out/mix-12051200-quiz-human-body-myths.mp4",
       "planned": true,
       "project": "mix-12051200-quiz-human-body-myths",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Quiz: human body myths"
