@@ -21,3 +21,15 @@
         "fx": "speed-lines",
         "text": "A SLEEPING DINOSAUR?",
         "type": "hook"
+      }
+    },
+    {
+      "hold": 5.0,
+      "say": "First, why are baby ducks so well organized? Mom keeps them all in a row.",
+      "visual": {
+        "imageQuery": "mother duck ducklings walking",
+        "label": "JOKE 1 OF 5",
+        "text": "Why Are Baby Ducks So Organized?",
+        "type": "fact"
+      }
+    },
