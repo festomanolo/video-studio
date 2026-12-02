@@ -121,5 +121,13 @@
   "tzOffsetMinutes": 180,
   "cards": {
     "enabled": false
+  },
+  "thumbnails": {
+    "_doc": "Off until the YouTube channel is phone-verified (youtube.com/verify); without that YouTube rejects custom thumbnails and AutoPost marks the post as an error.",
+    "enabled": false,
+    "accounts": [
+      "owner",
+      "faceless"
+    ]
   }
 }
