@@ -9,3 +9,15 @@
   "id": "mix-12061200-animal-jokes-that-are",
   "mode": "trend",
   "music": {
+    "query": "cheerful ukulele playful",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "hold": 3.0,
+      "say": "What do you call a sleeping dinosaur? Wait for it.",
+      "visual": {
+        "emoji": "🦕",
+        "fx": "speed-lines",
+        "text": "A SLEEPING DINOSAUR?",
+        "type": "hook"
