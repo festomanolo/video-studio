@@ -68,3 +68,15 @@
       "say": "A bee leaves a note on a flower. Thanks for lunch. You're un-bee-lievably sweet.",
       "visual": {
         "imageQuery": "bee on flower",
+        "label": "JOKE 5 OF 5",
+        "text": "The Bee's Thank-You Note",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 5.0,
+      "say": "Okay, you waited. The sleeping dinosaur? A stego-snore-us. Let him nap.",
+      "visual": {
+        "emoji": "😴",
+        "label": "THE ANSWER",
+        "text": "A Stego-SNORE-us",
