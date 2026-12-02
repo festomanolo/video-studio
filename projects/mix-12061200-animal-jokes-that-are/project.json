@@ -115,3 +115,15 @@
       "wholesome jokes",
       "clean jokes for kids",
       "animal puns",
+      "family friendly jokes",
+      "funny animal shorts"
+    ],
+    "ytTitle": "Animal Jokes So Wholesome They'll Make Your Whole Day"
+  },
+  "style": "bold",
+  "theme": "sunset",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
