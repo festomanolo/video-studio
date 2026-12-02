@@ -91,3 +91,15 @@
         "fx": [
           {
             "name": "sparkles",
+            "opacity": 0.6
+          }
+        ],
+        "title": "Which One Made You Smile?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Five brand-new animal jokes with zero meanness.\nDucks, a snail, a cow, a hedgehog and a bee, plus one sleepy dinosaur.\nWhich one made you smile first?",
+    "hashtags": [
+      "#animaljokes",
