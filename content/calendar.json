@@ -391,6 +391,8 @@
     {
       "channel": "tech",
       "date": "2026-12-06",
+      "engine": "studio",
+      "error": null,
       "facts": "hashing; checking a hash; why leaks of plain passwords are bad; use a password manager",
       "hook": "A good website doesn't know your password.",
       "id": "c0023",
