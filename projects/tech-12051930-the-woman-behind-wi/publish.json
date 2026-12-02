@@ -1,0 +1,64 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "4801b56f-51ab-4817-ba5f-42fddfaaf459",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/RJERHenUVP.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "0b4a1d38-04db-4bca-ae62-c0377c6d29b2",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/HUiyYPMcNm.mp4"
+  },
+  "media:tech-12051930-the-woman-behind-wi-sw": {
+    "id": "ae6198df-d850-4b4f-8091-4de0ff2cf329",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/lIg3Vpof5w.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1796168287.647571,
+  "queuedAt": 1796167674.803327,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "A Hollywood star helped invent the idea your Wi-Fi still runs on. Here's her trick.\n\nHedy Lamarr and George Antheil patented frequency hopping in 1942. The same idea still lives inside your Bluetooth and Wi-Fi. Which inventor do you think deserves more credit?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#hedylamarr #frequencyhopping #wifi #womenintech #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-08T16:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmx5c1czq0004tl29ipmbf95p"
+        }
+      ],
+      "scheduledAt": 1796167977.007923,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "instagram-owner-sw": {
+      "caption": "Nyota wa filamu za Hollywood alisaidia kubuni wazo linaloendesha Wi-Fi yako. Hii ndiyo mbinu yake.\n\nHedy Lamarr na George Antheil walisajili wazo la frequency hopping mwaka 1942. Wazo hilo hilo bado liko ndani ya Bluetooth na Wi-Fi yako. Unadhani ni mvumbuzi gani anastahili kujulikana zaidi?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#hedylamarr #wifi #teknolojia #wanawakenateknolojia #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-08T16:30:00Z",
+      "id": "instagram-owner-sw",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmx5c80ol0005tl29iq88hkfu"
+        }
+      ],
+      "scheduledAt": 1796168287.64756,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
