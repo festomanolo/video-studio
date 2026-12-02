@@ -371,6 +371,7 @@
       "topic": "How maps know there's traffic"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-05",
       "facts": "Hedy Lamarr, 1942 frequency-hopping patent with George Antheil; the same idea is used in Bluetooth and Wi-Fi",
