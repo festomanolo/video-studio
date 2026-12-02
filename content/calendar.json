@@ -396,6 +396,8 @@
       "facts": "hashing; checking a hash; why leaks of plain passwords are bad; use a password manager",
       "hook": "A good website doesn't know your password.",
       "id": "c0023",
+      "job": "j1a2388f03c3",
+      "project": "tech-12060730-how-passwords-are-stored",
       "slot": "07:30",
       "status": "planned",
       "topic": "How passwords are stored"
