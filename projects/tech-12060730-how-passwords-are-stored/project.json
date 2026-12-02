@@ -1,0 +1,277 @@
+{
+  "caption": "A good website never learns your password. It only recognises it. #passwordsecurity #hashing #passwordmanager #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12060730-how-passwords-are-stored",
+  "mode": "explainer",
+  "music": {
+    "query": "light curious ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "A good website doesn't know your password.",
+      "visual": {
+        "kicker": "EVERYDAY MAGIC",
+        "subtitle": "And that's the point",
+        "title": "It Doesn't Know Your Password",
+        "type": "title"
+      }
+    },
+    {
+      "say": "If it kept the real one, a single break-in would hand thieves every account.",
+      "visual": {
+        "kicker": "THE DANGER",
+        "preset": "cubes",
+        "subtitle": "If real passwords were stored",
+        "title": "One Break-In, Every Account",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "So instead, it blends your password into a jumble, like fruit into a smoothie.",
+      "visual": {
+        "kicker": "THINK OF IT LIKE",
+        "subtitle": "Your password, blended",
+        "title": "Fruit Into a Smoothie",
+        "type": "title"
+      }
+    },
+    {
+      "say": "You can't turn a smoothie back into fruit. That one-way blend is called hashing.",
+      "visual": {
+        "label": "hashing",
+        "sub": "No way back to the fruit",
+        "type": "stat",
+        "value": "ONE-WAY"
+      }
+    },
+    {
+      "say": "When you log in, it hashes what you typed and compares the two jumbles.",
+      "visual": {
+        "edges": [
+          [
+            "typed",
+            "hash"
+          ],
+          [
+            "hash",
+            "compare",
+            "jumble"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "log",
+            "id": "typed",
+            "label": "What You Type",
+            "sub": "at login"
+          },
+          {
+            "cue": "hashes",
+            "id": "hash",
+            "label": "Blend It",
+            "sub": "hashing"
+          },
+          {
+            "cue": "compares",
+            "id": "compare",
+            "label": "Compare",
+            "sub": "with the saved jumble"
+          }
+        ],
+        "title": "Checking Your Login",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Same password, same jumble. A match lets you in, and the real one stays unseen.",
+      "visual": {
+        "label": "you're in",
+        "sub": "The real password stays unseen",
+        "type": "stat",
+        "value": "MATCH"
+      }
+    },
+    {
+      "say": "Careless sites still keep plain passwords. A password manager gives every site a different one.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Careless",
+            "text": "Careless sites keep plain passwords"
+          },
+          {
+            "cue": "manager",
+            "text": "Use a password manager"
+          },
+          {
+            "cue": "different",
+            "text": "A different password for every site"
+          }
+        ],
+        "title": "Protect Yourself",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "The best keeper of your secret is one that never learns it. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Never Learned, Always Recognised",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Websites blend your password into a one-way jumble, like fruit into a smoothie.\nAt login they blend what you typed and check if the jumbles match.\nDo you use a password manager, or one password everywhere?",
+    "card": {
+      "bottom": "It keeps a one-way jumble and checks if yours matches at login.",
+      "top": "A good website doesn't know your password."
+    },
+    "hashtags": [
+      "#passwordsecurity",
+      "#hashing",
+      "#passwordmanager",
+      "#cybersecurity",
+      "#everydaytech"
+    ],
+    "hook": "A good website doesn't know your password. So how does it let you in?",
+    "ytDescription": "Good websites never store your real password: they keep a one-way hash and compare jumbles when you log in. Watch next: how your fingerprint works as a password.",
+    "ytTags": [
+      "how passwords are stored",
+      "password hashing explained",
+      "what is hashing",
+      "password manager",
+      "online security",
+      "everyday tech"
+    ],
+    "ytTitle": "Websites Don't Know Your Password (Here's How They Let You In)"
+  },
+  "style": "tech",
+  "theme": "blueprint",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Tovuti nzuri haijui nenosiri lako.",
+          "visual": {
+            "kicker": "MAAJABU YA KILA SIKU",
+            "subtitle": "Na hiyo ndiyo siri",
+            "title": "Haijui Nenosiri Lako"
+          }
+        },
+        {
+          "say": "Kama ingehifadhi nenosiri halisi, mwizi mmoja angeweza kuiba akaunti za kila mtu.",
+          "visual": {
+            "kicker": "HATARI",
+            "subtitle": "Kama manenosiri halisi yangehifadhiwa",
+            "title": "Mwizi Mmoja, Akaunti Zote"
+          }
+        },
+        {
+          "say": "Kwa hiyo, inalisaga nenosiri lako kuwa mchanganyiko, kama matunda kwenye blenda.",
+          "visual": {
+            "kicker": "NI KAMA",
+            "subtitle": "Nenosiri lako, limesagwa",
+            "title": "Matunda Kwenye Blenda"
+          }
+        },
+        {
+          "say": "Huwezi kugeuza juisi kurudi kuwa matunda. Usagaji huu wa njia moja unaitwa hashing.",
+          "visual": {
+            "label": "hashing",
+            "sub": "Hakuna kurudi kuwa matunda",
+            "value": "NJIA MOJA"
+          }
+        },
+        {
+          "say": "Ukiingia, inafanya hashing ya ulichoandika, kisha inalinganisha michanganyiko yote miwili.",
+          "visual": {
+            "edges": [
+              [
+                "typed",
+                "hash"
+              ],
+              [
+                "hash",
+                "compare",
+                "mchanganyiko"
+              ]
+            ],
+            "nodes": [
+              {
+                "cue": "Ukiingia",
+                "id": "typed",
+                "label": "Unachoandika",
+                "sub": "unapoingia"
+              },
+              {
+                "cue": "hashing",
+                "id": "hash",
+                "label": "Kisage",
+                "sub": "hashing"
+              },
+              {
+                "cue": "inalinganisha",
+                "id": "compare",
+                "label": "Linganisha",
+                "sub": "na mchanganyiko uliohifadhiwa"
+              }
+            ],
+            "title": "Kukagua Unapoingia"
+          }
+        },
+        {
+          "say": "Nenosiri lilelile, mchanganyiko uleule. Vikilingana unaingia, na nenosiri halisi halionekani.",
+          "visual": {
+            "label": "unaingia",
+            "sub": "Nenosiri halisi halionekani",
+            "value": "SAWA"
+          }
+        },
+        {
+          "say": "Tovuti zisizo makini bado huhifadhi manenosiri wazi. Programu ya manenosiri inaipa kila tovuti nenosiri tofauti.",
+          "visual": {
+            "items": [
+              {
+                "cue": "zisizo",
+                "text": "Tovuti zisizo makini huhifadhi manenosiri wazi"
+              },
+              {
+                "cue": "Programu",
+                "text": "Tumia programu ya manenosiri"
+              },
+              {
+                "cue": "tofauti",
+                "text": "Nenosiri tofauti kwa kila tovuti"
+              }
+            ],
+            "title": "Jilinde"
+          }
+        },
+        {
+          "say": "Mlinzi bora wa siri yako ni yule asiyeijua kamwe. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Haiijui, Lakini Inaitambua"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Tovuti inalisaga nenosiri lako kuwa mchanganyiko wa njia moja, kama matunda kwenye blenda.\nUkiingia, inasaga ulichoandika na kuangalia kama michanganyiko inalingana.\nWewe unatumia programu ya manenosiri, au nenosiri moja kila mahali?",
+        "hashtags": [
+          "#nenosiri",
+          "#usalamamtandaoni",
+          "#teknolojia",
+          "#jifunze"
+        ],
+        "hook": "Tovuti nzuri haijui nenosiri lako. Sasa inakuruhusuje kuingia?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
