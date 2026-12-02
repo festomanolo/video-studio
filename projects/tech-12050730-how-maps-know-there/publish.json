@@ -1,0 +1,64 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "449bf9bc-1078-4a94-b677-715abc6a17ce",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/ZWXHTHZvFx.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "521521ae-cb08-4cc5-b90d-82abd9dcec47",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/1umWakgkut.mp4"
+  },
+  "media:tech-12050730-how-maps-know-there-sw": {
+    "id": "eeff9a00-35fd-4f3b-81e5-69abfd4cd5c2",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/QCnp54XjIy.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1796163745.537934,
+  "queuedAt": 1796163520.459285,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "You are the traffic report. Here's how your map knows the road ahead is jammed.\n\nPhones with maps open share one thing: how fast they're moving, with no names attached. When lots of them slow down in one spot, the road turns red. Have you ever dodged a jam because of that red line?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#trafficmaps #trafficjam #howitworks #everydaytech #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-08T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmx59gfk90000tl29qdr2bu91"
+        }
+      ],
+      "scheduledAt": 1796163641.502014,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "instagram-owner-sw": {
+      "caption": "Wewe ndiye ripoti ya foleni. Hivi ndivyo ramani yako inavyojua barabara imejaa.\n\nSimu zenye ramani zinashiriki kitu kimoja: kasi yake, bila majina. Simu nyingi zikienda polepole sehemu moja, barabara inakuwa nyekundu. Umewahi kukwepa foleni kwa sababu ya ule mstari mwekundu?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#ramani #foleni #teknolojia #jifunze #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-08T04:30:00Z",
+      "id": "instagram-owner-sw",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmx59ins30001tl295rwb8j1m"
+        }
+      ],
+      "scheduledAt": 1796163745.536806,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
