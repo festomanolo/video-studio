@@ -44,3 +44,15 @@
       }
     },
     {
+      "hold": 5.0,
+      "say": "What does a cow tell her calf at bedtime? You're my little moo-sterpiece.",
+      "visual": {
+        "imageQuery": "cow and calf field",
+        "label": "JOKE 3 OF 5",
+        "text": "A Cow's Bedtime Words",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 4.5,
+      "say": "How do hedgehogs hug? Very, very carefully. But they never skip one.",
