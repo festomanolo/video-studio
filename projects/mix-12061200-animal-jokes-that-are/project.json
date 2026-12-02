@@ -80,3 +80,14 @@
         "emoji": "😴",
         "label": "THE ANSWER",
         "text": "A Stego-SNORE-us",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 3.5,
+      "say": "Which one made you smile first? Tell us in the comments.",
+      "visual": {
+        "cta": "Tell us in the comments 👇",
+        "fx": [
+          {
+            "name": "sparkles",
