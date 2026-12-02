@@ -33,3 +33,14 @@
         "type": "fact"
       }
     },
+    {
+      "hold": 5.5,
+      "say": "A snail shows up super late to a party. Sorry, he says. I brought my whole house.",
+      "visual": {
+        "imageQuery": "snail on leaf close up",
+        "label": "JOKE 2 OF 5",
+        "text": "The Snail Who Was Late",
+        "type": "fact"
+      }
+    },
+    {
