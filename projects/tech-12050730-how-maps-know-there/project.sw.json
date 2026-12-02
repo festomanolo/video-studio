@@ -1,0 +1,142 @@
+{
+  "caption": "Your phone quietly helps paint the traffic on your map. #trafficmaps #trafficjam #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12050730-how-maps-know-there-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "light upbeat ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Wewe ndiye ripoti ya foleni.",
+      "visual": {
+        "kicker": "MAAJABU YA KILA SIKU",
+        "subtitle": "Ndiyo, wewe",
+        "title": "Wewe Ndiye Ripoti ya Foleni",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Ule mstari mwekundu kwenye ramani yako unatoka wapi? Mfukoni mwako.",
+      "visual": {
+        "kicker": "CHANZO",
+        "preset": "globe",
+        "subtitle": "Mstari mwekundu unapotoka",
+        "title": "Inaanzia Mfukoni Mwako",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Simu zenye ramani zilizofunguliwa zinaiambia ramani kitu kimoja: zinakwenda kasi gani.",
+      "visual": {
+        "edges": [
+          [
+            "phone",
+            "map",
+            "kasi tu"
+          ],
+          [
+            "map",
+            "speed"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "Simu",
+            "id": "phone",
+            "label": "Simu Yako",
+            "sub": "ramani imefunguliwa"
+          },
+          {
+            "cue": "ramani",
+            "id": "map",
+            "label": "Ramani",
+            "sub": "inasikiliza"
+          },
+          {
+            "cue": "kasi",
+            "id": "speed",
+            "label": "Kasi",
+            "sub": "unavyokwenda"
+          }
+        ],
+        "title": "Kitu Kimoja Tu",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Hakuna majina, hakuna sura. Ni kasi tu, bila kujulikana, imechanganywa na ya wengine wote.",
+      "visual": {
+        "label": "kasi tu",
+        "sub": "Hakuna majina, hakuna sura",
+        "type": "stat",
+        "value": "BILA JINA"
+      }
+    },
+    {
+      "say": "Ni kama foleni dukani: kila mtu akisimama tuli, unajua kuna watu wengi.",
+      "visual": {
+        "kicker": "NI KAMA",
+        "subtitle": "Wote wametulia, kuna watu wengi",
+        "title": "Foleni ya Dukani",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Barabarani ni hivyo hivyo. Kundi la simu zinazokwenda polepole maana yake ni foleni.",
+      "visual": {
+        "label": "kundi la simu",
+        "sub": "maana yake foleni",
+        "type": "stat",
+        "value": "POLEPOLE"
+      }
+    },
+    {
+      "say": "Simu zinazokwenda kasi zinapaka barabara rangi ya kijani. Za polepole zinaigeuza nyekundu.",
+      "visual": {
+        "items": [
+          {
+            "cue": "kasi",
+            "text": "Simu za kasi: barabara kijani"
+          },
+          {
+            "cue": "polepole",
+            "text": "Simu za polepole: barabara nyekundu"
+          }
+        ],
+        "title": "Rangi Zinavyotokea",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Ukiikwepa foleni siku nyingine, washukuru watu usiowajua waliokwama ndani yake. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Washukuru Waliokwama Ndani Yake",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Simu zenye ramani zinashiriki kitu kimoja: kasi yake, bila majina.\nSimu nyingi zikienda polepole sehemu moja, barabara inakuwa nyekundu.\nUmewahi kukwepa foleni kwa sababu ya ule mstari mwekundu?",
+    "hashtags": [
+      "#ramani",
+      "#foleni",
+      "#teknolojia",
+      "#jifunze"
+    ],
+    "hook": "Wewe ndiye ripoti ya foleni. Hivi ndivyo ramani yako inavyojua barabara imejaa."
+  },
+  "style": "clean",
+  "theme": "ember",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
