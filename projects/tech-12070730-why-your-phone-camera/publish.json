@@ -1,0 +1,65 @@
+{
+  "account": "owner",
+  "attempts": 1,
+  "coverMedia": {
+    "id": "17adf534-c88b-4f64-bcfd-857444c70d70",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/FG1zrYRyQY.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "25ed7fbc-2244-4e64-88df-15459725df9e",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/m8sL7pOqSI.mp4"
+  },
+  "media:tech-12070730-why-your-phone-camera-sw": {
+    "id": "b9adc3d4-04cd-46c3-8c85-9f62520d1980",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/r0BFlTLsqG.mp4"
+  },
+  "nextAttempt": 1796336384.32967,
+  "publishedAt": 1796336571.309192,
+  "queuedAt": 1796334871.784366,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "Your phone takes nine photos every time you take one. Here's what it does with them.\n\nYour camera grabs a quick burst of dark and bright shots. A tiny computer keeps the best of each and blends them into one. Have you ever compared a Night mode photo with a normal one?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#computationalphotography #smartphonecamera #nightmode #phonephotography #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-09T16:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmx84ctn60000tlz6uj3pjb52"
+        }
+      ],
+      "scheduledAt": 1796336473.648686,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "instagram-owner-sw": {
+      "caption": "Simu yako inapiga picha tisa kila unapopiga moja. Unajua inazifanyia nini?\n\nKamera yako inapiga picha kadhaa haraka, za giza na za mwanga. Kompyuta ndogo ndani ya simu inachukua sehemu bora za kila moja na kuziunganisha. Umewahi kulinganisha picha ya Night mode na picha ya kawaida?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#kamerayasimu #picha #teknolojia #jifunze #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-09T16:30:00Z",
+      "id": "instagram-owner-sw",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmx84ex5z0001tlz65qyp8575"
+        }
+      ],
+      "scheduledAt": 1796336571.309161,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
