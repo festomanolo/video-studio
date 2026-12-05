@@ -1,0 +1,169 @@
+{
+  "caption": "The invisible light that stops your cheek pressing buttons. #proximitysensor #infrared #howphoneswork #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12090730-how-your-phone-knows-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "warm curious ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Simu yako inakumulika usoni kwa mwanga usioonekana kila unapopiga simu.",
+      "visual": {
+        "kicker": "MAAJABU YA KILA SIKU",
+        "subtitle": "Kila unapopiga simu",
+        "title": "Mwanga Usioonekana Usoni",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Kwa nini? Shavu lako linakaribia kugusa kioo kilichojaa vitufe.",
+      "visual": {
+        "kicker": "TATIZO",
+        "subtitle": "Linaweza kubonyeza kwa bahati mbaya",
+        "title": "Shavu Na Vitufe",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Karibu na sehemu ya juu ya kioo kuna mlinzi: proximity sensor.",
+      "visual": {
+        "kicker": "MLINZI",
+        "preset": "orbit",
+        "subtitle": "Karibu na juu ya kioo",
+        "title": "Proximity Sensor",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Inatoa mwanga wa infrared, ambao macho yako hayauoni, kisha inapima unaorudi.",
+      "visual": {
+        "edges": [
+          [
+            "send",
+            "unseen"
+          ],
+          [
+            "unseen",
+            "measure"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "Inatoa",
+            "id": "send",
+            "label": "Toa Mwanga",
+            "sub": "mwanga wa infrared"
+          },
+          {
+            "cue": "ambao",
+            "id": "unseen",
+            "label": "Hauonekani",
+            "sub": "macho hayauoni"
+          },
+          {
+            "cue": "inapima",
+            "id": "measure",
+            "label": "Pima",
+            "sub": "mwanga unaorudi"
+          }
+        ],
+        "title": "Inavyochunguza",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Ni kama tochi: ukisogeza mkono karibu, mwanga mwingi unarudi.",
+      "visual": {
+        "kicker": "NI KAMA",
+        "subtitle": "Mkono karibu, mwanga mwingi unarudi",
+        "title": "Tochi Na Mkono Wako",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Mwanga mwingi ukirudi, ujue sikio liko karibu, kwa hiyo kioo kinazima.",
+      "visual": {
+        "edges": [
+          [
+            "light",
+            "ear"
+          ],
+          [
+            "ear",
+            "off"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "Mwanga",
+            "id": "light",
+            "label": "Mwanga Mwingi",
+            "sub": "unarudi"
+          },
+          {
+            "cue": "sikio",
+            "id": "ear",
+            "label": "Sikio Karibu",
+            "sub": "au shavu lako"
+          },
+          {
+            "cue": "kioo",
+            "id": "off",
+            "label": "Kioo Kinazima",
+            "sub": "kinakuwa cheusi"
+          }
+        ],
+        "title": "Uamuzi",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Sasa shavu haliwezi kubonyeza vitufe, na kioo kilichozima kinaokoa chaji.",
+      "visual": {
+        "items": [
+          {
+            "cue": "shavu",
+            "text": "Shavu halibonyezi vitufe"
+          },
+          {
+            "cue": "kinaokoa",
+            "text": "Chaji inaokolewa"
+          }
+        ],
+        "title": "Faida Yake",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Mwanga usiouona unakulinda. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Mwanga Unaokulinda",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kihisi kilicho juu ya kioo kinapima mwanga wa infrared unaorudi.\nMwingi ukirudi, sikio liko karibu, kwa hiyo kioo kinazima.\nShavu lako limewahi kubonyeza kitu ukiwa unaongea kwenye simu?",
+    "hashtags": [
+      "#simu",
+      "#teknolojia",
+      "#proximitysensor",
+      "#jifunze"
+    ],
+    "hook": "Simu yako inakumulika usoni unapopiga simu. Kwa nini huuoni mwanga huo?"
+  },
+  "style": "glow",
+  "theme": "ocean",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
