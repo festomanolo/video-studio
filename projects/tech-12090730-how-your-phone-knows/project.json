@@ -138,3 +138,24 @@
       }
     },
     {
+      "say": "Unseen light, looking out for you. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Light That Looks Out For You",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "A sensor near the top of the screen measures how much infrared light bounces back.\nLots of light means your ear is close, so the screen goes dark.\nHas your cheek ever pressed something during a call?",
+    "card": {
+      "bottom": "It's how the screen knows to switch off when your ear is close.",
+      "top": "Your phone shines an invisible light at your face when you call."
+    },
+    "hashtags": [
+      "#proximitysensor",
+      "#infrared",
+      "#howphoneswork",
+      "#smartphonefacts",
+      "#everydaytech"
+    ],
