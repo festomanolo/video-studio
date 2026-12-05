@@ -239,3 +239,23 @@
             "nodes": [
               {
                 "cue": "Mwanga",
+                "id": "light",
+                "label": "Mwanga Mwingi",
+                "sub": "unarudi"
+              },
+              {
+                "cue": "sikio",
+                "id": "ear",
+                "label": "Sikio Karibu",
+                "sub": "au shavu lako"
+              },
+              {
+                "cue": "kioo",
+                "id": "off",
+                "label": "Kioo Kinazima",
+                "sub": "kinakuwa cheusi"
+              }
+            ],
+            "title": "Uamuzi"
+          }
+        },
