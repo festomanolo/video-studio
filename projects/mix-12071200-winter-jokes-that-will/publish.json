@@ -1,0 +1,113 @@
+{
+  "account": "faceless",
+  "attempts": 10,
+  "coverMedia": {
+    "id": "c5111a58-f26e-4f16-bf0d-687d7b6e15bf",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/6k8fLtZUGr.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "6e56f668-c77b-41d3-9f24-c3b7d640cdd9",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/VaJUBnaXoV.mp4"
+  },
+  "nextAttempt": 1796501015.655391,
+  "publishedAt": 1796501231.779428,
+  "queuedAt": 1796433901.991533,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Five winter jokes so cold they come with a blanket. Number five might melt you.\n\nFive brand-new winter jokes, served warm. A grumpy blanket, an endless scarf and a snowman who can't take the heat. Rate them from 1 to 5: which one earned the top score?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#winterjokes #cleanjokes #punny #cozyseason #familyfriendly\n\nCredits:\nimage \"day in the life: fall: cozy kitty\" by emdot (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/35237093637@N01/45732589\nimage \"Knit Fashion Skinny Scarf - Cranberry\" by senoelx1 (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/44414958@N00/6022416449\nimage \"Holiday Hot\" by Travel Photographer (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/holiday-hot-XXVYKPRBBB\nimage \"Spring snowflake flower\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6031619/photo-image-flower-public-domain-plant\nimage \"Snowman\" by jasonbolonski (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/35619877@N05/4339410126",
+      "channel": "florah_vista",
+      "date": "2026-12-07T09:15:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "12:15 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxaug5tz0003tlxg78rljxwv"
+        }
+      ],
+      "scheduledAt": 1796501231.566492,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Five original, family-friendly winter jokes about cold mornings, long scarves, hot cocoa, snowflakes and one touchy snowman. Rate them from 1 to 5 in the comments, then watch our animal jokes next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#winterjokes #cleanjokes #punny #cozyseason #familyfriendly #Shorts\n\nCredits:\nimage \"day in the life: fall: cozy kitty\" by emdot (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/35237093637@N01/45732589\nimage \"Knit Fashion Skinny Scarf - Cranberry\" by senoelx1 (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/44414958@N00/6022416449\nimage \"Holiday Hot\" by Travel Photographer (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/holiday-hot-XXVYKPRBBB\nimage \"Spring snowflake flower\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6031619/photo-image-flower-public-domain-plant\nimage \"Snowman\" by jasonbolonski (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/35619877@N05/4339410126",
+      "channel": "@the-templars",
+      "date": "2026-12-08T17:30:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "20:30 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxaug5zy0004tlxgnslojp5g"
+        }
+      ],
+      "scheduledAt": 1796501231.779341,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "winter jokes",
+            "value": "winter jokes"
+          },
+          {
+            "label": "clean jokes",
+            "value": "clean jokes"
+          },
+          {
+            "label": "snow jokes",
+            "value": "snow jokes"
+          },
+          {
+            "label": "funny winter shorts",
+            "value": "funny winter shorts"
+          },
+          {
+            "label": "family friendly jokes",
+            "value": "family friendly jokes"
+          },
+          {
+            "label": "puns",
+            "value": "puns"
+          },
+          {
+            "label": "winterjokes",
+            "value": "winterjokes"
+          },
+          {
+            "label": "cleanjokes",
+            "value": "cleanjokes"
+          },
+          {
+            "label": "punny",
+            "value": "punny"
+          },
+          {
+            "label": "cozyseason",
+            "value": "cozyseason"
+          },
+          {
+            "label": "familyfriendly",
+            "value": "familyfriendly"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Winter Jokes So Cold They Come With a Blanket #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}

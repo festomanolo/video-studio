@@ -1,0 +1,124 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "cozy snowy window warm light",
+  "caption": "Five brand-new winter jokes, served warm. Rate them from 1 to 5 in the comments! #winterjokes #cleanjokes #cozyseason #punny",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12071200-winter-jokes-that-will",
+  "mode": "trend",
+  "music": {
+    "query": "cozy acoustic winter playful",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "hold": 1.0,
+      "say": "These winter jokes are so cold, they come with a blanket.",
+      "visual": {
+        "emoji": "🥶",
+        "fx": [
+          {
+            "name": "snow",
+            "opacity": 0.8
+          }
+        ],
+        "text": "SO COLD THEY COME WITH A BLANKET",
+        "type": "hook"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "My alarm went off on a freezing morning. My blanket filed a complaint. And honestly? It made some good points.",
+      "visual": {
+        "imageQuery": "cozy bed blanket winter morning",
+        "label": "JOKE 1 OF 5",
+        "text": "The Blanket Filed A Complaint",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "I bought a scarf so long, by the time I finished wrapping it, it was spring.",
+      "visual": {
+        "imageQuery": "knitted scarf winter",
+        "label": "JOKE 2 OF 5",
+        "text": "The Longest Scarf Ever",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Hot cocoa isn't really a drink. It's a hug that comes with a handle.",
+      "visual": {
+        "imageQuery": "mug hot chocolate",
+        "label": "JOKE 3 OF 5",
+        "text": "A Hug With A Handle",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "A snowflake told me it was one of a kind. So did every other snowflake on the lawn.",
+      "visual": {
+        "imageQuery": "snowflake macro",
+        "label": "JOKE 4 OF 5",
+        "text": "One Of A Kind… Like Everyone",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Never argue with a snowman. The moment things heat up, he melts down.",
+      "visual": {
+        "imageQuery": "snowman smiling snow",
+        "label": "JOKE 5 OF 5",
+        "text": "Never Argue With A Snowman",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 2.0,
+      "say": "So, did that warm you up? Rate these jokes from one to five in the comments.",
+      "visual": {
+        "cta": "Drop your score in the comments 👇",
+        "fx": [
+          {
+            "name": "sparkles",
+            "opacity": 0.6
+          }
+        ],
+        "title": "Rate Them 1 To 5",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Five brand-new winter jokes, served warm.\nA grumpy blanket, an endless scarf and a snowman who can't take the heat.\nRate them from 1 to 5: which one earned the top score?",
+    "hashtags": [
+      "#winterjokes",
+      "#cleanjokes",
+      "#punny",
+      "#cozyseason",
+      "#familyfriendly"
+    ],
+    "hook": "Five winter jokes so cold they come with a blanket. Number five might melt you.",
+    "ytDescription": "Five original, family-friendly winter jokes about cold mornings, long scarves, hot cocoa, snowflakes and one touchy snowman. Rate them from 1 to 5 in the comments, then watch our animal jokes next.",
+    "ytTags": [
+      "winter jokes",
+      "clean jokes",
+      "snow jokes",
+      "funny winter shorts",
+      "family friendly jokes",
+      "puns"
+    ],
+    "ytTitle": "Winter Jokes So Cold They Come With a Blanket"
+  },
+  "style": "bold",
+  "theme": "ember",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
