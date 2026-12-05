@@ -1,0 +1,278 @@
+{
+  "caption": "She wrote instructions for a machine that was never finished. #adalovelace #techhistory #womenintech #coding",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12091930-ada-lovelace-wrote-code",
+  "mode": "explainer",
+  "music": {
+    "query": "gentle inspiring piano strings",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The first computer program was written for a machine that was never built.",
+      "visual": {
+        "kicker": "HISTORY OF TECH",
+        "subtitle": "The machine was never built",
+        "title": "Code Before The Computer",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Meet Ada Lovelace, born in London in eighteen fifteen.",
+      "visual": {
+        "label": "Ada Lovelace is born",
+        "sub": "in London",
+        "type": "stat",
+        "value": "1815"
+      }
+    },
+    {
+      "say": "She worked with inventor Charles Babbage on his Analytical Engine, a mechanical computer.",
+      "visual": {
+        "edges": [
+          [
+            "ada",
+            "charles"
+          ],
+          [
+            "charles",
+            "engine"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "She",
+            "id": "ada",
+            "label": "Ada Lovelace",
+            "sub": "wrote about it"
+          },
+          {
+            "cue": "Charles",
+            "id": "charles",
+            "label": "Charles Babbage",
+            "sub": "inventor"
+          },
+          {
+            "cue": "Analytical",
+            "id": "engine",
+            "label": "Analytical Engine",
+            "sub": "mechanical computer"
+          }
+        ],
+        "title": "The Dream Machine",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "It was never finished, yet in eighteen forty three she published step-by-step instructions.",
+      "visual": {
+        "label": "Her notes are published",
+        "sub": "The machine was never finished",
+        "type": "stat",
+        "value": "1843"
+      }
+    },
+    {
+      "say": "Like a recipe awaiting its kitchen, they showed how to calculate Bernoulli numbers.",
+      "visual": {
+        "items": [
+          {
+            "cue": "recipe",
+            "text": "Recipe: her instructions"
+          },
+          {
+            "cue": "kitchen",
+            "text": "Kitchen: the unbuilt machine"
+          },
+          {
+            "cue": "Bernoulli",
+            "text": "Dish: Bernoulli numbers, a number series"
+          }
+        ],
+        "title": "A Recipe Without A Kitchen",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "She even imagined such machines making music one day, not just maths.",
+      "visual": {
+        "kicker": "SHE SAW FURTHER",
+        "preset": "orbit",
+        "subtitle": "Not just maths",
+        "title": "Machines Making Music",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Many experts call her the first computer programmer. A programming language is named Ada.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Many",
+            "text": "Many call her the first programmer"
+          },
+          {
+            "cue": "language",
+            "text": "A programming language: Ada"
+          }
+        ],
+        "title": "Her Name Lives On",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Your ideas can arrive before their machines. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Dream Before The Machine",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Ada Lovelace published step-by-step instructions for a machine that was never finished.\nShe also imagined such machines making music one day.\nWhat machine do you imagine that doesn't exist yet?",
+    "card": {
+      "bottom": "Ada Lovelace's instructions were for a machine that was never finished.",
+      "top": "She wrote code for a computer that did not exist."
+    },
+    "hashtags": [
+      "#adalovelace",
+      "#computerhistory",
+      "#womenintech",
+      "#analyticalengine",
+      "#coding"
+    ],
+    "hook": "She wrote computer instructions before the computer existed. How?",
+    "ytDescription": "In 1843, Ada Lovelace published step-by-step instructions for Charles Babbage's unfinished Analytical Engine. Follow for the magic hiding in your everyday tech.",
+    "ytTags": [
+      "Ada Lovelace",
+      "first computer programmer",
+      "Charles Babbage",
+      "Analytical Engine",
+      "history of computing"
+    ],
+    "ytTitle": "Ada Lovelace Wrote Code For A Computer Never Built"
+  },
+  "style": "editorial",
+  "theme": "wall",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Programu ya kwanza ya kompyuta iliandikiwa mashine ambayo haikuwahi kujengwa.",
+          "visual": {
+            "kicker": "HISTORIA YA TEKNOLOJIA",
+            "subtitle": "Mashine haikuwahi kujengwa",
+            "title": "Programu Kabla Ya Kompyuta"
+          }
+        },
+        {
+          "say": "Mfahamu Ada Lovelace, aliyezaliwa London mwaka elfu moja mia nane kumi na tano.",
+          "visual": {
+            "label": "Ada Lovelace anazaliwa",
+            "sub": "mjini London"
+          }
+        },
+        {
+          "say": "Alishirikiana na mvumbuzi Charles Babbage kwenye Analytical Engine, kompyuta ya vyuma.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Alishirikiana",
+                "id": "ada",
+                "label": "Ada Lovelace",
+                "sub": "aliiandikia maelezo"
+              },
+              {
+                "cue": "Charles",
+                "id": "charles",
+                "label": "Charles Babbage",
+                "sub": "mvumbuzi"
+              },
+              {
+                "cue": "Analytical",
+                "id": "engine",
+                "label": "Analytical Engine",
+                "sub": "kompyuta ya vyuma"
+              }
+            ],
+            "title": "Mashine Ya Ndoto"
+          }
+        },
+        {
+          "say": "Haikukamilika, lakini mwaka elfu moja mia nane arobaini na tatu alichapisha maelekezo ya hatua kwa hatua.",
+          "visual": {
+            "label": "Maandishi yake yanachapishwa",
+            "sub": "Mashine haikuwahi kukamilika"
+          }
+        },
+        {
+          "say": "Kama mapishi yanayosubiri jiko, yalionyesha jinsi ya kukokotoa namba za Bernoulli.",
+          "visual": {
+            "items": [
+              {
+                "cue": "mapishi",
+                "text": "Mapishi: maelekezo yake"
+              },
+              {
+                "cue": "jiko",
+                "text": "Jiko: mashine isiyojengwa"
+              },
+              {
+                "cue": "Bernoulli",
+                "text": "Chakula: namba za Bernoulli"
+              }
+            ],
+            "title": "Mapishi Bila Jiko"
+          }
+        },
+        {
+          "say": "Pia aliwaza kwamba siku moja mashine kama hizi zingetunga muziki, si hesabu tu.",
+          "visual": {
+            "kicker": "ALIONA MBALI",
+            "subtitle": "Si hesabu tu",
+            "title": "Mashine Na Muziki"
+          }
+        },
+        {
+          "say": "Wataalamu wengi humwita mtayarishaji programu wa kwanza. Lugha ya programu imeitwa Ada.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Wataalamu",
+                "text": "Wengi humwita mwanaprogramu wa kwanza"
+              },
+              {
+                "cue": "Lugha",
+                "text": "Lugha ya programu: Ada"
+              }
+            ],
+            "title": "Jina Lake Linaishi"
+          }
+        },
+        {
+          "say": "Wazo lako linaweza kutangulia mashine. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+            "title": "Ota Kabla Ya Mashine"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Ada Lovelace alichapisha maelekezo ya hatua kwa hatua kwa mashine ambayo haikuwahi kukamilika.\nPia aliwaza mashine kama hizo zikitunga muziki siku moja.\nWewe unawaza mashine gani ambayo bado haipo?",
+        "hashtags": [
+          "#adalovelace",
+          "#historiayateknolojia",
+          "#kompyuta",
+          "#wanawakenateknolojia"
+        ],
+        "hook": "Aliandika maelekezo ya kompyuta kabla kompyuta hiyo haijakuwepo. Iliwezekanaje?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
