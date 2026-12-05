@@ -1,0 +1,113 @@
+{
+  "account": "faceless",
+  "attempts": 1,
+  "coverMedia": {
+    "id": "3cbfb382-0496-42cb-aebd-50417d3ffd85",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Wd1v4fzzta.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "60b95fff-b7de-45d0-aef6-2d4d0c9ae5b4",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/zUCtPdKCit.mp4"
+  },
+  "nextAttempt": 1796250465.16108,
+  "publishedAt": 1796250477.432997,
+  "queuedAt": 1796248885.453023,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "What do you call a sleeping dinosaur? The answer is at the end, and it's worth the wait.\n\nFive brand-new animal jokes with zero meanness. Ducks, a snail, a cow, a hedgehog and a bee, plus one sleepy dinosaur. Which one made you smile first?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#animaljokes #wholesomejokes #cleanjokes #punny #jokesforkids\n\nCredits:\nimage \"Black goat pushing its muzzle through a wire fence\" by Ivan Radic (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/26344495@N05/48611412991\nimage \"Single mother family @ Plage de Doussard\" by *_* (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/22539273@N00/50090333741\nimage \"A large land snail with a conical brown and cream striped shell rests vertically on a snake plant leaf.\" by Swetha B Chandran (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/8676ac0c92/\nimage \"A light brown calf walks along a gravel road beside a wooden fence, surrounded by lush green foliage and trees under an overcast sky.\" by Austin Vargas Madrigal (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/2569e49c7a/\nimage \"Hedgehog background\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6023370/photo-image-background-public-domain-cute\nimage \"Free close bee yellow flower\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/5909678/image-flower-public-domain-bee",
+      "channel": "florah_vista",
+      "date": "2026-12-08T16:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmx6p5mbp0003tlzxy7xyge3q"
+        }
+      ],
+      "scheduledAt": 1796250477.432175,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Five original, family-friendly animal puns about ducklings, a late snail, a proud cow, careful hedgehogs and a thankful bee, plus the answer to the sleeping dinosaur. Watch next: more clean jokes and quizzes on the channel.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#animaljokes #wholesomejokes #cleanjokes #punny #jokesforkids #Shorts\n\nCredits:\nimage \"Black goat pushing its muzzle through a wire fence\" by Ivan Radic (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/26344495@N05/48611412991\nimage \"Single mother family @ Plage de Doussard\" by *_* (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/22539273@N00/50090333741\nimage \"A large land snail with a conical brown and cream striped shell rests vertically on a snake plant leaf.\" by Swetha B Chandran (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/8676ac0c92/\nimage \"A light brown calf walks along a gravel road beside a wooden fence, surrounded by lush green foliage and trees under an overcast sky.\" by Austin Vargas Madrigal (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/2569e49c7a/\nimage \"Hedgehog background\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6023370/photo-image-background-public-domain-cute\nimage \"Free close bee yellow flower\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/5909678/image-flower-public-domain-bee",
+      "channel": "@the-templars",
+      "date": "2026-12-03T17:30:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "20:30 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmx6om2n80002tlzxy1oi8yyc"
+        }
+      ],
+      "scheduledAt": 1796249565.146529,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "animal jokes",
+            "value": "animal jokes"
+          },
+          {
+            "label": "wholesome jokes",
+            "value": "wholesome jokes"
+          },
+          {
+            "label": "clean jokes for kids",
+            "value": "clean jokes for kids"
+          },
+          {
+            "label": "animal puns",
+            "value": "animal puns"
+          },
+          {
+            "label": "family friendly jokes",
+            "value": "family friendly jokes"
+          },
+          {
+            "label": "funny animal shorts",
+            "value": "funny animal shorts"
+          },
+          {
+            "label": "animaljokes",
+            "value": "animaljokes"
+          },
+          {
+            "label": "wholesomejokes",
+            "value": "wholesomejokes"
+          },
+          {
+            "label": "cleanjokes",
+            "value": "cleanjokes"
+          },
+          {
+            "label": "punny",
+            "value": "punny"
+          },
+          {
+            "label": "jokesforkids",
+            "value": "jokesforkids"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Animal Jokes So Wholesome They'll Make Your Whole Day #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
