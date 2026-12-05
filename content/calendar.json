@@ -1097,6 +1097,7 @@
       "channel": "tech",
       "date": "2026-12-09",
       "engine": "studio",
+      "error": null,
       "facts": "Ada Lovelace was born in 1815 in London; she worked with the inventor Charles Babbage on his design for the Analytical Engine, a mechanical computer; the Analytical Engine was never finished; in 1843 she published notes that included step-by-step instructions for the machine to calculate a series of numbers called Bernoulli numbers; she also imagined that such machines could one day make music, not just do maths; the programming language Ada is named after her",
       "format": "history of tech",
       "hook": "The first computer program was written for a machine that was never built.",
