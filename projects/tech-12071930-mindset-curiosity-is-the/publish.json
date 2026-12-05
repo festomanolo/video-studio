@@ -1,0 +1,64 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "53290bb6-7c41-46af-9620-f2bb4990bbf4",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/c6ozsxYtrO.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "1b449e14-8774-4c29-9ebc-d12cebf1d46a",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/HsKAF1Nt3x.mp4"
+  },
+  "media:tech-12071930-mindset-curiosity-is-the-sw": {
+    "id": "28af5b86-bdf3-4f46-8d34-2fb5bcfadb69",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/rviJqW7KrR.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1796338079.517829,
+  "queuedAt": 1796337798.8023,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "The people who understand tech aren't smarter than you. They just do one thing differently.\n\nEvery gadget you use began with someone asking how. Your phone is a toy car you can take apart with questions. What's one thing at home you've always wondered how it works?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#curiositymindset #techforbeginners #learnhowthingswork #everydaytech #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-10T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmx858krx0002tlz6tkwkzr1h"
+        }
+      ],
+      "scheduledAt": 1796337954.88535,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "instagram-owner-sw": {
+      "caption": "Wanaoelewa teknolojia hawana akili kukuzidi. Wanafanya jambo moja tu tofauti.\n\nKila kifaa unachotumia kilianza na mtu aliyeuliza: inafanyaje kazi? Simu yako ni kama gari la kuchezea unalolifungua kwa maswali. Ni kitu gani nyumbani umewahi kujiuliza kinafanyaje kazi?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#udadisi #teknolojiakwawote #jifunzekilasiku #teknolojia #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-10T04:30:00Z",
+      "id": "instagram-owner-sw",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmx85b8xz0003tlz6xuplyuxq"
+        }
+      ],
+      "scheduledAt": 1796338079.517817,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
