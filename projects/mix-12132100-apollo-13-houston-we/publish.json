@@ -12,5 +12,105 @@
   "nextAttempt": 0,
   "publishedAt": 1796505842.261836,
   "queuedAt": 1796505615.882361,
-  "status": "pending"
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Halfway to the Moon, their spaceship exploded. And the famous line you know is slightly wrong.\n\nA lifeboat built for two had to hold three. Then came a square filter and a round holder. What matters most in your team when the pressure hits?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#Apollo13 #HoustonWeveHadAProblem #SpaceHistory #HiddenHistory #MiniDocumentary\n\nCredits:\nmusic \"Soft Ambient Atmosphere for Nature Documentaries\" by UNIVERSFIELD (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/UNIVERSFIELD/sounds/726894\nimage \"This artist's rendering illustrates conceptual\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/9975326/image-moon-art-space\nimage \"Moon with Selected Labels\" by Michael Hodge (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/27142448@N00/1436439046\nimage \"Apollo 13 - Damaged Service Module\" by Kevin M. Gill (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/53460575@N03/46943243961\nimage \"Identifier: storyofsunmoonst00gibe (find matches)Title: story\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/9975473/image-moon-art-space\nimage \"Buzz Aldrin Apollo 11 Lunar\" by themet (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/9086383/photo-image-astronaut-moon-art\nimage \"Far Side Moon Apolune\" by themet (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/9331020/far-side-the-moon-apolune\nimage \"Apollo 13 Crew Aboard USS Iwo Jima\" by aeroman3 (PDM 1.0, https://creativecommons.org/publicdomain/mark/1.0/) https://www.flickr.com/photos/47430793@N08/35340589940\nimage \"Apollo 13 Crew Aboard USS Iwo Jima\" by aeroman3 (PDM 1.0, https://creativecommons.org/publicdomain/mark/1.0/) https://www.flickr.com/photos/47430793@N08/35340589940\nimage \"'The Blue Marble' is famous\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https:",
+      "channel": "florah_vista",
+      "date": "2026-12-11T04:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxax6yqw0009tlxgtatbri7a"
+        }
+      ],
+      "scheduledAt": 1796505841.477023,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "In April 1970 an oxygen tank exploded on Apollo 13, and three astronauts came home after using the lunar module as a lifeboat. Watch next: more stories from Hidden History.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#Apollo13 #HoustonWeveHadAProblem #SpaceHistory #HiddenHistory #MiniDocumentary #Shorts\n\nCredits:\nmusic \"Soft Ambient Atmosphere for Nature Documentaries\" by UNIVERSFIELD (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/UNIVERSFIELD/sounds/726894\nimage \"This artist's rendering illustrates conceptual\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/9975326/image-moon-art-space\nimage \"Moon with Selected Labels\" by Michael Hodge (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/27142448@N00/1436439046\nimage \"Apollo 13 - Damaged Service Module\" by Kevin M. Gill (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/53460575@N03/46943243961\nimage \"Identifier: storyofsunmoonst00gibe (find matches)Title: story\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/9975473/image-moon-art-space\nimage \"Buzz Aldrin Apollo 11 Lunar\" by themet (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/9086383/photo-image-astronaut-moon-art\nimage \"Far Side Moon Apolune\" by themet (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/9331020/far-side-the-moon-apolune\nimage \"Apollo 13 Crew Aboard USS Iwo Jima\" by aeroman3 (PDM 1.0, https://creativecommons.org/publicdomain/mark/1.0/) https://www.flickr.com/photos/47430793@N08/35340589940\nimage \"Apollo 13 Crew Aboard USS Iwo Jima\" by aeroman3 (PDM 1.0, https://creativecommons.org/publicdomain/mark/1.0/) https://www.flickr.com/photos/47430793@N08/35340589940\nimage \"'The Blue Marble' is famous\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/8718223/photo-image-planet-public-domain-earth",
+      "channel": "@the-templars",
+      "date": "2026-12-13T07:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "10:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxax6zb2000atlxgnr5th0if"
+        }
+      ],
+      "scheduledAt": 1796505842.261713,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "Apollo 13",
+            "value": "Apollo 13"
+          },
+          {
+            "label": "Houston we've had a problem",
+            "value": "Houston we've had a problem"
+          },
+          {
+            "label": "space history",
+            "value": "space history"
+          },
+          {
+            "label": "Jim Lovell",
+            "value": "Jim Lovell"
+          },
+          {
+            "label": "Jack Swigert",
+            "value": "Jack Swigert"
+          },
+          {
+            "label": "Fred Haise",
+            "value": "Fred Haise"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "Apollo13",
+            "value": "Apollo13"
+          },
+          {
+            "label": "HoustonWeveHadAProblem",
+            "value": "HoustonWeveHadAProblem"
+          },
+          {
+            "label": "SpaceHistory",
+            "value": "SpaceHistory"
+          },
+          {
+            "label": "HiddenHistory",
+            "value": "HiddenHistory"
+          },
+          {
+            "label": "MiniDocumentary",
+            "value": "MiniDocumentary"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Apollo 13: The Famous 'Houston' Quote Is Slightly Wrong #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
 }
