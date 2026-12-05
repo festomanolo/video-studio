@@ -41,3 +41,46 @@
         "answer": 2,
         "countdown": 3,
         "options": [
+          "African elephant",
+          "Tyrannosaurus rex",
+          "Blue whale"
+        ],
+        "question": "Largest animal that has ever lived?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "It's the blue whale. Here comes number three. Which is the only mammal that can truly fly?",
+      "visual": {
+        "answer": 0,
+        "countdown": 3,
+        "options": [
+          "Bat",
+          "Flying squirrel",
+          "Sugar glider"
+        ],
+        "question": "Only mammal that can truly fly?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "The bat! Gliding doesn't count. Now look way up. What's the tallest living animal?",
+      "visual": {
+        "answer": 2,
+        "countdown": 3,
+        "options": [
+          "Moose",
+          "Camel",
+          "Giraffe"
+        ],
+        "question": "Tallest living animal?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Giraffe it is. Last one, and think feathers. What's the largest living bird?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "Emu",
