@@ -179,3 +179,23 @@
           "say": "Simu yako inakumulika usoni kwa mwanga usioonekana kila unapopiga simu.",
           "visual": {
             "kicker": "MAAJABU YA KILA SIKU",
+            "subtitle": "Kila unapopiga simu",
+            "title": "Mwanga Usioonekana Usoni"
+          }
+        },
+        {
+          "say": "Kwa nini? Shavu lako linakaribia kugusa kioo kilichojaa vitufe.",
+          "visual": {
+            "kicker": "TATIZO",
+            "subtitle": "Linaweza kubonyeza kwa bahati mbaya",
+            "title": "Shavu Na Vitufe"
+          }
+        },
+        {
+          "say": "Karibu na sehemu ya juu ya kioo kuna mlinzi: proximity sensor.",
+          "visual": {
+            "kicker": "MLINZI",
+            "subtitle": "Karibu na juu ya kioo",
+            "title": "Proximity Sensor"
+          }
+        },
