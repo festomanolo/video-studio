@@ -1,0 +1,272 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "siberian taiga forest mist",
+  "caption": "On the morning of 30 June 1908, about 80 million trees were flattened in Siberia, and nobody found a crater. Scientists think a space rock exploded in the air several kilometres up. What do you think would happen if it struck a city today? #tunguska #tunguskaevent #hiddenhistory #siberia #spacerock",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12072100-the-tunguska-blast-80",
+  "mode": "trend",
+  "music": {
+    "query": "dark ambient cinematic drone",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Nineteen oh eight. Eighty million trees flattened. No crater.",
+      "visual": {
+        "emoji": "🌲",
+        "fx": "speed-lines",
+        "text": "In 1908, something flattened 80 million trees and left no crater behind.",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Something knocked down a forest, then left no hole in the ground to explain it.",
+      "visual": {
+        "kicker": "HIDDEN HISTORY",
+        "subtitle": "Siberia, Russia · 1908",
+        "title": "The Tunguska Event",
+        "type": "title"
+      }
+    },
+    {
+      "say": "It happened on the morning of June thirtieth, nineteen oh eight, in Siberia, Russia.",
+      "visual": {
+        "imageQuery": "siberian taiga forest morning mist",
+        "label": "30 JUNE 1908 · MORNING",
+        "text": "A Quiet Morning in Siberia",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The spot was near the Podkamennaya Tunguska River, deep in forest that almost nobody saw.",
+      "visual": {
+        "imageQuery": "river through dense coniferous forest",
+        "label": "PODKAMENNAYA TUNGUSKA RIVER",
+        "text": "Deep in Remote Forest",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Then, in a single moment, about eighty million trees went down.",
+      "visual": {
+        "label": "trees flattened",
+        "type": "stat",
+        "value": "80 million"
+      }
+    },
+    {
+      "say": "They lay across roughly two thousand one hundred fifty square kilometres. Not one valley. A whole landscape.",
+      "visual": {
+        "label": "of forest laid flat",
+        "sub": "roughly",
+        "type": "stat",
+        "value": "2,150 km²"
+      }
+    },
+    {
+      "say": "A blast that big should leave a giant hole. So where was it?",
+      "visual": {
+        "kicker": "PART 2 · THE SEARCH",
+        "title": "Where Is the Crater?",
+        "type": "title"
+      }
+    },
+    {
+      "say": "For years, no scientist reached the site. It was simply too remote.",
+      "visual": {
+        "imageQuery": "vast wilderness forest aerial",
+        "label": "TOO REMOTE",
+        "text": "Too Far Away to Reach",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The first scientific expedition, led by Leonid Kulik, finally arrived in nineteen twenty-seven.",
+      "visual": {
+        "label": "First scientific expedition",
+        "sub": "Led by Leonid Kulik",
+        "type": "stat",
+        "value": "1927"
+      }
+    },
+    {
+      "say": "He found the fallen forest. What he didn't find was the thing everyone expected: a crater.",
+      "visual": {
+        "imageQuery": "fallen trees forest windthrow",
+        "label": "WHAT THE EXPEDITION FOUND",
+        "text": "Fallen Trees. No Impact Crater.",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Huge damage, but no impact crater. That's the puzzle at the heart of Tunguska.",
+      "visual": {
+        "left": {
+          "items": [
+            "A giant impact crater",
+            "Something buried in the ground"
+          ],
+          "title": "Expected"
+        },
+        "right": {
+          "items": [
+            "About 80 million trees down",
+            "No impact crater"
+          ],
+          "title": "Found"
+        },
+        "title": "The Tunguska Puzzle",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "The answer sounds strange at first. Whatever it was never touched the ground.",
+      "visual": {
+        "kicker": "PART 3 · THE ANSWER",
+        "title": "It Never Hit the Ground",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Scientists think a space rock came in from above, and exploded in the air instead.",
+      "visual": {
+        "imageQuery": "meteor streak night sky",
+        "label": "FROM SPACE",
+        "text": "A Space Rock Entered the Sky",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "It burst apart several kilometres above the ground, and the blast struck the forest below.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "burst",
+            "id": "rock",
+            "label": "Space rock",
+            "sub": "Enters from above"
+          },
+          {
+            "cue": "several",
+            "id": "air",
+            "label": "Explodes in the air",
+            "sub": "Several km up"
+          },
+          {
+            "cue": "forest",
+            "id": "forest",
+            "label": "Blast hits the forest",
+            "sub": "Trees flattened"
+          }
+        ],
+        "title": "What Scientists Think Happened",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Scientists call that an airburst. No impact means no crater. The missing hole was never there.",
+      "visual": {
+        "imageQuery": "bright sky flash clouds",
+        "label": "AIRBURST",
+        "text": "No Impact Means No Crater",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So what was it? Many experts think it was a small asteroid or comet. That part is still debated.",
+      "visual": {
+        "items": [
+          {
+            "cue": "asteroid",
+            "text": "A small asteroid"
+          },
+          {
+            "cue": "comet",
+            "text": "Or a small comet"
+          },
+          {
+            "cue": "debated",
+            "text": "Still debated"
+          }
+        ],
+        "title": "Asteroid or Comet?",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "And there's one more detail, the one that changes how this story feels.",
+      "visual": {
+        "kicker": "PART 4 · THE LUCKY PART",
+        "title": "Who Was Hurt?",
+        "type": "title"
+      }
+    },
+    {
+      "say": "The area was so remote that no deaths were confirmed.",
+      "visual": {
+        "imageQuery": "empty siberian wilderness",
+        "label": "NO CONFIRMED DEATHS",
+        "text": "Remote Enough to Spare Lives",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The same distance that kept scientists away for years also kept people out of the blast.",
+      "visual": {
+        "imageQuery": "lonely forest horizon dusk",
+        "label": "THE SAME REMOTENESS",
+        "text": "What Hid the Site Also Saved Lives",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Eighty million trees fell, and the empty wilderness took the whole blow.",
+      "visual": {
+        "label": "trees down",
+        "sub": "No deaths confirmed",
+        "type": "stat",
+        "value": "80 million"
+      }
+    },
+    {
+      "say": "Now picture that same blast above a city today. What do you think would happen?",
+      "visual": {
+        "cta": "Tell us in the comments · Follow for more Hidden History",
+        "title": "What If It Struck a City Today?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "About 80 million trees fell near the Podkamennaya Tunguska River on 30 June 1908.\nThe first scientific expedition found the fallen forest, but no impact crater.\nWhat do you think would happen if it struck a city today?",
+    "hashtags": [
+      "#tunguska",
+      "#tunguskaevent",
+      "#hiddenhistory",
+      "#siberia",
+      "#spacerock"
+    ],
+    "hook": "In 1908, something flattened 80 million trees in Siberia and left no crater. Here's why.",
+    "ytDescription": "In 1908, a blast in remote Siberia flattened about 80 million trees over roughly 2,150 square kilometres, yet no impact crater was ever found. Scientists think a space rock exploded in the air instead; watch more Hidden History episodes on our channel next.",
+    "ytTags": [
+      "tunguska event",
+      "tunguska blast",
+      "1908 siberia explosion",
+      "airburst",
+      "leonid kulik",
+      "hidden history",
+      "space rock",
+      "mini documentary"
+    ],
+    "ytTitle": "The Tunguska Blast: 80 Million Trees Flattened, No Crater"
+  },
+  "style": "cinematic",
+  "theme": "forest",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
