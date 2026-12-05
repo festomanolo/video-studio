@@ -1,0 +1,117 @@
+{
+  "account": "faceless",
+  "attempts": 11,
+  "coverMedia": {
+    "id": "efde4c35-bbff-495c-a03d-95e425205a9d",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/ABVdj8UbHh.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "c3b94085-d990-4228-824d-c3591ae1bccd",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/5La9qMZI9E.mp4"
+  },
+  "nextAttempt": 1796502695.644846,
+  "publishedAt": 1796502894.980915,
+  "queuedAt": 1796428798.444549,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "In 1518 a city tried to cure a dancing outbreak by hiring a band. It didn't go to plan.\n\nStrasbourg, July 1518: one woman starts dancing in the street and can't stop. The city's first cure was more music. Then it banned music completely. What do you think was really behind it?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#dancingplague #hiddenhistory #strasbourg #historymyths #minidocumentary",
+      "channel": "florah_vista",
+      "date": "2026-12-10T16:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxavftba0007tlxgumtot7so"
+        }
+      ],
+      "scheduledAt": 1796502894.909277,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "In July 1518, a woman in Strasbourg began dancing in the street, and over the following weeks many others joined her. Here is what the records say, what is myth, and why historians still debate the cause. Watch next: more Hidden History.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#dancingplague #hiddenhistory #strasbourg #historymyths #minidocumentary #Shorts",
+      "channel": "@the-templars",
+      "date": "2026-12-10T17:45:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "20:45 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxavftda0008tlxgp571f21y"
+        }
+      ],
+      "scheduledAt": 1796502894.980886,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "dancing plague 1518",
+            "value": "dancing plague 1518"
+          },
+          {
+            "label": "Strasbourg history",
+            "value": "Strasbourg history"
+          },
+          {
+            "label": "Frau Troffea",
+            "value": "Frau Troffea"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "history myths",
+            "value": "history myths"
+          },
+          {
+            "label": "mass stress reaction",
+            "value": "mass stress reaction"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "dancingplague",
+            "value": "dancingplague"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "strasbourg",
+            "value": "strasbourg"
+          },
+          {
+            "label": "historymyths",
+            "value": "historymyths"
+          },
+          {
+            "label": "minidocumentary",
+            "value": "minidocumentary"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "The Dancing Plague of 1518: The City That Couldn't Stop Dancing #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}

@@ -1,0 +1,319 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "wheat field farmland australia",
+  "caption": "Western Australia, 1932: wheat farmers, a wave of emus, and soldiers with two machine guns. The birds scattered, the operation was called off, and the press named it the Emu War. Who do you think really won? #emuwar #hiddenhistory #australianhistory #minidocumentary",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12112100-the-great-emu-war",
+  "mode": "trend",
+  "music": {
+    "query": "playful pizzicato documentary",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "In 1932, Australia sent soldiers with machine guns to fight birds, and lost.",
+      "visual": {
+        "emoji": "🪶",
+        "text": "1932: SOLDIERS VS BIRDS. THE BIRDS WON.",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "It sounds like a joke. It's real, and it's called the Great Emu War.",
+      "visual": {
+        "kicker": "HIDDEN HISTORY",
+        "subtitle": "Western Australia · 1932",
+        "title": "The Great Emu War",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Picture Western Australia in late 1932. Farmers are watching their wheat get wrecked.",
+      "visual": {
+        "imageQuery": "wheat field harvest",
+        "label": "LATE 1932 · WESTERN AUSTRALIA",
+        "text": "The Wheat Is Under Attack",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The culprits aren't thieves. They're emus. About twenty thousand of them.",
+      "visual": {
+        "label": "emus, roughly",
+        "sub": "moving into farming land",
+        "type": "stat",
+        "value": "20,000"
+      }
+    },
+    {
+      "say": "They move onto the farmland, and the wheat these farms depend on gets damaged.",
+      "visual": {
+        "imageQuery": "emu field",
+        "label": "THE DAMAGE",
+        "text": "Emus in the Wheat",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Here's the twist. Many of these farmers are former soldiers.",
+      "visual": {
+        "imageQuery": "old farmhouse australia rural",
+        "label": "WHO THE FARMERS WERE",
+        "text": "Former Soldiers",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So they do what soldiers know to do. They ask the government for help.",
+      "visual": {
+        "imageQuery": "vintage letter typewriter",
+        "label": "THE REQUEST",
+        "text": "Farmers Ask the Government for Help",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "And the answer they got wasn't a fence. It was the army.",
+      "visual": {
+        "kicker": "PART 2",
+        "subtitle": "A military answer to a farming problem",
+        "title": "Enter the Army",
+        "type": "title"
+      }
+    },
+    {
+      "say": "The army sends Major G. P. W. Meredith, with a team of soldiers.",
+      "visual": {
+        "imageQuery": "vintage military uniform 1930s",
+        "label": "IN COMMAND",
+        "text": "Major G. P. W. Meredith",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "And they bring two Lewis machine guns.",
+      "visual": {
+        "imageQuery": "lewis gun museum",
+        "label": "THE EQUIPMENT",
+        "text": "Two Lewis Machine Guns",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "On paper, it looks lopsided. Soldiers and machine guns, against birds.",
+      "visual": {
+        "left": {
+          "items": [
+            "About 20,000 birds",
+            "No weapons",
+            "No plan"
+          ],
+          "title": "The Emus"
+        },
+        "right": {
+          "items": [
+            "Soldiers",
+            "Two Lewis guns",
+            "A commander"
+          ],
+          "title": "The Army"
+        },
+        "title": "On Paper",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "The operation runs through November and December, 1932.",
+      "visual": {
+        "imageQuery": "dry outback plain",
+        "label": "NOVEMBER – DECEMBER 1932",
+        "text": "The Operation Begins",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "That's the plan. Then the birds do something no one planned for.",
+      "visual": {
+        "kicker": "PART 3",
+        "subtitle": "Where the plan falls apart",
+        "title": "The Birds Don't Cooperate",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Instead of staying in one big crowd, the emus scatter into small groups.",
+      "visual": {
+        "imageQuery": "emus running",
+        "label": "WHAT THE EMUS DID",
+        "text": "They Scatter",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "A big crowd is one target. Lots of little groups, spread across open land, are hard to hit.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "crowd",
+            "id": "crowd",
+            "label": "One Big Crowd",
+            "sub": "What the plan needed"
+          },
+          {
+            "cue": "little",
+            "id": "groups",
+            "label": "Small Groups",
+            "sub": "What the emus did"
+          },
+          {
+            "cue": "hit",
+            "id": "miss",
+            "label": "Hard to Hit",
+            "sub": "What the soldiers got"
+          }
+        ],
+        "title": "Why It Failed",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Far fewer emus are killed than the army planned.",
+      "visual": {
+        "imageQuery": "emu close up",
+        "label": "THE RESULT",
+        "text": "Far Fewer Than Planned",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The soldiers had the guns. The emus had the numbers, and room to scatter.",
+      "visual": {
+        "text": "The soldiers had the guns. The emus had the numbers.",
+        "type": "quote"
+      }
+    },
+    {
+      "say": "So how does a war against birds end? Quietly, and then very loudly, in print.",
+      "visual": {
+        "kicker": "PART 4",
+        "subtitle": "And the headlines that followed",
+        "title": "The Retreat",
+        "type": "title"
+      }
+    },
+    {
+      "say": "The operation is called off.",
+      "visual": {
+        "imageQuery": "empty country road sunset",
+        "label": "THE DECISION",
+        "text": "Operation Called Off",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "And the press loves it. Newspapers mock the whole thing, and give it a name: the Emu War.",
+      "visual": {
+        "imageQuery": "old newspaper stack vintage",
+        "label": "THE PRESS",
+        "text": "“The Emu War”",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "That name is the real wound. An army, sent with machine guns, and the joke lands on the army.",
+      "visual": {
+        "imageQuery": "vintage newspaper headline",
+        "label": "THE VERDICT",
+        "text": "The Joke Was on the Army",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "But the farmers still had a problem. What finally helped was far less dramatic.",
+      "visual": {
+        "imageQuery": "wheat farm fence",
+        "label": "AFTERWARDS",
+        "text": "The Farmers Still Needed Help",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "A bounty system, and fencing.",
+      "visual": {
+        "items": [
+          {
+            "cue": "bounty",
+            "text": "A bounty system"
+          },
+          {
+            "cue": "fencing",
+            "text": "Fencing"
+          }
+        ],
+        "title": "What Helped Later",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "No machine guns this time. Just a reward and a fence.",
+      "visual": {
+        "left": {
+          "items": [
+            "Soldiers",
+            "Machine guns",
+            "Called off"
+          ],
+          "title": "1932 Operation"
+        },
+        "right": {
+          "items": [
+            "Bounties",
+            "Fencing",
+            "Farmers helped"
+          ],
+          "title": "Later"
+        },
+        "title": "Two Answers",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "So, soldiers against birds. Who do you think really won?",
+      "visual": {
+        "cta": "Who really won the Emu War?",
+        "title": "Hidden History",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Western Australia, 1932: about 20,000 emus, wrecked wheat, and an army sent in with two machine guns.\nThe birds scattered, the operation was called off, and the press named it the Emu War.\nSo who really won: the soldiers or the birds?",
+    "hashtags": [
+      "#emuwar",
+      "#hiddenhistory",
+      "#australianhistory",
+      "#minidocumentary"
+    ],
+    "hook": "In 1932, Australia sent soldiers with machine guns after emus. It did not go the way they planned.",
+    "ytDescription": "In late 1932, about 20,000 emus moved onto Western Australian farmland, and the army was sent in with two Lewis machine guns. Here is how the birds outlasted the operation, and what actually helped the farmers. Watch next: more Hidden History.",
+    "ytTags": [
+      "great emu war",
+      "emu war 1932",
+      "Western Australia history",
+      "Major Meredith",
+      "hidden history",
+      "australian history",
+      "mini documentary"
+    ],
+    "ytTitle": "The Great Emu War: When Australia Sent Machine Guns Against Birds"
+  },
+  "style": "editorial",
+  "theme": "studio",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
