@@ -118,3 +118,23 @@
         ],
         "title": "The Decision",
         "type": "diagram"
+      }
+    },
+    {
+      "say": "Now your cheek can't press buttons, and the dark screen saves battery.",
+      "visual": {
+        "items": [
+          {
+            "cue": "cheek",
+            "text": "No cheek-pressed buttons"
+          },
+          {
+            "cue": "saves",
+            "text": "Battery saved"
+          }
+        ],
+        "title": "Why It Matters",
+        "type": "bullets"
+      }
+    },
+    {
