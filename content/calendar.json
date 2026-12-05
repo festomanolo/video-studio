@@ -1401,7 +1401,7 @@
       "resume": null,
       "retryAfter": null,
       "slot": "21:00",
-      "status": "making",
+      "status": "ready",
       "topic": "Apollo 13: 'Houston, we've had a problem'"
     }
   ],
