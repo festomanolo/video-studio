@@ -1,0 +1,64 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "df5f75ea-6066-41c5-a9fd-be6258db0db3",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/doRKdEeh1x.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "a1503883-2691-46a5-b4a7-c0ca116d90d0",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/U4GhNjitzt.mp4"
+  },
+  "media:tech-12061930-what-robot-can-do-sw": {
+    "id": "88eaa8da-f9a3-4ef5-8521-fbb7fd127865",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/6e67w10kl4.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1796253195.971189,
+  "queuedAt": 1796252801.295967,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "A robot can beat you at chess. So why can't it fold a single shirt?\n\nRobots ace the things that feel hard to us and struggle with the things we do without thinking. Scientists call it Moravec's paradox. What everyday chore would you hand to a robot first?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#moravecsparadox #robotics #artificialintelligence #robots #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-09T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmx6qnxsh0004tlzxxklonbmf"
+        }
+      ],
+      "scheduledAt": 1796253011.262868,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "instagram-owner-sw": {
+      "caption": "Roboti inaweza kukushinda kwenye chess. Kwa nini haiwezi kukunja shati moja?\n\nRoboti zinaweza mambo yanayoonekana magumu kwetu, lakini zinashindwa yale tunayofanya bila kufikiri. Wanasayansi wanakiita kitendawili cha Moravec. Kazi gani ya nyumbani ungeipa roboti kwanza?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#roboti #akilibandia #teknolojia #jifunze #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-09T04:30:00Z",
+      "id": "instagram-owner-sw",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmx6qrw9d0005tlzxejbulllk"
+        }
+      ],
+      "scheduledAt": 1796253195.971159,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
