@@ -1,4 +1,14 @@
 {
+  "account": "faceless",
+  "coverMedia": {
+    "id": "1ae698cb-b3da-4a46-98ed-71a015431012",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Rl4sbkMtBi.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "b5f143c1-ce95-4c5f-a10d-141d3a65d76f",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/OALgGPSf50.mp4"
+  },
   "nextAttempt": 0,
   "queuedAt": 1796505615.882361,
   "status": "pending"
