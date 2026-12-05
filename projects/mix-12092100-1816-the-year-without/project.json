@@ -1,0 +1,244 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "volcano ash cloud dark sky",
+  "caption": "In 1816 it snowed in New England in June. The cause was a volcano in Indonesia that erupted the year before, and that cold, rainy summer even gave us Frankenstein. How can one mountain change the weather of the whole planet? #yearwithoutasummer #mounttambora #hiddenhistory #frankenstein #historyfacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12092100-1816-the-year-without",
+  "mode": "trend",
+  "music": {
+    "query": "somber ambient piano winter",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "In 1816, it snowed in June, and a volcano was to blame.",
+      "visual": {
+        "emoji": "❄️",
+        "fx": "snow",
+        "text": "SNOW IN JUNE?",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "This is Hidden History, and this is the year summer never really arrived.",
+      "visual": {
+        "kicker": "HIDDEN HISTORY · 1816",
+        "subtitle": "Snow, failed crops and a monster",
+        "title": "The Year Without a Summer",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Picture New England in June. The fields should be green. Instead, snow is falling.",
+      "visual": {
+        "fx": "snow",
+        "imageQuery": "snow covered farm field",
+        "label": "NEW ENGLAND · JUNE 1816",
+        "text": "Snow Falling on Summer Fields",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The cause wasn't in the sky above them. It was half a world away, a year earlier.",
+      "visual": {
+        "imageQuery": "grey overcast sky clouds",
+        "label": "THE QUESTION",
+        "text": "Where Did the Summer Go?",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "To find that missing summer, we have to travel to Indonesia.",
+      "visual": {
+        "kicker": "CHAPTER ONE",
+        "subtitle": "Sumbawa, Indonesia",
+        "title": "The Mountain",
+        "type": "title"
+      }
+    },
+    {
+      "say": "In April 1815, Mount Tambora erupted on the island of Sumbawa, in Indonesia.",
+      "visual": {
+        "imageQuery": "volcano eruption smoke",
+        "label": "APRIL 1815 · SUMBAWA, INDONESIA",
+        "text": "Mount Tambora Erupts",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "It was the largest volcanic eruption in recorded history. Nothing people ever wrote down comes close.",
+      "visual": {
+        "label": "Largest volcanic eruption in recorded history",
+        "sub": "Mount Tambora, 1815",
+        "type": "stat",
+        "value": "No. 1"
+      }
+    },
+    {
+      "say": "And the blast did more than shake one island. It threw ash and sulphur gas high into the sky.",
+      "visual": {
+        "imageQuery": "volcanic ash plume sky",
+        "label": "ASH + SULPHUR GAS",
+        "text": "Thrown High Into the Sky",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So how does a cloud over Indonesia end up chilling a farm in New England?",
+      "visual": {
+        "kicker": "CHAPTER TWO",
+        "subtitle": "From one island to the whole world",
+        "title": "The Dimmed Sun",
+        "type": "title"
+      }
+    },
+    {
+      "say": "The ash and sulphur hung like a thin veil over the sun, and sunlight dimmed around the world.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "ash",
+            "id": "erupt",
+            "label": "Eruption",
+            "sub": "Ash + sulphur gas"
+          },
+          {
+            "cue": "veil",
+            "id": "veil",
+            "label": "A Veil in the Sky",
+            "sub": "Over the sun"
+          },
+          {
+            "cue": "dimmed",
+            "id": "dim",
+            "label": "Dimmed Sunlight",
+            "sub": "Around the world"
+          }
+        ],
+        "title": "How One Eruption Reached Everyone",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Less sunlight meant less warmth. So the following year, the seasons went wrong.",
+      "visual": {
+        "imageQuery": "pale sun through haze",
+        "label": "LESS SUN, LESS WARMTH",
+        "text": "The Seasons Went Wrong",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "People gave that year a name that still sticks. The Year Without a Summer.",
+      "visual": {
+        "label": "The Year Without a Summer",
+        "type": "stat",
+        "value": "1816"
+      }
+    },
+    {
+      "say": "Now the June snow makes sense. But the cold skies were only the beginning. The real cost was on the farms.",
+      "visual": {
+        "kicker": "CHAPTER THREE",
+        "subtitle": "Europe and North America",
+        "title": "Empty Fields",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Crops failed in parts of Europe and North America. A field that never ripens can't feed anyone.",
+      "visual": {
+        "imageQuery": "wet empty wheat field rain",
+        "label": "EUROPE · NORTH AMERICA",
+        "text": "Crops Failed",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Fewer harvests meant less food to go around, and food prices rose.",
+      "visual": {
+        "imageQuery": "old market bread loaves",
+        "label": "THE COST",
+        "text": "Food Prices Rose",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Yet that gloomy summer also left behind something nobody saw coming. A monster.",
+      "visual": {
+        "kicker": "THE HIDDEN DETAIL",
+        "subtitle": "Lake Geneva, Switzerland",
+        "title": "A Monster Is Born",
+        "type": "title"
+      }
+    },
+    {
+      "say": "That cold, rainy summer, Mary Shelley was staying near Lake Geneva, in Switzerland.",
+      "visual": {
+        "fx": "rain",
+        "imageQuery": "lake geneva mountains rain",
+        "label": "LAKE GENEVA · SWITZERLAND",
+        "text": "A Cold, Rainy Summer",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "And there, she began writing a story the world still knows. Frankenstein.",
+      "visual": {
+        "imageQuery": "old book candle quill",
+        "label": "MARY SHELLEY",
+        "text": "She Began Writing Frankenstein",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Snow in June. Empty fields. A monster on the page. All of it traced back to one mountain.",
+      "visual": {
+        "imageQuery": "volcano mountain summit clouds",
+        "label": "ONE MOUNTAIN",
+        "text": "Snow · Failed Crops · Frankenstein",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So how can one mountain change the weather of the whole planet? Tell us what you think.",
+      "visual": {
+        "cta": "Follow for more Hidden History",
+        "title": "One Mountain. A Whole Planet.",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mount Tambora erupted in April 1815 and dimmed sunlight around the world.\n1816 became the Year Without a Summer: June snow, failed crops, rising food prices.\nAnd that gloomy summer, Mary Shelley began writing Frankenstein.\nHow do you think one mountain can change the weather of the whole planet?",
+    "hashtags": [
+      "#yearwithoutasummer",
+      "#mounttambora",
+      "#hiddenhistory",
+      "#frankenstein",
+      "#historyfacts"
+    ],
+    "hook": "In 1816 it snowed in June. The culprit was a volcano on the other side of the world.",
+    "ytDescription": "In April 1815 Mount Tambora erupted, and the next year summer never really came: snow in New England in June, failed crops and rising food prices. That same cold summer, Mary Shelley began writing Frankenstein. Watch next: more Hidden History.",
+    "ytTags": [
+      "year without a summer",
+      "1816",
+      "mount tambora",
+      "tambora eruption 1815",
+      "largest volcanic eruption",
+      "frankenstein mary shelley",
+      "hidden history",
+      "history documentary"
+    ],
+    "ytTitle": "1816: The Year It Snowed in June, and a Volcano Was to Blame"
+  },
+  "style": "cinematic",
+  "theme": "night",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
