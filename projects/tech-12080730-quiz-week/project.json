@@ -1,0 +1,272 @@
+{
+  "avatar": {
+    "style": "video"
+  },
+  "backgroundQuery": "warm colorful bokeh lights",
+  "caption": "Three questions from this week's videos. The last one stumps most people. How many did you get? #techquiz #everydaytech #tappay #phonecamera #passwordsafety",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12080730-quiz-week",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat playful quiz",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Bet you can't get the last one.",
+      "visual": {
+        "kicker": "WEEK 2 QUIZ",
+        "title": "Bet you miss the last one",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Your bank card has no battery. So where does tap-to-pay get its power?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "A tiny hidden battery",
+          "The machine's invisible field",
+          "Heat from your hand"
+        ],
+        "question": "Where does a tap card get its power?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "The machine's field! It only reaches about four centimetres, so you have to tap.",
+      "visual": {
+        "label": "centimetres",
+        "sub": "how far the card machine's field reaches",
+        "type": "stat",
+        "value": "4"
+      }
+    },
+    {
+      "say": "Next one. You tap the button once. How many photos does your phone take?",
+      "visual": {
+        "answer": 2,
+        "countdown": 3,
+        "options": [
+          "1",
+          "3",
+          "9"
+        ],
+        "question": "One tap. How many photos does your phone take?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Nine! Dark, bright and in between, blended into one clear shot.",
+      "visual": {
+        "edges": [
+          [
+            "burst",
+            "mix"
+          ],
+          [
+            "mix",
+            "shot"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "Nine",
+            "id": "burst",
+            "label": "Nine quick photos"
+          },
+          {
+            "cue": "Dark",
+            "id": "mix",
+            "label": "Dark, bright, in between"
+          },
+          {
+            "cue": "blended",
+            "id": "shot",
+            "label": "One clear photo"
+          }
+        ],
+        "title": "One tap, nine photos",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Last one, the hard one. Where does a good website keep your password?",
+      "visual": {
+        "answer": 2,
+        "countdown": 3,
+        "options": [
+          "In a locked file",
+          "With your bank",
+          "Nowhere at all"
+        ],
+        "question": "Where does a good website keep your password?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Nowhere! It blends it like fruit into a smoothie, and only keeps the smoothie.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Nowhere",
+            "text": "The real password is never saved"
+          },
+          {
+            "cue": "blends",
+            "text": "Blended like fruit into a smoothie"
+          },
+          {
+            "cue": "keeps",
+            "text": "Only the smoothie is kept"
+          }
+        ],
+        "title": "It never learns it",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Got all three? That's curiosity at work. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Curiosity at work",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Your bank card runs with no battery.\nOne tap of your camera takes nine photos.\nA good website never keeps your real password.\nWhich one fooled you?",
+    "hashtags": [
+      "#techquiz",
+      "#tappay",
+      "#phonecamera",
+      "#passwordsafety",
+      "#everydaytech"
+    ],
+    "hook": "Three everyday tech questions. Most people get the first two, then the last one stumps them.",
+    "ytDescription": "Three quick questions about how tap-to-pay gets its power, how many photos your phone takes in one tap, and where websites keep your password. Watch the full videos on each one next to see the magic up close.",
+    "ytTags": [
+      "tech quiz",
+      "everyday tech trivia",
+      "how tap to pay works",
+      "phone camera nine photos",
+      "how passwords are stored",
+      "computational photography"
+    ],
+    "ytTitle": "Bet You Can't Get the Last One: Everyday Tech Quiz, Week 2"
+  },
+  "style": "glow",
+  "theme": "sunset",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Nakubeti, swali la mwisho hutalipata.",
+          "visual": {
+            "kicker": "CHEMSHA BONGO YA WIKI 2",
+            "title": "Nakubeti hulipati la mwisho"
+          }
+        },
+        {
+          "say": "Kadi yako ya benki haina betri. Basi inapata wapi nguvu ukiigusisha?",
+          "visual": {
+            "options": [
+              "Betri ndogo iliyofichwa",
+              "Mawimbi yasiyoonekana ya mashine",
+              "Joto la mkono wako"
+            ],
+            "question": "Kadi ya kugusisha inapata nguvu wapi?"
+          }
+        },
+        {
+          "say": "Mawimbi ya mashine! Yanafika kama sentimita nne tu, ndiyo maana lazima uguse.",
+          "visual": {
+            "label": "sentimita",
+            "sub": "umbali mawimbi ya mashine yanapofika"
+          }
+        },
+        {
+          "say": "Swali linalofuata. Unabonyeza mara moja tu. Simu yako inapiga picha ngapi?",
+          "visual": {
+            "question": "Bonyeza mara moja. Simu inapiga picha ngapi?"
+          }
+        },
+        {
+          "say": "Tisa! Za giza, za mwanga na za kati, zinaunganishwa kuwa picha moja safi.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Tisa",
+                "id": "burst",
+                "label": "Picha tisa za haraka"
+              },
+              {
+                "cue": "giza",
+                "id": "mix",
+                "label": "Giza, mwanga, kati"
+              },
+              {
+                "cue": "zinaunganishwa",
+                "id": "shot",
+                "label": "Picha moja safi"
+              }
+            ],
+            "title": "Bonyeza moja, picha tisa"
+          }
+        },
+        {
+          "say": "La mwisho, lile gumu. Tovuti nzuri inahifadhi wapi nenosiri lako?",
+          "visual": {
+            "options": [
+              "Kwenye faili lililofungwa",
+              "Benki kwako",
+              "Haihifadhi popote"
+            ],
+            "question": "Tovuti nzuri inahifadhi wapi nenosiri lako?"
+          }
+        },
+        {
+          "say": "Haihifadhi popote! Inalisaga kama matunda kwenye blenda, na inabaki na juisi tu.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Haihifadhi",
+                "text": "Nenosiri halisi halihifadhiwi"
+              },
+              {
+                "cue": "Inalisaga",
+                "text": "Linasagwa kama matunda kwenye blenda"
+              },
+              {
+                "cue": "inabaki",
+                "text": "Inabaki na juisi tu"
+              }
+            ],
+            "title": "Hailijui kamwe"
+          }
+        },
+        {
+          "say": "Umepata yote matatu? Huo ni udadisi kazini. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Udadisi kazini"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Kadi yako ya benki inafanya kazi bila betri.\nUkibonyeza kamera mara moja, simu inapiga picha tisa.\nTovuti nzuri haihifadhi nenosiri lako halisi.\nLipi limekushangaza zaidi?",
+        "hashtags": [
+          "#chemshabongo",
+          "#teknolojia",
+          "#simu",
+          "#nenosiri",
+          "#maarifa"
+        ],
+        "hook": "Maswali matatu ya teknolojia ya kila siku. Mawili ya kwanza ni rahisi, la mwisho linawashinda wengi."
+      }
+    }
+  },
+  "voice": {}
+}
