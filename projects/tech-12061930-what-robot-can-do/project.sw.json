@@ -1,0 +1,141 @@
+{
+  "caption": "A robot can win at chess and still lose to your laundry. #robotics #moravecsparadox #artificialintelligence #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12061930-what-robot-can-do-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "playful curious ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Roboti inaweza kukushinda kwenye chess, lakini haiwezi kukunja nguo zako.",
+      "visual": {
+        "kicker": "ROBOTI BADO HAZIWEZI",
+        "subtitle": "Udhaifu wa siri wa roboti",
+        "title": "Inashinda Chess, Inashindwa Nguo",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Inasikika kinyume. Chess inaonekana ngumu, na kukunja shati inaonekana rahisi kabisa.",
+      "visual": {
+        "kicker": "INASIKIKA KINYUME",
+        "subtitle": "Kwa nini roboti haiwezi kukunja?",
+        "title": "Chess Ngumu. Kukunja Rahisi",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Wanasayansi waliliona hili zamani, wakalipa jina: kitendawili cha Moravec.",
+      "visual": {
+        "label": "kitendawili cha",
+        "sub": "Fumbo la roboti lenye jina",
+        "type": "stat",
+        "value": "MORAVEC"
+      }
+    },
+    {
+      "say": "Mambo magumu ni rahisi kwa AI. Mambo mepesi, kama kukunja nguo, ni magumu. Kwa nini?",
+      "visual": {
+        "items": [
+          {
+            "cue": "AI",
+            "text": "Mambo magumu ni rahisi kwa AI"
+          },
+          {
+            "cue": "kukunja",
+            "text": "Mambo mepesi, kama kukunja, ni magumu"
+          }
+        ],
+        "title": "Kitendawili",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Chess ina sheria wazi kwenye ubao. Shati halisi linalegea, linateleza na kukunjamana.",
+      "visual": {
+        "kicker": "SHERIA DHIDI YA MAISHA HALISI",
+        "preset": "cubes",
+        "subtitle": "Vitu halisi havifuati sheria",
+        "title": "Ubao Nadhifu, Shati Fujo",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Fikiria kuendesha baiskeli. Unaifanya bila kufikiri, lakini huwezi kueleza jinsi gani.",
+      "visual": {
+        "kicker": "NI KAMA",
+        "subtitle": "Rahisi kufanya, ngumu kueleza",
+        "title": "Kuendesha Baiskeli",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Kukunja nguo ni kama baiskeli. Macho na mikono yako vimefanya mazoezi kwa miaka.",
+      "visual": {
+        "edges": [
+          [
+            "eyes",
+            "hands"
+          ],
+          [
+            "hands",
+            "years"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "Macho",
+            "id": "eyes",
+            "label": "Macho",
+            "sub": "yanaona mikono ya shati"
+          },
+          {
+            "cue": "mikono",
+            "id": "hands",
+            "label": "Mikono",
+            "sub": "inahisi kitambaa"
+          },
+          {
+            "cue": "miaka",
+            "id": "years",
+            "label": "Miaka",
+            "sub": "ya mazoezi kimya"
+          }
+        ],
+        "title": "Ujuzi Usiouona",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Roboti bado zinajifunza kile mikono yako tayari inakijua. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Mikono Yako Ni Kipaji Kimya",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Roboti zinaweza mambo yanayoonekana magumu kwetu, lakini zinashindwa yale tunayofanya bila kufikiri.\nWanasayansi wanakiita kitendawili cha Moravec.\nKazi gani ya nyumbani ungeipa roboti kwanza?",
+    "hashtags": [
+      "#roboti",
+      "#akilibandia",
+      "#teknolojia",
+      "#jifunze"
+    ],
+    "hook": "Roboti inaweza kukushinda kwenye chess. Kwa nini haiwezi kukunja shati moja?"
+  },
+  "style": "bold",
+  "theme": "aurora",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.16,
+    "timesteps": 10
+  }
+}
