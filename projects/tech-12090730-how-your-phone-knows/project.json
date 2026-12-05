@@ -58,3 +58,23 @@
             "sub": "infrared light"
           },
           {
+            "cue": "invisible",
+            "id": "unseen",
+            "label": "Unseen",
+            "sub": "your eyes miss it"
+          },
+          {
+            "cue": "measures",
+            "id": "measure",
+            "label": "Measure",
+            "sub": "what bounces back"
+          }
+        ],
+        "title": "How It Looks Out",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Like a torch: bring your hand close, and lots of light bounces back.",
+      "visual": {
+        "kicker": "THINK OF IT LIKE",
