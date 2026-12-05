@@ -259,3 +259,23 @@
             "title": "Uamuzi"
           }
         },
+        {
+          "say": "Sasa shavu haliwezi kubonyeza vitufe, na kioo kilichozima kinaokoa chaji.",
+          "visual": {
+            "items": [
+              {
+                "cue": "shavu",
+                "text": "Shavu halibonyezi vitufe"
+              },
+              {
+                "cue": "kinaokoa",
+                "text": "Chaji inaokolewa"
+              }
+            ],
+            "title": "Faida Yake"
+          }
+        },
+        {
+          "say": "Mwanga usiouona unakulinda. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
