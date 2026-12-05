@@ -98,3 +98,23 @@
         ],
         "nodes": [
           {
+            "cue": "lots",
+            "id": "light",
+            "label": "Lots Of Light",
+            "sub": "bounces back"
+          },
+          {
+            "cue": "ear",
+            "id": "ear",
+            "label": "Ear Is Close",
+            "sub": "or your cheek"
+          },
+          {
+            "cue": "screen",
+            "id": "off",
+            "label": "Screen Off",
+            "sub": "goes dark"
+          }
+        ],
+        "title": "The Decision",
+        "type": "diagram"
