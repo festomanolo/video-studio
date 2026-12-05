@@ -199,3 +199,23 @@
             "title": "Proximity Sensor"
           }
         },
+        {
+          "say": "Inatoa mwanga wa infrared, ambao macho yako hayauoni, kisha inapima unaorudi.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Inatoa",
+                "id": "send",
+                "label": "Toa Mwanga",
+                "sub": "mwanga wa infrared"
+              },
+              {
+                "cue": "ambao",
+                "id": "unseen",
+                "label": "Hauonekani",
+                "sub": "macho hayauoni"
+              },
+              {
+                "cue": "inapima",
+                "id": "measure",
+                "label": "Pima",
