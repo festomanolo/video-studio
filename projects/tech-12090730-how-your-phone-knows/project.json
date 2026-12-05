@@ -38,3 +38,23 @@
       }
     },
     {
+      "say": "It sends out infrared light, invisible to you, and measures what bounces back.",
+      "visual": {
+        "edges": [
+          [
+            "send",
+            "unseen"
+          ],
+          [
+            "unseen",
+            "measure"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "sends",
+            "id": "send",
+            "label": "Send Light",
+            "sub": "infrared light"
+          },
+          {
