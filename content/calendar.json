@@ -1383,6 +1383,7 @@
       "topic": "Food puns that are just too cheesy"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-13",
       "engine": "studio",
