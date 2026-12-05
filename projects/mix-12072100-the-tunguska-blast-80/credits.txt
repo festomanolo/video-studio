@@ -1,0 +1,4 @@
+music "scaryscape_voicestringcalling.wav" by suonho (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/suonho/sounds/58962
+image "Aerial view Flat Tops Wilderness" by Carol M Highsmith (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/582541/carol-highsmiths-colorado-photograph
+image "meteor cloud" by davedehetre (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/22433418@N04/4548432993
+image "Electric Sunset Over the Gulf" by Charles Patrick Ewing (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/132033298@N04/26261784989
