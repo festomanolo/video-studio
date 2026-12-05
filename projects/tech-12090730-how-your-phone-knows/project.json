@@ -18,3 +18,23 @@
         "type": "title"
       }
     },
+    {
+      "say": "Why? Your cheek is about to meet a screen full of buttons.",
+      "visual": {
+        "kicker": "THE PROBLEM",
+        "subtitle": "It could press them by accident",
+        "title": "Cheek Meets Buttons",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Near the top of the screen sits a lookout: the proximity sensor.",
+      "visual": {
+        "kicker": "THE LOOKOUT",
+        "preset": "orbit",
+        "subtitle": "Near the top of the screen",
+        "title": "Proximity Sensor",
+        "type": "scene3d"
+      }
+    },
+    {
