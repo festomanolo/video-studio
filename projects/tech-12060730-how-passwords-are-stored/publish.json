@@ -1,0 +1,64 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "dbdaad0f-1f57-485c-9194-2356afe2358c",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/kGMGcsWzsK.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "036a5e18-d84b-499d-847c-be7671a5aef6",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/fk1xXClH1o.mp4"
+  },
+  "media:tech-12060730-how-passwords-are-stored-sw": {
+    "id": "4e8a44f4-4ae2-4ac7-a7bb-c430f2f1f290",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/dAznaPh6py.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1796248703.616456,
+  "queuedAt": 1796248252.894258,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "A good website doesn't know your password. So how does it let you in?\n\nWebsites blend your password into a one-way jumble, like fruit into a smoothie. At login they blend what you typed and check if the jumbles match. Do you use a password manager, or one password everywhere?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#passwordsecurity #hashing #passwordmanager #cybersecurity #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-06T07:00:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "10:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmx6nyjg30000tlzxur03nyqy"
+        }
+      ],
+      "scheduledAt": 1796248467.298885,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "instagram-owner-sw": {
+      "caption": "Tovuti nzuri haijui nenosiri lako. Sasa inakuruhusuje kuingia?\n\nTovuti inalisaga nenosiri lako kuwa mchanganyiko wa njia moja, kama matunda kwenye blenda. Ukiingia, inasaga ulichoandika na kuangalia kama michanganyiko inalingana. Wewe unatumia programu ya manenosiri, au nenosiri moja kila mahali?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#nenosiri #usalamamtandaoni #teknolojia #jifunze #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-06T07:00:00Z",
+      "id": "instagram-owner-sw",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "10:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmx6o3lui0001tlzxblq7ul4l"
+        }
+      ],
+      "scheduledAt": 1796248703.615647,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}

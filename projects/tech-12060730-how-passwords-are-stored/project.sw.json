@@ -1,0 +1,146 @@
+{
+  "caption": "A good website never learns your password. It only recognises it. #passwordsecurity #hashing #passwordmanager #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12060730-how-passwords-are-stored-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "light curious ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Tovuti nzuri haijui nenosiri lako.",
+      "visual": {
+        "kicker": "MAAJABU YA KILA SIKU",
+        "subtitle": "Na hiyo ndiyo siri",
+        "title": "Haijui Nenosiri Lako",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Kama ingehifadhi nenosiri halisi, mwizi mmoja angeweza kuiba akaunti za kila mtu.",
+      "visual": {
+        "kicker": "HATARI",
+        "preset": "cubes",
+        "subtitle": "Kama manenosiri halisi yangehifadhiwa",
+        "title": "Mwizi Mmoja, Akaunti Zote",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Kwa hiyo, inalisaga nenosiri lako kuwa mchanganyiko, kama matunda kwenye blenda.",
+      "visual": {
+        "kicker": "NI KAMA",
+        "subtitle": "Nenosiri lako, limesagwa",
+        "title": "Matunda Kwenye Blenda",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Huwezi kugeuza juisi kurudi kuwa matunda. Usagaji huu wa njia moja unaitwa hashing.",
+      "visual": {
+        "label": "hashing",
+        "sub": "Hakuna kurudi kuwa matunda",
+        "type": "stat",
+        "value": "NJIA MOJA"
+      }
+    },
+    {
+      "say": "Ukiingia, inafanya hashing ya ulichoandika, kisha inalinganisha michanganyiko yote miwili.",
+      "visual": {
+        "edges": [
+          [
+            "typed",
+            "hash"
+          ],
+          [
+            "hash",
+            "compare",
+            "mchanganyiko"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "Ukiingia",
+            "id": "typed",
+            "label": "Unachoandika",
+            "sub": "unapoingia"
+          },
+          {
+            "cue": "hashing",
+            "id": "hash",
+            "label": "Kisage",
+            "sub": "hashing"
+          },
+          {
+            "cue": "inalinganisha",
+            "id": "compare",
+            "label": "Linganisha",
+            "sub": "na mchanganyiko uliohifadhiwa"
+          }
+        ],
+        "title": "Kukagua Unapoingia",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Nenosiri lilelile, mchanganyiko uleule. Vikilingana unaingia, na nenosiri halisi halionekani.",
+      "visual": {
+        "label": "unaingia",
+        "sub": "Nenosiri halisi halionekani",
+        "type": "stat",
+        "value": "SAWA"
+      }
+    },
+    {
+      "say": "Tovuti zisizo makini bado huhifadhi manenosiri wazi. Programu ya manenosiri inaipa kila tovuti nenosiri tofauti.",
+      "visual": {
+        "items": [
+          {
+            "cue": "zisizo",
+            "text": "Tovuti zisizo makini huhifadhi manenosiri wazi"
+          },
+          {
+            "cue": "Programu",
+            "text": "Tumia programu ya manenosiri"
+          },
+          {
+            "cue": "tofauti",
+            "text": "Nenosiri tofauti kwa kila tovuti"
+          }
+        ],
+        "title": "Jilinde",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Mlinzi bora wa siri yako ni yule asiyeijua kamwe. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Haiijui, Lakini Inaitambua",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Tovuti inalisaga nenosiri lako kuwa mchanganyiko wa njia moja, kama matunda kwenye blenda.\nUkiingia, inasaga ulichoandika na kuangalia kama michanganyiko inalingana.\nWewe unatumia programu ya manenosiri, au nenosiri moja kila mahali?",
+    "hashtags": [
+      "#nenosiri",
+      "#usalamamtandaoni",
+      "#teknolojia",
+      "#jifunze"
+    ],
+    "hook": "Tovuti nzuri haijui nenosiri lako. Sasa inakuruhusuje kuingia?"
+  },
+  "style": "tech",
+  "theme": "blueprint",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
