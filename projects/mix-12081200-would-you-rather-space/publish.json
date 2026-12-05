@@ -1,0 +1,113 @@
+{
+  "account": "faceless",
+  "attempts": 4,
+  "coverMedia": {
+    "id": "89189816-4a00-4198-bf6d-42341649bd42",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/bVtILqAnML.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "db073ea2-ae9b-4179-b4aa-93e1e4114a69",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/H2DtWjueYS.mp4"
+  },
+  "nextAttempt": 1796479036.144798,
+  "publishedAt": 1796479761.633126,
+  "queuedAt": 1796434922.279924,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Moon base or ocean floor? Five space dilemmas where both answers cost you something.\n\nEarth in your window or whales outside it. A one-way trip to Mars or never leaving town. Which of the five was the hardest for you?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#wouldyourather #spacelife #thisorthat #astronaut #space\n\nCredits:\nmusic \"technology ambience\" by burning-mir (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/burning-mir/sounds/223442\nimage \"Night Tree\" by Free Nature Stock (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/night-tree-V1BYLCTQPW\nimage \"Barcelona, Spain\" by NASA Goddard Photo and Video (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/24662369@N07/7651364100",
+      "channel": "florah_vista",
+      "date": "2026-12-09T04:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxahnzi20000tlxg53iwe4gp"
+        }
+      ],
+      "scheduledAt": 1796479761.633084,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Moon or ocean floor, Mars or home, and three more choices about living in space. Pick yours, then watch our everyday would-you-rather edition next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#wouldyourather #spacelife #thisorthat #astronaut #space #Shorts\n\nCredits:\nmusic \"technology ambience\" by burning-mir (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/burning-mir/sounds/223442\nimage \"Night Tree\" by Free Nature Stock (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/night-tree-V1BYLCTQPW\nimage \"Barcelona, Spain\" by NASA Goddard Photo and Video (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/24662369@N07/7651364100",
+      "channel": "@the-templars",
+      "date": "2026-12-11T15:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "18:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmx9zytbv00069kx4c9ikll4p"
+        }
+      ],
+      "scheduledAt": 1796450033.72711,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "would you rather",
+            "value": "would you rather"
+          },
+          {
+            "label": "would you rather space",
+            "value": "would you rather space"
+          },
+          {
+            "label": "space dilemmas",
+            "value": "space dilemmas"
+          },
+          {
+            "label": "this or that",
+            "value": "this or that"
+          },
+          {
+            "label": "living on the moon",
+            "value": "living on the moon"
+          },
+          {
+            "label": "one way trip to mars",
+            "value": "one way trip to mars"
+          },
+          {
+            "label": "wouldyourather",
+            "value": "wouldyourather"
+          },
+          {
+            "label": "spacelife",
+            "value": "spacelife"
+          },
+          {
+            "label": "thisorthat",
+            "value": "thisorthat"
+          },
+          {
+            "label": "astronaut",
+            "value": "astronaut"
+          },
+          {
+            "label": "space",
+            "value": "space"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Would You Rather: 5 Space Dilemmas With No Easy Answer #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
