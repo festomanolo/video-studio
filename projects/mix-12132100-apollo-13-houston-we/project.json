@@ -1,0 +1,296 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "Moon from space NASA",
+  "caption": "An exploded oxygen tank, a lifeboat built for two, and a square filter for a round holder. What keeps a team steady under pressure? #Apollo13 #HiddenHistory #SpaceHistory #MiniDocumentary",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12132100-apollo-13-houston-we",
+  "mode": "trend",
+  "music": {
+    "query": "calm ambient documentary",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Halfway to the Moon, their spaceship exploded. All three came home.",
+      "visual": {
+        "emoji": "🚀",
+        "text": "EXPLODED ON THE WAY TO THE MOON",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "This is Apollo 13. And the line you know from it is slightly wrong.",
+      "visual": {
+        "kicker": "HIDDEN HISTORY",
+        "subtitle": "April 1970",
+        "title": "Apollo 13",
+        "type": "title"
+      }
+    },
+    {
+      "say": "It launches on the 11th of April, 1970, with the Moon as its target.",
+      "visual": {
+        "imageQuery": "Apollo 13 launch Saturn V",
+        "label": "11 APRIL 1970",
+        "text": "Destination: the Moon",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "On board are three astronauts: Jim Lovell, Jack Swigert, and Fred Haise.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Lovell",
+            "text": "Jim Lovell"
+          },
+          {
+            "cue": "Swigert",
+            "text": "Jack Swigert"
+          },
+          {
+            "cue": "Haise",
+            "text": "Fred Haise"
+          }
+        ],
+        "title": "The Crew",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Two days later, one tank changes the whole mission.",
+      "visual": {
+        "kicker": "CHAPTER 1",
+        "subtitle": "13 April 1970",
+        "title": "The Explosion",
+        "type": "title"
+      }
+    },
+    {
+      "say": "On the 13th of April, still heading for the Moon, an oxygen tank explodes.",
+      "visual": {
+        "imageQuery": "Apollo 13 damaged service module",
+        "label": "13 APRIL 1970",
+        "text": "An Oxygen Tank Explodes",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "That tank sits in the service module, part of the very spacecraft carrying them.",
+      "visual": {
+        "imageQuery": "Apollo command service module spacecraft",
+        "label": "WHERE IT HAPPENED",
+        "text": "The Service Module",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Then Swigert reports it to the ground. The words are famous, but listen closely.",
+      "visual": {
+        "imageQuery": "Apollo mission control 1970",
+        "label": "THE RADIO CALL",
+        "text": "What Did He Really Say?",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.0,
+      "say": "\"Houston, we've had a problem.\"",
+      "visual": {
+        "author": "Jack Swigert, April 1970",
+        "text": "Houston, we've had a problem.",
+        "type": "quote"
+      }
+    },
+    {
+      "say": "The popular version, \"Houston, we have a problem,\" is a myth. It comes from the 1995 film.",
+      "visual": {
+        "left": {
+          "items": [
+            "\"We have a problem\"",
+            "From the 1995 film"
+          ],
+          "title": "Myth"
+        },
+        "right": {
+          "items": [
+            "\"We've had a problem\"",
+            "April 1970"
+          ],
+          "title": "Fact"
+        },
+        "title": "Myth vs Fact",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "So the quote is settled. The harder question is what happens to three people now.",
+      "visual": {
+        "kicker": "CHAPTER 2",
+        "subtitle": "A new mission: get home",
+        "title": "The Lifeboat",
+        "type": "title"
+      }
+    },
+    {
+      "say": "First, the dream goes. The Moon landing is cancelled.",
+      "visual": {
+        "imageQuery": "full moon surface",
+        "label": "NEW REALITY",
+        "text": "Moon Landing Cancelled",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "But the crew still has the lunar module, and it becomes their shelter.",
+      "visual": {
+        "imageQuery": "Apollo lunar module",
+        "label": "ANOTHER CRAFT",
+        "text": "The Lunar Module",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "It was built for two people. Now it has to be a lifeboat for three.",
+      "visual": {
+        "left": {
+          "items": [
+            "2 people"
+          ],
+          "title": "Built for"
+        },
+        "right": {
+          "items": [
+            "3 people"
+          ],
+          "title": "Lifeboat for"
+        },
+        "title": "The Lunar Module",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "And this lifeboat has a catch, hiding in the shape of a filter.",
+      "visual": {
+        "kicker": "CHAPTER 3",
+        "subtitle": "The little-known detail",
+        "title": "Square and Round",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Square air filters have to fit into round holders. As they are, the shapes don't match.",
+      "visual": {
+        "imageQuery": "Apollo 13 lithium hydroxide canister adapter",
+        "label": "THE PUZZLE",
+        "text": "Square Filter, Round Holder",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So engineers on the ground work out a fit, using things on board, like tape and plastic.",
+      "visual": {
+        "items": [
+          {
+            "cue": "engineers",
+            "text": "Worked out on the ground"
+          },
+          {
+            "cue": "tape",
+            "text": "Tape"
+          },
+          {
+            "cue": "plastic",
+            "text": "Plastic"
+          }
+        ],
+        "title": "The Fix",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "The filters have an answer. But the crew is still a long way from home.",
+      "visual": {
+        "kicker": "CHAPTER 4",
+        "subtitle": "Around the Moon",
+        "title": "The Way Home",
+        "type": "title"
+      }
+    },
+    {
+      "say": "The spacecraft swings around the Moon, and heads back toward Earth.",
+      "visual": {
+        "imageQuery": "Moon far side Apollo photograph",
+        "label": "THE TURN FOR HOME",
+        "text": "Around the Moon and Back",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "On the 17th of April, 1970, they splash down safely in the Pacific Ocean.",
+      "visual": {
+        "imageQuery": "Apollo 13 splashdown recovery",
+        "label": "17 APRIL 1970",
+        "text": "Safe in the Pacific",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "They never landed on the Moon. But Lovell, Swigert, and Haise all came home.",
+      "visual": {
+        "imageQuery": "Apollo 13 crew recovery",
+        "label": "HOW IT ENDED",
+        "text": "All Three Came Home",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "When pressure hits a team, what matters more: a calm voice, or a clever fix?",
+      "visual": {
+        "imageQuery": "Earth from space Apollo",
+        "label": "YOUR TURN",
+        "text": "Calm Voice or Clever Fix?",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Follow for more Hidden History.",
+      "visual": {
+        "cta": "Follow for more",
+        "title": "Hidden History",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "A lifeboat built for two had to hold three.\nThen came a square filter and a round holder.\nWhat matters most in your team when the pressure hits?",
+    "hashtags": [
+      "#Apollo13",
+      "#HoustonWeveHadAProblem",
+      "#SpaceHistory",
+      "#HiddenHistory",
+      "#MiniDocumentary"
+    ],
+    "hook": "Halfway to the Moon, their spaceship exploded. And the famous line you know is slightly wrong.",
+    "ytDescription": "In April 1970 an oxygen tank exploded on Apollo 13, and three astronauts came home after using the lunar module as a lifeboat. Watch next: more stories from Hidden History.",
+    "ytTags": [
+      "Apollo 13",
+      "Houston we've had a problem",
+      "space history",
+      "Jim Lovell",
+      "Jack Swigert",
+      "Fred Haise",
+      "mini documentary"
+    ],
+    "ytTitle": "Apollo 13: The Famous 'Houston' Quote Is Slightly Wrong"
+  },
+  "style": "cinematic",
+  "theme": "night",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
