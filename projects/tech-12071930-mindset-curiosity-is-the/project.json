@@ -1,0 +1,294 @@
+{
+  "caption": "Every gadget you use began with someone asking how. Curiosity is the skill, and you already have it. #curiositymindset #techforbeginners #learnhowthingswork #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12071930-mindset-curiosity-is-the",
+  "mode": "explainer",
+  "music": {
+    "query": "bright curious ambient minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "You don't need to be a genius. You need to ask how.",
+      "visual": {
+        "kicker": "EVERYDAY MINDSET",
+        "subtitle": "Not genius. Just one question.",
+        "title": "Curiosity Is the Skill",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Most people think tech belongs to brilliant minds. Really, it belongs to curious ones.",
+      "visual": {
+        "items": [
+          {
+            "cue": "brilliant",
+            "text": "Tech is only for brilliant minds"
+          },
+          {
+            "cue": "curious",
+            "text": "It belongs to curious people"
+          }
+        ],
+        "title": "The Big Myth",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Every gadget you use began with someone wondering how something could work.",
+      "visual": {
+        "label": "the question behind every gadget",
+        "sub": "Someone wondered first",
+        "type": "stat",
+        "value": "HOW?"
+      }
+    },
+    {
+      "say": "Think of a child taking apart a toy car to find what makes it roll.",
+      "visual": {
+        "items": [
+          {
+            "cue": "child",
+            "text": "A curious child"
+          },
+          {
+            "cue": "apart",
+            "text": "Takes the toy car apart"
+          },
+          {
+            "cue": "roll",
+            "text": "Finds what makes it roll"
+          }
+        ],
+        "title": "The Toy Car",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "They poke, they ask, and slowly the mystery turns into knowledge.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "poke",
+            "id": "poke",
+            "label": "Poke",
+            "sub": "touch and test"
+          },
+          {
+            "cue": "ask",
+            "id": "ask",
+            "label": "Ask",
+            "sub": "why does it move?"
+          },
+          {
+            "cue": "knowledge",
+            "id": "know",
+            "label": "Know",
+            "sub": "the mystery is solved"
+          }
+        ],
+        "title": "How Curious Minds Learn",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Your phone is that toy car. You just take it apart with questions.",
+      "visual": {
+        "kicker": "SAME TRICK",
+        "preset": "orbit",
+        "subtitle": "No screwdriver needed",
+        "title": "Open It With Questions",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "That's this whole series: everyday how questions, like how your passwords stay safe, in plain words.",
+      "visual": {
+        "items": [
+          {
+            "cue": "everyday",
+            "text": "Everyday how questions"
+          },
+          {
+            "cue": "passwords",
+            "text": "Like how passwords stay safe"
+          },
+          {
+            "cue": "plain",
+            "text": "Always in plain words"
+          }
+        ],
+        "title": "This Series",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Curiosity is the skill, and you already have it. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "You Already Have It",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Every gadget you use began with someone asking how.\nYour phone is a toy car you can take apart with questions.\nWhat's one thing at home you've always wondered how it works?",
+    "card": {
+      "bottom": "You just need to ask how. Curiosity is the skill, and you have it.",
+      "top": "You don't need to be a genius to understand tech."
+    },
+    "hashtags": [
+      "#curiositymindset",
+      "#techforbeginners",
+      "#learnhowthingswork",
+      "#everydaytech"
+    ],
+    "hook": "The people who understand tech aren't smarter than you. They just do one thing differently.",
+    "ytDescription": "Understanding tech isn't about being brilliant, it's about asking how, the way a child takes apart a toy car. Watch the series next to see everyday questions, like how your passwords stay safe, answered in plain words.",
+    "ytTags": [
+      "curiosity mindset",
+      "tech for beginners",
+      "learn how things work",
+      "everyday tech",
+      "how tech works",
+      "learning mindset"
+    ],
+    "ytTitle": "Curiosity Is the Real Tech Skill (You Don't Need to Be a Genius)"
+  },
+  "style": "clean",
+  "theme": "mint",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Huhitaji kuwa gwiji. Unahitaji tu kuuliza: inafanyaje kazi?",
+          "visual": {
+            "kicker": "MTAZAMO WA KILA SIKU",
+            "subtitle": "Si ugwiji. Ni swali moja tu.",
+            "title": "Udadisi Ndio Ujuzi"
+          }
+        },
+        {
+          "say": "Wengi hudhani teknolojia ni ya watu wenye akili nyingi. Kumbe, ni ya watu wadadisi.",
+          "visual": {
+            "items": [
+              {
+                "cue": "akili",
+                "text": "Teknolojia ni ya wenye akili nyingi tu"
+              },
+              {
+                "cue": "wadadisi",
+                "text": "Kumbe ni ya watu wadadisi"
+              }
+            ],
+            "title": "Dhana Potofu"
+          }
+        },
+        {
+          "say": "Kila kifaa unachotumia kilianza na mtu aliyejiuliza kitu fulani kingefanyaje kazi.",
+          "visual": {
+            "label": "swali nyuma ya kila kifaa",
+            "sub": "Mtu fulani alijiuliza kwanza",
+            "value": "VIPI?"
+          }
+        },
+        {
+          "say": "Fikiria mtoto anayefungua gari lake la kuchezea ili aone kinacholifanya litembee.",
+          "visual": {
+            "items": [
+              {
+                "cue": "mtoto",
+                "text": "Mtoto mdadisi"
+              },
+              {
+                "cue": "anayefungua",
+                "text": "Anafungua gari la kuchezea"
+              },
+              {
+                "cue": "litembee",
+                "text": "Anaona kinacholifanya litembee"
+              }
+            ],
+            "title": "Gari la Kuchezea"
+          }
+        },
+        {
+          "say": "Anagusa, anauliza, na taratibu lile fumbo linageuka kuwa maarifa.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Anagusa",
+                "id": "poke",
+                "label": "Gusa",
+                "sub": "jaribu kwa mkono"
+              },
+              {
+                "cue": "anauliza",
+                "id": "ask",
+                "label": "Uliza",
+                "sub": "kwa nini linatembea?"
+              },
+              {
+                "cue": "maarifa",
+                "id": "know",
+                "label": "Elewa",
+                "sub": "fumbo limeteguliwa"
+              }
+            ],
+            "title": "Jinsi Wadadisi Wanavyojifunza"
+          }
+        },
+        {
+          "say": "Simu yako ni kama lile gari la kuchezea. Unaifungua kwa maswali tu.",
+          "visual": {
+            "kicker": "MBINU ILE ILE",
+            "subtitle": "Bila bisibisi",
+            "title": "Ifungue kwa Maswali"
+          }
+        },
+        {
+          "say": "Ndivyo mfululizo huu ulivyo: maswali ya kila siku, kama nenosiri lako linavyolindwa, kwa maneno rahisi.",
+          "visual": {
+            "items": [
+              {
+                "cue": "kila",
+                "text": "Maswali ya kila siku"
+              },
+              {
+                "cue": "nenosiri",
+                "text": "Kama nenosiri linavyolindwa"
+              },
+              {
+                "cue": "rahisi",
+                "text": "Kila mara kwa maneno rahisi"
+              }
+            ],
+            "title": "Mfululizo Huu"
+          }
+        },
+        {
+          "say": "Udadisi ndio ujuzi, na tayari unao. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Tayari Unao"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Kila kifaa unachotumia kilianza na mtu aliyeuliza: inafanyaje kazi?\nSimu yako ni kama gari la kuchezea unalolifungua kwa maswali.\nNi kitu gani nyumbani umewahi kujiuliza kinafanyaje kazi?",
+        "hashtags": [
+          "#udadisi",
+          "#teknolojiakwawote",
+          "#jifunzekilasiku",
+          "#teknolojia"
+        ],
+        "hook": "Wanaoelewa teknolojia hawana akili kukuzidi. Wanafanya jambo moja tu tofauti."
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}

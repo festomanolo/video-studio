@@ -1,0 +1,155 @@
+{
+  "caption": "Every gadget you use began with someone asking how. Curiosity is the skill, and you already have it. #curiositymindset #techforbeginners #learnhowthingswork #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12071930-mindset-curiosity-is-the-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "bright curious ambient minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Huhitaji kuwa gwiji. Unahitaji tu kuuliza: inafanyaje kazi?",
+      "visual": {
+        "kicker": "MTAZAMO WA KILA SIKU",
+        "subtitle": "Si ugwiji. Ni swali moja tu.",
+        "title": "Udadisi Ndio Ujuzi",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Wengi hudhani teknolojia ni ya watu wenye akili nyingi. Kumbe, ni ya watu wadadisi.",
+      "visual": {
+        "items": [
+          {
+            "cue": "akili",
+            "text": "Teknolojia ni ya wenye akili nyingi tu"
+          },
+          {
+            "cue": "wadadisi",
+            "text": "Kumbe ni ya watu wadadisi"
+          }
+        ],
+        "title": "Dhana Potofu",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kila kifaa unachotumia kilianza na mtu aliyejiuliza kitu fulani kingefanyaje kazi.",
+      "visual": {
+        "label": "swali nyuma ya kila kifaa",
+        "sub": "Mtu fulani alijiuliza kwanza",
+        "type": "stat",
+        "value": "VIPI?"
+      }
+    },
+    {
+      "say": "Fikiria mtoto anayefungua gari lake la kuchezea ili aone kinacholifanya litembee.",
+      "visual": {
+        "items": [
+          {
+            "cue": "mtoto",
+            "text": "Mtoto mdadisi"
+          },
+          {
+            "cue": "anayefungua",
+            "text": "Anafungua gari la kuchezea"
+          },
+          {
+            "cue": "litembee",
+            "text": "Anaona kinacholifanya litembee"
+          }
+        ],
+        "title": "Gari la Kuchezea",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Anagusa, anauliza, na taratibu lile fumbo linageuka kuwa maarifa.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "Anagusa",
+            "id": "poke",
+            "label": "Gusa",
+            "sub": "jaribu kwa mkono"
+          },
+          {
+            "cue": "anauliza",
+            "id": "ask",
+            "label": "Uliza",
+            "sub": "kwa nini linatembea?"
+          },
+          {
+            "cue": "maarifa",
+            "id": "know",
+            "label": "Elewa",
+            "sub": "fumbo limeteguliwa"
+          }
+        ],
+        "title": "Jinsi Wadadisi Wanavyojifunza",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Simu yako ni kama lile gari la kuchezea. Unaifungua kwa maswali tu.",
+      "visual": {
+        "kicker": "MBINU ILE ILE",
+        "preset": "orbit",
+        "subtitle": "Bila bisibisi",
+        "title": "Ifungue kwa Maswali",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Ndivyo mfululizo huu ulivyo: maswali ya kila siku, kama nenosiri lako linavyolindwa, kwa maneno rahisi.",
+      "visual": {
+        "items": [
+          {
+            "cue": "kila",
+            "text": "Maswali ya kila siku"
+          },
+          {
+            "cue": "nenosiri",
+            "text": "Kama nenosiri linavyolindwa"
+          },
+          {
+            "cue": "rahisi",
+            "text": "Kila mara kwa maneno rahisi"
+          }
+        ],
+        "title": "Mfululizo Huu",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Udadisi ndio ujuzi, na tayari unao. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Tayari Unao",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kila kifaa unachotumia kilianza na mtu aliyeuliza: inafanyaje kazi?\nSimu yako ni kama gari la kuchezea unalolifungua kwa maswali.\nNi kitu gani nyumbani umewahi kujiuliza kinafanyaje kazi?",
+    "hashtags": [
+      "#udadisi",
+      "#teknolojiakwawote",
+      "#jifunzekilasiku",
+      "#teknolojia"
+    ],
+    "hook": "Wanaoelewa teknolojia hawana akili kukuzidi. Wanafanya jambo moja tu tofauti."
+  },
+  "style": "clean",
+  "theme": "mint",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
