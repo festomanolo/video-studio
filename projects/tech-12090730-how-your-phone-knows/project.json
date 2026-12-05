@@ -159,3 +159,23 @@
       "#smartphonefacts",
       "#everydaytech"
     ],
+    "hook": "Your phone shines a light at your face when you call. Why can't you see it?",
+    "ytDescription": "Your phone uses infrared light to tell when your ear is close, then turns the screen off to save battery and block cheek presses. Follow along for the next piece of everyday tech magic.",
+    "ytTags": [
+      "proximity sensor",
+      "infrared light",
+      "how phones work",
+      "screen turns off during call",
+      "everyday tech"
+    ],
+    "ytTitle": "Why Your Phone Shines Invisible Light At Your Face"
+  },
+  "style": "glow",
+  "theme": "ocean",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Simu yako inakumulika usoni kwa mwanga usioonekana kila unapopiga simu.",
+          "visual": {
+            "kicker": "MAAJABU YA KILA SIKU",
