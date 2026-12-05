@@ -1108,6 +1108,7 @@
       "channel": "mix",
       "date": "2026-12-09",
       "engine": "studio",
+      "error": null,
       "facts": "5 questions, one correct answer each, all answers different: 1) Fastest land animal? Cheetah. 2) Largest animal that has ever lived? Blue whale. 3) Only mammal that can truly fly? Bat. 4) Tallest living animal? Giraffe. 5) Largest living bird? Ostrich. Give each question 3 options with only one correct; reveal after a short countdown; ask viewers to comment their score",
       "format": "quiz",
       "hook": "Five animal records. Most people miss number three.",
