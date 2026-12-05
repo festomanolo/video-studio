@@ -84,3 +84,46 @@
         "countdown": 3,
         "options": [
           "Emu",
+          "Ostrich",
+          "Wandering albatross"
+        ],
+        "question": "Largest living bird?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "The ostrich takes it. So, did number three get you? Comment your score out of five.",
+      "visual": {
+        "cta": "Comment your score out of 5 👇",
+        "title": "YOUR SCORE?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Speed, size, height and flight: five animal record breakers.\nWhat was your score out of 5, and which one got you?",
+    "hashtags": [
+      "#animalquiz",
+      "#animalfacts",
+      "#wildlifetrivia",
+      "#quiztime"
+    ],
+    "hook": "Five animal records. Most people miss number three. Will you?",
+    "ytDescription": "Five questions on animal record breakers, with a short countdown before each answer. Comment your score, then try our next quiz.",
+    "ytTags": [
+      "animal quiz",
+      "animal records",
+      "animal trivia",
+      "wildlife quiz",
+      "guess the animal"
+    ],
+    "ytTitle": "Animal Record Breakers Quiz: Can You Get 5 Out of 5?"
+  },
+  "style": "bold",
+  "template": "quiz",
+  "theme": "forest",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
