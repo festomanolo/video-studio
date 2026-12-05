@@ -1,0 +1,117 @@
+{
+  "account": "faceless",
+  "attempts": 9,
+  "coverMedia": {
+    "id": "fe7b7de1-f6f3-4947-844f-ce1d33d396f0",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/fJwpelPNCI.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "295cb736-afe9-456c-9272-b00bf8de470d",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Vq8Axst7WN.mp4"
+  },
+  "nextAttempt": 1796500025.613477,
+  "publishedAt": 1796500973.248991,
+  "queuedAt": 1796432581.259433,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Every Christmas, Nova Scotia sends Boston a giant tree. The reason goes back to one terrible day in 1917.\n\nA ship full of explosives. A city in ruins, then a blizzard. Boston sent a relief train, and the thank-you has arrived every Christmas since 1971. Who would your town still be thanking, all these years later?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#HalifaxExplosion #HiddenHistory #NovaScotia #Boston #MiniDocumentary\n\nCredits:\nmusic \"Beautiful Melancholy Piano\" by Universfield (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/Universfield/sounds/773656\nimage \"Festive Lights\" by Tricia Gray (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/festive-lights-R2GG6XFPOM\nimage \"Halifax Harbour cruise - the schooner 'Mar' (4957373615)\" by kitmasterbloke (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://commons.wikimedia.org/w/index.php?curid=105434062\nimage \"Unknown ship riding on the water\" by simpleinsomnia (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/95329455@N02/16272462079\nimage \"Ancient Roman cargo hold reconstitution MMM\" by unknown (BY 2.5, https://creativecommons.org/licenses/by/2.5/) https://commons.wikimedia.org/w/index.php?curid=19526223\nimage \"No Known Restrictions: WWI Poster: 'Take Up the Sword of Justice' (LOC)\" by pingnews.com (PDM 1.0, https://creativecommons.org/publicdomain/mark/1.0/) https://www.flickr.com/photos/39735679@N00/447152418\nimage \"HMS Cambridge (1869) - Driemaster HMS Cambridge vuurt een oefenschot af op de Hamoaze H.M.S. Cambridge, in Hamoaze, Great-Gun Practice (titel op object), RP-F-F04824 (cropped)\" by George Washington Wilson (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/deed.en/) https://commons.wikimedia.org/w/index.php?curid=89215794\nimage \"Angkor Wat\" by Arian Zwegers (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/67769030@N07/6198305217\nimage \"Vagabond Snow Théophile-Alexandre Pierre Steinlen\" by artinstitutechicago (CC0 1.0, htt",
+      "channel": "florah_vista",
+      "date": "2026-12-09T16:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxauam640001tlxgxv35q9vq"
+        }
+      ],
+      "scheduledAt": 1796500972.906995,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "In 1917 two ships collided in Halifax harbour, and one of them was loaded with explosives. Boston rushed help north, and Nova Scotia still says thank you every Christmas. Watch next: more stories from Hidden History.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#HalifaxExplosion #HiddenHistory #NovaScotia #Boston #MiniDocumentary #Shorts\n\nCredits:\nmusic \"Beautiful Melancholy Piano\" by Universfield (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/Universfield/sounds/773656\nimage \"Festive Lights\" by Tricia Gray (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/festive-lights-R2GG6XFPOM\nimage \"Halifax Harbour cruise - the schooner 'Mar' (4957373615)\" by kitmasterbloke (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://commons.wikimedia.org/w/index.php?curid=105434062\nimage \"Unknown ship riding on the water\" by simpleinsomnia (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/95329455@N02/16272462079\nimage \"Ancient Roman cargo hold reconstitution MMM\" by unknown (BY 2.5, https://creativecommons.org/licenses/by/2.5/) https://commons.wikimedia.org/w/index.php?curid=19526223\nimage \"No Known Restrictions: WWI Poster: 'Take Up the Sword of Justice' (LOC)\" by pingnews.com (PDM 1.0, https://creativecommons.org/publicdomain/mark/1.0/) https://www.flickr.com/photos/39735679@N00/447152418\nimage \"HMS Cambridge (1869) - Driemaster HMS Cambridge vuurt een oefenschot af op de Hamoaze H.M.S. Cambridge, in Hamoaze, Great-Gun Practice (titel op object), RP-F-F04824 (cropped)\" by George Washington Wilson (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/deed.en/) https://commons.wikimedia.org/w/index.php?curid=89215794\nimage \"Angkor Wat\" by Arian Zwegers (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/67769030@N07/6198305217\nimage \"Vagabond Snow Théophile-Alexandre Pierre Steinlen\" by artinstitutechicago (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/8985989/vagabond-the-snow-theophile-alexandre-pierre-steinlen\nimage \"Steam train\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6018470/steam-train-free-public-domain-cc0-photo\nimage \"Snow Winter\" by Bob Richards (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/snow-winter-JFXVO6R1HM\nimage \"Festive Lights\" by Tricia Gray (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/festive-lights-R2GG6XFPOM",
+      "channel": "@the-templars",
+      "date": "2026-12-12T07:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "10:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxauami00002tlxgvtlw89w1"
+        }
+      ],
+      "scheduledAt": 1796500973.248919,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "Halifax Explosion",
+            "value": "Halifax Explosion"
+          },
+          {
+            "label": "Boston Christmas tree",
+            "value": "Boston Christmas tree"
+          },
+          {
+            "label": "Nova Scotia",
+            "value": "Nova Scotia"
+          },
+          {
+            "label": "SS Mont-Blanc",
+            "value": "SS Mont-Blanc"
+          },
+          {
+            "label": "Hidden History",
+            "value": "Hidden History"
+          },
+          {
+            "label": "First World War history",
+            "value": "First World War history"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "HalifaxExplosion",
+            "value": "HalifaxExplosion"
+          },
+          {
+            "label": "HiddenHistory",
+            "value": "HiddenHistory"
+          },
+          {
+            "label": "NovaScotia",
+            "value": "NovaScotia"
+          },
+          {
+            "label": "Boston",
+            "value": "Boston"
+          },
+          {
+            "label": "MiniDocumentary",
+            "value": "MiniDocumentary"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Why Nova Scotia Sends Boston a Christmas Tree Every Year #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}

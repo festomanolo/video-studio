@@ -1,0 +1,278 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "harbour winter snow",
+  "caption": "In 1917 a ship full of explosives blew up in Halifax harbour. Boston sent a relief train, and every year since 1971 Nova Scotia has sent Boston a Christmas tree to say thanks. Who would your town still be thanking? #HalifaxExplosion #HiddenHistory #NovaScotia #Boston #MiniDocumentary",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12122100-the-halifax-explosion-and",
+  "mode": "trend",
+  "music": {
+    "query": "gentle piano documentary",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Every Christmas, a Canadian city sends Boston a giant tree. Here's why.",
+      "visual": {
+        "emoji": "🎄",
+        "text": "THE TREE THAT SAYS THANK YOU",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "It's a thank-you for something that happened in 1917, during the First World War.",
+      "visual": {
+        "kicker": "HIDDEN HISTORY",
+        "subtitle": "Halifax, Nova Scotia · 1917",
+        "title": "The Halifax Explosion",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Every year since 1971, Nova Scotia has sent Boston a Christmas tree.",
+      "visual": {
+        "imageQuery": "christmas tree lights city",
+        "label": "SINCE 1971",
+        "text": "A Tree for Boston, Every Year",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Nobody keeps saying thank you for decades over a small favour. So what happened?",
+      "visual": {
+        "label": "THE QUESTION",
+        "text": "What Happened in 1917?",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "To find out, we go back to a busy harbour, in a country at war.",
+      "visual": {
+        "kicker": "PART 1",
+        "subtitle": "6 December 1917",
+        "title": "A Harbour at War",
+        "type": "title"
+      }
+    },
+    {
+      "say": "It's the sixth of December, 1917. The harbour of Halifax, Nova Scotia.",
+      "visual": {
+        "imageQuery": "halifax harbour",
+        "label": "6 DECEMBER 1917",
+        "text": "Halifax Harbour",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "A French cargo ship is moving through. Its name is the Mont-Blanc.",
+      "visual": {
+        "imageQuery": "old cargo steamship",
+        "label": "THE FIRST SHIP",
+        "text": "SS Mont-Blanc",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "What makes this ship different is its cargo. It's loaded with explosives.",
+      "visual": {
+        "imageQuery": "ship cargo hold",
+        "label": "THE CARGO",
+        "text": "Loaded with Explosives",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Then a second ship enters the story. The Norwegian ship, Imo.",
+      "visual": {
+        "imageQuery": "vintage steamship sea",
+        "label": "THE SECOND SHIP",
+        "text": "SS Imo",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The two ships collide. And on the Mont-Blanc, a fire starts.",
+      "visual": {
+        "imageQuery": "ship fire smoke",
+        "label": "IN THE HARBOUR",
+        "text": "Collision, Then Fire",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "A fire, on a ship full of explosives. From here, the clock is running.",
+      "visual": {
+        "label": "WHAT COMES NEXT",
+        "text": "A Fire on a Floating Bomb",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "About twenty minutes later, the Mont-Blanc explodes.",
+      "visual": {
+        "kicker": "PART 2",
+        "subtitle": "The Mont-Blanc explodes",
+        "title": "Twenty Minutes",
+        "type": "title"
+      }
+    },
+    {
+      "say": "It was one of the largest explosions people had ever caused, before the atomic bomb.",
+      "visual": {
+        "label": "HOW BIG",
+        "text": "One of the Largest Human-Made Blasts Before the Atomic Bomb",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "About two thousand people were killed.",
+      "visual": {
+        "label": "people killed, about",
+        "sfx": false,
+        "sub": "Halifax, 6 December 1917",
+        "type": "stat",
+        "value": "2,000"
+      }
+    },
+    {
+      "say": "And much of the north end of the city was destroyed.",
+      "visual": {
+        "imageQuery": "ruins rubble old city",
+        "label": "THE NORTH END",
+        "text": "Much of It, Destroyed",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The survivors were left with a city in pieces. And the next day, the weather turned against them.",
+      "visual": {
+        "label": "THE NEXT DAY",
+        "text": "It Got Worse",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "A blizzard hit Halifax.",
+      "visual": {
+        "fx": "snow",
+        "kicker": "PART 3",
+        "subtitle": "The day after the explosion",
+        "title": "The Blizzard",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Snow falling on ruins, in a city that had just lost so much. Help had to come, and fast.",
+      "visual": {
+        "fx": "snow",
+        "imageQuery": "blizzard snow storm",
+        "label": "IN THE STORM",
+        "text": "Help Had to Come Fast",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "It came from Boston. The city quickly sent a relief train north.",
+      "visual": {
+        "imageQuery": "vintage steam train",
+        "label": "BOSTON RESPONDS",
+        "text": "A Relief Train",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "On board were doctors, nurses, and supplies.",
+      "visual": {
+        "items": [
+          {
+            "cue": "doctors",
+            "text": "Doctors"
+          },
+          {
+            "cue": "nurses",
+            "text": "Nurses"
+          },
+          {
+            "cue": "supplies",
+            "text": "Supplies"
+          }
+        ],
+        "title": "On the Train",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Help like that is hard to forget. And Nova Scotia found a way to keep saying thanks.",
+      "visual": {
+        "kicker": "PART 4",
+        "subtitle": "Nova Scotia remembers",
+        "title": "The Thank-You",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Since 1971, every year, a Christmas tree has gone from Nova Scotia to Boston.",
+      "visual": {
+        "imageQuery": "christmas tree evergreen snow",
+        "label": "EVERY YEAR SINCE 1971",
+        "text": "Nova Scotia → Boston",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Not as a holiday decoration. As a thank-you for a train full of help.",
+      "visual": {
+        "imageQuery": "christmas tree lights night",
+        "label": "WHAT IT MEANS",
+        "text": "A Thank-You That Keeps Arriving",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "One train, sent quickly, still remembered every Christmas. Who would your town still be thanking?",
+      "visual": {
+        "label": "YOUR TURN",
+        "text": "Who Would Your Town Still Be Thanking?",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Follow for more Hidden History.",
+      "visual": {
+        "cta": "Follow for more",
+        "title": "Hidden History",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "A ship full of explosives. A city in ruins, then a blizzard.\nBoston sent a relief train, and the thank-you has arrived every Christmas since 1971.\nWho would your town still be thanking, all these years later?",
+    "hashtags": [
+      "#HalifaxExplosion",
+      "#HiddenHistory",
+      "#NovaScotia",
+      "#Boston",
+      "#MiniDocumentary"
+    ],
+    "hook": "Every Christmas, Nova Scotia sends Boston a giant tree. The reason goes back to one terrible day in 1917.",
+    "ytDescription": "In 1917 two ships collided in Halifax harbour, and one of them was loaded with explosives. Boston rushed help north, and Nova Scotia still says thank you every Christmas. Watch next: more stories from Hidden History.",
+    "ytTags": [
+      "Halifax Explosion",
+      "Boston Christmas tree",
+      "Nova Scotia",
+      "SS Mont-Blanc",
+      "Hidden History",
+      "First World War history",
+      "mini documentary"
+    ],
+    "ytTitle": "Why Nova Scotia Sends Boston a Christmas Tree Every Year"
+  },
+  "style": "editorial",
+  "theme": "forest",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
