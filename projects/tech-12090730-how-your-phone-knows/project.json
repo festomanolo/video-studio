@@ -1,0 +1,20 @@
+{
+  "caption": "The invisible light that stops your cheek pressing buttons. #proximitysensor #infrared #howphoneswork #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12090730-how-your-phone-knows",
+  "mode": "explainer",
+  "music": {
+    "query": "warm curious ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Your phone shines an invisible light at your face every time you call.",
+      "visual": {
+        "kicker": "EVERYDAY MAGIC",
+        "subtitle": "Every time you call",
+        "title": "Invisible Light On Your Face",
+        "type": "title"
+      }
+    },
