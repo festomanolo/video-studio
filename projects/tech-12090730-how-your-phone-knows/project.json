@@ -78,3 +78,23 @@
       "say": "Like a torch: bring your hand close, and lots of light bounces back.",
       "visual": {
         "kicker": "THINK OF IT LIKE",
+        "subtitle": "Hand close, lots of light back",
+        "title": "A Torch And Your Hand",
+        "type": "title"
+      }
+    },
+    {
+      "say": "When lots bounces back, your ear is close, so the screen turns off.",
+      "visual": {
+        "edges": [
+          [
+            "light",
+            "ear"
+          ],
+          [
+            "ear",
+            "off"
+          ]
+        ],
+        "nodes": [
+          {
