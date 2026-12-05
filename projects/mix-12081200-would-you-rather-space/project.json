@@ -1,0 +1,111 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "milky way night sky stars",
+  "caption": "Moon base or ocean floor. Mars forever or home forever. Five space dilemmas, no easy answers. Which did you pick? #wouldyourather #space #thisorthat #astronaut",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12081200-would-you-rather-space",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat space synth",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Would you rather live on the Moon or at the bottom of the ocean?",
+      "visual": {
+        "emoji": "🌕",
+        "fx": "speed-lines",
+        "text": "MOON OR OCEAN FLOOR?",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Earth glowing in your window, or whales gliding past it. Pick one.",
+      "visual": {
+        "a": "Live on the Moon",
+        "b": "Live on the ocean floor",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "You've picked a home. Now, would you take a one-way ticket to Mars, or never leave your town again?",
+      "visual": {
+        "a": "One-way ticket to Mars",
+        "b": "Never leave your town",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Getting there is the easy part. Daily life up there is where it gets weird.",
+      "visual": {
+        "imageQuery": "astronaut space station interior",
+        "label": "LEVEL UP",
+        "text": "Daily Life Gets Weird",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Would you rather sleep strapped to a wall, or eat every meal out of a squeeze pouch?",
+      "visual": {
+        "a": "Sleep strapped to a wall",
+        "b": "Every meal from a pouch",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Would you rather spend a year alone in silence, or a year in a tiny rocket with your loudest friends?",
+      "visual": {
+        "a": "A year alone, total silence",
+        "b": "A year with loud friends",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Last one, the hardest. See Earth from space just once, or walk on a new planet and never come home?",
+      "visual": {
+        "a": "See Earth from space once",
+        "b": "New planet, no way home",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Moon or ocean, Mars or home. Your five picks say a lot about you. So which did you choose?",
+      "visual": {
+        "cta": "Comment your five picks 👇",
+        "title": "WHICH DID YOU PICK?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Earth in your window or whales outside it.\nA one-way trip to Mars or never leaving town.\nWhich of the five was the hardest for you?",
+    "hashtags": [
+      "#wouldyourather",
+      "#spacelife",
+      "#thisorthat",
+      "#astronaut",
+      "#space"
+    ],
+    "hook": "Moon base or ocean floor? Five space dilemmas where both answers cost you something.",
+    "ytDescription": "Moon or ocean floor, Mars or home, and three more choices about living in space. Pick yours, then watch our everyday would-you-rather edition next.",
+    "ytTags": [
+      "would you rather",
+      "would you rather space",
+      "space dilemmas",
+      "this or that",
+      "living on the moon",
+      "one way trip to mars"
+    ],
+    "ytTitle": "Would You Rather: 5 Space Dilemmas With No Easy Answer"
+  },
+  "style": "bold",
+  "template": "wyr",
+  "theme": "aurora",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "account": "faceless",
+  "attempts": 2,
+  "coverMedia": {
+    "id": "b2de1ccd-1ab4-4159-8edd-22a561c5c236",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/L0u9vyRlOo.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "d1181d11-e152-4c55-958c-3ad57ad7f833",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/mrwc3nr8x8.mp4"
+  },
+  "nextAttempt": 1796426407.340381,
+  "publishedAt": 1796427035.034861,
+  "queuedAt": 1796423122.659672,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "In 1908, something flattened 80 million trees in Siberia and left no crater. Here's why.\n\nAbout 80 million trees fell near the Podkamennaya Tunguska River on 30 June 1908. The first scientific expedition found the fallen forest, but no impact crater. What do you think would happen if it struck a city today?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#tunguska #tunguskaevent #hiddenhistory #siberia #spacerock\n\nCredits:\nmusic \"scaryscape_voicestringcalling.wav\" by suonho (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/suonho/sounds/58962\nimage \"Aerial view Flat Tops Wilderness\" by Carol M Highsmith (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/582541/carol-highsmiths-colorado-photograph\nimage \"meteor cloud\" by davedehetre (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/22433418@N04/4548432993\nimage \"Electric Sunset Over the Gulf\" by Charles Patrick Ewing (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/132033298@N04/26261784989",
+      "channel": "florah_vista",
+      "date": "2026-12-06T07:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "10:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmx9m9vdd00029kx42sgz9ytu"
+        }
+      ],
+      "scheduledAt": 1796427035.03481,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "In 1908, a blast in remote Siberia flattened about 80 million trees over roughly 2,150 square kilometres, yet no impact crater was ever found. Scientists think a space rock exploded in the air instead; watch more Hidden History episodes on our channel next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#tunguska #tunguskaevent #hiddenhistory #siberia #spacerock #Shorts\n\nCredits:\nmusic \"scaryscape_voicestringcalling.wav\" by suonho (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/suonho/sounds/58962\nimage \"Aerial view Flat Tops Wilderness\" by Carol M Highsmith (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/582541/carol-highsmiths-colorado-photograph\nimage \"meteor cloud\" by davedehetre (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/22433418@N04/4548432993\nimage \"Electric Sunset Over the Gulf\" by Charles Patrick Ewing (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/132033298@N04/26261784989",
+      "channel": "@the-templars",
+      "date": "2026-12-07T17:45:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "20:45 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmx9l6p5j00019kx4fhw0ppud"
+        }
+      ],
+      "scheduledAt": 1796425207.339221,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "tunguska event",
+            "value": "tunguska event"
+          },
+          {
+            "label": "tunguska blast",
+            "value": "tunguska blast"
+          },
+          {
+            "label": "1908 siberia explosion",
+            "value": "1908 siberia explosion"
+          },
+          {
+            "label": "airburst",
+            "value": "airburst"
+          },
+          {
+            "label": "leonid kulik",
+            "value": "leonid kulik"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "space rock",
+            "value": "space rock"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "tunguska",
+            "value": "tunguska"
+          },
+          {
+            "label": "tunguskaevent",
+            "value": "tunguskaevent"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "siberia",
+            "value": "siberia"
+          },
+          {
+            "label": "spacerock",
+            "value": "spacerock"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "The Tunguska Blast: 80 Million Trees Flattened, No Crater #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
