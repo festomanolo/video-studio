@@ -1116,6 +1116,7 @@
       "job": "j1a24814489c",
       "mode": "trend",
       "planned": true,
+      "project": "mix-12091200-quiz-animal-record-breakers",
       "slot": "12:00",
       "status": "planned",
       "topic": "Quiz: animal record breakers"
