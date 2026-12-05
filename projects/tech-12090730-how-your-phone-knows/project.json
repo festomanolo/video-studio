@@ -219,3 +219,23 @@
                 "cue": "inapima",
                 "id": "measure",
                 "label": "Pima",
+                "sub": "mwanga unaorudi"
+              }
+            ],
+            "title": "Inavyochunguza"
+          }
+        },
+        {
+          "say": "Ni kama tochi: ukisogeza mkono karibu, mwanga mwingi unarudi.",
+          "visual": {
+            "kicker": "NI KAMA",
+            "subtitle": "Mkono karibu, mwanga mwingi unarudi",
+            "title": "Tochi Na Mkono Wako"
+          }
+        },
+        {
+          "say": "Mwanga mwingi ukirudi, ujue sikio liko karibu, kwa hiyo kioo kinazima.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Mwanga",
