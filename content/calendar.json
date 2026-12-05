@@ -1398,6 +1398,8 @@
       "output": "projects/mix-12132100-apollo-13-houston-we/out/mix-12132100-apollo-13-houston-we.mp4",
       "planned": true,
       "project": "mix-12132100-apollo-13-houston-we",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "Apollo 13: 'Houston, we've had a problem'"
