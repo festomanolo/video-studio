@@ -1,0 +1,43 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "savanna wildlife sunset",
+  "caption": "Five animal records, one score out of 5. What did you get? #animalquiz #animalfacts #wildlifetrivia #quiztime",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12091200-quiz-animal-record-breakers",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat playful percussion",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Five animal records. Most people miss number three.",
+      "visual": {
+        "emoji": "🐾",
+        "text": "MOST PEOPLE MISS NUMBER 3",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Number one is pure speed on the ground. What's the fastest land animal?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "Lion",
+          "Cheetah",
+          "Horse"
+        ],
+        "question": "Fastest land animal?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Cheetah! Now think far bigger. What's the largest animal that has ever lived?",
+      "visual": {
+        "answer": 2,
+        "countdown": 3,
+        "options": [
