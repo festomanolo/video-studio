@@ -1,0 +1,145 @@
+{
+  "caption": "When the news says a new AI launched, it really means the helper in your apps just got better. #ailaunch #aiexplained #techforeveryone #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12081930-open-slot-this-week-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "warm hopeful ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Programu zako zinaweza kupata akili zaidi usiku mmoja, bila update.",
+      "visual": {
+        "kicker": "TEKNOLOJIA WIKI HII",
+        "subtitle": "Hakuna haja ya update",
+        "title": "Akili Zaidi Usiku Mmoja",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Habari kila mahali zinasema AI mpya imezinduliwa. Hiyo ina maana gani hasa?",
+      "visual": {
+        "kicker": "KICHWA CHA HABARI",
+        "subtitle": "Wewe inakubadilishia nini?",
+        "title": "AI Mpya Imezinduliwa",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Fikiria mwanafunzi wa kazi aliyesoma maktaba kubwa sana kabla ya siku yake ya kwanza.",
+      "visual": {
+        "kicker": "NI KAMA",
+        "subtitle": "Amesoma sana kabla ya siku ya kwanza",
+        "title": "Mwanafunzi Aliyesoma Kila Kitu",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Siku ya uzinduzi, mwanafunzi huyo anahitimu na kuanza kazi ndani ya programu unazotumia.",
+      "visual": {
+        "edges": [
+          [
+            "study",
+            "grad"
+          ],
+          [
+            "grad",
+            "apps"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "mwanafunzi",
+            "id": "study",
+            "label": "Anasoma",
+            "sub": "maktaba kubwa"
+          },
+          {
+            "cue": "anahitimu",
+            "id": "grad",
+            "label": "Anahitimu",
+            "sub": "uzinduzi"
+          },
+          {
+            "cue": "programu",
+            "id": "apps",
+            "label": "Programu Zako",
+            "sub": "anaanza kukusaidia"
+          }
+        ],
+        "title": "Siku Ya Uzinduzi",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Ndiyo maana msaidizi wa chat au wa simu yako ghafla anakujibu vizuri zaidi.",
+      "visual": {
+        "kicker": "UNACHOKIONA",
+        "preset": "orbit",
+        "subtitle": "Hakuna cha kusakinisha",
+        "title": "Programu Ileile, Msaidizi Bora",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Anaweza kuandika ujumbe, kukueleza bili inayochanganya, au kupanga safari pamoja nawe.",
+      "visual": {
+        "items": [
+          {
+            "cue": "kuandika",
+            "text": "Kuandika ujumbe"
+          },
+          {
+            "cue": "kukueleza",
+            "text": "Kueleza bili inayochanganya"
+          },
+          {
+            "cue": "kupanga",
+            "text": "Kupanga safari pamoja nawe"
+          }
+        ],
+        "title": "Mwombe Akusaidie",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Lakini hata mwanafunzi hodari hukosea, kwa hiyo hakiki kila jambo muhimu.",
+      "visual": {
+        "kicker": "KANUNI MOJA MUHIMU",
+        "subtitle": "Hata wasaidizi werevu hukosea",
+        "title": "Hakiki Mambo Muhimu",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Maajabu si kichwa cha habari. Ni msaidizi aliye tayari mfukoni mwako. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Msaidizi Mfukoni Mwako",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "AI mpya ikizinduliwa ni kama mwanafunzi wa kazi anayehitimu.\nAnaanza kazi ndani ya programu unazotumia tayari.\nUngemwomba msaidizi mwerevu akusaidie nini kwanza?",
+    "hashtags": [
+      "#akilibandia",
+      "#AIkwakiswahili",
+      "#teknolojia",
+      "#jifunze"
+    ],
+    "hook": "Programu zako zinaweza kupata akili zaidi usiku mmoja bila update. Hii ndiyo maana ya AI mpya."
+  },
+  "style": "clean",
+  "theme": "forest",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
