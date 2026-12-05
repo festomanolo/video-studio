@@ -279,3 +279,24 @@
           "say": "Mwanga usiouona unakulinda. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
           "visual": {
             "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Mwanga Unaokulinda"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Kihisi kilicho juu ya kioo kinapima mwanga wa infrared unaorudi.\nMwingi ukirudi, sikio liko karibu, kwa hiyo kioo kinazima.\nShavu lako limewahi kubonyeza kitu ukiwa unaongea kwenye simu?",
+        "hashtags": [
+          "#simu",
+          "#teknolojia",
+          "#proximitysensor",
+          "#jifunze"
+        ],
+        "hook": "Simu yako inakumulika usoni unapopiga simu. Kwa nini huuoni mwanga huo?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
