@@ -1,0 +1,22 @@
+{
+  "account": "faceless",
+  "attempts": 12,
+  "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: Network Error: Broken pipe (os error 32) | upload failed: http://127.0.0.1:3000/public/v1/upload: Network Error: Broken pipe (os error 32)",
+  "nextAttempt": 1796494715.812946,
+  "queuedAt": 1796425207.340944,
+  "status": "failed",
+  "targets": {
+    "instagram-faceless": {
+      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: Network Error: Broken pipe (os error 32)",
+      "id": "instagram-faceless",
+      "platform": "instagram",
+      "status": "error"
+    },
+    "youtube-faceless": {
+      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: Network Error: Broken pipe (os error 32)",
+      "id": "youtube-faceless",
+      "platform": "youtube",
+      "status": "error"
+    }
+  }
+}

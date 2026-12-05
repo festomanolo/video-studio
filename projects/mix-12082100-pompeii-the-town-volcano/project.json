@@ -1,0 +1,297 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "pompeii ruins vesuvius",
+  "caption": "In AD 79, Mount Vesuvius buried Pompeii under ash and pumice. Organised digging only began in 1748. If the ash had never fallen, would we even remember Pompeii? #pompeii #vesuvius #hiddenhistory #ancientrome #archaeology",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12082100-pompeii-the-town-volcano",
+  "mode": "trend",
+  "music": {
+    "query": "dark ambient cinematic drone",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "A volcano kept a Roman town for seventeen hundred years.",
+      "visual": {
+        "emoji": "🌋",
+        "fx": "speed-lines",
+        "text": "A volcano buried a whole Roman town and kept it hidden for 1,700 years.",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Its name was Pompeii. And the strangest part is how it was kept.",
+      "visual": {
+        "kicker": "HIDDEN HISTORY",
+        "subtitle": "Near Naples, Italy · AD 79",
+        "title": "Pompeii",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Pompeii sat near today's Naples, in Italy, close to a mountain called Vesuvius.",
+      "visual": {
+        "imageQuery": "mount vesuvius bay of naples",
+        "label": "NEAR TODAY'S NAPLES, ITALY",
+        "text": "A Town Beside a Mountain",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "In the year seventy-nine, that mountain erupted.",
+      "visual": {
+        "label": "Mount Vesuvius erupts",
+        "type": "stat",
+        "value": "AD 79"
+      }
+    },
+    {
+      "say": "Volcanic ash and pumice came down on Pompeii, until the whole town lay buried beneath them.",
+      "visual": {
+        "fx": {
+          "name": "embers",
+          "opacity": 0.5
+        },
+        "imageQuery": "volcanic ash pumice",
+        "label": "ASH AND PUMICE",
+        "text": "A Whole Town Under Ash",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "And Pompeii wasn't alone. The nearby town of Herculaneum was buried too.",
+      "visual": {
+        "imageQuery": "herculaneum ruins",
+        "label": "HERCULANEUM",
+        "text": "A Second Town Lost",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So when exactly did it happen? That turns out to be a harder question than it sounds.",
+      "visual": {
+        "kicker": "PART 1 · THE DAY",
+        "title": "Which Day?",
+        "type": "title"
+      }
+    },
+    {
+      "say": "For centuries, the date was given as the twenty-fourth of August. Newer evidence points to October instead.",
+      "visual": {
+        "left": {
+          "items": [
+            "24 August"
+          ],
+          "title": "For Centuries"
+        },
+        "right": {
+          "items": [
+            "October"
+          ],
+          "title": "Newer Evidence"
+        },
+        "title": "The Date of the Eruption",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "So historians debate the exact day. The year, though, isn't in doubt.",
+      "visual": {
+        "imageQuery": "ancient roman inscription stone",
+        "label": "HISTORIANS DEBATE THE DAY",
+        "text": "The Year Is Certain. The Day Is Not.",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "And we know what that day looked like for one simple reason. Someone watched it happen.",
+      "visual": {
+        "kicker": "PART 2 · THE WITNESS",
+        "title": "Across the Bay",
+        "type": "title"
+      }
+    },
+    {
+      "say": "The writer Pliny the Younger saw the eruption from across the bay.",
+      "visual": {
+        "imageQuery": "bay of naples view vesuvius",
+        "label": "PLINY THE YOUNGER",
+        "text": "A Writer Watching From Across the Water",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "He described it in two letters. Because of them, Pompeii's story isn't told only by stones.",
+      "visual": {
+        "label": "letters describing the eruption",
+        "sub": "Written by Pliny the Younger",
+        "type": "stat",
+        "value": "2"
+      }
+    },
+    {
+      "say": "His uncle, Pliny the Elder, didn't stay at a safe distance. He tried to rescue people.",
+      "visual": {
+        "imageQuery": "ancient roman ship sea",
+        "label": "PLINY THE ELDER",
+        "text": "His Uncle Went to Help",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "He died trying.",
+      "visual": {
+        "imageQuery": "volcano smoke over sea",
+        "label": "THE RESCUE",
+        "text": "He Died Trying to Save Others",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Then the town went silent under the ground. And for a very long time, it simply waited.",
+      "visual": {
+        "kicker": "PART 3 · THE WAIT",
+        "title": "Lost, Then Found",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Organised digging at Pompeii only began in seventeen forty-eight.",
+      "visual": {
+        "label": "Organised digging begins",
+        "type": "stat",
+        "value": "1748"
+      }
+    },
+    {
+      "say": "The ash that ended the town had also sealed it, like a lid pressed down over a box.",
+      "visual": {
+        "imageQuery": "pompeii street ruins",
+        "label": "THE ASH KEPT IT",
+        "text": "Sealed Under a Lid of Ash",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "But the most haunting thing inside that box wasn't a building. It was empty space.",
+      "visual": {
+        "kicker": "PART 4 · THE HOLLOWS",
+        "title": "Shapes in the Ash",
+        "type": "title"
+      }
+    },
+    {
+      "say": "In the ash, there were hollows. Spaces left behind by the bodies of people caught in the eruption.",
+      "visual": {
+        "imageQuery": "pompeii excavation",
+        "label": "HOLLOWS IN THE ASH",
+        "text": "Empty Spaces Where People Had Been",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "In eighteen sixty-three, the archaeologist Giuseppe Fiorelli poured plaster into those hollow spaces.",
+      "visual": {
+        "label": "Plaster poured into the hollows",
+        "sub": "Archaeologist Giuseppe Fiorelli",
+        "type": "stat",
+        "value": "1863"
+      }
+    },
+    {
+      "say": "The plaster filled each space, and set in the shape of the person who had been there.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "filled",
+            "id": "hollow",
+            "label": "A hollow in the ash",
+            "sub": "Left by a body"
+          },
+          {
+            "cue": "set",
+            "id": "plaster",
+            "label": "Plaster poured in",
+            "sub": "Fills the space"
+          },
+          {
+            "cue": "person",
+            "id": "cast",
+            "label": "A cast",
+            "sub": "The shape of a person"
+          }
+        ],
+        "title": "How the Casts Were Made",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Those are the famous casts of Pompeii. Not statues. Shapes the ash remembered.",
+      "visual": {
+        "imageQuery": "pompeii plaster cast",
+        "label": "THE PLASTER CASTS",
+        "text": "Not Statues. Shapes the Ash Remembered.",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Today, Pompeii is a UNESCO World Heritage Site.",
+      "visual": {
+        "imageQuery": "pompeii forum vesuvius",
+        "label": "UNESCO WORLD HERITAGE SITE",
+        "text": "Protected for the World",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The same eruption that ended Pompeii is the reason it survived for us to find.",
+      "visual": {
+        "imageQuery": "pompeii ruins sunset",
+        "label": "DESTROYED AND PRESERVED",
+        "text": "What Ended It Also Kept It",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So here's the question. If the ash had never fallen, would we even remember Pompeii's name?",
+      "visual": {
+        "cta": "Tell us in the comments · Follow for more Hidden History",
+        "title": "Would We Remember Pompeii?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "In AD 79, Mount Vesuvius buried Pompeii under ash and pumice.\nOrganised digging only began in 1748, and in 1863 plaster poured into hollows in the ash became the famous casts.\nIf the ash had never fallen, would we even remember Pompeii?",
+    "hashtags": [
+      "#pompeii",
+      "#vesuvius",
+      "#hiddenhistory",
+      "#ancientrome",
+      "#archaeology"
+    ],
+    "hook": "A volcano buried a whole Roman town and kept it hidden for 1,700 years. Here's how.",
+    "ytDescription": "In AD 79, Mount Vesuvius buried Pompeii and Herculaneum, Pliny the Younger watched from across the bay, and in 1863 Giuseppe Fiorelli made the famous plaster casts. Watch more Hidden History episodes on our channel next.",
+    "ytTags": [
+      "pompeii",
+      "mount vesuvius",
+      "ad 79 eruption",
+      "herculaneum",
+      "pliny the younger",
+      "pompeii plaster casts",
+      "giuseppe fiorelli",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "Pompeii: The Town a Volcano Kept for 1,700 Years"
+  },
+  "style": "editorial",
+  "theme": "ember",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
