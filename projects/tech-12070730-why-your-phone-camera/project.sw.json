@@ -1,0 +1,141 @@
+{
+  "caption": "Every photo you take is really several photos blended into one. #computationalphotography #smartphonecamera #nightmode #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12070730-why-your-phone-camera-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "warm curious ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Simu yako inapiga picha tisa unapopiga moja.",
+      "visual": {
+        "kicker": "MAAJABU YA KILA SIKU",
+        "subtitle": "Kila unapobonyeza",
+        "title": "Picha Tisa Kwa Moja",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Picha moja haiwezi kunasa anga angavu na nyuso zenye kivuli kwa wakati mmoja.",
+      "visual": {
+        "kicker": "TATIZO",
+        "subtitle": "Picha moja haipati vyote",
+        "title": "Anga Angavu, Nyuso Gizani",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Kwa hiyo ukibonyeza tu, inapiga picha kadhaa haraka: za giza, za mwanga, na za kati.",
+      "visual": {
+        "label": "picha kwa kubonyeza mara moja",
+        "sub": "Za giza, za mwanga na za kati",
+        "type": "stat",
+        "value": "9"
+      }
+    },
+    {
+      "say": "Ni kama kuwauliza marafiki kuhusu sherehe moja. Kila mmoja anakumbuka kipande tofauti.",
+      "visual": {
+        "kicker": "NI KAMA",
+        "subtitle": "Kila mmoja ana kipande chake",
+        "title": "Marafiki Wakikumbuka Sherehe",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Kisha kompyuta ndogo ndani ya simu inachagua sehemu bora za kila picha na kuziunganisha.",
+      "visual": {
+        "edges": [
+          [
+            "burst",
+            "pick"
+          ],
+          [
+            "pick",
+            "blend"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "Kisha",
+            "id": "burst",
+            "label": "Picha Nyingi",
+            "sub": "zilizopigwa haraka"
+          },
+          {
+            "cue": "inachagua",
+            "id": "pick",
+            "label": "Chagua Bora",
+            "sub": "kutoka kila picha"
+          },
+          {
+            "cue": "kuziunganisha",
+            "id": "blend",
+            "label": "Unganisha",
+            "sub": "kuwa picha moja"
+          }
+        ],
+        "title": "Ndani Ya Kamera Yako",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Hadithi moja kamili, bora kuliko kumbukumbu yoyote moja. Hii inaitwa computational photography.",
+      "visual": {
+        "kicker": "JINA LAKE",
+        "preset": "orbit",
+        "subtitle": "Kamera inayofikiri",
+        "title": "Computational Photography",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Mchana wenye jua kali kuna H D R. Gizani, Night mode inaunganisha picha kuwa picha moja safi.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Mchana",
+            "text": "HDR: anga na nyuso vyote vinaonekana"
+          },
+          {
+            "cue": "Gizani",
+            "text": "Night mode: picha safi gizani"
+          }
+        ],
+        "title": "Tayari Unaitumia",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kwa hiyo picha unayoipenda ni matukio tisa, yaliyosimuliwa kama hadithi moja. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Matukio Tisa, Hadithi Moja",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kamera yako inapiga picha kadhaa haraka, za giza na za mwanga.\nKompyuta ndogo ndani ya simu inachukua sehemu bora za kila moja na kuziunganisha.\nUmewahi kulinganisha picha ya Night mode na picha ya kawaida?",
+    "hashtags": [
+      "#kamerayasimu",
+      "#picha",
+      "#teknolojia",
+      "#jifunze"
+    ],
+    "hook": "Simu yako inapiga picha tisa kila unapopiga moja. Unajua inazifanyia nini?"
+  },
+  "style": "clean",
+  "theme": "sunset",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "caption": "Every photo you take is really several photos blended into one. #computationalphotography #smartphonecamera #nightmode #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12070730-why-your-phone-camera",
+  "mode": "explainer",
+  "music": {
+    "query": "warm curious ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Your phone takes nine photos when you take one.",
+      "visual": {
+        "kicker": "EVERYDAY MAGIC",
+        "subtitle": "Every time you tap",
+        "title": "Nine Photos For One",
+        "type": "title"
+      }
+    },
+    {
+      "say": "One snap can't catch a bright sky and shadowed faces at the same time.",
+      "visual": {
+        "kicker": "THE PROBLEM",
+        "subtitle": "One snap can't get both",
+        "title": "Bright Sky, Dark Faces",
+        "type": "title"
+      }
+    },
+    {
+      "say": "So the moment you tap, it grabs a quick burst: dark, bright, and in between.",
+      "visual": {
+        "label": "photos for one tap",
+        "sub": "Dark, bright and in between",
+        "type": "stat",
+        "value": "9"
+      }
+    },
+    {
+      "say": "It's like asking friends about one party. Each remembers a different moment.",
+      "visual": {
+        "kicker": "THINK OF IT LIKE",
+        "subtitle": "Each one holds a different piece",
+        "title": "Friends Remembering A Party",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Then a tiny computer inside picks the best part of each and blends them.",
+      "visual": {
+        "edges": [
+          [
+            "burst",
+            "pick"
+          ],
+          [
+            "pick",
+            "blend"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "Then",
+            "id": "burst",
+            "label": "The Burst",
+            "sub": "many quick photos"
+          },
+          {
+            "cue": "picks",
+            "id": "pick",
+            "label": "Pick The Best",
+            "sub": "from every photo"
+          },
+          {
+            "cue": "blends",
+            "id": "blend",
+            "label": "Blend",
+            "sub": "into one picture"
+          }
+        ],
+        "title": "Inside Your Camera",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "One full story, better than any single memory. That's called computational photography.",
+      "visual": {
+        "kicker": "THE NAME FOR IT",
+        "preset": "orbit",
+        "subtitle": "A camera that thinks",
+        "title": "Computational Photography",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Bright days use H D R. In dim rooms, Night mode stacks photos into one clear shot.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Bright",
+            "text": "HDR: sky and faces both clear"
+          },
+          {
+            "cue": "Night",
+            "text": "Night mode: dim rooms made clear"
+          }
+        ],
+        "title": "You Already Use It",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "So your favourite photo is really nine moments, told as one story. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Nine Moments, One Story",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Your camera grabs a quick burst of dark and bright shots.\nA tiny computer keeps the best of each and blends them into one.\nHave you ever compared a Night mode photo with a normal one?",
+    "card": {
+      "bottom": "It blends the best part of each into the one photo you see.",
+      "top": "Your phone takes nine photos when you take one."
+    },
+    "hashtags": [
+      "#computationalphotography",
+      "#smartphonecamera",
+      "#nightmode",
+      "#phonephotography",
+      "#everydaytech"
+    ],
+    "hook": "Your phone takes nine photos every time you take one. Here's what it does with them.",
+    "ytDescription": "Your phone camera snaps a quick burst and blends the best parts into one picture, which is how HDR and Night mode work. Watch next: how your keyboard predicts your next word.",
+    "ytTags": [
+      "computational photography",
+      "how phone cameras work",
+      "night mode explained",
+      "what is hdr",
+      "smartphone camera",
+      "everyday tech"
+    ],
+    "ytTitle": "Your Phone Takes 9 Photos When You Take One"
+  },
+  "style": "clean",
+  "theme": "sunset",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Simu yako inapiga picha tisa unapopiga moja.",
+          "visual": {
+            "kicker": "MAAJABU YA KILA SIKU",
+            "subtitle": "Kila unapobonyeza",
+            "title": "Picha Tisa Kwa Moja"
+          }
+        },
+        {
+          "say": "Picha moja haiwezi kunasa anga angavu na nyuso zenye kivuli kwa wakati mmoja.",
+          "visual": {
+            "kicker": "TATIZO",
+            "subtitle": "Picha moja haipati vyote",
+            "title": "Anga Angavu, Nyuso Gizani"
+          }
+        },
+        {
+          "say": "Kwa hiyo ukibonyeza tu, inapiga picha kadhaa haraka: za giza, za mwanga, na za kati.",
+          "visual": {
+            "label": "picha kwa kubonyeza mara moja",
+            "sub": "Za giza, za mwanga na za kati"
+          }
+        },
+        {
+          "say": "Ni kama kuwauliza marafiki kuhusu sherehe moja. Kila mmoja anakumbuka kipande tofauti.",
+          "visual": {
+            "kicker": "NI KAMA",
+            "subtitle": "Kila mmoja ana kipande chake",
+            "title": "Marafiki Wakikumbuka Sherehe"
+          }
+        },
+        {
+          "say": "Kisha kompyuta ndogo ndani ya simu inachagua sehemu bora za kila picha na kuziunganisha.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Kisha",
+                "id": "burst",
+                "label": "Picha Nyingi",
+                "sub": "zilizopigwa haraka"
+              },
+              {
+                "cue": "inachagua",
+                "id": "pick",
+                "label": "Chagua Bora",
+                "sub": "kutoka kila picha"
+              },
+              {
+                "cue": "kuziunganisha",
+                "id": "blend",
+                "label": "Unganisha",
+                "sub": "kuwa picha moja"
+              }
+            ],
+            "title": "Ndani Ya Kamera Yako"
+          }
+        },
+        {
+          "say": "Hadithi moja kamili, bora kuliko kumbukumbu yoyote moja. Hii inaitwa computational photography.",
+          "visual": {
+            "kicker": "JINA LAKE",
+            "subtitle": "Kamera inayofikiri",
+            "title": "Computational Photography"
+          }
+        },
+        {
+          "say": "Mchana wenye jua kali kuna H D R. Gizani, Night mode inaunganisha picha kuwa picha moja safi.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Mchana",
+                "text": "HDR: anga na nyuso vyote vinaonekana"
+              },
+              {
+                "cue": "Gizani",
+                "text": "Night mode: picha safi gizani"
+              }
+            ],
+            "title": "Tayari Unaitumia"
+          }
+        },
+        {
+          "say": "Kwa hiyo picha unayoipenda ni matukio tisa, yaliyosimuliwa kama hadithi moja. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Matukio Tisa, Hadithi Moja"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Kamera yako inapiga picha kadhaa haraka, za giza na za mwanga.\nKompyuta ndogo ndani ya simu inachukua sehemu bora za kila moja na kuziunganisha.\nUmewahi kulinganisha picha ya Night mode na picha ya kawaida?",
+        "hashtags": [
+          "#kamerayasimu",
+          "#picha",
+          "#teknolojia",
+          "#jifunze"
+        ],
+        "hook": "Simu yako inapiga picha tisa kila unapopiga moja. Unajua inazifanyia nini?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
