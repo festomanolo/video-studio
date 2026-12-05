@@ -1,0 +1,305 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "medieval town street old houses",
+  "caption": "In July 1518 in Strasbourg, a woman began dancing in the street, and over the following weeks many others joined her. The city first hired musicians, then banned music altogether. What do you think caused it? #dancingplague #hiddenhistory #strasbourg #historymyths #minidocumentary",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12102100-the-dancing-plague-of",
+  "mode": "trend",
+  "music": {
+    "query": "eerie medieval ambient strings",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "In 1518, a whole city started dancing and couldn't stop.",
+      "visual": {
+        "emoji": "💃",
+        "text": "1518: A CITY THAT COULDN'T STOP DANCING",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "That's the legend. The real story is stranger, and far less certain.",
+      "visual": {
+        "kicker": "HIDDEN HISTORY",
+        "subtitle": "Strasbourg · 1518 · Myth vs Fact",
+        "title": "The Dancing Plague",
+        "type": "title"
+      }
+    },
+    {
+      "say": "It's July 1518, in Strasbourg, then part of the Holy Roman Empire, today in France.",
+      "visual": {
+        "imageQuery": "medieval half-timbered houses old town",
+        "label": "JULY 1518 · STRASBOURG",
+        "text": "Holy Roman Empire then, France today",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "A woman known as Frau Troffea steps into the street, and begins to dance.",
+      "visual": {
+        "imageQuery": "cobblestone street medieval alley",
+        "label": "WHERE IT BEGAN",
+        "text": "Frau Troffea Dances in the Street",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "No wedding. No festival. She just keeps going.",
+      "visual": {
+        "imageQuery": "old stone street empty dusk",
+        "label": "NO REASON GIVEN",
+        "text": "She Doesn't Stop",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Over the following weeks, other people join her. Then many more.",
+      "visual": {
+        "imageQuery": "medieval painting crowd peasants dancing",
+        "label": "THE FOLLOWING WEEKS",
+        "text": "One Dancer Becomes Many",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So how do you stop a crowd that won't stop? The city's first answer sounds backwards.",
+      "visual": {
+        "kicker": "CHAPTER 2",
+        "subtitle": "What the city tried",
+        "title": "The First Cure",
+        "type": "title"
+      }
+    },
+    {
+      "say": "City leaders believed the cure for too much dancing was more dancing.",
+      "visual": {
+        "imageQuery": "old town hall medieval building",
+        "label": "THE CITY'S BELIEF",
+        "text": "Cure Dancing With More Dancing",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So they set up a stage, and hired musicians to play for the dancers.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "stage",
+            "id": "stage",
+            "label": "A Stage",
+            "sub": "Set up by the city"
+          },
+          {
+            "cue": "musicians",
+            "id": "musicians",
+            "label": "Hired Musicians",
+            "sub": "Paid to play"
+          },
+          {
+            "cue": "dancers",
+            "id": "dancers",
+            "label": "The Dancers",
+            "sub": "Kept on their feet"
+          }
+        ],
+        "title": "The First Plan",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "The thinking was simple: let them dance it out, and it would end on its own.",
+      "visual": {
+        "imageQuery": "medieval musicians lute drum painting",
+        "label": "THE THEORY",
+        "text": "Dance It Out, Then It Ends",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "It didn't end. And the people in charge had to change course.",
+      "visual": {
+        "kicker": "CHAPTER 3",
+        "subtitle": "From hiring the band to silencing it",
+        "title": "The U-Turn",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Later, they banned public music and dancing altogether.",
+      "visual": {
+        "imageQuery": "old wooden door closed medieval",
+        "label": "LATER",
+        "text": "Public Music and Dancing Banned",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Think about that reversal. First the city paid for music. Then it outlawed it.",
+      "visual": {
+        "left": {
+          "items": [
+            "Set up a stage",
+            "Hired musicians",
+            "More dancing"
+          ],
+          "title": "At First"
+        },
+        "right": {
+          "items": [
+            "Public music banned",
+            "Dancing banned",
+            "Prayer at a shrine"
+          ],
+          "title": "Later"
+        },
+        "title": "Two Opposite Cures",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "Dancers were sent to a shrine, to pray for healing.",
+      "visual": {
+        "imageQuery": "candles chapel stone shrine",
+        "label": "A NEW CURE",
+        "text": "Sent to a Shrine to Pray for Healing",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So how do we know any of this happened? Because people wrote it down, right then.",
+      "visual": {
+        "imageQuery": "old handwritten manuscript ink",
+        "label": "THE EVIDENCE",
+        "text": "Written Down at the Time",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "City records, sermons and doctors' notes from the time all describe the event.",
+      "visual": {
+        "items": [
+          {
+            "cue": "records",
+            "text": "City records"
+          },
+          {
+            "cue": "sermons",
+            "text": "Sermons"
+          },
+          {
+            "cue": "doctors",
+            "text": "Doctors' notes"
+          }
+        ],
+        "title": "Sources From the Time",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "That's what we can trust. But the most famous parts of the story are the shakiest.",
+      "visual": {
+        "kicker": "CHAPTER 4",
+        "subtitle": "What the legend adds",
+        "title": "Myth vs Fact",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Some accounts claim enormous crowds. Some claim people danced until they died.",
+      "visual": {
+        "imageQuery": "old engraving crowd dancing",
+        "label": "SOME ACCOUNTS CLAIM",
+        "text": "Huge Crowds. Dancing to Death.",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Both claims are uncertain. How many danced, and how it ended for them, isn't settled.",
+      "visual": {
+        "left": {
+          "items": [
+            "A whole city danced",
+            "People danced to death"
+          ],
+          "title": "Legend"
+        },
+        "right": {
+          "items": [
+            "Many people joined",
+            "Numbers uncertain",
+            "Deaths uncertain"
+          ],
+          "title": "Record"
+        },
+        "title": "Legend vs Record",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "And why did it happen at all? Historians debate the cause.",
+      "visual": {
+        "imageQuery": "old book library candle dark",
+        "label": "STILL DEBATED",
+        "text": "Why Did It Happen?",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Many experts think it was a kind of mass stress reaction, in a time of famine and disease.",
+      "visual": {
+        "imageQuery": "barren field winter bleak",
+        "label": "A LEADING IDEA",
+        "text": "A Mass Stress Reaction in Hard Times",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "A whole city dancing is the legend. A frightened, hungry city may be the truth.",
+      "visual": {
+        "text": "A whole city dancing is the legend. A frightened, hungry city may be the truth.",
+        "type": "quote"
+      }
+    },
+    {
+      "say": "So could fear alone keep a crowd dancing? Tell me what you think.",
+      "visual": {
+        "cta": "What do you think caused it?",
+        "title": "Hidden History",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Strasbourg, July 1518: one woman starts dancing in the street and can't stop.\nThe city's first cure was more music. Then it banned music completely.\nWhat do you think was really behind it?",
+    "hashtags": [
+      "#dancingplague",
+      "#hiddenhistory",
+      "#strasbourg",
+      "#historymyths",
+      "#minidocumentary"
+    ],
+    "hook": "In 1518 a city tried to cure a dancing outbreak by hiring a band. It didn't go to plan.",
+    "ytDescription": "In July 1518, a woman in Strasbourg began dancing in the street, and over the following weeks many others joined her. Here is what the records say, what is myth, and why historians still debate the cause. Watch next: more Hidden History.",
+    "ytTags": [
+      "dancing plague 1518",
+      "Strasbourg history",
+      "Frau Troffea",
+      "hidden history",
+      "history myths",
+      "mass stress reaction",
+      "mini documentary"
+    ],
+    "ytTitle": "The Dancing Plague of 1518: The City That Couldn't Stop Dancing"
+  },
+  "style": "editorial",
+  "theme": "wall",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
