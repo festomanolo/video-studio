@@ -1,0 +1,159 @@
+{
+  "caption": "A coin that's heads and tails at once: that's a quantum computer. #quantumcomputing #qubit #futuretech #techexplained",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12101930-quantum-computers-coin-that",
+  "mode": "explainer",
+  "music": {
+    "query": "dreamy futuristic ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Imagine a coin that's heads and tails at the same time.",
+      "visual": {
+        "kicker": "THE FUTURE",
+        "subtitle": "At the same time",
+        "title": "Heads And Tails",
+        "type": "title"
+      }
+    },
+    {
+      "say": "That's a quantum computer. Your phone uses bits, like coins lying flat: zero or one.",
+      "visual": {
+        "edges": [
+          [
+            "bit",
+            "zero"
+          ],
+          [
+            "bit",
+            "one"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "bits",
+            "id": "bit",
+            "label": "Bit",
+            "sub": "a coin lying flat"
+          },
+          {
+            "cue": "zero",
+            "id": "zero",
+            "label": "0",
+            "sub": "heads"
+          },
+          {
+            "cue": "one",
+            "id": "one",
+            "label": "1",
+            "sub": "tails"
+          }
+        ],
+        "title": "Normal Computers",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Quantum computers use qubits, like a coin still spinning: zero and one at once.",
+      "visual": {
+        "edges": [
+          [
+            "qubit",
+            "spin"
+          ],
+          [
+            "spin",
+            "mix"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "qubits",
+            "id": "qubit",
+            "label": "Qubit",
+            "sub": "the quantum bit"
+          },
+          {
+            "cue": "spinning",
+            "id": "spin",
+            "label": "Spinning Coin",
+            "sub": "not landed yet"
+          },
+          {
+            "cue": "zero",
+            "id": "mix",
+            "label": "0 And 1",
+            "sub": "superposition: both at once"
+          }
+        ],
+        "title": "Quantum Computers",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Spinning is fragile, so many are chilled near absolute zero: minus two seventy-three point one five.",
+      "visual": {
+        "label": "degrees Celsius",
+        "sub": "absolute zero",
+        "type": "stat",
+        "value": "-273.15"
+      }
+    },
+    {
+      "say": "They won't replace your phone or laptop. So what are they for?",
+      "visual": {
+        "items": [
+          {
+            "cue": "phone",
+            "text": "Not your phone"
+          },
+          {
+            "cue": "laptop",
+            "text": "Not your laptop"
+          }
+        ],
+        "title": "Not For Your Pocket",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Scientists hope they'll help design new medicines and new materials.",
+      "visual": {
+        "kicker": "THE HOPE",
+        "preset": "orbit",
+        "subtitle": "and new materials",
+        "title": "New Medicines",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Honestly, today's machines are still small, and they make lots of errors.",
+      "visual": {
+        "items": [
+          {
+            "cue": "small",
+            "text": "Still small"
+          },
+          {
+            "cue": "errors",
+            "text": "Many errors"
+          }
+        ],
+        "title": "Not There Yet",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "The coin is still spinning, and so is our future. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Still Spinning",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Your phone thinks in coins lying flat: zero or one.\nA quantum computer uses coins still spinning, both at once, kept close to absolute zero.\nWhat would you want a quantum computer to solve first?",
+    "card": {
