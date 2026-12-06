@@ -62,3 +62,14 @@
         "text": "3 A.M. Zoomies",
         "type": "fact"
       }
+    },
+    {
+      "hold": 9.5,
+      "say": "My cat sat on my keyboard and emailed my boss a whole line of the letter J. Honestly? My clearest email all week.",
+      "visual": {
+        "imageQuery": "cat sitting on laptop keyboard",
+        "label": "JOKE 5 OF 5",
+        "text": "The Cat Sent An Email",
+        "type": "fact"
+      }
+    },
