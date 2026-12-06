@@ -73,3 +73,14 @@
         "type": "fact"
       }
     },
+    {
+      "hold": 6.0,
+      "say": "Now tag a cat person. They'll pretend they didn't see it. Just like their cat.",
+      "visual": {
+        "cta": "They'll pretend they didn't see it 👇",
+        "fx": [
+          {
+            "name": "sparkles",
+            "opacity": 0.6
+          }
+        ],
