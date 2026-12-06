@@ -1199,6 +1199,7 @@
       "format": "jokes",
       "hook": "Warning: your cat will judge you for laughing at these.",
       "id": "c0064",
+      "job": "j1a24d2a09ca",
       "mode": "trend",
       "planned": true,
       "slot": "12:00",
