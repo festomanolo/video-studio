@@ -83,3 +83,88 @@
           ],
           [
             "agree",
+            "power"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "vinaongea",
+            "id": "talk",
+            "label": "Vinaongea",
+            "sub": "vifaa viwili"
+          },
+          {
+            "cue": "kukubaliana",
+            "id": "agree",
+            "label": "Vinakubaliana",
+            "sub": "kiasi cha kutuma"
+          },
+          {
+            "cue": "umeme",
+            "id": "power",
+            "label": "Tuma Umeme",
+            "sub": "kiasi sahihi"
+          }
+        ],
+        "title": "Mazungumzo Kwanza",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Ndiyo maana waya mmoja unachaji simu yako, au laptop yako.",
+      "visual": {
+        "items": [
+          {
+            "cue": "simu",
+            "text": "Unachaji simu yako"
+          },
+          {
+            "cue": "laptop",
+            "text": "Unachaji laptop yako"
+          }
+        ],
+        "title": "Waya Mmoja",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Tangu tarehe ishirini na nane Desemba, elfu mbili ishirini na nne, simu mpya za Umoja wa Ulaya lazima ziitumie.",
+      "visual": {
+        "kicker": "UMOJA WA ULAYA",
+        "preset": "globe",
+        "subtitle": "Kwa simu mpya tangu 28 Desemba 2024",
+        "title": "Mlango Mmoja Wa Kuchaji",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Umbo moja la akili limemaliza kugeuzageuza. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Umbo Moja La Akili",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "USB-C ina mistari ile ile ya vituo juu na chini, kwa hiyo inaingia upande wowote.\nKisha vifaa vinakubaliana kiasi cha umeme, ndiyo maana waya mmoja unachaji simu au laptop.\nNi waya gani wa zamani unafurahi zaidi kuutupa?",
+    "hashtags": [
+      "#usbc",
+      "#simu",
+      "#teknolojia",
+      "#jifunze",
+      "#chaji"
+    ],
+    "hook": "Zamani uligeuza plagi ya USB mara tatu. Kwa nini USB-C inaingia mara ya kwanza?"
+  },
+  "style": "clean",
+  "theme": "blueprint",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
