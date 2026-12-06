@@ -1,0 +1,301 @@
+{
+  "caption": "Why USB-C fits either way up. #usbc #howitworks #charging #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12100730-why-usb-fits-either",
+  "mode": "explainer",
+  "music": {
+    "query": "bright curious ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "There's a reason you never flip a USB-C plug three times anymore.",
+      "visual": {
+        "kicker": "EVERYDAY MAGIC",
+        "subtitle": "Why USB-C fits either way up",
+        "title": "No More Flipping",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Older plugs fit only one way. USB-C, published in twenty fourteen, fixed that.",
+      "visual": {
+        "label": "the year USB-C was published",
+        "sub": "the end of the guessing game",
+        "type": "stat",
+        "value": "2014"
+      }
+    },
+    {
+      "say": "Like a key cut the same on both edges, its top and bottom contacts match.",
+      "visual": {
+        "edges": [
+          [
+            "key",
+            "top"
+          ],
+          [
+            "top",
+            "bottom"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "key",
+            "id": "key",
+            "label": "Two-Sided Key",
+            "sub": "works either way"
+          },
+          {
+            "cue": "top",
+            "id": "top",
+            "label": "Top Row",
+            "sub": "of contacts"
+          },
+          {
+            "cue": "bottom",
+            "id": "bottom",
+            "label": "Bottom Row",
+            "sub": "the very same"
+          }
+        ],
+        "title": "A Mirror Shape",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Its 24 pins are mirrored, so whichever way you push, the right ones meet.",
+      "visual": {
+        "label": "pins in one plug",
+        "sub": "mirrored top and bottom",
+        "type": "stat",
+        "value": "24"
+      }
+    },
+    {
+      "say": "But fitting is only half. Before charging, the two devices talk and agree on power.",
+      "visual": {
+        "edges": [
+          [
+            "talk",
+            "agree"
+          ],
+          [
+            "agree",
+            "power"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "talk",
+            "id": "talk",
+            "label": "Talk",
+            "sub": "the two devices"
+          },
+          {
+            "cue": "agree",
+            "id": "agree",
+            "label": "Agree",
+            "sub": "how much to send"
+          },
+          {
+            "cue": "power",
+            "id": "power",
+            "label": "Send Power",
+            "sub": "just the right amount"
+          }
+        ],
+        "title": "A Quick Chat First",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "That's why one cable can charge your phone, or your laptop.",
+      "visual": {
+        "items": [
+          {
+            "cue": "phone",
+            "text": "Charges your phone"
+          },
+          {
+            "cue": "laptop",
+            "text": "Charges your laptop"
+          }
+        ],
+        "title": "One Cable",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Since December twenty-eighth, twenty twenty-four, new phones in the European Union must use it.",
+      "visual": {
+        "kicker": "EUROPEAN UNION",
+        "preset": "globe",
+        "subtitle": "For new phones since 28 December 2024",
+        "title": "The Common Port",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "One smart shape ended the flipping. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "One Smart Shape",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "USB-C has the same rows of contacts on top and bottom, so either way up works.\nThen the two devices agree how much power to send, so one cable charges a phone or a laptop.\nWhich old cable are you happiest to throw away?",
+    "card": {
+      "bottom": "Its top and bottom carry the same rows of contacts, like a mirror.",
+      "top": "Why USB-C fits either way up, first try."
+    },
+    "hashtags": [
+      "#usbc",
+      "#chargingcable",
+      "#howitworks",
+      "#techexplained",
+      "#everydaytech"
+    ],
+    "hook": "You used to flip a USB plug three times. Why does USB-C fit first try?",
+    "ytDescription": "USB-C has matching contacts on its top and bottom, so it fits either way, and the devices agree on power before charging. Follow along for the next piece of everyday tech magic.",
+    "ytTags": [
+      "usb-c",
+      "why usb-c is reversible",
+      "how usb-c works",
+      "usb-c charging",
+      "everyday tech"
+    ],
+    "ytTitle": "Why USB-C Fits Either Way Up (And Charges A Laptop Too)"
+  },
+  "style": "clean",
+  "theme": "blueprint",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Kuna sababu siku hizi hugeuzi plagi ya USB-C mara tatu.",
+          "visual": {
+            "kicker": "MAAJABU YA KILA SIKU",
+            "subtitle": "Kwa nini USB-C inaingia upande wowote",
+            "title": "Hakuna Kugeuzageuza"
+          }
+        },
+        {
+          "say": "Plagi za zamani ziliingia upande mmoja tu. USB-C, iliyotoka mwaka elfu mbili kumi na nne, ilimaliza hilo.",
+          "visual": {
+            "label": "mwaka USB-C ilitoka",
+            "sub": "mwisho wa kubahatisha"
+          }
+        },
+        {
+          "say": "Kama ufunguo uliokatwa sawa pande zote mbili, juu na chini zina mistari sawa.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "ufunguo",
+                "id": "key",
+                "label": "Ufunguo Wa Pande Mbili",
+                "sub": "unafanya kazi vyovyote"
+              },
+              {
+                "cue": "juu",
+                "id": "top",
+                "label": "Mstari Wa Juu",
+                "sub": "wa vituo"
+              },
+              {
+                "cue": "chini",
+                "id": "bottom",
+                "label": "Mstari Wa Chini",
+                "sub": "ule ule"
+              }
+            ],
+            "title": "Umbo La Kioo"
+          }
+        },
+        {
+          "say": "Pini zake ishirini na nne zimepangwa sawa, kwa hiyo ukichomeka vyovyote, zinakutana sawasawa.",
+          "visual": {
+            "label": "pini kwenye plagi moja",
+            "sub": "sawa juu na chini"
+          }
+        },
+        {
+          "say": "Lakini kuingia ni nusu tu. Kabla ya kuchaji, vifaa viwili vinaongea na kukubaliana kiasi cha umeme.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "vinaongea",
+                "id": "talk",
+                "label": "Vinaongea",
+                "sub": "vifaa viwili"
+              },
+              {
+                "cue": "kukubaliana",
+                "id": "agree",
+                "label": "Vinakubaliana",
+                "sub": "kiasi cha kutuma"
+              },
+              {
+                "cue": "umeme",
+                "id": "power",
+                "label": "Tuma Umeme",
+                "sub": "kiasi sahihi"
+              }
+            ],
+            "title": "Mazungumzo Kwanza"
+          }
+        },
+        {
+          "say": "Ndiyo maana waya mmoja unachaji simu yako, au laptop yako.",
+          "visual": {
+            "items": [
+              {
+                "cue": "simu",
+                "text": "Unachaji simu yako"
+              },
+              {
+                "cue": "laptop",
+                "text": "Unachaji laptop yako"
+              }
+            ],
+            "title": "Waya Mmoja"
+          }
+        },
+        {
+          "say": "Tangu tarehe ishirini na nane Desemba, elfu mbili ishirini na nne, simu mpya za Umoja wa Ulaya lazima ziitumie.",
+          "visual": {
+            "kicker": "UMOJA WA ULAYA",
+            "subtitle": "Kwa simu mpya tangu 28 Desemba 2024",
+            "title": "Mlango Mmoja Wa Kuchaji"
+          }
+        },
+        {
+          "say": "Umbo moja la akili limemaliza kugeuzageuza. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Umbo Moja La Akili"
+          }
+        }
+      ],
+      "social": {
+        "caption": "USB-C ina mistari ile ile ya vituo juu na chini, kwa hiyo inaingia upande wowote.\nKisha vifaa vinakubaliana kiasi cha umeme, ndiyo maana waya mmoja unachaji simu au laptop.\nNi waya gani wa zamani unafurahi zaidi kuutupa?",
+        "hashtags": [
+          "#usbc",
+          "#simu",
+          "#teknolojia",
+          "#jifunze",
+          "#chaji"
+        ],
+        "hook": "Zamani uligeuza plagi ya USB mara tatu. Kwa nini USB-C inaingia mara ya kwanza?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
