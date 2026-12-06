@@ -106,3 +106,14 @@
       "clean jokes",
       "cat owner humor",
       "cat zoomies",
+      "wholesome jokes"
+    ],
+    "ytTitle": "Cat Jokes Your Cat Will Pretend Not to Hear"
+  },
+  "style": "bold",
+  "theme": "paper",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
