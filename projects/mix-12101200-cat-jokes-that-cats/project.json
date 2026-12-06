@@ -41,3 +41,14 @@
         "label": "JOKE 2 OF 5",
         "text": "She Knows Her Name",
         "type": "fact"
+      }
+    },
+    {
+      "hold": 9.0,
+      "say": "I bought my cat a fancy new bed. She loves it. Well, she loves the box. The bed is mine now.",
+      "visual": {
+        "imageQuery": "cat sitting in cardboard box",
+        "label": "JOKE 3 OF 5",
+        "text": "The Fancy New Bed",
+        "type": "fact"
+      }
