@@ -52,3 +52,13 @@
         "text": "The Fancy New Bed",
         "type": "fact"
       }
+    },
+    {
+      "hold": 11.0,
+      "say": "Every night at three in the morning, my cat sprints through the house like it's on fire. Then she stops, and calmly licks her paw. Like nothing happened.",
+      "visual": {
+        "imageQuery": "cat running indoors",
+        "label": "JOKE 4 OF 5",
+        "text": "3 A.M. Zoomies",
+        "type": "fact"
+      }
