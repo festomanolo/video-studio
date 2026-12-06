@@ -1160,6 +1160,7 @@
       "topic": "1816: the year without a summer"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-10",
       "engine": "studio",
