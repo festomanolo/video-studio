@@ -1174,6 +1174,8 @@
       "output": "projects/tech-12100730-why-usb-fits-either/out/tech-12100730-why-usb-fits-either.mp4",
       "planned": true,
       "project": "tech-12100730-why-usb-fits-either",
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "Why USB-C fits either way up"
