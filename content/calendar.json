@@ -1163,6 +1163,7 @@
       "channel": "tech",
       "date": "2026-12-10",
       "engine": "studio",
+      "error": null,
       "facts": "The USB-C connector was published in 2014; it is symmetrical, with the same rows of contacts on the top and bottom, so it works either way up; it has 24 pins; the devices talk to each other first to agree how much power to send, so one cable can charge a phone or a laptop; in the European Union, USB-C has been the common charging port for new phones since 28 December 2024",
       "format": "how it works",
       "hook": "There's a reason you never flip a USB-C plug three times anymore.",
