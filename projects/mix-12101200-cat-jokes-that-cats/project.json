@@ -30,3 +30,14 @@
         "imageQuery": "cat on table cup",
         "label": "JOKE 1 OF 5",
         "text": "Why Push Cups Off The Table?",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 7.5,
+      "say": "My cat knows her name perfectly well. She just treats it like a group chat she muted.",
+      "visual": {
+        "imageQuery": "cat ignoring looking away",
+        "label": "JOKE 2 OF 5",
+        "text": "She Knows Her Name",
+        "type": "fact"
