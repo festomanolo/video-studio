@@ -1,4 +1,18 @@
 {
+  "account": "owner",
+  "coverMedia": {
+    "id": "914d79ae-00b2-46a8-b35e-9ae9696ff028",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/nhPVWTqdAs.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "164496e3-a7d8-4023-b98b-1f8020c2ebb7",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/RBR00RG35r.mp4"
+  },
+  "media:tech-12090730-how-your-phone-knows-sw": {
+    "id": "dfb04e12-2683-48cd-b5b7-bbb3246ccf2f",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/uf8upng1a7.mp4"
+  },
   "nextAttempt": 0,
   "queuedAt": 1796508699.01133,
   "status": "pending"
