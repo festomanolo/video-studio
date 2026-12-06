@@ -1184,6 +1184,7 @@
       "channel": "tech",
       "date": "2026-12-10",
       "engine": "studio",
+      "error": null,
       "facts": "Normal computers use bits that are either 0 or 1, like a coin lying heads or tails; quantum computers use qubits, which can be in a mix of 0 and 1 at once (superposition), like a coin still spinning; many quantum computers must be cooled close to absolute zero, minus 273.15 degrees Celsius; they will not replace your phone or laptop; scientists hope they will help with problems like designing new medicines and materials; today's quantum computers are still small and make many errors",
       "format": "future",
       "hook": "Imagine a coin that's heads and tails at the same time. That's a quantum computer.",
