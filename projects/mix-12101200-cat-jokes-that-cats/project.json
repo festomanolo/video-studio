@@ -19,3 +19,14 @@
       "visual": {
         "emoji": "😼",
         "fx": "focus-lines",
+        "text": "YOUR CAT IS JUDGING YOU",
+        "type": "hook"
+      }
+    },
+    {
+      "hold": 8.5,
+      "say": "Why does my cat push cups off the table? She's a scientist. And gravity has never let her down.",
+      "visual": {
+        "imageQuery": "cat on table cup",
+        "label": "JOKE 1 OF 5",
+        "text": "Why Push Cups Off The Table?",
