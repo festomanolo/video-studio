@@ -1116,6 +1116,7 @@
       "topic": "Ada Lovelace wrote code for a computer that didn't exist"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-09",
       "engine": "studio",
