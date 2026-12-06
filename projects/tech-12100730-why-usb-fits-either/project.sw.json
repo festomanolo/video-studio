@@ -1,0 +1,85 @@
+{
+  "caption": "Why USB-C fits either way up. #usbc #howitworks #charging #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12100730-why-usb-fits-either-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "bright curious ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Kuna sababu siku hizi hugeuzi plagi ya USB-C mara tatu.",
+      "visual": {
+        "kicker": "MAAJABU YA KILA SIKU",
+        "subtitle": "Kwa nini USB-C inaingia upande wowote",
+        "title": "Hakuna Kugeuzageuza",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Plagi za zamani ziliingia upande mmoja tu. USB-C, iliyotoka mwaka elfu mbili kumi na nne, ilimaliza hilo.",
+      "visual": {
+        "label": "mwaka USB-C ilitoka",
+        "sub": "mwisho wa kubahatisha",
+        "type": "stat",
+        "value": "2014"
+      }
+    },
+    {
+      "say": "Kama ufunguo uliokatwa sawa pande zote mbili, juu na chini zina mistari sawa.",
+      "visual": {
+        "edges": [
+          [
+            "key",
+            "top"
+          ],
+          [
+            "top",
+            "bottom"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "ufunguo",
+            "id": "key",
+            "label": "Ufunguo Wa Pande Mbili",
+            "sub": "unafanya kazi vyovyote"
+          },
+          {
+            "cue": "juu",
+            "id": "top",
+            "label": "Mstari Wa Juu",
+            "sub": "wa vituo"
+          },
+          {
+            "cue": "chini",
+            "id": "bottom",
+            "label": "Mstari Wa Chini",
+            "sub": "ule ule"
+          }
+        ],
+        "title": "Umbo La Kioo",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Pini zake ishirini na nne zimepangwa sawa, kwa hiyo ukichomeka vyovyote, zinakutana sawasawa.",
+      "visual": {
+        "label": "pini kwenye plagi moja",
+        "sub": "sawa juu na chini",
+        "type": "stat",
+        "value": "24"
+      }
+    },
+    {
+      "say": "Lakini kuingia ni nusu tu. Kabla ya kuchaji, vifaa viwili vinaongea na kukubaliana kiasi cha umeme.",
+      "visual": {
+        "edges": [
+          [
+            "talk",
+            "agree"
+          ],
+          [
+            "agree",
