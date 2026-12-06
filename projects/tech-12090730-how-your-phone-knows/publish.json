@@ -16,5 +16,49 @@
   "nextAttempt": 0,
   "publishedAt": 1796508904.896099,
   "queuedAt": 1796508699.01133,
-  "status": "pending"
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "Your phone shines a light at your face when you call. Why can't you see it?\n\nA sensor near the top of the screen measures how much infrared light bounces back. Lots of light means your ear is close, so the screen goes dark. Has your cheek ever pressed something during a call?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#proximitysensor #infrared #howphoneswork #smartphonefacts #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-07T09:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxayyqvn000btlxgc30a5cbc"
+        }
+      ],
+      "scheduledAt": 1796508817.271209,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "instagram-owner-sw": {
+      "caption": "Simu yako inakumulika usoni unapopiga simu. Kwa nini huuoni mwanga huo?\n\nKihisi kilicho juu ya kioo kinapima mwanga wa infrared unaorudi. Mwingi ukirudi, sikio liko karibu, kwa hiyo kioo kinazima. Shavu lako limewahi kubonyeza kitu ukiwa unaongea kwenye simu?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#simu #teknolojia #proximitysensor #jifunze #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-07T09:30:00Z",
+      "id": "instagram-owner-sw",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxaz0mea000ctlxg28a4yy0j"
+        }
+      ],
+      "scheduledAt": 1796508904.896057,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
 }
