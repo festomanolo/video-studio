@@ -1130,6 +1130,8 @@
       "output": "projects/mix-12091200-quiz-animal-record-breakers/out/mix-12091200-quiz-animal-record-breakers.mp4",
       "planned": true,
       "project": "mix-12091200-quiz-animal-record-breakers",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Quiz: animal record breakers"
