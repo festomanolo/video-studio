@@ -1,0 +1,153 @@
+{
+  "caption": "She wrote instructions for a machine that was never finished. #adalovelace #techhistory #womenintech #coding",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12091930-ada-lovelace-wrote-code-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "gentle inspiring piano strings",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Programu ya kwanza ya kompyuta iliandikiwa mashine ambayo haikuwahi kujengwa.",
+      "visual": {
+        "kicker": "HISTORIA YA TEKNOLOJIA",
+        "subtitle": "Mashine haikuwahi kujengwa",
+        "title": "Programu Kabla Ya Kompyuta",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Mfahamu Ada Lovelace, aliyezaliwa London mwaka elfu moja mia nane kumi na tano.",
+      "visual": {
+        "label": "Ada Lovelace anazaliwa",
+        "sub": "mjini London",
+        "type": "stat",
+        "value": "1815"
+      }
+    },
+    {
+      "say": "Alishirikiana na mvumbuzi Charles Babbage kwenye Analytical Engine, kompyuta ya vyuma.",
+      "visual": {
+        "edges": [
+          [
+            "ada",
+            "charles"
+          ],
+          [
+            "charles",
+            "engine"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "Alishirikiana",
+            "id": "ada",
+            "label": "Ada Lovelace",
+            "sub": "aliiandikia maelezo"
+          },
+          {
+            "cue": "Charles",
+            "id": "charles",
+            "label": "Charles Babbage",
+            "sub": "mvumbuzi"
+          },
+          {
+            "cue": "Analytical",
+            "id": "engine",
+            "label": "Analytical Engine",
+            "sub": "kompyuta ya vyuma"
+          }
+        ],
+        "title": "Mashine Ya Ndoto",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Haikukamilika, lakini mwaka elfu moja mia nane arobaini na tatu alichapisha maelekezo ya hatua kwa hatua.",
+      "visual": {
+        "label": "Maandishi yake yanachapishwa",
+        "sub": "Mashine haikuwahi kukamilika",
+        "type": "stat",
+        "value": "1843"
+      }
+    },
+    {
+      "say": "Kama mapishi yanayosubiri jiko, yalionyesha jinsi ya kukokotoa namba za Bernoulli.",
+      "visual": {
+        "items": [
+          {
+            "cue": "mapishi",
+            "text": "Mapishi: maelekezo yake"
+          },
+          {
+            "cue": "jiko",
+            "text": "Jiko: mashine isiyojengwa"
+          },
+          {
+            "cue": "Bernoulli",
+            "text": "Chakula: namba za Bernoulli"
+          }
+        ],
+        "title": "Mapishi Bila Jiko",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Pia aliwaza kwamba siku moja mashine kama hizi zingetunga muziki, si hesabu tu.",
+      "visual": {
+        "kicker": "ALIONA MBALI",
+        "preset": "orbit",
+        "subtitle": "Si hesabu tu",
+        "title": "Mashine Na Muziki",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Wataalamu wengi humwita mtayarishaji programu wa kwanza. Lugha ya programu imeitwa Ada.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Wataalamu",
+            "text": "Wengi humwita mwanaprogramu wa kwanza"
+          },
+          {
+            "cue": "Lugha",
+            "text": "Lugha ya programu: Ada"
+          }
+        ],
+        "title": "Jina Lake Linaishi",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Wazo lako linaweza kutangulia mashine. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+        "title": "Ota Kabla Ya Mashine",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Ada Lovelace alichapisha maelekezo ya hatua kwa hatua kwa mashine ambayo haikuwahi kukamilika.\nPia aliwaza mashine kama hizo zikitunga muziki siku moja.\nWewe unawaza mashine gani ambayo bado haipo?",
+    "hashtags": [
+      "#adalovelace",
+      "#historiayateknolojia",
+      "#kompyuta",
+      "#wanawakenateknolojia"
+    ],
+    "hook": "Aliandika maelekezo ya kompyuta kabla kompyuta hiyo haijakuwepo. Iliwezekanaje?"
+  },
+  "style": "editorial",
+  "theme": "wall",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
