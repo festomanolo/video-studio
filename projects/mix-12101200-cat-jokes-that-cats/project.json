@@ -8,3 +8,14 @@
   "fps": 30,
   "id": "mix-12101200-cat-jokes-that-cats",
   "mode": "trend",
+  "music": {
+    "query": "playful pizzicato quirky",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "hold": 3.0,
+      "say": "Warning: your cat will judge you for laughing at these.",
+      "visual": {
+        "emoji": "😼",
+        "fx": "focus-lines",
