@@ -1249,6 +1249,7 @@
       "channel": "tech",
       "date": "2026-12-11",
       "engine": "studio",
+      "error": null,
       "facts": "An LED (light-emitting diode) makes light when electrons jump across a tiny boundary inside a special material called a semiconductor, giving off energy as light; it makes very little heat compared with an old filament bulb, so it uses much less electricity; red and green LEDs came first, but blue LEDs were very hard to make; blue LEDs made bright white LED lighting possible; Isamu Akasaki, Hiroshi Amano and Shuji Nakamura won the 2014 Nobel Prize in Physics for inventing efficient blue LEDs",
       "format": "how it works",
       "hook": "The blue light in your bulb won a Nobel Prize.",
