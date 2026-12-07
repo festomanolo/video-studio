@@ -1216,6 +1216,8 @@
       "output": "projects/mix-12101200-cat-jokes-that-cats/out/mix-12101200-cat-jokes-that-cats.mp4",
       "planned": true,
       "project": "mix-12101200-cat-jokes-that-cats",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Cat jokes that cats will pretend not to hear"
