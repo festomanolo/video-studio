@@ -16,3 +16,13 @@
     {
       "say": "Would you rather get one perfect gift or ten random ones?",
       "visual": {
+        "emoji": "🎁",
+        "fx": "snow",
+        "text": "1 PERFECT GIFT OR 10 RANDOM?",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Exactly what you wanted, or a pile of total mysteries. Lock it in.",
+      "visual": {
+        "a": "One perfect gift",
