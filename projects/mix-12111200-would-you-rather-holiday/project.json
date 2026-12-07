@@ -54,3 +54,12 @@
         "b": "Wash every dish",
         "type": "wyr"
       }
+    },
+    {
+      "say": "Last one. Everyone stays over and you sleep on the floor, or you get your bed but miss the party?",
+      "visual": {
+        "a": "Floor bed, whole party",
+        "b": "Your own bed, no party",
+        "type": "wyr"
+      }
+    },
