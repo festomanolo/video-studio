@@ -1,0 +1,341 @@
+{
+  "caption": "How an LED turns electricity into light. #led #nobelprize #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12110730-how-an-led-turns",
+  "mode": "explainer",
+  "music": {
+    "query": "warm hopeful ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The blue light in your bulb won a Nobel Prize.",
+      "visual": {
+        "kicker": "EVERYDAY MAGIC",
+        "subtitle": "How an LED turns electricity into light",
+        "title": "A Prize Winning Light",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Your bulb's tiny L E D holds a special material called a semiconductor.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "bulb's",
+            "id": "bulb",
+            "label": "Your Bulb",
+            "sub": "at home"
+          },
+          {
+            "cue": "L",
+            "id": "led",
+            "label": "LED",
+            "sub": "a tiny light maker"
+          },
+          {
+            "cue": "semiconductor",
+            "id": "semi",
+            "label": "Semiconductor",
+            "sub": "a special material"
+          }
+        ],
+        "title": "Inside Your Bulb",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Electricity pushes tiny particles, called electrons, to jump across a tiny border inside.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "electrons",
+            "id": "e",
+            "label": "Electrons",
+            "sub": "tiny particles"
+          },
+          {
+            "cue": "jump",
+            "id": "jump",
+            "label": "Jump",
+            "sub": "they leap"
+          },
+          {
+            "cue": "border",
+            "id": "border",
+            "label": "Tiny Border",
+            "sub": "inside the material"
+          }
+        ],
+        "title": "The Big Jump",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Like a ball dropping off a step, each one releases energy as light.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "ball",
+            "id": "ball",
+            "label": "Ball Drops",
+            "sub": "off a step"
+          },
+          {
+            "cue": "energy",
+            "id": "energy",
+            "label": "Energy Out",
+            "sub": "set free"
+          },
+          {
+            "cue": "light",
+            "id": "light",
+            "label": "Light",
+            "sub": "what you see"
+          }
+        ],
+        "title": "Like A Ball On A Step",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Unlike old glowing-wire bulbs, it makes little heat, so it uses much less electricity.",
+      "visual": {
+        "items": [
+          {
+            "cue": "heat",
+            "text": "Very little heat"
+          },
+          {
+            "cue": "less",
+            "text": "Much less electricity"
+          }
+        ],
+        "title": "Cool And Careful",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Red and green came first. Blue was very hard, but it unlocked bright white light.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Red",
+            "text": "Red and green came first"
+          },
+          {
+            "cue": "Blue",
+            "text": "Blue was very hard to make"
+          },
+          {
+            "cue": "white",
+            "text": "Then bright white light"
+          }
+        ],
+        "title": "The Missing Colour",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "In twenty fourteen, Isamu Akasaki, Hiroshi Amano and Shuji Nakamura won that Nobel.",
+      "visual": {
+        "label": "Nobel Prize in Physics",
+        "sub": "Akasaki, Amano and Nakamura: efficient blue LEDs",
+        "type": "stat",
+        "value": "2014"
+      }
+    },
+    {
+      "say": "A hard problem can light the world. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Keep Trying",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Electrons jump across a tiny border and give off energy as light.\nBlue was very hard to make, and it made bright white LED lighting possible.\nWhich light at home would you miss most?",
+    "card": {
+      "bottom": "Blue LEDs were very hard to make, and they made white LED light possible.",
+      "top": "The blue light in your bulb won a Nobel Prize."
+    },
+    "hashtags": [
+      "#led",
+      "#blueled",
+      "#nobelprize",
+      "#howitworks",
+      "#everydaytech"
+    ],
+    "hook": "The blue light in your bulb won a Nobel Prize. Why was blue so hard?",
+    "ytDescription": "See how an LED turns electricity into light, and why blue LEDs mattered so much. Follow for the next piece of magic hiding in your everyday tech.",
+    "ytTags": [
+      "how led works",
+      "blue led",
+      "nobel prize physics 2014",
+      "led light explained",
+      "everyday tech"
+    ],
+    "ytTitle": "Why A Blue Light Won The Nobel Prize: How LEDs Work"
+  },
+  "style": "glow",
+  "theme": "night",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Mwanga wa bluu kwenye balbu yako ulishinda Tuzo ya Nobel.",
+          "visual": {
+            "kicker": "MAAJABU YA KILA SIKU",
+            "subtitle": "Jinsi LED inavyogeuza umeme kuwa mwanga",
+            "title": "Mwanga Ulioshinda Tuzo"
+          }
+        },
+        {
+          "say": "Balbu yako ina LED ndogo, yenye kitu maalum kinachoitwa semiconductor.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Balbu",
+                "id": "bulb",
+                "label": "Balbu Yako",
+                "sub": "ya nyumbani"
+              },
+              {
+                "cue": "LED",
+                "id": "led",
+                "label": "LED",
+                "sub": "kitoa mwanga kidogo"
+              },
+              {
+                "cue": "semiconductor",
+                "id": "semi",
+                "label": "Semiconductor",
+                "sub": "kitu maalum"
+              }
+            ],
+            "title": "Ndani Ya Balbu"
+          }
+        },
+        {
+          "say": "Umeme unasukuma chembe ndogo, zinazoitwa elektroni, ziruke mpaka mdogo uliomo ndani.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "elektroni",
+                "id": "e",
+                "label": "Elektroni",
+                "sub": "chembe ndogo"
+              },
+              {
+                "cue": "ziruke",
+                "id": "jump",
+                "label": "Kuruka",
+                "sub": "zinavuka"
+              },
+              {
+                "cue": "mpaka",
+                "id": "border",
+                "label": "Mpaka Mdogo",
+                "sub": "ndani ya kitu hicho"
+              }
+            ],
+            "title": "Mruko Mkubwa"
+          }
+        },
+        {
+          "say": "Kama mpira unaoshuka kutoka kwenye ngazi, kila moja inatoa nishati kama mwanga.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "mpira",
+                "id": "ball",
+                "label": "Mpira Unashuka",
+                "sub": "kutoka kwenye ngazi"
+              },
+              {
+                "cue": "nishati",
+                "id": "energy",
+                "label": "Nishati Inatoka",
+                "sub": "inaachiliwa"
+              },
+              {
+                "cue": "mwanga",
+                "id": "light",
+                "label": "Mwanga",
+                "sub": "unaouona"
+              }
+            ],
+            "title": "Kama Mpira Kwenye Ngazi"
+          }
+        },
+        {
+          "say": "Tofauti na balbu za zamani zenye waya, inatoa joto kidogo, kwa hiyo inatumia umeme mchache sana.",
+          "visual": {
+            "items": [
+              {
+                "cue": "joto",
+                "text": "Joto kidogo sana"
+              },
+              {
+                "cue": "umeme",
+                "text": "Umeme mchache sana"
+              }
+            ],
+            "title": "Joto Kidogo"
+          }
+        },
+        {
+          "say": "Nyekundu na kijani zilitangulia. Bluu ilikuwa ngumu sana, lakini ilileta mwanga mweupe mkali.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Nyekundu",
+                "text": "Nyekundu na kijani kwanza"
+              },
+              {
+                "cue": "Bluu",
+                "text": "Bluu ilikuwa ngumu sana"
+              },
+              {
+                "cue": "mweupe",
+                "text": "Kisha mwanga mweupe mkali"
+              }
+            ],
+            "title": "Rangi Iliyokosekana"
+          }
+        },
+        {
+          "say": "Mwaka elfu mbili kumi na nne, Isamu Akasaki, Hiroshi Amano na Shuji Nakamura walishinda Nobel hiyo.",
+          "visual": {
+            "label": "Tuzo ya Nobel ya Fizikia",
+            "sub": "Akasaki, Amano na Nakamura: LED bora za bluu"
+          }
+        },
+        {
+          "say": "Tatizo gumu linaweza kuangaza dunia. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Endelea Kujaribu"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Elektroni zinaruka mpaka mdogo na kutoa nishati kama mwanga.\nBluu ilikuwa ngumu sana kutengeneza, na ndiyo iliyowezesha taa nyeupe za LED.\nNi taa gani nyumbani ungeikosa zaidi?",
+        "hashtags": [
+          "#led",
+          "#teknolojia",
+          "#sayansi",
+          "#jifunze",
+          "#umeme"
+        ],
+        "hook": "Mwanga wa bluu kwenye balbu yako ulishinda Nobel. Kwa nini ulikuwa mgumu?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
