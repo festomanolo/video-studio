@@ -1,4 +1,18 @@
 {
+  "account": "owner",
+  "coverMedia": {
+    "id": "f5d196b0-b721-427a-8b14-51a02b8e5233",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/F7PuLG1sjO.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "7e5ed434-45b8-463a-8f1d-b0b4350fac1d",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/QAlyykgTnh.mp4"
+  },
+  "media:tech-12100730-why-usb-fits-either-sw": {
+    "id": "303aea92-dbcd-4d5e-a17f-82407f9c29ba",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/IKmf2xnKKO.mp4"
+  },
   "nextAttempt": 0,
   "queuedAt": 1796593525.807467,
   "status": "pending"
