@@ -1,0 +1,64 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "84f417d0-5870-446c-9349-99dfce5c8e02",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/4CXds6M823.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "7cbd631a-6be9-4514-8b21-393476cbda58",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/1bY6lXipsk.mp4"
+  },
+  "media:tech-12101930-quantum-computers-coin-that-sw": {
+    "id": "e1cbf400-dbb4-4907-b142-1e6c1feeefe0",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/0wrZAmLDAn.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1796599172.471454,
+  "queuedAt": 1796598979.953831,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "A coin that's heads and tails at the same time? That's how a quantum computer thinks.\n\nYour phone thinks in coins lying flat: zero or one. A quantum computer uses coins still spinning, both at once, kept close to absolute zero. What would you want a quantum computer to solve first?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#quantumcomputing #qubit #futuretech #techexplained #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-12T17:00:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "20:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxcgphtr00049kx6dy8h3hys"
+        }
+      ],
+      "scheduledAt": 1796599084.829848,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "instagram-owner-sw": {
+      "caption": "Sarafu iliyo kichwa na mkia kwa wakati mmoja? Hivyo ndivyo kompyuta ya kwantamu inavyofikiri.\n\nSimu yako inafikiri kwa sarafu zilizolala: sifuri au moja. Kompyuta ya kwantamu inatumia sarafu zinazozunguka, vyote kwa pamoja, zikiwa zimepozwa karibu na sifuri kamili. Ungependa kompyuta ya kwantamu itatue tatizo gani kwanza?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#kompyuta #quantumcomputing #teknolojia #jifunze #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-12T17:00:00Z",
+      "id": "instagram-owner-sw",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "20:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxcgrdio00059kx69ksm59e4"
+        }
+      ],
+      "scheduledAt": 1796599172.471402,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
