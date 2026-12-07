@@ -35,3 +35,12 @@
       "visual": {
         "a": "Only hot soup all winter",
         "b": "Only warm dessert all winter",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Now look outside. Would you rather have snow that never melts, or a winter with none at all?",
+      "visual": {
+        "a": "Snow that never melts",
+        "b": "A winter with no snow",
+        "fx": "snow",
