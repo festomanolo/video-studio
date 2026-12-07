@@ -1,0 +1,112 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "8c3e01b2-9960-40ef-97d7-b1c99af657c6",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Hfal5UHwCf.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "bc19b954-8e95-44d8-a5c9-a87b53c76a1e",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/rM2EAMzwmc.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1796594442.823134,
+  "queuedAt": 1796594225.22122,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Five cat jokes your cat will pretend not to hear. Number four happens in your house tonight.\n\nCups, boxes, keyboards and the 3 a.m. sprint. Five brand-new jokes, zero judgement (except from your cat). Which joke is basically your cat? Tag the cat person who needs this.\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#catjokes #funnycats #catpeople #catlife #catsofinstagram\n\nCredits:\nimage \"Stella Doo\" by moriza (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/44373968@N00/85165305\nimage \"Lilit\" by hiperia3d (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/17000661@N08/4989311020\nimage \"A close-up of a tabby cat sitting inside a cardboard box looking directly at the camera with intense amber eyes. It focuses on its gray fur with dark stripes and white whiskers highlighted by direct sunlight. The background features the interior of the brown box and a small touch of bright pink at the top\" by adrianvelaleston (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/4146a19a03/\nimage \"JellyBean versus the Digi-Key packaging materials\" by oskay (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/17425845@N00/377247724\nimage \"Midge cat and computer\" by dougwoods (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/53088165@N00/579761138",
+      "channel": "florah_vista",
+      "date": "2026-12-08T09:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxcdxyqp00029kx6gdq2iw1h"
+        }
+      ],
+      "scheduledAt": 1796594441.894703,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Five original, kind jokes about cats: cups off tables, ignored names, boxes, 3 a.m. zoomies and keyboard naps. Watch next: more clean jokes and quizzes on the channel.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#catjokes #funnycats #catpeople #catlife #catsofinstagram #Shorts\n\nCredits:\nimage \"Stella Doo\" by moriza (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/44373968@N00/85165305\nimage \"Lilit\" by hiperia3d (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/17000661@N08/4989311020\nimage \"A close-up of a tabby cat sitting inside a cardboard box looking directly at the camera with intense amber eyes. It focuses on its gray fur with dark stripes and white whiskers highlighted by direct sunlight. The background features the interior of the brown box and a small touch of bright pink at the top\" by adrianvelaleston (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/4146a19a03/\nimage \"JellyBean versus the Digi-Key packaging materials\" by oskay (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/17425845@N00/377247724\nimage \"Midge cat and computer\" by dougwoods (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/53088165@N00/579761138",
+      "channel": "@the-templars",
+      "date": "2026-12-08T10:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "13:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxcdy00900039kx6szqozp4w"
+        }
+      ],
+      "scheduledAt": 1796594442.823025,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "cat jokes",
+            "value": "cat jokes"
+          },
+          {
+            "label": "funny cat jokes",
+            "value": "funny cat jokes"
+          },
+          {
+            "label": "clean jokes",
+            "value": "clean jokes"
+          },
+          {
+            "label": "cat owner humor",
+            "value": "cat owner humor"
+          },
+          {
+            "label": "cat zoomies",
+            "value": "cat zoomies"
+          },
+          {
+            "label": "wholesome jokes",
+            "value": "wholesome jokes"
+          },
+          {
+            "label": "catjokes",
+            "value": "catjokes"
+          },
+          {
+            "label": "funnycats",
+            "value": "funnycats"
+          },
+          {
+            "label": "catpeople",
+            "value": "catpeople"
+          },
+          {
+            "label": "catlife",
+            "value": "catlife"
+          },
+          {
+            "label": "catsofinstagram",
+            "value": "catsofinstagram"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Cat Jokes Your Cat Will Pretend Not to Hear #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
