@@ -44,3 +44,13 @@
         "a": "Snow that never melts",
         "b": "A winter with no snow",
         "fx": "snow",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "The family's arriving. Do you cook for everyone, or wash every single dish?",
+      "visual": {
+        "a": "Cook for everyone",
+        "b": "Wash every dish",
+        "type": "wyr"
+      }
