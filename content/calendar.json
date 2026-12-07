@@ -1195,6 +1195,8 @@
       "output": "projects/tech-12101930-quantum-computers-coin-that/out/tech-12101930-quantum-computers-coin-that.mp4",
       "planned": true,
       "project": "tech-12101930-quantum-computers-coin-that",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "Quantum computers: a coin that's heads and tails at once"
