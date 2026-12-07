@@ -91,3 +91,13 @@
       "winter games",
       "family party questions"
     ],
+    "ytTitle": "Would You Rather: Holiday Season Edition (5 Tough Picks)"
+  },
+  "style": "bold",
+  "template": "wyr",
+  "theme": "forest",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
