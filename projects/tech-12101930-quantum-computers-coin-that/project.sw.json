@@ -1,0 +1,178 @@
+{
+  "caption": "A coin that's heads and tails at once: that's a quantum computer. #quantumcomputing #qubit #futuretech #techexplained",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12101930-quantum-computers-coin-that-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "dreamy futuristic ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Fikiria sarafu iliyo kichwa na mkia kwa wakati mmoja.",
+      "visual": {
+        "kicker": "KESHO YETU",
+        "subtitle": "Kwa wakati mmoja",
+        "title": "Kichwa Na Mkia",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Hiyo ndiyo kompyuta ya kwantamu. Simu yako inatumia bits, kama sarafu iliyolala: sifuri au moja.",
+      "visual": {
+        "edges": [
+          [
+            "bit",
+            "zero"
+          ],
+          [
+            "bit",
+            "one"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "bits",
+            "id": "bit",
+            "label": "Bit",
+            "sub": "sarafu iliyolala"
+          },
+          {
+            "cue": "sifuri",
+            "id": "zero",
+            "label": "0",
+            "sub": "kichwa"
+          },
+          {
+            "cue": "moja",
+            "id": "one",
+            "label": "1",
+            "sub": "mkia"
+          }
+        ],
+        "title": "Kompyuta Za Kawaida",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kompyuta za kwantamu zinatumia qubits, kama sarafu bado inazunguka: sifuri na moja pamoja.",
+      "visual": {
+        "edges": [
+          [
+            "qubit",
+            "spin"
+          ],
+          [
+            "spin",
+            "mix"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "qubits",
+            "id": "qubit",
+            "label": "Qubit",
+            "sub": "bit ya kwantamu"
+          },
+          {
+            "cue": "inazunguka",
+            "id": "spin",
+            "label": "Sarafu Inazunguka",
+            "sub": "bado haijatua"
+          },
+          {
+            "cue": "sifuri",
+            "id": "mix",
+            "label": "0 Na 1",
+            "sub": "superposition: vyote kwa pamoja"
+          }
+        ],
+        "title": "Kompyuta Za Kwantamu",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Mzunguko ni dhaifu, kwa hiyo nyingi hupozwa karibu na sifuri kamili: hasi mia mbili sabini na tatu nukta moja tano.",
+      "visual": {
+        "label": "nyuzi joto Selsiasi",
+        "sub": "sifuri kamili",
+        "type": "stat",
+        "value": "-273.15"
+      }
+    },
+    {
+      "say": "Hazitachukua nafasi ya simu au laptop yako. Basi zinafaa kwa nini?",
+      "visual": {
+        "items": [
+          {
+            "cue": "simu",
+            "text": "Sio simu yako"
+          },
+          {
+            "cue": "laptop",
+            "text": "Sio laptop yako"
+          }
+        ],
+        "title": "Sio Za Mfukoni",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Wanasayansi wanatumaini zitasaidia kutengeneza dawa mpya na malighafi mpya.",
+      "visual": {
+        "kicker": "MATUMAINI",
+        "preset": "orbit",
+        "subtitle": "na malighafi mpya",
+        "title": "Dawa Mpya",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Kwa ukweli, za leo bado ni ndogo, na zinakosea mara nyingi.",
+      "visual": {
+        "items": [
+          {
+            "cue": "ndogo",
+            "text": "Bado ni ndogo"
+          },
+          {
+            "cue": "zinakosea",
+            "text": "Zinakosea mara nyingi"
+          }
+        ],
+        "title": "Bado Hazijafika",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Sarafu bado inazunguka, na kesho yetu pia. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Bado Inazunguka",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Simu yako inafikiri kwa sarafu zilizolala: sifuri au moja.\nKompyuta ya kwantamu inatumia sarafu zinazozunguka, vyote kwa pamoja, zikiwa zimepozwa karibu na sifuri kamili.\nUngependa kompyuta ya kwantamu itatue tatizo gani kwanza?",
+    "hashtags": [
+      "#kompyuta",
+      "#quantumcomputing",
+      "#teknolojia",
+      "#jifunze",
+      "#sayansi"
+    ],
+    "hook": "Sarafu iliyo kichwa na mkia kwa wakati mmoja? Hivyo ndivyo kompyuta ya kwantamu inavyofikiri."
+  },
+  "style": "glow",
+  "theme": "graphite",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
