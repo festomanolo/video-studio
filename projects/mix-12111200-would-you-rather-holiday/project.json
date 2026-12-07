@@ -7,3 +7,12 @@
   "format": "vertical",
   "fps": 30,
   "id": "mix-12111200-would-you-rather-holiday",
+  "mode": "trend",
+  "music": {
+    "query": "cheerful winter bells instrumental",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Would you rather get one perfect gift or ten random ones?",
+      "visual": {
