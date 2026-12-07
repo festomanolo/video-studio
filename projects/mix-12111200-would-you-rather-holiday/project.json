@@ -63,3 +63,12 @@
         "type": "wyr"
       }
     },
+    {
+      "say": "So, perfect gift or ten surprises? Tell me all five of your picks.",
+      "visual": {
+        "cta": "Comment your five picks 👇",
+        "fx": "snow",
+        "title": "WHICH DID YOU PICK?",
+        "type": "outro"
+      }
+    }
