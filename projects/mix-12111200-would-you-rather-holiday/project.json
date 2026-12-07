@@ -26,3 +26,12 @@
       "say": "Exactly what you wanted, or a pile of total mysteries. Lock it in.",
       "visual": {
         "a": "One perfect gift",
+        "b": "Ten random gifts",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Gifts are open and you're hungry. Only hot soup all winter, or only warm dessert?",
+      "visual": {
+        "a": "Only hot soup all winter",
+        "b": "Only warm dessert all winter",
