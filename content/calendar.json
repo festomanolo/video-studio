@@ -1285,6 +1285,7 @@
       "format": "would you rather",
       "hook": "Would you rather get one perfect gift or ten random ones?",
       "id": "c0068",
+      "job": "j1a2524fccc6",
       "mode": "trend",
       "planned": true,
       "slot": "12:00",
