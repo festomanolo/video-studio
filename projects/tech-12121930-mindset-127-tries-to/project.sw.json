@@ -115,3 +115,42 @@
             "text": "Anza vibaya"
           },
           {
+            "cue": "boresha",
+            "text": "Boresha hatua moja kwa wakati"
+          }
+        ],
+        "title": "Kushindwa ni Taarifa",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Toleo lako la kwanza linaruhusiwa kushindwa. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Acha Toleo la Kwanza Lishindwe",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "James Dyson anasema ilimchukua karibu miaka mitano na mifano 5,127 ili kisafisha vumbi chake kisicho na mfuko kifanye kazi.\nKila toleo lililoshindwa lilimfundisha jambo moja dogo la kubadilisha.\nNi kitu gani bado uko kwenye toleo la kwanza?",
+    "hashtags": [
+      "#jamesdyson",
+      "#usikatetamaa",
+      "#mtazamochanya",
+      "#wavumbuzi",
+      "#teknolojia"
+    ],
+    "hook": "Anasema alitengeneza mashine moja mara 5,127 kabla haijafanya kazi. Hiki ndicho kilichomsukuma."
+  },
+  "style": "bold",
+  "theme": "ember",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
