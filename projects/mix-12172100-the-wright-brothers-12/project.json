@@ -1,0 +1,42 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "wright brothers 1903 flyer sky",
+  "caption": "On 17 December 1903, near Kitty Hawk, Orville Wright flew for 12 seconds. Two brothers from a bicycle shop had worked out how to steer a plane by twisting its wings. Why do you think two bike makers got there first? #wrightbrothers #firstflight #hiddenhistory #aviationhistory #kittyhawk",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12172100-the-wright-brothers-12",
+  "mode": "trend",
+  "music": {
+    "query": "calm curious piano documentary",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The first flight in history lasted only twelve seconds.",
+      "visual": {
+        "emoji": "✈️",
+        "text": "12 SECONDS",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "It was the seventeenth of December, nineteen oh three, at Kill Devil Hills, near Kitty Hawk, North Carolina.",
+      "visual": {
+        "kicker": "HIDDEN HISTORY · 17 DECEMBER 1903",
+        "subtitle": "12 seconds that changed the world",
+        "title": "The Wright Brothers",
+        "type": "title"
+      }
+    },
+    {
+      "say": "To be precise, it was the first powered, controlled flight in a heavier-than-air aircraft.",
+      "visual": {
+        "imageQuery": "sand dunes kitty hawk north carolina",
+        "label": "THE PRECISE CLAIM",
+        "text": "First powered, controlled, heavier-than-air flight",
+        "type": "fact"
+      }
+    },
+    {
