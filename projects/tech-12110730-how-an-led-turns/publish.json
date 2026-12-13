@@ -30,3 +30,35 @@
       "result": [
         {
           "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxdtk9ly0000tlyy5hz9g7ki"
+        }
+      ],
+      "scheduledAt": 1796681142.473022,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "instagram-owner-sw": {
+      "caption": "Mwanga wa bluu kwenye balbu yako ulishinda Nobel. Kwa nini ulikuwa mgumu?\n\nElektroni zinaruka mpaka mdogo na kutoa nishati kama mwanga. Bluu ilikuwa ngumu sana kutengeneza, na ndiyo iliyowezesha taa nyeupe za LED. Ni taa gani nyumbani ungeikosa zaidi?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#led #teknolojia #sayansi #jifunze #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-09T09:30:00Z",
+      "id": "instagram-owner-sw",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxdtqyoh0001tlyyiknrxixo"
+        }
+      ],
+      "scheduledAt": 1796681454.391576,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
