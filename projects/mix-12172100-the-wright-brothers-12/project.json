@@ -40,3 +40,45 @@
       }
     },
     {
+      "say": "The pilots were brothers, Orville and Wilbur Wright, who ran a bicycle shop in Dayton, Ohio.",
+      "visual": {
+        "imageQuery": "vintage bicycle old shop",
+        "label": "DAYTON, OHIO",
+        "text": "Two brothers. One bicycle shop.",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Getting a machine off the ground was only half the problem. Keeping it under control was the hard part.",
+      "visual": {
+        "imageQuery": "early biplane glider flight",
+        "label": "THE REAL PROBLEM",
+        "text": "Lifting off is half of it. Control is the rest.",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Their key idea? Control the plane by twisting its wings.",
+      "visual": {
+        "imageQuery": "wright flyer wing biplane",
+        "label": "THE KEY IDEA",
+        "text": "Twist the wings to control the plane",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Orville took the Wright Flyer up first. Twelve seconds, about a hundred and twenty feet. A short walk.",
+      "visual": {
+        "label": "Orville's first flight",
+        "sub": "about 120 feet in the Wright Flyer",
+        "type": "stat",
+        "value": "12 s"
+      }
+    },
+    {
+      "say": "But they flew four times that day. The longest, by Wilbur, lasted fifty-nine seconds and covered eight hundred and fifty-two feet.",
+      "visual": {
+        "label": "Wilbur's flight, the longest of four",
+        "sub": "852 feet, the same day",
+        "type": "stat",
+        "value": "59 s"
