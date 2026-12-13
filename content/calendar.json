@@ -1597,6 +1597,8 @@
     {
       "channel": "tech",
       "date": "2026-12-16",
+      "engine": "studio",
+      "error": null,
       "facts": "On 26 June 1974, at a supermarket in Troy, Ohio, a pack of Wrigley's chewing gum became the first product scanned with a barcode. The scanner reads the pattern of black and white bars by how much light bounces back. Barcodes made checkouts faster and stock counting easier. Inspiring idea: a small idea in one shop changed shopping everywhere.",
       "format": "history of tech",
       "hook": "The first thing ever scanned at a checkout was chewing gum.",
