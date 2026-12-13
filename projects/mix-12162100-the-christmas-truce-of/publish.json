@@ -1,0 +1,120 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "04ed27df-06ce-49bd-a1f0-1f4b350410fd",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/4vQqVPxUO7.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "fb293350-8235-4012-a787-fccf1bea4174",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/SsDBXFY98R.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797172482.047047,
+  "queuedAt": 1797172408.952609,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "In 1914, enemy soldiers stopped fighting and sang together. The part people forget is how it ended.\n\nAt Christmas 1914, in several places along the Western Front, British and German soldiers sang carols, swapped small gifts and buried their dead between the trenches. It was unofficial, and the war went on for almost four more years. Would you have walked out into that silence?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#christmastruce #hiddenhistory #ww1 #westernfront #historyfacts\n\nCredits:\nimage \"Priory Park, Dudley - old wall and frozen pond\" by ell brown (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/39415781@N06/5330059275\nimage \"2006-12-17 12-22 Rom 132 Vatikan St. Peter Grab Johannes XXIII\" by Allie_Caulfield (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/28577026@N02/2696141136",
+      "channel": "florah_vista",
+      "date": "2026-12-15T16:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxly3dyb000c3q5q028gqk6b"
+        }
+      ],
+      "scheduledAt": 1797172481.95589,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "At Christmas 1914, British and German soldiers in several places along the Western Front stopped fighting, sang carols and swapped small gifts. The truce was unofficial, and the war went on for almost four more years. Watch more Hidden History next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#christmastruce #hiddenhistory #ww1 #westernfront #historyfacts #Shorts\n\nCredits:\nimage \"Priory Park, Dudley - old wall and frozen pond\" by ell brown (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/39415781@N06/5330059275\nimage \"2006-12-17 12-22 Rom 132 Vatikan St. Peter Grab Johannes XXIII\" by Allie_Caulfield (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/28577026@N02/2696141136",
+      "channel": "@the-templars",
+      "date": "2026-12-18T15:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "18:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxly3e1k000d3q5qo8pp4fsd"
+        }
+      ],
+      "scheduledAt": 1797172482.047021,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "christmas truce",
+            "value": "christmas truce"
+          },
+          {
+            "label": "christmas truce 1914",
+            "value": "christmas truce 1914"
+          },
+          {
+            "label": "world war one",
+            "value": "world war one"
+          },
+          {
+            "label": "western front",
+            "value": "western front"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "ww1 history",
+            "value": "ww1 history"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "history facts",
+            "value": "history facts"
+          },
+          {
+            "label": "christmastruce",
+            "value": "christmastruce"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "ww1",
+            "value": "ww1"
+          },
+          {
+            "label": "westernfront",
+            "value": "westernfront"
+          },
+          {
+            "label": "historyfacts",
+            "value": "historyfacts"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "The Christmas Truce of 1914: When Enemies Sang Together #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
