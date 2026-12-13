@@ -28,7 +28,17 @@
       "kind": "schedule",
       "local": "07:30 local, weekday",
       "platform": "instagram",
-      "status": "error"
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxlsyxxs00003q5qsaeiuvof"
+        }
+      ],
+      "scheduledAt": 1797163876.918186,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
     },
     "instagram-owner-sw": {
       "error": "waiting for instagram-owner to be scheduled (this version posts at the same time)",
