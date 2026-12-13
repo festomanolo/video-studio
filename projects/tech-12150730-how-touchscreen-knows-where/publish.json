@@ -1,7 +1,19 @@
 {
   "account": "owner",
   "attempts": 1,
-  "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500 | waiting for instagram-owner to be scheduled (this version posts at the same time)",
+  "coverMedia": {
+    "id": "487e036d-73f4-4853-95f4-e681e165b606",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/V2gUs1gJcQ.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "f75b4e14-fa2a-4c76-9bf3-2107d1e59336",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/gf1vUien9d.mp4"
+  },
+  "media:tech-12150730-how-touchscreen-knows-where-sw": {
+    "id": "b21d6087-3e53-4d68-98f4-8e36ca2a2b6f",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/emUwewfhNH.mp4"
+  },
   "nextAttempt": 1797163816.66867,
   "queuedAt": 1797162868.93885,
   "status": "retry",
