@@ -30,3 +30,35 @@
       "result": [
         {
           "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxf9376f0002tluuw1dgpu1x"
+        }
+      ],
+      "scheduledAt": 1796767685.709229,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "instagram-owner-sw": {
+      "caption": "Anasema alitengeneza mashine moja mara 5,127 kabla haijafanya kazi. Hiki ndicho kilichomsukuma.\n\nJames Dyson anasema ilimchukua karibu miaka mitano na mifano 5,127 ili kisafisha vumbi chake kisicho na mfuko kifanye kazi. Kila toleo lililoshindwa lilimfundisha jambo moja dogo la kubadilisha. Ni kitu gani bado uko kwenye toleo la kwanza?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#jamesdyson #usikatetamaa #mtazamochanya #wavumbuzi #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-13T17:00:00Z",
+      "id": "instagram-owner-sw",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "20:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxf93qlv0003tluucql3fcp0"
+        }
+      ],
+      "scheduledAt": 1796767710.889428,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
