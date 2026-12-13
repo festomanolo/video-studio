@@ -82,3 +82,46 @@
         "sub": "852 feet, the same day",
         "type": "stat",
         "value": "59 s"
+      }
+    },
+    {
+      "say": "Twelve seconds proved a person could steer through the air. So why did it take two bicycle makers to do it?",
+      "visual": {
+        "imageQuery": "wright brothers first flight 1903",
+        "label": "HIDDEN HISTORY",
+        "text": "Why two bicycle makers?",
+        "type": "fact"
+      }
+    }
+  ],
+  "social": {
+    "caption": "17 December 1903, Kill Devil Hills, North Carolina.\nOrville flew 12 seconds. By the fourth flight, Wilbur stayed up for 59.\nTheir key idea: steering by twisting the wings.\nWhy do you think two bike makers solved flight first?",
+    "hashtags": [
+      "#wrightbrothers",
+      "#firstflight",
+      "#hiddenhistory",
+      "#aviationhistory",
+      "#kittyhawk"
+    ],
+    "hook": "The first powered flight lasted 12 seconds. The men who flew it ran a bicycle shop.",
+    "ytDescription": "On 17 December 1903, two brothers from a bicycle shop in Dayton, Ohio made the first powered, controlled flights in a heavier-than-air aircraft. Watch how a 12-second hop became a 59-second flight the same day, then catch the next Hidden History story.",
+    "ytTags": [
+      "wright brothers",
+      "first flight",
+      "kitty hawk",
+      "wright flyer",
+      "aviation history",
+      "hidden history",
+      "orville wright",
+      "wilbur wright",
+      "mini documentary"
+    ],
+    "ytTitle": "The Wright Brothers: 12 Seconds That Changed the World"
+  },
+  "style": "editorial",
+  "theme": "paper",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
