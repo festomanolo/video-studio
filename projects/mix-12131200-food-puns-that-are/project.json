@@ -77,3 +77,43 @@
       "hold": 5.5,
       "say": "Okay, your turn. Drop your cheesiest food pun in the comments. We can take it.",
       "visual": {
+        "cta": "Drop it in the comments 👇",
+        "fx": [
+          {
+            "name": "sparkles",
+            "opacity": 0.6
+          }
+        ],
+        "title": "Your Cheesiest Food Pun?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Cheese, bread, lemons, potatoes and lasagna.\nFive brand-new puns, each one cheesier than the last.\nWhat's the cheesiest food pun you know?",
+    "hashtags": [
+      "#foodpuns",
+      "#punny",
+      "#foodhumor",
+      "#cleanjokes",
+      "#dadjokes"
+    ],
+    "hook": "Five food puns so cheesy they should come with crackers. Number four has eyes on you.",
+    "ytDescription": "Five original, family-friendly food puns about cheese, bread, fruit, vegetables and pasta. Watch next: more clean jokes and quizzes on the channel.",
+    "ytTags": [
+      "food puns",
+      "cheesy jokes",
+      "clean jokes",
+      "funny food jokes",
+      "dad jokes",
+      "family friendly jokes"
+    ],
+    "ytTitle": "Food Puns That Are Way Too Cheesy"
+  },
+  "style": "bold",
+  "theme": "sunset",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
