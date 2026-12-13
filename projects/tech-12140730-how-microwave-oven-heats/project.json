@@ -1,0 +1,44 @@
+{
+  "caption": "How a microwave oven heats your food. #microwave #howitworks #foodscience #percyspencer #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12140730-how-microwave-oven-heats",
+  "mode": "explainer",
+  "music": {
+    "query": "warm playful acoustic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "A chocolate bar melting in a pocket gave us the microwave oven.",
+      "visual": {
+        "kicker": "HOW IT WORKS",
+        "subtitle": "How a microwave heats your food",
+        "title": "Melted Chocolate, New Oven",
+        "type": "title"
+      }
+    },
+    {
+      "say": "In nineteen forty-five, engineer Percy Spencer stood near radar equipment, and his chocolate melted.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "engineer",
+            "id": "percy",
+            "label": "Percy Spencer",
+            "sub": "Raytheon engineer, 1945"
+          },
+          {
+            "cue": "radar",
+            "id": "radar",
+            "label": "Radar Equipment",
+            "sub": "he stood near it"
+          },
+          {
+            "cue": "chocolate",
+            "id": "choc",
+            "label": "Melted Chocolate",
+            "sub": "in his pocket"
+          }
+        ],
+        "title": "A Sticky Surprise",
