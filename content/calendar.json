@@ -1457,6 +1457,7 @@
       "topic": "Astronauts see 16 sunrises a day"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-13",
       "engine": "studio",
