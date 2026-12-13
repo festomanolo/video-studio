@@ -1750,6 +1750,48 @@
       "date": "2026-12-15",
       "facts": "The Mary Celeste was a merchant ship (a brigantine). It left New York in November 1872 heading for Genoa, Italy, with 10 people: Captain Benjamin Briggs, his wife, their two-year-old daughter, and seven crew. On 4 December 1872 the ship Dei Gratia found it drifting in the Atlantic, with no one aboard; the lifeboat was gone. The ship was seaworthy and the cargo, barrels of industrial alcohol, was mostly intact. What happened to the people is unknown; they were never found. Say: many experts think they left in fear that fumes from the alcohol might explode. Myth: the story of a hot breakfast still on the table was invented in later fiction.",
       "format": "mini documentary",
+      "hook": "In 1872 a ship was found sailing perfectly, with nobody on board.",
+      "id": "c0095",
+      "planned": true,
+      "slot": "21:00",
+      "status": "planned",
+      "topic": "The Mary Celeste: the ship found with no one aboard"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-16",
+      "facts": "Four fun, kind would-you-rather questions about time travel with a harmless catch each. No facts needed; invent nothing that claims to be real.",
+      "format": "would you rather",
+      "hook": "Would you rather visit the past or see the future?",
+      "id": "c0096",
+      "planned": true,
+      "slot": "12:00",
+      "status": "planned",
+      "topic": "Would you rather: time travel edition"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-16",
+      "facts": "World War One began in the summer of 1914. At Christmas 1914, in several places along the Western Front, British and German soldiers stopped fighting for a short time. They sang carols, swapped small gifts and shared a moment of calm, and some buried their dead in the space between the trenches. Some soldiers reported kickabouts of football; historians debate how many there were. The truce was unofficial and was not along the whole front. The war then went on for almost four more years. In 1914 Pope Benedict XV had asked for an official Christmas truce, but it was not agreed.",
+      "format": "mini documentary",
+      "hook": "On Christmas 1914, enemy soldiers put down their guns and sang together.",
+      "id": "c0097",
+      "planned": true,
+      "slot": "21:00",
+      "status": "planned",
+      "topic": "The Christmas Truce of 1914"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-17",
+      "facts": "Botanically, a berry has a fleshy fruit from one flower with seeds inside. Bananas, avocados, tomatoes and pumpkins count as berries. Strawberries and raspberries do not count as true berries. Keep to these facts only; no numbers.",
+      "format": "did you know facts",
+      "hook": "A banana is a berry, but a strawberry is not.",
+      "id": "c0098",
+      "planned": true,
+      "slot": "12:00",
+      "status": "planned",
+      "topic": "Did you know: fruit facts that sound wrong"
     }
   ],
   "next": 78
