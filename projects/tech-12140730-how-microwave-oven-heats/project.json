@@ -174,3 +174,47 @@
             "kicker": "JINSI INAVYOFANYA KAZI",
             "subtitle": "Jinsi microwave inavyopasha chakula chako",
             "title": "Chokoleti Iliyoleta Microwave"
+          }
+        },
+        {
+          "say": "Mwaka elfu moja mia tisa arobaini na tano, mhandisi Percy Spencer alisimama karibu na mitambo ya rada, na chokoleti yake ikayeyuka.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "mhandisi",
+                "id": "percy",
+                "label": "Percy Spencer",
+                "sub": "mhandisi wa Raytheon, 1945"
+              },
+              {
+                "cue": "rada",
+                "id": "radar",
+                "label": "Mitambo Ya Rada",
+                "sub": "alisimama karibu nayo"
+              },
+              {
+                "cue": "chokoleti",
+                "id": "choc",
+                "label": "Chokoleti Iliyeyuka",
+                "sub": "mfukoni mwake"
+              }
+            ],
+            "title": "Tukio La Kushangaza"
+          }
+        },
+        {
+          "say": "Chanzo kilikuwa mawimbi ya redio yasiyoonekana. Microwave yako huyatumia, kwa takriban gigahezi mbili nukta nne tano.",
+          "visual": {
+            "label": "gigahezi, takriban",
+            "sub": "Kasi ya mtetemo wa mawimbi ya microwave yako",
+            "value": "2.45"
+          }
+        },
+        {
+          "say": "Fikiria mawimbi hayo ni muziki, na maji yaliyo ndani ya chakula ni wacheza dansi.",
+          "visual": {
+            "items": [
+              {
+                "cue": "mawimbi",
+                "icon": "🎵",
+                "text": "Mawimbi ni muziki"
