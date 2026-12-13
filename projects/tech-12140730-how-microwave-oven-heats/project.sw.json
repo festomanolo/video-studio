@@ -38,3 +38,43 @@
             "cue": "chokoleti",
             "id": "choc",
             "label": "Chokoleti Iliyeyuka",
+            "sub": "mfukoni mwake"
+          }
+        ],
+        "title": "Tukio La Kushangaza",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Chanzo kilikuwa mawimbi ya redio yasiyoonekana. Microwave yako huyatumia, kwa takriban gigahezi mbili nukta nne tano.",
+      "visual": {
+        "label": "gigahezi, takriban",
+        "sub": "Kasi ya mtetemo wa mawimbi ya microwave yako",
+        "type": "stat",
+        "value": "2.45"
+      }
+    },
+    {
+      "say": "Fikiria mawimbi hayo ni muziki, na maji yaliyo ndani ya chakula ni wacheza dansi.",
+      "visual": {
+        "items": [
+          {
+            "cue": "mawimbi",
+            "icon": "🎵",
+            "text": "Mawimbi ni muziki"
+          },
+          {
+            "cue": "maji",
+            "icon": "💧",
+            "text": "Maji ni wacheza dansi"
+          }
+        ],
+        "title": "Dansi Ndani Ya Chakula",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Muziki ukipigwa, maji yanacheza huku na huko, na kucheza huko ndiko kunaleta joto.",
+      "visual": {
+        "nodes": [
+          {
