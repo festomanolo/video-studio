@@ -1841,6 +1841,7 @@
       "format": "did you know facts",
       "hook": "A banana is a berry, but a strawberry is not.",
       "id": "c0098",
+      "job": "j1a271363616",
       "planned": true,
       "slot": "12:00",
       "status": "planned",
