@@ -1795,6 +1795,7 @@
       "hook": "Would you rather visit the past or see the future?",
       "id": "c0096",
       "job": "j1a26f67896f",
+      "output": "projects/mix-12161200-would-you-rather-time/out/mix-12161200-would-you-rather-time.mp4",
       "planned": true,
       "project": "mix-12161200-would-you-rather-time",
       "slot": "12:00",
