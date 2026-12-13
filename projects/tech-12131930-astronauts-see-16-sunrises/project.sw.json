@@ -1,0 +1,46 @@
+{
+  "caption": "Astronauts see 16 sunrises a day. #space #iss #sunrise #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12131930-astronauts-see-16-sunrises-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "warm hopeful ambient cinematic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Wanaanga kwenye kituo cha anga huona macheo karibu kumi na sita kila siku.",
+      "visual": {
+        "kicker": "KIASI CHA KUSHANGAZA",
+        "subtitle": "Maisha kwenye kituo cha anga",
+        "title": "Macheo 16 Kila Siku",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Ni kwa sababu kituo kinaizunguka dunia nzima, kama kilomita mia nne juu.",
+      "visual": {
+        "kicker": "KAMA KILOMITA 400 JUU",
+        "preset": "globe",
+        "title": "Kuizunguka Dunia",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Kinakimbia kwa kasi ya takriban kilomita elfu ishirini na nane kwa saa.",
+      "visual": {
+        "label": "kilomita kwa saa",
+        "sub": "kasi ya kituo cha anga",
+        "type": "stat",
+        "value": "28,000"
+      }
+    },
+    {
+      "say": "Mzunguko mmoja kamili kuizunguka dunia huchukua takriban dakika tisini tu.",
+      "visual": {
+        "label": "dakika kwa mzunguko mmoja",
+        "sub": "kuizunguka dunia nzima",
+        "type": "stat",
+        "value": "90"
+      }
