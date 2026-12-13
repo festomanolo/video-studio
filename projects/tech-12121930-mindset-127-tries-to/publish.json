@@ -1,0 +1,32 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "6c5914d9-7d66-4ee7-8829-0e30db20c5c1",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/d1aWsYVbLK.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "6c2a835b-fd08-4472-9c0d-c9d8a5de293c",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/DT4GTtq7UB.mp4"
+  },
+  "media:tech-12121930-mindset-127-tries-to-sw": {
+    "id": "fe08aad5-773b-4d6f-9399-ab1a2705d4de",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/qvTzFs6wKg.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1796767710.889444,
+  "queuedAt": 1796767649.725699,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "He says he built 5,127 versions of one machine before it worked. Here's what kept him going.\n\nJames Dyson says it took about five years and 5,127 prototypes to make his bagless vacuum work. Each failed version taught him one small thing to change. What's something you're still on version one of?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#jamesdyson #failforward #growthmindset #inventorstory #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-13T17:00:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "20:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
