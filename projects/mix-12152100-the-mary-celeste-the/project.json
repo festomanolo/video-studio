@@ -71,3 +71,15 @@
     },
     {
       "say": "So what happened to them? Nobody knows. The ten people were never found.",
+      "visual": {
+        "imageQuery": "empty lifeboat sea horizon",
+        "label": "THE MYSTERY",
+        "text": "The ten were never found.",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Many experts think they left in fear that fumes from the alcohol might explode.",
+      "visual": {
+        "imageQuery": "wooden barrels ship cargo hold",
+        "label": "MANY EXPERTS THINK",
