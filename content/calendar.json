@@ -1851,6 +1851,7 @@
       "hook": "A banana is a berry, but a strawberry is not.",
       "id": "c0098",
       "job": "j1a271363616",
+      "output": "projects/mix-12171200-did-you-know-fruit/out/mix-12171200-did-you-know-fruit.mp4",
       "planned": true,
       "project": "mix-12171200-did-you-know-fruit",
       "slot": "12:00",
