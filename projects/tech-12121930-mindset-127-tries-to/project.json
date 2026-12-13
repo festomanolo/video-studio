@@ -208,3 +208,45 @@
         {
           "say": "Lakini kila toleo lililoshindwa lilimfundisha jambo moja dogo la kubadilisha.",
           "visual": {
+            "nodes": [
+              {
+                "cue": "lililoshindwa",
+                "id": "fail",
+                "label": "Shindwa",
+                "sub": "toleo hili linaharibika"
+              },
+              {
+                "cue": "lilimfundisha",
+                "id": "learn",
+                "label": "Jifunze",
+                "sub": "ona kwa nini limeharibika"
+              },
+              {
+                "cue": "kubadilisha",
+                "id": "change",
+                "label": "Badilisha",
+                "sub": "rekebisha kitu kimoja kidogo"
+              }
+            ],
+            "title": "Kila Kushindwa Kilimpa Nini"
+          }
+        },
+        {
+          "say": "Ni kama kujifunza kuendesha baiskeli. Kila unapoyumba, unajua upande wa kuegemea.",
+          "visual": {
+            "items": [
+              {
+                "cue": "unapoyumba",
+                "text": "Unayumba"
+              },
+              {
+                "cue": "kuegemea",
+                "text": "Kuyumba kunakuonyesha jinsi ya kuegemea"
+              }
+            ],
+            "title": "Kama Kuendesha Baiskeli"
+          }
+        },
+        {
+          "say": "Jaribio lililoshindwa ni taarifa, si hukumu. Anza vibaya, kisha boresha hatua kwa hatua.",
+          "visual": {
