@@ -1,0 +1,46 @@
+{
+  "avatar": {
+    "style": "video"
+  },
+  "backgroundQuery": "colorful neon lights abstract",
+  "caption": "Five questions from this week's videos. How many did you get? #techquiz #everydaytech #oled #adalovelace #microwave",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12130730-quiz-recap-this-week",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat playful quiz",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Five questions from this week's videos. Let's see who was paying attention.",
+      "visual": {
+        "kicker": "WEEKLY RECAP QUIZ",
+        "title": "Were you paying attention?",
+        "type": "title"
+      }
+    },
+    {
+      "say": "First one. Your microwave heats food by making something move. What is it?",
+      "visual": {
+        "answer": 0,
+        "countdown": 3,
+        "options": [
+          "Water molecules",
+          "The plate",
+          "The air inside"
+        ],
+        "question": "A microwave heats food by making what move?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "The very first text message ever sent. What did it say?",
+      "visual": {
+        "answer": 2,
+        "countdown": 3,
+        "options": [
+          "Hello there",
+          "Testing, testing",
+          "Merry Christmas"
