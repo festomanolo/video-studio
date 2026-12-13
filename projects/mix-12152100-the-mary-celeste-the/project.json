@@ -46,3 +46,15 @@
         "label": "4 DECEMBER 1872",
         "text": "Found drifting in the Atlantic. No one aboard.",
         "type": "fact"
+      }
+    },
+    {
+      "say": "The lifeboat was gone. But the ship itself was seaworthy, and the cargo of industrial alcohol was mostly intact.",
+      "visual": {
+        "left": {
+          "items": [
+            "The crew",
+            "The lifeboat"
+          ],
+          "title": "Missing"
+        },
