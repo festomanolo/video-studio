@@ -1779,6 +1779,8 @@
     {
       "channel": "mix",
       "date": "2026-12-16",
+      "engine": "studio",
+      "error": null,
       "facts": "Four fun, kind would-you-rather questions about time travel with a harmless catch each. No facts needed; invent nothing that claims to be real.",
       "format": "would you rather",
       "hook": "Would you rather visit the past or see the future?",
