@@ -83,3 +83,45 @@
       }
     },
     {
+      "say": "Simu inakagua gridi nzima, inaona mtikisiko, na inajua hasa umegusa wapi.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "inakagua",
+            "id": "scan",
+            "label": "Kukagua Gridi",
+            "sub": "kila sehemu"
+          },
+          {
+            "cue": "inaona",
+            "id": "find",
+            "label": "Kuona Mtikisiko",
+            "sub": "sehemu moja imebadilika"
+          },
+          {
+            "cue": "inajua",
+            "id": "spot",
+            "label": "Ulipogusa",
+            "sub": "imepatikana"
+          }
+        ],
+        "title": "Kupata Sehemu Yako",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Glovu za kawaida zinazuia umeme wako, kwa hiyo bwawa linabaki tulivu, hakuna kinachotokea.",
+      "visual": {
+        "kicker": "KWA NINI GLOVU HAZIFANYI KAZI",
+        "subtitle": "Glovu za kawaida huzuia mguso wako",
+        "title": "Bila Umeme, Hakuna Mtikisiko",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Kijiti cha plastiki nacho hakifanyi kazi. Lakini glovu maalum zenye uzi unaopitisha umeme zinafanya kazi.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Kijiti",
+            "icon": "❌",
