@@ -41,3 +41,46 @@
             "sub": "like a window"
           }
         ],
+        "title": "A Lamp In Every Window",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "To show black, the pixel just switches off and uses almost no power.",
+      "visual": {
+        "items": [
+          {
+            "cue": "black",
+            "text": "Black = pixel switched off"
+          },
+          {
+            "cue": "power",
+            "text": "Almost no power used"
+          }
+        ],
+        "title": "Lamp Off",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "So dark mode, full of black, can save battery on these screens.",
+      "visual": {
+        "kicker": "DARK MODE",
+        "preset": "cubes",
+        "subtitle": "On OLED screens",
+        "title": "Dark Windows Save Battery",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Older L C D screens have one backlight, like a floodlight behind every window.",
+      "visual": {
+        "left": {
+          "items": [
+            "One backlight",
+            "Shines behind every pixel"
+          ],
+          "title": "Older LCD"
+        },
+        "right": {
+          "items": [
