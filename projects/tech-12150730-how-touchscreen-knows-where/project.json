@@ -90,3 +90,49 @@
             "cue": "scans",
             "id": "scan",
             "label": "Scan The Grid",
+            "sub": "every point"
+          },
+          {
+            "cue": "finds",
+            "id": "find",
+            "label": "Find The Ripple",
+            "sub": "one spot changed"
+          },
+          {
+            "cue": "knows",
+            "id": "spot",
+            "label": "Your Tap",
+            "sub": "located"
+          }
+        ],
+        "title": "Finding Your Spot",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Ordinary gloves block your electricity, so the pond stays still and nothing happens.",
+      "visual": {
+        "kicker": "WHY GLOVES FAIL",
+        "subtitle": "Ordinary gloves block your touch",
+        "title": "No Electricity, No Ripple",
+        "type": "title"
+      }
+    },
+    {
+      "say": "A plain plastic stick fails too. Special gloves with electricity-carrying thread still work.",
+      "visual": {
+        "items": [
+          {
+            "cue": "plastic",
+            "icon": "❌",
+            "text": "Plain plastic stick: no ripple"
+          },
+          {
+            "cue": "Special",
+            "icon": "✅",
+            "text": "Gloves with electricity-carrying thread: works"
+          }
+        ],
+        "title": "What Works, What Doesn't",
+        "type": "bullets"
+      }
