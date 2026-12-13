@@ -44,3 +44,49 @@
           "Hello there",
           "Testing, testing",
           "Merry Christmas"
+        ],
+        "question": "What did the first text message say?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Your screen is a crowd of tiny lights. To show black, what does each do?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "It glows black",
+          "It turns off",
+          "A shutter covers it"
+        ],
+        "question": "How does an OLED pixel show black?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "In eighteen forty-three, someone published a program for a machine never built. Who?",
+      "visual": {
+        "answer": 0,
+        "countdown": 3,
+        "options": [
+          "Ada Lovelace",
+          "A robot",
+          "Nobody, it's a myth"
+        ],
+        "question": "1843: who published a program for a machine never built?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Last one. The Large Hadron Collider is a giant ring. How far around is it?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "27 metres",
+          "27 kilometres",
+          "27 centimetres"
+        ],
+        "question": "How far around is the Large Hadron Collider ring?",
+        "type": "quiz"
+      }
