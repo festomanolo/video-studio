@@ -1,0 +1,46 @@
+{
+  "caption": "How your touchscreen knows where you tap. #touchscreen #howitworks #smartphone #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12150730-how-touchscreen-knows-where",
+  "mode": "explainer",
+  "music": {
+    "query": "light curious electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Your screen can feel you, because you are slightly electric.",
+      "visual": {
+        "kicker": "HOW IT WORKS",
+        "subtitle": "How your screen knows where you tap",
+        "title": "You Are Slightly Electric",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Under the glass sits a grid of tiny metal contacts holding a weak electric field.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "glass",
+            "id": "glass",
+            "label": "Glass",
+            "sub": "what you touch"
+          },
+          {
+            "cue": "grid",
+            "id": "grid",
+            "label": "Tiny Metal Grid",
+            "sub": "rows and columns"
+          },
+          {
+            "cue": "field",
+            "id": "field",
+            "label": "Weak Electric Field",
+            "sub": "always on"
+          }
+        ],
+        "title": "Hidden Under The Glass",
+        "type": "diagram"
+      }
