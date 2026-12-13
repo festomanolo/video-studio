@@ -141,3 +141,31 @@
       "#voiceassistant",
       "#everydaytech"
     ],
+    "hook": "Your smart speaker is listening for just one word. What happens before it hears it?",
+    "ytDescription": "A small chip inside a smart speaker listens on the device for its wake word, and is designed to send audio online only after that. Several microphones help it find where your voice comes from. Follow for the next piece of magic hiding in your everyday tech.",
+    "ytTags": [
+      "how a smart speaker works",
+      "wake word explained",
+      "voice assistant explained",
+      "smart speaker listening",
+      "everyday tech"
+    ],
+    "ytTitle": "How A Smart Speaker Waits For Its Name (Listening For One Word)"
+  },
+  "style": "clean",
+  "theme": "mint",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Spika yako janja inasikiliza neno moja tu.",
+          "visual": {
+            "kicker": "JINSI INAVYOFANYA KAZI",
+            "subtitle": "Jinsi spika janja inavyosubiri jina lake",
+            "title": "Inasikiliza Neno Moja"
+          }
+        },
+        {
+          "say": "Ndani, chipu ndogo inasubiri, kama mtu aliyelala anayeamka akiitwa jina lake tu.",
+          "visual": {
+            "label": "neno linalosikilizwa",
