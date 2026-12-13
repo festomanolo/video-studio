@@ -1,0 +1,40 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "coffee beans",
+  "caption": "I told my coffee a secret. Big mistake. Six fresh jokes for anyone who can't talk before the first sip. What's your coffee order? #coffeelovers #coffeejokes #coffeehumor #morningmood #cleanjokes",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12141200-jokes-for-coffee-lovers",
+  "mode": "trend",
+  "music": {
+    "query": "playful jazz cafe",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "I told my coffee a secret. It said it was all ears.",
+      "visual": {
+        "emoji": "☕",
+        "text": "I told my coffee a secret",
+        "type": "hook"
+      }
+    },
+    {
+      "hold": 5.5,
+      "say": "My alarm said, rise and shine. My coffee said, let's not promise both.",
+      "visual": {
+        "imageQuery": "alarm clock",
+        "label": "The alarm",
+        "text": "Rise and shine?",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 6.5,
+      "say": "My coffee machine blinks red until somebody takes care of it. Honestly? I've started doing that at work.",
+      "visual": {
+        "imageQuery": "espresso machine",
+        "label": "The machine",
+        "text": "It blinks until someone helps",
