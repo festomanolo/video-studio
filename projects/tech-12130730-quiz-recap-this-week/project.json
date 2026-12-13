@@ -136,3 +136,49 @@
   "translations": {
     "sw": {
       "scenes": [
+        {
+          "say": "Maswali matano kutoka video za wiki hii. Tuone nani alikuwa makini.",
+          "visual": {
+            "kicker": "CHEMSHA BONGO YA WIKI",
+            "title": "Ulikuwa makini?"
+          }
+        },
+        {
+          "say": "La kwanza. Microwave inapasha chakula kwa kufanya kitu fulani kitikisike. Ni nini?",
+          "visual": {
+            "options": [
+              "Chembechembe za maji",
+              "Sahani",
+              "Hewa iliyo ndani"
+            ],
+            "question": "Microwave inapasha chakula kwa kutikisa nini?"
+          }
+        },
+        {
+          "say": "Ujumbe mfupi wa kwanza kabisa kutumwa duniani. Ulisema nini?",
+          "visual": {
+            "options": [
+              "Habari yako",
+              "Majaribio, majaribio",
+              "Merry Christmas"
+            ],
+            "question": "Ujumbe mfupi wa kwanza ulisema nini?"
+          }
+        },
+        {
+          "say": "Skrini yako ni kama umati wa watu wameshika taa ndogo. Ili ionyeshe weusi, kila taa inafanya nini?",
+          "visual": {
+            "options": [
+              "Inawaka nyeusi",
+              "Inazimika",
+              "Inafunikwa na pazia"
+            ],
+            "question": "Pikseli ya OLED inaonyeshaje weusi?"
+          }
+        },
+        {
+          "say": "Mwaka elfu moja mia nane arobaini na tatu, mtu alichapisha programu ya mashine isiyowahi kujengwa. Nani?",
+          "visual": {
+            "options": [
+              "Ada Lovelace",
+              "Roboti",
