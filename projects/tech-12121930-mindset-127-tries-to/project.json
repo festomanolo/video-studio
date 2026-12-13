@@ -82,3 +82,45 @@
           }
         ],
         "title": "What Every Failure Gave Him",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "It's like learning to ride a bike. Every wobble tells you how to lean.",
+      "visual": {
+        "items": [
+          {
+            "cue": "wobble",
+            "text": "You wobble"
+          },
+          {
+            "cue": "lean",
+            "text": "The wobble shows you how to lean"
+          }
+        ],
+        "title": "Like Riding a Bike",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "A failed try is information, not a verdict. Start badly, then improve step by step.",
+      "visual": {
+        "items": [
+          {
+            "cue": "verdict",
+            "text": "Not a verdict"
+          },
+          {
+            "cue": "badly",
+            "text": "Start badly"
+          },
+          {
+            "cue": "improve",
+            "text": "Improve one step at a time"
+          }
+        ],
+        "title": "Failure Is Information",
+        "type": "bullets"
+      }
+    },
+    {
