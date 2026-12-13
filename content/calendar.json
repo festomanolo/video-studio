@@ -1843,6 +1843,7 @@
       "id": "c0098",
       "job": "j1a271363616",
       "planned": true,
+      "project": "mix-12171200-did-you-know-fruit",
       "slot": "12:00",
       "status": "planned",
       "topic": "Did you know: fruit facts that sound wrong"
