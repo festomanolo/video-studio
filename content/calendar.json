@@ -1625,6 +1625,7 @@
       "hook": "Most of every video you watch is never actually sent.",
       "id": "c0084",
       "job": "j1a27134d16d",
+      "output": "projects/tech-12170730-how-video-is-squeezed/out/tech-12170730-how-video-is-squeezed.mp4",
       "planned": true,
       "project": "tech-12170730-how-video-is-squeezed",
       "slot": "07:30",
