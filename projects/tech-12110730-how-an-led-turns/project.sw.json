@@ -42,3 +42,48 @@
           }
         ],
         "title": "Ndani Ya Balbu",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Umeme unasukuma chembe ndogo, zinazoitwa elektroni, ziruke mpaka mdogo uliomo ndani.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "elektroni",
+            "id": "e",
+            "label": "Elektroni",
+            "sub": "chembe ndogo"
+          },
+          {
+            "cue": "ziruke",
+            "id": "jump",
+            "label": "Kuruka",
+            "sub": "zinavuka"
+          },
+          {
+            "cue": "mpaka",
+            "id": "border",
+            "label": "Mpaka Mdogo",
+            "sub": "ndani ya kitu hicho"
+          }
+        ],
+        "title": "Mruko Mkubwa",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kama mpira unaoshuka kutoka kwenye ngazi, kila moja inatoa nishati kama mwanga.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "mpira",
+            "id": "ball",
+            "label": "Mpira Unashuka",
+            "sub": "kutoka kwenye ngazi"
+          },
+          {
+            "cue": "nishati",
+            "id": "energy",
+            "label": "Nishati Inatoka",
+            "sub": "inaachiliwa"
