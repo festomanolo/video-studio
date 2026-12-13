@@ -1424,6 +1424,7 @@
       "format": "quiz recap",
       "hook": "Five questions from this week's videos. Let's see who was paying attention.",
       "id": "c0074",
+      "job": "j1a25f955ac9",
       "mode": "trend",
       "planned": true,
       "slot": "07:30",
