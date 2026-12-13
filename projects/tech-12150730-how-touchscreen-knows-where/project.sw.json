@@ -1,0 +1,42 @@
+{
+  "caption": "How your touchscreen knows where you tap. #touchscreen #howitworks #smartphone #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12150730-how-touchscreen-knows-where-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "light curious electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Skrini yako inakuhisi, kwa sababu mwili wako una umeme kidogo.",
+      "visual": {
+        "kicker": "JINSI INAVYOFANYA KAZI",
+        "subtitle": "Jinsi skrini inavyojua umegusa wapi",
+        "title": "Una Umeme Kidogo",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Chini ya kioo kuna gridi ya vipande vidogo vya chuma, vyenye umeme hafifu.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "kioo",
+            "id": "glass",
+            "label": "Kioo",
+            "sub": "unachokigusa"
+          },
+          {
+            "cue": "gridi",
+            "id": "grid",
+            "label": "Gridi Ndogo Ya Chuma",
+            "sub": "mistari na safu"
+          },
+          {
+            "cue": "umeme",
+            "id": "field",
+            "label": "Umeme Hafifu",
+            "sub": "upo muda wote"
+          }
