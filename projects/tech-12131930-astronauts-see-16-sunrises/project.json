@@ -84,3 +84,46 @@
             "cue": "sunsets",
             "text": "About 16 sunsets"
           }
+        ],
+        "title": "Every 24 Hours",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "People have lived aboard nonstop since November two thousand. Look up and you might spot it.",
+      "visual": {
+        "items": [
+          {
+            "cue": "lived",
+            "text": "Lived aboard nonstop since November 2000"
+          },
+          {
+            "cue": "spot",
+            "text": "Often visible as a bright moving dot"
+          }
+        ],
+        "title": "Home In The Sky",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Look up: that bright dot is someone's home. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Look Up",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "The station circles the Earth so fast that sunrise comes round again and again.\nYou can often spot it from the ground as a bright moving dot.\nWould you get tired of sunrises, or never?",
+    "card": {
+      "bottom": "The space station circles the Earth about every 90 minutes.",
+      "top": "Astronauts see about 16 sunrises every single day."
+    },
+    "hashtags": [
+      "#spacestation",
+      "#astronauts",
+      "#sunrise",
+      "#spacefacts",
+      "#everydaytech"
