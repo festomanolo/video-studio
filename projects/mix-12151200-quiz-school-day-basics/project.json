@@ -88,3 +88,48 @@
         "countdown": 3,
         "options": [
           "Canada",
+          "Brazil",
+          "Vatican City",
+          "Australia"
+        ],
+        "question": "Smallest country in the world?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "So, a perfect five? Or did one slip past you? Tell us your score in the comments.",
+      "visual": {
+        "cta": "Comment your score out of 5 👇",
+        "title": "WHAT'S YOUR SCORE?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Planets, plants, animals, boiling water and one tiny country.\nOne right answer each and a three-second countdown.\nHow many did you get out of five?",
+    "hashtags": [
+      "#schoolquiz",
+      "#generalknowledge",
+      "#quiztime",
+      "#triviachallenge"
+    ],
+    "hook": "Five questions you answered at school. Can you still get all five without a single slip?",
+    "ytDescription": "Five quick school-day questions about planets, plants, animals, water and the smallest country in the world. Comment your score, then watch our next quiz Short to keep your streak going.",
+    "ytTags": [
+      "school quiz",
+      "general knowledge quiz",
+      "easy trivia questions",
+      "biggest planet quiz",
+      "smallest country in the world",
+      "quick quiz shorts"
+    ],
+    "ytTitle": "5 Easy School Questions: Can You Still Get All Five?"
+  },
+  "style": "bold",
+  "template": "quiz",
+  "theme": "blueprint",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
