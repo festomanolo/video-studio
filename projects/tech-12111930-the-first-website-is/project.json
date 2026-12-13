@@ -212,3 +212,46 @@
             "label": "Aprili: programu za Web zawa bure",
             "sub": "kwa kila mtu"
           }
+        },
+        {
+          "say": "Mvumbuzi wake sasa ni Sir Tim, na CERN imeirudisha tovuti ile ya kwanza.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Sir",
+                "text": "Atunukiwa heshima: Sir Tim"
+              },
+              {
+                "cue": "imeirudisha",
+                "text": "Tovuti ya kwanza imerudishwa"
+              }
+            ],
+            "title": "Hadithi inaendelea"
+          }
+        },
+        {
+          "say": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Shiriki wazo lako"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Iliingia hewani mwaka 1991 kueleza Web ni nini na jinsi ya kuitumia.\nWewe unakumbuka tovuti gani ya kwanza kuitembelea?",
+        "hashtags": [
+          "#TovutiYaKwanza",
+          "#HistoriaYaTeknolojia",
+          "#TimBernersLee",
+          "#CERN",
+          "#Teknolojia"
+        ],
+        "hook": "Tovuti ya kwanza duniani haijapotea. Bado unaweza kuingia leo."
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
