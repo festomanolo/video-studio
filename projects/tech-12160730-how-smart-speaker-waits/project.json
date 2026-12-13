@@ -112,3 +112,32 @@
     },
     {
       "say": "So most of the time, it just waits, quietly, for its name.",
+      "visual": {
+        "kicker": "THE WHOLE TRICK",
+        "subtitle": "Quiet patience, then a helpful answer",
+        "title": "It Simply Waits",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Quiet little helpers, always waiting for you. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Always Waiting For You",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "A small chip listens on the device itself, and is designed to send audio online only after its wake word.\nSeveral microphones even help it tell where you are standing.\nWhat do you ask your speaker most often?",
+    "card": {
+      "bottom": "A small chip waits for its name, and only then sends your question online.",
+      "top": "Your smart speaker is listening for just one word."
+    },
+    "hashtags": [
+      "#smartspeaker",
+      "#wakeword",
+      "#howitworks",
+      "#voiceassistant",
+      "#everydaytech"
+    ],
