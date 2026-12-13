@@ -37,7 +37,9 @@
       "status": "scheduled"
     },
     "youtube-faceless": {
-      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
+      "caption": "Five quick school-day questions about planets, plants, animals, water and the smallest country in the world. Comment your score, then watch our next quiz Short to keep your streak going.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#schoolquiz #generalknowledge #quiztime #triviachallenge #quiz #Shorts",
+      "channel": "@the-templars",
+      "date": "2026-12-15T15:00:00Z",
       "id": "youtube-faceless",
       "platform": "youtube",
       "status": "error"
