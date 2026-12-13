@@ -37,3 +37,43 @@
       "hold": 7.0,
       "say": "My bread finally joined a gym. Now it's on a roll. And it never skips loaf day.",
       "visual": {
+        "imageQuery": "fresh bread loaf bakery",
+        "label": "PUN 2 OF 5",
+        "text": "Bread Joined A Gym",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 6.5,
+      "say": "Why did the lemon call a lawyer? It was sick of being squeezed for answers.",
+      "visual": {
+        "imageQuery": "lemons yellow fruit",
+        "label": "PUN 3 OF 5",
+        "text": "The Lemon Called A Lawyer",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 7.0,
+      "say": "A carrot asked a potato for life advice. The potato said, just keep your eyes open.",
+      "visual": {
+        "imageQuery": "potatoes carrots vegetables",
+        "label": "PUN 4 OF 5",
+        "text": "Life Advice From A Potato",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 6.5,
+      "say": "My lasagna tells the best stories. They just have way too many layers.",
+      "visual": {
+        "imageQuery": "lasagna pasta dish",
+        "label": "PUN 5 OF 5",
+        "text": "Lasagna Tells Stories",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 5.5,
+      "say": "Okay, your turn. Drop your cheesiest food pun in the comments. We can take it.",
+      "visual": {
