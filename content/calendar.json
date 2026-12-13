@@ -1624,6 +1624,48 @@
       "channel": "tech",
       "date": "2026-12-18",
       "facts": "The back of a smartwatch has green LEDs and a light sensor. Blood absorbs green light, and there is more blood in your wrist at each heartbeat, so the sensor sees the light dim and brighten with your pulse. It measures this many times each second and counts the beats. Moving a lot or a loose strap can make it less accurate.",
+      "format": "how it works",
+      "hook": "Your watch flashes green light into your wrist to read your pulse.",
+      "id": "c0086",
+      "planned": true,
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "How a smartwatch counts your heartbeat"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-18",
+      "facts": "Voyager 1 was launched in 1977. It is the farthest human-made object and has been in interstellar space since 2012. Radio signals travel at the speed of light; light from the Moon takes about 1.3 seconds to reach Earth, but a signal from Voyager 1 takes more than 20 hours. It is powered by a plutonium power source, not solar panels. It is still sending data. Inspiring idea: something built decades ago still works.",
+      "format": "mind-blowing scale",
+      "hook": "One spacecraft is so far away that its signal takes about a day to reach us.",
+      "id": "c0087",
+      "planned": true,
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "Voyager 1: a call that takes a day to arrive"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-19",
+      "facts": "Bluetooth is named after Harald Bluetooth (Harald Gormsson), a Danish king in the 10th century, known for uniting Danish tribes. Bluetooth technology joins devices together, and it uses radio waves at about 2.4 gigahertz. The Bluetooth logo combines two Viking letters (runes) that are his initials. Earbuds and phone pair with each other by sharing a code, then talk by radio over a short range.",
+      "format": "how it works",
+      "hook": "Your wireless earbuds are named after a king from 1,000 years ago.",
+      "id": "c0088",
+      "planned": true,
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "Why Bluetooth is named after a Viking king"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-19",
+      "facts": "Margaret Hamilton led the software team at MIT for the Apollo missions. On 20 July 1969, during the Apollo 11 descent, the computer showed alarms coded 1201 and 1202 because it was overloaded. Her team had designed the software to drop less important jobs and keep the vital ones, so the landing could go ahead. She received the Presidential Medal of Freedom in 2016. Inspiring idea: plan for things going wrong and you stay calm when they do.",
+      "format": "mindset (you can do this too)",
+      "hook": "Minutes before the Moon landing, the computer started screaming alarms.",
+      "id": "c0089",
+      "planned": true,
+      "slot": "19:30",
+      "status": "planned",
     }
   ],
   "next": 78
