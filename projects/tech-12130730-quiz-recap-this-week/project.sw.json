@@ -41,3 +41,47 @@
         "answer": 2,
         "countdown": 3,
         "options": [
+          "Habari yako",
+          "Majaribio, majaribio",
+          "Merry Christmas"
+        ],
+        "question": "Ujumbe mfupi wa kwanza ulisema nini?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Skrini yako ni kama umati wa watu wameshika taa ndogo. Ili ionyeshe weusi, kila taa inafanya nini?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "Inawaka nyeusi",
+          "Inazimika",
+          "Inafunikwa na pazia"
+        ],
+        "question": "Pikseli ya OLED inaonyeshaje weusi?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Mwaka elfu moja mia nane arobaini na tatu, mtu alichapisha programu ya mashine isiyowahi kujengwa. Nani?",
+      "visual": {
+        "answer": 0,
+        "countdown": 3,
+        "options": [
+          "Ada Lovelace",
+          "Roboti",
+          "Hakuna, ni hadithi tu"
+        ],
+        "question": "1843: nani alichapisha programu ya mashine isiyowahi kujengwa?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "La mwisho. Large Hadron Collider ni pete kubwa sana. Inazunguka umbali gani?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "Mita 27",
+          "Kilomita 27",
