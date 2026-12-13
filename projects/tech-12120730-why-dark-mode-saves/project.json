@@ -84,3 +84,47 @@
         },
         "right": {
           "items": [
+            "Every pixel makes its own light",
+            "Black pixels switch off"
+          ],
+          "title": "OLED"
+        },
+        "title": "Two Kinds Of Screen",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "It stays on even behind black pixels, so dark mode saves little there.",
+      "visual": {
+        "items": [
+          {
+            "cue": "stays",
+            "text": "Backlight stays on"
+          },
+          {
+            "cue": "little",
+            "text": "Dark mode saves little"
+          }
+        ],
+        "title": "The Floodlight Never Sleeps",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "How much you save depends on your brightness, and how much screen is dark.",
+      "visual": {
+        "items": [
+          {
+            "cue": "brightness",
+            "text": "Screen brightness"
+          },
+          {
+            "cue": "dark",
+            "text": "How much of the screen is dark"
+          }
+        ],
+        "title": "It Depends",
+        "type": "bullets"
+      }
+    },
+    {
