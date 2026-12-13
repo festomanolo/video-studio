@@ -85,3 +85,47 @@
         "options": [
           "Mita 27",
           "Kilomita 27",
+          "Sentimita 27"
+        ],
+        "question": "Pete ya Large Hadron Collider inazunguka umbali gani?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Hesabu majibu uliyopata, kisha andika alama zako kati ya tano kwenye komenti.",
+      "visual": {
+        "label": "maswali",
+        "sub": "Andika alama zako kwenye komenti",
+        "type": "stat",
+        "value": "5"
+      }
+    },
+    {
+      "say": "Maajabu haya unayatumia kila siku. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Maajabu ya kila siku",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Microwave, ujumbe mfupi wa kwanza, skrini nyeusi, programu ya mwaka 1843 na pete kubwa sana.\nMajibu yote yamejificha kwenye teknolojia unayoitumia kila siku.\nUmepata mangapi kati ya matano?",
+    "hashtags": [
+      "#chemshabongo",
+      "#teknolojia",
+      "#microwave",
+      "#simu",
+      "#maarifa"
+    ],
+    "hook": "Maswali matano kutoka video za wiki hii. Walioangalia kwa makini tu ndio watapata yote."
+  },
+  "style": "bold",
+  "theme": "neon",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2
+  }
+}
