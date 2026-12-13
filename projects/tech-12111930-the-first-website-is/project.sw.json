@@ -43,3 +43,49 @@
         "nodes": [
           {
             "cue": "tovuti",
+            "id": "site",
+            "label": "Tovuti ya kwanza"
+          },
+          {
+            "cue": "hewani",
+            "id": "online",
+            "label": "Hewani"
+          },
+          {
+            "cue": "info",
+            "id": "address",
+            "label": "info.cern.ch",
+            "sub": "anwani yake"
+          }
+        ],
+        "title": "1991: inaingia hewani",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Ilikuwa kama kijitabu cha maelekezo ndani ya boksi, lakini cha Web yenyewe.",
+      "visual": {
+        "items": [
+          {
+            "cue": "kijitabu",
+            "text": "Web ni nini"
+          },
+          {
+            "cue": "Web",
+            "text": "Jinsi ya kuitumia"
+          }
+        ],
+        "title": "Maelekezo ya Web",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kisha Aprili mwaka tisini na tatu, CERN ikaruhusu kila mtu atumie programu za Web bure.",
+      "visual": {
+        "label": "Aprili: programu za Web zawa bure",
+        "sub": "kwa kila mtu",
+        "type": "stat",
+        "value": "1993"
+      }
+    },
+    {
