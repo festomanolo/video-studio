@@ -1582,6 +1582,48 @@
       "planned": true,
       "slot": "07:30",
       "status": "planned",
+      "topic": "How a smart speaker waits for its name"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-16",
+      "facts": "On 26 June 1974, at a supermarket in Troy, Ohio, a pack of Wrigley's chewing gum became the first product scanned with a barcode. The scanner reads the pattern of black and white bars by how much light bounces back. Barcodes made checkouts faster and stock counting easier. Inspiring idea: a small idea in one shop changed shopping everywhere.",
+      "format": "history of tech",
+      "hook": "The first thing ever scanned at a checkout was chewing gum.",
+      "id": "c0083",
+      "planned": true,
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "The first barcode scan was a pack of gum"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-17",
+      "facts": "Video is a fast series of pictures. Compression sends one full picture, then mostly only what changed between pictures, such as a moving ball, while the still background is reused. Compression can often shrink video by 100 times or more. Without it, streaming would need far more internet speed.",
+      "format": "how it works",
+      "hook": "Most of every video you watch is never actually sent.",
+      "id": "c0084",
+      "planned": true,
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "How a video is squeezed small enough to stream"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-17",
+      "facts": "On 5 December 2022 the National Ignition Facility in California fired 192 lasers at a tiny fuel capsule and got fusion ignition. The lasers delivered about 2.05 megajoules to the target and the fusion released about 3.15 megajoules: the first time a lab fusion experiment gave out more energy than the laser energy put in. This does not count the energy needed to run the lasers, so it is not yet a power plant. The Sun makes its light by fusion. Inspiring idea: decades of patient work can pay off.",
+      "format": "future",
+      "hook": "Scientists just copied the Sun inside a lab.",
+      "id": "c0085",
+      "planned": true,
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "Fusion: a lab made more energy than the lasers put in"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-18",
+      "facts": "The back of a smartwatch has green LEDs and a light sensor. Blood absorbs green light, and there is more blood in your wrist at each heartbeat, so the sensor sees the light dim and brighten with your pulse. It measures this many times each second and counts the beats. Moving a lot or a loose strap can make it less accurate.",
     }
   ],
   "next": 78
