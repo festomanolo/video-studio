@@ -43,3 +43,48 @@
         "countdown": 3,
         "options": [
           "Carbon dioxide",
+          "Helium",
+          "Neon",
+          "Chlorine"
+        ],
+        "question": "Which gas do plants take in from the air?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Now look up again, but not as far. Which is the tallest animal on land?",
+      "visual": {
+        "answer": 3,
+        "countdown": 3,
+        "options": [
+          "Zebra",
+          "Rabbit",
+          "Penguin",
+          "Giraffe"
+        ],
+        "question": "Tallest animal on land?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Into the kitchen. At sea level, at what temperature in degrees Celsius does water boil?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "0 °C",
+          "100 °C",
+          "25 °C",
+          "500 °C"
+        ],
+        "question": "Water boils at sea level at...",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Last one, and it's tiny. Which is the smallest country in the world?",
+      "visual": {
+        "answer": 2,
+        "countdown": 3,
+        "options": [
+          "Canada",
