@@ -1,0 +1,39 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "colorful fresh food market",
+  "caption": "Five brand-new food puns, each one cheesier than the last. What's your best food pun? Drop it below. #foodpuns #punny #cleanjokes #foodhumor #dadjokes",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12131200-food-puns-that-are",
+  "mode": "trend",
+  "music": {
+    "query": "playful quirky ukulele",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "hold": 2.8,
+      "say": "Warning: these jokes are extremely cheesy.",
+      "visual": {
+        "emoji": "🧀",
+        "fx": "focus-lines",
+        "text": "EXTREMELY CHEESY JOKES",
+        "type": "hook"
+      }
+    },
+    {
+      "hold": 6.5,
+      "say": "Why does cheese hate group photos? Everyone keeps telling it what to say.",
+      "visual": {
+        "imageQuery": "cheese board wedge",
+        "label": "PUN 1 OF 5",
+        "text": "Cheese Hates Group Photos",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 7.0,
+      "say": "My bread finally joined a gym. Now it's on a roll. And it never skips loaf day.",
+      "visual": {
