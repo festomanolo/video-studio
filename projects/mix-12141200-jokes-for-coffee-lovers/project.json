@@ -78,3 +78,44 @@
         "imageQuery": "coffee mug",
         "label": "The promise",
         "text": "Just one cup a day",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Oh, and my secret? The coffee spilled it before lunch. So, what's your order? Tell us in the comments. We won't spill.",
+      "visual": {
+        "cta": "Tell us in the comments 👇",
+        "title": "What's your coffee order?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Six fresh jokes for anyone who can't talk before the first sip.\nStay for the end. The secret gets out.\nWhat's your coffee order, and what does it say about you?",
+    "hashtags": [
+      "#coffeejokes",
+      "#coffeelovers",
+      "#coffeehumor",
+      "#morningmood",
+      "#cleanjokes"
+    ],
+    "hook": "I told my coffee a secret. Wait until you hear what it did with it.",
+    "ytDescription": "Six original, family-friendly jokes about alarms, baristas, decaf and that one cup you promised to stop at. Watch next: more clean jokes and quizzes on the channel.",
+    "ytTags": [
+      "coffee jokes",
+      "jokes for coffee lovers",
+      "morning jokes",
+      "clean jokes",
+      "barista jokes",
+      "decaf jokes",
+      "family friendly jokes"
+    ],
+    "ytTitle": "I Told My Coffee a Secret (Jokes for Coffee Lovers)"
+  },
+  "style": "bold",
+  "theme": "cream",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
