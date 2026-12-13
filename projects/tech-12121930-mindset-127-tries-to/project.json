@@ -40,3 +40,45 @@
     {
       "say": "Version one didn't work. Neither did version two, or the one after.",
       "visual": {
+        "items": [
+          {
+            "cue": "one",
+            "text": "Version one: failed"
+          },
+          {
+            "cue": "two",
+            "text": "Version two: failed"
+          },
+          {
+            "cue": "after",
+            "text": "The next one: failed"
+          }
+        ],
+        "title": "Try, Try Again",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "But each failed version taught him one small thing to change.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "failed",
+            "id": "fail",
+            "label": "Fail",
+            "sub": "this version breaks"
+          },
+          {
+            "cue": "taught",
+            "id": "learn",
+            "label": "Learn",
+            "sub": "see why it broke"
+          },
+          {
+            "cue": "change",
+            "id": "change",
+            "label": "Change",
+            "sub": "fix one small thing"
+          }
+        ],
+        "title": "What Every Failure Gave Him",
