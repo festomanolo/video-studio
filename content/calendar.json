@@ -1826,6 +1826,8 @@
       "output": "projects/mix-12162100-the-christmas-truce-of/out/mix-12162100-the-christmas-truce-of.mp4",
       "planned": true,
       "project": "mix-12162100-the-christmas-truce-of",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "The Christmas Truce of 1914"
