@@ -37,3 +37,42 @@
         "type": "scene3d"
       }
     },
+    {
+      "say": "Toleo la kwanza halikufanya kazi. Wala la pili, wala lililofuata.",
+      "visual": {
+        "items": [
+          {
+            "cue": "kwanza",
+            "text": "Toleo la kwanza: limeshindwa"
+          },
+          {
+            "cue": "pili",
+            "text": "Toleo la pili: limeshindwa"
+          },
+          {
+            "cue": "lililofuata",
+            "text": "Lililofuata: limeshindwa"
+          }
+        ],
+        "title": "Jaribu Tena na Tena",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Lakini kila toleo lililoshindwa lilimfundisha jambo moja dogo la kubadilisha.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "lililoshindwa",
+            "id": "fail",
+            "label": "Shindwa",
+            "sub": "toleo hili linaharibika"
+          },
+          {
+            "cue": "lilimfundisha",
+            "id": "learn",
+            "label": "Jifunze",
+            "sub": "ona kwa nini limeharibika"
+          },
+          {
+            "cue": "kubadilisha",
