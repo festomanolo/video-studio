@@ -1,0 +1,43 @@
+{
+  "caption": "Astronauts see 16 sunrises a day. #space #iss #sunrise #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12131930-astronauts-see-16-sunrises",
+  "mode": "explainer",
+  "music": {
+    "query": "warm hopeful ambient cinematic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Astronauts on the space station see about 16 sunrises every day.",
+      "visual": {
+        "kicker": "MIND-BLOWING SCALE",
+        "subtitle": "Life on the space station",
+        "title": "16 Sunrises A Day",
+        "type": "title"
+      }
+    },
+    {
+      "say": "That's because the station circles our whole planet, about four hundred kilometres up.",
+      "visual": {
+        "kicker": "ABOUT 400 KILOMETRES UP",
+        "preset": "globe",
+        "title": "Circling Earth",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "It zooms along at about twenty eight thousand kilometres every hour.",
+      "visual": {
+        "label": "kilometres every hour",
+        "sub": "the speed of the space station",
+        "type": "stat",
+        "value": "28,000"
+      }
+    },
+    {
+      "say": "One full lap around the Earth takes only about ninety minutes.",
+      "visual": {
+        "label": "minutes for one lap",
+        "sub": "all the way around the Earth",
