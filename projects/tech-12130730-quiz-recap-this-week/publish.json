@@ -30,3 +30,35 @@
       "result": [
         {
           "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxhi5pdd0000tl0x8pddnyd4"
+        }
+      ],
+      "scheduledAt": 1796903851.79813,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "instagram-owner-sw": {
+      "caption": "Maswali matano kutoka video za wiki hii. Walioangalia kwa makini tu ndio watapata yote.\n\nMicrowave, ujumbe mfupi wa kwanza, skrini nyeusi, programu ya mwaka 1843 na pete kubwa sana. Majibu yote yamejificha kwenye teknolojia unayoitumia kila siku. Umepata mangapi kati ya matano?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#chemshabongo #teknolojia #microwave #simu #EverydayTechMagic\n\nCredits:\nimage \"78c8be98-877a-4852-8796-54bddd86fd58\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/5955606/free-public-domain-cc0-photo",
+      "channel": "_festomanolo",
+      "date": "2026-12-14T04:30:00Z",
+      "id": "instagram-owner-sw",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxhi7dgp0001tl0x6lam7xv9"
+        }
+      ],
+      "scheduledAt": 1796903929.468728,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
