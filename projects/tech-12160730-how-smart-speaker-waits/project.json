@@ -83,3 +83,32 @@
             "label": "Name Heard",
             "sub": "the wake word"
           },
+          {
+            "cue": "text",
+            "id": "text",
+            "label": "Question Becomes Text",
+            "sub": "written words"
+          },
+          {
+            "cue": "sent",
+            "id": "sent",
+            "label": "Sent Online",
+            "sub": "only now"
+          }
+        ],
+        "title": "After The Magic Word",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Computers far away work out the answer, then your speaker says it back.",
+      "visual": {
+        "kicker": "FAR AWAY",
+        "preset": "globe",
+        "subtitle": "They find the answer, your speaker says it",
+        "title": "Computers Far Away",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "So most of the time, it just waits, quietly, for its name.",
