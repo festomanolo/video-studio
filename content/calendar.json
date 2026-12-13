@@ -1350,6 +1350,7 @@
       "tries": 1
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-12",
       "engine": "studio",
