@@ -1364,6 +1364,9 @@
       "notes": "Keep the numbers as Dyson's own account ('he says').",
       "output": "projects/tech-12121930-mindset-127-tries-to/out/tech-12121930-mindset-127-tries-to.mp4",
       "planned": true,
+      "project": "tech-12121930-mindset-127-tries-to",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "planned",
       "topic": "Mindset: 5,127 tries to get one thing right"
