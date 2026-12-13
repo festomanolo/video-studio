@@ -258,3 +258,47 @@
               }
             ],
             "title": "Taa Kubwa Haizimi"
+          }
+        },
+        {
+          "say": "Unachookoa kinategemea mwangaza wa skrini, na kiasi cha skrini kilicho cheusi.",
+          "visual": {
+            "items": [
+              {
+                "cue": "mwangaza",
+                "text": "Mwangaza wa skrini"
+              },
+              {
+                "cue": "cheusi",
+                "text": "Kiasi cha skrini kilicho cheusi"
+              }
+            ],
+            "title": "Inategemea"
+          }
+        },
+        {
+          "say": "Wakati mwingine wazo zuri ni kuzima tu. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Zima, Okoa Zaidi"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Pikseli za OLED zinatoa mwanga wake, kwa hiyo nyeusi zinajizima tu.\nSkrini za zamani za LCD zina taa moja nyuma inayowaka muda wote, kwa hiyo dark mode inaokoa kidogo.\nWewe unatumia dark mode kwenye simu yako?",
+        "hashtags": [
+          "#darkmode",
+          "#betri",
+          "#simu",
+          "#teknolojia",
+          "#jifunze"
+        ],
+        "hook": "Kwenye simu nyingi, pikseli nyeusi ni pikseli iliyozimwa. Hii ndiyo sababu inaokoa betri."
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
