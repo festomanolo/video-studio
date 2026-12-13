@@ -1415,6 +1415,7 @@
       "topic": "The Halifax Explosion and the Christmas tree that says thank you"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-13",
       "engine": "studio",
