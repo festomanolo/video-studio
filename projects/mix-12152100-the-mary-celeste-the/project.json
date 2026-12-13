@@ -22,3 +22,15 @@
       }
     },
     {
+      "say": "She was the Mary Celeste, a merchant ship. In November 1872 she left New York, heading for Genoa, Italy.",
+      "visual": {
+        "kicker": "HIDDEN HISTORY",
+        "subtitle": "New York to Genoa, November 1872",
+        "title": "The Mary Celeste",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Ten people sailed on her: Captain Benjamin Briggs, his wife, their two-year-old daughter, and seven crew.",
+      "visual": {
+        "label": "people aboard",
