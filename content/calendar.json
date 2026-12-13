@@ -1595,6 +1595,7 @@
       "topic": "How a smart speaker waits for its name"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-16",
       "engine": "studio",
