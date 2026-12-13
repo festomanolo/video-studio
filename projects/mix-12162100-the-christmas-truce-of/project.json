@@ -1,0 +1,34 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "snowy winter field dusk fog",
+  "caption": "On Christmas 1914, enemy soldiers stopped fighting for a short time along parts of the Western Front. What do you think they said to each other? #christmastruce #hiddenhistory #ww1 #historyfacts #minidocumentary",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12162100-the-christmas-truce-of",
+  "mode": "trend",
+  "music": {
+    "query": "calm ambient piano winter",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "On Christmas 1914, enemy soldiers put down their guns and sang together.",
+      "visual": {
+        "emoji": "🎄",
+        "text": "ENEMIES. SINGING. TOGETHER.",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "World War One had begun that summer. By Christmas, in several places along the Western Front, British and German soldiers simply stopped fighting.",
+      "visual": {
+        "imageQuery": "world war one trench winter",
+        "label": "HIDDEN HISTORY · 1914",
+        "text": "The Guns Went Quiet in Several Places",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "They sang carols. They swapped small gifts. For a short while, there was calm.",
