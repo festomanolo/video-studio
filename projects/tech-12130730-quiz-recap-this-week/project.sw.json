@@ -1,0 +1,43 @@
+{
+  "avatar": {
+    "style": "video"
+  },
+  "backgroundQuery": "colorful neon lights abstract",
+  "caption": "Five questions from this week's videos. How many did you get? #techquiz #everydaytech #oled #adalovelace #microwave",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12130730-quiz-recap-this-week-sw",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat playful quiz",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Maswali matano kutoka video za wiki hii. Tuone nani alikuwa makini.",
+      "visual": {
+        "kicker": "CHEMSHA BONGO YA WIKI",
+        "title": "Ulikuwa makini?",
+        "type": "title"
+      }
+    },
+    {
+      "say": "La kwanza. Microwave inapasha chakula kwa kufanya kitu fulani kitikisike. Ni nini?",
+      "visual": {
+        "answer": 0,
+        "countdown": 3,
+        "options": [
+          "Chembechembe za maji",
+          "Sahani",
+          "Hewa iliyo ndani"
+        ],
+        "question": "Microwave inapasha chakula kwa kutikisa nini?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Ujumbe mfupi wa kwanza kabisa kutumwa duniani. Ulisema nini?",
+      "visual": {
+        "answer": 2,
+        "countdown": 3,
+        "options": [
