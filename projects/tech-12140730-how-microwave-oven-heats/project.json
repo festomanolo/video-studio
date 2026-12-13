@@ -130,3 +130,47 @@
     },
     {
       "say": "A melted snack changed how we cook. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Stay Curious About Small Surprises",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Invisible radio waves make the water in your food wiggle back and forth.\nAll that wiggling makes heat. No water, not much heat.\nWhat's the one food you always reheat in the microwave?",
+    "card": {
+      "bottom": "Its waves make the water in your food wiggle, and the wiggling makes heat.",
+      "top": "A melted chocolate bar gave us the microwave oven."
+    },
+    "hashtags": [
+      "#microwave",
+      "#percyspencer",
+      "#foodscience",
+      "#howitworks",
+      "#everydaytech"
+    ],
+    "hook": "A chocolate bar melting in a pocket gave us the microwave oven. So what melted it?",
+    "ytDescription": "In 1945 a chocolate bar melted in Percy Spencer's pocket near radar equipment, and it led to the microwave oven. Here is how invisible radio waves make the water in your food wiggle and heat up. Follow for the next piece of magic hiding in your everyday tech.",
+    "ytTags": [
+      "how a microwave works",
+      "microwave oven explained",
+      "percy spencer",
+      "who invented the microwave",
+      "radio waves",
+      "food science",
+      "everyday tech"
+    ],
+    "ytTitle": "How a Microwave Heats Your Food (It Began With Melted Chocolate)"
+  },
+  "style": "clean",
+  "theme": "cream",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Chokoleti iliyoyeyuka mfukoni ndiyo iliyotuletea oveni ya microwave.",
+          "visual": {
+            "kicker": "JINSI INAVYOFANYA KAZI",
+            "subtitle": "Jinsi microwave inavyopasha chakula chako",
+            "title": "Chokoleti Iliyoleta Microwave"
