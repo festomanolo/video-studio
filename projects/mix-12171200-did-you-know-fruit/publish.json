@@ -54,3 +54,59 @@
       "settings": {
         "selfDeclaredMadeForKids": "no",
         "tags": [
+          {
+            "label": "did you know",
+            "value": "did you know"
+          },
+          {
+            "label": "fruit facts",
+            "value": "fruit facts"
+          },
+          {
+            "label": "is a banana a berry",
+            "value": "is a banana a berry"
+          },
+          {
+            "label": "strawberry not a berry",
+            "value": "strawberry not a berry"
+          },
+          {
+            "label": "botany facts",
+            "value": "botany facts"
+          },
+          {
+            "label": "fun facts",
+            "value": "fun facts"
+          },
+          {
+            "label": "fruitfacts",
+            "value": "fruitfacts"
+          },
+          {
+            "label": "didyouknow",
+            "value": "didyouknow"
+          },
+          {
+            "label": "botany",
+            "value": "botany"
+          },
+          {
+            "label": "berries",
+            "value": "berries"
+          },
+          {
+            "label": "funfacts",
+            "value": "funfacts"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "A Banana Is a Berry, but a Strawberry Isn't? Fruit Facts That Sound Wrong #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
