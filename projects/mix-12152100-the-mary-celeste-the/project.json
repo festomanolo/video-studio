@@ -131,3 +131,16 @@
       "ghost ship",
       "dei gratia",
       "hidden history",
+      "maritime mystery",
+      "history myths",
+      "mini documentary"
+    ],
+    "ytTitle": "The Mary Celeste: The Ship Found With No One Aboard"
+  },
+  "style": "cinematic",
+  "theme": "ocean",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
