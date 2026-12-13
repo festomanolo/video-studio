@@ -107,3 +107,15 @@
       }
     },
     {
+      "say": "A ship that was fine, a lifeboat that was gone. Would you have stayed aboard?",
+      "visual": {
+        "cta": "Tell us in the comments",
+        "title": "Would you have stayed aboard?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "The Mary Celeste was seaworthy, her cargo mostly intact, but the lifeboat and all ten people were gone.\nMany experts think they left in fear of exploding alcohol fumes.\nWhat do you think happened to them?",
+    "hashtags": [
+      "#maryceleste",
