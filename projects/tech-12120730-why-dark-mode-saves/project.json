@@ -128,3 +128,46 @@
       }
     },
     {
+      "say": "Sometimes the brightest idea is switching off. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Switch Off, Save More",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "OLED pixels make their own light, so black ones just turn off.\nOlder LCD screens keep one backlight on behind everything, so dark mode saves little there.\nDo you keep your phone in dark mode?",
+    "card": {
+      "bottom": "So dark mode can save battery on OLED screens, but saves little on LCD.",
+      "top": "On many phones, a black pixel is switched off."
+    },
+    "hashtags": [
+      "#darkmode",
+      "#oled",
+      "#batterytips",
+      "#howitworks",
+      "#everydaytech"
+    ],
+    "hook": "On many phones, a black pixel is a pixel that's switched off. Here's why that saves battery.",
+    "ytDescription": "On OLED screens a black pixel switches off, so dark mode can save battery; older LCD screens keep their backlight on, so it saves little. Follow for the next piece of magic hiding in your everyday tech.",
+    "ytTags": [
+      "dark mode battery",
+      "does dark mode save battery",
+      "oled vs lcd",
+      "oled screen explained",
+      "phone battery tips",
+      "everyday tech"
+    ],
+    "ytTitle": "Why Dark Mode Saves Battery (But Only On Some Phones)"
+  },
+  "style": "clean",
+  "theme": "charcoal",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Kwenye simu nyingi, pikseli nyeusi ni pikseli iliyozimwa.",
+          "visual": {
+            "kicker": "MAAJABU YA KILA SIKU",
+            "subtitle": "Kwa nini dark mode inaokoa betri kwenye simu fulani",
