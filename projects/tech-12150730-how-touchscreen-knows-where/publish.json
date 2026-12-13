@@ -1,0 +1,22 @@
+{
+  "account": "owner",
+  "attempts": 1,
+  "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500 | waiting for instagram-owner to be scheduled (this version posts at the same time)",
+  "nextAttempt": 1797163816.66867,
+  "queuedAt": 1797162868.93885,
+  "status": "retry",
+  "targets": {
+    "instagram-owner": {
+      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
+      "id": "instagram-owner",
+      "platform": "instagram",
+      "status": "error"
+    },
+    "instagram-owner-sw": {
+      "error": "waiting for instagram-owner to be scheduled (this version posts at the same time)",
+      "id": "instagram-owner-sw",
+      "platform": "instagram",
+      "status": "error"
+    }
+  }
+}
