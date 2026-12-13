@@ -1376,6 +1376,7 @@
       "channel": "mix",
       "date": "2026-12-12",
       "engine": "studio",
+      "error": null,
       "facts": "5 questions, one correct answer each, all answers different: 1) Largest ocean? Pacific Ocean. 2) Largest hot desert? Sahara. 3) Tallest mountain above sea level? Mount Everest. 4) Largest country by area? Russia. 5) Smallest country in the world? Vatican City. Give each question 3 options with only one correct; reveal after a short countdown; ask viewers to comment their score",
       "format": "quiz",
       "hook": "Five questions about the biggest things on Earth. Can you get all five?",
