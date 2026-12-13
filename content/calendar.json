@@ -1372,6 +1372,7 @@
       "topic": "Mindset: 5,127 tries to get one thing right"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-12",
       "engine": "studio",
