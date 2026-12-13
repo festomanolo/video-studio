@@ -124,3 +124,45 @@
       }
     },
     {
+      "say": "Your version one is allowed to fail. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Let Version One Fail",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "James Dyson says it took about five years and 5,127 prototypes to make his bagless vacuum work.\nEach failed version taught him one small thing to change.\nWhat's something you're still on version one of?",
+    "card": {
+      "bottom": "Every failed version is information, not a verdict. Start badly, improve.",
+      "top": "5,127 tries to build one machine that worked."
+    },
+    "hashtags": [
+      "#jamesdyson",
+      "#failforward",
+      "#growthmindset",
+      "#inventorstory",
+      "#everydaytech"
+    ],
+    "hook": "He says he built 5,127 versions of one machine before it worked. Here's what kept him going.",
+    "ytDescription": "James Dyson says he built 5,127 prototypes of his bagless vacuum cleaner over about five years, and each failure taught him one small thing to change. Watch next for the magic hiding in your everyday tech.",
+    "ytTags": [
+      "james dyson",
+      "5127 prototypes",
+      "growth mindset",
+      "fail forward",
+      "inventor story",
+      "never give up"
+    ],
+    "ytTitle": "5,127 Tries to Get One Machine Right (The Dyson Mindset)"
+  },
+  "style": "bold",
+  "theme": "ember",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Mvumbuzi mmoja alitengeneza mashine ile ile mara elfu tano mia moja ishirini na saba kabla haijafanya kazi.",
+          "visual": {
+            "kicker": "MTAZAMO",
