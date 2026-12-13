@@ -275,3 +275,50 @@
           "visual": {
             "kicker": "KWA NINI GLOVU HAZIFANYI KAZI",
             "subtitle": "Glovu za kawaida huzuia mguso wako",
+            "title": "Bila Umeme, Hakuna Mtikisiko"
+          }
+        },
+        {
+          "say": "Kijiti cha plastiki nacho hakifanyi kazi. Lakini glovu maalum zenye uzi unaopitisha umeme zinafanya kazi.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Kijiti",
+                "icon": "❌",
+                "text": "Kijiti cha plastiki: hakuna mtikisiko"
+              },
+              {
+                "cue": "maalum",
+                "icon": "✅",
+                "text": "Glovu zenye uzi unaopitisha umeme: zinafanya kazi"
+              }
+            ],
+            "title": "Kinachofanya Kazi, Kisichofanya"
+          }
+        },
+        {
+          "say": "Kila unapogusa, ni umeme wako mwenyewe unaozungumza. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Kila Mguso Ni Wewe"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Chini ya kioo kuna gridi ndogo yenye umeme hafifu.\nKidole chako kinaubadilisha sehemu moja, na simu inaipata sehemu hiyo.\nUmewahi kujaribu kugusa skrini kwa kitu gani cha ajabu?",
+        "hashtags": [
+          "#skrini",
+          "#simu",
+          "#teknolojia",
+          "#sayansi",
+          "#jifunze"
+        ],
+        "hook": "Skrini ya simu yako inakuhisi, kwa sababu una umeme kidogo. Kwa nini glovu zinaizuia?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
