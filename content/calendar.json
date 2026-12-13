@@ -1617,6 +1617,8 @@
     {
       "channel": "tech",
       "date": "2026-12-17",
+      "engine": "studio",
+      "error": null,
       "facts": "Video is a fast series of pictures. Compression sends one full picture, then mostly only what changed between pictures, such as a moving ball, while the still background is reused. Compression can often shrink video by 100 times or more. Without it, streaming would need far more internet speed.",
       "format": "how it works",
       "hook": "Most of every video you watch is never actually sent.",
