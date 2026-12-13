@@ -202,3 +202,106 @@
               {
                 "cue": "msimbo",
                 "id": "code",
+                "label": "Kwa Msimbo Pau",
+                "sub": "michirizi myeusi na myeupe"
+              }
+            ],
+            "title": "Chingamu Yaandika Historia"
+          }
+        },
+        {
+          "say": "Mashine husoma michirizi kwa kuangalia kiasi cha mwanga kinachorudi nyuma.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Mashine",
+                "id": "scanner",
+                "label": "Mashine Inamulika",
+                "sub": "juu ya michirizi"
+              },
+              {
+                "cue": "michirizi",
+                "id": "stripes",
+                "label": "Michirizi Myeusi Na Myeupe",
+                "sub": "msimbo pau"
+              },
+              {
+                "cue": "kinachorudi",
+                "id": "bounce",
+                "label": "Mwanga Unarudi",
+                "sub": "zaidi au kidogo"
+              }
+            ],
+            "title": "Mashine Inavyosoma"
+          }
+        },
+        {
+          "say": "Fikiria pundamilia chini ya tochi: michirizi myeupe hung'aa, myeusi hunyonya mwanga.",
+          "visual": {
+            "items": [
+              {
+                "cue": "myeupe",
+                "icon": "⚪",
+                "text": "Michirizi myeupe: mwanga unarudi"
+              },
+              {
+                "cue": "myeusi",
+                "icon": "⚫",
+                "text": "Michirizi myeusi: mwanga unanyonywa"
+              }
+            ],
+            "title": "Kama Pundamilia"
+          }
+        },
+        {
+          "say": "Malipo yakawa ya haraka, na kuhesabu bidhaa zilizo kwenye rafu ikawa rahisi zaidi.",
+          "visual": {
+            "items": [
+              {
+                "cue": "haraka",
+                "icon": "⚡",
+                "text": "Malipo ya haraka"
+              },
+              {
+                "cue": "kuhesabu",
+                "icon": "📦",
+                "text": "Kuhesabu bidhaa kwa urahisi"
+              }
+            ],
+            "title": "Nini Kilibadilika"
+          }
+        },
+        {
+          "say": "Wazo dogo, kwenye duka moja, lilibadilisha ununuzi kila mahali.",
+          "visual": {
+            "kicker": "KILA MAHALI",
+            "subtitle": "Duka moja lilibadilisha ununuzi kila mahali",
+            "title": "Wazo Dogo"
+          }
+        },
+        {
+          "say": "Mabadiliko makubwa huanza madogo. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Makubwa Huanza Madogo"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Kwenye duka dogo la Ohio, pakiti moja ya chingamu ilibadilisha jinsi dunia inavyonunua.\nMashine inasoma tu kiasi cha mwanga kinachorudi kutoka kwenye michirizi.\nKitu gani cha mwisho uliskani kwenye kaunta ya malipo?",
+        "hashtags": [
+          "#msimbopau",
+          "#historiayateknolojia",
+          "#teknolojia",
+          "#jifunze",
+          "#maajabu"
+        ],
+        "hook": "Kitu cha kwanza kuskaniwa dukani kilikuwa chingamu. Kwa nini chingamu?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
