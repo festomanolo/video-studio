@@ -72,3 +72,41 @@
           },
           {
             "label": "dad jokes",
+            "value": "dad jokes"
+          },
+          {
+            "label": "family friendly jokes",
+            "value": "family friendly jokes"
+          },
+          {
+            "label": "foodpuns",
+            "value": "foodpuns"
+          },
+          {
+            "label": "punny",
+            "value": "punny"
+          },
+          {
+            "label": "foodhumor",
+            "value": "foodhumor"
+          },
+          {
+            "label": "cleanjokes",
+            "value": "cleanjokes"
+          },
+          {
+            "label": "dadjokes",
+            "value": "dadjokes"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Food Puns That Are Way Too Cheesy #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
