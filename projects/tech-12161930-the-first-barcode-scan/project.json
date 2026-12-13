@@ -100,3 +100,105 @@
         "type": "bullets"
       }
     },
+    {
+      "say": "Checkouts got faster, and counting what's on the shelves became much easier.",
+      "visual": {
+        "items": [
+          {
+            "cue": "faster",
+            "icon": "⚡",
+            "text": "Faster checkouts"
+          },
+          {
+            "cue": "counting",
+            "icon": "📦",
+            "text": "Easier stock counting"
+          }
+        ],
+        "title": "What Changed",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "One small idea, in one shop, changed shopping everywhere.",
+      "visual": {
+        "kicker": "EVERYWHERE",
+        "preset": "globe",
+        "subtitle": "One shop changed shopping everywhere",
+        "title": "One Small Idea",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Big change can start tiny. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Big Change Starts Tiny",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "In a small Ohio supermarket, one pack of Wrigley's gum changed how the whole world shops.\nThe scanner just reads how much light bounces back from the stripes.\nWhat's the last thing you scanned at a checkout?",
+    "card": {
+      "bottom": "One small idea in one shop changed shopping everywhere.",
+      "top": "The first thing ever scanned at a checkout was chewing gum"
+    },
+    "hashtags": [
+      "#barcode",
+      "#techhistory",
+      "#wrigleys",
+      "#howitworks",
+      "#everydaytech"
+    ],
+    "hook": "The first thing ever scanned at a checkout was a pack of chewing gum. Why gum?",
+    "ytDescription": "A pack of Wrigley's gum became the first product ever scanned with a barcode, and one small idea changed shopping everywhere. Watch next: more magic hiding in everyday tech.",
+    "ytTags": [
+      "barcode",
+      "first barcode scan",
+      "history of technology",
+      "how barcodes work",
+      "Wrigley's gum",
+      "everyday tech"
+    ],
+    "ytTitle": "The First Barcode Scan Was a Pack of Chewing Gum"
+  },
+  "style": "editorial",
+  "theme": "wall",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Kitu cha kwanza kabisa kuskaniwa kwenye kaunta ya malipo kilikuwa chingamu.",
+          "visual": {
+            "kicker": "SKANI YA KWANZA",
+            "subtitle": "Kitu cha kwanza kuskaniwa kwenye kaunta",
+            "title": "Pakiti Ya Chingamu"
+          }
+        },
+        {
+          "say": "Ilitokea kwenye duka kubwa mjini Troy, Ohio, mwaka elfu moja mia tisa sabini na nne.",
+          "visual": {
+            "label": "mwaka wa skani ya kwanza",
+            "sub": "Troy, Ohio"
+          }
+        },
+        {
+          "say": "Pakiti ya chingamu za Wrigley's ikawa bidhaa ya kwanza kuskaniwa kwa msimbo pau.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Wrigley's",
+                "id": "gum",
+                "label": "Chingamu Za Wrigley's",
+                "sub": "pakiti moja ndogo"
+              },
+              {
+                "cue": "kuskaniwa",
+                "id": "scan",
+                "label": "Ya Kwanza Kuskaniwa",
+                "sub": "kwenye kaunta"
+              },
+              {
+                "cue": "msimbo",
+                "id": "code",
