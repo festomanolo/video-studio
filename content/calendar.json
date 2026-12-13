@@ -1470,6 +1470,9 @@
       "mode": "trend",
       "output": "projects/mix-12131200-food-puns-that-are/out/mix-12131200-food-puns-that-are.mp4",
       "planned": true,
+      "project": "mix-12131200-food-puns-that-are",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "planned",
       "topic": "Food puns that are just too cheesy"
