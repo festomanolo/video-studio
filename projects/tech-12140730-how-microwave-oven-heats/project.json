@@ -218,3 +218,47 @@
                 "cue": "mawimbi",
                 "icon": "🎵",
                 "text": "Mawimbi ni muziki"
+              },
+              {
+                "cue": "maji",
+                "icon": "💧",
+                "text": "Maji ni wacheza dansi"
+              }
+            ],
+            "title": "Dansi Ndani Ya Chakula"
+          }
+        },
+        {
+          "say": "Muziki ukipigwa, maji yanacheza huku na huko, na kucheza huko ndiko kunaleta joto.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "muziki",
+                "id": "waves",
+                "label": "Mawimbi Ya Redio",
+                "sub": "muziki"
+              },
+              {
+                "cue": "maji",
+                "id": "water",
+                "label": "Maji Yanacheza",
+                "sub": "wacheza dansi"
+              },
+              {
+                "cue": "joto",
+                "id": "heat",
+                "label": "Joto",
+                "sub": "chakula kinapata moto"
+              }
+            ],
+            "title": "Kucheza Kunaleta Joto"
+          }
+        },
+        {
+          "say": "Kitu kikavu, kisicho na maji, hakina wacheza dansi, kwa hiyo hakipati joto vizuri.",
+          "visual": {
+            "items": [
+              {
+                "cue": "kikavu",
+                "icon": "🏜️",
+                "text": "Kikavu: hakuna wacheza dansi"
