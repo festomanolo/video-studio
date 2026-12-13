@@ -1,0 +1,36 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "50dab02c-3d58-4106-b3be-f11cd34d4830",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Eent4pauvB.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "9f0a1156-4b1f-4f05-a3fd-30bd30b4365c",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/XsvYHkhpzO.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1796681679.255336,
+  "queuedAt": 1796681454.392823,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "One perfect gift or ten random ones? Your answer says more than you think.\n\nGifts, snow, winter food and a very full living room. Five holiday season picks, and every one costs you something. Which one did you argue with yourself about?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#wouldyourather #holidayseason #thisorthat #winterfun #familygames",
+      "channel": "florah_vista",
+      "date": "2026-12-12T17:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "20:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxdtvs0n0002tlyy2ls6sqru"
+        }
+      ],
+      "scheduledAt": 1796681679.0501,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
