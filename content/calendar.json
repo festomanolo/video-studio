@@ -1246,6 +1246,7 @@
       "topic": "The dancing plague of 1518"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-11",
       "engine": "studio",
