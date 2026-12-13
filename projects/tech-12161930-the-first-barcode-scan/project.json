@@ -1,0 +1,102 @@
+{
+  "caption": "The first thing ever scanned at a checkout was chewing gum. #barcode #techhistory #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12161930-the-first-barcode-scan",
+  "mode": "explainer",
+  "music": {
+    "query": "warm hopeful acoustic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The first thing ever scanned at a checkout was chewing gum.",
+      "visual": {
+        "kicker": "FIRST SCAN EVER",
+        "subtitle": "The first thing ever scanned at a checkout",
+        "title": "A Pack Of Gum",
+        "type": "title"
+      }
+    },
+    {
+      "say": "It happened in a supermarket in Troy, Ohio, in nineteen seventy-four.",
+      "visual": {
+        "label": "year of the first scan",
+        "sub": "Troy, Ohio",
+        "type": "stat",
+        "value": "1974"
+      }
+    },
+    {
+      "say": "A pack of Wrigley's gum became the first product ever scanned with a barcode.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "Wrigley's",
+            "id": "gum",
+            "label": "Wrigley's Gum",
+            "sub": "one small pack"
+          },
+          {
+            "cue": "scanned",
+            "id": "scan",
+            "label": "First Scanned",
+            "sub": "at the checkout"
+          },
+          {
+            "cue": "barcode",
+            "id": "code",
+            "label": "With A Barcode",
+            "sub": "black and white bars"
+          }
+        ],
+        "title": "Gum Makes History",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "The scanner reads the stripes by how much light bounces back.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "scanner",
+            "id": "scanner",
+            "label": "Scanner Shines Light",
+            "sub": "onto the bars"
+          },
+          {
+            "cue": "stripes",
+            "id": "stripes",
+            "label": "Black And White Bars",
+            "sub": "the barcode"
+          },
+          {
+            "cue": "bounces",
+            "id": "bounce",
+            "label": "Light Bounces Back",
+            "sub": "more or less"
+          }
+        ],
+        "title": "How A Scanner Reads",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Think of a zebra under a flashlight: white stripes glow back, black ones swallow the light.",
+      "visual": {
+        "items": [
+          {
+            "cue": "white",
+            "icon": "⚪",
+            "text": "White stripes: light bounces back"
+          },
+          {
+            "cue": "black",
+            "icon": "⚫",
+            "text": "Black stripes: light is swallowed"
+          }
+        ],
+        "title": "Like A Zebra",
+        "type": "bullets"
+      }
+    },
