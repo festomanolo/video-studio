@@ -1385,6 +1385,9 @@
       "mode": "trend",
       "output": "projects/mix-12121200-quiz-the-world-biggest/out/mix-12121200-quiz-the-world-biggest.mp4",
       "planned": true,
+      "project": "mix-12121200-quiz-the-world-biggest",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "planned",
       "topic": "Quiz: the world's biggest and smallest"
