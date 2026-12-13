@@ -1577,6 +1577,8 @@
     {
       "channel": "tech",
       "date": "2026-12-16",
+      "engine": "studio",
+      "error": null,
       "facts": "A smart speaker has a small chip that listens locally for its wake word. It is designed to send audio to the internet only after it hears that word. Several microphones help it work out which direction your voice comes from. After the wake word, your question is turned into text, answered by computers far away, and spoken back.",
       "format": "how it works",
       "hook": "Your smart speaker is listening for just one word.",
