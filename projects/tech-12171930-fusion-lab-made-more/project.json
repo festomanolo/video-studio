@@ -1,0 +1,150 @@
+{
+  "caption": "A lab got more energy out of fusion than its lasers put in. #fusion #fusionenergy #nationalignitionfacility #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12171930-fusion-lab-made-more",
+  "mode": "explainer",
+  "music": {
+    "query": "hopeful cinematic ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Scientists just copied the Sun inside a lab.",
+      "visual": {
+        "kicker": "FUSION",
+        "subtitle": "Scientists just copied it",
+        "title": "A Sun In A Lab",
+        "type": "title"
+      }
+    },
+    {
+      "say": "The Sun makes its light by fusion: tiny bits of fuel squeezed until they join.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "tiny",
+            "id": "fuel",
+            "label": "Tiny Bits Of Fuel"
+          },
+          {
+            "cue": "squeezed",
+            "id": "squeeze",
+            "label": "Squeezed Together"
+          },
+          {
+            "cue": "join",
+            "id": "join",
+            "label": "They Join",
+            "sub": "that's fusion: light"
+          }
+        ],
+        "title": "How The Sun Shines",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "In December twenty twenty-two, a California lab tried it with one hundred ninety-two lasers.",
+      "visual": {
+        "kicker": "5 DECEMBER 2022",
+        "preset": "orbit",
+        "subtitle": "National Ignition Facility, California",
+        "title": "192 Lasers",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Think of striking a match: a small spark starts a fire that gives back more heat.",
+      "visual": {
+        "items": [
+          {
+            "cue": "spark",
+            "icon": "🔥",
+            "text": "A small spark"
+          },
+          {
+            "cue": "fire",
+            "icon": "🏕️",
+            "text": "A fire that gives back more heat"
+          }
+        ],
+        "title": "Like A Match",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "The lasers were the spark on a tiny fuel capsule. The fusion fire gave back more.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "lasers",
+            "id": "lasers",
+            "label": "192 Lasers",
+            "sub": "the spark"
+          },
+          {
+            "cue": "capsule",
+            "id": "capsule",
+            "label": "Tiny Fuel Capsule"
+          },
+          {
+            "cue": "fire",
+            "id": "fire",
+            "label": "Fusion Fire",
+            "sub": "gives back more"
+          }
+        ],
+        "title": "The Spark And The Fire",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "About two point zero five megajoules in, about three point one five out. A first.",
+      "visual": {
+        "label": "megajoules out",
+        "sub": "from about 2.05 megajoules of laser energy in",
+        "type": "stat",
+        "value": "3.15"
+      }
+    },
+    {
+      "say": "The catch: that leaves out the energy to run the lasers. Not a power plant yet.",
+      "visual": {
+        "items": [
+          {
+            "cue": "run",
+            "icon": "🔌",
+            "text": "Energy to run the lasers: not counted"
+          },
+          {
+            "cue": "power",
+            "icon": "🏭",
+            "text": "Not a power plant yet"
+          }
+        ],
+        "title": "The Catch",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Decades of patient work finally lit the spark. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Patience Lit The Spark",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "192 lasers hit a tiny fuel capsule, and the fusion gave back about 3.15 megajoules from about 2.05 put in.\nIt's not a power plant yet, but decades of patient work just paid off.\nWould you want your home powered by a tiny Sun one day?",
+    "card": {
+      "bottom": "Lasers put in about 2.05 megajoules. Fusion gave back about 3.15.",
+      "top": "Scientists just copied the Sun inside a lab"
+    },
+    "hashtags": [
+      "#fusionenergy",
+      "#fusion",
+      "#nationalignitionfacility",
+      "#cleanenergy",
+      "#everydaytech"
+    ],
