@@ -32,3 +32,37 @@
     },
     {
       "say": "They sang carols. They swapped small gifts. For a short while, there was calm.",
+      "visual": {
+        "imageQuery": "candle snow night soldiers",
+        "label": "A MOMENT OF CALM",
+        "text": "Carols and Small Gifts",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Some even buried their dead in the space between the trenches.",
+      "visual": {
+        "imageQuery": "wooden crosses field mist",
+        "label": "NO MAN'S LAND",
+        "text": "Burying the Dead Between the Trenches",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Some soldiers reported kickabouts of football. How many there really were? Historians debate.",
+      "visual": {
+        "imageQuery": "old football on frozen grass",
+        "label": "HISTORIANS DEBATE",
+        "text": "Football in the Frost?",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Here's the part the legend skips. The truce was unofficial, and it was not along the whole front.",
+      "visual": {
+        "left": {
+          "items": [
+            "The whole war stopped",
+            "An official ceasefire"
+          ],
+          "title": "The Legend"
