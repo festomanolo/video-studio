@@ -55,3 +55,31 @@
       }
     },
     {
+      "say": "Several microphones help it work out which direction your voice is coming from.",
+      "visual": {
+        "items": [
+          {
+            "cue": "microphones",
+            "icon": "🎙️",
+            "text": "Several microphones"
+          },
+          {
+            "cue": "direction",
+            "icon": "🧭",
+            "text": "Which way your voice comes from"
+          }
+        ],
+        "title": "Many Ears",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Once it hears its name, your question is turned into text and sent.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "hears",
+            "id": "heard",
+            "label": "Name Heard",
+            "sub": "the wake word"
+          },
