@@ -1,0 +1,173 @@
+{
+  "caption": "Most of every video you watch is never actually sent. #videocompression #streaming #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12170730-how-video-is-squeezed-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "light curious electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Sehemu kubwa ya kila video unayotazama haitumwi kabisa.",
+      "visual": {
+        "kicker": "SIRI YA STREAMING",
+        "subtitle": "Sehemu kubwa ya kila video unayotazama",
+        "title": "Haitumwi Kabisa",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Video ni picha tu, zinazopita moja baada ya nyingine kwa kasi sana.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "picha",
+            "id": "p1",
+            "label": "Picha",
+            "sub": "moja"
+          },
+          {
+            "cue": "nyingine",
+            "id": "p2",
+            "label": "Picha",
+            "sub": "nyingine"
+          },
+          {
+            "cue": "kasi",
+            "id": "p3",
+            "label": "Picha",
+            "sub": "kwa kasi sana"
+          }
+        ],
+        "title": "Picha Za Kasi Tu",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kutuma kila picha ikiwa nzima kungehitaji kasi kubwa zaidi ya intaneti.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Kutuma",
+            "icon": "🖼️",
+            "text": "Kila picha, ikiwa nzima"
+          },
+          {
+            "cue": "intaneti",
+            "icon": "🐢",
+            "text": "Kasi kubwa zaidi ya intaneti"
+          }
+        ],
+        "title": "Tatizo",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kwa hiyo simu yako inapata picha moja kamili kwanza, kisha kilichobadilika tu.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "kamili",
+            "id": "full",
+            "label": "Picha Moja Kamili",
+            "sub": "kwanza"
+          },
+          {
+            "cue": "kilichobadilika",
+            "id": "diff",
+            "label": "Kilichobadilika Tu",
+            "sub": "baada ya hapo"
+          }
+        ],
+        "title": "Ujanja Wenyewe",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Mpira unabingirika kwenye chumba kilichotulia. Mpira pekee ndio unaotumwa.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "Mpira",
+            "id": "ball",
+            "label": "Mpira Unasogea",
+            "sub": "unabadilika"
+          },
+          {
+            "cue": "kilichotulia",
+            "id": "room",
+            "label": "Chumba Kimetulia",
+            "sub": "kinatumika tena"
+          },
+          {
+            "cue": "pekee",
+            "id": "send",
+            "label": "Mpira Pekee Unatumwa",
+            "sub": "taarifa ndogo"
+          }
+        ],
+        "title": "Mpira Unabingirika",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Ni kama kumtumia rafiki ujumbe: chumba ni kile kile, mpira umesogea kushoto.",
+      "visual": {
+        "items": [
+          {
+            "cue": "kile",
+            "icon": "🏠",
+            "text": "Chumba ni kile kile"
+          },
+          {
+            "cue": "umesogea",
+            "icon": "⚽",
+            "text": "Mpira umesogea kushoto"
+          }
+        ],
+        "title": "Kama Ujumbe",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Hii inaitwa kubana video, na mara nyingi huifanya ndogo mara mia au zaidi.",
+      "visual": {
+        "label": "mara ndogo, au hata zaidi",
+        "sub": "huko ndiko kubana video",
+        "type": "stat",
+        "value": "100"
+      }
+    },
+    {
+      "say": "Ujanja ni kujua nini cha kuacha. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Jua Cha Kuacha",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Simu yako inapata picha moja kamili, kisha kilichobadilika tu, kama mpira unaobingirika kwenye chumba kilichotulia.\nUjanja huu mara nyingi hufanya video iwe ndogo mara mia au zaidi.\nWewe hutazama nini zaidi kwenye simu yako?",
+    "hashtags": [
+      "#kubanavideo",
+      "#streaming",
+      "#teknolojia",
+      "#jifunze",
+      "#maajabu"
+    ],
+    "hook": "Sehemu kubwa ya kila video unayotazama haitumwi kabisa. Sasa simu yako inapata nini?"
+  },
+  "style": "tech",
+  "theme": "ocean",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
