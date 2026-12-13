@@ -42,3 +42,47 @@
           }
         ],
         "title": "A Sticky Surprise",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "The culprit: invisible radio waves. Your oven uses them, at about two point four five gigahertz.",
+      "visual": {
+        "label": "gigahertz, roughly",
+        "sub": "How fast your oven's invisible waves ripple",
+        "type": "stat",
+        "value": "2.45"
+      }
+    },
+    {
+      "say": "Think of those waves as music, and the water in your food as dancers.",
+      "visual": {
+        "items": [
+          {
+            "cue": "waves",
+            "icon": "🎵",
+            "text": "Waves are the music"
+          },
+          {
+            "cue": "water",
+            "icon": "💧",
+            "text": "Water is the dancers"
+          }
+        ],
+        "title": "A Dance Floor In Your Food",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "When the music plays, the water wiggles back and forth, and all that wiggling makes heat.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "music",
+            "id": "waves",
+            "label": "Radio Waves",
+            "sub": "the music"
+          },
+          {
+            "cue": "water",
+            "id": "water",
