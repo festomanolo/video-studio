@@ -1583,6 +1583,7 @@
       "format": "how it works",
       "hook": "Your smart speaker is listening for just one word.",
       "id": "c0082",
+      "job": "j1a26f4d27fb",
       "planned": true,
       "slot": "07:30",
       "status": "planned",
