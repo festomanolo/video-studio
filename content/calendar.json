@@ -1428,6 +1428,9 @@
       "mode": "trend",
       "output": "projects/tech-12130730-quiz-recap-this-week/out/tech-12130730-quiz-recap-this-week.mp4",
       "planned": true,
+      "project": "tech-12130730-quiz-recap-this-week",
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "planned",
       "topic": "Quiz recap: this week's everyday tech magic"
