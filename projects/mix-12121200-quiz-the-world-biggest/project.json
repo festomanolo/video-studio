@@ -1,0 +1,43 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "earth from space blue planet",
+  "caption": "Oceans, deserts, mountains, countries, and one tiny twist at the end. How many did you get out of five? #geographyquiz #worldtrivia #quiztime #funfacts #testyourknowledge",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12121200-quiz-the-world-biggest",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat playful quiz",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Five questions about the biggest things on Earth. Can you get all five?",
+      "visual": {
+        "emoji": "🌍",
+        "text": "BIGGEST ON EARTH: 5 QUESTIONS",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Start with the water. Which ocean is the largest on the planet?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "Atlantic Ocean",
+          "Pacific Ocean",
+          "Indian Ocean"
+        ],
+        "question": "Largest ocean?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "From water to sand. Which is the largest hot desert?",
+      "visual": {
+        "answer": 0,
+        "countdown": 3,
+        "options": [
