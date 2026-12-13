@@ -1756,6 +1756,7 @@
       "topic": "Quiz: school-day basics"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-15",
       "engine": "studio",
