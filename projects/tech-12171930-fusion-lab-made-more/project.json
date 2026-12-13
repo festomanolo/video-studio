@@ -148,3 +148,154 @@
       "#cleanenergy",
       "#everydaytech"
     ],
+    "hook": "Scientists just copied the Sun inside a lab. And it gave back more energy than went in.",
+    "ytDescription": "In December 2022, 192 lasers made a tiny fuel capsule give back more energy than the lasers put in, a first for lab fusion. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "fusion energy",
+      "fusion ignition",
+      "national ignition facility",
+      "how fusion works",
+      "how the sun makes light",
+      "tech for beginners"
+    ],
+    "ytTitle": "Scientists Copied the Sun in a Lab, and Got More Energy Out"
+  },
+  "style": "glow",
+  "theme": "ember",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Wanasayansi wameunda jua dogo ndani ya maabara.",
+          "visual": {
+            "kicker": "FUSION",
+            "subtitle": "Wanasayansi wameliiga",
+            "title": "Jua Ndani Ya Maabara"
+          }
+        },
+        {
+          "say": "Jua linatoa mwanga kwa fusion: chembe ndogo za mafuta zinabanwa hadi zinaungana.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "chembe",
+                "id": "fuel",
+                "label": "Chembe Ndogo Za Mafuta"
+              },
+              {
+                "cue": "zinabanwa",
+                "id": "squeeze",
+                "label": "Zinabanwa Pamoja"
+              },
+              {
+                "cue": "zinaungana",
+                "id": "join",
+                "label": "Zinaungana",
+                "sub": "hiyo ndiyo fusion: mwanga"
+              }
+            ],
+            "title": "Jinsi Jua Linavyong'aa"
+          }
+        },
+        {
+          "say": "Desemba mwaka elfu mbili ishirini na mbili, maabara moja California ilijaribu kwa leza mia moja tisini na mbili.",
+          "visual": {
+            "kicker": "5 DESEMBA 2022",
+            "subtitle": "National Ignition Facility, California",
+            "title": "Leza 192"
+          }
+        },
+        {
+          "say": "Fikiria kuwasha kiberiti: cheche ndogo inawasha moto unaorudisha joto zaidi.",
+          "visual": {
+            "items": [
+              {
+                "cue": "cheche",
+                "icon": "🔥",
+                "text": "Cheche ndogo"
+              },
+              {
+                "cue": "moto",
+                "icon": "🏕️",
+                "text": "Moto unaorudisha joto zaidi"
+              }
+            ],
+            "title": "Kama Kiberiti"
+          }
+        },
+        {
+          "say": "Leza zilikuwa cheche kwenye kidonge kidogo cha mafuta. Moto wa fusion ukarudisha zaidi.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Leza",
+                "id": "lasers",
+                "label": "Leza 192",
+                "sub": "cheche"
+              },
+              {
+                "cue": "kidonge",
+                "id": "capsule",
+                "label": "Kidonge Kidogo Cha Mafuta"
+              },
+              {
+                "cue": "Moto",
+                "id": "fire",
+                "label": "Moto Wa Fusion",
+                "sub": "unarudisha zaidi"
+              }
+            ],
+            "title": "Cheche Na Moto"
+          }
+        },
+        {
+          "say": "Takriban megajuli mbili nukta sifuri tano ziliingia, tatu nukta kumi na tano zikatoka. Mara ya kwanza kabisa.",
+          "visual": {
+            "label": "megajuli zilizotoka",
+            "sub": "kutoka takriban megajuli 2.05 za leza zilizoingia"
+          }
+        },
+        {
+          "say": "Lakini: nishati ya kuendesha leza zenyewe haikuhesabiwa. Bado si kituo cha umeme.",
+          "visual": {
+            "items": [
+              {
+                "cue": "kuendesha",
+                "icon": "🔌",
+                "text": "Nishati ya kuendesha leza: haikuhesabiwa"
+              },
+              {
+                "cue": "kituo",
+                "icon": "🏭",
+                "text": "Bado si kituo cha umeme"
+              }
+            ],
+            "title": "Lakini"
+          }
+        },
+        {
+          "say": "Miongo ya kazi ya subira hatimaye imewasha cheche. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Subira Imewasha Cheche"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Leza 192 zilipiga kidonge kidogo cha mafuta, na fusion ikarudisha takriban megajuli 3.15 kutoka takriban 2.05 zilizoingia.\nBado si kituo cha umeme, lakini miongo ya subira imezaa matunda.\nUngependa siku moja nyumba yako iwake kwa jua dogo?",
+        "hashtags": [
+          "#fusion",
+          "#nishati",
+          "#sayansi",
+          "#teknolojia",
+          "#maajabu"
+        ],
+        "hook": "Wanasayansi wameunda jua dogo ndani ya maabara. Na limerudisha nishati zaidi ya iliyoingia."
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
