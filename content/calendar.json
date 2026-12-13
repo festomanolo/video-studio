@@ -1835,6 +1835,8 @@
     {
       "channel": "mix",
       "date": "2026-12-17",
+      "engine": "studio",
+      "error": null,
       "facts": "Botanically, a berry has a fleshy fruit from one flower with seeds inside. Bananas, avocados, tomatoes and pumpkins count as berries. Strawberries and raspberries do not count as true berries. Keep to these facts only; no numbers.",
       "format": "did you know facts",
       "hook": "A banana is a berry, but a strawberry is not.",
