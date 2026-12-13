@@ -1,0 +1,120 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "colorful fresh fruit market",
+  "caption": "To a botanist, the banana is a berry and the strawberry is not. Which fruit would you rename first? #didyouknow #fruitfacts #botany #berries",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12171200-did-you-know-fruit",
+  "mode": "trend",
+  "music": {
+    "query": "playful upbeat ukulele",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "A banana is a berry, but a strawberry is not.",
+      "visual": {
+        "emoji": "🍌",
+        "text": "A BANANA IS A BERRY",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Sounds backwards, right? Blame the botanists, not the fruit bowl.",
+      "visual": {
+        "label": "DID YOU KNOW?",
+        "text": "Botanists have their own rules",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "To a botanist, a berry is a fleshy fruit, grown from one flower, with its seeds inside.",
+      "visual": {
+        "label": "THE RULE",
+        "text": "Fleshy fruit. One flower. Seeds inside.",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "By that rule, the banana passes. So does the creamy avocado.",
+      "visual": {
+        "imageQuery": "bananas and avocados",
+        "label": "BERRY ✓",
+        "text": "Bananas and avocados",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "That tomato in your salad? Also a berry.",
+      "visual": {
+        "imageQuery": "red tomatoes",
+        "label": "BERRY ✓",
+        "text": "Tomatoes",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "And here's the strangest one. The pumpkin counts as a berry too.",
+      "visual": {
+        "imageQuery": "orange pumpkins",
+        "label": "BERRY ✓",
+        "text": "Pumpkins 🎃",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Now the twist. Strawberries and raspberries don't count as true berries.",
+      "visual": {
+        "imageQuery": "strawberries raspberries",
+        "label": "NOT A TRUE BERRY ✗",
+        "text": "Strawberries and raspberries",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Their names say berry. The botanist's rule says no.",
+      "visual": {
+        "label": "NAME VS RULE",
+        "text": "The name is just a name",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So a pumpkin is a berry, and a strawberry isn't. Which fruit would you rename first?",
+      "visual": {
+        "cta": "Tell us in the comments 👇",
+        "title": "WHICH WOULD YOU RENAME?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "To a botanist, a berry is a fleshy fruit from one flower with seeds inside.\nThat makes bananas, avocados, tomatoes and even pumpkins berries.\nStrawberries and raspberries? Not true berries.\nWhich fruit would you rename first?",
+    "hashtags": [
+      "#fruitfacts",
+      "#didyouknow",
+      "#botany",
+      "#berries",
+      "#funfacts"
+    ],
+    "hook": "A banana is a berry. A strawberry is not. The reason sounds wrong, but it isn't.",
+    "ytDescription": "Botanically, a berry is a fleshy fruit from one flower with its seeds inside, which makes bananas, avocados, tomatoes and pumpkins berries, while strawberries and raspberries don't count. Watch our other did you know videos next.",
+    "ytTags": [
+      "did you know",
+      "fruit facts",
+      "is a banana a berry",
+      "strawberry not a berry",
+      "botany facts",
+      "fun facts"
+    ],
+    "ytTitle": "A Banana Is a Berry, but a Strawberry Isn't? Fruit Facts That Sound Wrong"
+  },
+  "style": "bold",
+  "theme": "sunset",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
