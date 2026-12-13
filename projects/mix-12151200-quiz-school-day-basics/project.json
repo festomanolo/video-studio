@@ -1,0 +1,45 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "school classroom chalkboard",
+  "caption": "Planets, plants, animals, boiling water and one tiny country. Easy on paper. How many did you get out of five? #schoolquiz #generalknowledge #quiztime #triviachallenge",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12151200-quiz-school-day-basics",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat playful quiz",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Five easy questions. Can you get all five?",
+      "visual": {
+        "emoji": "🎒",
+        "text": "5 EASY QUESTIONS",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Start big. Which is the biggest planet in our solar system?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "Mercury",
+          "Jupiter",
+          "Mars",
+          "Earth"
+        ],
+        "question": "Biggest planet in our solar system?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Back down to the garden. Which gas do plants take in from the air?",
+      "visual": {
+        "answer": 0,
+        "countdown": 3,
+        "options": [
+          "Carbon dioxide",
