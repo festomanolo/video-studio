@@ -41,3 +41,46 @@
       "visual": {
         "label": "minutes for one lap",
         "sub": "all the way around the Earth",
+        "type": "stat",
+        "value": "90"
+      }
+    },
+    {
+      "say": "Picture a merry-go-round beside a lamp. Every lap, the light comes around again.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "merry-go-round",
+            "id": "ride",
+            "label": "Merry-go-round",
+            "sub": "the station"
+          },
+          {
+            "cue": "Every",
+            "id": "lap",
+            "label": "Every Lap",
+            "sub": "about 90 minutes"
+          },
+          {
+            "cue": "light",
+            "id": "light",
+            "label": "Light Returns",
+            "sub": "a new sunrise"
+          }
+        ],
+        "title": "One Lap, One Sunrise",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "In one day, that adds up to about sixteen sunrises and sixteen sunsets.",
+      "visual": {
+        "items": [
+          {
+            "cue": "sixteen",
+            "text": "About 16 sunrises"
+          },
+          {
+            "cue": "sunsets",
+            "text": "About 16 sunsets"
+          }
