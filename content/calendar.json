@@ -1834,6 +1834,48 @@
       "date": "2026-12-19",
       "facts": "Original fiction, a warm 25-35 second story with a beginning, a small struggle and a happy ending: a small helper robot in a lighthouse wants to whistle like the wind, practises every night, and finally whistles one simple tune to guide a lost boat home. Invent no real facts.",
       "format": "short story",
+      "hook": "The little robot could do everything, except whistle.",
+      "id": "c0102",
+      "planned": true,
+      "slot": "12:00",
+      "status": "planned",
+      "topic": "Short story: the little robot who learned to whistle"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-19",
+      "facts": "In the hot summer of 1858 raw sewage in the Thames in London produced a terrible smell, called the Great Stink. Curtains at the Houses of Parliament were soaked in lime chloride to cover the smell. At that time many people believed bad air caused disease. Parliament acted quickly and agreed to fund a new sewer system within weeks. Engineer Joseph Bazalgette built it, from 1859 to the 1870s, and it sent the waste away from the city. London's cholera outbreaks stopped. Keep to these facts only.",
+      "format": "mini documentary",
+      "hook": "In 1858 the river Thames smelled so bad that Parliament nearly moved out.",
+      "id": "c0103",
+      "planned": true,
+      "slot": "21:00",
+      "status": "planned",
+      "topic": "The Great Stink of London, 1858"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-20",
+      "facts": "Write fresh, original, kind school, teacher and homework jokes, 5 or 6 of them. No facts needed.",
+      "format": "jokes",
+      "hook": "Why did the math book look so sad? It had too many problems.",
+      "id": "c0104",
+      "planned": true,
+      "slot": "12:00",
+      "status": "planned",
+      "topic": "School jokes that pass the test"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-20",
+      "facts": "On 1 November 1755, All Saints' Day, a huge earthquake struck Lisbon, Portugal, in the morning. It was followed by a tsunami and by fires, which destroyed much of the city. Historians estimate tens of thousands of people died; estimates vary widely. The Marquis of Pombal led the rebuilding; planners designed buildings with wooden frames meant to survive earthquakes, and soldiers marched around models to test them. The disaster made thinkers across Europe, including Voltaire, ask hard questions about suffering and the world.",
+      "format": "mini documentary",
+      "hook": "On one morning in 1755, a whole European capital was shaken, drowned and burned.",
+      "id": "c0105",
+      "planned": true,
+      "slot": "21:00",
+      "status": "planned",
+      "topic": "The Lisbon earthquake of 1755"
     }
   ],
   "next": 78
