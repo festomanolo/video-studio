@@ -1708,6 +1708,48 @@
       "resume": null,
       "slot": "12:00",
       "status": "failed",
+      "topic": "Jokes for coffee lovers",
+      "tries": 1
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-14",
+      "engine": "studio",
+      "error": "the agent exited with an error",
+      "facts": "Krakatoa is a volcanic island in Indonesia (then the Dutch East Indies). Its biggest eruptions were on 26 and 27 August 1883. The final explosions were heard nearly 5,000 km away, including on Rodrigues island in the Indian Ocean. Huge tsunamis hit nearby coasts; more than 36,000 people died, most from the waves. Pressure waves from the blast travelled around the world several times and were recorded by instruments. Ash in the sky made sunsets unusually colourful for months and slightly cooled the world.",
+      "format": "mini documentary",
+      "hook": "In 1883, a volcano exploded so loudly it was heard almost 5,000 km away.",
+      "id": "c0093",
+      "job": "j1a26ecfc3ee",
+      "planned": true,
+      "project": "mix-12142100-krakatoa-1883-the-explosion",
+      "resume": null,
+      "slot": "21:00",
+      "status": "failed",
+      "topic": "Krakatoa, 1883: the explosion heard across an ocean",
+      "tries": 2
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-15",
+      "engine": "studio",
+      "error": null,
+      "facts": "Five questions, one correct answer each, all answers different. Q1: Which is the biggest planet in our solar system? Jupiter. Q2: Which gas do plants take in from the air? Carbon dioxide. Q3: Which is the tallest animal on land? The giraffe. Q4: At what temperature in degrees Celsius does water boil at sea level? 100. Q5: Which is the smallest country in the world? Vatican City. Give three wrong options for each that are clearly wrong.",
+      "format": "quiz",
+      "hook": "Five easy questions. Can you get all five?",
+      "id": "c0094",
+      "job": "j1a26edad710",
+      "planned": true,
+      "project": "mix-12151200-quiz-school-day-basics",
+      "slot": "12:00",
+      "status": "making",
+      "topic": "Quiz: school-day basics"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-15",
+      "facts": "The Mary Celeste was a merchant ship (a brigantine). It left New York in November 1872 heading for Genoa, Italy, with 10 people: Captain Benjamin Briggs, his wife, their two-year-old daughter, and seven crew. On 4 December 1872 the ship Dei Gratia found it drifting in the Atlantic, with no one aboard; the lifeboat was gone. The ship was seaworthy and the cargo, barrels of industrial alcohol, was mostly intact. What happened to the people is unknown; they were never found. Say: many experts think they left in fear that fumes from the alcohol might explode. Myth: the story of a hot breakfast still on the table was invented in later fiction.",
+      "format": "mini documentary",
     }
   ],
   "next": 78
