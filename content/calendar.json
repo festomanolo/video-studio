@@ -1608,6 +1608,8 @@
       "output": "projects/tech-12161930-the-first-barcode-scan/out/tech-12161930-the-first-barcode-scan.mp4",
       "planned": true,
       "project": "tech-12161930-the-first-barcode-scan",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "The first barcode scan was a pack of gum"
