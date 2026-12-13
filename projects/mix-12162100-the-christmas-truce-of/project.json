@@ -66,3 +66,37 @@
             "An official ceasefire"
           ],
           "title": "The Legend"
+        },
+        "right": {
+          "items": [
+            "Several places only",
+            "Unofficial, short-lived"
+          ],
+          "title": "What Happened"
+        },
+        "title": "The Christmas Truce",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "That year, Pope Benedict the Fifteenth had asked for an official Christmas truce. It was not agreed.",
+      "visual": {
+        "imageQuery": "vatican st peters basilica winter",
+        "label": "1914 · THE POPE'S REQUEST",
+        "text": "An Official Truce Was Asked For, Not Agreed",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "And then the fighting returned. The war went on for almost four more years.",
+      "visual": {
+        "label": "more years of war",
+        "sub": "after the Christmas of 1914",
+        "type": "stat",
+        "value": "Almost 4"
+      }
+    },
+    {
+      "say": "Nobody ordered that peace. So why did it happen at all? Would you have walked out to meet them?",
+      "visual": {
+        "cta": "Would you have stepped out? Tell us below",
