@@ -87,3 +87,48 @@
             "id": "energy",
             "label": "Nishati Inatoka",
             "sub": "inaachiliwa"
+          },
+          {
+            "cue": "mwanga",
+            "id": "light",
+            "label": "Mwanga",
+            "sub": "unaouona"
+          }
+        ],
+        "title": "Kama Mpira Kwenye Ngazi",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Tofauti na balbu za zamani zenye waya, inatoa joto kidogo, kwa hiyo inatumia umeme mchache sana.",
+      "visual": {
+        "items": [
+          {
+            "cue": "joto",
+            "text": "Joto kidogo sana"
+          },
+          {
+            "cue": "umeme",
+            "text": "Umeme mchache sana"
+          }
+        ],
+        "title": "Joto Kidogo",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Nyekundu na kijani zilitangulia. Bluu ilikuwa ngumu sana, lakini ilileta mwanga mweupe mkali.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Nyekundu",
+            "text": "Nyekundu na kijani kwanza"
+          },
+          {
+            "cue": "Bluu",
+            "text": "Bluu ilikuwa ngumu sana"
+          },
+          {
+            "cue": "mweupe",
+            "text": "Kisha mwanga mweupe mkali"
+          }
