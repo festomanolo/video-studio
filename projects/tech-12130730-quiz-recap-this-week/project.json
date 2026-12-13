@@ -90,3 +90,49 @@
         "question": "How far around is the Large Hadron Collider ring?",
         "type": "quiz"
       }
+    },
+    {
+      "say": "Count your right answers, then comment your score out of five below.",
+      "visual": {
+        "label": "questions",
+        "sub": "Comment your score",
+        "type": "stat",
+        "value": "5"
+      }
+    },
+    {
+      "say": "You use this magic every single day. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Magic, every single day",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Microwaves, the first text, black screens, a program from 1843 and a giant ring.\nAll five answers hide in tech you use every day.\nWhat was your score out of five?",
+    "hashtags": [
+      "#techquiz",
+      "#everydaytech",
+      "#oled",
+      "#adalovelace",
+      "#microwave"
+    ],
+    "hook": "Five questions from this week's videos. Only the people who really watched get all five.",
+    "ytDescription": "Five quick questions from this week's videos: microwaves, the first text message, OLED screens, Ada Lovelace and the Large Hadron Collider. Watch the full video on each one next to see the magic up close.",
+    "ytTags": [
+      "tech quiz",
+      "everyday tech trivia",
+      "how microwaves work",
+      "first text message",
+      "oled black pixels",
+      "ada lovelace",
+      "large hadron collider"
+    ],
+    "ytTitle": "5 Everyday Tech Questions: Were You Paying Attention This Week?"
+  },
+  "style": "bold",
+  "theme": "neon",
+  "translations": {
+    "sw": {
+      "scenes": [
