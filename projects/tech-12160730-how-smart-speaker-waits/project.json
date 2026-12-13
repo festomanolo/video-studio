@@ -226,3 +226,32 @@
                 "label": "Jina Limesikika",
                 "sub": "neno la kuamsha"
               },
+              {
+                "cue": "maandishi",
+                "id": "text",
+                "label": "Swali Kuwa Maandishi",
+                "sub": "maneno yaliyoandikwa"
+              },
+              {
+                "cue": "kutumwa",
+                "id": "sent",
+                "label": "Linatumwa Mtandaoni",
+                "sub": "sasa tu"
+              }
+            ],
+            "title": "Baada Ya Neno La Kuamsha"
+          }
+        },
+        {
+          "say": "Kompyuta za mbali zinatafuta jibu, kisha spika yako inakusomea.",
+          "visual": {
+            "kicker": "MBALI SANA",
+            "subtitle": "Zinapata jibu, spika yako inalisema",
+            "title": "Kompyuta Za Mbali"
+          }
+        },
+        {
+          "say": "Kwa hiyo mara nyingi, inasubiri tu kimya kimya, ikisikilizia jina lake.",
+          "visual": {
+            "kicker": "SIRI NZIMA",
+            "subtitle": "Subira ya kimya, kisha jibu la msaada",
