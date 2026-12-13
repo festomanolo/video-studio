@@ -1766,7 +1766,8 @@
       "resume": null,
       "slot": "21:00",
       "status": "making",
-      "topic": "The Mary Celeste: the ship found with no one aboard"
+      "topic": "The Mary Celeste: the ship found with no one aboard",
+      "tries": 1
     },
     {
       "channel": "mix",
