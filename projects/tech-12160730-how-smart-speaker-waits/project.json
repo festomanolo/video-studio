@@ -255,3 +255,32 @@
           "visual": {
             "kicker": "SIRI NZIMA",
             "subtitle": "Subira ya kimya, kisha jibu la msaada",
+            "title": "Inasubiri Tu"
+          }
+        },
+        {
+          "say": "Wasaidizi wadogo wanaotusubiri kimya kimya. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Inakusubiri Kila Wakati"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Chipu ndogo inasikiliza ndani ya kifaa chenyewe, na imeundwa kutuma sauti mtandaoni baada tu ya kusikia neno lake.\nMaikrofoni kadhaa hata zinasaidia kujua uko upande gani.\nUnauliza spika yako nini mara nyingi?",
+        "hashtags": [
+          "#spikajanja",
+          "#teknolojia",
+          "#simu",
+          "#sayansi",
+          "#jifunze"
+        ],
+        "hook": "Spika yako janja inasikiliza neno moja tu. Je, hufanya nini kabla halijasikika?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
