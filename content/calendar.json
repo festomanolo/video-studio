@@ -1585,6 +1585,7 @@
       "hook": "Your smart speaker is listening for just one word.",
       "id": "c0082",
       "job": "j1a26f4d27fb",
+      "output": "projects/tech-12160730-how-smart-speaker-waits/out/tech-12160730-how-smart-speaker-waits.mp4",
       "planned": true,
       "project": "tech-12160730-how-smart-speaker-waits",
       "slot": "07:30",
