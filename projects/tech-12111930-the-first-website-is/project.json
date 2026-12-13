@@ -83,3 +83,46 @@
       "say": "Then, in April nineteen ninety three, CERN made the web's software free for everyone.",
       "visual": {
         "label": "April: the web's software goes free",
+        "sub": "for anyone to use",
+        "type": "stat",
+        "value": "1993"
+      }
+    },
+    {
+      "say": "Its inventor is now Sir Tim, and CERN has restored that first website.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Sir",
+            "text": "Knighted: Sir Tim"
+          },
+          {
+            "cue": "restored",
+            "text": "First website restored"
+          }
+        ],
+        "title": "The story lives on",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "So share your idea. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Share your idea",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "It went online in 1991 to explain what the web was and how to use it.\nWhat was the first website you remember visiting?",
+    "card": {
+      "bottom": "Visit info.cern.ch and see where the web's story began.",
+      "top": "The world's first website is still online"
+    },
+    "hashtags": [
+      "#FirstWebsite",
+      "#WorldWideWeb",
+      "#TimBernersLee",
+      "#CERN",
+      "#TechHistory"
