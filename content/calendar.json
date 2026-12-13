@@ -1615,6 +1615,7 @@
       "topic": "The first barcode scan was a pack of gum"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-17",
       "engine": "studio",
