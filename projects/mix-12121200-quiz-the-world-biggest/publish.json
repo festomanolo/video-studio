@@ -1,0 +1,37 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "f38bc7ee-7f54-45fc-bc4e-b61f4e340e06",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/FKSGOMVjGp.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "cfb28228-bf8e-497a-92a4-848987d6fa4d",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/B1xm2xTcQj.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1796765494.862506,
+  "queuedAt": 1796765387.298779,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Five questions about the biggest things on Earth, and the last one flips everything around.\n\nOceans, deserts, mountains and countries, then a tiny twist at the end. One right answer each, three options, a quick countdown. How many did you get out of five?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#geographyquiz #worldtrivia #quiztime #funfacts #testyourknowledge\n\nCredits:\nimage \"'The Blue Marble' is famous\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/8718223/photo-image-planet-public-domain-earth",
+      "channel": "florah_vista",
+      "date": "2026-12-09T09:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxf7s5j10000tluu0hwg55zg"
+        }
+      ],
+      "scheduledAt": 1796765492.435653,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
