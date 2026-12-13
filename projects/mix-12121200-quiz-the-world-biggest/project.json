@@ -41,3 +41,47 @@
         "answer": 0,
         "countdown": 3,
         "options": [
+          "Sahara",
+          "Gobi",
+          "Arabian Desert"
+        ],
+        "question": "Largest hot desert?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Now look straight up. Which mountain stands tallest above sea level?",
+      "visual": {
+        "answer": 2,
+        "countdown": 3,
+        "options": [
+          "K2",
+          "Kilimanjaro",
+          "Mount Everest"
+        ],
+        "question": "Tallest mountain above sea level?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Back to the map. Which country covers the most land?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "Canada",
+          "Russia",
+          "China"
+        ],
+        "question": "Largest country by area?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Last one flips it around. Which is the smallest country in the world?",
+      "visual": {
+        "answer": 2,
+        "countdown": 3,
+        "options": [
+          "Monaco",
+          "San Marino",
