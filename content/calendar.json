@@ -1807,6 +1807,8 @@
     {
       "channel": "mix",
       "date": "2026-12-16",
+      "engine": "studio",
+      "error": null,
       "facts": "World War One began in the summer of 1914. At Christmas 1914, in several places along the Western Front, British and German soldiers stopped fighting for a short time. They sang carols, swapped small gifts and shared a moment of calm, and some buried their dead in the space between the trenches. Some soldiers reported kickabouts of football; historians debate how many there were. The truce was unofficial and was not along the whole front. The war then went on for almost four more years. In 1914 Pope Benedict XV had asked for an official Christmas truce, but it was not agreed.",
       "format": "mini documentary",
       "hook": "On Christmas 1914, enemy soldiers put down their guns and sang together.",
