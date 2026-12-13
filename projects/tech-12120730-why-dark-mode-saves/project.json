@@ -171,3 +171,47 @@
           "visual": {
             "kicker": "MAAJABU YA KILA SIKU",
             "subtitle": "Kwa nini dark mode inaokoa betri kwenye simu fulani",
+            "title": "Nyeusi Ni Kuzima"
+          }
+        },
+        {
+          "say": "Simu nyingi zina skrini za O LED: kila pikseli ni kama dirisha lenye taa yake.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "O",
+                "id": "screen",
+                "label": "Skrini ya OLED",
+                "sub": "kwenye simu nyingi"
+              },
+              {
+                "cue": "pikseli",
+                "id": "pixel",
+                "label": "Pikseli",
+                "sub": "kitone kidogo"
+              },
+              {
+                "cue": "taa",
+                "id": "lamp",
+                "label": "Taa Yake",
+                "sub": "kama dirisha"
+              }
+            ],
+            "title": "Taa Kwenye Kila Dirisha"
+          }
+        },
+        {
+          "say": "Ili kuonyesha nyeusi, pikseli inajizima tu, na karibu haitumii umeme kabisa.",
+          "visual": {
+            "items": [
+              {
+                "cue": "nyeusi",
+                "text": "Nyeusi = pikseli imezimwa"
+              },
+              {
+                "cue": "umeme",
+                "text": "Karibu hakuna umeme"
+              }
+            ],
+            "title": "Taa Imezimwa"
+          }
