@@ -40,3 +40,46 @@
     {
       "say": "In nineteen ninety one, the first website went online at info dot cern dot C H.",
       "visual": {
+        "nodes": [
+          {
+            "cue": "website",
+            "id": "site",
+            "label": "First website"
+          },
+          {
+            "cue": "online",
+            "id": "online",
+            "label": "Online"
+          },
+          {
+            "cue": "info",
+            "id": "address",
+            "label": "info.cern.ch",
+            "sub": "its address"
+          }
+        ],
+        "title": "1991: it goes online",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "It worked like the manual in the box, for the web itself.",
+      "visual": {
+        "items": [
+          {
+            "cue": "manual",
+            "text": "What the web was"
+          },
+          {
+            "cue": "web",
+            "text": "How to use it"
+          }
+        ],
+        "title": "The web's own manual",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Then, in April nineteen ninety three, CERN made the web's software free for everyone.",
+      "visual": {
+        "label": "April: the web's software goes free",
