@@ -136,3 +136,50 @@
         "title": "What Works, What Doesn't",
         "type": "bullets"
       }
+    },
+    {
+      "say": "Every tap is your own electricity talking. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Every Tap Is You",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Under the glass, a tiny grid holds a weak electric field.\nYour finger changes it at one spot, and the phone finds that spot.\nWhat's the strangest thing you've tried tapping your screen with?",
+    "card": {
+      "bottom": "Your finger ripples a weak electric field, and the phone finds that spot.",
+      "top": "Your phone screen can feel you, because you are slightly electric."
+    },
+    "hashtags": [
+      "#touchscreen",
+      "#howitworks",
+      "#smartphone",
+      "#everydaytech",
+      "#sciencefacts"
+    ],
+    "hook": "Your phone screen can feel you, because you are slightly electric. So why do gloves stop it?",
+    "ytDescription": "A grid under your phone's glass holds a weak electric field, and your finger changes it right where you touch. That's also why ordinary gloves and plastic sticks don't work. Follow for the next piece of magic hiding in your everyday tech.",
+    "ytTags": [
+      "how a touchscreen works",
+      "capacitive touchscreen explained",
+      "why gloves don't work on phones",
+      "touchscreen gloves",
+      "smartphone science",
+      "everyday tech"
+    ],
+    "ytTitle": "How Your Touchscreen Knows Where You Tap (You Are Slightly Electric)"
+  },
+  "style": "tech",
+  "theme": "aurora",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Skrini yako inakuhisi, kwa sababu mwili wako una umeme kidogo.",
+          "visual": {
+            "kicker": "JINSI INAVYOFANYA KAZI",
+            "subtitle": "Jinsi skrini inavyojua umegusa wapi",
+            "title": "Una Umeme Kidogo"
+          }
