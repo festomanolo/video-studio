@@ -132,3 +132,48 @@
             "cue": "mweupe",
             "text": "Kisha mwanga mweupe mkali"
           }
+        ],
+        "title": "Rangi Iliyokosekana",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Mwaka elfu mbili kumi na nne, Isamu Akasaki, Hiroshi Amano na Shuji Nakamura walishinda Nobel hiyo.",
+      "visual": {
+        "label": "Tuzo ya Nobel ya Fizikia",
+        "sub": "Akasaki, Amano na Nakamura: LED bora za bluu",
+        "type": "stat",
+        "value": "2014"
+      }
+    },
+    {
+      "say": "Tatizo gumu linaweza kuangaza dunia. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Endelea Kujaribu",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Elektroni zinaruka mpaka mdogo na kutoa nishati kama mwanga.\nBluu ilikuwa ngumu sana kutengeneza, na ndiyo iliyowezesha taa nyeupe za LED.\nNi taa gani nyumbani ungeikosa zaidi?",
+    "hashtags": [
+      "#led",
+      "#teknolojia",
+      "#sayansi",
+      "#jifunze",
+      "#umeme"
+    ],
+    "hook": "Mwanga wa bluu kwenye balbu yako ulishinda Nobel. Kwa nini ulikuwa mgumu?"
+  },
+  "style": "glow",
+  "theme": "night",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
