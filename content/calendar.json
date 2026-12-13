@@ -1854,6 +1854,8 @@
       "output": "projects/mix-12171200-did-you-know-fruit/out/mix-12171200-did-you-know-fruit.mp4",
       "planned": true,
       "project": "mix-12171200-did-you-know-fruit",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Did you know: fruit facts that sound wrong"
