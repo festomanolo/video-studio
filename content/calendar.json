@@ -1611,7 +1611,7 @@
       "resume": null,
       "retryAfter": null,
       "slot": "19:30",
-      "status": "making",
+      "status": "ready",
       "topic": "The first barcode scan was a pack of gum"
     },
     {
