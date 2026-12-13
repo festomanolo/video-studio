@@ -1419,6 +1419,7 @@
       "channel": "tech",
       "date": "2026-12-13",
       "engine": "studio",
+      "error": null,
       "facts": "5 quiz questions, one correct answer each, all answers different, from this week's videos: 1) What does a microwave make move to heat your food? Water molecules. 2) What did the first text message say? Merry Christmas. 3) What does an OLED pixel do to show black? It turns off. 4) Who published a program in 1843 for a machine never built? Ada Lovelace. 5) How far around is the Large Hadron Collider ring? 27 kilometres. Give each question 3 options with only one correct; reveal after a short countdown; end asking viewers to comment their score",
       "format": "quiz recap",
       "hook": "Five questions from this week's videos. Let's see who was paying attention.",
