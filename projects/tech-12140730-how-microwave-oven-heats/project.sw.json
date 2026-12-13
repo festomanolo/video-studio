@@ -1,0 +1,40 @@
+{
+  "caption": "How a microwave oven heats your food. #microwave #howitworks #foodscience #percyspencer #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12140730-how-microwave-oven-heats-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "warm playful acoustic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Chokoleti iliyoyeyuka mfukoni ndiyo iliyotuletea oveni ya microwave.",
+      "visual": {
+        "kicker": "JINSI INAVYOFANYA KAZI",
+        "subtitle": "Jinsi microwave inavyopasha chakula chako",
+        "title": "Chokoleti Iliyoleta Microwave",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Mwaka elfu moja mia tisa arobaini na tano, mhandisi Percy Spencer alisimama karibu na mitambo ya rada, na chokoleti yake ikayeyuka.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "mhandisi",
+            "id": "percy",
+            "label": "Percy Spencer",
+            "sub": "mhandisi wa Raytheon, 1945"
+          },
+          {
+            "cue": "rada",
+            "id": "radar",
+            "label": "Mitambo Ya Rada",
+            "sub": "alisimama karibu nayo"
+          },
+          {
+            "cue": "chokoleti",
+            "id": "choc",
+            "label": "Chokoleti Iliyeyuka",
