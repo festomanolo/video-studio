@@ -1,0 +1,56 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "050bf2da-d6b7-4860-822e-54842aa3afb7",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/fW42cvRIpH.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "fd1f6070-f163-49f2-9374-c94839911798",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/7HgmuqynUR.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797199647.547886,
+  "queuedAt": 1797199616.931946,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "A banana is a berry. A strawberry is not. The reason sounds wrong, but it isn't.\n\nTo a botanist, a berry is a fleshy fruit from one flower with seeds inside. That makes bananas, avocados, tomatoes and even pumpkins berries. Strawberries and raspberries? Not true berries. Which fruit would you rename first?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#fruitfacts #didyouknow #botany #berries #funfacts\n\nCredits:\nimage \"A neatly stacked display of fresh ripe figs shows beautiful shades of purple, green, and yellow at a local fruit stall. The colorful fruits create an eye-catching market scene. Captured in Pune, Maharashtra.\" by Bigul Malayi (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/4556a46b77/\nimage \"Free fruits art\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/5927941/free-fruits-art-public-domain-cc0-photo\nimage \"Red Tomato\" by Markus Spiske (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/red-tomato-ZU6ONXOV7G\nimage \"Orange Pumpkin\" by Javier Molina (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/orange-pumpkin-FRLK0N2MU3\nimage \"A mix of strawberry, raspberry and blueberry\" by Josh Pollock (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/654623fb02/",
+      "channel": "florah_vista",
+      "date": "2026-12-16T04:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxme9mvf000g3q5qnabeehdi"
+        }
+      ],
+      "scheduledAt": 1797199647.388326,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Botanically, a berry is a fleshy fruit from one flower with its seeds inside, which makes bananas, avocados, tomatoes and pumpkins berries, while strawberries and raspberries don't count. Watch our other did you know videos next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#fruitfacts #didyouknow #botany #berries #funfacts #Shorts\n\nCredits:\nimage \"A neatly stacked display of fresh ripe figs shows beautiful shades of purple, green, and yellow at a local fruit stall. The colorful fruits create an eye-catching market scene. Captured in Pune, Maharashtra.\" by Bigul Malayi (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/4556a46b77/\nimage \"Free fruits art\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/5927941/free-fruits-art-public-domain-cc0-photo\nimage \"Red Tomato\" by Markus Spiske (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/red-tomato-ZU6ONXOV7G\nimage \"Orange Pumpkin\" by Javier Molina (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/orange-pumpkin-FRLK0N2MU3\nimage \"A mix of strawberry, raspberry and blueberry\" by Josh Pollock (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/654623fb02/",
+      "channel": "@the-templars",
+      "date": "2026-12-14T17:30:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "20:30 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxme9n2f000h3q5q3710q2cc"
+        }
+      ],
+      "scheduledAt": 1797199647.547854,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
