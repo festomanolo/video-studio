@@ -85,3 +85,47 @@
         "options": [
           "Monaco",
           "San Marino",
+          "Vatican City"
+        ],
+        "question": "Smallest country in the world?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Five for five, or did the tiny one catch you out? Comment your score below!",
+      "visual": {
+        "cta": "Comment your score out of 5 👇",
+        "title": "WHAT'S YOUR SCORE?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Oceans, deserts, mountains and countries, then a tiny twist at the end.\nOne right answer each, three options, a quick countdown.\nHow many did you get out of five?",
+    "hashtags": [
+      "#geographyquiz",
+      "#worldtrivia",
+      "#quiztime",
+      "#funfacts",
+      "#testyourknowledge"
+    ],
+    "hook": "Five questions about the biggest things on Earth, and the last one flips everything around.",
+    "ytDescription": "Test your geography with five quick questions about the largest ocean, desert, mountain and country, plus the smallest country in the world. Comment your score and watch our next quiz Short to keep your streak going.",
+    "ytTags": [
+      "geography quiz",
+      "world trivia",
+      "largest ocean quiz",
+      "smallest country in the world",
+      "tallest mountain quiz",
+      "quick trivia quiz"
+    ],
+    "ytTitle": "5 Questions About the Biggest Things on Earth: Can You Get Them All?"
+  },
+  "style": "bold",
+  "template": "quiz",
+  "theme": "ocean",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
