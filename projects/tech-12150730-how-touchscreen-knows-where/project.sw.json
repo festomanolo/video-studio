@@ -40,3 +40,46 @@
             "label": "Umeme Hafifu",
             "sub": "upo muda wote"
           }
+        ],
+        "title": "Kilichojificha Chini Ya Kioo",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Fikiria umeme huo kama bwawa la maji lililotulia kabisa, kwenye skrini nzima.",
+      "visual": {
+        "kicker": "FIKIRIA HIVI",
+        "preset": "cubes",
+        "subtitle": "Umeme mtulivu juu ya kioo chote",
+        "title": "Bwawa Lililotulia",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Kidole chako kinapitisha umeme, kwa hiyo ukigusa kioo, maji yanatikisika pale pale.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "Kidole",
+            "id": "finger",
+            "label": "Kidole Chako",
+            "sub": "kinapitisha umeme"
+          },
+          {
+            "cue": "ukigusa",
+            "id": "touch",
+            "label": "Mguso",
+            "sub": "juu ya kioo"
+          },
+          {
+            "cue": "yanatikisika",
+            "id": "ripple",
+            "label": "Mtikisiko",
+            "sub": "umeme unabadilika pale"
+          }
+        ],
+        "title": "Mguso Wako Unatikisa Maji",
+        "type": "diagram"
+      }
+    },
+    {
