@@ -16,7 +16,9 @@
   "status": "done",
   "targets": {
     "instagram-faceless": {
-      "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: status code 500",
+      "caption": "Five questions you answered at school. Can you still get all five without a single slip?\n\nPlanets, plants, animals, boiling water and one tiny country. One right answer each and a three-second countdown. How many did you get out of five?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#schoolquiz #generalknowledge #quiztime #triviachallenge #quiz",
+      "channel": "florah_vista",
+      "date": "2026-12-14T04:30:00Z",
       "id": "instagram-faceless",
       "platform": "instagram",
       "status": "error"
