@@ -1,0 +1,32 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "94eb9924-d25e-4374-a0e4-8bc10b5aaf5f",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/gqyqR8iGaI.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "65cd7cfb-ff13-4e5f-a18a-5c51f148f26a",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/hyzMOydu0E.mp4"
+  },
+  "media:tech-12130730-quiz-recap-this-week-sw": {
+    "id": "2ffef39a-e768-439a-b584-7115b0574332",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/utLB10Nmvy.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1796903929.469171,
+  "queuedAt": 1796903746.193814,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "Five questions from this week's videos. Only the people who really watched get all five.\n\nMicrowaves, the first text, black screens, a program from 1843 and a giant ring. All five answers hide in tech you use every day. What was your score out of five?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#techquiz #everydaytech #oled #adalovelace #EverydayTechMagic\n\nCredits:\nimage \"78c8be98-877a-4852-8796-54bddd86fd58\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/5955606/free-public-domain-cc0-photo",
+      "channel": "_festomanolo",
+      "date": "2026-12-14T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
