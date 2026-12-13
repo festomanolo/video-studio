@@ -1568,6 +1568,7 @@
       "job": "j1a26f44c875",
       "planned": true,
       "project": "tech-12151930-phone-chip-holds-billions",
+      "resume": null,
       "slot": "19:30",
       "status": "making",
       "topic": "A phone chip holds billions of tiny switches"
