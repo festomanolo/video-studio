@@ -126,3 +126,46 @@
       "#TimBernersLee",
       "#CERN",
       "#TechHistory"
+    ],
+    "hook": "The world's first website never disappeared. You can still walk right in.",
+    "ytDescription": "The first website went online in 1991 at info.cern.ch, and CERN restored it so you can still visit. Follow for the magic hiding in your everyday tech.",
+    "ytTags": [
+      "first website",
+      "World Wide Web",
+      "Tim Berners-Lee",
+      "CERN",
+      "internet history"
+    ],
+    "ytTitle": "The World's First Website Is Still Online"
+  },
+  "style": "editorial",
+  "theme": "paper",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Tovuti ya kwanza duniani bado iko hewani, na unaweza kuitembelea leo.",
+          "visual": {
+            "kicker": "HISTORIA YA TEKNOLOJIA",
+            "subtitle": "Unaweza kuitembelea leo",
+            "title": "Tovuti ya kwanza bado iko hewani"
+          }
+        },
+        {
+          "say": "Mwezi Machi, mwaka elfu moja mia tisa themanini na tisa, Tim Berners-Lee alipendekeza Web.",
+          "visual": {
+            "label": "Machi: wazo la Web linatolewa",
+            "sub": "na Tim Berners-Lee"
+          }
+        },
+        {
+          "say": "Alikuwa akifanya kazi CERN, maabara ya fizikia karibu na Geneva.",
+          "visual": {
+            "kicker": "ILIPOANZIA",
+            "subtitle": "Maabara ya fizikia karibu na Geneva",
+            "title": "CERN"
+          }
+        },
+        {
+          "say": "Mwaka tisini na moja, tovuti ya kwanza ikawa hewani kwenye info dot cern dot C H.",
+          "visual": {
