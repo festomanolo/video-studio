@@ -1,0 +1,39 @@
+{
+  "caption": "5,127 tries for one machine that worked. Every failed version is information, not a verdict. #jamesdyson #failforward #growthmindset #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12121930-mindset-127-tries-to-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "uplifting determined ambient piano",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Mvumbuzi mmoja alitengeneza mashine ile ile mara elfu tano mia moja ishirini na saba kabla haijafanya kazi.",
+      "visual": {
+        "kicker": "MTAZAMO",
+        "subtitle": "kwa mashine moja iliyofanya kazi",
+        "title": "Majaribio 5,127",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Huyu ni James Dyson, mvumbuzi wa Uingereza. Anasema ilimchukua karibu miaka mitano.",
+      "visual": {
+        "label": "mifano ya kisafisha vumbi kimoja",
+        "sub": "karibu miaka mitano, kwa maneno yake",
+        "type": "stat",
+        "value": "5,127"
+      }
+    },
+    {
+      "say": "Alitaka kisafisha vumbi kinachofanya kazi bila mfuko.",
+      "visual": {
+        "kicker": "LENGO",
+        "preset": "orbit",
+        "subtitle": "Rahisi kusema. Ngumu kujenga.",
+        "title": "Mashine Moja, Bila Mfuko",
+        "type": "scene3d"
+      }
+    },
