@@ -1575,6 +1575,7 @@
       "tries": 2
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-16",
       "engine": "studio",
