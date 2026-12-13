@@ -1,0 +1,28 @@
+{
+  "caption": "How a smart speaker waits for its name. #smartspeaker #howitworks #voiceassistant #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12160730-how-smart-speaker-waits",
+  "mode": "explainer",
+  "music": {
+    "query": "warm curious acoustic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Your smart speaker is listening for just one word.",
+      "visual": {
+        "kicker": "HOW IT WORKS",
+        "subtitle": "How a smart speaker waits for its name",
+        "title": "Listening For One Word",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Inside, a small chip waits, like a sleeper who wakes only at their own name.",
+      "visual": {
+        "label": "word it listens for",
+        "sub": "everything else is ignored",
+        "type": "stat",
+        "value": "1"
+      }
