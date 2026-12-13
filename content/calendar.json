@@ -1585,6 +1585,7 @@
       "id": "c0082",
       "job": "j1a26f4d27fb",
       "planned": true,
+      "project": "tech-12160730-how-smart-speaker-waits",
       "slot": "07:30",
       "status": "planned",
       "topic": "How a smart speaker waits for its name"
