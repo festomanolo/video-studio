@@ -1857,7 +1857,7 @@
       "resume": null,
       "retryAfter": null,
       "slot": "12:00",
-      "status": "making",
+      "status": "ready",
       "topic": "Did you know: fruit facts that sound wrong"
     },
     {
