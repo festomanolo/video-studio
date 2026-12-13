@@ -95,3 +95,15 @@
             "Hot breakfast on the table"
           ],
           "title": "Myth"
+        },
+        "right": {
+          "items": [
+            "Invented in later fiction"
+          ],
+          "title": "Fact"
+        },
+        "title": "Myth vs fact",
+        "type": "compare"
+      }
+    },
+    {
