@@ -34,3 +34,15 @@
       "say": "Ten people sailed on her: Captain Benjamin Briggs, his wife, their two-year-old daughter, and seven crew.",
       "visual": {
         "label": "people aboard",
+        "sub": "Captain Briggs, his wife, their daughter and seven crew",
+        "type": "stat",
+        "value": "10"
+      }
+    },
+    {
+      "say": "On the fourth of December, the ship Dei Gratia found her drifting in the Atlantic. No one was aboard.",
+      "visual": {
+        "imageQuery": "ship drifting atlantic ocean storm clouds",
+        "label": "4 DECEMBER 1872",
+        "text": "Found drifting in the Atlantic. No one aboard.",
+        "type": "fact"
