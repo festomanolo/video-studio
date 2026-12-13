@@ -170,3 +170,46 @@
           "say": "Mzunguko mmoja kamili kuizunguka dunia huchukua takriban dakika tisini tu.",
           "visual": {
             "label": "dakika kwa mzunguko mmoja",
+            "sub": "kuizunguka dunia nzima"
+          }
+        },
+        {
+          "say": "Fikiria jukwaa linalozunguka kando ya taa. Kila mzunguko, mwanga unakuja tena.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "jukwaa",
+                "id": "ride",
+                "label": "Jukwaa Linalozunguka",
+                "sub": "kituo cha anga"
+              },
+              {
+                "cue": "Kila",
+                "id": "lap",
+                "label": "Kila Mzunguko",
+                "sub": "takriban dakika 90"
+              },
+              {
+                "cue": "mwanga",
+                "id": "light",
+                "label": "Mwanga Unarudi",
+                "sub": "macheo mapya"
+              }
+            ],
+            "title": "Mzunguko Mmoja, Macheo Moja"
+          }
+        },
+        {
+          "say": "Kwa siku moja, hiyo ni karibu macheo kumi na sita na machweo kumi na sita.",
+          "visual": {
+            "items": [
+              {
+                "cue": "macheo",
+                "text": "Karibu macheo 16"
+              },
+              {
+                "cue": "machweo",
+                "text": "Karibu machweo 16"
+              }
+            ],
+            "title": "Kila Saa 24"
