@@ -1645,6 +1645,7 @@
       "id": "c0085",
       "job": "j1a2716b7d8d",
       "planned": true,
+      "project": "tech-12171930-fusion-lab-made-more",
       "slot": "19:30",
       "status": "planned",
       "topic": "Fusion: a lab made more energy than the lasers put in"
