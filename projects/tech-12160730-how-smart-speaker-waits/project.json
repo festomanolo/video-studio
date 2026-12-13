@@ -198,3 +198,31 @@
             "title": "Chipu Ndogo Inalinda"
           }
         },
+        {
+          "say": "Maikrofoni kadhaa zinaisaidia kutambua sauti yako inatoka upande gani.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Maikrofoni",
+                "icon": "🎙️",
+                "text": "Maikrofoni kadhaa"
+              },
+              {
+                "cue": "upande",
+                "icon": "🧭",
+                "text": "Sauti yako inatoka upande gani"
+              }
+            ],
+            "title": "Masikio Mengi"
+          }
+        },
+        {
+          "say": "Ikisikia jina lake, swali lako linageuzwa kuwa maandishi na kutumwa.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Ikisikia",
+                "id": "heard",
+                "label": "Jina Limesikika",
+                "sub": "neno la kuamsha"
+              },
