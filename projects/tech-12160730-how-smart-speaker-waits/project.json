@@ -169,3 +169,32 @@
           "say": "Ndani, chipu ndogo inasubiri, kama mtu aliyelala anayeamka akiitwa jina lake tu.",
           "visual": {
             "label": "neno linalosikilizwa",
+            "sub": "mengine yote yanapuuzwa"
+          }
+        },
+        {
+          "say": "Inasikiliza ndani ya kifaa chenyewe, na imeundwa isitume chochote kwenye intaneti hadi wakati huo.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Inasikiliza",
+                "id": "listen",
+                "label": "Husikiliza Ndani",
+                "sub": "kwenye kifaa"
+              },
+              {
+                "cue": "chochote",
+                "id": "nothing",
+                "label": "Hakuna Kinachotumwa",
+                "sub": "kwa muundo"
+              },
+              {
+                "cue": "intaneti",
+                "id": "online",
+                "label": "Intaneti Inasubiri",
+                "sub": "hadi neno lisikike"
+              }
+            ],
+            "title": "Chipu Ndogo Inalinda"
+          }
+        },
