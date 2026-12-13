@@ -1772,7 +1772,7 @@
       "resume": null,
       "retryAfter": null,
       "slot": "21:00",
-      "status": "making",
+      "status": "ready",
       "topic": "The Mary Celeste: the ship found with no one aboard",
       "tries": 1
     },
