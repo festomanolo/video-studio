@@ -1813,6 +1813,7 @@
       "topic": "Would you rather: time travel edition"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-16",
       "engine": "studio",
