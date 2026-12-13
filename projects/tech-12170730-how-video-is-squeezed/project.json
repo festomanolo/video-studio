@@ -1,0 +1,330 @@
+{
+  "caption": "Most of every video you watch is never actually sent. #videocompression #streaming #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12170730-how-video-is-squeezed",
+  "mode": "explainer",
+  "music": {
+    "query": "light curious electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Most of every video you watch is never actually sent.",
+      "visual": {
+        "kicker": "STREAMING SECRET",
+        "subtitle": "Most of every video you watch",
+        "title": "Never Actually Sent",
+        "type": "title"
+      }
+    },
+    {
+      "say": "A video is really just pictures, flashing past one after another, very fast.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "pictures",
+            "id": "p1",
+            "label": "Picture",
+            "sub": "one"
+          },
+          {
+            "cue": "another",
+            "id": "p2",
+            "label": "Picture",
+            "sub": "another"
+          },
+          {
+            "cue": "fast",
+            "id": "p3",
+            "label": "Picture",
+            "sub": "very fast"
+          }
+        ],
+        "title": "Just Fast Pictures",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Sending every one of them whole would need far more internet speed.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Sending",
+            "icon": "🖼️",
+            "text": "Every picture, sent whole"
+          },
+          {
+            "cue": "speed",
+            "icon": "🐢",
+            "text": "Far more internet speed"
+          }
+        ],
+        "title": "The Problem",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "So your phone gets one full picture first, then only what changed.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "full",
+            "id": "full",
+            "label": "One Full Picture",
+            "sub": "sent first"
+          },
+          {
+            "cue": "changed",
+            "id": "diff",
+            "label": "Only What Changed",
+            "sub": "after that"
+          }
+        ],
+        "title": "The Trick",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "A ball rolls across a still room. Only the moving ball is sent.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "ball",
+            "id": "ball",
+            "label": "Ball Rolls",
+            "sub": "it changes"
+          },
+          {
+            "cue": "still",
+            "id": "room",
+            "label": "Room Stays Still",
+            "sub": "reused, not sent"
+          },
+          {
+            "cue": "Only",
+            "id": "send",
+            "label": "Only Ball Sent",
+            "sub": "tiny update"
+          }
+        ],
+        "title": "A Rolling Ball",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "It's like texting a friend: same room as before, ball moved left.",
+      "visual": {
+        "items": [
+          {
+            "cue": "same",
+            "icon": "🏠",
+            "text": "Same room as before"
+          },
+          {
+            "cue": "moved",
+            "icon": "⚽",
+            "text": "Ball moved left"
+          }
+        ],
+        "title": "Like A Text",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "That's called compression, and it often shrinks video a hundred times or more.",
+      "visual": {
+        "label": "times smaller or more",
+        "sub": "that's compression",
+        "type": "stat",
+        "value": "100"
+      }
+    },
+    {
+      "say": "Genius is knowing what to leave out. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Know What To Leave Out",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Your phone gets one full picture, then only what changed, like a ball rolling across a still room.\nThat trick often shrinks video a hundred times or more.\nWhat do you stream the most on your phone?",
+    "card": {
+      "bottom": "Only what changes gets sent, so video often shrinks a hundred times or more.",
+      "top": "Most of every video you watch is never actually sent"
+    },
+    "hashtags": [
+      "#videocompression",
+      "#streaming",
+      "#howitworks",
+      "#everydaytech",
+      "#techexplained"
+    ],
+    "hook": "Most of every video you watch is never actually sent. So what reaches your phone?",
+    "ytDescription": "Video is just fast pictures, and compression sends one full picture, then only what changed, often shrinking video a hundred times or more. Watch next: more magic hiding in everyday tech.",
+    "ytTags": [
+      "video compression",
+      "how streaming works",
+      "how video works",
+      "compression explained",
+      "everyday tech",
+      "tech for beginners"
+    ],
+    "ytTitle": "Most of Every Video You Watch Is Never Actually Sent"
+  },
+  "style": "tech",
+  "theme": "ocean",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Sehemu kubwa ya kila video unayotazama haitumwi kabisa.",
+          "visual": {
+            "kicker": "SIRI YA STREAMING",
+            "subtitle": "Sehemu kubwa ya kila video unayotazama",
+            "title": "Haitumwi Kabisa"
+          }
+        },
+        {
+          "say": "Video ni picha tu, zinazopita moja baada ya nyingine kwa kasi sana.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "picha",
+                "id": "p1",
+                "label": "Picha",
+                "sub": "moja"
+              },
+              {
+                "cue": "nyingine",
+                "id": "p2",
+                "label": "Picha",
+                "sub": "nyingine"
+              },
+              {
+                "cue": "kasi",
+                "id": "p3",
+                "label": "Picha",
+                "sub": "kwa kasi sana"
+              }
+            ],
+            "title": "Picha Za Kasi Tu"
+          }
+        },
+        {
+          "say": "Kutuma kila picha ikiwa nzima kungehitaji kasi kubwa zaidi ya intaneti.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Kutuma",
+                "icon": "🖼️",
+                "text": "Kila picha, ikiwa nzima"
+              },
+              {
+                "cue": "intaneti",
+                "icon": "🐢",
+                "text": "Kasi kubwa zaidi ya intaneti"
+              }
+            ],
+            "title": "Tatizo"
+          }
+        },
+        {
+          "say": "Kwa hiyo simu yako inapata picha moja kamili kwanza, kisha kilichobadilika tu.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "kamili",
+                "id": "full",
+                "label": "Picha Moja Kamili",
+                "sub": "kwanza"
+              },
+              {
+                "cue": "kilichobadilika",
+                "id": "diff",
+                "label": "Kilichobadilika Tu",
+                "sub": "baada ya hapo"
+              }
+            ],
+            "title": "Ujanja Wenyewe"
+          }
+        },
+        {
+          "say": "Mpira unabingirika kwenye chumba kilichotulia. Mpira pekee ndio unaotumwa.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Mpira",
+                "id": "ball",
+                "label": "Mpira Unasogea",
+                "sub": "unabadilika"
+              },
+              {
+                "cue": "kilichotulia",
+                "id": "room",
+                "label": "Chumba Kimetulia",
+                "sub": "kinatumika tena"
+              },
+              {
+                "cue": "pekee",
+                "id": "send",
+                "label": "Mpira Pekee Unatumwa",
+                "sub": "taarifa ndogo"
+              }
+            ],
+            "title": "Mpira Unabingirika"
+          }
+        },
+        {
+          "say": "Ni kama kumtumia rafiki ujumbe: chumba ni kile kile, mpira umesogea kushoto.",
+          "visual": {
+            "items": [
+              {
+                "cue": "kile",
+                "icon": "🏠",
+                "text": "Chumba ni kile kile"
+              },
+              {
+                "cue": "umesogea",
+                "icon": "⚽",
+                "text": "Mpira umesogea kushoto"
+              }
+            ],
+            "title": "Kama Ujumbe"
+          }
+        },
+        {
+          "say": "Hii inaitwa kubana video, na mara nyingi huifanya ndogo mara mia au zaidi.",
+          "visual": {
+            "label": "mara ndogo, au hata zaidi",
+            "sub": "huko ndiko kubana video"
+          }
+        },
+        {
+          "say": "Ujanja ni kujua nini cha kuacha. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Jua Cha Kuacha"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Simu yako inapata picha moja kamili, kisha kilichobadilika tu, kama mpira unaobingirika kwenye chumba kilichotulia.\nUjanja huu mara nyingi hufanya video iwe ndogo mara mia au zaidi.\nWewe hutazama nini zaidi kwenye simu yako?",
+        "hashtags": [
+          "#kubanavideo",
+          "#streaming",
+          "#teknolojia",
+          "#jifunze",
+          "#maajabu"
+        ],
+        "hook": "Sehemu kubwa ya kila video unayotazama haitumwi kabisa. Sasa simu yako inapata nini?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
