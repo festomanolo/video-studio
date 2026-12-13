@@ -118,3 +118,43 @@
         "title": "Bila Maji, Hakuna Dansi",
         "type": "bullets"
       }
+    },
+    {
+      "say": "Na lile boksi la chuma? Linauzuia muziki usitoke nje, ubaki ndani na chakula chako.",
+      "visual": {
+        "kicker": "BOKSI LA CHUMA",
+        "subtitle": "Kuta za chuma huzuia mawimbi yasitoke",
+        "title": "Muziki Unabaki Ndani",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Chokoleti iliyoyeyuka ilibadilisha jinsi tunavyopika. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Mambo Madogo Huleta Makubwa",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mawimbi ya redio yasiyoonekana hufanya maji ndani ya chakula yacheze huku na huko.\nKucheza huko ndiko kunaleta joto. Bila maji, joto ni kidogo.\nWewe hupasha chakula gani mara nyingi kwenye microwave?",
+    "hashtags": [
+      "#microwave",
+      "#chakula",
+      "#sayansi",
+      "#teknolojia",
+      "#jifunze"
+    ],
+    "hook": "Chokoleti iliyoyeyuka mfukoni ilituletea microwave. Unajua ni nini kiliiyeyusha?"
+  },
+  "style": "clean",
+  "theme": "cream",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "timesteps": 10
+  }
+}
