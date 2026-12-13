@@ -213,3 +213,47 @@
               }
             ],
             "title": "Kila Saa 24"
+          }
+        },
+        {
+          "say": "Watu wameishi humo bila kuacha tangu Novemba elfu mbili. Ukitazama juu, unaweza kukiona.",
+          "visual": {
+            "items": [
+              {
+                "cue": "wameishi",
+                "text": "Wameishi humo bila kuacha tangu Novemba 2000"
+              },
+              {
+                "cue": "kukiona",
+                "text": "Mara nyingi huonekana kama kitone kinachong'aa"
+              }
+            ],
+            "title": "Nyumbani Angani"
+          }
+        },
+        {
+          "say": "Tazama juu: kile kitone kinachong'aa ni nyumbani kwa mtu. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Tazama Juu"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Kituo cha anga kinaizunguka dunia kwa kasi sana, hivyo macheo yanarudi tena na tena.\nMara nyingi unaweza kukiona ukiwa chini kama kitone kinachong'aa kikisogea.\nUngechoka na macheo, au la?",
+        "hashtags": [
+          "#anga",
+          "#wanaanga",
+          "#macheo",
+          "#sayansi",
+          "#teknolojia"
+        ],
+        "hook": "Wanaanga huona jua likichomoza mara 16 kwa siku. Inawezekanaje?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
