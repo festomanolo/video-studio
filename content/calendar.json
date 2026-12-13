@@ -1270,6 +1270,7 @@
       "channel": "tech",
       "date": "2026-12-11",
       "engine": "studio",
+      "error": "failed",
       "facts": "Tim Berners-Lee proposed the World Wide Web in March 1989 while working at CERN, the physics lab near Geneva; the first website went online in 1991 at the address info.cern.ch; it explained what the web was and how to use it; in April 1993 CERN made the web's software free for anyone to use; CERN restored the first website so people can still visit it; Berners-Lee was knighted, becoming Sir Tim",
       "format": "history of tech",
       "hook": "The world's first website is still online, and you can visit it today.",
