@@ -10,3 +10,15 @@
   "mode": "trend",
   "music": {
     "query": "calm ambient mysterious",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "In 1872 a ship was found sailing perfectly, with nobody on board.",
+      "visual": {
+        "emoji": "🚢",
+        "text": "A ship. Sailing perfectly. Nobody aboard.",
+        "type": "hook"
+      }
+    },
+    {
