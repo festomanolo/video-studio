@@ -229,3 +229,49 @@
                 "sub": "kinapitisha umeme"
               },
               {
+                "cue": "ukigusa",
+                "id": "touch",
+                "label": "Mguso",
+                "sub": "juu ya kioo"
+              },
+              {
+                "cue": "yanatikisika",
+                "id": "ripple",
+                "label": "Mtikisiko",
+                "sub": "umeme unabadilika pale"
+              }
+            ],
+            "title": "Mguso Wako Unatikisa Maji"
+          }
+        },
+        {
+          "say": "Simu inakagua gridi nzima, inaona mtikisiko, na inajua hasa umegusa wapi.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "inakagua",
+                "id": "scan",
+                "label": "Kukagua Gridi",
+                "sub": "kila sehemu"
+              },
+              {
+                "cue": "inaona",
+                "id": "find",
+                "label": "Kuona Mtikisiko",
+                "sub": "sehemu moja imebadilika"
+              },
+              {
+                "cue": "inajua",
+                "id": "spot",
+                "label": "Ulipogusa",
+                "sub": "imepatikana"
+              }
+            ],
+            "title": "Kupata Sehemu Yako"
+          }
+        },
+        {
+          "say": "Glovu za kawaida zinazuia umeme wako, kwa hiyo bwawa linabaki tulivu, hakuna kinachotokea.",
+          "visual": {
+            "kicker": "KWA NINI GLOVU HAZIFANYI KAZI",
+            "subtitle": "Glovu za kawaida huzuia mguso wako",
