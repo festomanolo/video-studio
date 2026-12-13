@@ -1,0 +1,116 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "2d9c05b6-5d36-4f0a-b7fe-4bffd08ce484",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Us8Y8b2MlN.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "1cdb31ff-721e-4866-88dd-8e6003411ac7",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/pO7bUY8lUs.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797165449.451573,
+  "queuedAt": 1797165356.226842,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "In 1872 a ship was found sailing perfectly, with nobody on board. Nobody knows why.\n\nThe Mary Celeste was seaworthy, her cargo mostly intact, but the lifeboat and all ten people were gone. Many experts think they left in fear of exploding alcohol fumes. What do you think happened to them?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#maryceleste #hiddenhistory #maritimemystery #historymyths #minidocumentary\n\nCredits:\nmusic \"Peaceful Ambiance Theme\" by TheoJT (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/TheoJT/sounds/569880\nimage \"lcc cruise 191014\" by ZZ Bottom (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/61234596@N07/15387934338",
+      "channel": "florah_vista",
+      "date": "2026-12-14T16:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxltwlqk00043q5qws6z3h1x"
+        }
+      ],
+      "scheduledAt": 1797165447.89431,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "In December 1872 the Dei Gratia found the Mary Celeste drifting in the Atlantic with no one aboard. Many experts think the ten people left in fear that fumes from the alcohol cargo might explode. Watch more Hidden History next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#maryceleste #hiddenhistory #maritimemystery #historymyths #minidocumentary #Shorts\n\nCredits:\nmusic \"Peaceful Ambiance Theme\" by TheoJT (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/TheoJT/sounds/569880\nimage \"lcc cruise 191014\" by ZZ Bottom (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/61234596@N07/15387934338",
+      "channel": "@the-templars",
+      "date": "2026-12-16T15:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "18:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxltwn8v00053q5q0mg0q4ey"
+        }
+      ],
+      "scheduledAt": 1797165449.451497,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "mary celeste",
+            "value": "mary celeste"
+          },
+          {
+            "label": "ghost ship",
+            "value": "ghost ship"
+          },
+          {
+            "label": "dei gratia",
+            "value": "dei gratia"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "maritime mystery",
+            "value": "maritime mystery"
+          },
+          {
+            "label": "history myths",
+            "value": "history myths"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "maryceleste",
+            "value": "maryceleste"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "maritimemystery",
+            "value": "maritimemystery"
+          },
+          {
+            "label": "historymyths",
+            "value": "historymyths"
+          },
+          {
+            "label": "minidocumentary",
+            "value": "minidocumentary"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "The Mary Celeste: The Ship Found With No One Aboard #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
