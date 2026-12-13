@@ -1628,6 +1628,8 @@
       "output": "projects/tech-12170730-how-video-is-squeezed/out/tech-12170730-how-video-is-squeezed.mp4",
       "planned": true,
       "project": "tech-12170730-how-video-is-squeezed",
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How a video is squeezed small enough to stream"
