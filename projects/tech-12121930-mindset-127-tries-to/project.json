@@ -1,0 +1,42 @@
+{
+  "caption": "5,127 tries for one machine that worked. Every failed version is information, not a verdict. #jamesdyson #failforward #growthmindset #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12121930-mindset-127-tries-to",
+  "mode": "explainer",
+  "music": {
+    "query": "uplifting determined ambient piano",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "One inventor built 5,127 versions of the same machine before one worked.",
+      "visual": {
+        "kicker": "MINDSET",
+        "subtitle": "for one machine that worked",
+        "title": "5,127 Tries",
+        "type": "title"
+      }
+    },
+    {
+      "say": "That's James Dyson, a British inventor. He says it took him about five years.",
+      "visual": {
+        "label": "prototypes of one vacuum cleaner",
+        "sub": "about five years, by his own account",
+        "type": "stat",
+        "value": "5,127"
+      }
+    },
+    {
+      "say": "He wanted a vacuum cleaner that works without a bag.",
+      "visual": {
+        "kicker": "THE GOAL",
+        "preset": "orbit",
+        "subtitle": "Simple to say. Hard to build.",
+        "title": "One Machine, No Bag",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Version one didn't work. Neither did version two, or the one after.",
+      "visual": {
