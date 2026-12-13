@@ -1,0 +1,42 @@
+{
+  "caption": "The world's first website is still online. #TechHistory #FirstWebsite #WorldWideWeb #CERN",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12111930-the-first-website-is",
+  "mode": "explainer",
+  "music": {
+    "query": "warm ambient piano",
+    "volume": 0.07
+  },
+  "scenes": [
+    {
+      "say": "The world's first website is still online, and you can visit it today.",
+      "visual": {
+        "kicker": "HISTORY OF TECH",
+        "subtitle": "You can visit it today",
+        "title": "The first website is still online",
+        "type": "title"
+      }
+    },
+    {
+      "say": "In March nineteen eighty nine, Tim Berners-Lee proposed the World Wide Web.",
+      "visual": {
+        "label": "March: the web is proposed",
+        "sub": "by Tim Berners-Lee",
+        "type": "stat",
+        "value": "1989"
+      }
+    },
+    {
+      "say": "He was working at CERN, a physics lab near Geneva.",
+      "visual": {
+        "kicker": "WHERE IT BEGAN",
+        "preset": "globe",
+        "subtitle": "A physics lab near Geneva",
+        "title": "CERN",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "In nineteen ninety one, the first website went online at info dot cern dot C H.",
+      "visual": {
