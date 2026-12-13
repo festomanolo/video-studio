@@ -86,3 +86,47 @@
           {
             "cue": "water",
             "id": "water",
+            "label": "Water Wiggles",
+            "sub": "the dancers"
+          },
+          {
+            "cue": "heat",
+            "id": "heat",
+            "label": "Heat",
+            "sub": "your food warms up"
+          }
+        ],
+        "title": "Wiggling Makes Heat",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Something dry, with no water inside, has no dancers, so it heats poorly.",
+      "visual": {
+        "items": [
+          {
+            "cue": "dry",
+            "icon": "🏜️",
+            "text": "Dry: no dancers"
+          },
+          {
+            "cue": "heats",
+            "icon": "❄️",
+            "text": "So it heats poorly"
+          }
+        ],
+        "title": "No Water, No Dance",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "And that metal box? It keeps the music inside, right where your food is.",
+      "visual": {
+        "kicker": "THE METAL BOX",
+        "subtitle": "Metal walls hold the waves in",
+        "title": "The Music Stays Inside",
+        "type": "title"
+      }
+    },
+    {
+      "say": "A melted snack changed how we cook. Follow for the magic hiding in your everyday tech.",
