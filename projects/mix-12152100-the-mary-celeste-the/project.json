@@ -83,3 +83,15 @@
       "visual": {
         "imageQuery": "wooden barrels ship cargo hold",
         "label": "MANY EXPERTS THINK",
+        "text": "They left in fear of exploding alcohol fumes.",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "And the hot breakfast still on the table? That's a myth, invented in later fiction.",
+      "visual": {
+        "left": {
+          "items": [
+            "Hot breakfast on the table"
+          ],
+          "title": "Myth"
