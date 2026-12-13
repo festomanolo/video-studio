@@ -1260,6 +1260,8 @@
       "output": "projects/tech-12110730-how-an-led-turns/out/tech-12110730-how-an-led-turns.mp4",
       "planned": true,
       "project": "tech-12110730-how-an-led-turns",
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How an LED turns electricity into light"
