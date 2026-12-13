@@ -45,7 +45,69 @@
       "kind": "schedule",
       "local": "18:00 local, weekday",
       "platform": "youtube",
-      "status": "error"
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxltbcrf00033q5q6napdn91"
+        }
+      ],
+      "scheduledAt": 1797164463.320545,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "school quiz",
+            "value": "school quiz"
+          },
+          {
+            "label": "general knowledge quiz",
+            "value": "general knowledge quiz"
+          },
+          {
+            "label": "easy trivia questions",
+            "value": "easy trivia questions"
+          },
+          {
+            "label": "biggest planet quiz",
+            "value": "biggest planet quiz"
+          },
+          {
+            "label": "smallest country in the world",
+            "value": "smallest country in the world"
+          },
+          {
+            "label": "quick quiz shorts",
+            "value": "quick quiz shorts"
+          },
+          {
+            "label": "schoolquiz",
+            "value": "schoolquiz"
+          },
+          {
+            "label": "generalknowledge",
+            "value": "generalknowledge"
+          },
+          {
+            "label": "quiztime",
+            "value": "quiztime"
+          },
+          {
+            "label": "triviachallenge",
+            "value": "triviachallenge"
+          },
+          {
+            "label": "quiz",
+            "value": "quiz"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "5 Easy School Questions: Can You Still Get All Five? #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
     }
   }
 }
