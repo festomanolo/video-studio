@@ -1666,6 +1666,48 @@
       "planned": true,
       "slot": "19:30",
       "status": "planned",
+      "topic": "Mindset: Margaret Hamilton and the alarms on the Moon"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-20",
+      "facts": "Five multiple-choice questions, each with one correct answer. Q1: What do microwaves make water molecules in food do? Options: wiggle (correct), freeze, glow, shrink. Q2: What was the first product ever scanned with a barcode, in 1974? Options: chewing gum (correct), a newspaper, a soda can, a toothbrush. Q3: Bluetooth is named after a king from which country? Options: Denmark (correct), Spain, Egypt, Japan. Q4: What colour of light does a smartwatch shine to read your pulse? Options: green (correct), purple, orange, white. Q5: Which human-made spacecraft is the farthest from Earth? Options: Voyager 1 (correct), Apollo 11, the Moon lander, a weather satellite. Facts: microwave ovens use radio waves that make water molecules wiggle; Wrigley's gum was scanned on 26 June 1974 in Troy, Ohio; Harald Bluetooth was a 10th-century Danish king; smartwatches use green LEDs; Voyager 1 launched in 1977.",
+      "format": "quiz recap",
+      "hook": "Think you remember this week's tech magic? Five questions.",
+      "id": "c0090",
+      "mode": "trend",
+      "planned": true,
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "Quiz recap: this week's everyday tech magic"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-20",
+      "facts": "On 3 December 1992, engineer Neil Papworth sent the first SMS text message, from a computer to the phone of Richard Jarvis at Vodafone. It said 'Merry Christmas'. The phone could receive but could not reply, because it had no way to type messages. Texts are limited to 160 characters. Inspiring idea: world-changing tools can start with a simple greeting.",
+      "format": "history of tech",
+      "hook": "The very first text message ever sent was a Christmas greeting.",
+      "id": "c0091",
+      "planned": true,
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "The first text message said Merry Christmas"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-14",
+      "engine": "studio",
+      "error": "failed",
+      "facts": "Write fresh, original, kind coffee and morning jokes, 5 or 6 of them. No facts needed. Avoid reusing jokes from other videos.",
+      "format": "jokes",
+      "hook": "I told my coffee a secret. It said it was all ears.",
+      "id": "c0092",
+      "job": "j1a26a93cb5b",
+      "planned": true,
+      "project": "mix-12141200-jokes-for-coffee-lovers",
+      "resume": null,
+      "slot": "12:00",
+      "status": "failed",
     }
   ],
   "next": 78
