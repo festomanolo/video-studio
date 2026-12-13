@@ -127,3 +127,46 @@
       "#sunrise",
       "#spacefacts",
       "#everydaytech"
+    ],
+    "hook": "The people on the space station watch the sun rise 16 times a day. How?",
+    "ytDescription": "The International Space Station goes around the Earth about every 90 minutes, so the crew sees about 16 sunrises a day. Follow for the next piece of magic hiding in your everyday tech.",
+    "ytTags": [
+      "astronauts sunrises",
+      "international space station",
+      "iss facts",
+      "space for beginners",
+      "everyday tech"
+    ],
+    "ytTitle": "Why Astronauts See 16 Sunrises Every Day"
+  },
+  "style": "cinematic",
+  "theme": "sunset",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Wanaanga kwenye kituo cha anga huona macheo karibu kumi na sita kila siku.",
+          "visual": {
+            "kicker": "KIASI CHA KUSHANGAZA",
+            "subtitle": "Maisha kwenye kituo cha anga",
+            "title": "Macheo 16 Kila Siku"
+          }
+        },
+        {
+          "say": "Ni kwa sababu kituo kinaizunguka dunia nzima, kama kilomita mia nne juu.",
+          "visual": {
+            "kicker": "KAMA KILOMITA 400 JUU",
+            "title": "Kuizunguka Dunia"
+          }
+        },
+        {
+          "say": "Kinakimbia kwa kasi ya takriban kilomita elfu ishirini na nane kwa saa.",
+          "visual": {
+            "label": "kilomita kwa saa",
+            "sub": "kasi ya kituo cha anga"
+          }
+        },
+        {
+          "say": "Mzunguko mmoja kamili kuizunguka dunia huchukua takriban dakika tisini tu.",
+          "visual": {
+            "label": "dakika kwa mzunguko mmoja",
