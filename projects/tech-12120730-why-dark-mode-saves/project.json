@@ -1,0 +1,43 @@
+{
+  "caption": "Why dark mode saves battery on some phones. #darkmode #oled #batterytips #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12120730-why-dark-mode-saves",
+  "mode": "explainer",
+  "music": {
+    "query": "calm night ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "On many phones, a black pixel is a pixel that's switched off.",
+      "visual": {
+        "kicker": "EVERYDAY MAGIC",
+        "subtitle": "Why dark mode saves battery on some phones",
+        "title": "Black Means Off",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Many phones use O LED screens: each pixel is like a window with its own lamp.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "O",
+            "id": "screen",
+            "label": "OLED Screen",
+            "sub": "on many phones"
+          },
+          {
+            "cue": "pixel",
+            "id": "pixel",
+            "label": "Pixel",
+            "sub": "a tiny dot"
+          },
+          {
+            "cue": "lamp",
+            "id": "lamp",
+            "label": "Its Own Lamp",
+            "sub": "like a window"
+          }
+        ],
