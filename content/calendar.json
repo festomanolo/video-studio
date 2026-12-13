@@ -1792,6 +1792,48 @@
       "slot": "12:00",
       "status": "planned",
       "topic": "Did you know: fruit facts that sound wrong"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-17",
+      "facts": "On 17 December 1903 at Kill Devil Hills near Kitty Hawk, North Carolina, Orville and Wilbur Wright made the first powered, controlled flights in a heavier-than-air aircraft. Orville flew the first one: 12 seconds and about 120 feet. They made four flights that day. The longest, by Wilbur, lasted 59 seconds and covered 852 feet. The brothers ran a bicycle shop in Dayton, Ohio. Their plane was called the Wright Flyer. Their key idea was controlling the plane by twisting the wings.",
+      "format": "mini documentary",
+      "hook": "The first flight in history lasted only 12 seconds.",
+      "id": "c0099",
+      "planned": true,
+      "slot": "21:00",
+      "status": "planned",
+      "topic": "The Wright brothers: 12 seconds that changed the world"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-18",
+      "facts": "Five tallest mountains above sea level: 1. Mount Everest, 8,849 metres (Nepal/China). 2. K2, 8,611 metres (Pakistan/China). 3. Kangchenjunga, 8,586 metres (Nepal/India). 4. Lhotse, 8,516 metres (Nepal/China). 5. Makalu, 8,485 metres (Nepal/China). All are in the Himalaya or Karakoram ranges. Count down from 5 to 1.",
+      "format": "top 5 list",
+      "hook": "Number one is not as tall as you think. Here are the five tallest.",
+      "id": "c0100",
+      "planned": true,
+      "slot": "12:00",
+      "status": "planned",
+      "topic": "Top 5 tallest mountains on Earth"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-18",
+      "facts": "On 1 September 1859 British astronomer Richard Carrington saw a bright flare on the Sun. A day later a huge geomagnetic storm hit Earth. Auroras (the northern lights) were seen as far south as the Caribbean. Telegraph systems failed in Europe and North America; operators reported sparks and shocks, and some sent messages with their batteries disconnected. Scientists warn that a similar storm today could harm power grids and satellites.",
+      "format": "mini documentary",
+      "hook": "In 1859 the Sun hit Earth so hard that telegraph wires sparked.",
+      "id": "c0101",
+      "planned": true,
+      "slot": "21:00",
+      "status": "planned",
+      "topic": "The Carrington Event, 1859: the day the sky set telegraphs on fire"
+    },
+    {
+      "channel": "mix",
+      "date": "2026-12-19",
+      "facts": "Original fiction, a warm 25-35 second story with a beginning, a small struggle and a happy ending: a small helper robot in a lighthouse wants to whistle like the wind, practises every night, and finally whistles one simple tune to guide a lost boat home. Invent no real facts.",
+      "format": "short story",
     }
   ],
   "next": 78
