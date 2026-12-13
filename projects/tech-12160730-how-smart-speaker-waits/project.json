@@ -26,3 +26,32 @@
         "type": "stat",
         "value": "1"
       }
+    },
+    {
+      "say": "It listens right there on the device, and is designed to send nothing online until then.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "listens",
+            "id": "listen",
+            "label": "Listens Locally",
+            "sub": "on the device"
+          },
+          {
+            "cue": "nothing",
+            "id": "nothing",
+            "label": "Nothing Sent",
+            "sub": "by design"
+          },
+          {
+            "cue": "online",
+            "id": "online",
+            "label": "Internet Waits",
+            "sub": "until the word"
+          }
+        ],
+        "title": "A Small Chip On Guard",
+        "type": "diagram"
+      }
+    },
+    {
