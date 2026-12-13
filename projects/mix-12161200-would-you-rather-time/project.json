@@ -1,0 +1,100 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "antique clock gears glowing",
+  "caption": "Four time travel dilemmas, each with a tiny catch. Which ones did you pick? #wouldyourather #timetravel #thisorthat #pastorfuture",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12161200-would-you-rather-time",
+  "mode": "trend",
+  "music": {
+    "query": "dreamy synth space instrumental",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Would you rather visit the past or see the future?",
+      "visual": {
+        "emoji": "⏳",
+        "text": "PAST OR FUTURE?",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Four time travel questions. Every one comes with a small, silly catch.",
+      "visual": {
+        "label": "TIME TRAVEL EDITION",
+        "text": "Every choice has a catch",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "First. Visit the past, but you can only stay for one afternoon. Or see the future, but you can't tell anyone about it.",
+      "visual": {
+        "a": "Visit the past, one afternoon only",
+        "b": "See the future, tell no one",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Next. Travel back and meet your younger self, who argues with everything you say. Or jump ahead and meet your older self, who just smiles and says nothing.",
+      "visual": {
+        "a": "Meet your younger self, who argues",
+        "b": "Meet your older self, who only smiles",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Third. A time machine that always lands you five minutes early. Or one that always lands you five minutes late.",
+      "visual": {
+        "a": "Always five minutes early",
+        "b": "Always five minutes late",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Last one. Travel anywhere in time, but you must wear a funny costume the whole trip. Or stay home, and wear whatever you like.",
+      "visual": {
+        "a": "Any time, funny costume",
+        "b": "Stay home, wear what you like",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "So, past or future? Tell me your four picks, and your costume.",
+      "visual": {
+        "cta": "Comment your four picks 👇",
+        "title": "WHICH DID YOU PICK?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Past or future, early or late, and one very silly costume.\nFour time travel picks, and every one comes with a catch.\nWhich one made you hesitate?",
+    "hashtags": [
+      "#wouldyourather",
+      "#timetravel",
+      "#thisorthat",
+      "#pastorfuture",
+      "#funquestions"
+    ],
+    "hook": "Visit the past or see the future? The catch might change your mind.",
+    "ytDescription": "Would you rather visit the past or see the future? Four kind and silly time travel dilemmas, each with a harmless catch. Comment your picks, then try our other would you rather videos next.",
+    "ytTags": [
+      "would you rather",
+      "time travel would you rather",
+      "this or that",
+      "past or future",
+      "fun questions"
+    ],
+    "ytTitle": "Would You Rather: Time Travel Edition (4 Tricky Picks)"
+  },
+  "style": "bold",
+  "template": "wyr",
+  "theme": "aurora",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
