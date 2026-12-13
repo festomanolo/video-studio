@@ -100,3 +100,38 @@
       "say": "Nobody ordered that peace. So why did it happen at all? Would you have walked out to meet them?",
       "visual": {
         "cta": "Would you have stepped out? Tell us below",
+        "title": "A Peace Nobody Ordered",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "At Christmas 1914, in several places along the Western Front, British and German soldiers sang carols, swapped small gifts and buried their dead between the trenches.\nIt was unofficial, and the war went on for almost four more years.\nWould you have walked out into that silence?",
+    "hashtags": [
+      "#christmastruce",
+      "#hiddenhistory",
+      "#ww1",
+      "#westernfront",
+      "#historyfacts"
+    ],
+    "hook": "In 1914, enemy soldiers stopped fighting and sang together. The part people forget is how it ended.",
+    "ytDescription": "At Christmas 1914, British and German soldiers in several places along the Western Front stopped fighting, sang carols and swapped small gifts. The truce was unofficial, and the war went on for almost four more years. Watch more Hidden History next.",
+    "ytTags": [
+      "christmas truce",
+      "christmas truce 1914",
+      "world war one",
+      "western front",
+      "hidden history",
+      "ww1 history",
+      "mini documentary",
+      "history facts"
+    ],
+    "ytTitle": "The Christmas Truce of 1914: When Enemies Sang Together"
+  },
+  "style": "cinematic",
+  "theme": "charcoal",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
