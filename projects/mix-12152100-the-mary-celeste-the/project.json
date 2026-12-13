@@ -58,3 +58,16 @@
           ],
           "title": "Missing"
         },
+        "right": {
+          "items": [
+            "A seaworthy ship",
+            "Cargo mostly intact"
+          ],
+          "title": "Still there"
+        },
+        "title": "What the finders saw",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "So what happened to them? Nobody knows. The ten people were never found.",
