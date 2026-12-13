@@ -1572,7 +1572,7 @@
       "slot": "19:30",
       "status": "failed",
       "topic": "A phone chip holds billions of tiny switches",
-      "topic": "A phone chip holds billions of tiny switches"
+      "tries": 2
     },
     {
       "channel": "tech",
