@@ -1625,6 +1625,7 @@
       "id": "c0084",
       "job": "j1a27134d16d",
       "planned": true,
+      "project": "tech-12170730-how-video-is-squeezed",
       "slot": "07:30",
       "status": "planned",
       "topic": "How a video is squeezed small enough to stream"
