@@ -38,3 +38,43 @@
         "imageQuery": "espresso machine",
         "label": "The machine",
         "text": "It blinks until someone helps",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 6.5,
+      "say": "The barista asked for my name. But I hadn't had a sip yet. So I said, can I get back to you?",
+      "visual": {
+        "imageQuery": "barista coffee shop",
+        "label": "The barista",
+        "text": "\"Name for the order?\"",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 6.5,
+      "say": "I answered one quick email, and my hot coffee went cold. It's not ruined. It got promoted to iced.",
+      "visual": {
+        "imageQuery": "coffee cup laptop desk",
+        "label": "The quick email",
+        "text": "My hot coffee went cold",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 6.0,
+      "say": "By afternoon, I asked my decaf for some motivation. It said, have you tried a nap?",
+      "visual": {
+        "imageQuery": "latte cup table",
+        "label": "The decaf",
+        "text": "I asked decaf for motivation",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 6.5,
+      "say": "I promised my family I'd stop at one cup a day. They're so proud. They haven't seen the cup.",
+      "visual": {
+        "imageQuery": "coffee mug",
+        "label": "The promise",
+        "text": "Just one cup a day",
