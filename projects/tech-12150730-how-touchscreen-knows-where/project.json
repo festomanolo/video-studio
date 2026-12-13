@@ -44,3 +44,49 @@
         "title": "Hidden Under The Glass",
         "type": "diagram"
       }
+    },
+    {
+      "say": "Think of that field as a perfectly still pond across your screen.",
+      "visual": {
+        "kicker": "PICTURE THIS",
+        "preset": "cubes",
+        "subtitle": "A calm electric field across the glass",
+        "title": "A Still Pond",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Your finger carries electricity, so touching the glass makes a ripple right there.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "finger",
+            "id": "finger",
+            "label": "Your Finger",
+            "sub": "carries electricity"
+          },
+          {
+            "cue": "touching",
+            "id": "touch",
+            "label": "Touch",
+            "sub": "on the glass"
+          },
+          {
+            "cue": "ripple",
+            "id": "ripple",
+            "label": "Ripple",
+            "sub": "the field changes there"
+          }
+        ],
+        "title": "Your Touch Makes A Ripple",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "The phone scans the grid, finds the ripple, and knows exactly where you tapped.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "scans",
+            "id": "scan",
+            "label": "Scan The Grid",
