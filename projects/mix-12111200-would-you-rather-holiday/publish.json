@@ -34,3 +34,39 @@
         "post_type": "post"
       },
       "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "One perfect gift or ten random ones, plus four more holiday season dilemmas about snow, winter food and family. Comment your picks, then try our other would you rather videos next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#wouldyourather #holidayseason #thisorthat #winterfun #familygames #Shorts",
+      "channel": "@the-templars",
+      "date": "2026-12-12T14:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "17:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxdtvs550003tlyykvxpz1cl"
+        }
+      ],
+      "scheduledAt": 1796681679.2553,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "would you rather",
+            "value": "would you rather"
+          },
+          {
+            "label": "holiday would you rather",
+            "value": "holiday would you rather"
+          },
+          {
+            "label": "this or that",
+            "value": "this or that"
+          },
+          {
+            "label": "winter games",
+            "value": "winter games"
+          },
