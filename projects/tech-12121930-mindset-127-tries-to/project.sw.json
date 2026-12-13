@@ -76,3 +76,42 @@
           },
           {
             "cue": "kubadilisha",
+            "id": "change",
+            "label": "Badilisha",
+            "sub": "rekebisha kitu kimoja kidogo"
+          }
+        ],
+        "title": "Kila Kushindwa Kilimpa Nini",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Ni kama kujifunza kuendesha baiskeli. Kila unapoyumba, unajua upande wa kuegemea.",
+      "visual": {
+        "items": [
+          {
+            "cue": "unapoyumba",
+            "text": "Unayumba"
+          },
+          {
+            "cue": "kuegemea",
+            "text": "Kuyumba kunakuonyesha jinsi ya kuegemea"
+          }
+        ],
+        "title": "Kama Kuendesha Baiskeli",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Jaribio lililoshindwa ni taarifa, si hukumu. Anza vibaya, kisha boresha hatua kwa hatua.",
+      "visual": {
+        "items": [
+          {
+            "cue": "hukumu",
+            "text": "Si hukumu"
+          },
+          {
+            "cue": "vibaya",
+            "text": "Anza vibaya"
+          },
+          {
