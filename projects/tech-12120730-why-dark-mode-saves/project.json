@@ -215,3 +215,46 @@
             ],
             "title": "Taa Imezimwa"
           }
+        },
+        {
+          "say": "Kwa hiyo dark mode, yenye weusi mwingi, inaweza kuokoa betri kwenye skrini hizi.",
+          "visual": {
+            "kicker": "DARK MODE",
+            "subtitle": "Kwenye skrini za OLED",
+            "title": "Madirisha Meusi Huokoa Betri"
+          }
+        },
+        {
+          "say": "Skrini za zamani za L C D zina taa moja nyuma, kama taa kubwa nyuma ya madirisha yote.",
+          "visual": {
+            "left": {
+              "items": [
+                "Taa moja ya nyuma",
+                "Inawaka nyuma ya kila pikseli"
+              ],
+              "title": "LCD Ya Zamani"
+            },
+            "right": {
+              "items": [
+                "Kila pikseli ina mwanga wake",
+                "Pikseli nyeusi zinajizima"
+              ],
+              "title": "OLED"
+            },
+            "title": "Aina Mbili Za Skrini"
+          }
+        },
+        {
+          "say": "Inabaki ikiwaka hata nyuma ya pikseli nyeusi, kwa hiyo dark mode inaokoa kidogo tu.",
+          "visual": {
+            "items": [
+              {
+                "cue": "ikiwaka",
+                "text": "Taa ya nyuma inabaki ikiwaka"
+              },
+              {
+                "cue": "kidogo",
+                "text": "Dark mode inaokoa kidogo"
+              }
+            ],
+            "title": "Taa Kubwa Haizimi"
