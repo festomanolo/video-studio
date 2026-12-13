@@ -1345,8 +1345,9 @@
       "project": "tech-12120730-why-dark-mode-saves",
       "resume": null,
       "slot": "07:30",
-      "status": "planned",
-      "topic": "Why dark mode saves battery on some phones"
+      "status": "failed",
+      "topic": "Why dark mode saves battery on some phones",
+      "tries": 1
     },
     {
       "channel": "tech",
