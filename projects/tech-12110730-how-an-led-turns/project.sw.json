@@ -1,0 +1,44 @@
+{
+  "caption": "How an LED turns electricity into light. #led #nobelprize #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12110730-how-an-led-turns-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "warm hopeful ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Mwanga wa bluu kwenye balbu yako ulishinda Tuzo ya Nobel.",
+      "visual": {
+        "kicker": "MAAJABU YA KILA SIKU",
+        "subtitle": "Jinsi LED inavyogeuza umeme kuwa mwanga",
+        "title": "Mwanga Ulioshinda Tuzo",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Balbu yako ina LED ndogo, yenye kitu maalum kinachoitwa semiconductor.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "Balbu",
+            "id": "bulb",
+            "label": "Balbu Yako",
+            "sub": "ya nyumbani"
+          },
+          {
+            "cue": "LED",
+            "id": "led",
+            "label": "LED",
+            "sub": "kitoa mwanga kidogo"
+          },
+          {
+            "cue": "semiconductor",
+            "id": "semi",
+            "label": "Semiconductor",
+            "sub": "kitu maalum"
+          }
+        ],
+        "title": "Ndani Ya Balbu",
