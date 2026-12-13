@@ -1449,6 +1449,9 @@
       "mode": "explainer",
       "output": "projects/tech-12131930-astronauts-see-16-sunrises/out/tech-12131930-astronauts-see-16-sunrises.mp4",
       "planned": true,
+      "project": "tech-12131930-astronauts-see-16-sunrises",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "planned",
       "topic": "Astronauts see 16 sunrises a day"
