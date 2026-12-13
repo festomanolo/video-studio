@@ -35,3 +35,40 @@
       },
       "status": "scheduled"
     },
+    "youtube-faceless": {
+      "caption": "Test your geography with five quick questions about the largest ocean, desert, mountain and country, plus the smallest country in the world. Comment your score and watch our next quiz Short to keep your streak going.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#geographyquiz #worldtrivia #quiztime #funfacts #testyourknowledge #Shorts\n\nCredits:\nimage \"'The Blue Marble' is famous\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/8718223/photo-image-planet-public-domain-earth",
+      "channel": "@the-templars",
+      "date": "2026-12-14T15:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "18:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxf7s8m90001tluuds7j926x"
+        }
+      ],
+      "scheduledAt": 1796765494.861825,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "geography quiz",
+            "value": "geography quiz"
+          },
+          {
+            "label": "world trivia",
+            "value": "world trivia"
+          },
+          {
+            "label": "largest ocean quiz",
+            "value": "largest ocean quiz"
+          },
+          {
+            "label": "smallest country in the world",
+            "value": "smallest country in the world"
+          },
+          {
+            "label": "tallest mountain quiz",
