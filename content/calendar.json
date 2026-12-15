@@ -1665,6 +1665,9 @@
       "job": "j1a2798e70f7",
       "output": "projects/tech-12180730-how-smartwatch-counts-your/out/tech-12180730-how-smartwatch-counts-your.mp4",
       "planned": true,
+      "project": "tech-12180730-how-smartwatch-counts-your",
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "planned",
       "topic": "How a smartwatch counts your heartbeat"
