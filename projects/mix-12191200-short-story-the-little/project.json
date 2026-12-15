@@ -35,3 +35,16 @@
       "say": "The robot wanted to make that sound too. So every night, it practised.",
       "visual": {
         "imageQuery": "toy robot",
+        "label": "EVERY NIGHT",
+        "text": "One more try.",
+        "transition": "slide",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "It puffed. It hissed. Once, it burped a little cloud of steam. But never a whistle.",
+      "visual": {
+        "items": [
+          {
+            "cue": "puffed",
+            "icon": "💨",
