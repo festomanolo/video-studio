@@ -48,3 +48,15 @@
           {
             "cue": "puffed",
             "icon": "💨",
+            "text": "A puff"
+          },
+          {
+            "cue": "hissed",
+            "icon": "🐍",
+            "text": "A hiss"
+          },
+          {
+            "cue": "burped",
+            "icon": "☁️",
+            "text": "A burp"
+          }
