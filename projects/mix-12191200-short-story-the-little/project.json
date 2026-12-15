@@ -123,3 +123,16 @@
       "bedtime story",
       "robot story",
       "lighthouse story",
+      "cozy story",
+      "original fiction",
+      "wholesome story"
+    ],
+    "ytTitle": "The Little Robot Who Learned to Whistle | A Cozy Short Story"
+  },
+  "style": "editorial",
+  "theme": "blueprint",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
