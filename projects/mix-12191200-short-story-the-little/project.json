@@ -10,3 +10,16 @@
   "mode": "trend",
   "music": {
     "query": "gentle piano",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The little robot could do everything, except whistle.",
+      "visual": {
+        "emoji": "🤖",
+        "sfx": false,
+        "text": "It could do everything. Except whistle.",
+        "type": "hook"
+      }
+    },
+    {
