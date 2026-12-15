@@ -1,0 +1,51 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "Houses of Parliament Thames",
+  "caption": "In the hot summer of 1858, raw sewage in the Thames made London smell so bad that Parliament soaked its curtains in lime chloride. Within weeks, it agreed to fund a new sewer system. What problem today only gets fixed once the people in charge can smell it? #greatstink #londonhistory #riverthames #bazalgette #hiddenhistory",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12192100-the-great-stink-of",
+  "mode": "trend",
+  "music": {
+    "query": "suspenseful strings music",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "In 1858 the river Thames smelled so bad that Parliament nearly moved out.",
+      "visual": {
+        "emoji": "🤢",
+        "text": "The smell that nearly moved Parliament",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "It was a hot summer, and the Thames was full of raw sewage. The smell got its own name: the Great Stink.",
+      "visual": {
+        "kicker": "HIDDEN HISTORY · LONDON, 1858",
+        "subtitle": "A hot summer. A river of raw sewage.",
+        "title": "The Great Stink",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Inside the Houses of Parliament, they tried to cover it up. They soaked the curtains in lime chloride.",
+      "visual": {
+        "imageQuery": "Close red velvet curtain",
+        "label": "INSIDE PARLIAMENT",
+        "text": "Curtains soaked in lime chloride",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "And this wasn't just about comfort. Back then, many people believed bad air caused disease. So to them, that smell was a threat.",
+      "visual": {
+        "imageQuery": "london-fog-1862",
+        "label": "THE BELIEF IN 1858",
+        "text": "Many people thought bad air caused disease",
+        "type": "fact"
+      }
+    },
+    {
