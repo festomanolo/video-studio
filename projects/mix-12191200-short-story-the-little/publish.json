@@ -56,3 +56,61 @@
         "tags": [
           {
             "label": "short story",
+            "value": "short story"
+          },
+          {
+            "label": "bedtime story",
+            "value": "bedtime story"
+          },
+          {
+            "label": "robot story",
+            "value": "robot story"
+          },
+          {
+            "label": "lighthouse story",
+            "value": "lighthouse story"
+          },
+          {
+            "label": "cozy story",
+            "value": "cozy story"
+          },
+          {
+            "label": "original fiction",
+            "value": "original fiction"
+          },
+          {
+            "label": "wholesome story",
+            "value": "wholesome story"
+          },
+          {
+            "label": "shortstory",
+            "value": "shortstory"
+          },
+          {
+            "label": "bedtimestory",
+            "value": "bedtimestory"
+          },
+          {
+            "label": "littlerobot",
+            "value": "littlerobot"
+          },
+          {
+            "label": "lighthouse",
+            "value": "lighthouse"
+          },
+          {
+            "label": "cozystories",
+            "value": "cozystories"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "The Little Robot Who Learned to Whistle | A Cozy Short Story #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
