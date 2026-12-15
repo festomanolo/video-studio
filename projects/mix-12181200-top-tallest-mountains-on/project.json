@@ -1,0 +1,106 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "snowy mountain peak",
+  "caption": "The five tallest mountains on Earth, counted down. #tallestmountains #everest #k2 #himalaya #geography",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12181200-top-tallest-mountains-on",
+  "mode": "trend",
+  "music": {
+    "query": "epic cinematic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "hold": 0.4,
+      "say": "Number one is not as tall as you think. Here are the five tallest.",
+      "visual": {
+        "emoji": "🏔️",
+        "text": "TOP 5 TALLEST MOUNTAINS",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Number five. Makalu, eight thousand four hundred eighty-five metres, on the Nepal and China border.",
+      "visual": {
+        "imageQuery": "Makalu mountain",
+        "rank": 5,
+        "title": "Makalu · 8,485 m",
+        "type": "list"
+      }
+    },
+    {
+      "say": "Number four. Lhotse, eight thousand five hundred sixteen metres, also shared by Nepal and China.",
+      "visual": {
+        "imageQuery": "Lhotse mountain",
+        "rank": 4,
+        "title": "Lhotse · 8,516 m",
+        "type": "list"
+      }
+    },
+    {
+      "say": "Number three. Kangchenjunga, eight thousand five hundred eighty-six metres, between Nepal and India.",
+      "visual": {
+        "imageQuery": "Kangchenjunga mountain",
+        "rank": 3,
+        "title": "Kangchenjunga · 8,586 m",
+        "type": "list"
+      }
+    },
+    {
+      "say": "Number two. K two, eight thousand six hundred eleven metres, standing between Pakistan and China.",
+      "visual": {
+        "imageQuery": "K2 mountain",
+        "rank": 2,
+        "title": "K2 · 8,611 m",
+        "type": "list"
+      }
+    },
+    {
+      "say": "And number one. Mount Everest, eight thousand eight hundred forty-nine metres, on the Nepal and China border.",
+      "visual": {
+        "imageQuery": "Mount Everest",
+        "rank": 1,
+        "title": "Mount Everest · 8,849 m",
+        "type": "list"
+      }
+    },
+    {
+      "say": "All five rise in the Himalaya or Karakoram. Which one would you most want to see?",
+      "visual": {
+        "cta": "Tell us in the comments",
+        "title": "Which one is your pick?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Five peaks, all in the Himalaya or Karakoram, counted down from five to one.\nHow many did you get right?",
+    "hashtags": [
+      "#tallestmountains",
+      "#everest",
+      "#k2",
+      "#himalaya",
+      "#geography"
+    ],
+    "hook": "Number one is not as tall as you think. Can you name all five tallest mountains?",
+    "ytDescription": "The five tallest mountains above sea level, from Makalu to Everest. All of them stand in the Himalaya or Karakoram ranges. Watch next: more surprising facts.",
+    "ytTags": [
+      "tallest mountains",
+      "mount everest",
+      "k2",
+      "himalaya",
+      "top 5",
+      "geography facts"
+    ],
+    "ytTitle": "Top 5 Tallest Mountains on Earth, Counted Down"
+  },
+  "style": "bold",
+  "theme": "ocean",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
