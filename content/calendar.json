@@ -1683,6 +1683,7 @@
       "hook": "One spacecraft is so far away that its signal takes about a day to reach us.",
       "id": "c0087",
       "job": "j1a279cf5772",
+      "output": "projects/tech-12181930-voyager-call-that-takes/out/tech-12181930-voyager-call-that-takes.mp4",
       "planned": true,
       "project": "tech-12181930-voyager-call-that-takes",
       "slot": "19:30",
