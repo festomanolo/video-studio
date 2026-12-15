@@ -1715,6 +1715,8 @@
     {
       "channel": "tech",
       "date": "2026-12-19",
+      "engine": "studio",
+      "error": null,
       "facts": "Margaret Hamilton led the software team at MIT for the Apollo missions. On 20 July 1969, during the Apollo 11 descent, the computer showed alarms coded 1201 and 1202 because it was overloaded. Her team had designed the software to drop less important jobs and keep the vital ones, so the landing could go ahead. She received the Presidential Medal of Freedom in 2016. Inspiring idea: plan for things going wrong and you stay calm when they do.",
       "format": "mindset (you can do this too)",
       "hook": "Minutes before the Moon landing, the computer started screaming alarms.",
