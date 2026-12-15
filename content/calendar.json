@@ -1971,6 +1971,8 @@
     {
       "channel": "mix",
       "date": "2026-12-19",
+      "engine": "studio",
+      "error": null,
       "facts": "In the hot summer of 1858 raw sewage in the Thames in London produced a terrible smell, called the Great Stink. Curtains at the Houses of Parliament were soaked in lime chloride to cover the smell. At that time many people believed bad air caused disease. Parliament acted quickly and agreed to fund a new sewer system within weeks. Engineer Joseph Bazalgette built it, from 1859 to the 1870s, and it sent the waste away from the city. London's cholera outbreaks stopped. Keep to these facts only.",
       "format": "mini documentary",
       "hook": "In 1858 the river Thames smelled so bad that Parliament nearly moved out.",
