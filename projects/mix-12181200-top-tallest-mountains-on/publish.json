@@ -12,5 +12,97 @@
   "nextAttempt": 0,
   "publishedAt": 1797340868.619856,
   "queuedAt": 1797340708.487752,
-  "status": "pending"
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Number one is not as tall as you think. Can you name all five tallest mountains?\n\nFive peaks, all in the Himalaya or Karakoram, counted down from five to one. How many did you get right?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#tallestmountains #everest #himalaya #geography #top5\n\nCredits:\nmusic \"Apocalypse\" by Hyperreal (BY 3.0, https://creativecommons.org/licenses/by/3.0/) https://www.jamendo.com/track/1076987\nimage \"Free snowy mountain peak landscape\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/5915141/image-public-domain-tree-nature\nimage \"Azurite orb in granite ('K2 Stone') (Himalayan Mountains of Pakistan) 11\" by James St. John (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://commons.wikimedia.org/w/index.php?curid=126651969\nimage \"North-East Arete Mount Everest Alexander\" by thegetty (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/16125981/image-sky-mountain-drawing",
+      "channel": "florah_vista",
+      "date": "2026-12-16T16:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxoqch8b0002tl1kcrpkemfn"
+        }
+      ],
+      "scheduledAt": 1797340868.036547,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "The five tallest mountains above sea level, from Makalu to Everest. All of them stand in the Himalaya or Karakoram ranges. Watch next: more surprising facts.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#tallestmountains #everest #himalaya #geography #top5 #Shorts\n\nCredits:\nmusic \"Apocalypse\" by Hyperreal (BY 3.0, https://creativecommons.org/licenses/by/3.0/) https://www.jamendo.com/track/1076987\nimage \"Free snowy mountain peak landscape\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/5915141/image-public-domain-tree-nature\nimage \"Azurite orb in granite ('K2 Stone') (Himalayan Mountains of Pakistan) 11\" by James St. John (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://commons.wikimedia.org/w/index.php?curid=126651969\nimage \"North-East Arete Mount Everest Alexander\" by thegetty (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/16125981/image-sky-mountain-drawing",
+      "channel": "@the-templars",
+      "date": "2026-12-19T07:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "10:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxoqchsm0003tl1kmusct0dm"
+        }
+      ],
+      "scheduledAt": 1797340868.6198,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "tallest mountains",
+            "value": "tallest mountains"
+          },
+          {
+            "label": "mount everest",
+            "value": "mount everest"
+          },
+          {
+            "label": "k2",
+            "value": "k2"
+          },
+          {
+            "label": "himalaya",
+            "value": "himalaya"
+          },
+          {
+            "label": "top 5",
+            "value": "top 5"
+          },
+          {
+            "label": "geography facts",
+            "value": "geography facts"
+          },
+          {
+            "label": "tallestmountains",
+            "value": "tallestmountains"
+          },
+          {
+            "label": "everest",
+            "value": "everest"
+          },
+          {
+            "label": "geography",
+            "value": "geography"
+          },
+          {
+            "label": "top5",
+            "value": "top5"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Top 5 Tallest Mountains on Earth, Counted Down #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
 }
