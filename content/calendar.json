@@ -1695,6 +1695,8 @@
     {
       "channel": "tech",
       "date": "2026-12-19",
+      "engine": "studio",
+      "error": null,
       "facts": "Bluetooth is named after Harald Bluetooth (Harald Gormsson), a Danish king in the 10th century, known for uniting Danish tribes. Bluetooth technology joins devices together, and it uses radio waves at about 2.4 gigahertz. The Bluetooth logo combines two Viking letters (runes) that are his initials. Earbuds and phone pair with each other by sharing a code, then talk by radio over a short range.",
       "format": "how it works",
       "hook": "Your wireless earbuds are named after a king from 1,000 years ago.",
