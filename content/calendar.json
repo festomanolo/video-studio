@@ -1943,6 +1943,8 @@
     {
       "channel": "mix",
       "date": "2026-12-19",
+      "engine": "studio",
+      "error": null,
       "facts": "Original fiction, a warm 25-35 second story with a beginning, a small struggle and a happy ending: a small helper robot in a lighthouse wants to whistle like the wind, practises every night, and finally whistles one simple tune to guide a lost boat home. Invent no real facts.",
       "format": "short story",
       "hook": "The little robot could do everything, except whistle.",
