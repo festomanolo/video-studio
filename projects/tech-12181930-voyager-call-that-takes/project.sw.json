@@ -1,0 +1,152 @@
+{
+  "caption": "One spacecraft is so far away that its signal takes about a day to reach us #voyager1 #space #nasa #spacefacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12181930-voyager-call-that-takes-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "uplifting space ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "hold": 1.2,
+      "say": "Chombo kimoja cha angani kiko mbali sana, ujumbe wake huchukua karibu siku nzima kutufikia.",
+      "visual": {
+        "kicker": "Voyager 1",
+        "title": "Simu inayochukua siku nzima",
+        "type": "title"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Ujumbe kutoka Mwezini hufika duniani kwa takriban sekunde moja nukta tatu.",
+      "visual": {
+        "label": "sekunde kutoka Mwezini",
+        "type": "stat",
+        "value": "1.3"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Ujumbe kutoka Voyager 1 huchukua zaidi ya saa ishirini. Huo ni usubiri mrefu sana.",
+      "visual": {
+        "label": "saa na zaidi, kutoka Voyager 1",
+        "type": "stat",
+        "value": "20"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Fikiria unapiga kelele kwenye bonde kubwa, kisha unasubiri siku nzima kusikia mwangwi wako.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "unapiga",
+            "id": "a",
+            "label": "Unapiga kelele"
+          },
+          {
+            "cue": "unasubiri",
+            "id": "b",
+            "label": "Siku nzima"
+          },
+          {
+            "cue": "mwangwi",
+            "id": "c",
+            "label": "Mwangwi unarudi"
+          }
+        ],
+        "title": "Kama mwangwi mrefu sana",
+        "type": "diagram"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Kilirushwa mwaka elfu moja mia tisa sabini na saba, na tangu elfu mbili na kumi na mbili kiko anga za mbali.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Kilirushwa",
+            "text": "Kilirushwa mwaka 1977"
+          },
+          {
+            "cue": "tangu",
+            "text": "Anga za mbali tangu 2012"
+          },
+          {
+            "cue": "anga",
+            "text": "Kitu cha binadamu kilicho mbali zaidi"
+          }
+        ],
+        "title": "Voyager 1",
+        "type": "bullets"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Hakina paneli za jua. Badala yake, nguvu ya plutoniamu inakiwezesha kuendelea kufanya kazi.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "paneli",
+            "id": "a",
+            "label": "Hakuna paneli za jua"
+          },
+          {
+            "cue": "plutoniamu",
+            "id": "b",
+            "label": "Nguvu ya plutoniamu"
+          },
+          {
+            "cue": "kufanya",
+            "id": "c",
+            "label": "Bado kinafanya kazi"
+          }
+        ],
+        "title": "Nini kinakiwezesha",
+        "type": "diagram"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Na bado kinatuma data nyumbani, miongo mingi baadaye.",
+      "visual": {
+        "kicker": "Bado kinapiga simu nyumbani",
+        "preset": "globe",
+        "title": "Bado kinatuma data",
+        "type": "scene3d"
+      }
+    },
+    {
+      "hold": 2.0,
+      "say": "Kitu kilichotengenezwa miongo iliyopita bado kinafanya kazi. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Kilitengenezwa zamani, bado kinafanya kazi",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Voyager 1 iliondoka mwaka 1977 na bado inatuma data nyumbani.\nUjumbe kutoka Mwezini huchukua sekunde 1.3. Wake huchukua zaidi ya saa 20.\nKitu gani cha zamani zaidi unachomiliki bado kinafanya kazi?",
+    "hashtags": [
+      "#voyager1",
+      "#anga",
+      "#sayansi",
+      "#teknolojia",
+      "#maajabu"
+    ],
+    "hook": "Chombo cha angani kiko mbali sana, hata simu moja huchukua siku nzima kufika."
+  },
+  "style": "cinematic",
+  "theme": "royal",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
