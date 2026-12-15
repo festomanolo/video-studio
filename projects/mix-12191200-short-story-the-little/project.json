@@ -73,3 +73,15 @@
         "label": "THEN THE FOG CAME",
         "text": "Nobody could see the lamp.",
         "transition": "smoke",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The boat couldn't see the lamp. But maybe it could hear. So the robot leaned into the dark, and blew.",
+      "visual": {
+        "fx": {
+          "name": "smoke-haze",
+          "opacity": 0.4
+        },
+        "transition": "zoom",
+        "type": "captions"
