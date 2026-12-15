@@ -1648,8 +1648,9 @@
       "project": "tech-12171930-fusion-lab-made-more",
       "resume": null,
       "slot": "19:30",
-      "status": "making",
-      "topic": "Fusion: a lab made more energy than the lasers put in"
+      "status": "failed",
+      "topic": "Fusion: a lab made more energy than the lasers put in",
+      "tries": 1
     },
     {
       "channel": "tech",
