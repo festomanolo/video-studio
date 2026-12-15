@@ -1,0 +1,64 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "f1a6c6b7-65e2-46bf-97cd-1a4d5ece9bde",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/aN3RRqDIUF.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "467a9f24-fda3-4cb5-af48-b69c065be8e0",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/yhGPAr2vmL.mp4"
+  },
+  "media:tech-12180730-how-smartwatch-counts-your-sw": {
+    "id": "70d892c8-5b42-4edc-b870-78c0ef3a3027",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/rBebhCyy7g.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797340006.84075,
+  "queuedAt": 1797339931.20031,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "Your watch shines green light into your wrist. Here's how that counts your heartbeat.\n\nBlood soaks up green light, so your pulse shows up as light dimming and brightening. A tiny sensor counts every dim as one beat. Did you know your watch worked like this?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#smartwatch #heartrate #howitworks #wearabletech #EverydayTechMagic\n\nCredits:\nmusic \"Ambient Uplift\" by Soundrider/Dope (BY 3.0, https://creativecommons.org/licenses/by/3.0/) https://www.jamendo.com/track/1670557",
+      "channel": "_festomanolo",
+      "date": "2026-12-15T16:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxopthjs0000tl1k8lq42inl"
+        }
+      ],
+      "scheduledAt": 1797339981.977277,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "instagram-owner-sw": {
+      "caption": "Saa yako inamulika mwanga wa kijani kwenye mkono wako. Hivi ndivyo inavyohesabu mapigo ya moyo.\n\nDamu hufyonza mwanga wa kijani, kwa hiyo mapigo yako huonekana kama mwanga unaofifia na kung'aa. Kihisi kidogo huhesabu kila kufifia kama mpigo mmoja. Ulikuwa unajua saa yako inafanya kazi hivi?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#saamahiri #mapigoyamoyo #teknolojia #maajabuyateknolojia #EverydayTechMagic\n\nCredits:\nmusic \"Ambient Uplift\" by Soundrider/Dope (BY 3.0, https://creativecommons.org/licenses/by/3.0/) https://www.jamendo.com/track/1670557",
+      "channel": "_festomanolo",
+      "date": "2026-12-15T16:30:00Z",
+      "id": "instagram-owner-sw",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxopu0wc0001tl1k3xishvqt"
+        }
+      ],
+      "scheduledAt": 1797340006.840356,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
