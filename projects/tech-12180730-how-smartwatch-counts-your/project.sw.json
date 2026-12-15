@@ -1,0 +1,176 @@
+{
+  "caption": "How a smartwatch counts your heartbeat with green light #smartwatch #heartrate #howitworks #tech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12180730-how-smartwatch-counts-your-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "uplifting ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "hold": 1.5,
+      "say": "Saa yako hurusha mwanga wa kijani kwenye kifundo cha mkono kusoma mapigo yako ya moyo.",
+      "visual": {
+        "kicker": "Inavyofanya kazi",
+        "title": "Saa yako husoma mapigo kwa mwanga",
+        "type": "title"
+      }
+    },
+    {
+      "hold": 1.5,
+      "say": "Geuza saa upande wa nyuma. Kuna taa ndogo za kijani karibu na kihisi cha mwanga.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "taa",
+            "id": "led",
+            "label": "Taa za kijani"
+          },
+          {
+            "cue": "kihisi",
+            "id": "sensor",
+            "label": "Kihisi cha mwanga"
+          }
+        ],
+        "title": "Nyuma ya saa",
+        "type": "diagram"
+      }
+    },
+    {
+      "hold": 1.5,
+      "say": "Damu hufyonza mwanga wa kijani, kama sponji inavyofyonza maji.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Damu",
+            "text": "Damu hufyonza mwanga wa kijani"
+          },
+          {
+            "cue": "sponji",
+            "text": "Kama sponji inavyofyonza maji"
+          }
+        ],
+        "title": "Siri yake",
+        "type": "bullets"
+      }
+    },
+    {
+      "hold": 1.5,
+      "say": "Kila mpigo wa moyo hupeleka damu zaidi kwenye kifundo, hivyo mwanga mdogo hufika kwenye kihisi.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "mpigo",
+            "id": "beat",
+            "label": "Mpigo wa moyo"
+          },
+          {
+            "cue": "damu",
+            "id": "blood",
+            "label": "Damu zaidi"
+          },
+          {
+            "cue": "mwanga",
+            "id": "dim",
+            "label": "Mwanga mdogo"
+          }
+        ],
+        "title": "Mpigo mmoja",
+        "type": "diagram"
+      }
+    },
+    {
+      "hold": 1.5,
+      "say": "Kati ya mapigo damu ni kidogo, kwa hiyo mwanga hurudi mkali zaidi. Hafifu, mkali, hafifu, mkali.",
+      "visual": {
+        "items": [
+          {
+            "cue": "Hafifu",
+            "text": "Mpigo: mwanga unafifia"
+          },
+          {
+            "cue": "mkali",
+            "text": "Kati ya mapigo: mwanga unang'aa"
+          }
+        ],
+        "title": "Mapigo yako kwa mwanga",
+        "type": "bullets"
+      }
+    },
+    {
+      "hold": 1.5,
+      "say": "Kihisi huangalia hivi mara nyingi kila sekunde, na kuhesabu kila kufifia kama mpigo mmoja.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "Kihisi",
+            "id": "watch",
+            "label": "Kihisi kinaangalia"
+          },
+          {
+            "cue": "kuhesabu",
+            "id": "count",
+            "label": "Kinahesabu kufifia"
+          },
+          {
+            "cue": "mpigo",
+            "id": "bpm",
+            "label": "Mapigo yako"
+          }
+        ],
+        "title": "Kuhesabu",
+        "type": "diagram"
+      }
+    },
+    {
+      "hold": 1.5,
+      "say": "Ukikimbia sana au ukivaa mkanda uliolegea, hesabu inaweza kupotea.",
+      "visual": {
+        "items": [
+          {
+            "cue": "sana",
+            "text": "Unajisogeza sana"
+          },
+          {
+            "cue": "uliolegea",
+            "text": "Mkanda umelegea"
+          }
+        ],
+        "title": "Si sahihi sana ukiwa",
+        "type": "bullets"
+      }
+    },
+    {
+      "hold": 2.0,
+      "say": "Mwanga pekee unaweza kusoma moyo wako. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Mwanga unasoma moyo wako",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Damu hufyonza mwanga wa kijani, kwa hiyo mapigo yako huonekana kama mwanga unaofifia na kung'aa.\nKihisi kidogo huhesabu kila kufifia kama mpigo mmoja.\nUlikuwa unajua saa yako inafanya kazi hivi?",
+    "hashtags": [
+      "#saamahiri",
+      "#mapigoyamoyo",
+      "#teknolojia",
+      "#maajabuyateknolojia",
+      "#smartwatch"
+    ],
+    "hook": "Saa yako inamulika mwanga wa kijani kwenye mkono wako. Hivi ndivyo inavyohesabu mapigo ya moyo."
+  },
+  "style": "clean",
+  "theme": "mint",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
