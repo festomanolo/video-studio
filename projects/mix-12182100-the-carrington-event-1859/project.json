@@ -1,0 +1,41 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "aurora borealis night sky",
+  "caption": "In 1859 a solar storm set telegraph wires sparking and painted auroras over the Caribbean. Could it happen again? #carringtonevent #hiddenhistory #solarstorm #minidocumentary #history",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12182100-the-carrington-event-1859",
+  "mode": "trend",
+  "music": {
+    "query": "calm ambient cinematic documentary",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "In 1859 the Sun hit Earth so hard that telegraph wires sparked.",
+      "visual": {
+        "emoji": "☀️",
+        "text": "The Sun set telegraphs on fire",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "On 1 September 1859, British astronomer Richard Carrington looked at the Sun and saw a bright flare.",
+      "visual": {
+        "imageQuery": "solar flare sun",
+        "label": "1 SEPTEMBER 1859",
+        "text": "Richard Carrington Sees a Bright Flare on the Sun",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "He had no idea what was coming. A day later, a huge geomagnetic storm hit Earth.",
+      "visual": {
+        "imageQuery": "geomagnetic storm space earth",
+        "label": "A DAY LATER",
+        "text": "A Huge Geomagnetic Storm Hits Earth",
+        "type": "fact"
+      }
+    },
