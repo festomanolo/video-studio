@@ -1,0 +1,167 @@
+{
+  "caption": "Your wireless earbuds carry the name of a Viking king #bluetooth #vikinghistory #techfacts #howitworks",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12190730-why-bluetooth-is-named-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "calm acoustic folk",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "hold": 1.2,
+      "say": "Earbuds zako zisizo na waya zimepewa jina la mfalme wa miaka elfu moja iliyopita.",
+      "visual": {
+        "kicker": "Kwa nini inaitwa Bluetooth",
+        "title": "Mfalme ndani ya earbuds zako",
+        "type": "title"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Harald Bluetooth alikuwa mfalme wa Denmark katika karne ya kumi.",
+      "visual": {
+        "label": "Karne ya kumi",
+        "sub": "Enzi za Mfalme Harald Bluetooth",
+        "type": "stat",
+        "value": "10"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Watu wa Denmark waligawanyika katika makabila, na Harald akajulikana kwa kuwaunganisha.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "makabila",
+            "id": "a",
+            "label": "Makabila tofauti"
+          },
+          {
+            "cue": "Harald",
+            "id": "b",
+            "label": "Mfalme Harald"
+          },
+          {
+            "cue": "kuwaunganisha",
+            "id": "c",
+            "label": "Wote wakaungana"
+          }
+        ],
+        "title": "Alijulikana kwa nini",
+        "type": "diagram"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Bluetooth hufanya vivyo hivyo kwa vifaa. Inaviunganisha, ndiyo maana ikapewa jina lake.",
+      "visual": {
+        "items": [
+          {
+            "cue": "vifaa",
+            "text": "Zamani makabila, leo vifaa"
+          },
+          {
+            "cue": "Inaviunganisha",
+            "text": "Vyote vinaunganishwa"
+          },
+          {
+            "cue": "jina",
+            "text": "Ndiyo maana ina jina lake"
+          }
+        ],
+        "title": "Kazi ileile, makabila mapya",
+        "type": "bullets"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Ili kuungana, simu na earbuds zako kwanza hupeana namba ya siri, kama marafiki wanaokubaliana neno la siri.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "simu",
+            "id": "a",
+            "label": "Simu yako"
+          },
+          {
+            "cue": "earbuds",
+            "id": "b",
+            "label": "Earbuds zako"
+          },
+          {
+            "cue": "namba",
+            "id": "c",
+            "label": "Namba moja ya siri",
+            "sub": "kama neno la siri"
+          }
+        ],
+        "title": "Kwanza, zinatambuana",
+        "type": "diagram"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Kisha hunong'onezana kwa mawimbi ya redio, kwa umbali mfupi, kwenye takriban gigahezi mbili nukta nne.",
+      "visual": {
+        "label": "gigahezi, takriban",
+        "sub": "Sehemu yao kwenye mawimbi ya redio",
+        "type": "stat",
+        "value": "2.4"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Hata nembo ni yake: herufi mbili za Kiviking, za mwanzo wa majina yake, zimeunganishwa kuwa moja.",
+      "visual": {
+        "items": [
+          {
+            "cue": "herufi",
+            "text": "Herufi mbili za Kiviking"
+          },
+          {
+            "cue": "mwanzo",
+            "text": "H na B, mwanzo wa majina yake"
+          },
+          {
+            "cue": "zimeunganishwa",
+            "text": "Zimeunganishwa kuwa alama moja"
+          }
+        ],
+        "title": "Siri ndani ya nembo",
+        "type": "bullets"
+      }
+    },
+    {
+      "hold": 2.0,
+      "say": "Karne nyingi baadaye, bado anatuunganisha. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Bado anatuunganisha",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Harald Bluetooth aliunganisha makabila ya Denmark. Bluetooth inaunganisha vifaa vyako.\nHata nembo yake ni herufi za mwanzo wa majina yake.\nKifaa gani cha kwanza ulichowahi kuunganisha kwa Bluetooth?",
+    "hashtags": [
+      "#bluetooth",
+      "#teknolojia",
+      "#historia",
+      "#maajabu",
+      "#jifunze"
+    ],
+    "hook": "Kuna mfalme wa Kiviking amejificha kwenye simu yako, na alama yake unaiona kila siku."
+  },
+  "style": "editorial",
+  "theme": "forest",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
