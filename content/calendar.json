@@ -1686,6 +1686,8 @@
       "output": "projects/tech-12181930-voyager-call-that-takes/out/tech-12181930-voyager-call-that-takes.mp4",
       "planned": true,
       "project": "tech-12181930-voyager-call-that-takes",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "Voyager 1: a call that takes a day to arrive"
