@@ -1906,6 +1906,8 @@
       "output": "projects/mix-12181200-top-tallest-mountains-on/out/mix-12181200-top-tallest-mountains-on.mp4",
       "planned": true,
       "project": "mix-12181200-top-tallest-mountains-on",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Top 5 tallest mountains on Earth"
