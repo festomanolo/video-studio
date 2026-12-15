@@ -23,3 +23,15 @@
       }
     },
     {
+      "say": "It lived in a lighthouse, where the wind came whistling down the stairs.",
+      "visual": {
+        "kicker": "A SHORT STORY",
+        "title": "The Little Robot Who Learned to Whistle",
+        "transition": "page-turn",
+        "type": "title"
+      }
+    },
+    {
+      "say": "The robot wanted to make that sound too. So every night, it practised.",
+      "visual": {
+        "imageQuery": "toy robot",
