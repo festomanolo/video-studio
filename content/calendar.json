@@ -1693,6 +1693,7 @@
       "topic": "Voyager 1: a call that takes a day to arrive"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-19",
       "engine": "studio",
