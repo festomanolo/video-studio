@@ -60,3 +60,16 @@
             "icon": "☁️",
             "text": "A burp"
           }
+        ],
+        "title": "Whistling practice",
+        "transition": "push",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Then one night, fog swallowed the light. And somewhere out there, a small boat was lost.",
+      "visual": {
+        "imageQuery": "foggy sea",
+        "label": "THEN THE FOG CAME",
+        "text": "Nobody could see the lamp.",
+        "transition": "smoke",
