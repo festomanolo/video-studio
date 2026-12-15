@@ -1934,6 +1934,8 @@
       "output": "projects/mix-12182100-the-carrington-event-1859/out/mix-12182100-the-carrington-event-1859.mp4",
       "planned": true,
       "project": "mix-12182100-the-carrington-event-1859",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "The Carrington Event, 1859: the day the sky set telegraphs on fire"
