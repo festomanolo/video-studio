@@ -49,3 +49,55 @@
       }
     },
     {
+      "say": "So Parliament moved fast. Within weeks, it agreed to pay for a whole new sewer system.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "Parliament",
+            "id": "parliament",
+            "label": "Parliament",
+            "sub": "Can't escape the smell"
+          },
+          {
+            "cue": "weeks",
+            "id": "weeks",
+            "label": "Within weeks",
+            "sub": "Agrees to fund a fix"
+          },
+          {
+            "cue": "sewer",
+            "id": "sewers",
+            "label": "New sewers",
+            "sub": "A whole new system"
+          }
+        ],
+        "title": "From stink to sewers",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Saying yes was quick. Building it wasn't. Engineer Joseph Bazalgette began in 1859, and the work ran into the 1870s.",
+      "visual": {
+        "imageQuery": "Portret van Joseph Bazalgette",
+        "label": "1859 TO THE 1870s",
+        "text": "Joseph Bazalgette, the engineer who built it",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "But his sewers did what no curtain could. They sent the waste away from the city.",
+      "visual": {
+        "imageQuery": "Victorian brickwork sewer",
+        "label": "THE REAL FIX",
+        "text": "Waste carried away from the city",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "And then something far bigger than a smell went away. London's cholera outbreaks stopped.",
+      "visual": {
+        "left": {
+          "items": [
+            "Raw sewage in the Thames",
+            "Cholera outbreaks"
+          ],
