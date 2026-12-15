@@ -1921,6 +1921,7 @@
       "topic": "Top 5 tallest mountains on Earth"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-18",
       "engine": "studio",
