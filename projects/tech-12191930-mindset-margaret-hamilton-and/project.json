@@ -1,0 +1,149 @@
+{
+  "caption": "The alarms that rang minutes before the Moon landing #margarethamilton #apollo11 #moonlanding #womenintech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12191930-mindset-margaret-hamilton-and",
+  "mode": "explainer",
+  "music": {
+    "query": "hopeful ambient space",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "hold": 0.3,
+      "say": "Minutes before the Moon landing, the computer started screaming alarms.",
+      "visual": {
+        "kicker": "Apollo 11",
+        "title": "Alarms above the Moon",
+        "type": "title"
+      }
+    },
+    {
+      "hold": 0.3,
+      "say": "It was July twentieth, nineteen sixty-nine, and Apollo eleven was on its way down.",
+      "visual": {
+        "label": "1969",
+        "sub": "Apollo 11 heads for the Moon's surface",
+        "type": "stat",
+        "value": "July 20"
+      }
+    },
+    {
+      "hold": 0.3,
+      "say": "Alarms twelve oh one and twelve oh two meant one thing: overloaded.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "twelve",
+            "id": "a",
+            "label": "Alarm 1201"
+          },
+          {
+            "cue": "two",
+            "id": "b",
+            "label": "Alarm 1202"
+          },
+          {
+            "cue": "overloaded",
+            "id": "c",
+            "label": "Overloaded",
+            "sub": "too much to do at once"
+          }
+        ],
+        "title": "What the alarms meant",
+        "type": "diagram"
+      }
+    },
+    {
+      "hold": 0.3,
+      "say": "But Margaret Hamilton's software team at M I T had planned for a bad day.",
+      "visual": {
+        "kicker": "She led the software team at MIT",
+        "subtitle": "Her team planned for trouble",
+        "title": "Margaret Hamilton",
+        "type": "title"
+      }
+    },
+    {
+      "hold": 0.3,
+      "say": "Think of a busy cook: skip the napkins, but never let the food burn.",
+      "visual": {
+        "items": [
+          {
+            "cue": "skip",
+            "text": "Napkins can wait"
+          },
+          {
+            "cue": "never",
+            "text": "The food can't"
+          }
+        ],
+        "title": "Like a busy kitchen",
+        "type": "bullets"
+      }
+    },
+    {
+      "hold": 0.3,
+      "say": "Her team's software did the same: drop the small jobs, keep the vital ones.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "software",
+            "id": "a",
+            "label": "Too many jobs"
+          },
+          {
+            "cue": "drop",
+            "id": "b",
+            "label": "Small jobs",
+            "sub": "dropped"
+          },
+          {
+            "cue": "keep",
+            "id": "c",
+            "label": "Vital jobs",
+            "sub": "kept running"
+          }
+        ],
+        "title": "How it stayed calm",
+        "type": "diagram"
+      }
+    },
+    {
+      "hold": 0.3,
+      "say": "So the landing could go ahead. In twenty sixteen, she received the Presidential Medal of Freedom.",
+      "visual": {
+        "items": [
+          {
+            "cue": "landing",
+            "text": "The landing went ahead"
+          },
+          {
+            "cue": "Presidential",
+            "text": "2016: Presidential Medal of Freedom"
+          }
+        ],
+        "title": "Planning paid off",
+        "type": "bullets"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Plan for trouble, and you'll stay calm. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Plan for trouble. Stay calm.",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "The Apollo 11 computer had too much to do.\nMargaret Hamilton's team had taught it to drop the small jobs and keep the vital ones.\nWhat's one thing you always plan a backup for?",
+    "card": {
+      "bottom": "Margaret Hamilton's team had already planned for a bad day.",
+      "top": "Alarms rang minutes before the Moon landing"
+    },
+    "hashtags": [
+      "#margarethamilton",
+      "#apollo11",
+      "#moonlanding",
