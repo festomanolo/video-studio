@@ -1,0 +1,58 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "e4d356c9-b2c4-4a1d-95a6-2555f3831b7c",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/1RYUCA8Upb.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "160ba0dc-76d4-4b84-92a2-9c42426ee12b",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/dokQ5wXdg3.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797372748.633722,
+  "queuedAt": 1797372686.316062,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "The little robot could do everything, except whistle. Then one night, a boat got lost in the fog.\n\nIt practised every night and only ever managed a puff and a hiss. Then the fog hid the lighthouse lamp, and somebody out there needed a sound to follow. What are you still practising, even though it isn't working yet?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#shortstory #bedtimestory #littlerobot #lighthouse #cozystories\n\nCredits:\nmusic \"a soothing song.mp3\" by cheesepuff (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/cheesepuff/sounds/110215\nimage \"Structure Lighthouse\" by Joshua Hibbert (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/structure-lighthouse-QIMXXHTIQG\nimage \"A toy robot with black and red armor stands against a textured wall.\" by Anup Neupane (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/7086a146e7/\nimage \"Statue Liberty cargo ship distance\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/3295202/free-photo-image-boat-adventure-buildings\nimage \"A serene marina scene at sunset, featuring numerous fishing boats lined up along the dock.\" by jeffrojas (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/44569d0249/",
+      "channel": "florah_vista",
+      "date": "2026-12-17T16:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxp9bshl000atl1k4wvjg2ll"
+        }
+      ],
+      "scheduledAt": 1797372748.390086,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "A small lighthouse robot wants to whistle like the wind, and practises every night without much luck. Then a boat gets lost in the fog. An original short story; stay for another one next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#shortstory #bedtimestory #littlerobot #lighthouse #cozystories #Shorts\n\nCredits:\nmusic \"a soothing song.mp3\" by cheesepuff (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/cheesepuff/sounds/110215\nimage \"Structure Lighthouse\" by Joshua Hibbert (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/structure-lighthouse-QIMXXHTIQG\nimage \"A toy robot with black and red armor stands against a textured wall.\" by Anup Neupane (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/7086a146e7/\nimage \"Statue Liberty cargo ship distance\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/3295202/free-photo-image-boat-adventure-buildings\nimage \"A serene marina scene at sunset, featuring numerous fishing boats lined up along the dock.\" by jeffrojas (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://wordpress.org/photos/photo/44569d0249/",
+      "channel": "@the-templars",
+      "date": "2026-12-20T07:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "10:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxp9bspc000btl1ktnbvm6f2"
+        }
+      ],
+      "scheduledAt": 1797372748.633648,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "short story",
