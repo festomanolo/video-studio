@@ -1653,6 +1653,7 @@
       "tries": 1
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-18",
       "facts": "The back of a smartwatch has green LEDs and a light sensor. Blood absorbs green light, and there is more blood in your wrist at each heartbeat, so the sensor sees the light dim and brighten with your pulse. It measures this many times each second and counts the beats. Moving a lot or a loose strap can make it less accurate.",
