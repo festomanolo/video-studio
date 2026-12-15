@@ -1888,8 +1888,9 @@
       "project": "mix-12172100-the-wright-brothers-12",
       "resume": null,
       "slot": "21:00",
-      "status": "making",
-      "topic": "The Wright brothers: 12 seconds that changed the world"
+      "status": "failed",
+      "topic": "The Wright brothers: 12 seconds that changed the world",
+      "tries": 1
     },
     {
       "channel": "mix",
