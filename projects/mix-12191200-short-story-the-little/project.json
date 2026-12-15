@@ -85,3 +85,16 @@
         },
         "transition": "zoom",
         "type": "captions"
+      }
+    },
+    {
+      "say": "Out came a tune. One simple, wobbly tune. And the boat followed it, all the way home.",
+      "visual": {
+        "imageQuery": "fishing boat sunrise",
+        "label": "A REAL WHISTLE",
+        "text": "Follow the tune.",
+        "transition": "light-sweep",
+        "type": "fact"
+      }
+    },
+    {
