@@ -1673,6 +1673,7 @@
       "topic": "How a smartwatch counts your heartbeat"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-18",
       "engine": "studio",
