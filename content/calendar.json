@@ -1878,7 +1878,7 @@
       "channel": "mix",
       "date": "2026-12-17",
       "engine": "studio",
-      "error": null,
+      "error": "failed",
       "facts": "On 17 December 1903 at Kill Devil Hills near Kitty Hawk, North Carolina, Orville and Wilbur Wright made the first powered, controlled flights in a heavier-than-air aircraft. Orville flew the first one: 12 seconds and about 120 feet. They made four flights that day. The longest, by Wilbur, lasted 59 seconds and covered 852 feet. The brothers ran a bicycle shop in Dayton, Ohio. Their plane was called the Wright Flyer. Their key idea was controlling the plane by twisting the wings.",
       "format": "mini documentary",
       "hook": "The first flight in history lasted only 12 seconds.",
