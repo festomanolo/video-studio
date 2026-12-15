@@ -1638,7 +1638,7 @@
       "channel": "tech",
       "date": "2026-12-17",
       "engine": "studio",
-      "error": null,
+      "error": "failed",
       "facts": "On 5 December 2022 the National Ignition Facility in California fired 192 lasers at a tiny fuel capsule and got fusion ignition. The lasers delivered about 2.05 megajoules to the target and the fusion released about 3.15 megajoules: the first time a lab fusion experiment gave out more energy than the laser energy put in. This does not count the energy needed to run the lasers, so it is not yet a power plant. The Sun makes its light by fusion. Inspiring idea: decades of patient work can pay off.",
       "format": "future",
       "hook": "Scientists just copied the Sun inside a lab.",
