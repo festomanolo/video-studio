@@ -1,0 +1,280 @@
+{
+  "caption": "One spacecraft is so far away that its signal takes about a day to reach us #voyager1 #space #nasa #spacefacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12181930-voyager-call-that-takes",
+  "mode": "explainer",
+  "music": {
+    "query": "uplifting space ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "hold": 1.2,
+      "say": "One spacecraft is so far away that its signal takes about a day to reach us.",
+      "visual": {
+        "kicker": "Voyager 1",
+        "title": "A call that takes a day",
+        "type": "title"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "A signal from the Moon reaches Earth in about one point three seconds.",
+      "visual": {
+        "label": "seconds from the Moon",
+        "type": "stat",
+        "value": "1.3"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "A signal from Voyager 1 takes more than twenty hours. That is a very long wait.",
+      "visual": {
+        "label": "hours, and more, from Voyager 1",
+        "type": "stat",
+        "value": "20"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Imagine shouting across a canyon, then waiting a whole day to hear your echo.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "shouting",
+            "id": "a",
+            "label": "You shout"
+          },
+          {
+            "cue": "waiting",
+            "id": "b",
+            "label": "A whole day"
+          },
+          {
+            "cue": "echo",
+            "id": "c",
+            "label": "Echo returns"
+          }
+        ],
+        "title": "Like a very long echo",
+        "type": "diagram"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "It launched in 1977, and since 2012 it has been drifting in interstellar space.",
+      "visual": {
+        "items": [
+          {
+            "cue": "launched",
+            "text": "Launched in 1977"
+          },
+          {
+            "cue": "interstellar",
+            "text": "Interstellar space since 2012"
+          },
+          {
+            "cue": "drifting",
+            "text": "Farthest human-made object"
+          }
+        ],
+        "title": "Voyager 1",
+        "type": "bullets"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "It has no solar panels. A plutonium power source keeps it running instead.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "solar",
+            "id": "a",
+            "label": "No solar panels"
+          },
+          {
+            "cue": "plutonium",
+            "id": "b",
+            "label": "Plutonium power"
+          },
+          {
+            "cue": "running",
+            "id": "c",
+            "label": "Still running"
+          }
+        ],
+        "title": "What powers it",
+        "type": "diagram"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "And it is still sending data home, all these decades later.",
+      "visual": {
+        "kicker": "Still calling home",
+        "preset": "globe",
+        "title": "Still sending data",
+        "type": "scene3d"
+      }
+    },
+    {
+      "hold": 2.0,
+      "say": "Something built decades ago still works. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Built decades ago, still working",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Voyager 1 left in 1977 and is still sending data home.\nA signal from the Moon takes about 1.3 seconds. Its signal takes over 20 hours.\nWhat is the oldest thing you own that still works?",
+    "card": {
+      "bottom": "Voyager 1 launched in 1977 and is still sending data home.",
+      "top": "One spacecraft's signal takes a whole day to reach us"
+    },
+    "hashtags": [
+      "#voyager1",
+      "#spacefacts",
+      "#interstellar",
+      "#nasa",
+      "#sciencefacts"
+    ],
+    "hook": "A spacecraft so far away that one call takes a whole day to arrive.",
+    "ytDescription": "Voyager 1 is the farthest human-made object, and its signal takes more than 20 hours to reach us. A plain-words look at how far that really is. Watch next: more magic hiding in everyday tech.",
+    "ytTags": [
+      "Voyager 1",
+      "interstellar space",
+      "space facts",
+      "farthest spacecraft",
+      "radio signal",
+      "plutonium power"
+    ],
+    "ytTitle": "Voyager 1: A Signal That Takes Over 20 Hours To Reach Earth"
+  },
+  "style": "cinematic",
+  "theme": "royal",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Chombo kimoja cha angani kiko mbali sana, ujumbe wake huchukua karibu siku nzima kutufikia.",
+          "visual": {
+            "kicker": "Voyager 1",
+            "title": "Simu inayochukua siku nzima"
+          }
+        },
+        {
+          "say": "Ujumbe kutoka Mwezini hufika duniani kwa takriban sekunde moja nukta tatu.",
+          "visual": {
+            "label": "sekunde kutoka Mwezini",
+            "value": "1.3"
+          }
+        },
+        {
+          "say": "Ujumbe kutoka Voyager 1 huchukua zaidi ya saa ishirini. Huo ni usubiri mrefu sana.",
+          "visual": {
+            "label": "saa na zaidi, kutoka Voyager 1",
+            "value": "20"
+          }
+        },
+        {
+          "say": "Fikiria unapiga kelele kwenye bonde kubwa, kisha unasubiri siku nzima kusikia mwangwi wako.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "unapiga",
+                "id": "a",
+                "label": "Unapiga kelele"
+              },
+              {
+                "cue": "unasubiri",
+                "id": "b",
+                "label": "Siku nzima"
+              },
+              {
+                "cue": "mwangwi",
+                "id": "c",
+                "label": "Mwangwi unarudi"
+              }
+            ],
+            "title": "Kama mwangwi mrefu sana"
+          }
+        },
+        {
+          "say": "Kilirushwa mwaka elfu moja mia tisa sabini na saba, na tangu elfu mbili na kumi na mbili kiko anga za mbali.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Kilirushwa",
+                "text": "Kilirushwa mwaka 1977"
+              },
+              {
+                "cue": "tangu",
+                "text": "Anga za mbali tangu 2012"
+              },
+              {
+                "cue": "anga",
+                "text": "Kitu cha binadamu kilicho mbali zaidi"
+              }
+            ],
+            "title": "Voyager 1"
+          }
+        },
+        {
+          "say": "Hakina paneli za jua. Badala yake, nguvu ya plutoniamu inakiwezesha kuendelea kufanya kazi.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "paneli",
+                "id": "a",
+                "label": "Hakuna paneli za jua"
+              },
+              {
+                "cue": "plutoniamu",
+                "id": "b",
+                "label": "Nguvu ya plutoniamu"
+              },
+              {
+                "cue": "kufanya",
+                "id": "c",
+                "label": "Bado kinafanya kazi"
+              }
+            ],
+            "title": "Nini kinakiwezesha"
+          }
+        },
+        {
+          "say": "Na bado kinatuma data nyumbani, miongo mingi baadaye.",
+          "visual": {
+            "kicker": "Bado kinapiga simu nyumbani",
+            "title": "Bado kinatuma data"
+          }
+        },
+        {
+          "say": "Kitu kilichotengenezwa miongo iliyopita bado kinafanya kazi. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Kilitengenezwa zamani, bado kinafanya kazi"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Voyager 1 iliondoka mwaka 1977 na bado inatuma data nyumbani.\nUjumbe kutoka Mwezini huchukua sekunde 1.3. Wake huchukua zaidi ya saa 20.\nKitu gani cha zamani zaidi unachomiliki bado kinafanya kazi?",
+        "hashtags": [
+          "#voyager1",
+          "#anga",
+          "#sayansi",
+          "#teknolojia",
+          "#maajabu"
+        ],
+        "hook": "Chombo cha angani kiko mbali sana, hata simu moja huchukua siku nzima kufika."
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
