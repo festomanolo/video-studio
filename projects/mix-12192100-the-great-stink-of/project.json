@@ -101,3 +101,55 @@
             "Raw sewage in the Thames",
             "Cholera outbreaks"
           ],
+          "title": "Before"
+        },
+        "right": {
+          "items": [
+            "Waste sent away",
+            "Outbreaks stopped"
+          ],
+          "title": "After"
+        },
+        "title": "What the sewers changed",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "It took a stink that Parliament couldn't ignore. What problem today is still waiting for its smell?",
+      "visual": {
+        "cta": "Tell us in the comments",
+        "title": "What needs a Great Stink today?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Raw sewage in the Thames. Curtains soaked in lime chloride. Then, within weeks, the money for a whole new sewer system.\nWhat problem today only gets fixed once the people in charge can smell it?",
+    "hashtags": [
+      "#greatstink",
+      "#londonhistory",
+      "#riverthames",
+      "#bazalgette",
+      "#hiddenhistory"
+    ],
+    "hook": "In 1858, one smell nearly drove Parliament out of its own building.",
+    "ytDescription": "In the hot summer of 1858, raw sewage in the Thames produced a smell so bad that Parliament agreed to fund a new sewer system within weeks. Joseph Bazalgette built it, and London's cholera outbreaks stopped. Watch more Hidden History on the channel next.",
+    "ytTags": [
+      "great stink",
+      "great stink of london",
+      "london 1858",
+      "joseph bazalgette",
+      "london sewers",
+      "river thames history",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "The Great Stink of 1858: The Smell That Nearly Moved Parliament"
+  },
+  "style": "cinematic",
+  "theme": "forest",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
