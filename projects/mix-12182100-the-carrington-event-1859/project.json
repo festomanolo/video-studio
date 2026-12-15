@@ -80,3 +80,45 @@
       "visual": {
         "imageQuery": "power lines night sky",
         "label": "TODAY",
+        "text": "Power Grids and Satellites at Risk",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "A storm that only scorched telegraphs then. What would it find now?",
+      "visual": {
+        "cta": "Tell us in the comments",
+        "title": "What Would It Find Now?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "A bright flare, a huge storm, and auroras over the Caribbean.\nSome telegraph operators even sent messages with their batteries disconnected.\nIf a storm like that hit tonight, what do you think would go dark first?",
+    "hashtags": [
+      "#carringtonevent",
+      "#hiddenhistory",
+      "#solarstorm",
+      "#aurora",
+      "#minidocumentary"
+    ],
+    "hook": "In 1859 the Sun hit Earth so hard that telegraph wires sparked. What would it do today?",
+    "ytDescription": "In 1859 astronomer Richard Carrington saw a flare on the Sun, and a day later a huge geomagnetic storm hit Earth, sparking telegraph wires. Watch more Hidden History next.",
+    "ytTags": [
+      "carrington event",
+      "1859 solar storm",
+      "geomagnetic storm",
+      "northern lights",
+      "telegraph",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "The Carrington Event, 1859: When the Sky Set Telegraphs on Fire"
+  },
+  "style": "cinematic",
+  "theme": "aurora",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
