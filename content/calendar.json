@@ -1962,6 +1962,8 @@
       "output": "projects/mix-12191200-short-story-the-little/out/mix-12191200-short-story-the-little.mp4",
       "planned": true,
       "project": "mix-12191200-short-story-the-little",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Short story: the little robot who learned to whistle"
