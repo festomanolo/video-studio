@@ -1949,6 +1949,7 @@
       "topic": "The Carrington Event, 1859: the day the sky set telegraphs on fire"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-19",
       "engine": "studio",
