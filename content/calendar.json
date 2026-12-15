@@ -1683,6 +1683,7 @@
       "id": "c0087",
       "job": "j1a279cf5772",
       "planned": true,
+      "project": "tech-12181930-voyager-call-that-takes",
       "slot": "19:30",
       "status": "planned",
       "topic": "Voyager 1: a call that takes a day to arrive"
