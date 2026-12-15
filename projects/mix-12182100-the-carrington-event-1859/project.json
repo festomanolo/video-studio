@@ -39,3 +39,44 @@
         "type": "fact"
       }
     },
+    {
+      "say": "The northern lights were seen as far south as the Caribbean.",
+      "visual": {
+        "imageQuery": "aurora borealis green sky",
+        "label": "AURORAS",
+        "text": "Northern Lights Reach the Caribbean",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Meanwhile, telegraph systems failed across Europe and North America.",
+      "visual": {
+        "imageQuery": "old telegraph key wires",
+        "label": "EUROPE AND NORTH AMERICA",
+        "text": "Telegraph Systems Fail",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Operators reported sparks and even shocks coming from their equipment.",
+      "visual": {
+        "imageQuery": "electric sparks dark",
+        "label": "OPERATORS REPORTED",
+        "text": "Sparks and Shocks at the Desk",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Stranger still, some sent messages with their batteries disconnected. The sky was powering the line.",
+      "visual": {
+        "imageQuery": "vintage telegraph office",
+        "label": "NO BATTERIES",
+        "text": "Messages Sent With Batteries Disconnected",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Scientists warn a similar storm today could harm power grids and satellites.",
+      "visual": {
+        "imageQuery": "power lines night sky",
+        "label": "TODAY",
