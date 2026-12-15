@@ -1706,6 +1706,8 @@
       "output": "projects/tech-12190730-why-bluetooth-is-named/out/tech-12190730-why-bluetooth-is-named.mp4",
       "planned": true,
       "project": "tech-12190730-why-bluetooth-is-named",
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "Why Bluetooth is named after a Viking king"
