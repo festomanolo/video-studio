@@ -56,3 +56,61 @@
         "label": "Science",
         "text": "Something amazing...",
         "type": "fact"
+      }
+    },
+    {
+      "say": "Our group project had four people. One did the work, one picked the font, and two are still joining the chat.",
+      "visual": {
+        "bgQuery": "students studying table",
+        "label": "Group project",
+        "text": "4 people. 1 worker.",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The pop quiz said, show your work. So I drew myself at my desk, working really hard on not knowing.",
+      "visual": {
+        "bgQuery": "exam paper pencil",
+        "label": "Pop quiz",
+        "text": "\"Show your work\"",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Time to grade me. Which joke passed, and which one needs to see me after class?",
+      "visual": {
+        "bgQuery": "red pen grading",
+        "cta": "Grade it in the comments 👇",
+        "title": "Which joke passed?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Fresh school jokes for students, teachers and anyone still recovering from group projects.\nWhich joke passes your test, and what grade would you give it?",
+    "hashtags": [
+      "#schooljokes",
+      "#teacherjokes",
+      "#homeworkhumor",
+      "#classroomhumor",
+      "#cleanjokes"
+    ],
+    "hook": "The math book had problems. Wait until you hear what happened to the homework.",
+    "ytDescription": "Kind, family-friendly jokes about math, homework, pop quizzes and that one group project. Watch next: more clean jokes and quizzes on the channel.",
+    "ytTags": [
+      "school jokes",
+      "teacher jokes",
+      "homework jokes",
+      "classroom humor",
+      "clean jokes",
+      "jokes for students"
+    ],
+    "ytTitle": "School Jokes That Pass the Test"
+  },
+  "style": "bold",
+  "theme": "blueprint",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
