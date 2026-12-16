@@ -1744,6 +1744,7 @@
       "job": "j1a280a7ad0c",
       "mode": "trend",
       "planned": true,
+      "project": "tech-12200730-quiz-recap-this-week",
       "slot": "07:30",
       "status": "planned",
       "topic": "Quiz recap: this week's everyday tech magic"
