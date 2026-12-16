@@ -82,6 +82,7 @@ The host is the owner's talking clip (`studio/src/avatar/VideoAvatar.tsx`, frame
 
 
 ### Retention playbook (apply to every short video)
+Taken from a storytelling reference the owner chose (Dec 2026). It shapes the script and the first seconds; facts rules still apply.
 ### Explainer visuals
 - `title` { kicker?, title, subtitle? }: last word of the title gets the accent colour
 - `code` { code, lang (rust, typescript, python, go, bash...), filename?, highlight?: [line numbers], typing?: true }: types out over the first 70% of the line, then highlights
