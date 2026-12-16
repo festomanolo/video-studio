@@ -1,0 +1,58 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "school classroom",
+  "caption": "School jokes that pass the test. Which one gets top marks from you? #schooljokes #teacherjokes #homeworkhumor #classroomhumor #cleanjokes",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12201200-school-jokes-that-pass",
+  "mode": "trend",
+  "music": {
+    "query": "playful ukulele",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Why did the math book look so sad?",
+      "visual": {
+        "bgQuery": "math textbook",
+        "emoji": "📘",
+        "text": "Why did the math book look so sad?",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "It had too many problems. And that was only first period.",
+      "visual": {
+        "bgQuery": "chalkboard equations",
+        "label": "Math",
+        "text": "Too many problems",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "I told my teacher my homework was still loading. She said, take your time. Your grade is loading too.",
+      "visual": {
+        "bgQuery": "laptop on desk",
+        "label": "Homework",
+        "text": "\"It's still loading\"",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Our teacher promised there are no silly questions. So I asked if lunch counts as a subject. She's still thinking.",
+      "visual": {
+        "bgQuery": "school lunch tray",
+        "label": "Questions",
+        "text": "Is lunch a subject?",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "In science, the teacher said, watch closely, something amazing is about to happen. We all went quiet. She said, there it is.",
+      "visual": {
+        "bgQuery": "science lab flask",
+        "label": "Science",
+        "text": "Something amazing...",
+        "type": "fact"
