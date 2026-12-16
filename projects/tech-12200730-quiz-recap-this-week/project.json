@@ -98,3 +98,53 @@
           "Voyager 1",
           "The Moon lander",
           "A weather satellite"
+        ],
+        "question": "Which spacecraft is farthest from Earth?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "So, how many did you get? Comment your score out of five.",
+      "visual": {
+        "bgQuery": "friends looking at phone",
+        "label": "questions",
+        "sub": "Comment your score",
+        "type": "stat",
+        "value": "5"
+      }
+    },
+    {
+      "say": "Small wonders travel with you daily. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "city lights night",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Wonder travels with you",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Microwaves, barcodes, Bluetooth, smartwatches and deep space in one quick quiz.\nThe magic is closer than you think.\nWhat did you score out of five?",
+    "hashtags": [
+      "#techquiz",
+      "#everydaytech",
+      "#bluetooth",
+      "#smartwatch",
+      "#voyager1"
+    ],
+    "hook": "Your phone's wireless link is named after a king. Do you know where that king ruled?",
+    "ytDescription": "A quick quiz on microwaves, barcodes, Bluetooth, smartwatches and Voyager 1. Watch this week's videos next to see the magic behind each answer.",
+    "ytTags": [
+      "tech quiz",
+      "everyday tech",
+      "microwave",
+      "barcode",
+      "bluetooth name",
+      "smartwatch pulse",
+      "voyager 1"
+    ],
+    "ytTitle": "5 Everyday Tech Questions: Can You Get Them All?"
+  },
+  "style": "bold",
+  "theme": "sunset",
+  "translations": {
