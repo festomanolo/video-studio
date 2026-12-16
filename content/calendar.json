@@ -1756,6 +1756,8 @@
     {
       "channel": "tech",
       "date": "2026-12-20",
+      "engine": "studio",
+      "error": null,
       "facts": "On 3 December 1992, engineer Neil Papworth sent the first SMS text message, from a computer to the phone of Richard Jarvis at Vodafone. It said 'Merry Christmas'. The phone could receive but could not reply, because it had no way to type messages. Texts are limited to 160 characters. Inspiring idea: world-changing tools can start with a simple greeting.",
       "format": "history of tech",
       "hook": "The very first text message ever sent was a Christmas greeting.",
