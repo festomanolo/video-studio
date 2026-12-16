@@ -1973,6 +1973,7 @@
       "topic": "Short story: the little robot who learned to whistle"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-19",
       "engine": "studio",
