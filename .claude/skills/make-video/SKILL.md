@@ -92,6 +92,7 @@ Taken from a storytelling reference the owner chose (Dec 2026). It shapes the sc
 - **Fill the frame:** large visual and large captions in the middle; avoid wide empty areas.
 - **End:** tease nothing new; ask for a save or a send, and let the last line lead back into the first so it loops.
 - Only true facts. Stakes and questions must come from the real story, never invented.
+
 ### Explainer visuals
 - `title` { kicker?, title, subtitle? }: last word of the title gets the accent colour
 - `code` { code, lang (rust, typescript, python, go, bash...), filename?, highlight?: [line numbers], typing?: true }: types out over the first 70% of the line, then highlights
