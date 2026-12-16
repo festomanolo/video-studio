@@ -1,0 +1,50 @@
+{
+  "avatar": {
+    "style": "video"
+  },
+  "backgroundQuery": "colorful bokeh lights",
+  "caption": "Five questions on this week's tech magic. What did you score? #techquiz #everydaytech #bluetooth #smartwatch #voyager1",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12200730-quiz-recap-this-week",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat playful quiz",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Think you remember this week's tech magic? Five questions.",
+      "visual": {
+        "bgQuery": "smartphone in hand",
+        "kicker": "WEEKLY QUIZ",
+        "subtitle": "Five questions",
+        "title": "Remember this week's tech magic?",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Question one. What does a microwave make the water in food do?",
+      "visual": {
+        "answer": 1,
+        "bgQuery": "microwave oven",
+        "countdown": 3,
+        "options": [
+          "Freeze",
+          "Wiggle",
+          "Glow",
+          "Shrink"
+        ],
+        "question": "What does a microwave make water in food do?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "In nineteen seventy-four, what was the first product scanned with a barcode?",
+      "visual": {
+        "answer": 2,
+        "bgQuery": "barcode scanner",
+        "countdown": 3,
+        "options": [
+          "A newspaper",
+          "A soda can",
