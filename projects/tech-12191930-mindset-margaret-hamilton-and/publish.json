@@ -1,0 +1,64 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "66c2e80d-0796-45ff-9a11-324fb4701a5a",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/m5BgiqM0po.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "0979de6e-bd1a-49e1-9811-8f884cd74759",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Y8DmjA7EoA.mp4"
+  },
+  "media:tech-12191930-mindset-margaret-hamilton-and-sw": {
+    "id": "b9edab3f-265e-4430-8da1-92c11b1cf49b",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/kSl0caWyv1.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797376264.154561,
+  "queuedAt": 1797376195.7879,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "Minutes before the Moon landing, alarms went off. One team had already planned for it.\n\nThe Apollo 11 computer had too much to do. Margaret Hamilton's team had taught it to drop the small jobs and keep the vital ones. What's one thing you always plan a backup for?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#margarethamilton #apollo11 #moonlanding #womenintech #EverydayTechMagic\n\nCredits:\nmusic \"drone Space wind scifi.wav\" by ztitchez (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/ztitchez/sounds/370754",
+      "channel": "_festomanolo",
+      "date": "2026-12-19T16:45:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:45 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxpbep1c000ctl1kvnx4nsiz"
+        }
+      ],
+      "scheduledAt": 1797376243.202638,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "instagram-owner-sw": {
+      "caption": "Dakika chache kabla ya kutua Mwezini, kengele zililia. Timu moja ilikuwa imeshajiandaa.\n\nKompyuta ya Apollo 11 ilizidiwa na kazi. Timu ya Margaret Hamilton iliifundisha kuacha kazi ndogo na kuendelea na zile muhimu. Ni jambo gani ambalo wewe huliandalia mpango wa pili kila mara?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#margarethamilton #apollo11 #mwezi #teknolojia #EverydayTechMagic\n\nCredits:\nmusic \"drone Space wind scifi.wav\" by ztitchez (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/ztitchez/sounds/370754",
+      "channel": "_festomanolo",
+      "date": "2026-12-19T16:45:00Z",
+      "id": "instagram-owner-sw",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:45 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxpbf5ap000dtl1ka72w8lg2"
+        }
+      ],
+      "scheduledAt": 1797376264.154493,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
