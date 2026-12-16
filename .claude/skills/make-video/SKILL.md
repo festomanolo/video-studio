@@ -86,6 +86,7 @@ Taken from a storytelling reference the owner chose (Dec 2026). It shapes the sc
 1. **Stakes:** someone to root for, something at risk, a time limit. Make it personal to the viewer ("your phone", not "phones").
 2. **Big question:** open one question in the first 3 s and answer it only near the end ("Did I hit 10,000?" beats "I started an account.").
 3. **Head fake:** lead the viewer to expect A, then show B.
+4. **Re-hook:** open the next question before closing the current one, about every 8-10 s.
 ### Explainer visuals
 - `title` { kicker?, title, subtitle? }: last word of the title gets the accent colour
 - `code` { code, lang (rust, typescript, python, go, bash...), filename?, highlight?: [line numbers], typing?: true }: types out over the first 70% of the line, then highlights
