@@ -2005,6 +2005,7 @@
       "topic": "The Great Stink of London, 1858"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-20",
       "engine": "studio",
