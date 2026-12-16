@@ -54,3 +54,59 @@
       "settings": {
         "selfDeclaredMadeForKids": "no",
         "tags": [
+          {
+            "label": "school jokes",
+            "value": "school jokes"
+          },
+          {
+            "label": "teacher jokes",
+            "value": "teacher jokes"
+          },
+          {
+            "label": "homework jokes",
+            "value": "homework jokes"
+          },
+          {
+            "label": "classroom humor",
+            "value": "classroom humor"
+          },
+          {
+            "label": "clean jokes",
+            "value": "clean jokes"
+          },
+          {
+            "label": "jokes for students",
+            "value": "jokes for students"
+          },
+          {
+            "label": "schooljokes",
+            "value": "schooljokes"
+          },
+          {
+            "label": "teacherjokes",
+            "value": "teacherjokes"
+          },
+          {
+            "label": "homeworkhumor",
+            "value": "homeworkhumor"
+          },
+          {
+            "label": "classroomhumor",
+            "value": "classroomhumor"
+          },
+          {
+            "label": "cleanjokes",
+            "value": "cleanjokes"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "School Jokes That Pass the Test #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
