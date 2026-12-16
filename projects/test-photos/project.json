@@ -1,0 +1,163 @@
+{
+ "caption": "Your wireless earbuds carry the name of a Viking king #bluetooth #vikinghistory #techfacts #howitworks",
+ "format": "vertical",
+ "fps": 30,
+ "id": "test-photos",
+ "mode": "explainer",
+ "music": {
+  "query": "calm acoustic folk",
+  "volume": 0.08
+ },
+ "scenes": [
+  {
+   "hold": 1.2,
+   "say": "Your wireless earbuds are named after a king from a thousand years ago.",
+   "visual": {
+    "kicker": "Why it's called Bluetooth",
+    "title": "The king in your earbuds",
+    "type": "title",
+    "bgQuery": "wireless earbuds"
+   }
+  },
+  {
+   "hold": 1.2,
+   "say": "Harald Bluetooth was a Danish king in the tenth century.",
+   "visual": {
+    "label": "century",
+    "sub": "The time of King Harald Bluetooth",
+    "type": "stat",
+    "value": "10th",
+    "bgQuery": "viking ship"
+   }
+  },
+  {
+   "hold": 1.2,
+   "say": "The Danes were split into tribes, and Harald became known for uniting them.",
+   "visual": {
+    "nodes": [
+     {
+      "cue": "tribes",
+      "id": "a",
+      "label": "Separate tribes"
+     },
+     {
+      "cue": "Harald",
+      "id": "b",
+      "label": "King Harald"
+     },
+     {
+      "cue": "uniting",
+      "id": "c",
+      "label": "Danes united"
+     }
+    ],
+    "title": "What he was known for",
+    "type": "diagram",
+    "bgQuery": "viking village"
+   }
+  },
+  {
+   "hold": 1.2,
+   "say": "Bluetooth does the same for gadgets. It unites them, so it got his name.",
+   "visual": {
+    "items": [
+     {
+      "cue": "gadgets",
+      "text": "Tribes then, gadgets now"
+     },
+     {
+      "cue": "unites",
+      "text": "Both brought together"
+     },
+     {
+      "cue": "name",
+      "text": "So it carries his name"
+     }
+    ],
+    "title": "Same job, new tribes",
+    "type": "bullets",
+    "bgQuery": "bluetooth headphones"
+   }
+  },
+  {
+   "hold": 1.2,
+   "say": "To join, your phone and earbuds first share a code, like friends agreeing on a password.",
+   "visual": {
+    "nodes": [
+     {
+      "cue": "phone",
+      "id": "a",
+      "label": "Your phone"
+     },
+     {
+      "cue": "earbuds",
+      "id": "b",
+      "label": "Your earbuds"
+     },
+     {
+      "cue": "code",
+      "id": "c",
+      "label": "One shared code",
+      "sub": "like a password"
+     }
+    ],
+    "title": "First, they pair up",
+    "type": "diagram",
+    "bgQuery": "smartphone in hand"
+   }
+  },
+  {
+   "hold": 1.2,
+   "say": "Then they whisper over a short range by radio, at about two point four gigahertz.",
+   "visual": {
+    "label": "gigahertz, roughly",
+    "sub": "Their spot on the radio dial",
+    "type": "stat",
+    "value": "2.4",
+    "bgQuery": "radio antenna"
+   }
+  },
+  {
+   "hold": 1.2,
+   "say": "Even the logo is his: two Viking letters, his initials, joined into one.",
+   "visual": {
+    "items": [
+     {
+      "cue": "letters",
+      "text": "Two Viking letters"
+     },
+     {
+      "cue": "initials",
+      "text": "H and B, his initials"
+     },
+     {
+      "cue": "joined",
+      "text": "Joined into one sign"
+     }
+    ],
+    "title": "The secret in the logo",
+    "type": "bullets",
+    "bgQuery": "viking runes"
+   }
+  },
+  {
+   "hold": 2.0,
+   "say": "Centuries later, he's still bringing us together. Follow for the magic hiding in your everyday tech.",
+   "visual": {
+    "cta": "Follow for the magic hiding in your everyday tech",
+    "title": "Still bringing us together",
+    "type": "outro",
+    "bgQuery": "friends using phones"
+   }
+  }
+ ],
+ "style": "editorial",
+ "theme": "forest",
+ "voice": {
+  "clone": "fast",
+  "timesteps": 10
+ },
+ "publish": {
+  "skip": true
+ }
+}

@@ -1,64 +1,64 @@
 {
-  "account": "owner",
-  "coverMedia": {
-    "id": "d883a103-f318-4053-954b-b92a74a6ea78",
-    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/e4yy3wEIop.jpg"
-  },
-  "error": null,
-  "media": {
-    "id": "8a001bee-d575-4a42-8e46-a92389a3237d",
-    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/VZOJX7vPTa.mp4"
-  },
-  "media:tech-12190730-why-bluetooth-is-named-sw": {
-    "id": "f01e0f2d-1adc-40a2-acab-cd3ddd07ae31",
-    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/SMpYTQjpSY.mp4"
-  },
-  "nextAttempt": 0,
-  "publishedAt": 1797372197.06381,
-  "queuedAt": 1797372103.743724,
-  "status": "done",
-  "targets": {
-    "instagram-owner": {
-      "caption": "A Viking king is hiding in your phone, and you tap his initials all the time.\n\nHarald Bluetooth united the Danish tribes. Bluetooth unites your gadgets. Even the logo is his initials, in Viking letters. What was the first thing you ever connected with Bluetooth?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#bluetooth #haraldbluetooth #vikinghistory #techfacts #EverydayTechMagic",
-      "channel": "_festomanolo",
-      "date": "2026-12-17T16:30:00Z",
-      "id": "instagram-owner",
-      "integration": "cmwwpcd200001tlufhpeh3ubo",
-      "kind": "schedule",
-      "local": "19:30 local, weekday",
-      "platform": "instagram",
-      "result": [
-        {
-          "integration": "cmwwpcd200001tlufhpeh3ubo",
-          "postId": "cmxp8z1sr0008tl1kptww2jct"
-        }
-      ],
-      "scheduledAt": 1797372153.974374,
-      "settings": {
-        "post_type": "post"
-      },
-      "status": "scheduled"
-    },
-    "instagram-owner-sw": {
-      "caption": "Kuna mfalme wa Kiviking amejificha kwenye simu yako, na alama yake unaiona kila siku.\n\nHarald Bluetooth aliunganisha makabila ya Denmark. Bluetooth inaunganisha vifaa vyako. Hata nembo yake ni herufi za mwanzo wa majina yake. Kifaa gani cha kwanza ulichowahi kuunganisha kwa Bluetooth?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#bluetooth #teknolojia #historia #maajabu #EverydayTechMagic",
-      "channel": "_festomanolo",
-      "date": "2026-12-17T16:30:00Z",
-      "id": "instagram-owner-sw",
-      "integration": "cmwwpcd200001tlufhpeh3ubo",
-      "kind": "schedule",
-      "local": "19:30 local, weekday",
-      "platform": "instagram",
-      "result": [
-        {
-          "integration": "cmwwpcd200001tlufhpeh3ubo",
-          "postId": "cmxp8zz4z0009tl1khp3n7okk"
-        }
-      ],
-      "scheduledAt": 1797372197.063793,
-      "settings": {
-        "post_type": "post"
-      },
-      "status": "scheduled"
+ "account": "owner",
+ "coverMedia": {
+  "id": "d883a103-f318-4053-954b-b92a74a6ea78",
+  "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/e4yy3wEIop.jpg"
+ },
+ "error": null,
+ "media": {
+  "id": "8a001bee-d575-4a42-8e46-a92389a3237d",
+  "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/VZOJX7vPTa.mp4"
+ },
+ "media:tech-12190730-why-bluetooth-is-named-sw": {
+  "id": "f01e0f2d-1adc-40a2-acab-cd3ddd07ae31",
+  "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/SMpYTQjpSY.mp4"
+ },
+ "nextAttempt": 0,
+ "publishedAt": 1797372197.06381,
+ "queuedAt": 1797372103.743724,
+ "status": "done",
+ "targets": {
+  "instagram-owner": {
+   "caption": "A Viking king is hiding in your phone, and you tap his initials all the time.\n\nHarald Bluetooth united the Danish tribes. Bluetooth unites your gadgets. Even the logo is his initials, in Viking letters. What was the first thing you ever connected with Bluetooth?\n\n\ud83d\udcbe Save this for later  \u00b7  \ud83d\udce4 Send it to someone who'd love it\n\u2795 Follow @_festomanolo for the magic hiding in your everyday tech\n\n#bluetooth #haraldbluetooth #vikinghistory #techfacts #EverydayTechMagic",
+   "channel": "_festomanolo",
+   "date": "2026-12-17T16:30:00Z",
+   "id": "instagram-owner",
+   "integration": "cmwwpcd200001tlufhpeh3ubo",
+   "kind": "schedule",
+   "local": "19:30 local, weekday",
+   "platform": "instagram",
+   "result": [
+    {
+     "integration": "cmwwpcd200001tlufhpeh3ubo",
+     "postId": "cmxp8z1sr0008tl1kptww2jct"
     }
+   ],
+   "scheduledAt": 1797372153.974374,
+   "settings": {
+    "post_type": "post"
+   },
+   "status": "scheduled"
+  },
+  "instagram-owner-sw": {
+   "caption": "Kuna mfalme wa Kiviking amejificha kwenye simu yako, na alama yake unaiona kila siku.\n\nHarald Bluetooth aliunganisha makabila ya Denmark. Bluetooth inaunganisha vifaa vyako. Hata nembo yake ni herufi za mwanzo wa majina yake. Kifaa gani cha kwanza ulichowahi kuunganisha kwa Bluetooth?\n\n\ud83d\udcbe Save this for later  \u00b7  \ud83d\udce4 Send it to someone who'd love it\n\u2795 Follow @_festomanolo for the magic hiding in your everyday tech\n\n#bluetooth #teknolojia #historia #maajabu #EverydayTechMagic",
+   "channel": "_festomanolo",
+   "date": "2026-12-17T16:30:00Z",
+   "id": "instagram-owner-sw",
+   "integration": "cmwwpcd200001tlufhpeh3ubo",
+   "kind": "schedule",
+   "local": "19:30 local, weekday",
+   "platform": "instagram",
+   "result": [
+    {
+     "integration": "cmwwpcd200001tlufhpeh3ubo",
+     "postId": "cmxp8zz4z0009tl1khp3n7okk"
+    }
+   ],
+   "scheduledAt": 1797372197.063793,
+   "settings": {
+    "post_type": "post"
+   },
+   "status": "cancelled"
   }
+ }
 }

@@ -647,7 +647,8 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
     // the owner's Instagram also gets the feed card (template artwork + large text) as its own image post
     let cards_on = feature_on(&cfg, "cards", account);
     // language versions (`<id>-<lang>.mp4`) go to the same channels, at the same time as the main video
-    let langs = variants(&v);
+    // `"languageVersions": false` on an account: render them, but never post them beside the original
+    let langs = if acc["languageVersions"] == false { Vec::new() } else { variants(&v) };
     let mut jobs: Vec<(Value, bool, Option<&Video>)> = Vec::new();
     for t in &targets {
         jobs.push((t.clone(), false, None));

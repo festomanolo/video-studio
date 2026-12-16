@@ -15,6 +15,8 @@ use std::io::Read;
 use std::path::{Path, PathBuf};
 
 const API: &str = "https://api.openverse.org/v1";
+/// Title words that rule a photo out as a backdrop.
+const UNSAFE: [&str; 16] = ["nude", "naked", "topless", "lingerie", "erotic", "injur", "wound", "fracture", "surgery", "disease", "corpse", "dead", "blood", "weapon", "gun", "anatom"];
 const UA: &str = "video-studio/0.1 (local video renderer)";
 
 #[derive(Debug, Deserialize, Clone)]
@@ -119,6 +121,41 @@ impl Client {
             }
         }
         bail!("no usable Openverse music for {q:?}")
+    }
+
+    /// One unused photograph for a scene backdrop: (copy, credit, item id, cached original).
+    pub fn photo(&self, q: &str, aspect: &str, dest_dir: &Path, stem: &str, used: &std::collections::HashSet<String>, seed: usize) -> Option<(PathBuf, Credit, String, PathBuf)> {
+        let search = |extra: String| self.search("images", q, &extra).unwrap_or_else(|e| {
+            log(format!("photo search {q:?} failed: {e}"));
+            vec![]
+        });
+        // Stock libraries first: the archive and museum sources hold clinical and graphic pictures.
+        let mut items = vec![];
+        for extra in [format!("source=stocksnap,rawpixel&aspect_ratio={aspect}"), "source=stocksnap,rawpixel".into(), format!("source=flickr&category=photograph&aspect_ratio={aspect}&size=large")] {
+            items.extend(search(extra));
+            items.retain(|i| {
+                let title = i.title.as_deref().unwrap_or("").to_lowercase();
+                !used.contains(&i.id)
+                    && !UNSAFE.iter().any(|w| title.contains(w))
+                    && matches!(ext_of(i).to_lowercase().as_str(), "jpg" | "jpeg" | "png" | "webp")
+            });
+            if items.len() >= 3 {
+                break;
+            }
+        }
+        // the first few results are the most relevant: vary within them
+        let n = items.len().min(5);
+        for k in 0..n {
+            let item = &items[(seed + k) % n];
+            match self.download(item, dest_dir, stem) {
+                Ok(p) => {
+                    let cached = self.cache.join(format!("{}.{}", item.id, ext_of(item)));
+                    return Some((p.clone(), credit("image", item, &p), item.id.clone(), cached));
+                }
+                Err(e) => log(format!("skipping image {}: {e}", item.id)),
+            }
+        }
+        None
     }
 
     pub fn image(&self, q: &str, aspect: &str, dest_dir: &Path, stem: &str) -> Result<(PathBuf, Credit)> {

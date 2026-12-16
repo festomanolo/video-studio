@@ -241,6 +241,12 @@ pub fn build(target: &str, engine: Engine, jobs: usize, offline: bool) -> Result
             resolve_images(&mut s.visual, ov, aspect, &paths, &mut credits, &mut n);
         }
     }
+    // A photograph behind each scene, and a theme that differs from the last video's.
+    let key = paths.project_dir.file_name().map(|f| f.to_string_lossy().to_string()).unwrap_or_else(|| project.id.clone());
+    let photos = crate::scenery::enabled(&project) && ov.is_some();
+    if let (true, Some(ov)) = (photos, &ov) {
+        crate::scenery::resolve(&mut scenes, &key, ov, aspect, &paths.root, &paths.public_dir, &paths.public_rel, &mut credits);
+    }
     // Device mockups from uploaded screenshots (rendered natively, cached in .cache/mockup).
     for s in scenes.iter_mut() {
         crate::mockup::resolve_scene(&mut s.visual, &paths.root, &paths.project_dir, &paths.public_dir, &paths.public_rel, width.max(height))?;
@@ -285,7 +291,7 @@ pub fn build(target: &str, engine: Engine, jobs: usize, offline: bool) -> Result
         width,
         height,
         duration_in_frames: frames,
-        theme: project.theme.clone(),
+        theme: if photos && project.palette.is_none() { Some(crate::scenery::theme_for(&key)) } else { project.theme.clone() },
         palette,
         style: project.style.clone(),
         narration: narration_file.as_ref().map(|f| rel(&paths, f)),

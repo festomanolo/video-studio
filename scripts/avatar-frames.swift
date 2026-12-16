@@ -7,6 +7,7 @@ import Foundation
 // Writes <out>/<name>.png (RGBA) and <out>/mouth.json: [{file, open, cx, cy, w}] (open = inner-lip height / width).
 let a = CommandLine.arguments
 let inDir = URL(fileURLWithPath: a[1]), outDir = URL(fileURLWithPath: a[2])
+let mouthOnly = a.contains("--mouth-only") // green-screen clips are keyed by avatar-green.py instead
 let files = try FileManager.default.contentsOfDirectory(atPath: inDir.path).filter { $0.hasSuffix(".png") }.sorted()
 let ctx = CIContext()
 var rows: [[String: Any]] = []
@@ -15,8 +16,8 @@ for f in files {
     let h = VNImageRequestHandler(ciImage: img)
     let seg = VNGenerateForegroundInstanceMaskRequest()
     let face = VNDetectFaceLandmarksRequest()
-    try h.perform([seg, face])
-    if let obs = seg.results?.first {
+    try h.perform(mouthOnly ? [face] : [seg, face])
+    if !mouthOnly, let obs = seg.results?.first {
         let buf = try obs.generateMaskedImage(ofInstances: obs.allInstances, from: h, croppedToInstancesExtent: false)
         try ctx.writePNGRepresentation(of: CIImage(cvPixelBuffer: buf), to: outDir.appendingPathComponent(f), format: .RGBA8, colorSpace: CGColorSpace(name: CGColorSpace.sRGB)!)
     }

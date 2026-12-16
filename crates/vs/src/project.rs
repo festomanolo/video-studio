@@ -43,6 +43,9 @@ pub struct Project {
     /// Openverse image query used as the full-frame background (trend videos).
     #[serde(default)]
     pub background_query: Option<String>,
+    /// A real photo behind every scene (scenery.rs). On unless false.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub photos: Option<bool>,
     /// Post caption + hashtags used by `vs post`.
     #[serde(default)]
     pub caption: Option<String>,
