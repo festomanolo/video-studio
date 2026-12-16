@@ -2027,6 +2027,8 @@
     {
       "channel": "mix",
       "date": "2026-12-20",
+      "engine": "studio",
+      "error": null,
       "facts": "On 1 November 1755, All Saints' Day, a huge earthquake struck Lisbon, Portugal, in the morning. It was followed by a tsunami and by fires, which destroyed much of the city. Historians estimate tens of thousands of people died; estimates vary widely. The Marquis of Pombal led the rebuilding; planners designed buildings with wooden frames meant to survive earthquakes, and soldiers marched around models to test them. The disaster made thinkers across Europe, including Voltaire, ask hard questions about suffering and the world.",
       "format": "mini documentary",
       "hook": "On one morning in 1755, a whole European capital was shaken, drowned and burned.",
