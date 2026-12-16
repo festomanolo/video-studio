@@ -1735,6 +1735,8 @@
     {
       "channel": "tech",
       "date": "2026-12-20",
+      "engine": "studio",
+      "error": null,
       "facts": "Five multiple-choice questions, each with one correct answer. Q1: What do microwaves make water molecules in food do? Options: wiggle (correct), freeze, glow, shrink. Q2: What was the first product ever scanned with a barcode, in 1974? Options: chewing gum (correct), a newspaper, a soda can, a toothbrush. Q3: Bluetooth is named after a king from which country? Options: Denmark (correct), Spain, Egypt, Japan. Q4: What colour of light does a smartwatch shine to read your pulse? Options: green (correct), purple, orange, white. Q5: Which human-made spacecraft is the farthest from Earth? Options: Voyager 1 (correct), Apollo 11, the Moon lander, a weather satellite. Facts: microwave ovens use radio waves that make water molecules wiggle; Wrigley's gum was scanned on 26 June 1974 in Troy, Ohio; Harald Bluetooth was a 10th-century Danish king; smartwatches use green LEDs; Voyager 1 launched in 1977.",
       "format": "quiz recap",
       "hook": "Think you remember this week's tech magic? Five questions.",
