@@ -48,3 +48,53 @@
         "options": [
           "A newspaper",
           "A soda can",
+          "Chewing gum",
+          "A toothbrush"
+        ],
+        "question": "1974: the first product ever scanned with a barcode?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Bluetooth, your phone's wireless link, is named after which country's king?",
+      "visual": {
+        "answer": 0,
+        "bgQuery": "wireless headphones",
+        "countdown": 3,
+        "options": [
+          "Denmark",
+          "Spain",
+          "Egypt",
+          "Japan"
+        ],
+        "question": "Bluetooth is named after a king from where?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Your smartwatch checks your pulse using a tiny torch. What colour?",
+      "visual": {
+        "answer": 3,
+        "bgQuery": "smartwatch on wrist",
+        "countdown": 3,
+        "options": [
+          "Purple",
+          "Orange",
+          "White",
+          "Green"
+        ],
+        "question": "What colour light reads your pulse?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Last one. Which human-made spacecraft is the farthest from Earth?",
+      "visual": {
+        "answer": 1,
+        "bgQuery": "starry night sky",
+        "countdown": 3,
+        "options": [
+          "Apollo 11",
+          "Voyager 1",
+          "The Moon lander",
+          "A weather satellite"
