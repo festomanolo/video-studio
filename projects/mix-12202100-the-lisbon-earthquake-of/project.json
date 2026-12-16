@@ -95,3 +95,52 @@
         "text": "Soldiers marched around model buildings",
         "type": "fact"
       }
+    },
+    {
+      "say": "The disaster also shook minds far beyond Portugal. Thinkers across Europe, including Voltaire, began asking hard questions about suffering and the world.",
+      "visual": {
+        "imageQuery": "Voltaire portrait",
+        "label": "ACROSS EUROPE",
+        "text": "Voltaire and others asked: why such suffering?",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Lisbon could redesign its buildings. But when disaster strikes, which is harder to rebuild, a city or our sense of safety?",
+      "visual": {
+        "bgQuery": "Lisbon Baixa street",
+        "cta": "A city, or a sense of safety?",
+        "title": "Which is harder to rebuild?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "An earthquake, a tsunami, then fires: Lisbon, 1755. The rebuilding came with wooden frames and a very unusual test.\nWhich do you think is harder to rebuild: a city, or a sense of safety?",
+    "hashtags": [
+      "#lisbonearthquake",
+      "#lisbon",
+      "#portugalhistory",
+      "#pombal",
+      "#hiddenhistory"
+    ],
+    "hook": "To test its new building designs, Lisbon called in marching soldiers. Why?",
+    "ytDescription": "On 1 November 1755, an earthquake, a tsunami and fires destroyed much of Lisbon, and the rebuilding led to designs tested by marching soldiers. Watch more Hidden History on the channel next.",
+    "ytTags": [
+      "lisbon earthquake",
+      "1755 lisbon earthquake",
+      "marquis of pombal",
+      "portugal history",
+      "voltaire",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "Lisbon 1755: Shaken, Drowned and Burned in One Disaster"
+  },
+  "style": "cinematic",
+  "theme": "ember",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
