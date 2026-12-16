@@ -46,3 +46,52 @@
           {
             "cue": "tsunami",
             "id": "tsunami",
+            "label": "Tsunami",
+            "sub": "The water comes in"
+          },
+          {
+            "cue": "fire",
+            "id": "fire",
+            "label": "Fires",
+            "sub": "The city burns"
+          }
+        ],
+        "title": "Three blows",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Historians estimate that tens of thousands of people died, though their estimates vary widely.",
+      "visual": {
+        "imageQuery": "Carmo Convent ruins Lisbon",
+        "label": "THE HUMAN COST",
+        "text": "Tens of thousands died. Estimates vary widely.",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Then came a harder question. How do you rebuild a city when the ground itself can't be trusted?",
+      "visual": {
+        "imageQuery": "cracked earth ground",
+        "label": "AFTER THE DISASTER",
+        "text": "How do you build on ground you can't trust?",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The Marquis of Pombal led the rebuilding. His planners designed buildings with wooden frames, meant to survive earthquakes.",
+      "visual": {
+        "imageQuery": "Marquis of Pombal portrait",
+        "label": "THE MARQUIS OF POMBAL",
+        "text": "Wooden frames, designed to survive quakes",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "And here's the part few people hear. To test the designs, soldiers marched around models of them.",
+      "visual": {
+        "imageQuery": "soldiers marching boots",
+        "label": "THE LITTLE-KNOWN TEST",
+        "text": "Soldiers marched around model buildings",
+        "type": "fact"
+      }
