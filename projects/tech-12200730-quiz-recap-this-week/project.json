@@ -198,3 +198,53 @@
           "say": "Saa janja hupima mapigo ya moyo kwa kitu kama tochi ndogo. Ya rangi gani?",
           "visual": {
             "options": [
+              "Zambarau",
+              "Machungwa",
+              "Nyeupe",
+              "Kijani"
+            ],
+            "question": "Saa janja hupima mapigo kwa mwanga wa rangi gani?"
+          }
+        },
+        {
+          "say": "La mwisho. Chombo gani cha angani kilichotengenezwa na binadamu kiko mbali zaidi?",
+          "visual": {
+            "options": [
+              "Apollo 11",
+              "Voyager 1",
+              "Chombo cha kutua Mwezini",
+              "Satelaiti ya hali ya hewa"
+            ],
+            "question": "Chombo gani kiko mbali zaidi na Dunia?"
+          }
+        },
+        {
+          "say": "Umepata mangapi? Andika alama zako kati ya tano kwenye komenti.",
+          "visual": {
+            "label": "maswali",
+            "sub": "Andika alama zako"
+          }
+        },
+        {
+          "say": "Maajabu madogo unatembea nayo kila siku. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Unatembea na maajabu"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Microwave, barcode, Bluetooth, saa janja na anga za mbali katika chemsha bongo moja fupi.\nMaajabu yako karibu kuliko unavyofikiri.\nUmepata mangapi kati ya matano?",
+        "hashtags": [
+          "#chemshabongo",
+          "#teknolojia",
+          "#bluetooth",
+          "#saajanja",
+          "#maarifa"
+        ],
+        "hook": "Bluetooth kwenye simu yako ina jina la mfalme. Unajua alitawala nchi gani?"
+      }
+    }
+  },
+  "voice": {}
+}
