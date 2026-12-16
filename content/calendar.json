@@ -1741,6 +1741,7 @@
       "format": "quiz recap",
       "hook": "Think you remember this week's tech magic? Five questions.",
       "id": "c0090",
+      "job": "j1a280a7ad0c",
       "mode": "trend",
       "planned": true,
       "slot": "07:30",
