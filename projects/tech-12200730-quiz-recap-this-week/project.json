@@ -148,3 +148,53 @@
   "style": "bold",
   "theme": "sunset",
   "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Unakumbuka maajabu ya teknolojia ya wiki hii? Maswali matano.",
+          "visual": {
+            "kicker": "CHEMSHA BONGO YA WIKI",
+            "subtitle": "Maswali matano",
+            "title": "Unakumbuka maajabu ya wiki hii?"
+          }
+        },
+        {
+          "say": "Swali la kwanza. Microwave inayafanya maji yaliyo kwenye chakula yafanye nini?",
+          "visual": {
+            "options": [
+              "Yagande",
+              "Yatikisike",
+              "Yang'ae",
+              "Yasinyae"
+            ],
+            "question": "Microwave inayafanya maji kwenye chakula yafanye nini?"
+          }
+        },
+        {
+          "say": "Mwaka elfu moja mia tisa sabini na nne, bidhaa gani ilisomwa kwanza kwa barcode?",
+          "visual": {
+            "options": [
+              "Gazeti",
+              "Kopo la soda",
+              "Chingamu",
+              "Mswaki"
+            ],
+            "question": "1974: bidhaa ya kwanza kabisa kusomwa kwa barcode?"
+          }
+        },
+        {
+          "say": "Bluetooth, ile inayounganisha simu bila waya, ina jina la mfalme wa nchi gani?",
+          "visual": {
+            "options": [
+              "Denmark",
+              "Hispania",
+              "Misri",
+              "Japani"
+            ],
+            "question": "Bluetooth imepewa jina la mfalme wa nchi gani?"
+          }
+        },
+        {
+          "say": "Saa janja hupima mapigo ya moyo kwa kitu kama tochi ndogo. Ya rangi gani?",
+          "visual": {
+            "options": [
