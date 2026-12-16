@@ -84,6 +84,7 @@ The host is the owner's talking clip (`studio/src/avatar/VideoAvatar.tsx`, frame
 ### Retention playbook (apply to every short video)
 Taken from a storytelling reference the owner chose (Dec 2026). It shapes the script and the first seconds; facts rules still apply.
 1. **Stakes:** someone to root for, something at risk, a time limit. Make it personal to the viewer ("your phone", not "phones").
+2. **Big question:** open one question in the first 3 s and answer it only near the end ("Did I hit 10,000?" beats "I started an account.").
 ### Explainer visuals
 - `title` { kicker?, title, subtitle? }: last word of the title gets the accent colour
 - `code` { code, lang (rust, typescript, python, go, bash...), filename?, highlight?: [line numbers], typing?: true }: types out over the first 70% of the line, then highlights
