@@ -19,11 +19,20 @@ import meta from './video-meta.json';
  * Presentation per scene comes from host.ts (full / corner / bubble / closeup / side / hidden).
  */
 
-const N = meta.frames.length;
-const at = (i: number) => {
-  const p = 2 * (N - 1);
+// Several clips share one frame pool (meta.clips = where each starts). The playhead stays inside one
+// clip per appearance, ping-ponging at its ends, so it never jumps between takes mid-gesture.
+const CLIPS: number[] = (meta as { clips?: number[] }).clips ?? [0];
+const clipOf = (i: number) => {
+  let c = 0;
+  while (c + 1 < CLIPS.length && i >= CLIPS[c + 1]) c++;
+  return c;
+};
+const at = (i: number, c: number) => {
+  const first = CLIPS[c];
+  const n = (CLIPS[c + 1] ?? meta.frames.length) - first;
+  const p = 2 * (n - 1);
   const k = ((Math.round(i) % p) + p) % p;
-  return k < N ? k : p - k;
+  return first + (k < n ? k : p - k);
 };
 
 const shapeOpen = (t: number, level: number, words: { text: string; start: number; end: number }[]) => {
@@ -55,8 +64,13 @@ const useSchedule = (plan: Appearance[]) => {
     const out = new Array<number>(total).fill(0);
     const starts = new Map(plan.map((a) => [a.start, a.offset]));
     let head = 0;
+    let clip = 0;
     for (let f = 0; f < total; f++) {
-      if (starts.has(f)) head = starts.get(f)! - step;
+      if (starts.has(f)) {
+        const o = starts.get(f)!;
+        clip = clipOf(o);
+        head = o - CLIPS[clip] - step;
+      }
       const lv = (((timeline.mouth[f] ?? 0) + (timeline.mouth[f + 1] ?? 0)) / 2) / 100;
       const target = Math.min(1, shapeOpen(f / fps, lv, timeline.words) * 1.1);
       const expect = head + step;
@@ -64,14 +78,14 @@ const useSchedule = (plan: Appearance[]) => {
       let cost = Infinity;
       for (let d = -3; d <= 5; d++) {
         const j = Math.round(expect) + d;
-        const c = 4 * (meta.frames[at(j)] - target) ** 2 + 0.012 * (j - expect) ** 2;
+        const c = 4 * (meta.frames[at(j, clip)] - target) ** 2 + 0.012 * (j - expect) ** 2;
         if (c < cost) {
           cost = c;
           best = j;
         }
       }
       head = expect + (best - expect) * 0.7;
-      out[f] = at(best);
+      out[f] = at(best, clip);
     }
     return out;
   }, [timeline, fps, plan]);

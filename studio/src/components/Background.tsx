@@ -1,7 +1,7 @@
 import React from 'react';
 import { AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { noise2D } from '@remotion/noise';
-import { useStudio } from '../context';
+import { useSceneMaybe, useStudio } from '../context';
 
 /**
  * Scene backdrop, chosen by the theme's style (themes.json): aurora (drifting colour fields + grid),
@@ -124,6 +124,39 @@ export const PhotoBg: React.FC<{ src: string; seed?: number; scrim?: number }> =
         }}
       />
       <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(0,0,0,${scrim * 0.6}) 0%, rgba(0,0,0,${scrim}) 60%, rgba(0,0,0,${scrim * 1.2}) 100%)` }} />
+    </AbsoluteFill>
+  );
+};
+
+/**
+ * A real photograph behind one scene, always moving: push in, pull out or drift, a different move
+ * from the scene before. The theme colour is washed over it so text stays readable in any palette.
+ */
+export const ScenePhoto: React.FC<{ src: string; move: number }> = ({ src, move }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const { theme } = useStudio();
+  const scene = useSceneMaybe();
+  const dur = scene ? (scene.end - scene.start) * fps : fps * 5;
+  const p = Math.min(1, frame / Math.max(1, dur));
+  const [s0, s1, x0, x1, y0, y1] = [
+    [1.08, 1.3, 0, 0, 1, -2],
+    [1.32, 1.1, 0, 0, -2, 1],
+    [1.22, 1.24, 6, -6, 0, 0],
+    [1.22, 1.24, -6, 6, 0, 0],
+    [1.1, 1.34, -3, 3, 3, -3],
+  ][move % 5];
+  const at = (a: number, b: number) => a + (b - a) * p;
+  // A quick punch on the cut.
+  const punch = Math.max(0, 1 - frame / 10) ** 2 * 0.12;
+  return (
+    <AbsoluteFill style={{ overflow: 'hidden' }}>
+      <Img
+        src={staticFile(src)}
+        style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${at(s0, s1) + punch}) translate(${at(x0, x1)}%, ${at(y0, y1)}%)` }}
+      />
+      <AbsoluteFill style={{ background: theme.bg, opacity: theme.dark ? 0.38 : 0.52 }} />
+      <AbsoluteFill style={{ background: `linear-gradient(180deg, ${theme.bg}99 0%, transparent 30%, transparent 48%, ${theme.bg}cc 68%, ${theme.bg}f2 100%)` }} />
     </AbsoluteFill>
   );
 };

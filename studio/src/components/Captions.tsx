@@ -52,7 +52,7 @@ export const Captions: React.FC<{ variant: 'pop' | 'clean'; y: number; maxWidth:
   if (!page) return null;
   const pageStart = Math.round((page[0].start - 0.08) * fps);
   const enter = spr(frame, pageStart, fps, variant === 'pop' ? SPR.pop : SPR.soft);
-  const size = variant === 'pop' ? layout.u * 9.2 : layout.u * 4.4;
+  const size = variant === 'pop' ? layout.u * 9.2 : layout.u * 5.8;
 
   return (
     <div
@@ -75,6 +75,7 @@ export const Captions: React.FC<{ variant: 'pop' | 'clean'; y: number; maxWidth:
         transform: `translateY(-50%) scale(${0.85 + 0.15 * enter})`,
         opacity: Math.min(1, enter * 1.4),
         textAlign: 'center',
+        textShadow: '0 2px 14px rgba(0,0,0,0.45)',
       }}
     >
       {page.map((w, i) => {

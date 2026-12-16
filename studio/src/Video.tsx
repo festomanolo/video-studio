@@ -6,7 +6,7 @@ import { SceneProvider, StudioProvider, type Layout } from './context';
 import { getTheme } from './theme';
 import { Scene3D } from './scenes/scene3d';
 import type { Scene, Timeline } from './types';
-import { Ambient, PhotoBg } from './components/Background';
+import { Ambient, PhotoBg, ScenePhoto } from './components/Background';
 import { Host } from './avatar/VideoAvatar';
 import { Captions } from './components/Captions';
 import * as X from './scenes/explainer';
@@ -94,6 +94,7 @@ export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
           return (
             <Sequence key={s.index} from={from} durationInFrames={dur} name={`${s.index + 1} ${s.visual.type}`}>
               <SceneProvider scene={s}>
+                {s.visual.bg && <ScenePhoto src={s.visual.bg} move={s.index} />}
                 <SceneFrame kind={plan[s.index]?.kind ?? 'cut'} calm={explainer}>
                   <SceneView scene={s} />
                 </SceneFrame>

@@ -87,7 +87,8 @@ export type Scene = {
   speechStart: number | null;
   speechEnd: number | null;
   say: string | null;
-  visual: Visual;
+  /** `bg`: a photograph behind the scene (crates/vs/src/scenery.rs). */
+  visual: Visual & { bg?: string };
 };
 
 export type Credit = { kind: string; title: string; creator?: string; license: string; licenseUrl?: string; sourceUrl?: string; file: string };

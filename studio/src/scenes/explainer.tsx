@@ -15,7 +15,8 @@ type V<T extends Visual['type']> = Extract<Visual, { type: T }>;
 /** Scene enter/exit wrapper: rises in with a blur, leaves upward. */
 export const Enter: React.FC<{ children: React.ReactNode; style?: React.CSSProperties; delay?: number }> = ({ children, style, delay = 0 }) => {
   const { frame, fps, exit } = useScene();
-  const p = spr(frame, delay, fps, SPR.soft);
+  const opening = useScene().scene.index === 0;
+  const p = opening ? 1 : spr(frame, delay, fps, SPR.soft);
   const q = exit(9);
   return (
     <div
@@ -82,8 +83,9 @@ const Heading: React.FC<{ text?: string }> = ({ text }) => {
 // ---------------------------------------------------------------------------------------------
 
 export const TitleScene: React.FC<{ v: V<'title'> }> = ({ v }) => {
-  const { frame, fps } = useScene();
+  const { frame, fps, scene } = useScene();
   const { theme, layout } = useStudio();
+  const opening = scene.index === 0;
   const words = v.title.split(' ');
   const landed = 4 + words.length * 4 + 10;
   return (
@@ -103,7 +105,7 @@ export const TitleScene: React.FC<{ v: V<'title'> }> = ({ v }) => {
               padding: `${layout.u * 0.8}px ${layout.u * 1.6}px`,
               borderRadius: 99,
               marginBottom: layout.u * 3,
-              opacity: prog(frame, 0, 12),
+              opacity: opening ? 1 : prog(frame, 0, 12),
             }}
           >
             {v.kicker}
@@ -112,9 +114,11 @@ export const TitleScene: React.FC<{ v: V<'title'> }> = ({ v }) => {
         <div style={{ position: 'relative', fontFamily: SANS, fontWeight: 850, fontSize: layout.u * (layout.vertical ? 10 : 8.4), lineHeight: 0.98, letterSpacing: '-0.045em', color: theme.ink, ...display(theme) }}>
           <Shine at={landed} />
           {words.map((w, i) => {
-            const p = spr(frame, 4 + i * 4, fps, SPR.snap);
+            // The first frame is the thumbnail and the hook: every word is already there, then pops once.
+            const p = opening ? 1 : spr(frame, 4 + i * 4, fps, SPR.snap);
+            const pop = opening ? hitPulse(frame - i * 5, 3, 8) * 0.08 : 0;
             return (
-              <span key={i} style={{ display: 'inline-block', marginRight: '0.24em', opacity: p, transform: `translateY(${(1 - p) * 0.5}em)`, filter: p < 0.995 ? `blur(${(1 - p) * 10}px)` : undefined }}>
+              <span key={i} style={{ display: 'inline-block', marginRight: '0.24em', opacity: p, transform: `translateY(${(1 - p) * 0.5}em) scale(${1 + pop})`, filter: p < 0.995 ? `blur(${(1 - p) * 10}px)` : undefined }}>
                 {i === words.length - 1 ? <span style={{ color: theme.accent }}>{w}</span> : w}
               </span>
             );
@@ -426,7 +430,9 @@ export const StatScene: React.FC<{ v: V<'stat'> }> = ({ v }) => {
   const { frame, speechFrame } = useScene();
   const { theme, layout } = useStudio();
   const m0 = v.value.match(/^([^\d-]*)(-?[\d.,]+)(.*)$/);
-  const m = m0 && !/[A-Za-z(]/.test(m0[1]) ? m0 : null;
+  // Ordinals and years are names, not quantities: counting up to them shows false facts on the way.
+  const fixed = /^\s*(\d+(st|nd|rd|th)\b|(1[0-9]|20)\d\d\s*$)/i.test(v.value);
+  const m = m0 && !fixed && !/[A-Za-z(]/.test(m0[1]) ? m0 : null;
   const target = m ? parseFloat(m[2].replace(/,/g, '')) : 0;
   const decimals = m && m[2].includes('.') ? m[2].split('.')[1].length : 0;
   const countEnd = Math.max(24, speechFrame(0.5));
