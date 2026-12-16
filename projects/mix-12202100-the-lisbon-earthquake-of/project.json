@@ -1,0 +1,48 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "Lisbon old town rooftops",
+  "caption": "One morning in 1755, Lisbon was hit by an earthquake, a tsunami and fires. Then the city had to work out how to build again. Would you trust a building tested by marching soldiers? #lisbon #lisbonearthquake #1755 #portugalhistory #hiddenhistory",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12202100-the-lisbon-earthquake-of",
+  "mode": "trend",
+  "music": {
+    "query": "dark cinematic strings",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "On one morning in 1755, a whole European capital was shaken, drowned and burned.",
+      "visual": {
+        "bgQuery": "Lisbon 1755 earthquake engraving",
+        "emoji": "🌊",
+        "text": "Shaken. Drowned. Burned.",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "The city was Lisbon, in Portugal. The date was the first of November, All Saints' Day.",
+      "visual": {
+        "bgQuery": "Lisbon cathedral",
+        "kicker": "HIDDEN HISTORY · 1 NOVEMBER 1755",
+        "subtitle": "All Saints' Day, in the morning",
+        "title": "The Lisbon Earthquake",
+        "type": "title"
+      }
+    },
+    {
+      "say": "First, a huge earthquake struck. Then came a tsunami, and then fire. Much of the city was destroyed.",
+      "visual": {
+        "bgQuery": "stormy ocean wave",
+        "nodes": [
+          {
+            "cue": "earthquake",
+            "id": "quake",
+            "label": "Earthquake",
+            "sub": "The ground shakes"
+          },
+          {
+            "cue": "tsunami",
+            "id": "tsunami",
