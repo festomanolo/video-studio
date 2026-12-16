@@ -2018,6 +2018,8 @@
       "output": "projects/mix-12201200-school-jokes-that-pass/out/mix-12201200-school-jokes-that-pass.mp4",
       "planned": true,
       "project": "mix-12201200-school-jokes-that-pass",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "School jokes that pass the test"
