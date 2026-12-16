@@ -1,0 +1,161 @@
+{
+  "caption": "The alarms that rang minutes before the Moon landing #margarethamilton #apollo11 #moonlanding #womenintech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12191930-mindset-margaret-hamilton-and-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "hopeful ambient space",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "hold": 0.3,
+      "say": "Dakika chache kabla ya kutua Mwezini, kompyuta ilianza kupiga kengele za hatari.",
+      "visual": {
+        "kicker": "Apollo 11",
+        "title": "Kengele za hatari Mwezini",
+        "type": "title"
+      }
+    },
+    {
+      "hold": 0.3,
+      "say": "Ilikuwa Julai ishirini, mwaka wa sitini na tisa, na Apollo kumi na moja ilikuwa inashuka.",
+      "visual": {
+        "label": "1969",
+        "sub": "Apollo 11 inashuka kuelekea Mwezini",
+        "type": "stat",
+        "value": "Julai 20"
+      }
+    },
+    {
+      "hold": 0.3,
+      "say": "Kengele kumi na mbili sifuri moja, pamoja na kumi na mbili sifuri mbili, zilimaanisha kompyuta imezidiwa.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "Kengele",
+            "id": "a",
+            "label": "Kengele 1201"
+          },
+          {
+            "cue": "pamoja",
+            "id": "b",
+            "label": "Kengele 1202"
+          },
+          {
+            "cue": "imezidiwa",
+            "id": "c",
+            "label": "Imezidiwa",
+            "sub": "kazi nyingi kwa wakati mmoja"
+          }
+        ],
+        "title": "Kengele zilimaanisha nini",
+        "type": "diagram"
+      }
+    },
+    {
+      "hold": 0.3,
+      "say": "Lakini timu ya programu ya Margaret Hamilton, kule M I T, ilikuwa imejiandaa kwa siku mbaya.",
+      "visual": {
+        "kicker": "Aliongoza timu ya programu MIT",
+        "subtitle": "Timu yake ilijiandaa kwa matatizo",
+        "title": "Margaret Hamilton",
+        "type": "title"
+      }
+    },
+    {
+      "hold": 0.3,
+      "say": "Fikiria mpishi mwenye haraka: anaacha kupanga vitambaa vya meza, lakini haachi chakula kiungue.",
+      "visual": {
+        "items": [
+          {
+            "cue": "anaacha",
+            "text": "Vitambaa vinaweza kusubiri"
+          },
+          {
+            "cue": "haachi",
+            "text": "Chakula hakiwezi kusubiri"
+          }
+        ],
+        "title": "Kama jikoni penye kazi nyingi",
+        "type": "bullets"
+      }
+    },
+    {
+      "hold": 0.3,
+      "say": "Programu ya timu yake ilifanya vivyo hivyo: iliacha kazi ndogo, ikaendelea na zile muhimu.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "Programu",
+            "id": "a",
+            "label": "Kazi nyingi mno"
+          },
+          {
+            "cue": "iliacha",
+            "id": "b",
+            "label": "Kazi ndogo",
+            "sub": "zikaachwa"
+          },
+          {
+            "cue": "ikaendelea",
+            "id": "c",
+            "label": "Kazi muhimu",
+            "sub": "zikaendelea"
+          }
+        ],
+        "title": "Jinsi ilivyotulia",
+        "type": "diagram"
+      }
+    },
+    {
+      "hold": 0.3,
+      "say": "Hivyo safari ya kutua ikaendelea. Mwaka elfu mbili kumi na sita, alitunukiwa Nishani ya Rais ya Uhuru.",
+      "visual": {
+        "items": [
+          {
+            "cue": "safari",
+            "text": "Safari ya kutua ikaendelea"
+          },
+          {
+            "cue": "alitunukiwa",
+            "text": "2016: Nishani ya Rais ya Uhuru"
+          }
+        ],
+        "title": "Maandalizi yalilipa",
+        "type": "bullets"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Jiandae kwa matatizo, nawe utabaki mtulivu. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Jiandae. Baki mtulivu.",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kompyuta ya Apollo 11 ilizidiwa na kazi.\nTimu ya Margaret Hamilton iliifundisha kuacha kazi ndogo na kuendelea na zile muhimu.\nNi jambo gani ambalo wewe huliandalia mpango wa pili kila mara?",
+    "hashtags": [
+      "#margarethamilton",
+      "#apollo11",
+      "#mwezi",
+      "#teknolojia",
+      "#jifunze"
+    ],
+    "hook": "Dakika chache kabla ya kutua Mwezini, kengele zililia. Timu moja ilikuwa imeshajiandaa."
+  },
+  "style": "tech",
+  "theme": "slate",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
