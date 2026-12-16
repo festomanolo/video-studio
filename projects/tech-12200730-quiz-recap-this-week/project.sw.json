@@ -1,0 +1,145 @@
+{
+  "avatar": {
+    "style": "video"
+  },
+  "backgroundQuery": "colorful bokeh lights",
+  "caption": "Five questions on this week's tech magic. What did you score? #techquiz #everydaytech #bluetooth #smartwatch #voyager1",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12200730-quiz-recap-this-week-sw",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat playful quiz",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Unakumbuka maajabu ya teknolojia ya wiki hii? Maswali matano.",
+      "visual": {
+        "bgQuery": "smartphone in hand",
+        "kicker": "CHEMSHA BONGO YA WIKI",
+        "subtitle": "Maswali matano",
+        "title": "Unakumbuka maajabu ya wiki hii?",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Swali la kwanza. Microwave inayafanya maji yaliyo kwenye chakula yafanye nini?",
+      "visual": {
+        "answer": 1,
+        "bgQuery": "microwave oven",
+        "countdown": 3,
+        "options": [
+          "Yagande",
+          "Yatikisike",
+          "Yang'ae",
+          "Yasinyae"
+        ],
+        "question": "Microwave inayafanya maji kwenye chakula yafanye nini?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Mwaka elfu moja mia tisa sabini na nne, bidhaa gani ilisomwa kwanza kwa barcode?",
+      "visual": {
+        "answer": 2,
+        "bgQuery": "barcode scanner",
+        "countdown": 3,
+        "options": [
+          "Gazeti",
+          "Kopo la soda",
+          "Chingamu",
+          "Mswaki"
+        ],
+        "question": "1974: bidhaa ya kwanza kabisa kusomwa kwa barcode?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Bluetooth, ile inayounganisha simu bila waya, ina jina la mfalme wa nchi gani?",
+      "visual": {
+        "answer": 0,
+        "bgQuery": "wireless headphones",
+        "countdown": 3,
+        "options": [
+          "Denmark",
+          "Hispania",
+          "Misri",
+          "Japani"
+        ],
+        "question": "Bluetooth imepewa jina la mfalme wa nchi gani?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Saa janja hupima mapigo ya moyo kwa kitu kama tochi ndogo. Ya rangi gani?",
+      "visual": {
+        "answer": 3,
+        "bgQuery": "smartwatch on wrist",
+        "countdown": 3,
+        "options": [
+          "Zambarau",
+          "Machungwa",
+          "Nyeupe",
+          "Kijani"
+        ],
+        "question": "Saa janja hupima mapigo kwa mwanga wa rangi gani?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "La mwisho. Chombo gani cha angani kilichotengenezwa na binadamu kiko mbali zaidi?",
+      "visual": {
+        "answer": 1,
+        "bgQuery": "starry night sky",
+        "countdown": 3,
+        "options": [
+          "Apollo 11",
+          "Voyager 1",
+          "Chombo cha kutua Mwezini",
+          "Satelaiti ya hali ya hewa"
+        ],
+        "question": "Chombo gani kiko mbali zaidi na Dunia?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Umepata mangapi? Andika alama zako kati ya tano kwenye komenti.",
+      "visual": {
+        "bgQuery": "friends looking at phone",
+        "label": "maswali",
+        "sub": "Andika alama zako",
+        "type": "stat",
+        "value": "5"
+      }
+    },
+    {
+      "say": "Maajabu madogo unatembea nayo kila siku. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "city lights night",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Unatembea na maajabu",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Microwave, barcode, Bluetooth, saa janja na anga za mbali katika chemsha bongo moja fupi.\nMaajabu yako karibu kuliko unavyofikiri.\nUmepata mangapi kati ya matano?",
+    "hashtags": [
+      "#chemshabongo",
+      "#teknolojia",
+      "#bluetooth",
+      "#saajanja",
+      "#maarifa"
+    ],
+    "hook": "Bluetooth kwenye simu yako ina jina la mfalme. Unajua alitawala nchi gani?"
+  },
+  "style": "bold",
+  "theme": "sunset",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2
+  }
+}
