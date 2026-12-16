@@ -1999,6 +1999,8 @@
     {
       "channel": "mix",
       "date": "2026-12-20",
+      "engine": "studio",
+      "error": null,
       "facts": "Write fresh, original, kind school, teacher and homework jokes, 5 or 6 of them. No facts needed.",
       "format": "jokes",
       "hook": "Why did the math book look so sad? It had too many problems.",
