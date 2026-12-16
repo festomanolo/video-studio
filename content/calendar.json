@@ -1986,6 +1986,8 @@
       "output": "projects/mix-12192100-the-great-stink-of/out/mix-12192100-the-great-stink-of.mp4",
       "planned": true,
       "project": "mix-12192100-the-great-stink-of",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "The Great Stink of London, 1858"
