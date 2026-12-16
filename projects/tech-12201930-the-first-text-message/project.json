@@ -1,0 +1,265 @@
+{
+  "caption": "The first text message said Merry Christmas. #techhistory #sms #christmas #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12201930-the-first-text-message",
+  "mode": "explainer",
+  "music": {
+    "query": "gentle christmas bells",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The very first text message ever sent was a Christmas greeting.",
+      "visual": {
+        "bgQuery": "christmas lights",
+        "kicker": "TECH HISTORY",
+        "subtitle": "It was a Christmas greeting",
+        "title": "The First Text Ever",
+        "type": "title"
+      }
+    },
+    {
+      "say": "It was sent on the third of December, nineteen ninety-two.",
+      "visual": {
+        "bgQuery": "old computer",
+        "label": "3 December",
+        "sub": "the first SMS text message",
+        "type": "stat",
+        "value": "1992"
+      }
+    },
+    {
+      "say": "Engineer Neil Papworth sent it from a computer to Richard Jarvis's phone.",
+      "visual": {
+        "bgQuery": "computer keyboard",
+        "nodes": [
+          {
+            "cue": "computer",
+            "id": "pc",
+            "label": "A Computer",
+            "sub": "Neil Papworth, engineer"
+          },
+          {
+            "cue": "phone",
+            "id": "phone",
+            "label": "A Phone",
+            "sub": "Richard Jarvis, Vodafone"
+          }
+        ],
+        "title": "Computer To Phone",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "The message said Merry Christmas. So what did he reply?",
+      "visual": {
+        "bgQuery": "christmas tree",
+        "kicker": "THE MESSAGE",
+        "subtitle": "So what did he reply?",
+        "title": "Merry Christmas",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Nothing. His phone could receive the message, but had no way to type.",
+      "visual": {
+        "bgQuery": "old mobile phone",
+        "items": [
+          {
+            "cue": "receive",
+            "icon": "📩",
+            "text": "It could receive"
+          },
+          {
+            "cue": "type",
+            "icon": "🚫",
+            "text": "It could not type back"
+          }
+        ],
+        "title": "No Reply",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "It was like a letterbox: letters come in, but none go out.",
+      "visual": {
+        "bgQuery": "letterbox",
+        "items": [
+          {
+            "cue": "come",
+            "icon": "📬",
+            "text": "Messages come in"
+          },
+          {
+            "cue": "none",
+            "icon": "✋",
+            "text": "Nothing goes out"
+          }
+        ],
+        "title": "Like A Letterbox",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "And a text stays short: only one hundred and sixty characters fit.",
+      "visual": {
+        "bgQuery": "texting smartphone",
+        "label": "characters in one text",
+        "sub": "letters, spaces and signs",
+        "type": "stat",
+        "value": "160"
+      }
+    },
+    {
+      "say": "World-changing tools can start with hello. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "christmas gift",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "It Started With Hello",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "It went from a computer to a phone on 3 December 1992.\nThe phone could receive the greeting, but had no way to type one back.\nWho would get your very first Christmas text?",
+    "card": {
+      "bottom": "World-changing tools can start with a simple greeting.",
+      "top": "The first text message ever sent was a Christmas greeting"
+    },
+    "hashtags": [
+      "#techhistory",
+      "#sms",
+      "#textmessage",
+      "#christmas",
+      "#everydaytech"
+    ],
+    "hook": "The first text message ever sent said Merry Christmas. So why was there no reply?",
+    "ytDescription": "On 3 December 1992, the first SMS said Merry Christmas, and the phone that got it could not reply. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "first text message",
+      "SMS history",
+      "Neil Papworth",
+      "history of technology",
+      "Merry Christmas text",
+      "everyday tech"
+    ],
+    "ytTitle": "The First Text Message Ever Was a Christmas Greeting"
+  },
+  "style": "bold",
+  "theme": "cream",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Ujumbe wa kwanza kabisa wa simu ulikuwa salamu za Krismasi.",
+          "visual": {
+            "kicker": "HISTORIA YA TEKNOLOJIA",
+            "subtitle": "Ulikuwa salamu za Krismasi",
+            "title": "Ujumbe Wa Kwanza"
+          }
+        },
+        {
+          "say": "Ulitumwa tarehe tatu Desemba, mwaka elfu moja mia tisa tisini na mbili.",
+          "visual": {
+            "label": "3 Desemba",
+            "sub": "ujumbe mfupi wa kwanza wa SMS"
+          }
+        },
+        {
+          "say": "Mhandisi Neil Papworth aliutuma kutoka kompyuta kwenda simu ya Richard Jarvis.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "kompyuta",
+                "id": "pc",
+                "label": "Kompyuta",
+                "sub": "Neil Papworth, mhandisi"
+              },
+              {
+                "cue": "simu",
+                "id": "phone",
+                "label": "Simu",
+                "sub": "Richard Jarvis, Vodafone"
+              }
+            ],
+            "title": "Kompyuta Hadi Simu"
+          }
+        },
+        {
+          "say": "Ujumbe ulisema Merry Christmas. Je, yeye alijibu nini?",
+          "visual": {
+            "kicker": "UJUMBE WENYEWE",
+            "subtitle": "Je, alijibu nini?",
+            "title": "Merry Christmas"
+          }
+        },
+        {
+          "say": "Hakujibu. Simu yake iliweza kupokea ujumbe, lakini haikuwa na njia ya kuandika.",
+          "visual": {
+            "items": [
+              {
+                "cue": "kupokea",
+                "icon": "📩",
+                "text": "Iliweza kupokea"
+              },
+              {
+                "cue": "kuandika",
+                "icon": "🚫",
+                "text": "Haikuweza kuandika jibu"
+              }
+            ],
+            "title": "Hakuna Jibu"
+          }
+        },
+        {
+          "say": "Ilikuwa kama sanduku la barua: barua zinaingia, lakini hazitoki.",
+          "visual": {
+            "items": [
+              {
+                "cue": "zinaingia",
+                "icon": "📬",
+                "text": "Ujumbe unaingia"
+              },
+              {
+                "cue": "hazitoki",
+                "icon": "✋",
+                "text": "Hakuna unaotoka"
+              }
+            ],
+            "title": "Kama Sanduku La Barua"
+          }
+        },
+        {
+          "say": "Na ujumbe wa SMS ni mfupi: unabeba herufi mia moja na sitini tu.",
+          "visual": {
+            "label": "herufi kwenye SMS moja",
+            "sub": "herufi, nafasi na alama"
+          }
+        },
+        {
+          "say": "Vitu vinavyobadilisha dunia vinaweza kuanza na salamu. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Ilianza Na Salamu"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Ulitoka kwenye kompyuta kwenda kwenye simu tarehe 3 Desemba 1992.\nSimu iliweza kupokea salamu, lakini haikuwa na njia ya kuandika jibu.\nWewe ungemtumia nani SMS yako ya kwanza ya Krismasi?",
+        "hashtags": [
+          "#historiayateknolojia",
+          "#sms",
+          "#krismasi",
+          "#teknolojia",
+          "#jifunze"
+        ],
+        "hook": "Ujumbe wa kwanza wa simu ulisema Merry Christmas. Kwa nini haukujibiwa?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
