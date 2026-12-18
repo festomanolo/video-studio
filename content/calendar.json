@@ -2071,6 +2071,8 @@
     {
       "channel": "tech",
       "date": "2026-12-21",
+      "engine": "studio",
+      "error": null,
       "facts": "On 21 December 2015, a SpaceX Falcon 9 rocket sent satellites towards orbit, then its first stage, the big bottom part, flew back and landed upright at Cape Canaveral, Florida. It was the first time the first stage of a rocket on an orbital mission did this. SpaceX flew a previously used first stage again in March 2017. Reusing rockets can make trips to space cheaper. Inspiring idea: what looks impossible can become routine.",
       "format": "future",
       "hook": "For decades, most rockets were thrown away after one flight.",
