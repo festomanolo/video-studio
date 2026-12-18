@@ -1,0 +1,143 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "world map",
+  "caption": "Five capitals, and the famous city is not always the answer. How many did you get out of five? #geographyquiz #capitalcities #worldtrivia #quiztime",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12211200-quiz-capital-cities-that",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat playful quiz",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The capital of Australia is not Sydney. Can you name it?",
+      "visual": {
+        "bgQuery": "Sydney Opera House",
+        "emoji": "🌏",
+        "text": "AUSTRALIA'S CAPITAL IS NOT SYDNEY",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Sydney's already out. So which city is Australia's capital?",
+      "visual": {
+        "answer": 2,
+        "bgQuery": "Australia map",
+        "countdown": 3,
+        "options": [
+          "Sydney",
+          "Melbourne",
+          "Canberra",
+          "Perth"
+        ],
+        "question": "Capital of Australia?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Canada sets the same kind of trap. Would you bet on Toronto?",
+      "visual": {
+        "answer": 1,
+        "bgQuery": "Canada flag",
+        "countdown": 3,
+        "options": [
+          "Toronto",
+          "Ottawa",
+          "Vancouver",
+          "Montreal"
+        ],
+        "question": "Capital of Canada?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Your gut might shout Istanbul. What's the capital of Turkey?",
+      "visual": {
+        "answer": 3,
+        "bgQuery": "Turkey flag",
+        "countdown": 3,
+        "options": [
+          "Istanbul",
+          "Izmir",
+          "Antalya",
+          "Ankara"
+        ],
+        "question": "Capital of Turkey?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Now look past Rio. Which city is the capital of Brazil?",
+      "visual": {
+        "answer": 0,
+        "bgQuery": "Brazil flag",
+        "countdown": 3,
+        "options": [
+          "Brasília",
+          "Rio de Janeiro",
+          "São Paulo",
+          "Salvador"
+        ],
+        "question": "Capital of Brazil?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Last one, and read it carefully. What's the official capital of Tanzania?",
+      "visual": {
+        "answer": 2,
+        "bgQuery": "Tanzania flag",
+        "countdown": 3,
+        "options": [
+          "Dar es Salaam",
+          "Arusha",
+          "Dodoma",
+          "Mwanza"
+        ],
+        "question": "Official capital of Tanzania?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Did a famous city fool you? Comment your score out of five.",
+      "visual": {
+        "bgQuery": "desk globe",
+        "cta": "Comment your score out of 5 👇",
+        "title": "WHAT'S YOUR SCORE?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Five countries, one right capital each, and some very tempting big cities.\nWhich one fooled you, and what was your score?",
+    "hashtags": [
+      "#capitalcities",
+      "#geographyquiz",
+      "#worldtrivia",
+      "#quiztime",
+      "#testyourknowledge"
+    ],
+    "hook": "The capital of Australia is not Sydney. Can you name all five capitals in this quiz?",
+    "ytDescription": "Name the capitals of Australia, Canada, Turkey, Brazil and Tanzania before the countdown ends. Comment your score and watch our next quiz Short.",
+    "ytTags": [
+      "capital cities quiz",
+      "geography quiz",
+      "world trivia",
+      "capital of Australia",
+      "capital of Tanzania",
+      "guess the capital"
+    ],
+    "ytTitle": "5 Capital Cities That Trick People: Can You Name Them All?"
+  },
+  "style": "bold",
+  "template": "quiz",
+  "theme": "sunset",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
