@@ -1,0 +1,116 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "f728d694-c0de-416f-9d3a-75d12e6e4de5",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/HpeirDbH9m.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "24c45f87-458c-437b-885d-5d12effb596d",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/EfNCqQRVR9.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797465266.117541,
+  "queuedAt": 1797465177.72939,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "To test its new building designs, Lisbon called in marching soldiers. Why?\n\nAn earthquake, a tsunami, then fires: Lisbon, 1755. The rebuilding came with wooden frames and a very unusual test. Which do you think is harder to rebuild: a city, or a sense of safety?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#lisbonearthquake #lisbon #portugalhistory #pombal #hiddenhistory\n\nCredits:\nmusic \"Gaining Steam\" by Jesse Keller (BY 3.0, https://creativecommons.org/licenses/by/3.0/) https://www.jamendo.com/track/1540837\nimage \"Alfama, Panteao Nacional\" by frans16611 (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/8473570@N02/10251171175\nimage \"Ruins of the Carmo Convent, now the Carmo Archaeological Museum, in Lisbon, 20250604 1543 9327\" by Jakub Hałun (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://commons.wikimedia.org/w/index.php?curid=192419756\nimage \"d9e1501e-7cae-45d6-a5b3-ce57f5b85222\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/5956595/free-public-domain-cc0-photo\nimage \"Portrait de Sébastien-Joze de Carvalho e Mello, côte d 'Oeyras, marquis de Pombal PK-P-126.105\" by Beauvarlet, Jacques Firmin (1731-1797) (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://commons.wikimedia.org/w/index.php?curid=99198636\nimage \"Vanity Fair: Military Navy; 'La\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/12554655/image-person-cartoon-art\nimage \"<div class='fn'> <div style='font-size:0.9em;display:inline-block;'>French: <div style='display:inline-block' dir='ltr' lang='fr'><i>Portrait de Voltaire (1694-1778) en 1718 <span class='mw-valign-text-top' typeof='mw:File/Frameless'><a href='https://www.wikidata.org/wiki/Q104371244#P1476' title='Edit this at Wikidata'><img alt='Edit this at Wikidata' src='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/10px-OOjs_UI_icon_edit-ltr-progressive.svg.png' decoding='async' width='10' height='10' class='mw-fi",
+      "channel": "florah_vista",
+      "date": "2026-12-19T17:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "20:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxqserhq0004tlx13iiu5u3h"
+        }
+      ],
+      "scheduledAt": 1797465265.927147,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "On 1 November 1755, an earthquake, a tsunami and fires destroyed much of Lisbon, and the rebuilding led to designs tested by marching soldiers. Watch more Hidden History on the channel next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#lisbonearthquake #lisbon #portugalhistory #pombal #hiddenhistory #Shorts\n\nCredits:\nmusic \"Gaining Steam\" by Jesse Keller (BY 3.0, https://creativecommons.org/licenses/by/3.0/) https://www.jamendo.com/track/1540837\nimage \"Alfama, Panteao Nacional\" by frans16611 (BY 2.0, https://creativecommons.org/licenses/by/2.0/) https://www.flickr.com/photos/8473570@N02/10251171175\nimage \"Ruins of the Carmo Convent, now the Carmo Archaeological Museum, in Lisbon, 20250604 1543 9327\" by Jakub Hałun (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://commons.wikimedia.org/w/index.php?curid=192419756\nimage \"d9e1501e-7cae-45d6-a5b3-ce57f5b85222\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/5956595/free-public-domain-cc0-photo\nimage \"Portrait de Sébastien-Joze de Carvalho e Mello, côte d 'Oeyras, marquis de Pombal PK-P-126.105\" by Beauvarlet, Jacques Firmin (1731-1797) (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://commons.wikimedia.org/w/index.php?curid=99198636\nimage \"Vanity Fair: Military Navy; 'La\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/12554655/image-person-cartoon-art\nimage \"<div class='fn'> <div style='font-size:0.9em;display:inline-block;'>French: <div style='display:inline-block' dir='ltr' lang='fr'><i>Portrait de Voltaire (1694-1778) en 1718 <span class='mw-valign-text-top' typeof='mw:File/Frameless'><a href='https://www.wikidata.org/wiki/Q104371244#P1476' title='Edit this at Wikidata'><img alt='Edit this at Wikidata' src='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/10px-OOjs_UI_icon_edit-ltr-progressive.svg.png' decoding='async' width='10' height='10' class='mw-file-element' srcset='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/15px-OOjs_UI_icon_edit-ltr-progressive.svg.png 1.5x, https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png 2x' data-file-width='20' data-file-height='20'></a></span></i></div></div><br><div style='font-weight:bold;display:inline-block;'><div style='display:inline-block' dir='ltr' lang='en'><i>Voltaire the age of twenty-four (?)</i></div></div><div style='display: none;'>title QS:P1476,fr:'Portrait de Voltaire (1694-1778) en 1718 <span class='mw-valign-text-top' typeof='mw:File/Frameless'><a href='https://www.wikidata.org/wiki/Q104371244#P1476' title='Edit this at Wikidata'><img alt='Edit this at Wikidata' src='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/10px-OOjs_UI_icon_edit-ltr-progressive.svg.png' decoding='async' width='10' height='10' class='mw-file-element' srcset='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/15px-OOjs_UI_icon_edit-ltr-progressive.svg.png 1.5x, https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png 2x' data-file-width='20' data-file-height='20'></a></span>'</div> <div style='display: none;'>label QS:Lfr,'Portrait de Voltaire (1694-1778) en 1718 <span class='mw-valign-text-top' typeof='mw:File/Frameless'><a href='https://www.wikidata.org/wiki/Q104371244#P1476' title='Edit this at Wikidata'><img alt='Edit this at Wikidata' src='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/10px-OOjs_UI_icon_edit-ltr-progressive.svg.png' decoding='async' width='10' height='10' class='mw-file-element' srcset='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/15px-OOjs_UI_icon_edit-ltr-progressive.svg.png 1.5x, https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png 2x' data-file-width='20' data-file-height='20'></a></span>'</div> <div style='display: none;'>label QS:Len,'Voltaire the age of twenty-four (?)'</div></div>\" by Nicolas de Largillière (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/deed.en/) https://commons.wikimedia.org/w/index.php?curid=98222039",
+      "channel": "@the-templars",
+      "date": "2026-12-21T15:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "18:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxqsero30005tlx13vghxedy"
+        }
+      ],
+      "scheduledAt": 1797465266.117494,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "lisbon earthquake",
+            "value": "lisbon earthquake"
+          },
+          {
+            "label": "1755 lisbon earthquake",
+            "value": "1755 lisbon earthquake"
+          },
+          {
+            "label": "marquis of pombal",
+            "value": "marquis of pombal"
+          },
+          {
+            "label": "portugal history",
+            "value": "portugal history"
+          },
+          {
+            "label": "voltaire",
+            "value": "voltaire"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "lisbonearthquake",
+            "value": "lisbonearthquake"
+          },
+          {
+            "label": "lisbon",
+            "value": "lisbon"
+          },
+          {
+            "label": "portugalhistory",
+            "value": "portugalhistory"
+          },
+          {
+            "label": "pombal",
+            "value": "pombal"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Lisbon 1755: Shaken, Drowned and Burned in One Disaster #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
