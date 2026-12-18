@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "d3ce0e8f-5aa9-4d37-8454-e8575a5bcd3f",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/C6ZzGye8Qo.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "bb91611a-20bc-4e92-b090-9974d8a4eaed",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Y2gGPBEZgF.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797464060.913915,
+  "queuedAt": 1797463970.967688,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "The first text message ever sent said Merry Christmas. So why was there no reply?\n\nIt went from a computer to a phone on 3 December 1992. The phone could receive the greeting, but had no way to type one back. Who would get your very first Christmas text?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#techhistory #sms #textmessage #christmas #EverydayTechMagic\n\nCredits:\nmusic \"Fantastic World by WinnieTheMoog\" by WinnieTheMoog (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://commons.wikimedia.org/w/index.php?curid=97488520\nimage \"Free blur Christmas light image\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/5912411/photo-image-background-christmas-light\nimage \"Volksempfänger VE 301 Dyn (in\" by rijksmuseum (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/13742925/volksempfanger-301-dyn-in-after-1938-philips\nimage \"Books Magazines\" by Marcin Czaja (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/books-magazines-FSNR47RARE\nimage \"Christmas Tree\" by Kelly Ishmael (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/christmas-tree-UEMQ0CAHBW\nimage \"Classic phone png sticker, transparent\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6772709/png-sticker-vintage\nimage \"892742ad-ae30-42c3-8d44-e8f10fb8e102\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6057796/free-public-domain-cc0-photo\nimage \"Black Portrait\" by Kristin Hardwick (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/black-portrait-QDJ7CS2UXC\nimage \"Christmas Gift\" by Travel Photographer (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/christmas-gift-GNXBJ84IKJ",
+      "channel": "_festomanolo",
+      "date": "2026-12-20T16:45:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:45 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxqroxmg0003tlx140dqy9k7"
+        }
+      ],
+      "scheduledAt": 1797464060.91389,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
