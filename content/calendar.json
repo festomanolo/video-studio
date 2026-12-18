@@ -2230,6 +2230,7 @@
       "topic": "The first digital camera was a heavy box with tiny pictures"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-21",
       "engine": "studio",
