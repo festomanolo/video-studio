@@ -2243,6 +2243,8 @@
       "output": "projects/mix-12211200-quiz-capital-cities-that/out/mix-12211200-quiz-capital-cities-that.mp4",
       "planned": true,
       "project": "mix-12211200-quiz-capital-cities-that",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Quiz: capital cities that trick everyone"
