@@ -1,0 +1,41 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "antarctic ice sea",
+  "caption": "The ice took the ship, but all 28 men of the Endurance survived. Could you have kept your hope out there? #endurance #shackleton #antarctica #hiddenhistory",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12212100-endurance-the-ship-the",
+  "mode": "trend",
+  "music": {
+    "query": "calm cinematic ambient strings",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Their ship was crushed by ice, and all 28 men still survived.",
+      "visual": {
+        "bgQuery": "ship in sea ice",
+        "emoji": "🧊",
+        "text": "Ship Crushed. All 28 Survived.",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "In 1914, Ernest Shackleton's Antarctic expedition set out aboard the Endurance. Then the ice closed in.",
+      "visual": {
+        "bgQuery": "antarctic sailing ship",
+        "label": "HIDDEN HISTORY · 1914",
+        "text": "Shackleton sets out on the Endurance",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "In early 1915, she was trapped in the Weddell Sea. The ice crushed her, and in November, she sank.",
+      "visual": {
+        "bgQuery": "antarctic pack ice",
+        "label": "WEDDELL SEA · 1915",
+        "text": "Trapped, crushed, then gone",
+        "type": "fact"
+      }
