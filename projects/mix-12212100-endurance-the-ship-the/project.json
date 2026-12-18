@@ -81,3 +81,45 @@
       "say": "Their ship stayed lost until March 2022. The wreck lay about 3,000 metres down, remarkably well preserved.",
       "visual": {
         "bgQuery": "deep ocean water",
+        "label": "FOUND · MARCH 2022",
+        "text": "About 3,000 m deep, remarkably preserved",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "And that famous newspaper ad for the crew? No original has ever been found. So why do we still quote it?",
+      "visual": {
+        "bgQuery": "old newspaper",
+        "label": "OFTEN QUOTED, UNPROVEN",
+        "text": "The famous crew ad: no original found",
+        "type": "fact"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Drifting ice, lifeboats, then a small boat sent about 1,300 km for help.\nThe wreck stayed lost until March 2022.\nCould you have kept your hope out there?",
+    "hashtags": [
+      "#shackleton",
+      "#endurance",
+      "#antarctica",
+      "#shipwreck",
+      "#hiddenhistory"
+    ],
+    "hook": "The ice swallowed their ship. So how did all 28 men of the Endurance survive?",
+    "ytDescription": "Shackleton's ship Endurance sank in the Weddell Sea in 1915, and all 28 of its men survived. Watch more Hidden History stories next.",
+    "ytTags": [
+      "endurance shipwreck",
+      "ernest shackleton",
+      "antarctic expedition",
+      "james caird",
+      "hidden history"
+    ],
+    "ytTitle": "Endurance: Crushed by Ice, Yet All 28 Men Survived"
+  },
+  "style": "cinematic",
+  "theme": "ocean",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
