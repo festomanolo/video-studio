@@ -2062,6 +2062,8 @@
       "output": "projects/tech-12210730-how-your-phone-knows/out/tech-12210730-how-your-phone-knows.mp4",
       "planned": true,
       "project": "tech-12210730-how-your-phone-knows",
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How your phone knows which way is up"
