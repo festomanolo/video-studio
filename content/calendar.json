@@ -2240,6 +2240,7 @@
       "hook": "The capital of Australia is not Sydney. Can you name it?",
       "id": "c0120",
       "job": "j1a28af7d343",
+      "output": "projects/mix-12211200-quiz-capital-cities-that/out/mix-12211200-quiz-capital-cities-that.mp4",
       "planned": true,
       "project": "mix-12211200-quiz-capital-cities-that",
       "slot": "12:00",
