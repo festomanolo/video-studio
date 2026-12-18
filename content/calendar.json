@@ -1754,6 +1754,7 @@
       "topic": "Quiz recap: this week's everyday tech magic"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-20",
       "engine": "studio",
