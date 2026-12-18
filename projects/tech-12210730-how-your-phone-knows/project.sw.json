@@ -1,0 +1,180 @@
+{
+  "caption": "How your phone knows which way is up. #smartphone #howitworks #sensors #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12210730-how-your-phone-knows-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "calm curious electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Geuza simu yako ubavuni, na kizito kidogo ndani yake kinasogea.",
+      "visual": {
+        "bgQuery": "phone in hand",
+        "kicker": "NDANI YA SIMU YAKO",
+        "subtitle": "Igeuze ubavuni",
+        "title": "Kizito Kinasogea Ndani",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Skrini inajuaje? Kuna kihisi kwenye chip, kinaitwa accelerometer.",
+      "visual": {
+        "bgQuery": "computer chip",
+        "nodes": [
+          {
+            "cue": "Skrini",
+            "id": "screen",
+            "label": "Skrini Yako",
+            "sub": "igeuke lini?"
+          },
+          {
+            "cue": "chip",
+            "id": "chip",
+            "label": "Accelerometer",
+            "sub": "kihisi kidogo kwenye chip"
+          }
+        ],
+        "title": "Inajuaje?",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Ndani yake, kizito kidogo kimeshikwa na springi, kama mpira kwenye raba.",
+      "visual": {
+        "bgQuery": "metal spring",
+        "items": [
+          {
+            "cue": "kizito",
+            "icon": "⚪",
+            "text": "Kizito kidogo sana"
+          },
+          {
+            "cue": "springi",
+            "icon": "➰",
+            "text": "Kimeshikwa na springi"
+          }
+        ],
+        "title": "Kama Mpira Kwenye Raba",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Ukiinamisha simu, mvuto wa dunia unaupeleka mpira huo upande mwingine.",
+      "visual": {
+        "bgQuery": "tilted smartphone",
+        "nodes": [
+          {
+            "cue": "Ukiinamisha",
+            "id": "tip",
+            "label": "Unaiinamisha",
+            "sub": "simu inageuka"
+          },
+          {
+            "cue": "mvuto",
+            "id": "gravity",
+            "label": "Mvuto Wa Dunia",
+            "sub": "bado unavuta chini"
+          },
+          {
+            "cue": "mpira",
+            "id": "ball",
+            "label": "Kizito Kinasogea",
+            "sub": "kidogo tu"
+          }
+        ],
+        "title": "Mvuto Unakivuta",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Chip inapima kusogea huko kama mabadiliko madogo ya umeme.",
+      "visual": {
+        "bgQuery": "circuit board",
+        "nodes": [
+          {
+            "cue": "kusogea",
+            "id": "shift",
+            "label": "Kusogea Kidogo",
+            "sub": "kizito kinahama"
+          },
+          {
+            "cue": "umeme",
+            "id": "signal",
+            "label": "Mabadiliko Ya Umeme",
+            "sub": "chip inayapima"
+          }
+        ],
+        "title": "Mwendo Unakuwa Ishara",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Sasa inajua kama iko wima au ubavuni, na inageuza skrini.",
+      "visual": {
+        "bgQuery": "watching phone video",
+        "items": [
+          {
+            "cue": "wima",
+            "icon": "📱",
+            "text": "Wima: skrini ndefu"
+          },
+          {
+            "cue": "ubavuni",
+            "icon": "↔️",
+            "text": "Ubavuni: skrini pana"
+          },
+          {
+            "cue": "inageuza",
+            "icon": "🔄",
+            "text": "Skrini inageuka"
+          }
+        ],
+        "title": "Juu Ni Wapi?",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kihisi cha aina hiyo husaidia hata kuhesabu hatua unazotembea.",
+      "visual": {
+        "bgQuery": "walking shoes",
+        "kicker": "KAZI NYINGINE",
+        "subtitle": "Kihisi cha aina hiyo hiyo",
+        "title": "Husaidia Kuhesabu Hatua",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Vitu vidogo vinaweza kufichua mambo makubwa. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "city night lights",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Vidogo Lakini Vya Ajabu",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kizito kidogo kwenye springi husaidia simu yako kujua chini ni wapi.\nNdiyo maana skrini inajua wakati wa kugeuka.\nWewe huwa umewasha au umezima auto-rotate?",
+    "hashtags": [
+      "#simu",
+      "#teknolojia",
+      "#inavyofanyakazi",
+      "#accelerometer",
+      "#jifunze"
+    ],
+    "hook": "Geuza simu ubavuni na kizito kidogo ndani yake kinasogea. Unajua kwa nini?"
+  },
+  "style": "glow",
+  "theme": "ocean",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
