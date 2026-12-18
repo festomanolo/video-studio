@@ -1,0 +1,144 @@
+{
+  "caption": "Most rockets were thrown away. Then one flew back and landed. #spacex #falcon9 #rockets #spacefacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12211930-the-rocket-that-came",
+  "mode": "explainer",
+  "music": {
+    "query": "uplifting space ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "hold": 0.4,
+      "say": "For decades, most rockets were thrown away after one flight.",
+      "visual": {
+        "bgQuery": "rocket launch",
+        "kicker": "Used once",
+        "title": "Rockets were thrown away",
+        "type": "title"
+      }
+    },
+    {
+      "hold": 0.4,
+      "say": "Imagine scrapping a bus after just one trip into town.",
+      "visual": {
+        "bgQuery": "old bus",
+        "nodes": [
+          {
+            "cue": "bus",
+            "id": "a",
+            "label": "One bus"
+          },
+          {
+            "cue": "trip",
+            "id": "b",
+            "label": "One trip"
+          },
+          {
+            "cue": "town",
+            "id": "c",
+            "label": "Scrapped"
+          }
+        ],
+        "title": "Like a one-trip bus",
+        "type": "diagram"
+      }
+    },
+    {
+      "hold": 0.4,
+      "say": "Then, on the twenty first of December, twenty fifteen, a Falcon nine launched.",
+      "visual": {
+        "bgQuery": "rocket liftoff",
+        "label": "21 December: Falcon 9 lifts off",
+        "sub": "A SpaceX rocket",
+        "type": "stat",
+        "value": "2015"
+      }
+    },
+    {
+      "hold": 0.4,
+      "say": "It sent satellites towards orbit, but then its big bottom part flew back.",
+      "visual": {
+        "bgQuery": "satellite in orbit",
+        "nodes": [
+          {
+            "cue": "satellites",
+            "id": "a",
+            "label": "Satellites head up"
+          },
+          {
+            "cue": "bottom",
+            "id": "b",
+            "label": "Bottom part"
+          },
+          {
+            "cue": "flew",
+            "id": "c",
+            "label": "Flies back"
+          }
+        ],
+        "title": "Then came the twist",
+        "type": "diagram"
+      }
+    },
+    {
+      "hold": 0.4,
+      "say": "It landed upright at Cape Canaveral, Florida, a first for any orbital mission.",
+      "visual": {
+        "bgQuery": "Cape Canaveral",
+        "kicker": "Cape Canaveral, Florida",
+        "preset": "globe",
+        "title": "It landed upright",
+        "type": "scene3d"
+      }
+    },
+    {
+      "hold": 0.4,
+      "say": "In March twenty seventeen, SpaceX flew a used one again. Reuse can cut costs.",
+      "visual": {
+        "bgQuery": "rocket engine",
+        "items": [
+          {
+            "cue": "March",
+            "text": "March 2017: flown again"
+          },
+          {
+            "cue": "used",
+            "text": "A used bottom part"
+          },
+          {
+            "cue": "Reuse",
+            "text": "Space trips can get cheaper"
+          }
+        ],
+        "title": "Keep the bus",
+        "type": "bullets"
+      }
+    },
+    {
+      "hold": 0.4,
+      "say": "So remember, what looks impossible today can one day become routine.",
+      "visual": {
+        "bgQuery": "night sky stars",
+        "kicker": "Remember",
+        "title": "Impossible can become routine",
+        "type": "title"
+      }
+    },
+    {
+      "hold": 1.4,
+      "say": "Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "rocket launch",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Impossible can become routine",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "A Falcon 9's big bottom part came back on 21 December 2015.\nReusing rockets can make trips to space cheaper.\nWhat seems impossible today that you think will become normal?",
+    "card": {
+      "bottom": "In 2015, a Falcon 9's bottom part landed upright in Florida.",
+      "top": "Rockets were thrown away. Then one flew back."
