@@ -2045,6 +2045,22 @@
       "resume": null,
       "retryAfter": null,
       "slot": "21:00",
+      "status": "ready",
+      "topic": "The Lisbon earthquake of 1755"
+    },
+    {
+      "channel": "tech",
+      "date": "2026-12-21",
+      "engine": "studio",
+      "error": null,
+      "facts": "Phones contain an accelerometer, a tiny sensor on a chip. Inside it is a microscopic mass held on tiny springs. Gravity and movement shift the mass slightly, and the chip measures that shift as an electrical change. From the direction of gravity the phone knows whether it is upright or sideways, and rotates the screen. The same kind of sensor helps count your steps.",
+      "format": "how it works",
+      "hook": "Turn your phone sideways, and a tiny weight inside it moves.",
+      "id": "c0106",
+      "job": "j1a28af6e825",
+      "planned": true,
+      "project": "tech-12210730-how-your-phone-knows",
+      "slot": "07:30",
       "status": "making",
       "topic": "The Lisbon earthquake of 1755"
     }
