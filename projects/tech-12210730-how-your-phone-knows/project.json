@@ -1,0 +1,336 @@
+{
+  "caption": "How your phone knows which way is up. #smartphone #howitworks #sensors #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12210730-how-your-phone-knows",
+  "mode": "explainer",
+  "music": {
+    "query": "calm curious electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Turn your phone sideways, and a tiny weight inside it moves.",
+      "visual": {
+        "bgQuery": "phone in hand",
+        "kicker": "INSIDE YOUR PHONE",
+        "subtitle": "Turn it sideways",
+        "title": "A Weight Moves Inside",
+        "type": "title"
+      }
+    },
+    {
+      "say": "How does your screen notice? A sensor on a chip, called an accelerometer.",
+      "visual": {
+        "bgQuery": "computer chip",
+        "nodes": [
+          {
+            "cue": "screen",
+            "id": "screen",
+            "label": "Your Screen",
+            "sub": "when should it turn?"
+          },
+          {
+            "cue": "chip",
+            "id": "chip",
+            "label": "Accelerometer",
+            "sub": "a tiny sensor on a chip"
+          }
+        ],
+        "title": "How Does It Know?",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Inside, a tiny weight sits on springs, like a ball on elastic.",
+      "visual": {
+        "bgQuery": "metal spring",
+        "items": [
+          {
+            "cue": "weight",
+            "icon": "⚪",
+            "text": "A microscopic weight"
+          },
+          {
+            "cue": "springs",
+            "icon": "➰",
+            "text": "Held on tiny springs"
+          }
+        ],
+        "title": "Like A Ball On Elastic",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Tip your phone, and gravity pulls that little ball a different way.",
+      "visual": {
+        "bgQuery": "tilted smartphone",
+        "nodes": [
+          {
+            "cue": "Tip",
+            "id": "tip",
+            "label": "You Tip It",
+            "sub": "the phone turns"
+          },
+          {
+            "cue": "gravity",
+            "id": "gravity",
+            "label": "Gravity",
+            "sub": "still pulls down"
+          },
+          {
+            "cue": "ball",
+            "id": "ball",
+            "label": "Weight Shifts",
+            "sub": "just slightly"
+          }
+        ],
+        "title": "Gravity Pulls It",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "The chip measures that small shift as an electrical change.",
+      "visual": {
+        "bgQuery": "circuit board",
+        "nodes": [
+          {
+            "cue": "shift",
+            "id": "shift",
+            "label": "Small Shift",
+            "sub": "the weight moves"
+          },
+          {
+            "cue": "electrical",
+            "id": "signal",
+            "label": "Electrical Change",
+            "sub": "the chip measures it"
+          }
+        ],
+        "title": "Movement Becomes A Signal",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Now it knows upright from sideways, and your screen rotates to match.",
+      "visual": {
+        "bgQuery": "watching phone video",
+        "items": [
+          {
+            "cue": "upright",
+            "icon": "📱",
+            "text": "Upright: tall screen"
+          },
+          {
+            "cue": "sideways",
+            "icon": "↔️",
+            "text": "Sideways: wide screen"
+          },
+          {
+            "cue": "rotates",
+            "icon": "🔄",
+            "text": "The screen rotates"
+          }
+        ],
+        "title": "Which Way Is Up?",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "The same kind of sensor even helps count your steps.",
+      "visual": {
+        "bgQuery": "walking shoes",
+        "kicker": "ONE MORE TRICK",
+        "subtitle": "The same kind of sensor",
+        "title": "It Helps Count Steps",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Small things can reveal big ones. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "city night lights",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Small Things, Big Magic",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "A tiny weight on tiny springs helps your phone tell which way is down.\nThat is how your screen knows when to turn.\nDo you keep auto-rotate on or off?",
+    "card": {
+      "bottom": "That small shift is how your screen knows when to rotate.",
+      "top": "Turn your phone sideways and a tiny weight inside it moves"
+    },
+    "hashtags": [
+      "#smartphone",
+      "#howitworks",
+      "#accelerometer",
+      "#sensors",
+      "#everydaytech"
+    ],
+    "hook": "Turn your phone sideways and a tiny weight inside it moves. Can you guess why?",
+    "ytDescription": "A tiny weight on springs inside a chip shifts as you turn your phone, and that tells the screen to rotate. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "how phones work",
+      "accelerometer",
+      "auto rotate",
+      "phone sensors",
+      "everyday tech"
+    ],
+    "ytTitle": "How Your Phone Knows Which Way Is Up"
+  },
+  "style": "glow",
+  "theme": "ocean",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Geuza simu yako ubavuni, na kizito kidogo ndani yake kinasogea.",
+          "visual": {
+            "kicker": "NDANI YA SIMU YAKO",
+            "subtitle": "Igeuze ubavuni",
+            "title": "Kizito Kinasogea Ndani"
+          }
+        },
+        {
+          "say": "Skrini inajuaje? Kuna kihisi kwenye chip, kinaitwa accelerometer.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Skrini",
+                "id": "screen",
+                "label": "Skrini Yako",
+                "sub": "igeuke lini?"
+              },
+              {
+                "cue": "chip",
+                "id": "chip",
+                "label": "Accelerometer",
+                "sub": "kihisi kidogo kwenye chip"
+              }
+            ],
+            "title": "Inajuaje?"
+          }
+        },
+        {
+          "say": "Ndani yake, kizito kidogo kimeshikwa na springi, kama mpira kwenye raba.",
+          "visual": {
+            "items": [
+              {
+                "cue": "kizito",
+                "icon": "⚪",
+                "text": "Kizito kidogo sana"
+              },
+              {
+                "cue": "springi",
+                "icon": "➰",
+                "text": "Kimeshikwa na springi"
+              }
+            ],
+            "title": "Kama Mpira Kwenye Raba"
+          }
+        },
+        {
+          "say": "Ukiinamisha simu, mvuto wa dunia unaupeleka mpira huo upande mwingine.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Ukiinamisha",
+                "id": "tip",
+                "label": "Unaiinamisha",
+                "sub": "simu inageuka"
+              },
+              {
+                "cue": "mvuto",
+                "id": "gravity",
+                "label": "Mvuto Wa Dunia",
+                "sub": "bado unavuta chini"
+              },
+              {
+                "cue": "mpira",
+                "id": "ball",
+                "label": "Kizito Kinasogea",
+                "sub": "kidogo tu"
+              }
+            ],
+            "title": "Mvuto Unakivuta"
+          }
+        },
+        {
+          "say": "Chip inapima kusogea huko kama mabadiliko madogo ya umeme.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "kusogea",
+                "id": "shift",
+                "label": "Kusogea Kidogo",
+                "sub": "kizito kinahama"
+              },
+              {
+                "cue": "umeme",
+                "id": "signal",
+                "label": "Mabadiliko Ya Umeme",
+                "sub": "chip inayapima"
+              }
+            ],
+            "title": "Mwendo Unakuwa Ishara"
+          }
+        },
+        {
+          "say": "Sasa inajua kama iko wima au ubavuni, na inageuza skrini.",
+          "visual": {
+            "items": [
+              {
+                "cue": "wima",
+                "icon": "📱",
+                "text": "Wima: skrini ndefu"
+              },
+              {
+                "cue": "ubavuni",
+                "icon": "↔️",
+                "text": "Ubavuni: skrini pana"
+              },
+              {
+                "cue": "inageuza",
+                "icon": "🔄",
+                "text": "Skrini inageuka"
+              }
+            ],
+            "title": "Juu Ni Wapi?"
+          }
+        },
+        {
+          "say": "Kihisi cha aina hiyo husaidia hata kuhesabu hatua unazotembea.",
+          "visual": {
+            "kicker": "KAZI NYINGINE",
+            "subtitle": "Kihisi cha aina hiyo hiyo",
+            "title": "Husaidia Kuhesabu Hatua"
+          }
+        },
+        {
+          "say": "Vitu vidogo vinaweza kufichua mambo makubwa. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Vidogo Lakini Vya Ajabu"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Kizito kidogo kwenye springi husaidia simu yako kujua chini ni wapi.\nNdiyo maana skrini inajua wakati wa kugeuka.\nWewe huwa umewasha au umezima auto-rotate?",
+        "hashtags": [
+          "#simu",
+          "#teknolojia",
+          "#inavyofanyakazi",
+          "#accelerometer",
+          "#jifunze"
+        ],
+        "hook": "Geuza simu ubavuni na kizito kidogo ndani yake kinasogea. Unajua kwa nini?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
