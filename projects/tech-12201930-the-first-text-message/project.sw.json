@@ -1,0 +1,145 @@
+{
+  "caption": "The first text message said Merry Christmas. #techhistory #sms #christmas #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12201930-the-first-text-message-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "gentle christmas bells",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Ujumbe wa kwanza kabisa wa simu ulikuwa salamu za Krismasi.",
+      "visual": {
+        "bgQuery": "christmas lights",
+        "kicker": "HISTORIA YA TEKNOLOJIA",
+        "subtitle": "Ulikuwa salamu za Krismasi",
+        "title": "Ujumbe Wa Kwanza",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Ulitumwa tarehe tatu Desemba, mwaka elfu moja mia tisa tisini na mbili.",
+      "visual": {
+        "bgQuery": "old computer",
+        "label": "3 Desemba",
+        "sub": "ujumbe mfupi wa kwanza wa SMS",
+        "type": "stat",
+        "value": "1992"
+      }
+    },
+    {
+      "say": "Mhandisi Neil Papworth aliutuma kutoka kompyuta kwenda simu ya Richard Jarvis.",
+      "visual": {
+        "bgQuery": "computer keyboard",
+        "nodes": [
+          {
+            "cue": "kompyuta",
+            "id": "pc",
+            "label": "Kompyuta",
+            "sub": "Neil Papworth, mhandisi"
+          },
+          {
+            "cue": "simu",
+            "id": "phone",
+            "label": "Simu",
+            "sub": "Richard Jarvis, Vodafone"
+          }
+        ],
+        "title": "Kompyuta Hadi Simu",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Ujumbe ulisema Merry Christmas. Je, yeye alijibu nini?",
+      "visual": {
+        "bgQuery": "christmas tree",
+        "kicker": "UJUMBE WENYEWE",
+        "subtitle": "Je, alijibu nini?",
+        "title": "Merry Christmas",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Hakujibu. Simu yake iliweza kupokea ujumbe, lakini haikuwa na njia ya kuandika.",
+      "visual": {
+        "bgQuery": "old mobile phone",
+        "items": [
+          {
+            "cue": "kupokea",
+            "icon": "📩",
+            "text": "Iliweza kupokea"
+          },
+          {
+            "cue": "kuandika",
+            "icon": "🚫",
+            "text": "Haikuweza kuandika jibu"
+          }
+        ],
+        "title": "Hakuna Jibu",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Ilikuwa kama sanduku la barua: barua zinaingia, lakini hazitoki.",
+      "visual": {
+        "bgQuery": "letterbox",
+        "items": [
+          {
+            "cue": "zinaingia",
+            "icon": "📬",
+            "text": "Ujumbe unaingia"
+          },
+          {
+            "cue": "hazitoki",
+            "icon": "✋",
+            "text": "Hakuna unaotoka"
+          }
+        ],
+        "title": "Kama Sanduku La Barua",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Na ujumbe wa SMS ni mfupi: unabeba herufi mia moja na sitini tu.",
+      "visual": {
+        "bgQuery": "texting smartphone",
+        "label": "herufi kwenye SMS moja",
+        "sub": "herufi, nafasi na alama",
+        "type": "stat",
+        "value": "160"
+      }
+    },
+    {
+      "say": "Vitu vinavyobadilisha dunia vinaweza kuanza na salamu. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "christmas gift",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Ilianza Na Salamu",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Ulitoka kwenye kompyuta kwenda kwenye simu tarehe 3 Desemba 1992.\nSimu iliweza kupokea salamu, lakini haikuwa na njia ya kuandika jibu.\nWewe ungemtumia nani SMS yako ya kwanza ya Krismasi?",
+    "hashtags": [
+      "#historiayateknolojia",
+      "#sms",
+      "#krismasi",
+      "#teknolojia",
+      "#jifunze"
+    ],
+    "hook": "Ujumbe wa kwanza wa simu ulisema Merry Christmas. Kwa nini haukujibiwa?"
+  },
+  "style": "bold",
+  "theme": "cream",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
