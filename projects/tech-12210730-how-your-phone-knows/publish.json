@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "fe7d5270-cac3-446c-8b26-5561b78b7a57",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/jI4uNcIJAo.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "aecef04a-def9-4109-97b4-93b39d93129e",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/tBunLTYslg.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797630829.728903,
+  "queuedAt": 1797630751.263848,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "Turn your phone sideways and a tiny weight inside it moves. Can you guess why?\n\nA tiny weight on tiny springs helps your phone tell which way is down. That is how your screen knows when to turn. Do you keep auto-rotate on or off?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#smartphone #howitworks #accelerometer #sensors #EverydayTechMagic\n\nCredits:\nimage \"Phone Hand\" by Design by Matt (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/phone-hand-1FFGX7HQDE\nimage \"Computer chip, technology image\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/11176777/computer-chip-technology-image\nimage \"metal spring coiled copper wires;\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/7455278/metal-spring-coiled-copper-wires-ends-coils-are-cone-shaped\nimage \"Teeth Mural – Tilt. French\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/4025939/photo-image-paper-art-blue\nimage \"Computer chip, technology image\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/11176772/computer-chip-technology-image\nimage \"Computer chip\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/11189213/computer-chip",
+      "channel": "_festomanolo",
+      "date": "2026-12-21T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxtizd1o0000tllhknue2pk4"
+        }
+      ],
+      "scheduledAt": 1797630829.728506,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
