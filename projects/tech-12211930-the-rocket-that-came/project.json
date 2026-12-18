@@ -142,3 +142,147 @@
     "card": {
       "bottom": "In 2015, a Falcon 9's bottom part landed upright in Florida.",
       "top": "Rockets were thrown away. Then one flew back."
+    },
+    "hashtags": [
+      "#falcon9",
+      "#spacex",
+      "#reusablerocket",
+      "#rocketlanding",
+      "#spacefacts"
+    ],
+    "hook": "Rockets used to be thrown away. Then one flew back and landed standing up.",
+    "ytDescription": "In December 2015, the big bottom part of a SpaceX Falcon 9 flew back and landed upright in Florida. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "SpaceX",
+      "Falcon 9",
+      "rocket landing",
+      "reusable rocket",
+      "space explained"
+    ],
+    "ytTitle": "The Rocket That Came Back And Landed Upright"
+  },
+  "style": "bold",
+  "theme": "blueprint",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Kwa miongo mingi, roketi nyingi zilitupwa baada ya safari moja tu.",
+          "visual": {
+            "kicker": "Mara moja tu",
+            "title": "Roketi zilikuwa zinatupwa"
+          }
+        },
+        {
+          "say": "Fikiria unatupa basi baada ya safari moja tu kwenda mjini.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "basi",
+                "id": "a",
+                "label": "Basi moja"
+              },
+              {
+                "cue": "safari",
+                "id": "b",
+                "label": "Safari moja"
+              },
+              {
+                "cue": "mjini",
+                "id": "c",
+                "label": "Linatupwa"
+              }
+            ],
+            "title": "Kama basi la safari moja"
+          }
+        },
+        {
+          "say": "Kisha, tarehe ishirini na moja Desemba, mwaka elfu mbili na kumi na tano, Falcon tisa ikaruka.",
+          "visual": {
+            "label": "21 Desemba: Falcon 9 yaruka",
+            "sub": "Roketi ya SpaceX"
+          }
+        },
+        {
+          "say": "Ilipeleka satelaiti kuelekea angani, kisha sehemu yake kubwa ya chini ikarudi.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "satelaiti",
+                "id": "a",
+                "label": "Satelaiti zaenda juu"
+              },
+              {
+                "cue": "sehemu",
+                "id": "b",
+                "label": "Sehemu ya chini"
+              },
+              {
+                "cue": "ikarudi",
+                "id": "c",
+                "label": "Inarudi"
+              }
+            ],
+            "title": "Kisha maajabu yakaja"
+          }
+        },
+        {
+          "say": "Ikatua wima Cape Canaveral, Florida. Ilikuwa mara ya kwanza kwa safari ya kwenda obiti.",
+          "visual": {
+            "kicker": "Cape Canaveral, Florida",
+            "title": "Ilitua ikiwa wima"
+          }
+        },
+        {
+          "say": "Machi elfu mbili na kumi na saba, SpaceX wakairusha tena iliyotumika. Hii hupunguza gharama.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Machi",
+                "text": "Machi 2017: yaruka tena"
+              },
+              {
+                "cue": "iliyotumika",
+                "text": "Sehemu iliyotumika"
+              },
+              {
+                "cue": "gharama",
+                "text": "Safari za angani kuwa nafuu"
+              }
+            ],
+            "title": "Basi halitupwi"
+          }
+        },
+        {
+          "say": "Kumbuka, kinachoonekana hakiwezekani leo kinaweza siku moja kuwa jambo la kawaida.",
+          "visual": {
+            "kicker": "Kumbuka",
+            "title": "Kisichowezekana huwa kawaida"
+          }
+        },
+        {
+          "say": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Kisichowezekana huwa kawaida"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Sehemu kubwa ya chini ya Falcon 9 ilirudi tarehe 21 Desemba 2015.\nKutumia roketi tena kunaweza kufanya safari za angani kuwa nafuu.\nNi jambo gani linaonekana haliwezekani leo, ila unadhani litakuwa kawaida?",
+        "hashtags": [
+          "#falcon9",
+          "#spacex",
+          "#roketi",
+          "#angani",
+          "#teknolojia"
+        ],
+        "hook": "Roketi zilikuwa zinatupwa. Kisha moja ikarudi na kutua ikiwa imesimama."
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
