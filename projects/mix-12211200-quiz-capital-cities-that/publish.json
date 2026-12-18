@@ -54,3 +54,59 @@
       "settings": {
         "selfDeclaredMadeForKids": "no",
         "tags": [
+          {
+            "label": "capital cities quiz",
+            "value": "capital cities quiz"
+          },
+          {
+            "label": "geography quiz",
+            "value": "geography quiz"
+          },
+          {
+            "label": "world trivia",
+            "value": "world trivia"
+          },
+          {
+            "label": "capital of Australia",
+            "value": "capital of Australia"
+          },
+          {
+            "label": "capital of Tanzania",
+            "value": "capital of Tanzania"
+          },
+          {
+            "label": "guess the capital",
+            "value": "guess the capital"
+          },
+          {
+            "label": "capitalcities",
+            "value": "capitalcities"
+          },
+          {
+            "label": "geographyquiz",
+            "value": "geographyquiz"
+          },
+          {
+            "label": "worldtrivia",
+            "value": "worldtrivia"
+          },
+          {
+            "label": "quiztime",
+            "value": "quiztime"
+          },
+          {
+            "label": "testyourknowledge",
+            "value": "testyourknowledge"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "5 Capital Cities That Trick People: Can You Name Them All? #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
