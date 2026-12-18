@@ -1767,6 +1767,8 @@
       "output": "projects/tech-12201930-the-first-text-message/out/tech-12201930-the-first-text-message.mp4",
       "planned": true,
       "project": "tech-12201930-the-first-text-message",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "The first text message said Merry Christmas"
