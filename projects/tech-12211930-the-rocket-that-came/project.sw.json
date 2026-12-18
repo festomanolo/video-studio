@@ -1,0 +1,161 @@
+{
+  "caption": "Most rockets were thrown away. Then one flew back and landed. #spacex #falcon9 #rockets #spacefacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12211930-the-rocket-that-came-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "uplifting space ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "hold": 0.4,
+      "say": "Kwa miongo mingi, roketi nyingi zilitupwa baada ya safari moja tu.",
+      "visual": {
+        "bgQuery": "rocket launch",
+        "kicker": "Mara moja tu",
+        "title": "Roketi zilikuwa zinatupwa",
+        "type": "title"
+      }
+    },
+    {
+      "hold": 0.4,
+      "say": "Fikiria unatupa basi baada ya safari moja tu kwenda mjini.",
+      "visual": {
+        "bgQuery": "old bus",
+        "nodes": [
+          {
+            "cue": "basi",
+            "id": "a",
+            "label": "Basi moja"
+          },
+          {
+            "cue": "safari",
+            "id": "b",
+            "label": "Safari moja"
+          },
+          {
+            "cue": "mjini",
+            "id": "c",
+            "label": "Linatupwa"
+          }
+        ],
+        "title": "Kama basi la safari moja",
+        "type": "diagram"
+      }
+    },
+    {
+      "hold": 0.4,
+      "say": "Kisha, tarehe ishirini na moja Desemba, mwaka elfu mbili na kumi na tano, Falcon tisa ikaruka.",
+      "visual": {
+        "bgQuery": "rocket liftoff",
+        "label": "21 Desemba: Falcon 9 yaruka",
+        "sub": "Roketi ya SpaceX",
+        "type": "stat",
+        "value": "2015"
+      }
+    },
+    {
+      "hold": 0.4,
+      "say": "Ilipeleka satelaiti kuelekea angani, kisha sehemu yake kubwa ya chini ikarudi.",
+      "visual": {
+        "bgQuery": "satellite in orbit",
+        "nodes": [
+          {
+            "cue": "satelaiti",
+            "id": "a",
+            "label": "Satelaiti zaenda juu"
+          },
+          {
+            "cue": "sehemu",
+            "id": "b",
+            "label": "Sehemu ya chini"
+          },
+          {
+            "cue": "ikarudi",
+            "id": "c",
+            "label": "Inarudi"
+          }
+        ],
+        "title": "Kisha maajabu yakaja",
+        "type": "diagram"
+      }
+    },
+    {
+      "hold": 0.4,
+      "say": "Ikatua wima Cape Canaveral, Florida. Ilikuwa mara ya kwanza kwa safari ya kwenda obiti.",
+      "visual": {
+        "bgQuery": "Cape Canaveral",
+        "kicker": "Cape Canaveral, Florida",
+        "preset": "globe",
+        "title": "Ilitua ikiwa wima",
+        "type": "scene3d"
+      }
+    },
+    {
+      "hold": 0.4,
+      "say": "Machi elfu mbili na kumi na saba, SpaceX wakairusha tena iliyotumika. Hii hupunguza gharama.",
+      "visual": {
+        "bgQuery": "rocket engine",
+        "items": [
+          {
+            "cue": "Machi",
+            "text": "Machi 2017: yaruka tena"
+          },
+          {
+            "cue": "iliyotumika",
+            "text": "Sehemu iliyotumika"
+          },
+          {
+            "cue": "gharama",
+            "text": "Safari za angani kuwa nafuu"
+          }
+        ],
+        "title": "Basi halitupwi",
+        "type": "bullets"
+      }
+    },
+    {
+      "hold": 0.4,
+      "say": "Kumbuka, kinachoonekana hakiwezekani leo kinaweza siku moja kuwa jambo la kawaida.",
+      "visual": {
+        "bgQuery": "night sky stars",
+        "kicker": "Kumbuka",
+        "title": "Kisichowezekana huwa kawaida",
+        "type": "title"
+      }
+    },
+    {
+      "hold": 1.4,
+      "say": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "rocket launch",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Kisichowezekana huwa kawaida",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Sehemu kubwa ya chini ya Falcon 9 ilirudi tarehe 21 Desemba 2015.\nKutumia roketi tena kunaweza kufanya safari za angani kuwa nafuu.\nNi jambo gani linaonekana haliwezekani leo, ila unadhani litakuwa kawaida?",
+    "hashtags": [
+      "#falcon9",
+      "#spacex",
+      "#roketi",
+      "#angani",
+      "#teknolojia"
+    ],
+    "hook": "Roketi zilikuwa zinatupwa. Kisha moja ikarudi na kutua ikiwa imesimama."
+  },
+  "style": "bold",
+  "theme": "blueprint",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
