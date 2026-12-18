@@ -2252,6 +2252,8 @@
     {
       "channel": "mix",
       "date": "2026-12-21",
+      "engine": "studio",
+      "error": null,
       "facts": "Ernest Shackleton's Antarctic expedition set out in 1914 on the ship Endurance. In early 1915 the ship became trapped in the ice of the Weddell Sea. The ice crushed it and it sank in November 1915. The 28 men camped on the drifting ice, then reached Elephant Island in lifeboats in April 1916. Shackleton and five others sailed a small lifeboat, the James Caird, about 1,300 kilometres to South Georgia to get help. All the men left on Elephant Island were rescued in August 1916. The wreck was found in March 2022, about 3,000 metres deep, remarkably well preserved. A famous newspaper advertisement for the crew is often quoted, but no original of it has been found. Do not say the whole expedition had no deaths: these facts are only about the 28 men of the Endurance.",
       "format": "mini documentary",
       "hook": "Their ship was crushed by ice, and all 28 men still survived.",
