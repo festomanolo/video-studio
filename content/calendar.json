@@ -2082,6 +2082,8 @@
       "output": "projects/tech-12211930-the-rocket-that-came/out/tech-12211930-the-rocket-that-came.mp4",
       "planned": true,
       "project": "tech-12211930-the-rocket-that-came",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "The rocket that came back and landed"
