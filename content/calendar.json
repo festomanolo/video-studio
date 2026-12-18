@@ -2042,6 +2042,8 @@
       "output": "projects/mix-12202100-the-lisbon-earthquake-of/out/mix-12202100-the-lisbon-earthquake-of.mp4",
       "planned": true,
       "project": "mix-12202100-the-lisbon-earthquake-of",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "The Lisbon earthquake of 1755"
