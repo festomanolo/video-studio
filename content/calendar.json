@@ -2029,6 +2029,7 @@
       "topic": "School jokes that pass the test"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-20",
       "engine": "studio",
