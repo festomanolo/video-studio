@@ -2049,6 +2049,7 @@
       "topic": "The Lisbon earthquake of 1755"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-21",
       "engine": "studio",
