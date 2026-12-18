@@ -170,3 +170,176 @@
     "hashtags": [
       "#wirelesscharging",
       "#induction",
+      "#howitworks",
+      "#smartphone",
+      "#everydaytech"
+    ],
+    "hook": "Your phone can charge with no wire touching its battery. So what carries the power?",
+    "ytDescription": "A coil in the charging pad makes a changing magnetic field, and a coil in your phone turns it into electric current. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "wireless charging",
+      "how wireless charging works",
+      "induction",
+      "Michael Faraday",
+      "everyday tech"
+    ],
+    "ytTitle": "How Can Your Phone Charge Without A Wire?"
+  },
+  "style": "tech",
+  "theme": "aurora",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Simu yako inaweza kuchaji bila waya wowote kugusa betri yake.",
+          "visual": {
+            "kicker": "SIMU YAKO",
+            "subtitle": "Lakini inachaji",
+            "title": "Hakuna Waya Kwenye Betri"
+          }
+        },
+        {
+          "say": "Inawezekanaje? Ndani ya kibao cha kuchajia kuna waya uliozungushwa.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "kibao",
+                "id": "pad",
+                "label": "Kibao Cha Kuchajia",
+                "sub": "chini ya simu yako"
+              },
+              {
+                "cue": "waya",
+                "id": "coil",
+                "label": "Koili Ya Waya",
+                "sub": "waya uliozungushwa"
+              }
+            ],
+            "title": "Ndani Ya Kibao"
+          }
+        },
+        {
+          "say": "Umeme ndani ya waya huo unabadilisha mwelekeo haraka sana, mbele na nyuma.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Umeme",
+                "icon": "⚡",
+                "text": "Umeme ndani ya waya"
+              },
+              {
+                "cue": "unabadilisha",
+                "icon": "🔁",
+                "text": "Unabadili mwelekeo haraka"
+              },
+              {
+                "cue": "mbele",
+                "icon": "↔️",
+                "text": "Mbele na nyuma"
+              }
+            ],
+            "title": "Ndani Ya Waya"
+          }
+        },
+        {
+          "say": "Hilo linaunda nguvu ya sumaku inayobadilika, inayosambaa kama muziki.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Hilo",
+                "id": "coil",
+                "label": "Waya Wa Kibao",
+                "sub": "kama spika"
+              },
+              {
+                "cue": "sumaku",
+                "id": "field",
+                "label": "Nguvu Ya Sumaku",
+                "sub": "inabadilika kila mara"
+              }
+            ],
+            "title": "Haionekani, Kama Muziki"
+          }
+        },
+        {
+          "say": "Waya mwingine ndani ya simu unaipokea, na umeme unaingia kwenye betri.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Waya",
+                "id": "coil",
+                "label": "Waya Wa Simu",
+                "sub": "unaipokea sumaku"
+              },
+              {
+                "cue": "umeme",
+                "id": "current",
+                "label": "Umeme",
+                "sub": "unatengenezwa na sumaku"
+              },
+              {
+                "cue": "betri",
+                "id": "battery",
+                "label": "Betri",
+                "sub": "inajaa chaji"
+              }
+            ],
+            "title": "Simu Yako Inaipokea"
+          }
+        },
+        {
+          "say": "Lakini iweke karibu na sawasawa, na nishati kidogo hupotea kama joto.",
+          "visual": {
+            "items": [
+              {
+                "cue": "karibu",
+                "icon": "📱",
+                "text": "Karibu sana na kibao"
+              },
+              {
+                "cue": "sawasawa",
+                "icon": "🎯",
+                "text": "Ikae sawasawa"
+              },
+              {
+                "cue": "joto",
+                "icon": "🔥",
+                "text": "Nishati kidogo hupotea kama joto"
+              }
+            ],
+            "title": "Kuna Sharti"
+          }
+        },
+        {
+          "say": "Hii inaitwa induction. Michael Faraday aligundua kanuni hiyo mwaka 1831.",
+          "visual": {
+            "label": "Faraday agundua induction",
+            "sub": "Michael Faraday"
+          }
+        },
+        {
+          "say": "Visivyoonekana vinaweza kukupa nguvu. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Haionekani, Lakini Ina Nguvu"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Waya mmoja uko ndani ya kibao, mwingine ndani ya simu yako.\nNguvu ya sumaku inayobadilika inaziunganisha.\nWewe unachaji kwa waya au kwa kibao?",
+        "hashtags": [
+          "#wirelesscharging",
+          "#simu",
+          "#teknolojia",
+          "#inavyofanyakazi",
+          "#jifunze"
+        ],
+        "hook": "Simu yako inaweza kuchaji bila waya kugusa betri. Nini kinabeba umeme?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
