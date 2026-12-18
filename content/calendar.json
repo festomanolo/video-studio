@@ -2091,6 +2091,8 @@
     {
       "channel": "tech",
       "date": "2026-12-22",
+      "engine": "studio",
+      "error": null,
       "facts": "A wireless charging pad has a coil of wire. Electricity that rapidly changes direction in that coil makes a changing magnetic field. A second coil inside the phone sits in that field, and the field creates an electric current in it, which charges the battery. This is called induction; Michael Faraday discovered the principle in 1831. The phone must be very close to the pad and lined up well. Some energy is lost as heat.",
       "format": "how it works",
       "hook": "Your phone can charge without any wire touching its battery.",
