@@ -1,0 +1,172 @@
+{
+  "caption": "How wireless charging works. #wirelesscharging #howitworks #smartphone #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12220730-how-wireless-charging-works",
+  "mode": "explainer",
+  "music": {
+    "query": "calm curious electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Your phone can charge without any wire touching its battery.",
+      "visual": {
+        "bgQuery": "wireless charger phone",
+        "kicker": "YOUR PHONE",
+        "subtitle": "Yet it still charges",
+        "title": "No Wire Touches The Battery",
+        "type": "title"
+      }
+    },
+    {
+      "say": "How? Inside the charging pad hides a coil of wire.",
+      "visual": {
+        "bgQuery": "copper wire coil",
+        "nodes": [
+          {
+            "cue": "pad",
+            "id": "pad",
+            "label": "Charging Pad",
+            "sub": "under your phone"
+          },
+          {
+            "cue": "coil",
+            "id": "coil",
+            "label": "Coil Of Wire",
+            "sub": "wire wound in loops"
+          }
+        ],
+        "title": "Look Inside The Pad",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Electricity in that coil rapidly switches direction, back and forth.",
+      "visual": {
+        "bgQuery": "electric cables",
+        "items": [
+          {
+            "cue": "Electricity",
+            "icon": "⚡",
+            "text": "Electricity in the coil"
+          },
+          {
+            "cue": "switches",
+            "icon": "🔁",
+            "text": "Rapidly switches direction"
+          },
+          {
+            "cue": "back",
+            "icon": "↔️",
+            "text": "Back and forth"
+          }
+        ],
+        "title": "Inside The Coil",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "That makes a changing magnetic field, spreading out like music.",
+      "visual": {
+        "bgQuery": "music speaker",
+        "nodes": [
+          {
+            "cue": "That",
+            "id": "coil",
+            "label": "Pad Coil",
+            "sub": "like a speaker"
+          },
+          {
+            "cue": "magnetic",
+            "id": "field",
+            "label": "Magnetic Field",
+            "sub": "always changing"
+          }
+        ],
+        "title": "Invisible, Like Music",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "A coil inside your phone sits there, and current flows to your battery.",
+      "visual": {
+        "bgQuery": "phone battery",
+        "nodes": [
+          {
+            "cue": "coil",
+            "id": "coil",
+            "label": "Phone Coil",
+            "sub": "sits in the field"
+          },
+          {
+            "cue": "current",
+            "id": "current",
+            "label": "Electric Current",
+            "sub": "made by the field"
+          },
+          {
+            "cue": "battery",
+            "id": "battery",
+            "label": "Battery",
+            "sub": "charges up"
+          }
+        ],
+        "title": "Your Phone Catches It",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "The catch? Keep it close and lined up, and expect some heat.",
+      "visual": {
+        "bgQuery": "phone on charger",
+        "items": [
+          {
+            "cue": "close",
+            "icon": "📱",
+            "text": "Very close to the pad"
+          },
+          {
+            "cue": "lined",
+            "icon": "🎯",
+            "text": "Lined up well"
+          },
+          {
+            "cue": "heat",
+            "icon": "🔥",
+            "text": "Some energy lost as heat"
+          }
+        ],
+        "title": "The Catch",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "This is called induction. Michael Faraday discovered the principle in 1831.",
+      "visual": {
+        "bgQuery": "old science laboratory",
+        "label": "Faraday discovers induction",
+        "sub": "Michael Faraday",
+        "type": "stat",
+        "value": "1831"
+      }
+    },
+    {
+      "say": "Invisible things can power your day. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "city night lights",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Invisible, Yet Powerful",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "One coil sits in the pad, another sits in your phone.\nA changing magnetic field links them.\nDo you charge with a cable or a pad?",
+    "card": {
+      "bottom": "A changing magnetic field creates a current in a coil inside your phone.",
+      "top": "Your phone can charge with no wire touching its battery"
+    },
+    "hashtags": [
+      "#wirelesscharging",
+      "#induction",
