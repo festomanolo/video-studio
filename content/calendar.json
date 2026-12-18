@@ -2097,6 +2097,7 @@
       "format": "how it works",
       "hook": "Your phone can charge without any wire touching its battery.",
       "id": "c0108",
+      "job": "j1a28b6f612c",
       "planned": true,
       "slot": "07:30",
       "status": "planned",
