@@ -39,3 +39,45 @@
         "text": "Trapped, crushed, then gone",
         "type": "fact"
       }
+    },
+    {
+      "say": "Now the 28 men were camping on ice that drifted. Their way off it was the lifeboats.",
+      "visual": {
+        "bgQuery": "ice floe",
+        "label": "NO SHIP",
+        "text": "Camped on drifting ice",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "In April 1916, they reached Elephant Island. Solid ground at last, but they still needed help.",
+      "visual": {
+        "bgQuery": "Elephant Island Antarctica",
+        "label": "APRIL 1916",
+        "text": "Land at last: Elephant Island",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So Shackleton and five others sailed a small lifeboat, the James Caird, about 1,300 kilometres to South Georgia to get help.",
+      "visual": {
+        "bgQuery": "small boat rough ocean",
+        "label": "Roughly the voyage to South Georgia",
+        "sub": "Shackleton + 5 others in the James Caird",
+        "type": "stat",
+        "value": "1,300 km"
+      }
+    },
+    {
+      "say": "It worked. In August 1916, every man left on Elephant Island was rescued.",
+      "visual": {
+        "bgQuery": "ship in antarctica",
+        "label": "AUGUST 1916",
+        "text": "Every man left on the island rescued",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Their ship stayed lost until March 2022. The wreck lay about 3,000 metres down, remarkably well preserved.",
+      "visual": {
+        "bgQuery": "deep ocean water",
