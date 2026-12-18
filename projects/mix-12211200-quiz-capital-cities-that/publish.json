@@ -1,0 +1,56 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "6e450772-cc7d-4adc-b1ee-c41fd216e015",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/HVK7VKHLJC.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "ddba7c77-8f38-456d-bbd1-8d7b163b45b8",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/PuT1J3tmEO.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797631170.259019,
+  "queuedAt": 1797631130.689328,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "The capital of Australia is not Sydney. Can you name all five capitals in this quiz?\n\nFive countries, one right capital each, and some very tempting big cities. Which one fooled you, and what was your score?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#capitalcities #geographyquiz #worldtrivia #quiztime #testyourknowledge",
+      "channel": "florah_vista",
+      "date": "2026-12-20T17:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "20:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxtj6ntp0001tllh7je5xr37"
+        }
+      ],
+      "scheduledAt": 1797631169.998847,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Name the capitals of Australia, Canada, Turkey, Brazil and Tanzania before the countdown ends. Comment your score and watch our next quiz Short.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#capitalcities #geographyquiz #worldtrivia #quiztime #testyourknowledge #Shorts",
+      "channel": "@the-templars",
+      "date": "2026-12-20T14:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "17:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxtj6o3s0002tllho2svfnt6"
+        }
+      ],
+      "scheduledAt": 1797631170.258972,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
