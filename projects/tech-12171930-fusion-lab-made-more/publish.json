@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "1696d92c-4130-4210-a8f1-6e965a3a2b8f",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/T46R2uFvez.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "b6c5ad89-edd6-4ed4-bd08-6328a7f8092a",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/D3LczEKdd1.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797653747.134371,
+  "queuedAt": 1797653700.021917,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "Scientists just copied the Sun inside a lab. And it gave back more energy than went in.\n\n192 lasers hit a tiny fuel capsule, and the fusion gave back about 3.15 megajoules from about 2.05 put in. It's not a power plant yet, but decades of patient work just paid off. Would you want your home powered by a tiny Sun one day?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#fusionenergy #fusion #nationalignitionfacility #cleanenergy #EverydayTechMagic\n\nCredits:\nmusic \"Arctic Wind.wav\" by deleted_user_14597403 (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/deleted_user_14597403/sounds/670682",
+      "channel": "_festomanolo",
+      "date": "2026-12-23T16:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxtwmkgc000htllh6q2o3hp5"
+        }
+      ],
+      "scheduledAt": 1797653747.133899,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
