@@ -2102,6 +2102,8 @@
       "output": "projects/tech-12220730-how-wireless-charging-works/out/tech-12220730-how-wireless-charging-works.mp4",
       "planned": true,
       "project": "tech-12220730-how-wireless-charging-works",
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How wireless charging works"
