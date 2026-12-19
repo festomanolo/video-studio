@@ -19,3 +19,11 @@
         "emoji": "🏠",
         "text": "SLIDE OR SECRET ROOM?",
         "type": "hook"
+      }
+    },
+    {
+      "say": "You get the keys today. But every dream house comes with a catch.",
+      "visual": {
+        "label": "DREAM HOUSE EDITION",
+        "text": "Every pick has a catch",
+        "type": "fact"
