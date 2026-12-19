@@ -70,5 +70,24 @@
             "label": "secret room",
             "value": "secret room"
           },
+          {
+            "label": "house with a slide",
+            "value": "house with a slide"
+          },
+          {
+            "label": "fun questions",
+            "value": "fun questions"
+          },
+          {
+            "label": "wouldyourather",
+            "value": "wouldyourather"
+          },
+          {
+            "label": "dreamhouse",
+            "value": "dreamhouse"
+          },
+          {
+            "label": "secretroom",
+            "value": "secretroom"
   "status": "pending"
 }
