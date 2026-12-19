@@ -2160,6 +2160,8 @@
       "output": "projects/tech-12230730-how-tv-remote-talks/out/tech-12230730-how-tv-remote-talks.mp4",
       "planned": true,
       "project": "tech-12230730-how-tv-remote-talks",
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How a TV remote talks with invisible light"
