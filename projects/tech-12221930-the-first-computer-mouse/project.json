@@ -286,3 +286,32 @@
                 "text": "Waya kama mkia"
               }
             ],
+            "title": "Kwa Nini Kipanya?"
+          }
+        },
+        {
+          "say": "Vifaa bora vinaweza kuanza vikiwa vya kawaida sana. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Mwanzo Mdogo, Kifaa Kikubwa"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Ganda la mbao, kitufe kimoja, magurudumu mawili: vifaa bora vinaweza kuanza kama mfano wa kutengenezwa kwa mkono.\nWewe umewahi kutengeneza nini kilichoanza kikiwa hakivutii?",
+        "hashtags": [
+          "#kipanya",
+          "#kompyuta",
+          "#teknolojia",
+          "#historiayateknolojia",
+          "#jifunze"
+        ],
+        "hook": "Kipanya cha kwanza cha kompyuta kilikuwa cha mbao. Kwa nini kinaitwa kipanya?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
