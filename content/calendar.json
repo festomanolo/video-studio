@@ -2360,6 +2360,7 @@
       "topic": "The Terracotta Army: farmers dug a well and found soldiers"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-23",
       "engine": "studio",
