@@ -278,3 +278,34 @@
           "visual": {
             "nodes": [
               {
+                "cue": "huu",
+                "id": "light",
+                "label": "Mwanga Wa Rimoti"
+              },
+              {
+                "cue": "ukuta",
+                "id": "wall",
+                "label": "Ukuta",
+                "sub": "mwanga unaishia hapa"
+              }
+            ],
+            "title": "Ukuta Unauzuia"
+          }
+        },
+        {
+          "say": "Unataka kuhakikisha? Elekeza rimoti kwenye kamera ya simu, kisha bonyeza kitufe. Kamera nyingi zinauona mwanga huo.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Elekeza",
+                "icon": "📱",
+                "text": "Elekeza rimoti kwenye kamera ya simu"
+              },
+              {
+                "cue": "bonyeza",
+                "icon": "👆",
+                "text": "Bonyeza kitufe chochote"
+              },
+              {
+                "cue": "nyingi",
+                "icon": "✨",
