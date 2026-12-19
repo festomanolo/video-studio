@@ -2382,6 +2382,8 @@
     {
       "channel": "mix",
       "date": "2026-12-23",
+      "engine": "studio",
+      "error": null,
       "facts": "Sponge divers found an ancient shipwreck off the Greek island of Antikythera in 1900. Among the objects recovered was a corroded lump of bronze, and in 1902 it was noticed to contain gear wheels. It is a hand-powered device from ancient Greece, about 2,000 years old; experts debate the exact date. At least 30 bronze gears survive. It modelled the movements of the Sun and Moon, predicted eclipses and tracked the cycle of athletic games including the Olympics. It is often called the first known analogue computer. It is kept in the National Archaeological Museum in Athens.",
       "format": "mini documentary",
       "hook": "A lump of corroded bronze from a shipwreck turned out to be full of gears.",
