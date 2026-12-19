@@ -216,3 +216,34 @@
               },
               {
                 "cue": "ishara",
+                "icon": "🔦",
+                "text": "Mwanga wa tochi unabeba ujumbe"
+              }
+            ],
+            "title": "Kama Ishara Ya Tochi"
+          }
+        },
+        {
+          "say": "Ukibonyeza kitufe, taa inawaka na kuzima haraka sana, kwa mpangilio maalum wa kitufe hicho.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Ukibonyeza",
+                "id": "press",
+                "label": "Unabonyeza",
+                "sub": "kitufe chochote"
+              },
+              {
+                "cue": "inawaka",
+                "id": "flash",
+                "label": "Taa Inawaka Na Kuzima",
+                "sub": "haraka sana"
+              },
+              {
+                "cue": "mpangilio",
+                "id": "code",
+                "label": "Mpangilio Maalum",
+                "sub": "wa kitufe hicho"
+              }
+            ],
+            "title": "Kila Kitufe Na Ishara Yake"
