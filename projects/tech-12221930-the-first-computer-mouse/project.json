@@ -142,3 +142,31 @@
       "visual": {
         "bgQuery": "computer mouse",
         "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Great Tools Start Rough",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "A wooden shell, one button, two wheels: great tools can start as rough homemade models.\nWhat have you made that looked rough at first?",
+    "card": {
+      "bottom": "Great tools can start as rough homemade models.",
+      "top": "The first computer mouse was a block of wood"
+    },
+    "hashtags": [
+      "#computermouse",
+      "#techhistory",
+      "#douglasengelbart",
+      "#inventions",
+      "#everydaytech"
+    ],
+    "hook": "The first computer mouse was a block of wood. So why did it get an animal's name?",
+    "ytDescription": "Douglas Engelbart's first mouse prototype had a wooden shell, one button and two wheels underneath. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "computer mouse",
+      "first computer mouse",
+      "Douglas Engelbart",
+      "history of technology",
+      "inventions",
+      "everyday tech"
+    ],
