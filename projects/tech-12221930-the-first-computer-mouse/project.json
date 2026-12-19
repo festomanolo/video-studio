@@ -84,3 +84,32 @@
     {
       "say": "Those wheels rolled like a toy car's, following your moving hand.",
       "visual": {
+        "bgQuery": "toy car",
+        "nodes": [
+          {
+            "cue": "Those",
+            "id": "hand",
+            "label": "Your Hand Moves"
+          },
+          {
+            "cue": "rolled",
+            "id": "wheels",
+            "label": "The Wheels Roll",
+            "sub": "like a toy car"
+          },
+          {
+            "cue": "following",
+            "id": "screen",
+            "label": "The Computer Follows"
+          }
+        ],
+        "title": "Like A Toy Car",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "On December ninth, nineteen sixty-eight, Engelbart showed it in a famous demonstration.",
+      "visual": {
+        "bgQuery": "conference audience",
+        "label": "9 December: the famous demonstration",
+        "sub": "shown to a large audience",
