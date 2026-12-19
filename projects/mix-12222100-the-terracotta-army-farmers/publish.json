@@ -12,5 +12,101 @@
   "nextAttempt": 0,
   "publishedAt": 1797645185.995888,
   "queuedAt": 1797645112.03245,
-  "status": "pending"
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Farmers were digging a well. What they found had been made to guard an emperor.\n\nIn 1974, pieces of clay figures turned up near Xi'an, part of the Terracotta Army. The emperor's main tomb mound has still not been excavated. What do you think is under there?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#terracottaarmy #qinshihuang #ancientchina #archaeology #hiddenhistory\n\nCredits:\nmusic \"Renaissance Strings\" by TheoJT (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/TheoJT/sounds/510806",
+      "channel": "florah_vista",
+      "date": "2026-12-19T07:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "10:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxtrj26g000atllhffj35b2b"
+        }
+      ],
+      "scheduledAt": 1797645185.628813,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "In 1974, farmers digging a well near Xi'an found pieces of clay figures belonging to the Terracotta Army, made to guard the tomb of China's first emperor. Follow Hidden History for the next story.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#terracottaarmy #qinshihuang #ancientchina #archaeology #hiddenhistory #Shorts\n\nCredits:\nmusic \"Renaissance Strings\" by TheoJT (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/TheoJT/sounds/510806",
+      "channel": "@the-templars",
+      "date": "2026-12-24T15:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "18:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxtrj2ou000btllhwcxyyy92"
+        }
+      ],
+      "scheduledAt": 1797645185.995833,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "terracotta army",
+            "value": "terracotta army"
+          },
+          {
+            "label": "qin shi huang",
+            "value": "qin shi huang"
+          },
+          {
+            "label": "xi'an",
+            "value": "xi'an"
+          },
+          {
+            "label": "ancient china",
+            "value": "ancient china"
+          },
+          {
+            "label": "archaeology",
+            "value": "archaeology"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "terracottaarmy",
+            "value": "terracottaarmy"
+          },
+          {
+            "label": "qinshihuang",
+            "value": "qinshihuang"
+          },
+          {
+            "label": "ancientchina",
+            "value": "ancientchina"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Farmers Dug a Well and Found the Terracotta Army #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
 }
