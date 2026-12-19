@@ -1,5 +1,10 @@
 {
   "account": "faceless",
+  "coverMedia": {
+    "id": "c4ff9b21-8670-4ce6-86b1-79dd4e5aef68",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/2hCyX3tGmi.jpg"
+  },
+  "error": null,
   "media": {
     "id": "0c4bf5dd-dcf3-4141-ad66-f7cb351682c7",
     "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/L37ryG2nAj.mp4"
