@@ -2354,6 +2354,8 @@
     {
       "channel": "mix",
       "date": "2026-12-23",
+      "engine": "studio",
+      "error": null,
       "facts": "Four fun, kind would-you-rather questions about a dream house, each with a harmless catch. No facts needed; invent nothing that claims to be real.",
       "format": "would you rather",
       "hook": "A house with a slide, or a house with a secret room?",
