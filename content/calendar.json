@@ -159,7 +159,7 @@
       "slot": "19:30",
       "status": "planned",
       "topic": "How AI chatbots \"think\"",
-      "tries": 2
+      "tries": 0
     },
     {
       "authFails": null,
@@ -664,7 +664,7 @@
       "channel": "mix",
       "date": "2026-11-29",
       "engine": "studio",
-      "error": "the agent finished but projects/mix-11292100-the-dog-who-waited/project.json is missing or invalid",
+      "error": null,
       "facts": "Hachiko the Akita, Tokyo, Shibuya station; waited for his owner Professor Ueno from 1925 until 1935 (about 9-10 years); bronze statue at Shibuya; tell it as a short heartfelt story",
       "format": "short story",
       "hook": "He waited at the station every day for nine years.",
