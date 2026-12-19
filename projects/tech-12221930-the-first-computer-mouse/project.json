@@ -170,3 +170,32 @@
       "inventions",
       "everyday tech"
     ],
+    "ytTitle": "The First Computer Mouse Was Made of Wood"
+  },
+  "style": "editorial",
+  "theme": "studio",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Kipanya cha kwanza kabisa cha kompyuta kilikuwa kipande cha mbao.",
+          "visual": {
+            "kicker": "KIPANYA CHA KWANZA",
+            "subtitle": "Kwa nini kinaitwa kipanya?",
+            "title": "Kilikuwa Cha Mbao"
+          }
+        },
+        {
+          "say": "Douglas Engelbart alikivumbua kwenye Taasisi ya Utafiti ya Stanford, miaka ya sitini.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Douglas",
+                "id": "who",
+                "label": "Douglas Engelbart",
+                "sub": "mvumbuzi"
+              },
+              {
+                "cue": "Taasisi",
+                "id": "where",
+                "label": "Taasisi Ya Stanford",
