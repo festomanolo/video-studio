@@ -90,3 +90,14 @@
       "say": "A well led people to the guards. So what is still hidden under that mound?",
       "visual": {
         "bgQuery": "terracotta army soldiers",
+        "cta": "Tell us your guess",
+        "title": "What's still under the mound?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "In 1974, pieces of clay figures turned up near Xi'an, part of the Terracotta Army.\nThe emperor's main tomb mound has still not been excavated.\nWhat do you think is under there?",
+    "hashtags": [
+      "#terracottaarmy",
+      "#qinshihuang",
