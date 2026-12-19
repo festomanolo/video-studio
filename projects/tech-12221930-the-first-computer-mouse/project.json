@@ -199,3 +199,32 @@
                 "cue": "Taasisi",
                 "id": "where",
                 "label": "Taasisi Ya Stanford",
+                "sub": "kilikovumbuliwa"
+              },
+              {
+                "cue": "miaka",
+                "id": "when",
+                "label": "Miaka Ya 1960"
+              }
+            ],
+            "title": "Nani Alikivumbua"
+          }
+        },
+        {
+          "say": "Mwaka elfu moja mia tisa sitini na nne, yeye na mhandisi Bill English walitengeneza cha kwanza.",
+          "visual": {
+            "label": "mfano wa kwanza",
+            "sub": "pamoja na mhandisi Bill English"
+          }
+        },
+        {
+          "say": "Kilikuwa na ganda la mbao, kitufe kimoja, na magurudumu mawili chini.",
+          "visual": {
+            "items": [
+              {
+                "cue": "mbao",
+                "icon": "🪵",
+                "text": "Ganda la mbao"
+              },
+              {
+                "cue": "kitufe",
