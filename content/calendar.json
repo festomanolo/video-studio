@@ -1786,6 +1786,7 @@
       "topic": "The first text message said Merry Christmas"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-14",
       "engine": "studio",
@@ -1794,7 +1795,8 @@
       "format": "jokes",
       "hook": "I told my coffee a secret. It said it was all ears.",
       "id": "c0092",
-      "job": null,
+      "job": "j1a28c3e7773",
+      "output": "projects/mix-12141200-jokes-for-coffee-lovers/out/mix-12141200-jokes-for-coffee-lovers.mp4",
       "planned": true,
       "project": "mix-12141200-jokes-for-coffee-lovers",
       "resume": true,
