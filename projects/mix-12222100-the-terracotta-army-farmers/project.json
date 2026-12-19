@@ -21,3 +21,14 @@
         "type": "hook"
       }
     },
+    {
+      "say": "It was 1974, near the city of Xi'an in China. There in the ground were pieces of clay figures.",
+      "visual": {
+        "bgQuery": "farm water well",
+        "label": "XI'AN, CHINA · 1974",
+        "text": "Pieces of clay figures in the ground",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "They belonged to the Terracotta Army, made to guard a tomb.",
