@@ -1942,7 +1942,7 @@
       "resume": null,
       "retryAfter": null,
       "slot": "21:00",
-      "status": "planned",
+      "status": "ready",
       "topic": "The Wright brothers: 12 seconds that changed the world",
       "tries": 0
     },
@@ -2149,6 +2149,8 @@
     {
       "channel": "tech",
       "date": "2026-12-23",
+      "engine": "studio",
+      "error": null,
       "facts": "Most TV remotes have a small infrared light at the front. Infrared is light that human eyes cannot see. When you press a button, the light flashes on and off very fast in a pattern, a code for that button. A sensor on the TV reads the pattern and obeys. Many phone cameras can see the flash: point the remote at the camera and press a button; some cameras filter it out. The light cannot pass through walls.",
       "format": "how it works",
       "hook": "Your TV remote is blinking at you, but you cannot see it.",
