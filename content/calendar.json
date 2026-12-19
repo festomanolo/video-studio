@@ -2312,6 +2312,8 @@
     {
       "channel": "mix",
       "date": "2026-12-22",
+      "engine": "studio",
+      "error": null,
       "facts": "In 1974 farmers digging a well near the city of Xi'an in China found pieces of clay figures. They belonged to the Terracotta Army, made to guard the tomb of Qin Shi Huang, the first emperor of China, who died in 210 BC. Experts estimate there are about 8,000 soldiers, with horses and chariots, and many are still buried. The faces differ from one another. The figures were originally painted in bright colours, much of which has been lost. The emperor's main tomb mound has not been excavated.",
       "format": "mini documentary",
       "hook": "Farmers digging a well found an army buried for 2,200 years.",
