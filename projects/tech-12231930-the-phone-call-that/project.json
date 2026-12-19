@@ -42,3 +42,25 @@
           },
           {
             "cue": "Continental",
+            "id": "base",
+            "label": "Continental Air Defense Command",
+            "sub": "a military base"
+          },
+          {
+            "cue": "Colorado",
+            "id": "place",
+            "label": "Colorado"
+          }
+        ],
+        "title": "Who Picked Up?",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Colonel Harry Shoup was on duty. Would he hang up? No, he played along.",
+      "visual": {
+        "bgQuery": "rotary phone",
+        "items": [
+          {
+            "cue": "Colonel",
+            "icon": "🎖️",
