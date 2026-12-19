@@ -2169,6 +2169,8 @@
     {
       "channel": "tech",
       "date": "2026-12-23",
+      "engine": "studio",
+      "error": null,
       "facts": "In 1955 a child phoned the Continental Air Defense Command in Colorado, trying to reach Santa, after a Sears newspaper advertisement about calling Santa. Colonel Harry Shoup was on duty and played along. NORAD, formed in 1958, continued the tradition, and every Christmas Eve it reports where Santa is, by phone and online. Say: the details of the first call are told in different ways. Inspiring idea: one kind answer can last for generations.",
       "format": "history of tech",
       "hook": "A child's phone call to a military base started a Christmas tradition.",
