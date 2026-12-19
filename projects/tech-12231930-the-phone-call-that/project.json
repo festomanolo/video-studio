@@ -20,3 +20,25 @@
         "type": "title"
       }
     },
+    {
+      "say": "In nineteen fifty-five, a Sears newspaper ad invited children to call Santa.",
+      "visual": {
+        "bgQuery": "old newspaper",
+        "label": "a newspaper ad about calling Santa",
+        "sub": "placed by Sears",
+        "type": "stat",
+        "value": "1955"
+      }
+    },
+    {
+      "say": "But one child reached the Continental Air Defense Command, a military base in Colorado.",
+      "visual": {
+        "bgQuery": "colorado mountains",
+        "nodes": [
+          {
+            "cue": "child",
+            "id": "child",
+            "label": "A Child Calls Santa"
+          },
+          {
+            "cue": "Continental",
