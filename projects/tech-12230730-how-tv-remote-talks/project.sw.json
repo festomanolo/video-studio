@@ -120,3 +120,64 @@
             "sub": "mwanga unaishia hapa"
           }
         ],
+        "title": "Ukuta Unauzuia",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Unataka kuhakikisha? Elekeza rimoti kwenye kamera ya simu, kisha bonyeza kitufe. Kamera nyingi zinauona mwanga huo.",
+      "visual": {
+        "bgQuery": "smartphone camera",
+        "items": [
+          {
+            "cue": "Elekeza",
+            "icon": "📱",
+            "text": "Elekeza rimoti kwenye kamera ya simu"
+          },
+          {
+            "cue": "bonyeza",
+            "icon": "👆",
+            "text": "Bonyeza kitufe chochote"
+          },
+          {
+            "cue": "nyingi",
+            "icon": "✨",
+            "text": "Kamera nyingi zinauona, baadhi zinauchuja"
+          }
+        ],
+        "title": "Jaribu Mwenyewe",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kumbe siku zote umekuwa ukiongea kwa mwanga. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "light trails",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Unaongea Kwa Mwanga",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kila ukibonyeza kitufe, rimoti inatuma ishara ya haraka kwa infrared, mwanga ambao macho yetu hayauoni.\nElekeza rimoti kwenye kamera ya simu na ubonyeze kitufe. Baadhi ya kamera zinauchuja, lakini nyingi zinauona.\nJe, simu yako imeuona mwanga huo?",
+    "hashtags": [
+      "#infrared",
+      "#rimoti",
+      "#teknolojia",
+      "#sayansi",
+      "#maajabu"
+    ],
+    "hook": "Rimoti ya TV yako inakukonyeza, na huenda simu yako ikakuonyesha ukweli."
+  },
+  "style": "glow",
+  "theme": "charcoal",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
