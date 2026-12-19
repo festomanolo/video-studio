@@ -1,0 +1,20 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "antikythera mechanism",
+  "caption": "Sponge divers found the wreck in 1900. Two years later, someone noticed gear wheels inside a corroded lump of bronze.\nIt modelled the Sun and Moon, predicted eclipses and even tracked the Olympics.\nWhat would you have guessed it was? #antikytheramechanism #ancientgreece #hiddenhistory #archaeology #historyfacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12232100-the-antikythera-mechanism-000",
+  "mode": "trend",
+  "music": {
+    "query": "calm mysterious ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "A lump of corroded bronze from a shipwreck turned out to be full of gears.",
+      "visual": {
+        "bgQuery": "antikythera mechanism",
+        "emoji": "⚙️",
