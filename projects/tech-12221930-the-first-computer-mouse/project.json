@@ -113,3 +113,32 @@
         "bgQuery": "conference audience",
         "label": "9 December: the famous demonstration",
         "sub": "shown to a large audience",
+        "type": "stat",
+        "value": "1968"
+      }
+    },
+    {
+      "say": "Why a mouse? People often point to its cord, like a tail.",
+      "visual": {
+        "bgQuery": "mouse tail",
+        "items": [
+          {
+            "cue": "mouse",
+            "icon": "🐭",
+            "text": "The name: mouse"
+          },
+          {
+            "cue": "cord",
+            "icon": "➰",
+            "text": "A cord like a tail"
+          }
+        ],
+        "title": "Why A Mouse?",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Great tools can start rough. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "computer mouse",
+        "cta": "Follow for the magic hiding in your everyday tech",
