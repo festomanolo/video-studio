@@ -58,3 +58,23 @@
           {
             "cue": "thirty",
             "text": "At least 30 gears survive"
+          }
+        ],
+        "title": "Inside the lump",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "So what was it for? Power it by hand, and it modelled the movements of the Sun and the Moon.",
+      "visual": {
+        "bgQuery": "full moon",
+        "nodes": [
+          {
+            "cue": "hand",
+            "id": "hand",
+            "label": "Hand power"
+          },
+          {
+            "cue": "Sun",
+            "id": "sun",
+            "label": "The Sun"
