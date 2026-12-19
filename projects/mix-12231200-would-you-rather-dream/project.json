@@ -56,3 +56,10 @@
     {
       "say": "The comfiest bed ever, but it tucks you in before sunset. Or a glass ceiling full of stars, and pigeons staring back.",
       "visual": {
+        "a": "Comfiest bed, bedtime before sunset",
+        "b": "Starry glass ceiling, nosy pigeons",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Last stop, the garden. A pool that's always warm, but ducks got there first. Or a treehouse where the squirrels want snacks as rent.",
