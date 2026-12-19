@@ -12,3 +12,10 @@
     "query": "playful upbeat ukulele instrumental",
     "volume": 0.08
   },
+  "scenes": [
+    {
+      "say": "A house with a slide, or a house with a secret room?",
+      "visual": {
+        "emoji": "🏠",
+        "text": "SLIDE OR SECRET ROOM?",
+        "type": "hook"
