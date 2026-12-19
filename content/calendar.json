@@ -1511,9 +1511,9 @@
       "job": null,
       "planned": true,
       "project": "tech-12140730-how-microwave-oven-heats",
-      "resume": null,
+      "resume": true,
       "slot": "07:30",
-      "status": "failed",
+      "status": "planned",
       "topic": "How a microwave oven heats your food",
       "tries": 1
     },
