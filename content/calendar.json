@@ -2111,6 +2111,8 @@
     {
       "channel": "tech",
       "date": "2026-12-22",
+      "engine": "studio",
+      "error": null,
       "facts": "Douglas Engelbart invented the computer mouse at the Stanford Research Institute in the 1960s. The first prototype, built in 1964 with engineer Bill English, had a wooden shell, one button and two wheels underneath. Engelbart showed the mouse to a large audience in a famous demonstration on 9 December 1968. The name is often explained by its tail-like cord. Inspiring idea: great tools can start as rough homemade models.",
       "format": "history of tech",
       "hook": "The very first computer mouse was a block of wood.",
