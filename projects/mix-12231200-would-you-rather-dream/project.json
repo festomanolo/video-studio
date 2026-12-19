@@ -5,3 +5,10 @@
   "backgroundQuery": "house evening lights",
   "caption": "Four dream house picks, and every one has a catch. Which did you choose? #wouldyourather #dreamhouse #thisorthat #secretroom",
   "format": "vertical",
+  "fps": 30,
+  "id": "mix-12231200-would-you-rather-dream",
+  "mode": "trend",
+  "music": {
+    "query": "playful upbeat ukulele instrumental",
+    "volume": 0.08
+  },
