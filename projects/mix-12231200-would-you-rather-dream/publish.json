@@ -89,5 +89,24 @@
           {
             "label": "secretroom",
             "value": "secretroom"
-  "status": "pending"
+          },
+          {
+            "label": "thisorthat",
+            "value": "thisorthat"
+          },
+          {
+            "label": "funquestions",
+            "value": "funquestions"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Would You Rather: Dream House Edition (Every Pick Has a Catch) #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
 }
