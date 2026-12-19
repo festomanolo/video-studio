@@ -185,3 +185,34 @@
     "ytTitle": "Your TV Remote Is Blinking at You (You Just Can't See It)"
   },
   "style": "glow",
+  "theme": "charcoal",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Rimoti ya TV yako inakukonyeza, lakini wewe huoni.",
+          "visual": {
+            "kicker": "MWANGA USIOONEKANA",
+            "subtitle": "Lakini wewe huoni",
+            "title": "Rimoti Yako Inakukonyeza"
+          }
+        },
+        {
+          "say": "Rimoti nyingi zina taa ndogo mbele, yenye mwanga ambao macho yetu hayauoni: infrared.",
+          "visual": {
+            "kicker": "MWANGA ULIOJIFICHA",
+            "subtitle": "Mwanga ambao macho yetu hayauoni",
+            "title": "Infrared"
+          }
+        },
+        {
+          "say": "Ni kama rafiki anayekupa ishara kwa tochi gizani.",
+          "visual": {
+            "items": [
+              {
+                "cue": "rafiki",
+                "icon": "🙋",
+                "text": "Rafiki yuko gizani"
+              },
+              {
+                "cue": "ishara",
