@@ -26,3 +26,32 @@
         "nodes": [
           {
             "cue": "Douglas",
+            "id": "who",
+            "label": "Douglas Engelbart",
+            "sub": "the inventor"
+          },
+          {
+            "cue": "Stanford",
+            "id": "where",
+            "label": "Stanford Research Institute",
+            "sub": "where it was invented"
+          },
+          {
+            "cue": "sixties",
+            "id": "when",
+            "label": "The 1960s"
+          }
+        ],
+        "title": "Who Invented It",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "In nineteen sixty-four, he and engineer Bill English built the first one.",
+      "visual": {
+        "bgQuery": "wood workshop",
+        "label": "the first prototype",
+        "sub": "built with engineer Bill English",
+        "type": "stat",
+        "value": "1964"
+      }
