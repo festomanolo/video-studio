@@ -122,3 +122,34 @@
         ],
         "title": "Walls Block It",
         "type": "diagram"
+      }
+    },
+    {
+      "say": "Want proof? Point it at your phone camera and press. Many cameras see the flash.",
+      "visual": {
+        "bgQuery": "smartphone camera",
+        "items": [
+          {
+            "cue": "Point",
+            "icon": "📱",
+            "text": "Point the remote at your phone camera"
+          },
+          {
+            "cue": "press",
+            "icon": "👆",
+            "text": "Press any button"
+          },
+          {
+            "cue": "Many",
+            "icon": "✨",
+            "text": "Many cameras see it, some filter it out"
+          }
+        ],
+        "title": "Catch It Yourself",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "You've been speaking in light all along. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "light trails",
