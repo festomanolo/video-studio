@@ -2147,6 +2147,7 @@
       "topic": "The first computer mouse was made of wood"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-23",
       "engine": "studio",
