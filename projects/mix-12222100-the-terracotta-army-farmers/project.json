@@ -44,3 +44,14 @@
       "visual": {
         "bgQuery": "Qin Shi Huang mausoleum",
         "label": "Qin Shi Huang dies",
+        "sub": "The first emperor of China",
+        "type": "stat",
+        "value": "210 BC"
+      }
+    },
+    {
+      "say": "Experts estimate about 8,000 soldiers. That's a whole town of clay, with horses and chariots.",
+      "visual": {
+        "bgQuery": "terracotta army rows",
+        "label": "soldiers, roughly",
+        "sub": "Expert estimate, plus horses and chariots",
