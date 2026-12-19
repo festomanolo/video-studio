@@ -91,3 +91,34 @@
           {
             "cue": "reads",
             "id": "read",
+            "label": "Reads The Pattern"
+          },
+          {
+            "cue": "obeys",
+            "id": "obey",
+            "label": "The TV Obeys"
+          }
+        ],
+        "title": "The TV Gets The Message",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "But like a flashlight beam, this light cannot pass through a wall.",
+      "visual": {
+        "bgQuery": "brick wall",
+        "nodes": [
+          {
+            "cue": "this",
+            "id": "light",
+            "label": "Remote's Light"
+          },
+          {
+            "cue": "wall",
+            "id": "wall",
+            "label": "A Wall",
+            "sub": "the light stops here"
+          }
+        ],
+        "title": "Walls Block It",
+        "type": "diagram"
