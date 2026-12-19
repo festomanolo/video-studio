@@ -1,0 +1,185 @@
+{
+  "caption": "How wireless charging works. #wirelesscharging #howitworks #smartphone #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12220730-how-wireless-charging-works-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "calm curious electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Simu yako inaweza kuchaji bila waya wowote kugusa betri yake.",
+      "visual": {
+        "bgQuery": "wireless charger phone",
+        "kicker": "SIMU YAKO",
+        "subtitle": "Lakini inachaji",
+        "title": "Hakuna Waya Kwenye Betri",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Inawezekanaje? Ndani ya kibao cha kuchajia kuna waya uliozungushwa.",
+      "visual": {
+        "bgQuery": "copper wire coil",
+        "nodes": [
+          {
+            "cue": "kibao",
+            "id": "pad",
+            "label": "Kibao Cha Kuchajia",
+            "sub": "chini ya simu yako"
+          },
+          {
+            "cue": "waya",
+            "id": "coil",
+            "label": "Koili Ya Waya",
+            "sub": "waya uliozungushwa"
+          }
+        ],
+        "title": "Ndani Ya Kibao",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Umeme ndani ya waya huo unabadilisha mwelekeo haraka sana, mbele na nyuma.",
+      "visual": {
+        "bgQuery": "electric cables",
+        "items": [
+          {
+            "cue": "Umeme",
+            "icon": "⚡",
+            "text": "Umeme ndani ya waya"
+          },
+          {
+            "cue": "unabadilisha",
+            "icon": "🔁",
+            "text": "Unabadili mwelekeo haraka"
+          },
+          {
+            "cue": "mbele",
+            "icon": "↔️",
+            "text": "Mbele na nyuma"
+          }
+        ],
+        "title": "Ndani Ya Waya",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Hilo linaunda nguvu ya sumaku inayobadilika, inayosambaa kama muziki.",
+      "visual": {
+        "bgQuery": "music speaker",
+        "nodes": [
+          {
+            "cue": "Hilo",
+            "id": "coil",
+            "label": "Waya Wa Kibao",
+            "sub": "kama spika"
+          },
+          {
+            "cue": "sumaku",
+            "id": "field",
+            "label": "Nguvu Ya Sumaku",
+            "sub": "inabadilika kila mara"
+          }
+        ],
+        "title": "Haionekani, Kama Muziki",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Waya mwingine ndani ya simu unaipokea, na umeme unaingia kwenye betri.",
+      "visual": {
+        "bgQuery": "phone battery",
+        "nodes": [
+          {
+            "cue": "Waya",
+            "id": "coil",
+            "label": "Waya Wa Simu",
+            "sub": "unaipokea sumaku"
+          },
+          {
+            "cue": "umeme",
+            "id": "current",
+            "label": "Umeme",
+            "sub": "unatengenezwa na sumaku"
+          },
+          {
+            "cue": "betri",
+            "id": "battery",
+            "label": "Betri",
+            "sub": "inajaa chaji"
+          }
+        ],
+        "title": "Simu Yako Inaipokea",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Lakini iweke karibu na sawasawa, na nishati kidogo hupotea kama joto.",
+      "visual": {
+        "bgQuery": "phone on charger",
+        "items": [
+          {
+            "cue": "karibu",
+            "icon": "📱",
+            "text": "Karibu sana na kibao"
+          },
+          {
+            "cue": "sawasawa",
+            "icon": "🎯",
+            "text": "Ikae sawasawa"
+          },
+          {
+            "cue": "joto",
+            "icon": "🔥",
+            "text": "Nishati kidogo hupotea kama joto"
+          }
+        ],
+        "title": "Kuna Sharti",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Hii inaitwa induction. Michael Faraday aligundua kanuni hiyo mwaka 1831.",
+      "visual": {
+        "bgQuery": "old science laboratory",
+        "label": "Faraday agundua induction",
+        "sub": "Michael Faraday",
+        "type": "stat",
+        "value": "1831"
+      }
+    },
+    {
+      "say": "Visivyoonekana vinaweza kukupa nguvu. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "city night lights",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Haionekani, Lakini Ina Nguvu",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Waya mmoja uko ndani ya kibao, mwingine ndani ya simu yako.\nNguvu ya sumaku inayobadilika inaziunganisha.\nWewe unachaji kwa waya au kwa kibao?",
+    "hashtags": [
+      "#wirelesscharging",
+      "#simu",
+      "#teknolojia",
+      "#inavyofanyakazi",
+      "#jifunze"
+    ],
+    "hook": "Simu yako inaweza kuchaji bila waya kugusa betri. Nini kinabeba umeme?"
+  },
+  "style": "tech",
+  "theme": "aurora",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
