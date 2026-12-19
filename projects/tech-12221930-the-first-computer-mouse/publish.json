@@ -24,5 +24,16 @@
       "local": "19:30 local, weekday",
       "platform": "instagram",
       "result": [
-  "status": "pending"
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxtqn3000009tllhm0skiqp9"
+        }
+      ],
+      "scheduledAt": 1797643693.901433,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
 }
