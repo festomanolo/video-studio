@@ -1570,9 +1570,9 @@
       "project": "tech-12151930-phone-chip-holds-billions",
       "resume": null,
       "slot": "19:30",
-      "status": "failed",
+      "status": "planned",
       "topic": "A phone chip holds billions of tiny switches",
-      "tries": 2
+      "tries": 0
     },
     {
       "authFails": null,
