@@ -1,0 +1,116 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "smartphone on table",
+  "caption": "My phone and I broke up. Which tiny drama does yours pull? #phonejokes #batterylow #autocorrectfail #wifiproblems #cleanjokes",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12221200-jokes-about-phones-and",
+  "mode": "trend",
+  "music": {
+    "query": "playful ukulele",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "My phone and I broke up. There was no connection.",
+      "visual": {
+        "bgQuery": "smartphone on table",
+        "emoji": "📱",
+        "text": "My phone and I broke up 💔",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "It started with the battery. One little red bar, and suddenly my phone wants to discuss its legacy.",
+      "visual": {
+        "bgQuery": "phone in hand",
+        "label": "Battery",
+        "text": "One red bar. Big speech.",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Then the charger. It only works at one secret angle. So the phone charges, and I do yoga.",
+      "visual": {
+        "bgQuery": "charging cable",
+        "label": "Charger",
+        "text": "Phone charges. I do yoga.",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The Wi-Fi was no help. Full bars, nothing loading. Just sitting there, nodding, not listening.",
+      "visual": {
+        "bgQuery": "wifi router",
+        "label": "Wi-Fi",
+        "text": "Full bars. Not listening.",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So I texted an apology. I typed, I miss you. It sent, I mist you. Now my phone thinks I'm a spray bottle.",
+      "visual": {
+        "bgQuery": "spray bottle",
+        "label": "Autocorrect",
+        "text": "\"I mist you\" 💦",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Then it said, storage full. Full of what? Every blurry photo of my thumb. And I'm the clingy one?",
+      "visual": {
+        "bgQuery": "thumbs up hand",
+        "label": "Storage",
+        "text": "Storage full: thumb photos",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "We made up at bedtime. I was scrolling, and it fell right on my face. I'm calling that a kiss.",
+      "visual": {
+        "bgQuery": "bedroom night lamp",
+        "label": "Bedtime",
+        "text": "It fell on my face. A kiss?",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So, what drama does your phone pull? Tell me below, before it breaks up with you too.",
+      "visual": {
+        "bgQuery": "friends using phones",
+        "cta": "Tell us in the comments 👇",
+        "title": "Your phone's drama?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Low battery speeches, a fussy charger and Wi-Fi that only pretends to listen.\nWhich tiny drama does your phone pull on you?",
+    "hashtags": [
+      "#phonejokes",
+      "#batterylow",
+      "#autocorrectfail",
+      "#wifiproblems",
+      "#cleanjokes"
+    ],
+    "hook": "My phone and I broke up, and autocorrect made the apology so much worse.",
+    "ytDescription": "Clean, fresh jokes about low batteries, fussy chargers, lazy Wi-Fi and autocorrect. Watch next: more kind jokes and quizzes on the channel.",
+    "ytTags": [
+      "phone jokes",
+      "battery jokes",
+      "autocorrect jokes",
+      "wifi jokes",
+      "clean jokes",
+      "funny shorts"
+    ],
+    "ytTitle": "My Phone and I Broke Up: There Was No Connection"
+  },
+  "style": "bold",
+  "theme": "neon",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
