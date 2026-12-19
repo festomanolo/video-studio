@@ -241,3 +241,26 @@
         {
           "say": "Jibu moja la upole linaweza kudumu kwa vizazi. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
           "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Jibu Moja La Upole Hudumu"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Kanali Harry Shoup angeweza kukata simu. Badala yake, aliingia kwenye mchezo.\nSimu hiyo husimuliwa kwa namna tofauti, lakini utamaduni wake bado upo kila mkesha wa Krismasi.\nWewe ungemjibu nini mtoto huyo?",
+        "hashtags": [
+          "#santa",
+          "#mkeshawakrismasi",
+          "#historiayateknolojia",
+          "#teknolojia",
+          "#jifunze"
+        ],
+        "hook": "Mtoto alimpigia Santa simu, ikapokelewa na jeshi. Unadhani kanali alifanya nini?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
