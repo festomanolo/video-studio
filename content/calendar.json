@@ -1926,6 +1926,7 @@
       "topic": "Did you know: fruit facts that sound wrong"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-17",
       "engine": "studio",
@@ -1934,10 +1935,12 @@
       "format": "mini documentary",
       "hook": "The first flight in history lasted only 12 seconds.",
       "id": "c0099",
-      "job": null,
+      "job": "j1a28c61a094",
+      "output": "projects/mix-12172100-the-wright-brothers-12/out/mix-12172100-the-wright-brothers-12.mp4",
       "planned": true,
       "project": "mix-12172100-the-wright-brothers-12",
-      "resume": true,
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "planned",
       "topic": "The Wright brothers: 12 seconds that changed the world",
