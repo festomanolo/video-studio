@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "3cf611f1-0708-4cb3-b21c-fa4d1620f832",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Ey0BScX11Q.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "ca21849c-3fa1-4e27-9b26-bb6141f55100",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/qBExQsXIWA.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797651157.134891,
+  "queuedAt": 1797651128.099272,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "A chocolate bar melting in a pocket gave us the microwave oven. So what melted it?\n\nInvisible radio waves make the water in your food wiggle back and forth. All that wiggling makes heat. No water, not much heat. What's the one food you always reheat in the microwave?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#microwave #percyspencer #foodscience #howitworks #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-23T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxtv3214000etllhhp3h09q3"
+        }
+      ],
+      "scheduledAt": 1797651157.134852,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
