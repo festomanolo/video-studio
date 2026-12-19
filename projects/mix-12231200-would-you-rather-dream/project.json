@@ -34,3 +34,10 @@
       "visual": {
         "a": "A slide, but no stairs",
         "b": "A secret room you keep losing",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "All that climbing made you hungry. A fridge that refills itself, but chooses the food? Or a kitchen that cleans itself, and sings the whole time?",
+      "visual": {
+        "a": "Fridge refills, but it picks the food",
