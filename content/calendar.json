@@ -2303,6 +2303,8 @@
       "output": "projects/mix-12221200-jokes-about-phones-and/out/mix-12221200-jokes-about-phones-and.mp4",
       "planned": true,
       "project": "mix-12221200-jokes-about-phones-and",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Jokes about phones and their tiny dramas"
