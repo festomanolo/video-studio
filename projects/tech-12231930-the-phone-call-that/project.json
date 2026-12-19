@@ -219,3 +219,25 @@
           "say": "Simu hiyo ya kwanza husimuliwa kwa namna tofauti, lakini wazo lake lilidumu.",
           "visual": {
             "kicker": "SIMU YA KWANZA",
+            "subtitle": "Lakini wazo lilidumu",
+            "title": "Husimuliwa Kwa Namna Tofauti"
+          }
+        },
+        {
+          "say": "Mwaka elfu moja mia tisa hamsini na nane, kikosi kipya cha ulinzi, Norad, kiliundwa na kuendeleza utamaduni huo.",
+          "visual": {
+            "label": "NORAD inaundwa",
+            "sub": "na utamaduni unaendelea"
+          }
+        },
+        {
+          "say": "Kila mkesha wa Krismasi, Norad hutuambia Santa yuko wapi, kama kufuatilia mzigo wako, kwa simu na mtandaoni.",
+          "visual": {
+            "kicker": "KILA MKESHA WA KRISMASI",
+            "subtitle": "Kwa simu na mtandaoni",
+            "title": "Santa Yuko Wapi?"
+          }
+        },
+        {
+          "say": "Jibu moja la upole linaweza kudumu kwa vizazi. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
