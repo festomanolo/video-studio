@@ -1,0 +1,171 @@
+{
+  "caption": "The first computer mouse was made of wood. #computermouse #techhistory #douglasengelbart #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12221930-the-first-computer-mouse-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "warm curious acoustic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Kipanya cha kwanza kabisa cha kompyuta kilikuwa kipande cha mbao.",
+      "visual": {
+        "bgQuery": "wooden block",
+        "kicker": "KIPANYA CHA KWANZA",
+        "subtitle": "Kwa nini kinaitwa kipanya?",
+        "title": "Kilikuwa Cha Mbao",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Douglas Engelbart alikivumbua kwenye Taasisi ya Utafiti ya Stanford, miaka ya sitini.",
+      "visual": {
+        "bgQuery": "vintage computer",
+        "nodes": [
+          {
+            "cue": "Douglas",
+            "id": "who",
+            "label": "Douglas Engelbart",
+            "sub": "mvumbuzi"
+          },
+          {
+            "cue": "Taasisi",
+            "id": "where",
+            "label": "Taasisi Ya Stanford",
+            "sub": "kilikovumbuliwa"
+          },
+          {
+            "cue": "miaka",
+            "id": "when",
+            "label": "Miaka Ya 1960"
+          }
+        ],
+        "title": "Nani Alikivumbua",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Mwaka elfu moja mia tisa sitini na nne, yeye na mhandisi Bill English walitengeneza cha kwanza.",
+      "visual": {
+        "bgQuery": "wood workshop",
+        "label": "mfano wa kwanza",
+        "sub": "pamoja na mhandisi Bill English",
+        "type": "stat",
+        "value": "1964"
+      }
+    },
+    {
+      "say": "Kilikuwa na ganda la mbao, kitufe kimoja, na magurudumu mawili chini.",
+      "visual": {
+        "bgQuery": "wood texture",
+        "items": [
+          {
+            "cue": "mbao",
+            "icon": "🪵",
+            "text": "Ganda la mbao"
+          },
+          {
+            "cue": "kitufe",
+            "icon": "🔘",
+            "text": "Kitufe kimoja"
+          },
+          {
+            "cue": "magurudumu",
+            "icon": "🛞",
+            "text": "Magurudumu mawili chini"
+          }
+        ],
+        "title": "Kilikuwa Na Nini",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Magurudumu hayo yalizunguka kama ya gari la kuchezea, yakifuata mkono wako.",
+      "visual": {
+        "bgQuery": "toy car",
+        "nodes": [
+          {
+            "cue": "Magurudumu",
+            "id": "hand",
+            "label": "Mkono Unasogea"
+          },
+          {
+            "cue": "yalizunguka",
+            "id": "wheels",
+            "label": "Magurudumu Yanazunguka",
+            "sub": "kama gari la kuchezea"
+          },
+          {
+            "cue": "yakifuata",
+            "id": "screen",
+            "label": "Kompyuta Inafuata"
+          }
+        ],
+        "title": "Kama Gari La Kuchezea",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Tarehe tisa Desemba, mwaka elfu moja mia tisa sitini na nane, Engelbart alikionyesha hadharani.",
+      "visual": {
+        "bgQuery": "conference audience",
+        "label": "9 Desemba: onyesho maarufu",
+        "sub": "mbele ya watu wengi",
+        "type": "stat",
+        "value": "1968"
+      }
+    },
+    {
+      "say": "Kwa nini kipanya? Wengi wanasema ni waya wake, uliofanana na mkia.",
+      "visual": {
+        "bgQuery": "mouse tail",
+        "items": [
+          {
+            "cue": "kipanya",
+            "icon": "🐭",
+            "text": "Jina: kipanya"
+          },
+          {
+            "cue": "waya",
+            "icon": "➰",
+            "text": "Waya kama mkia"
+          }
+        ],
+        "title": "Kwa Nini Kipanya?",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Vifaa bora vinaweza kuanza vikiwa vya kawaida sana. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "computer mouse",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Mwanzo Mdogo, Kifaa Kikubwa",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Ganda la mbao, kitufe kimoja, magurudumu mawili: vifaa bora vinaweza kuanza kama mfano wa kutengenezwa kwa mkono.\nWewe umewahi kutengeneza nini kilichoanza kikiwa hakivutii?",
+    "hashtags": [
+      "#kipanya",
+      "#kompyuta",
+      "#teknolojia",
+      "#historiayateknolojia",
+      "#jifunze"
+    ],
+    "hook": "Kipanya cha kwanza cha kompyuta kilikuwa cha mbao. Kwa nini kinaitwa kipanya?"
+  },
+  "style": "editorial",
+  "theme": "studio",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
