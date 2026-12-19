@@ -197,3 +197,25 @@
           "visual": {
             "items": [
               {
+                "cue": "Kanali",
+                "icon": "🎖️",
+                "text": "Kanali Harry Shoup, yuko zamu"
+              },
+              {
+                "cue": "angekata",
+                "icon": "☎️",
+                "text": "Akate simu?"
+              },
+              {
+                "cue": "aliingia",
+                "icon": "🎅",
+                "text": "Aliingia kwenye mchezo"
+              }
+            ],
+            "title": "Je, Angekata Simu?"
+          }
+        },
+        {
+          "say": "Simu hiyo ya kwanza husimuliwa kwa namna tofauti, lakini wazo lake lilidumu.",
+          "visual": {
+            "kicker": "SIMU YA KWANZA",
