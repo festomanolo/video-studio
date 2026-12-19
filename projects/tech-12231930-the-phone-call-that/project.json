@@ -86,3 +86,25 @@
       "visual": {
         "bgQuery": "christmas lights",
         "kicker": "THE FIRST CALL",
+        "subtitle": "But the idea stuck",
+        "title": "Told In Different Ways",
+        "type": "title"
+      }
+    },
+    {
+      "say": "In nineteen fifty-eight, a new defense team called Norad formed, and kept it going.",
+      "visual": {
+        "bgQuery": "radar antenna",
+        "label": "NORAD is formed",
+        "sub": "and the tradition continues",
+        "type": "stat",
+        "value": "1958"
+      }
+    },
+    {
+      "say": "Every Christmas Eve, it reports where Santa is, like tracking a parcel, by phone and online.",
+      "visual": {
+        "bgQuery": "night sky",
+        "kicker": "EVERY CHRISTMAS EVE",
+        "preset": "globe",
+        "subtitle": "By phone and online",
