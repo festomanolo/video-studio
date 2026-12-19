@@ -98,3 +98,23 @@
         "text": "It predicted eclipses",
         "type": "fact"
       }
+    },
+    {
+      "say": "Stranger still, the same machine kept track of sport: the cycle of athletic games, including the Olympics.",
+      "visual": {
+        "bgQuery": "ancient olympia",
+        "imageQuery": "ancient olympia ruins",
+        "label": "THE LITTLE-KNOWN DETAIL",
+        "text": "It tracked the Olympics too",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "A machine that works out answers with moving parts is an analogue computer. This is often called the first one known.",
+      "visual": {
+        "bgQuery": "clock gears",
+        "kicker": "OFTEN CALLED",
+        "subtitle": "Ancient Greece, about 2,000 years ago",
+        "title": "The first known analogue computer",
+        "type": "title"
+      }
