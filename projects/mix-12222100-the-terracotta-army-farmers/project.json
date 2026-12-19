@@ -9,3 +9,15 @@
   "id": "mix-12222100-the-terracotta-army-farmers",
   "mode": "trend",
   "music": {
+    "query": "calm ambient strings historical",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Farmers digging a well found an army buried for 2,200 years.",
+      "visual": {
+        "bgQuery": "terracotta army soldiers",
+        "text": "THEY DUG A WELL. THEY FOUND AN ARMY.",
+        "type": "hook"
+      }
+    },
