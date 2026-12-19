@@ -153,3 +153,35 @@
       "say": "You've been speaking in light all along. Follow for the magic hiding in your everyday tech.",
       "visual": {
         "bgQuery": "light trails",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "You Speak In Light",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Every button press sends a fast, coded flash of infrared, light your eyes cannot see.\nPoint the remote at your phone camera and press a button. Some cameras filter it out, but many catch it.\nDid your phone see the flash?",
+    "card": {
+      "bottom": "Each button flashes its own code in light your eyes cannot see.",
+      "top": "Your TV remote is blinking at you, but you cannot see it"
+    },
+    "hashtags": [
+      "#infrared",
+      "#tvremote",
+      "#howitworks",
+      "#everydaytech",
+      "#techexplained"
+    ],
+    "hook": "Your TV remote blinks at you with every press, and your phone might be able to prove it.",
+    "ytDescription": "Your TV remote talks in fast flashes of infrared, light human eyes cannot see, and many phone cameras can catch it. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "how a tv remote works",
+      "infrared light",
+      "invisible light",
+      "tv remote phone camera test",
+      "how it works",
+      "tech for beginners"
+    ],
+    "ytTitle": "Your TV Remote Is Blinking at You (You Just Can't See It)"
+  },
+  "style": "glow",
