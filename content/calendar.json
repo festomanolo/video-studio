@@ -1515,13 +1515,13 @@
       "slot": "07:30",
       "status": "planned",
       "topic": "How a microwave oven heats your food",
-      "tries": 1
+      "tries": 0
     },
     {
       "channel": "tech",
       "date": "2026-12-14",
       "engine": "studio",
-      "error": "the agent exited with an error",
+      "error": null,
       "facts": "ENIAC was unveiled in February 1946 at the University of Pennsylvania. It had about 18,000 vacuum tubes and weighed about 30 tons. It could do about 5,000 additions per second. A modern phone does billions of operations per second and fits in a pocket. Inspiring idea: every big thing starts huge and gets small.",
       "format": "history of tech",
       "hook": "The first big computer filled a whole room, and your phone beats it.",
