@@ -1,0 +1,28 @@
+{
+  "caption": "The first computer mouse was made of wood. #computermouse #techhistory #douglasengelbart #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12221930-the-first-computer-mouse",
+  "mode": "explainer",
+  "music": {
+    "query": "warm curious acoustic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The very first computer mouse was a block of wood.",
+      "visual": {
+        "bgQuery": "wooden block",
+        "kicker": "THE FIRST MOUSE",
+        "subtitle": "So why call it a mouse?",
+        "title": "Made Of Wood",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Douglas Engelbart invented it at the Stanford Research Institute, in the sixties.",
+      "visual": {
+        "bgQuery": "vintage computer",
+        "nodes": [
+          {
+            "cue": "Douglas",
