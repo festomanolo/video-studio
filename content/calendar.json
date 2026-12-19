@@ -2284,6 +2284,8 @@
     {
       "channel": "mix",
       "date": "2026-12-22",
+      "engine": "studio",
+      "error": null,
       "facts": "Write 5 or 6 fresh, original, kind jokes about phones, chargers, batteries, Wi-Fi and autocorrect. No facts needed. Avoid reusing jokes from other videos.",
       "format": "jokes",
       "hook": "My phone and I broke up. There was no connection.",
