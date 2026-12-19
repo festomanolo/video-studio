@@ -2109,6 +2109,7 @@
       "topic": "How wireless charging works"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-22",
       "engine": "studio",
