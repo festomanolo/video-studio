@@ -516,7 +516,8 @@ fn tick(st: &S) -> Result<()> {
                         } else if long {
                             (d <= c.day + ahead + 4).then_some((1, key, i))
                         } else {
-                            (d >= c.day && d <= c.day + ahead).then_some((if d <= c.day + 1 { 0 } else { 2 }, key, i))
+                            // overdue ones are caught up after everything still upcoming
+                            (d <= c.day + ahead).then_some((if d < c.day { 3 } else if d <= c.day + 1 { 0 } else { 2 }, key, i))
                         }
                     })
                     .collect();
