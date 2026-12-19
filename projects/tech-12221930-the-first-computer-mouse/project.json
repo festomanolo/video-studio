@@ -228,3 +228,32 @@
               },
               {
                 "cue": "kitufe",
+                "icon": "🔘",
+                "text": "Kitufe kimoja"
+              },
+              {
+                "cue": "magurudumu",
+                "icon": "🛞",
+                "text": "Magurudumu mawili chini"
+              }
+            ],
+            "title": "Kilikuwa Na Nini"
+          }
+        },
+        {
+          "say": "Magurudumu hayo yalizunguka kama ya gari la kuchezea, yakifuata mkono wako.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Magurudumu",
+                "id": "hand",
+                "label": "Mkono Unasogea"
+              },
+              {
+                "cue": "yalizunguka",
+                "id": "wheels",
+                "label": "Magurudumu Yanazunguka",
+                "sub": "kama gari la kuchezea"
+              },
+              {
+                "cue": "yakifuata",
