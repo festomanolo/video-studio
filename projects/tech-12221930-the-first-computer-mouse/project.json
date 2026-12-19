@@ -257,3 +257,32 @@
               },
               {
                 "cue": "yakifuata",
+                "id": "screen",
+                "label": "Kompyuta Inafuata"
+              }
+            ],
+            "title": "Kama Gari La Kuchezea"
+          }
+        },
+        {
+          "say": "Tarehe tisa Desemba, mwaka elfu moja mia tisa sitini na nane, Engelbart alikionyesha hadharani.",
+          "visual": {
+            "label": "9 Desemba: onyesho maarufu",
+            "sub": "mbele ya watu wengi"
+          }
+        },
+        {
+          "say": "Kwa nini kipanya? Wengi wanasema ni waya wake, uliofanana na mkia.",
+          "visual": {
+            "items": [
+              {
+                "cue": "kipanya",
+                "icon": "🐭",
+                "text": "Jina: kipanya"
+              },
+              {
+                "cue": "waya",
+                "icon": "➰",
+                "text": "Waya kama mkia"
+              }
+            ],
