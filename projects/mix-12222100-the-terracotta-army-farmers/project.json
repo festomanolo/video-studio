@@ -55,3 +55,15 @@
         "bgQuery": "terracotta army rows",
         "label": "soldiers, roughly",
         "sub": "Expert estimate, plus horses and chariots",
+        "type": "stat",
+        "value": "8,000"
+      }
+    },
+    {
+      "say": "Look closely, and their faces differ from one another.",
+      "visual": {
+        "bgQuery": "terracotta warrior face",
+        "label": "LOOK CLOSELY",
+        "text": "The faces differ from one another",
+        "type": "fact"
+      }
