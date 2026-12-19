@@ -50,5 +50,25 @@
           "postId": "cmxv0738u000mtllhcjcc42ek"
         }
       ],
+      "scheduledAt": 1797720209.660512,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "would you rather",
+            "value": "would you rather"
+          },
+          {
+            "label": "dream house would you rather",
+            "value": "dream house would you rather"
+          },
+          {
+            "label": "this or that",
+            "value": "this or that"
+          },
+          {
+            "label": "secret room",
+            "value": "secret room"
+          },
   "status": "pending"
 }
