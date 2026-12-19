@@ -99,3 +99,11 @@
     ],
     "ytTitle": "Would You Rather: Dream House Edition (Every Pick Has a Catch)"
   },
+  "style": "bold",
+  "template": "wyr",
+  "theme": "royal",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
