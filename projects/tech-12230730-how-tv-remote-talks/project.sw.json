@@ -59,3 +59,64 @@
             "id": "press",
             "label": "Unabonyeza",
             "sub": "kitufe chochote"
+          },
+          {
+            "cue": "inawaka",
+            "id": "flash",
+            "label": "Taa Inawaka Na Kuzima",
+            "sub": "haraka sana"
+          },
+          {
+            "cue": "mpangilio",
+            "id": "code",
+            "label": "Mpangilio Maalum",
+            "sub": "wa kitufe hicho"
+          }
+        ],
+        "title": "Kila Kitufe Na Ishara Yake",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kwenye TV, kuna sensa inayosoma mpangilio huo, kisha TV inatii.",
+      "visual": {
+        "bgQuery": "television",
+        "nodes": [
+          {
+            "cue": "sensa",
+            "id": "sensor",
+            "label": "Sensa Ya TV",
+            "sub": "inauona mwanga"
+          },
+          {
+            "cue": "inayosoma",
+            "id": "read",
+            "label": "Inasoma Mpangilio"
+          },
+          {
+            "cue": "inatii",
+            "id": "obey",
+            "label": "TV Inatii"
+          }
+        ],
+        "title": "TV Inapokea Ujumbe",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Lakini kama mwanga wa tochi, mwanga huu hauwezi kupita kwenye ukuta.",
+      "visual": {
+        "bgQuery": "brick wall",
+        "nodes": [
+          {
+            "cue": "huu",
+            "id": "light",
+            "label": "Mwanga Wa Rimoti"
+          },
+          {
+            "cue": "ukuta",
+            "id": "wall",
+            "label": "Ukuta",
+            "sub": "mwanga unaishia hapa"
+          }
+        ],
