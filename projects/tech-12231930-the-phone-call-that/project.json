@@ -153,3 +153,25 @@
   "translations": {
     "sw": {
       "scenes": [
+        {
+          "say": "Simu ya mtoto kwenye kambi ya jeshi ilianzisha utamaduni wa Krismasi.",
+          "visual": {
+            "kicker": "ILIVYOANZA",
+            "subtitle": "Iliita kwenye kambi ya jeshi",
+            "title": "Simu Ya Kumtafuta Santa"
+          }
+        },
+        {
+          "say": "Mwaka elfu moja mia tisa hamsini na tano, tangazo la Sears gazetini liliwaalika watoto wampigie Santa simu.",
+          "visual": {
+            "label": "tangazo la gazeti kuhusu kumpigia Santa",
+            "sub": "liliwekwa na Sears"
+          }
+        },
+        {
+          "say": "Lakini mtoto mmoja aliwapata wanajeshi wa ulinzi wa anga, kwenye kambi yao Colorado.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "mtoto",
+                "id": "child",
