@@ -1287,7 +1287,7 @@
       "resume": null,
       "retryAfter": null,
       "slot": "19:30",
-      "status": "making",
+      "status": "ready",
       "topic": "The first website is still online",
       "tries": 0
     },
@@ -1340,7 +1340,7 @@
       "channel": "tech",
       "date": "2026-12-12",
       "engine": "studio",
-      "error": null,
+      "error": "production failed — see the log above",
       "facts": "Many phones use OLED screens, where every pixel makes its own light; to show black, an OLED pixel simply turns off and uses almost no power; so dark mode can save battery on OLED screens; older LCD screens have one backlight that stays on behind every pixel, even black ones, so dark mode saves little there; how much it saves depends on brightness and how much of the screen is dark",
       "format": "how it works",
       "hook": "On many phones, a black pixel is a pixel that's switched off.",
