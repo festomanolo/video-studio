@@ -386,7 +386,7 @@ fn reconcile(st: &S, cal: &mut Value, s: &Value) -> bool {
                 // not the item's fault, so retry in 10 min without using up a try.
                 it["status"] = json!("planned");
                 it["retryAfter"] = json!(now() + 600.0);
-                it["error"] = json!("the writer agent's login lapsed; retrying in 10 min (if it keeps failing, sign in again: run ~/.local/bin/antigravity once)");
+                it["error"] = json!("the writer agent was offline or logged out; retrying in 10 min (if it keeps failing, check the connection and sign the agent in again)");
                 it["authFails"] = json!(it["authFails"].as_u64().unwrap_or(0) + 1);
                 changed = true;
             }
