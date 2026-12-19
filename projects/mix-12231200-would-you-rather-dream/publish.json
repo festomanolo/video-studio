@@ -12,5 +12,24 @@
   "nextAttempt": 0,
   "publishedAt": 1797720209.66058,
   "queuedAt": 1797720155.330208,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "A slide or a secret room? Wait until you hear the catch.\n\nThe slide has no stairs. The secret room keeps getting lost. Four dream house picks, and not one is catch-free. Which would you move into: slide or secret room?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#wouldyourather #dreamhouse #secretroom #thisorthat #funquestions",
+      "channel": "florah_vista",
+      "date": "2026-12-20T07:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "10:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxv072mt000ltllhn62phl7x"
+        }
+      ],
+      "scheduledAt": 1797720209.132022,
+      "settings": {
   "status": "pending"
 }
