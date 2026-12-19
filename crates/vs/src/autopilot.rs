@@ -369,8 +369,20 @@ fn reconcile(st: &S, cal: &mut Value, s: &Value) -> bool {
                 it["error"] = Value::Null;
                 changed = true;
             }
-            "failed" | "cancelled" if status == "failed" && agent_login_lapsed(st, &job) => {
-                // agy's Google login sometimes lapses for a few minutes (token refresh on a shaky line):
+            "failed" if interrupted(st, &job) && it["interrupts"].as_u64().unwrap_or(0) < 6 => {
+                // the Mac rebooted or the server restarted mid-job: not a failure of the item, no try used up.
+                // A written project goes straight back to production (finished voice lines are cached).
+                let written = it["project"].as_str().filter(|p| safe_id(p)).is_some_and(|p| {
+                    std::fs::read(st.root.join("projects").join(p).join("project.json")).ok().is_some_and(|b| serde_json::from_slice::<Value>(&b).is_ok())
+                });
+                it["status"] = json!("planned");
+                it["resume"] = if written { json!(true) } else { Value::Null };
+                it["interrupts"] = json!(it["interrupts"].as_u64().unwrap_or(0) + 1);
+                it["error"] = Value::Null;
+                changed = true;
+            }
+            "failed" | "cancelled" if status == "failed" && agent_unavailable(st, &job) => {
+                // Writer logged out or offline (a shaky line, a lapsed token):
                 // not the item's fault, so retry in 10 min without using up a try.
                 it["status"] = json!("planned");
                 it["retryAfter"] = json!(now() + 600.0);
