@@ -60,3 +60,34 @@
             "label": "You Press",
             "sub": "any button"
           },
+          {
+            "cue": "flashes",
+            "id": "flash",
+            "label": "Light Flashes",
+            "sub": "on and off, very fast"
+          },
+          {
+            "cue": "code",
+            "id": "code",
+            "label": "A Secret Code",
+            "sub": "for that button"
+          }
+        ],
+        "title": "One Press, One Code",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "On the TV, a sensor reads the flashes and obeys.",
+      "visual": {
+        "bgQuery": "television",
+        "nodes": [
+          {
+            "cue": "sensor",
+            "id": "sensor",
+            "label": "Sensor On The TV",
+            "sub": "sees the flashes"
+          },
+          {
+            "cue": "reads",
+            "id": "read",
