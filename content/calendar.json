@@ -1533,7 +1533,7 @@
       "slot": "19:30",
       "status": "planned",
       "topic": "ENIAC: the room-sized computer",
-      "tries": 2
+      "tries": 0
     },
     {
       "authFails": null,
@@ -1560,7 +1560,7 @@
       "channel": "tech",
       "date": "2026-12-15",
       "engine": "studio",
-      "error": "the agent exited with an error",
+      "error": null,
       "facts": "A transistor is a tiny electric switch, on or off. The first transistor was made in 1947 at Bell Labs. A modern phone chip holds billions of transistors. Each one is thousands of times thinner than a human hair. Everything the phone does comes from these on/off switches working together. Inspiring idea: simple things, repeated billions of times, make magic.",
       "format": "mind-blowing scale",
       "hook": "Inside your phone, billions of tiny switches flip every second.",
