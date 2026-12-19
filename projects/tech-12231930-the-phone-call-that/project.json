@@ -108,3 +108,26 @@
         "kicker": "EVERY CHRISTMAS EVE",
         "preset": "globe",
         "subtitle": "By phone and online",
+        "title": "Where Is Santa?",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "One kind answer can last for generations. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "christmas tree",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "fx": "snow",
+        "title": "One Kind Answer Can Last",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Colonel Harry Shoup could have hung up. He played along instead.\nThe details of that first call are told in different ways, but the tradition is still here every Christmas Eve.\nWhat would you have said to that child?",
+    "card": {
+      "bottom": "The colonel played along, and one kind answer became a Christmas tradition.",
+      "top": "A child phoned for Santa and reached a military base"
+    },
+    "hashtags": [
+      "#noradtrackssanta",
