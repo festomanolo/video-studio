@@ -63,3 +63,10 @@
     },
     {
       "say": "Last stop, the garden. A pool that's always warm, but ducks got there first. Or a treehouse where the squirrels want snacks as rent.",
+      "visual": {
+        "a": "Warm pool, shared with ducks",
+        "b": "Treehouse, rent paid in snacks",
+        "type": "wyr"
+      }
+    },
+    {
