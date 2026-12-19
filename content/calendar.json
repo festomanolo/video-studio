@@ -1650,7 +1650,7 @@
       "slot": "19:30",
       "status": "planned",
       "topic": "Fusion: a lab made more energy than the lasers put in",
-      "tries": 1
+      "tries": 0
     },
     {
       "authFails": null,
@@ -1777,7 +1777,7 @@
       "channel": "mix",
       "date": "2026-12-14",
       "engine": "studio",
-      "error": "failed",
+      "error": null,
       "facts": "Write fresh, original, kind coffee and morning jokes, 5 or 6 of them. No facts needed. Avoid reusing jokes from other videos.",
       "format": "jokes",
       "hook": "I told my coffee a secret. It said it was all ears.",
