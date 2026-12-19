@@ -2089,6 +2089,7 @@
       "topic": "The rocket that came back and landed"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-22",
       "engine": "studio",
