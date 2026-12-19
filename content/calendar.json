@@ -1270,6 +1270,7 @@
       "topic": "How an LED turns electricity into light"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-11",
       "engine": "studio",
@@ -1280,9 +1281,11 @@
       "id": "c0067",
       "job": "j1a28bff9db7",
       "mode": "explainer",
+      "output": "projects/tech-12111930-the-first-website-is/out/tech-12111930-the-first-website-is.mp4",
       "planned": true,
       "project": "tech-12111930-the-first-website-is",
-      "resume": true,
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "The first website is still online",
