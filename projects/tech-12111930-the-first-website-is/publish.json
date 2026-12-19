@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "b730a56c-e83c-453a-ad7a-fd4272499643",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/36sNdpLmqz.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "3846f755-e91d-46a3-97a2-07b35185b0cc",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/nejtppLttw.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797648796.039827,
+  "queuedAt": 1797648744.895266,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "The world's first website never disappeared. You can still walk right in.\n\nIt went online in 1991 to explain what the web was and how to use it. What was the first website you remember visiting?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#FirstWebsite #WorldWideWeb #TimBernersLee #CERN #EverydayTechMagic\n\nCredits:\nmusic \"mellow_chill_song23.wav\" by bainmack (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/bainmack/sounds/632681",
+      "channel": "_festomanolo",
+      "date": "2026-12-20T07:00:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "10:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxttog73000dtllhbbph7zfp"
+        }
+      ],
+      "scheduledAt": 1797648796.03981,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
