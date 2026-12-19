@@ -138,3 +138,24 @@
       "#archaeology",
       "#historyfacts"
     ],
+    "hook": "Divers found a lump of corroded bronze in a shipwreck. Then someone noticed the gears inside.",
+    "ytDescription": "A corroded lump of bronze from a shipwreck off the Greek island of Antikythera turned out to hold at least 30 gears, and it is often called the first known analogue computer. Watch more Hidden History next for the stories behind famous finds.",
+    "ytTags": [
+      "antikythera mechanism",
+      "first analogue computer",
+      "ancient greek technology",
+      "antikythera shipwreck",
+      "ancient greece",
+      "hidden history",
+      "archaeology",
+      "mini documentary"
+    ],
+    "ytTitle": "The 2,000-Year-Old Computer Found in a Shipwreck"
+  },
+  "style": "cinematic",
+  "theme": "royal",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
