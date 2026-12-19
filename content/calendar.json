@@ -1522,7 +1522,7 @@
       "resume": null,
       "retryAfter": null,
       "slot": "07:30",
-      "status": "planned",
+      "status": "ready",
       "topic": "How a microwave oven heats your food",
       "tries": 0
     },
@@ -1644,6 +1644,7 @@
       "topic": "How a video is squeezed small enough to stream"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-17",
       "engine": "studio",
