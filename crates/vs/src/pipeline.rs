@@ -381,7 +381,14 @@ pub fn render(target: &str, o: &RenderOpts) -> Result<PathBuf> {
         cmd.arg(format!("--frames={f}"));
     }
     log(format!("rendering {} with {concurrency} parallel tabs{}", out.display(), if o.draft { " (draft)" } else { "" }));
-    let st = cmd.status().context("running npx remotion render (did you run `npm install` in studio/?)")?;
+    cmd.arg(format!("--concurrency={concurrency}"));
+    let run = |c: &mut Command| c.status().context("running npx remotion render (did you run `npm install` in studio/?)");
+    let mut st = run(&mut cmd)?;
+    if !st.success() && concurrency > 2 {
+        // Mostly Chrome running out of memory when other apps are busy: a later --concurrency wins.
+        log("render failed, trying once more with 2 parallel tabs".to_string());
+        st = run(cmd.arg("--concurrency=2"))?;
+    }
     if !st.success() {
         bail!("remotion render failed");
     }
