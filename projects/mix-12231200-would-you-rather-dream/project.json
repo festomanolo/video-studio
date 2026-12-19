@@ -41,3 +41,10 @@
       "say": "All that climbing made you hungry. A fridge that refills itself, but chooses the food? Or a kitchen that cleans itself, and sings the whole time?",
       "visual": {
         "a": "Fridge refills, but it picks the food",
+        "b": "Kitchen cleans itself, but it sings",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Still happy with your house? Good, because the bedroom is harder.",
+      "visual": {
