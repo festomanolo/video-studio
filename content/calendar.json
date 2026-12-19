@@ -130,6 +130,7 @@
       "topic": "The first computer bug was a real bug"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-11-29",
       "engine": "studio",
@@ -138,6 +139,7 @@
       "hook": "Your headphones fight sound with more sound.",
       "id": "c0009",
       "job": "j1a28bf0685a",
+      "output": "projects/tech-11290730-how-noise-cancelling-works/out/tech-11290730-how-noise-cancelling-works.mp4",
       "project": "tech-11290730-how-noise-cancelling-works",
       "resume": true,
       "slot": "07:30",
