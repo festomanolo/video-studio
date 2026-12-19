@@ -2157,6 +2157,7 @@
       "hook": "Your TV remote is blinking at you, but you cannot see it.",
       "id": "c0110",
       "job": "j1a2901adba5",
+      "output": "projects/tech-12230730-how-tv-remote-talks/out/tech-12230730-how-tv-remote-talks.mp4",
       "planned": true,
       "project": "tech-12230730-how-tv-remote-talks",
       "slot": "07:30",
