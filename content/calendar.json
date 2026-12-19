@@ -2177,6 +2177,7 @@
       "id": "c0111",
       "job": "j1a2906ce3da",
       "planned": true,
+      "project": "tech-12231930-the-phone-call-that",
       "slot": "19:30",
       "status": "planned",
       "topic": "The phone call that started tracking Santa"
