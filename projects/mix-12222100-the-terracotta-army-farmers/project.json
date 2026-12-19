@@ -113,3 +113,15 @@
       "xi'an",
       "ancient china",
       "archaeology",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "Farmers Dug a Well and Found the Terracotta Army"
+  },
+  "style": "cinematic",
+  "theme": "ember",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
