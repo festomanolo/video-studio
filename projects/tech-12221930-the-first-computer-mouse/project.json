@@ -55,3 +55,32 @@
         "type": "stat",
         "value": "1964"
       }
+    },
+    {
+      "say": "It had a wooden shell, one button, and two wheels underneath.",
+      "visual": {
+        "bgQuery": "wood texture",
+        "items": [
+          {
+            "cue": "wooden",
+            "icon": "🪵",
+            "text": "A wooden shell"
+          },
+          {
+            "cue": "button",
+            "icon": "🔘",
+            "text": "One button"
+          },
+          {
+            "cue": "wheels",
+            "icon": "🛞",
+            "text": "Two wheels underneath"
+          }
+        ],
+        "title": "What It Had",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Those wheels rolled like a toy car's, following your moving hand.",
+      "visual": {
