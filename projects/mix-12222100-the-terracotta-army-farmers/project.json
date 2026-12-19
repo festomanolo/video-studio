@@ -78,3 +78,15 @@
       }
     },
     {
+      "say": "Many are still buried. And the emperor's main tomb mound? It has not been excavated.",
+      "visual": {
+        "bgQuery": "Qin Shi Huang tomb mound",
+        "label": "STILL UNDERGROUND",
+        "text": "The main tomb mound is unexcavated",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "A well led people to the guards. So what is still hidden under that mound?",
+      "visual": {
+        "bgQuery": "terracotta army soldiers",
