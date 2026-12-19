@@ -1,0 +1,116 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "a99b4c53-c960-425c-a3fa-5379a54c7cd9",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/AXIiMTJd5J.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "a0601b03-e5af-4a43-8871-bf801e5e0b23",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/5VYOXi5ffg.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797651585.344616,
+  "queuedAt": 1797651530.611501,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "I told my coffee a secret. Wait until you hear what it did with it.\n\nSix fresh jokes for anyone who can't talk before the first sip. Stay for the end. The secret gets out. What's your coffee order, and what does it say about you?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#coffeejokes #coffeelovers #coffeehumor #morningmood #cleanjokes",
+      "channel": "florah_vista",
+      "date": "2026-12-22T04:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxtvc8d4000ftllhh3hknpyr"
+        }
+      ],
+      "scheduledAt": 1797651585.205264,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Six original, family-friendly jokes about alarms, baristas, decaf and that one cup you promised to stop at. Watch next: more clean jokes and quizzes on the channel.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#coffeejokes #coffeelovers #coffeehumor #morningmood #cleanjokes #Shorts",
+      "channel": "@the-templars",
+      "date": "2026-12-25T15:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "18:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxtvc8hx000gtllh8ou871xb"
+        }
+      ],
+      "scheduledAt": 1797651585.344573,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "coffee jokes",
+            "value": "coffee jokes"
+          },
+          {
+            "label": "jokes for coffee lovers",
+            "value": "jokes for coffee lovers"
+          },
+          {
+            "label": "morning jokes",
+            "value": "morning jokes"
+          },
+          {
+            "label": "clean jokes",
+            "value": "clean jokes"
+          },
+          {
+            "label": "barista jokes",
+            "value": "barista jokes"
+          },
+          {
+            "label": "decaf jokes",
+            "value": "decaf jokes"
+          },
+          {
+            "label": "family friendly jokes",
+            "value": "family friendly jokes"
+          },
+          {
+            "label": "coffeejokes",
+            "value": "coffeejokes"
+          },
+          {
+            "label": "coffeelovers",
+            "value": "coffeelovers"
+          },
+          {
+            "label": "coffeehumor",
+            "value": "coffeehumor"
+          },
+          {
+            "label": "morningmood",
+            "value": "morningmood"
+          },
+          {
+            "label": "cleanjokes",
+            "value": "cleanjokes"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "I Told My Coffee a Secret (Jokes for Coffee Lovers) #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
