@@ -31,5 +31,24 @@
       ],
       "scheduledAt": 1797720209.132022,
       "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "A house with a slide or a house with a secret room? Four playful dream house dilemmas, each with a harmless catch. Comment your four picks, then try our other would you rather videos next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#wouldyourather #dreamhouse #secretroom #thisorthat #funquestions #Shorts",
+      "channel": "@the-templars",
+      "date": "2026-12-26T07:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "10:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxv0738u000mtllhcjcc42ek"
+        }
+      ],
   "status": "pending"
 }
