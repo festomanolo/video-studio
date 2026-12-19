@@ -38,3 +38,23 @@
         "bgQuery": "bronze gears",
         "label": "Gear wheels noticed in the bronze",
         "sub": "Two years after the wreck was found",
+        "type": "stat",
+        "value": "1902"
+      }
+    },
+    {
+      "say": "It's about two thousand years old, though experts debate the exact date. At least thirty bronze gears survive.",
+      "visual": {
+        "bgQuery": "antikythera mechanism",
+        "items": [
+          {
+            "cue": "thousand",
+            "text": "About 2,000 years old"
+          },
+          {
+            "cue": "debate",
+            "text": "Exact date still debated"
+          },
+          {
+            "cue": "thirty",
+            "text": "At least 30 gears survive"
