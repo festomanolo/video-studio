@@ -32,3 +32,15 @@
     },
     {
       "say": "They belonged to the Terracotta Army, made to guard a tomb.",
+      "visual": {
+        "bgQuery": "terracotta warriors Xian",
+        "label": "THE TERRACOTTA ARMY",
+        "text": "Made to guard a tomb",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The tomb of Qin Shi Huang, China's first emperor, who died in 210 BC.",
+      "visual": {
+        "bgQuery": "Qin Shi Huang mausoleum",
+        "label": "Qin Shi Huang dies",
