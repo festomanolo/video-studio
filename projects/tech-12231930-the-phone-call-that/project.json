@@ -1,0 +1,22 @@
+{
+  "caption": "One child's phone call started a Christmas Eve tradition. #noradtrackssanta #christmaseve #techhistory #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12231930-the-phone-call-that",
+  "mode": "explainer",
+  "music": {
+    "query": "gentle christmas piano",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "A child's phone call to a military base started a Christmas tradition.",
+      "visual": {
+        "bgQuery": "old telephone",
+        "fx": "snow",
+        "kicker": "HOW IT STARTED",
+        "subtitle": "It rang at a military base",
+        "title": "One Call For Santa",
+        "type": "title"
+      }
+    },
