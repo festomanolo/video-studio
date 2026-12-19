@@ -1789,13 +1789,13 @@
       "slot": "12:00",
       "status": "planned",
       "topic": "Jokes for coffee lovers",
-      "tries": 1
+      "tries": 0
     },
     {
       "channel": "mix",
       "date": "2026-12-14",
       "engine": "studio",
-      "error": "the agent exited with an error",
+      "error": null,
       "facts": "Krakatoa is a volcanic island in Indonesia (then the Dutch East Indies). Its biggest eruptions were on 26 and 27 August 1883. The final explosions were heard nearly 5,000 km away, including on Rodrigues island in the Indian Ocean. Huge tsunamis hit nearby coasts; more than 36,000 people died, most from the waves. Pressure waves from the blast travelled around the world several times and were recorded by instruments. Ash in the sky made sunsets unusually colourful for months and slightly cooled the world.",
       "format": "mini documentary",
       "hook": "In 1883, a volcano exploded so loudly it was heard almost 5,000 km away.",
