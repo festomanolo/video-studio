@@ -70,3 +70,10 @@
       }
     },
     {
+      "say": "Now you know the catch. Comment your four picks, then tell me again: slide, or secret room?",
+      "visual": {
+        "cta": "Comment your four picks 👇",
+        "title": "STILL THE SAME PICK?",
+        "type": "outro"
+      }
+    }
