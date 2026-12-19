@@ -64,3 +64,25 @@
           {
             "cue": "Colonel",
             "icon": "🎖️",
+            "text": "Colonel Harry Shoup, on duty"
+          },
+          {
+            "cue": "hang",
+            "icon": "☎️",
+            "text": "Hang up the phone?"
+          },
+          {
+            "cue": "played",
+            "icon": "🎅",
+            "text": "He played along"
+          }
+        ],
+        "title": "Would He Hang Up?",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "The details of that first call are told in different ways. The idea stuck.",
+      "visual": {
+        "bgQuery": "christmas lights",
+        "kicker": "THE FIRST CALL",
