@@ -118,3 +118,23 @@
         "title": "The first known analogue computer",
         "type": "title"
       }
+    },
+    {
+      "say": "Today that lump sits in the National Archaeological Museum in Athens. What else have we found, and not yet recognised?",
+      "visual": {
+        "bgQuery": "archaeological museum athens",
+        "cta": "Send this to a history fan",
+        "title": "What else have we missed?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "It's about 2,000 years old and was powered by hand.\nIt modelled the Sun and Moon, predicted eclipses and even tracked the Olympics.\nWhat would you have guessed it was?",
+    "hashtags": [
+      "#antikytheramechanism",
+      "#ancientgreece",
+      "#hiddenhistory",
+      "#archaeology",
+      "#historyfacts"
+    ],
