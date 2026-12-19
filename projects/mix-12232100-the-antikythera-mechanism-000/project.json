@@ -78,3 +78,23 @@
             "cue": "Sun",
             "id": "sun",
             "label": "The Sun"
+          },
+          {
+            "cue": "Moon",
+            "id": "moon",
+            "label": "The Moon"
+          }
+        ],
+        "title": "A hand-powered sky",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "It even predicted eclipses. Imagine knowing in advance that the sky was going to go dark.",
+      "visual": {
+        "bgQuery": "solar eclipse",
+        "imageQuery": "solar eclipse",
+        "label": "IT LOOKED AHEAD",
+        "text": "It predicted eclipses",
+        "type": "fact"
+      }
