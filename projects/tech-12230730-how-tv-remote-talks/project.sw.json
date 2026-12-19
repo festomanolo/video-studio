@@ -1,0 +1,61 @@
+{
+  "caption": "Your TV remote talks in flashes of light you cannot see. #infrared #tvremote #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12230730-how-tv-remote-talks-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "curious playful electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Rimoti ya TV yako inakukonyeza, lakini wewe huoni.",
+      "visual": {
+        "bgQuery": "tv remote control",
+        "kicker": "MWANGA USIOONEKANA",
+        "subtitle": "Lakini wewe huoni",
+        "title": "Rimoti Yako Inakukonyeza",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Rimoti nyingi zina taa ndogo mbele, yenye mwanga ambao macho yetu hayauoni: infrared.",
+      "visual": {
+        "kicker": "MWANGA ULIOJIFICHA",
+        "preset": "orbit",
+        "subtitle": "Mwanga ambao macho yetu hayauoni",
+        "title": "Infrared",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Ni kama rafiki anayekupa ishara kwa tochi gizani.",
+      "visual": {
+        "bgQuery": "flashlight",
+        "items": [
+          {
+            "cue": "rafiki",
+            "icon": "🙋",
+            "text": "Rafiki yuko gizani"
+          },
+          {
+            "cue": "ishara",
+            "icon": "🔦",
+            "text": "Mwanga wa tochi unabeba ujumbe"
+          }
+        ],
+        "title": "Kama Ishara Ya Tochi",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Ukibonyeza kitufe, taa inawaka na kuzima haraka sana, kwa mpangilio maalum wa kitufe hicho.",
+      "visual": {
+        "bgQuery": "remote control buttons",
+        "nodes": [
+          {
+            "cue": "Ukibonyeza",
+            "id": "press",
+            "label": "Unabonyeza",
+            "sub": "kitufe chochote"
