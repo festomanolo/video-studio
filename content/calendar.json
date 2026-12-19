@@ -2122,6 +2122,8 @@
       "output": "projects/tech-12221930-the-first-computer-mouse/out/tech-12221930-the-first-computer-mouse.mp4",
       "planned": true,
       "project": "tech-12221930-the-first-computer-mouse",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "The first computer mouse was made of wood"
