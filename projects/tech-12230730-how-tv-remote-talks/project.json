@@ -1,0 +1,31 @@
+{
+  "caption": "Your TV remote talks in flashes of light you cannot see. #infrared #tvremote #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12230730-how-tv-remote-talks",
+  "mode": "explainer",
+  "music": {
+    "query": "curious playful electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Your TV remote is blinking at you, but you cannot see it.",
+      "visual": {
+        "bgQuery": "tv remote control",
+        "kicker": "INVISIBLE LIGHT",
+        "subtitle": "But you cannot see it",
+        "title": "Your Remote Is Blinking",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Most remotes have a small front light that human eyes cannot see: infrared.",
+      "visual": {
+        "kicker": "THE HIDDEN LIGHT",
+        "preset": "orbit",
+        "subtitle": "Light that human eyes cannot see",
+        "title": "Infrared",
+        "type": "scene3d"
+      }
+    },
