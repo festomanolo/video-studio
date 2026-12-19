@@ -27,3 +27,10 @@
         "label": "DREAM HOUSE EDITION",
         "text": "Every pick has a catch",
         "type": "fact"
+      }
+    },
+    {
+      "say": "The slide replaces your stairs, so you climb back up it. The secret room is perfect, but you keep forgetting which wall it's behind.",
+      "visual": {
+        "a": "A slide, but no stairs",
+        "b": "A secret room you keep losing",
