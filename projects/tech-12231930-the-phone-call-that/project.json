@@ -175,3 +175,25 @@
               {
                 "cue": "mtoto",
                 "id": "child",
+                "label": "Mtoto Anampigia Santa"
+              },
+              {
+                "cue": "wanajeshi",
+                "id": "base",
+                "label": "Wanajeshi Wa Ulinzi Wa Anga",
+                "sub": "kambi ya jeshi"
+              },
+              {
+                "cue": "Colorado",
+                "id": "place",
+                "label": "Colorado"
+              }
+            ],
+            "title": "Nani Alipokea?"
+          }
+        },
+        {
+          "say": "Kanali Harry Shoup alikuwa zamu. Je, angekata simu? Hapana, aliingia kwenye mchezo huo.",
+          "visual": {
+            "items": [
+              {
