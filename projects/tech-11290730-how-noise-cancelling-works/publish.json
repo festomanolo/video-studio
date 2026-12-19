@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "45446433-c0e5-4041-9a7a-d5f96a651bdb",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/470FEcy1la.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "65c1ee45-268a-4df3-83fd-79bdbfc87755",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/2A9I08OwLL.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797646513.409367,
+  "queuedAt": 1797646458.622562,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "Your headphones create silence by adding even more sound into your ears.\n\nOutside microphones catch engine rumble early, and the speaker plays the exact opposite wave so both waves cancel. Because it only targets outside noise, your music plays clearly through the calm. Where do noise-cancelling headphones save your sanity the most?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#noisecancelling #headphones #soundwaves #howitworks #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-19T07:00:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "10:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxtsbiy3000ctllh1h7w740k"
+        }
+      ],
+      "scheduledAt": 1797646513.409338,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
