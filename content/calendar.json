@@ -1799,9 +1799,10 @@
       "output": "projects/mix-12141200-jokes-for-coffee-lovers/out/mix-12141200-jokes-for-coffee-lovers.mp4",
       "planned": true,
       "project": "mix-12141200-jokes-for-coffee-lovers",
-      "resume": true,
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
-      "status": "planned",
+      "status": "ready",
       "topic": "Jokes for coffee lovers",
       "tries": 0
     },
