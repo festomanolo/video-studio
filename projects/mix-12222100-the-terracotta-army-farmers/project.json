@@ -67,3 +67,14 @@
         "text": "The faces differ from one another",
         "type": "fact"
       }
+    },
+    {
+      "say": "Now picture them in bright colour. They were painted, though much of that paint has been lost.",
+      "visual": {
+        "bgQuery": "terracotta warrior statue",
+        "label": "ORIGINALLY",
+        "text": "Painted in bright colours, much now lost",
+        "type": "fact"
+      }
+    },
+    {
