@@ -309,3 +309,35 @@
               {
                 "cue": "nyingi",
                 "icon": "✨",
+                "text": "Kamera nyingi zinauona, baadhi zinauchuja"
+              }
+            ],
+            "title": "Jaribu Mwenyewe"
+          }
+        },
+        {
+          "say": "Kumbe siku zote umekuwa ukiongea kwa mwanga. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Unaongea Kwa Mwanga"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Kila ukibonyeza kitufe, rimoti inatuma ishara ya haraka kwa infrared, mwanga ambao macho yetu hayauoni.\nElekeza rimoti kwenye kamera ya simu na ubonyeze kitufe. Baadhi ya kamera zinauchuja, lakini nyingi zinauona.\nJe, simu yako imeuona mwanga huo?",
+        "hashtags": [
+          "#infrared",
+          "#rimoti",
+          "#teknolojia",
+          "#sayansi",
+          "#maajabu"
+        ],
+        "hook": "Rimoti ya TV yako inakukonyeza, na huenda simu yako ikakuonyesha ukweli."
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
