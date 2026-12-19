@@ -18,3 +18,23 @@
       "visual": {
         "bgQuery": "antikythera mechanism",
         "emoji": "⚙️",
+        "text": "This shipwreck lump was full of gears",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Sponge divers had found the wreck in 1900, off the Greek island of Antikythera.",
+      "visual": {
+        "bgQuery": "greek island sea",
+        "imageQuery": "shipwreck underwater diver",
+        "label": "ANTIKYTHERA, GREECE · 1900",
+        "text": "Sponge divers find an ancient shipwreck",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The lump came up with other finds. Then, in 1902, someone noticed gear wheels inside.",
+      "visual": {
+        "bgQuery": "bronze gears",
+        "label": "Gear wheels noticed in the bronze",
+        "sub": "Two years after the wreck was found",
