@@ -514,7 +514,7 @@ fn tick(st: &S) -> Result<()> {
                         if it["resume"] == true {
                             Some((1, key, i))
                         } else if long {
-                            (d >= c.day && d <= c.day + ahead + 4).then_some((1, key, i))
+                            (d <= c.day + ahead + 4).then_some((1, key, i))
                         } else {
                             (d >= c.day && d <= c.day + ahead).then_some((if d <= c.day + 1 { 0 } else { 2 }, key, i))
                         }
