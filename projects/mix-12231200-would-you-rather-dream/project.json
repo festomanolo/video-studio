@@ -48,3 +48,11 @@
     {
       "say": "Still happy with your house? Good, because the bedroom is harder.",
       "visual": {
+        "label": "HALFWAY THROUGH",
+        "text": "The bedroom is harder",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The comfiest bed ever, but it tucks you in before sunset. Or a glass ceiling full of stars, and pigeons staring back.",
+      "visual": {
