@@ -133,7 +133,7 @@
       "channel": "tech",
       "date": "2026-11-29",
       "engine": "studio",
-      "error": "failed",
+      "error": null,
       "facts": "microphones hear noise; speaker plays the opposite wave; waves cancel",
       "hook": "Your headphones fight sound with more sound.",
       "id": "c0009",
