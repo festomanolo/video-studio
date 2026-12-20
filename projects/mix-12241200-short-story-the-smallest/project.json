@@ -73,3 +73,14 @@
     {
       "say": "Then, with a click, the whole street went dark. The power was out.",
       "visual": {
+        "bgQuery": "dark street",
+        "fx": {
+          "name": "snow",
+          "opacity": 0.5
+        },
+        "imageQuery": "snowy street night",
+        "label": "CLICK",
+        "text": "Every window went black.",
+        "transition": "flash",
+        "type": "fact"
+      }
