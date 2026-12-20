@@ -1,0 +1,32 @@
+{
+ "grade": "bw",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Atomic cloud over Hiroshima, 6 August 1945",
+   "kind": "photo",
+   "commons": "File:Atomic cloud over Hiroshima.jpg",
+   "file": "P01_Atomic_cloud_over_Hiroshima.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Atomic_cloud_over_Hiroshima.jpg",
+   "credit": "George R. Caron",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1945-08-06",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "Atomic cloud over Nagasaki, 9 August 1945",
+   "kind": "photo",
+   "commons": "File:Nagasakibomb.jpg",
+   "file": "P02_Nagasakibomb.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Nagasakibomb.jpg",
+   "credit": "Charles Levy",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "9 August 1945date QS:P571,+1945-08-09T00:00:00Z/11",
+   "license_ok": true
+  }
+ ],
+ "recreations": []
+}

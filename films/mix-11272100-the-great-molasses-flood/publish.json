@@ -1,5 +1,88 @@
 {
+  "account": "faceless",
+  "coverMedia": {
+    "id": "5c1dd8b8-80fe-493e-8be5-b2eaf6431380",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/fVV09hLqKA.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "72aa4c12-34d4-40ba-a222-359026b8a183",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/IZsDMrUDBZ.mp4"
+  },
   "nextAttempt": 0,
+  "publishedAt": 1797802377.360243,
   "queuedAt": 1797802260.14885,
-  "status": "pending"
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "In 1919, a wave of syrup swept through Boston.\n\n\"Slow as molasses\" stopped being true in Boston one January day in 1919. A tank of about 8.7 million litres burst, and a wave up to 7.6 m high raced through the streets at about 56 km/h. What's the strangest disaster you've ever heard of?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#HiddenHistory #MolassesFlood #Boston1919 #HistoryFacts #StrangeHistory\n\nCredits:\nThe Great Molasses Flood - credits\n\nNarration: Kokoro-82M voice af_heart (Apache-2.0).\nSound effects: synthesised in code (no samples).\n\nImages (all public domain, via Wikimedia Commons):\n- Aftermath of the molasses flood, Boston 1919 - BPL (Boston Public Library) - Public domain\n  https://commons.wikimedia.org/wiki/File:BostonMolassesDisaster.jpg\n- The molasses tank before it burst - The Bostonian Society - Public domain\n  https://commons.wikimedia.org/wiki/File:North_End_molasses_tank.jpg\n- Wreckage under the elevated railway, 1919 - Unknown author - Public domain\n  https://commons.wikimedia.org/wiki/File:Boston_1919_molasses_disaster_-_el_train_structure.jpg\n- Elevated railway after the flood, January 1919 - Boston Elevated Railway Company (City of Boston Archives) - Public domain\n  https://commons.wikimedia.org/wiki/File:Boston_Elevated_Railway_after_the_Molasses_Flood,_January_1919,_from_the_City_of_Boston_Archives_-_9800-018-054.jpg\n- Wreckage under the elevated tracks - Unknown author - Public domain\n  https://commons.wikimedia.org/wiki/File:GreatMolassesFlood_1919-Wreckage_under_the_elevated_tracks.jpg\n\nFilm engine: cinematic-film skill (MIT).",
+      "channel": "florah_vista",
+      "date": "2026-12-23T16:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxwd485w00019k4wo43ooabn"
+        }
+      ],
+      "scheduledAt": 1797802377.179592,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "In 1919, a wave of syrup swept through Boston.\n\n\"Slow as molasses\" stopped being true in Boston one January day in 1919. A tank of about 8.7 million litres burst, and a wave up to 7.6 m high raced through the streets at about 56 km/h. What's the strangest disaster you've ever heard of?\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#HiddenHistory #MolassesFlood #Boston1919 #HistoryFacts #StrangeHistory #Shorts\n\nCredits:\nThe Great Molasses Flood - credits\n\nNarration: Kokoro-82M voice af_heart (Apache-2.0).\nSound effects: synthesised in code (no samples).\n\nImages (all public domain, via Wikimedia Commons):\n- Aftermath of the molasses flood, Boston 1919 - BPL (Boston Public Library) - Public domain\n  https://commons.wikimedia.org/wiki/File:BostonMolassesDisaster.jpg\n- The molasses tank before it burst - The Bostonian Society - Public domain\n  https://commons.wikimedia.org/wiki/File:North_End_molasses_tank.jpg\n- Wreckage under the elevated railway, 1919 - Unknown author - Public domain\n  https://commons.wikimedia.org/wiki/File:Boston_1919_molasses_disaster_-_el_train_structure.jpg\n- Elevated railway after the flood, January 1919 - Boston Elevated Railway Company (City of Boston Archives) - Public domain\n  https://commons.wikimedia.org/wiki/File:Boston_Elevated_Railway_after_the_Molasses_Flood,_January_1919,_from_the_City_of_Boston_Archives_-_9800-018-054.jpg\n- Wreckage under the elevated tracks - Unknown author - Public domain\n  https://commons.wikimedia.org/wiki/File:GreatMolassesFlood_1919-Wreckage_under_the_elevated_tracks.jpg\n\nFilm engine: cinematic-film skill (MIT).",
+      "channel": "@the-templars",
+      "date": "2026-12-22T17:30:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "20:30 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxwd48ck00029k4wjmqwzeut"
+        }
+      ],
+      "scheduledAt": 1797802377.360206,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "HiddenHistory",
+            "value": "HiddenHistory"
+          },
+          {
+            "label": "MolassesFlood",
+            "value": "MolassesFlood"
+          },
+          {
+            "label": "Boston1919",
+            "value": "Boston1919"
+          },
+          {
+            "label": "HistoryFacts",
+            "value": "HistoryFacts"
+          },
+          {
+            "label": "StrangeHistory",
+            "value": "StrangeHistory"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "In 1919, a wave of syrup swept through Boston #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
 }

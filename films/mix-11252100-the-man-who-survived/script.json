@@ -1,0 +1,153 @@
+{
+ "title": "The Man Who Survived Twice",
+ "takes": [
+  {
+   "take": "T01_cold_open",
+   "lines": [
+    {
+     "id": 1,
+     "text": "He survived Hiroshima. Then he went home to Nagasaki.",
+     "spoken": "He survived Hiroshima. Then he went home to Nagasaki.",
+     "hero": "the two city markers on the dark map, a route arcing between them",
+     "typed": "HIROSHIMA · NAGASAKI (map labels)",
+     "gap_after": 0.6
+    },
+    {
+     "id": 2,
+     "text": "His name was Tsutomu Yamaguchi.",
+     "spoken": "His name was Tsutomu Yamaguchi.",
+     "hero": "the title, set big over the board",
+     "typed": "THE MAN WHO SURVIVED TWICE · HIDDEN HISTORY",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T02_hiroshima",
+   "lines": [
+    {
+     "id": 3,
+     "text": "In August 1945, he was away from home, in Hiroshima on a business trip.",
+     "spoken": "In August, nineteen forty-five, he was away from home, in Hiroshima on a business trip.",
+     "hero": "a luggage-tag card pinned on Hiroshima: ON BUSINESS",
+     "typed": "ON BUSINESS",
+     "gap_after": 0.6
+    },
+    {
+     "id": 4,
+     "text": "On the sixth of August, an atomic bomb fell on the city.",
+     "spoken": "On the sixth of August, an atomic bomb fell on the city.",
+     "hero": "the date block, then the Hiroshima cloud photograph",
+     "typed": "6 AUGUST 1945",
+     "gap_after": 0.6
+    },
+    {
+     "id": 5,
+     "text": "Somehow, he lived.",
+     "spoken": "Somehow, he lived.",
+     "hero": "SURVIVED stamp on the Hiroshima card",
+     "typed": "SURVIVED",
+     "gap_after": 0.7
+    },
+    {
+     "id": 6,
+     "text": "Then he did what almost anyone would do after a day like that. He went home.",
+     "spoken": "Then he did what almost anyone would do after a day like that. He went home.",
+     "hero": "the route drawing on across the map, Hiroshima to Nagasaki",
+     "typed": "",
+     "gap_after": 1.1
+    }
+   ]
+  },
+  {
+   "take": "T03_nagasaki",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Home was Nagasaki. Three days later, a second atomic bomb fell there.",
+     "spoken": "Home was Nagasaki. Three days later, a second atomic bomb fell there.",
+     "hero": "the Nagasaki date block, then the Nagasaki cloud photograph",
+     "typed": "9 AUGUST 1945",
+     "gap_after": 0.55
+    },
+    {
+     "id": 8,
+     "text": "And somehow, he lived again.",
+     "spoken": "And somehow, he lived again.",
+     "hero": "a second SURVIVED stamp on the Nagasaki card",
+     "typed": "SURVIVED",
+     "gap_after": 0.6
+    },
+    {
+     "id": 9,
+     "text": "Two cities. Two bombs. And the same man, in both.",
+     "spoken": "Two cities. Two bombs. And the same man, in both.",
+     "hero": "wide: both cloud photographs, both stamps, the route between",
+     "typed": "",
+     "gap_after": 1.1
+    }
+   ]
+  },
+  {
+   "take": "T04_the_record",
+   "lines": [
+    {
+     "id": 10,
+     "text": "People often call him the only person to survive both. The record is more careful.",
+     "spoken": "People often call him the only person to survive both. The record is more careful.",
+     "hero": "handwritten 'the only one?' with a question ring, beside the board",
+     "typed": "the only one? (handwritten)",
+     "gap_after": 0.75
+    },
+    {
+     "id": 11,
+     "text": "In 2009, he was officially recognised as a survivor of both.",
+     "spoken": "In two thousand nine, he was officially recognised as a survivor of both.",
+     "hero": "2009 set big; a BOTH stamp lands",
+     "typed": "2009 · BOTH",
+     "gap_after": 0.7
+    },
+    {
+     "id": 12,
+     "text": "He lived on for decades after those three days, and died in 2010, at ninety-three.",
+     "spoken": "He lived on for decades after those three days, and died in twenty ten, at ninety-three.",
+     "hero": "a quiet counter rolling to 93 beside 2010",
+     "typed": "2010 · 93",
+     "gap_after": 1.1
+    }
+   ]
+  },
+  {
+   "take": "T05_close",
+   "lines": [
+    {
+     "id": 13,
+     "text": "Twice, the war's worst day found him. Twice, he outlived it.",
+     "spoken": "Twice, the war's worst day found him. Twice, he outlived it.",
+     "hero": "pull back: both cities, both stamps, the route between them",
+     "typed": "",
+     "gap_after": 0.85
+    },
+    {
+     "id": 14,
+     "text": "So was he the unluckiest man of the war, or the luckiest?",
+     "spoken": "So was he the unluckiest man of the war, or the luckiest?",
+     "hero": "the whole board, composed",
+     "typed": "",
+     "gap_after": 1.6
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Only facts from the brief (owner-supplied list) are used; no other names, numbers or dates.",
+  "Name: Tsutomu Yamaguchi (brief).",
+  "In Hiroshima on business on 6 August 1945, the day it was bombed (brief).",
+  "Returned to Nagasaki, bombed 9 August 1945 (brief). 'Three days later' is the interval between the two given dates, not a new fact. 'Home' follows the owner's hook ('went home to Nagasaki').",
+  "Officially recognised as a survivor of both in 2009 (brief). Who recognised him is not in the brief, so it is not named.",
+  "Died 2010 aged 93 (brief).",
+  "Myth check: he is popularly called 'the only person to survive both bombs'. The brief only supports 'officially recognised as a survivor of both', so the film says plainly that the record is more careful than the popular line, and adds no count of other survivors.",
+  "No injuries, travel mode, job, employer or quotes are claimed: none are in the brief.",
+  "'Decades' after 1945 follows from the given dates (1945 to 2010); no new number is spoken."
+ ]
+}
