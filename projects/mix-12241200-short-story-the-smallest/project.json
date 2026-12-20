@@ -62,3 +62,14 @@
     {
       "say": "By Christmas Eve, it stood alone on the shelf. Too small, it thought, to light anything at all.",
       "visual": {
+        "bgQuery": "wooden shelf",
+        "imageQuery": "empty wooden shelf",
+        "label": "CHRISTMAS EVE",
+        "text": "The last one left.",
+        "transition": "slide",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Then, with a click, the whole street went dark. The power was out.",
+      "visual": {
