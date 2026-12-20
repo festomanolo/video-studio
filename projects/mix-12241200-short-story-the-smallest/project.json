@@ -52,3 +52,13 @@
             "cue": "paper",
             "icon": "🌲",
             "text": "The pine one"
+          }
+        ],
+        "title": "Who went home",
+        "transition": "push",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "By Christmas Eve, it stood alone on the shelf. Too small, it thought, to light anything at all.",
+      "visual": {
