@@ -598,6 +598,7 @@
       "topic": "Quiz: guess the country from one clue"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-11-27",
       "engine": "cinematic",
@@ -607,10 +608,12 @@
       "hook": "In 1919, a wave of syrup swept through Boston.",
       "id": "c0034",
       "job": "j1a294def262",
+      "output": "films/mix-11272100-the-great-molasses-flood/out/mix-11272100-the-great-molasses-flood.mp4",
       "project": "mix-11272100-the-great-molasses-flood",
       "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
-      "status": "making",
+      "status": "ready",
       "topic": "The Great Molasses Flood",
       "tries": 1
     },
@@ -2198,13 +2201,17 @@
     {
       "channel": "tech",
       "date": "2026-12-24",
+      "engine": "studio",
+      "error": null,
       "facts": "A fridge pumps a special fluid, called a refrigerant, round a loop of pipes. Inside the fridge the liquid evaporates into gas and soaks up heat. A compressor then squeezes the gas, making it hot. In the pipes at the back or sides it releases that heat into the kitchen and turns back into liquid. A narrow opening drops its pressure, it becomes very cold, and the loop starts again. Everyday analogy: sweat cooling your skin as it evaporates.",
       "format": "how it works",
       "hook": "Your fridge does not make cold. It moves heat out.",
       "id": "c0112",
+      "job": "j1a2955dd861",
       "planned": true,
+      "project": "tech-12240730-how-fridge-makes-things",
       "slot": "07:30",
-      "status": "planned",
+      "status": "making",
       "topic": "How a fridge makes things cold"
     },
     {

@@ -2,6 +2,9 @@
   "agent": "claude",
   "enabled": true,
   "minutes": {
+    "cinematic-natural": [
+      138.2
+    ],
     "studio": [
       81.5,
       68.0,
