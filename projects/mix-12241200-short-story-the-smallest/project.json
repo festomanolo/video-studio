@@ -8,3 +8,14 @@
   "fps": 30,
   "id": "mix-12241200-short-story-the-smallest",
   "mode": "trend",
+  "music": {
+    "query": "gentle christmas piano",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The smallest candle in the shop was sure nobody would choose it.",
+      "visual": {
+        "bgQuery": "small candle",
+        "emoji": "🕯️",
+        "sfx": false,
