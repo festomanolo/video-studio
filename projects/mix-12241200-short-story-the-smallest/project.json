@@ -19,3 +19,14 @@
         "bgQuery": "small candle",
         "emoji": "🕯️",
         "sfx": false,
+        "text": "Nobody would choose the smallest candle.",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "All December, the shelves were full of tall candles. Red ones, gold ones, ones that smelled like pine.",
+      "visual": {
+        "bgQuery": "candle shop",
+        "kicker": "A SHORT STORY",
+        "title": "The Smallest Candle",
+        "transition": "page-turn",
