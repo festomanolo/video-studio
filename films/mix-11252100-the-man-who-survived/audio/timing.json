@@ -1,0 +1,134 @@
+{
+  "total_duration": 63.797,
+  "lead_in": 0.9,
+  "tail_out": 3.0,
+  "tempo": 0.9394,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_cold_open",
+      "caption": "He survived Hiroshima. Then he went home to Nagasaki.",
+      "vo": "He survived Hiroshima. Then he went home to Nagasaki.",
+      "start": 0.9,
+      "end": 4.209,
+      "duration": 3.309
+    },
+    {
+      "id": 2,
+      "scene": "T01_cold_open",
+      "caption": "His name was Tsutomu Yamaguchi.",
+      "vo": "His name was Tsutomu Yamaguchi.",
+      "start": 4.809,
+      "end": 6.638,
+      "duration": 1.829
+    },
+    {
+      "id": 3,
+      "scene": "T02_hiroshima",
+      "caption": "In August 1945, he was away from home, in Hiroshima on a business trip.",
+      "vo": "In August, nineteen forty-five, he was away from home, in Hiroshima on a business trip.",
+      "start": 7.438,
+      "end": 12.77,
+      "duration": 5.332
+    },
+    {
+      "id": 4,
+      "scene": "T02_hiroshima",
+      "caption": "On the sixth of August, an atomic bomb fell on the city.",
+      "vo": "On the sixth of August, an atomic bomb fell on the city.",
+      "start": 13.37,
+      "end": 16.588,
+      "duration": 3.218
+    },
+    {
+      "id": 5,
+      "scene": "T02_hiroshima",
+      "caption": "Somehow, he lived.",
+      "vo": "Somehow, he lived.",
+      "start": 17.188,
+      "end": 18.258,
+      "duration": 1.07
+    },
+    {
+      "id": 6,
+      "scene": "T02_hiroshima",
+      "caption": "Then he did what almost anyone would do after a day like that. He went home.",
+      "vo": "Then he did what almost anyone would do after a day like that. He went home.",
+      "start": 18.958,
+      "end": 23.1,
+      "duration": 4.141
+    },
+    {
+      "id": 7,
+      "scene": "T03_nagasaki",
+      "caption": "Home was Nagasaki. Three days later, a second atomic bomb fell there.",
+      "vo": "Home was Nagasaki. Three days later, a second atomic bomb fell there.",
+      "start": 24.2,
+      "end": 28.906,
+      "duration": 4.706
+    },
+    {
+      "id": 8,
+      "scene": "T03_nagasaki",
+      "caption": "And somehow, he lived again.",
+      "vo": "And somehow, he lived again.",
+      "start": 29.456,
+      "end": 31.034,
+      "duration": 1.579
+    },
+    {
+      "id": 9,
+      "scene": "T03_nagasaki",
+      "caption": "Two cities. Two bombs. And the same man, in both.",
+      "vo": "Two cities. Two bombs. And the same man, in both.",
+      "start": 31.634,
+      "end": 34.81,
+      "duration": 3.176
+    },
+    {
+      "id": 10,
+      "scene": "T04_the_record",
+      "caption": "People often call him the only person to survive both. The record is more careful.",
+      "vo": "People often call him the only person to survive both. The record is more careful.",
+      "start": 35.91,
+      "end": 40.987,
+      "duration": 5.077
+    },
+    {
+      "id": 11,
+      "scene": "T04_the_record",
+      "caption": "In 2009, he was officially recognised as a survivor of both.",
+      "vo": "In two thousand nine, he was officially recognised as a survivor of both.",
+      "start": 41.737,
+      "end": 46.067,
+      "duration": 4.329
+    },
+    {
+      "id": 12,
+      "scene": "T04_the_record",
+      "caption": "He lived on for decades after those three days, and died in 2010, at ninety-three.",
+      "vo": "He lived on for decades after those three days, and died in twenty ten, at ninety-three.",
+      "start": 46.767,
+      "end": 52.075,
+      "duration": 5.309
+    },
+    {
+      "id": 13,
+      "scene": "T05_close",
+      "caption": "Twice, the war's worst day found him. Twice, he outlived it.",
+      "vo": "Twice, the war's worst day found him. Twice, he outlived it.",
+      "start": 53.175,
+      "end": 56.726,
+      "duration": 3.551
+    },
+    {
+      "id": 14,
+      "scene": "T05_close",
+      "caption": "So was he the unluckiest man of the war, or the luckiest?",
+      "vo": "So was he the unluckiest man of the war, or the luckiest?",
+      "start": 57.576,
+      "end": 60.797,
+      "duration": 3.221
+    }
+  ]
+}

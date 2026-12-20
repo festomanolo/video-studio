@@ -1,0 +1,13 @@
+{
+ "maps": [{
+  "name": "japan",
+  "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
+  "object": "countries",
+  "projection": {"type": "equirect", "lon0": 132, "lat0": 34},
+  "keep": ["Japan"],
+  "neighbors": {"source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json", "object": "countries",
+                "keep": ["South Korea", "North Korea", "China"], "dark": ["South Korea", "North Korea", "China"], "clip": [123, 28, 142, 41]},
+  "frame": [126.8, 30.9, 136.2, 36.4],
+  "places": {"Hiroshima": [34.39, 132.46], "Nagasaki": [32.75, 129.88]}
+ }]
+}
