@@ -30,3 +30,14 @@
         "kicker": "A SHORT STORY",
         "title": "The Smallest Candle",
         "transition": "page-turn",
+        "type": "title"
+      }
+    },
+    {
+      "say": "One by one, they went home in paper bags. The little candle at the back just watched.",
+      "visual": {
+        "bgQuery": "paper bag",
+        "items": [
+          {
+            "cue": "One",
+            "icon": "🔴",
