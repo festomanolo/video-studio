@@ -106,3 +106,13 @@
     },
     {
       "say": "She struck a match. One tiny flame. And it was enough. Enough to find each other, and sit down together.",
+      "visual": {
+        "bgQuery": "candlelit table",
+        "fx": {
+          "color": "accent",
+          "name": "light-leak",
+          "opacity": 0.4
+        },
+        "imageQuery": "family candlelight",
+        "label": "ONE TINY FLAME",
+        "text": "Enough to find each other.",
