@@ -9,5 +9,26 @@
   "options": {
     "length": "short"
   },
-  "prompt": "The man who survived both atomic bombs (format: mini documentary).\nCHANNEL: faceless entertainment for everyone: jokes, quizzes, would-you-rather, surprising facts, short stories and mini documentaries. Hook in the first 1.5 s. 15-35 s for trend formats, 60-90 s for documentaries. Write everything fresh: never copy jokes, posts or comments from anywhere. Keep it kind: no jokes about religion, ethnicity, disability or real private people. Use ONLY the facts given; invent no numbers, names or dates. Caption with 3-5 hashtags and a question that invites comments.\nHook (scene 1, say it in under 3 s): \"He survived Hiroshima. Then he went home to Nagasaki.\"\nFacts (use these; no other numbers, names or dates): Tsutomu Yamaguchi; in Hiroshima on business 6 Aug 1945; returned to Nagasaki, bombed 9 Aug 1945; officially recognised as a survivor of both in 2009; died 2010 aged 93\nNobody reviews this before it renders: re-read your project file once against these rules and fix it before you finish."
+  "prompt": "The man who survived both atomic bombs (format: mini documentary).\nCHANNEL: faceless entertainment for everyone: jokes, quizzes, would-you-rather, surprising facts, short stories and mini documentaries. Hook in the first 1.5 s. 15-35 s for trend formats, 60-90 s for documentaries. Write everything fresh: never copy jokes, posts or comments from anywhere. Keep it kind: no jokes about religion, ethnicity, disability or real private people. Use ONLY the facts given; invent no numbers, names or dates. Caption with 3-5 hashtags and a question that invites comments.\nHook (scene 1, say it in under 3 s): \"He survived Hiroshima. Then he went home to Nagasaki.\"\nFacts (use these; no other numbers, names or dates): Tsutomu Yamaguchi; in Hiroshima on business 6 Aug 1945; returned to Nagasaki, bombed 9 Aug 1945; officially recognised as a survivor of both in 2009; died 2010 aged 93\nNobody reviews this before it renders: re-read your project file once against these rules and fix it before you finish.",
+  "social": {
+    "hook": "He survived one atomic bomb, then went home to the city hit by the second.",
+    "caption": "Tsutomu Yamaguchi was in Hiroshima on business on 6 August 1945. Three days later, Nagasaki was bombed.\nIn 2009 he was officially recognised as a survivor of both. He died in 2010, aged 93.\nUnluckiest man of the war, or the luckiest? Tell us in the comments.",
+    "hashtags": [
+      "#HiddenHistory",
+      "#TsutomuYamaguchi",
+      "#Hiroshima",
+      "#Nagasaki",
+      "#HistoryFacts"
+    ],
+    "ytTitle": "He Survived Hiroshima, Then Went Home to Nagasaki | Hidden History",
+    "ytDescription": "Tsutomu Yamaguchi was in Hiroshima on business on 6 August 1945. He went home to Nagasaki, which was bombed on 9 August 1945. In 2009 he was officially recognised as a survivor of both, and he died in 2010, aged 93.\n\nHe is often called the only person to survive both bombs; the record says something more careful.\n\nUnluckiest man of the war, or the luckiest? Tell us in the comments.\n\nArchive photos: public domain. Music: CC0 (see credits).",
+    "ytTags": [
+      "tsutomu yamaguchi",
+      "hiroshima",
+      "nagasaki",
+      "survived both atomic bombs",
+      "hidden history",
+      "history documentary"
+    ]
+  }
 }
