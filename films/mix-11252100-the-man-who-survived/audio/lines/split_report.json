@@ -1,0 +1,156 @@
+[
+ {
+  "id": 1,
+  "take": "T01_cold_open",
+  "start": 0.0,
+  "end": 3.507,
+  "speech_s": 2.77,
+  "letters": 43,
+  "lps": 15.53,
+  "text": "He survived Hiroshima. Then he went home to Nagasaki.",
+  "flag": false
+ },
+ {
+  "id": 2,
+  "take": "T01_cold_open",
+  "start": 3.507,
+  "end": 5.63,
+  "speech_s": 1.77,
+  "letters": 26,
+  "lps": 14.69,
+  "text": "His name was Tsutomu Yamaguchi.",
+  "flag": false
+ },
+ {
+  "id": 3,
+  "take": "T02_hiroshima",
+  "start": 0.0,
+  "end": 5.419,
+  "speech_s": 4.45,
+  "letters": 68,
+  "lps": 15.3,
+  "text": "In August 1945, he was away from home, in Hiroshima on a business trip.",
+  "flag": false
+ },
+ {
+  "id": 4,
+  "take": "T02_hiroshima",
+  "start": 5.419,
+  "end": 9.177,
+  "speech_s": 2.77,
+  "letters": 43,
+  "lps": 15.52,
+  "text": "On the sixth of August, an atomic bomb fell on the city.",
+  "flag": false
+ },
+ {
+  "id": 5,
+  "take": "T02_hiroshima",
+  "start": 9.177,
+  "end": 10.924,
+  "speech_s": 1.03,
+  "letters": 14,
+  "lps": 13.6,
+  "text": "Somehow, he lived.",
+  "flag": false
+ },
+ {
+  "id": 6,
+  "take": "T02_hiroshima",
+  "start": 10.924,
+  "end": 15.21,
+  "speech_s": 3.51,
+  "letters": 59,
+  "lps": 16.81,
+  "text": "Then he did what almost anyone would do after a day like that. He went home.",
+  "flag": false
+ },
+ {
+  "id": 7,
+  "take": "T03_nagasaki",
+  "start": 0.0,
+  "end": 4.83,
+  "speech_s": 3.93,
+  "letters": 55,
+  "lps": 14.0,
+  "text": "Home was Nagasaki. Three days later, a second atomic bomb fell there.",
+  "flag": false
+ },
+ {
+  "id": 8,
+  "take": "T03_nagasaki",
+  "start": 4.83,
+  "end": 7.054,
+  "speech_s": 1.5,
+  "letters": 22,
+  "lps": 14.63,
+  "text": "And somehow, he lived again.",
+  "flag": false
+ },
+ {
+  "id": 9,
+  "take": "T03_nagasaki",
+  "start": 7.054,
+  "end": 10.42,
+  "speech_s": 2.67,
+  "letters": 36,
+  "lps": 13.5,
+  "text": "Two cities. Two bombs. And the same man, in both.",
+  "flag": false
+ },
+ {
+  "id": 10,
+  "take": "T04_the_record",
+  "start": 0.0,
+  "end": 5.172,
+  "speech_s": 4.41,
+  "letters": 66,
+  "lps": 14.97,
+  "text": "People often call him the only person to survive both. The record is more careful.",
+  "flag": false
+ },
+ {
+  "id": 11,
+  "take": "T04_the_record",
+  "start": 5.172,
+  "end": 9.958,
+  "speech_s": 3.74,
+  "letters": 59,
+  "lps": 15.78,
+  "text": "In 2009, he was officially recognised as a survivor of both.",
+  "flag": false
+ },
+ {
+  "id": 12,
+  "take": "T04_the_record",
+  "start": 9.958,
+  "end": 15.3,
+  "speech_s": 4.43,
+  "letters": 69,
+  "lps": 15.57,
+  "text": "He lived on for decades after those three days, and died in 2010, at ninety-three.",
+  "flag": false
+ },
+ {
+  "id": 13,
+  "take": "T05_close",
+  "start": 0.0,
+  "end": 3.747,
+  "speech_s": 2.99,
+  "letters": 45,
+  "lps": 15.05,
+  "text": "Twice, the war's worst day found him. Twice, he outlived it.",
+  "flag": false
+ },
+ {
+  "id": 14,
+  "take": "T05_close",
+  "start": 3.747,
+  "end": 7.19,
+  "speech_s": 2.83,
+  "letters": 44,
+  "lps": 15.55,
+  "text": "So was he the unluckiest man of the war, or the luckiest?",
+  "flag": false
+ }
+]
