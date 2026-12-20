@@ -116,3 +116,14 @@
         "imageQuery": "family candlelight",
         "label": "ONE TINY FLAME",
         "text": "Enough to find each other.",
+        "transition": "light-sweep",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The smallest candle was sure nobody would choose it. It never guessed it would be the one that brought everyone together.",
+      "visual": {
+        "bgQuery": "candle flame",
+        "cta": "Tell us in the comments, and send this to them",
+        "title": "Who is the small light in your family?",
+        "transition": "circle-zoom",
