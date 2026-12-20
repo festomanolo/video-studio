@@ -1,0 +1,143 @@
+{
+  "total_duration": 63.798,
+  "lead_in": 0.9,
+  "tail_out": 3.0,
+  "tempo": 0.9596,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_cold_open",
+      "caption": "In 1919, a wave of syrup swept through Boston.",
+      "vo": "In nineteen nineteen, a wave of syrup swept through Boston.",
+      "start": 0.9,
+      "end": 4.174,
+      "duration": 3.274
+    },
+    {
+      "id": 2,
+      "scene": "T01_cold_open",
+      "caption": "Not water. Molasses.",
+      "vo": "Not water. Molasses.",
+      "start": 4.774,
+      "end": 6.166,
+      "duration": 1.392
+    },
+    {
+      "id": 3,
+      "scene": "T02_the_tank",
+      "caption": "We call slow things slow as molasses, and for good reason.",
+      "vo": "We call slow things slow as molasses, and for good reason.",
+      "start": 6.966,
+      "end": 10.42,
+      "duration": 3.454
+    },
+    {
+      "id": 4,
+      "scene": "T02_the_tank",
+      "caption": "It's thick, it's sticky, and it pours at a crawl.",
+      "vo": "It's thick, it's sticky, and it pours at a crawl.",
+      "start": 11.02,
+      "end": 13.369,
+      "duration": 2.349
+    },
+    {
+      "id": 5,
+      "scene": "T02_the_tank",
+      "caption": "On the 15th of January, 1919, Boston had a giant tank of it.",
+      "vo": "On the fifteenth of January, nineteen nineteen, Boston had a giant tank of it.",
+      "start": 13.969,
+      "end": 18.729,
+      "duration": 4.76
+    },
+    {
+      "id": 6,
+      "scene": "T02_the_tank",
+      "caption": "About 8.7 million litres, sitting still. Sweet, sticky, harmless.",
+      "vo": "About eight point seven million litres, sitting still. Sweet, sticky, harmless.",
+      "start": 19.329,
+      "end": 23.957,
+      "duration": 4.628
+    },
+    {
+      "id": 7,
+      "scene": "T03_the_wave",
+      "caption": "Then the tank burst.",
+      "vo": "Then the tank burst.",
+      "start": 25.257,
+      "end": 26.384,
+      "duration": 1.127
+    },
+    {
+      "id": 8,
+      "scene": "T03_the_wave",
+      "caption": "A wave rolled out, up to about 7.6 metres high. About as tall as a two-storey house.",
+      "vo": "A wave rolled out, up to about seven point six metres high. About as tall as a two-storey house.",
+      "start": 27.084,
+      "end": 33.282,
+      "duration": 6.198
+    },
+    {
+      "id": 9,
+      "scene": "T03_the_wave",
+      "caption": "It moved at about 56 kilometres an hour, faster than anyone could run.",
+      "vo": "It moved at about fifty-six kilometres an hour, faster than anyone could run.",
+      "start": 33.882,
+      "end": 38.302,
+      "duration": 4.42
+    },
+    {
+      "id": 10,
+      "scene": "T03_the_wave",
+      "caption": "Slow as molasses? Not that day. Not even close.",
+      "vo": "Slow as molasses? Not that day. Not even close.",
+      "start": 38.902,
+      "end": 41.908,
+      "duration": 3.006
+    },
+    {
+      "id": 11,
+      "scene": "T04_the_cost",
+      "caption": "21 people died.",
+      "vo": "Twenty-one people died.",
+      "start": 42.708,
+      "end": 44.108,
+      "duration": 1.4
+    },
+    {
+      "id": 12,
+      "scene": "T04_the_cost",
+      "caption": "About 150 more were hurt.",
+      "vo": "About a hundred and fifty more were hurt.",
+      "start": 44.708,
+      "end": 46.628,
+      "duration": 1.92
+    },
+    {
+      "id": 13,
+      "scene": "T04_the_cost",
+      "caption": "Syrup doesn't drain away like water. It clings, and it holds on.",
+      "vo": "Syrup doesn't drain away like water. It clings, and it holds on.",
+      "start": 47.228,
+      "end": 51.236,
+      "duration": 4.008
+    },
+    {
+      "id": 14,
+      "scene": "T05_close",
+      "caption": "And for decades afterwards, people say, the area still smelled sweet.",
+      "vo": "And for decades afterwards, people say, the area still smelled sweet.",
+      "start": 52.036,
+      "end": 56.022,
+      "duration": 3.986
+    },
+    {
+      "id": 15,
+      "scene": "T05_close",
+      "caption": "So what else around us seems perfectly harmless, right up until the day it isn't?",
+      "vo": "So what else around us seems perfectly harmless, right up until the day it isn't?",
+      "start": 56.622,
+      "end": 60.798,
+      "duration": 4.176
+    }
+  ]
+}

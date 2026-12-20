@@ -1,0 +1,109 @@
+{
+ "segments": [
+  {
+   "id": 1,
+   "scene": "T01_cold_open",
+   "caption": "In 1919, a wave of syrup swept through Boston.",
+   "vo": "In nineteen nineteen, a wave of syrup swept through Boston.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 2,
+   "scene": "T01_cold_open",
+   "caption": "Not water. Molasses.",
+   "vo": "Not water. Molasses.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 3,
+   "scene": "T02_the_tank",
+   "caption": "We call slow things slow as molasses, and for good reason.",
+   "vo": "We call slow things slow as molasses, and for good reason.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 4,
+   "scene": "T02_the_tank",
+   "caption": "It's thick, it's sticky, and it pours at a crawl.",
+   "vo": "It's thick, it's sticky, and it pours at a crawl.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 5,
+   "scene": "T02_the_tank",
+   "caption": "On the 15th of January, 1919, Boston had a giant tank of it.",
+   "vo": "On the fifteenth of January, nineteen nineteen, Boston had a giant tank of it.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 6,
+   "scene": "T02_the_tank",
+   "caption": "About 8.7 million litres, sitting still. Sweet, sticky, harmless.",
+   "vo": "About eight point seven million litres, sitting still. Sweet, sticky, harmless.",
+   "gap_after": 1.3
+  },
+  {
+   "id": 7,
+   "scene": "T03_the_wave",
+   "caption": "Then the tank burst.",
+   "vo": "Then the tank burst.",
+   "gap_after": 0.7
+  },
+  {
+   "id": 8,
+   "scene": "T03_the_wave",
+   "caption": "A wave rolled out, up to about 7.6 metres high. About as tall as a two-storey house.",
+   "vo": "A wave rolled out, up to about seven point six metres high. About as tall as a two-storey house.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 9,
+   "scene": "T03_the_wave",
+   "caption": "It moved at about 56 kilometres an hour, faster than anyone could run.",
+   "vo": "It moved at about fifty-six kilometres an hour, faster than anyone could run.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 10,
+   "scene": "T03_the_wave",
+   "caption": "Slow as molasses? Not that day. Not even close.",
+   "vo": "Slow as molasses? Not that day. Not even close.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 11,
+   "scene": "T04_the_cost",
+   "caption": "21 people died.",
+   "vo": "Twenty-one people died.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 12,
+   "scene": "T04_the_cost",
+   "caption": "About 150 more were hurt.",
+   "vo": "About a hundred and fifty more were hurt.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 13,
+   "scene": "T04_the_cost",
+   "caption": "Syrup doesn't drain away like water. It clings, and it holds on.",
+   "vo": "Syrup doesn't drain away like water. It clings, and it holds on.",
+   "gap_after": 0.8
+  },
+  {
+   "id": 14,
+   "scene": "T05_close",
+   "caption": "And for decades afterwards, people say, the area still smelled sweet.",
+   "vo": "And for decades afterwards, people say, the area still smelled sweet.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 15,
+   "scene": "T05_close",
+   "caption": "So what else around us seems perfectly harmless, right up until the day it isn't?",
+   "vo": "So what else around us seems perfectly harmless, right up until the day it isn't?",
+   "gap_after": 1.6
+  }
+ ]
+}
