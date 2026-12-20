@@ -1,0 +1,389 @@
+{
+  "caption": "Your fridge does not make cold. It moves heat out. #fridge #refrigerator #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12240730-how-fridge-makes-things",
+  "mode": "explainer",
+  "music": {
+    "query": "curious light electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Your fridge does not make cold. It moves heat out.",
+      "visual": {
+        "bgQuery": "open fridge",
+        "kicker": "HOW IT WORKS",
+        "subtitle": "It does not make cold",
+        "title": "Your Fridge Moves Heat",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Ever felt sweat cool you down? As it dries, it carries heat off your skin.",
+      "visual": {
+        "bgQuery": "sweat drops",
+        "items": [
+          {
+            "cue": "sweat",
+            "icon": "💧",
+            "text": "Sweat sits on your skin"
+          },
+          {
+            "cue": "dries",
+            "icon": "🌬️",
+            "text": "It dries into the air"
+          },
+          {
+            "cue": "heat",
+            "icon": "🔥",
+            "text": "And takes your heat with it"
+          }
+        ],
+        "title": "Like Sweat On Your Skin",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Your fridge plays the same trick, pumping a special fluid, called a refrigerant, round a loop.",
+      "visual": {
+        "kicker": "THE SPECIAL FLUID",
+        "preset": "orbit",
+        "subtitle": "Pumped round a loop of pipes",
+        "title": "Refrigerant",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Inside the fridge, the liquid turns into gas, just like sweat, and soaks up heat.",
+      "visual": {
+        "bgQuery": "fridge shelves",
+        "nodes": [
+          {
+            "cue": "liquid",
+            "id": "liquid",
+            "label": "Liquid",
+            "sub": "flows inside"
+          },
+          {
+            "cue": "gas",
+            "id": "gas",
+            "label": "Turns To Gas",
+            "sub": "like sweat drying"
+          },
+          {
+            "cue": "soaks",
+            "id": "heat",
+            "label": "Soaks Up Heat",
+            "sub": "your food cools"
+          }
+        ],
+        "title": "Inside: Heat Soaked Up",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "But that heat has to go somewhere. So a compressor squeezes the gas, making it hot.",
+      "visual": {
+        "bgQuery": "fridge compressor",
+        "nodes": [
+          {
+            "cue": "heat",
+            "id": "warm",
+            "label": "Gas Full Of Heat"
+          },
+          {
+            "cue": "compressor",
+            "id": "comp",
+            "label": "Compressor",
+            "sub": "squeezes it"
+          },
+          {
+            "cue": "hot",
+            "id": "hot",
+            "label": "Hot Gas"
+          }
+        ],
+        "title": "Squeeze It Hot",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Pipes at the back release that heat into your kitchen, and it turns back into liquid.",
+      "visual": {
+        "bgQuery": "kitchen",
+        "items": [
+          {
+            "cue": "Pipes",
+            "icon": "🔧",
+            "text": "Pipes at the back or sides"
+          },
+          {
+            "cue": "kitchen",
+            "icon": "🏠",
+            "text": "Heat goes into your kitchen"
+          },
+          {
+            "cue": "liquid",
+            "icon": "💧",
+            "text": "The gas turns back into liquid"
+          }
+        ],
+        "title": "Heat Out The Back",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Then a narrow opening drops its pressure. It turns very cold, and the loop starts again.",
+      "visual": {
+        "bgQuery": "frost ice",
+        "edges": [
+          [
+            "gap",
+            "drop"
+          ],
+          [
+            "drop",
+            "cold"
+          ],
+          [
+            "cold",
+            "loop"
+          ],
+          [
+            "loop",
+            "gap"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "narrow",
+            "id": "gap",
+            "label": "Narrow Opening"
+          },
+          {
+            "cue": "pressure",
+            "id": "drop",
+            "label": "Pressure Drops"
+          },
+          {
+            "cue": "cold",
+            "id": "cold",
+            "label": "Very Cold"
+          },
+          {
+            "cue": "loop",
+            "id": "loop",
+            "label": "Loop Again"
+          }
+        ],
+        "title": "Cold Again, Round Again",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "So cold is simply what is left when heat moves out. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "frozen glass",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Cold Is Heat Moved Out",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "A special fluid soaks up heat inside your fridge, then dumps it into your kitchen through the pipes at the back.\nIt is the same trick sweat plays on your skin.\nDid you know your fridge was heating your kitchen?",
+    "card": {
+      "bottom": "It carries the heat out of your food and dumps it in your kitchen.",
+      "top": "Your fridge does not make cold"
+    },
+    "hashtags": [
+      "#fridge",
+      "#refrigerator",
+      "#howitworks",
+      "#everydaytech",
+      "#scienceexplained"
+    ],
+    "hook": "Your fridge has never made a single drop of cold. Here is what it does instead.",
+    "ytDescription": "Your fridge never makes cold: it pumps a special fluid round a loop that carries heat out into your kitchen, the same trick sweat uses to cool your skin. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "how a fridge works",
+      "how refrigerators work",
+      "refrigerant explained",
+      "compressor fridge",
+      "how it works",
+      "tech for beginners"
+    ],
+    "ytTitle": "Your Fridge Doesn't Make Cold (Here's What It Really Does)"
+  },
+  "style": "clean",
+  "theme": "ocean",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Friji yako haitengenezi baridi. Inatoa joto nje.",
+          "visual": {
+            "kicker": "INAVYOFANYA KAZI",
+            "subtitle": "Haitengenezi baridi",
+            "title": "Friji Yako Inatoa Joto"
+          }
+        },
+        {
+          "say": "Umewahi kuhisi jasho likikupoza? Linapokauka, linaondoka na joto la ngozi yako.",
+          "visual": {
+            "items": [
+              {
+                "cue": "jasho",
+                "icon": "💧",
+                "text": "Jasho liko kwenye ngozi"
+              },
+              {
+                "cue": "Linapokauka",
+                "icon": "🌬️",
+                "text": "Linakauka hewani"
+              },
+              {
+                "cue": "joto",
+                "icon": "🔥",
+                "text": "Linaondoka na joto lako"
+              }
+            ],
+            "title": "Kama Jasho Mwilini"
+          }
+        },
+        {
+          "say": "Friji inatumia ujanja huo huo. Inasukuma kimiminika maalum, kinachoitwa refrigerant, kwenye mzunguko wa mabomba.",
+          "visual": {
+            "kicker": "KIMIMINIKA MAALUM",
+            "subtitle": "Kinazunguka kwenye mabomba",
+            "title": "Refrigerant"
+          }
+        },
+        {
+          "say": "Ndani ya friji, kimiminika kinageuka kuwa gesi, kama jasho, na kinanyonya joto.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "kimiminika",
+                "id": "liquid",
+                "label": "Kimiminika",
+                "sub": "kinapita ndani"
+              },
+              {
+                "cue": "gesi",
+                "id": "gas",
+                "label": "Kinakuwa Gesi",
+                "sub": "kama jasho likikauka"
+              },
+              {
+                "cue": "kinanyonya",
+                "id": "heat",
+                "label": "Kinanyonya Joto",
+                "sub": "chakula kinapoa"
+              }
+            ],
+            "title": "Ndani: Joto Linanyonywa"
+          }
+        },
+        {
+          "say": "Lakini joto hilo lazima liende mahali. Kwa hiyo compressor inaibana gesi, nayo inakuwa moto.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "joto",
+                "id": "warm",
+                "label": "Gesi Yenye Joto"
+              },
+              {
+                "cue": "compressor",
+                "id": "comp",
+                "label": "Compressor",
+                "sub": "inaibana"
+              },
+              {
+                "cue": "moto",
+                "id": "hot",
+                "label": "Gesi Ya Moto"
+              }
+            ],
+            "title": "Ibane Iwe Moto"
+          }
+        },
+        {
+          "say": "Mabomba ya nyuma yanatoa joto hilo jikoni kwako, na gesi inarudi kuwa kimiminika.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Mabomba",
+                "icon": "🔧",
+                "text": "Mabomba ya nyuma au pembeni"
+              },
+              {
+                "cue": "jikoni",
+                "icon": "🏠",
+                "text": "Joto linaingia jikoni"
+              },
+              {
+                "cue": "kimiminika",
+                "icon": "💧",
+                "text": "Gesi inarudi kuwa kimiminika"
+              }
+            ],
+            "title": "Joto Linatoka Nyuma"
+          }
+        },
+        {
+          "say": "Kisha kinapita kwenye tundu jembamba, shinikizo linashuka, kinakuwa baridi sana, na mzunguko unaanza upya.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "tundu",
+                "id": "gap",
+                "label": "Tundu Jembamba"
+              },
+              {
+                "cue": "shinikizo",
+                "id": "drop",
+                "label": "Shinikizo Linashuka"
+              },
+              {
+                "cue": "baridi",
+                "id": "cold",
+                "label": "Baridi Sana"
+              },
+              {
+                "cue": "mzunguko",
+                "id": "loop",
+                "label": "Mzunguko Upya"
+              }
+            ],
+            "title": "Baridi Tena, Mzunguko Tena"
+          }
+        },
+        {
+          "say": "Kumbe baridi ni kile kinachobaki joto likishatolewa nje. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Baridi Ni Joto Lililotolewa"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Kimiminika maalum kinanyonya joto ndani ya friji, kisha kinalitoa jikoni kupitia mabomba ya nyuma.\nNi ujanja ule ule wa jasho kwenye ngozi yako.\nJe, ulijua friji yako inapasha jiko lako joto?",
+        "hashtags": [
+          "#friji",
+          "#teknolojia",
+          "#sayansi",
+          "#maajabu",
+          "#jifunze"
+        ],
+        "hook": "Friji yako haijawahi kutengeneza baridi hata kidogo. Hiki ndicho inachofanya kweli."
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
