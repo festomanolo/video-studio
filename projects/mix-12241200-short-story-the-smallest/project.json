@@ -41,3 +41,14 @@
           {
             "cue": "One",
             "icon": "🔴",
+            "text": "The tall red one"
+          },
+          {
+            "cue": "home",
+            "icon": "✨",
+            "text": "The gold one"
+          },
+          {
+            "cue": "paper",
+            "icon": "🌲",
+            "text": "The pine one"
