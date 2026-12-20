@@ -1,0 +1,150 @@
+{
+ "title": "The Great Molasses Flood",
+ "takes": [
+  {
+   "take": "T01_cold_open",
+   "lines": [
+    {
+     "id": 1,
+     "text": "In 1919, a wave of syrup swept through Boston.",
+     "spoken": "In nineteen nineteen, a wave of syrup swept through Boston.",
+     "hero": "the year, set big; a dark wave edge creeps under it",
+     "typed": "1919 · BOSTON"
+    },
+    {
+     "id": 2,
+     "text": "Not water. Molasses.",
+     "spoken": "Not water. Molasses.",
+     "hero": "the title, set big over the archive photo",
+     "typed": "THE GREAT MOLASSES FLOOD · HIDDEN HISTORY",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T02_the_tank",
+   "lines": [
+    {
+     "id": 3,
+     "text": "We call slow things slow as molasses, and for good reason.",
+     "spoken": "We call slow things slow as molasses, and for good reason.",
+     "hero": "the word SLOW with a thick drip falling off it",
+     "typed": "SLOW"
+    },
+    {
+     "id": 4,
+     "text": "It's thick, it's sticky, and it pours at a crawl.",
+     "spoken": "It's thick, it's sticky, and it pours at a crawl.",
+     "hero": "the drip stretching down, almost not moving",
+     "typed": ""
+    },
+    {
+     "id": 5,
+     "text": "On the 15th of January, 1919, Boston had a giant tank of it.",
+     "spoken": "On the fifteenth of January, nineteen nineteen, Boston had a giant tank of it.",
+     "hero": "the date block, then the tank drawing",
+     "typed": "15 JANUARY 1919"
+    },
+    {
+     "id": 6,
+     "text": "About 8.7 million litres, sitting still. Sweet, sticky, harmless.",
+     "spoken": "About eight point seven million litres, sitting still. Sweet, sticky, harmless.",
+     "hero": "counter rolls up inside the tank",
+     "typed": "8.7 M LITRES"
+    }
+   ]
+  },
+  {
+   "take": "T03_the_wave",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Then the tank burst.",
+     "spoken": "Then the tank burst.",
+     "hero": "BURST stamp slams on the tank",
+     "typed": "BURST",
+     "gap_after": 0.7
+    },
+    {
+     "id": 8,
+     "text": "A wave rolled out, up to about 7.6 metres high. About as tall as a two-storey house.",
+     "spoken": "A wave rolled out, up to about seven point six metres high. About as tall as a two-storey house.",
+     "hero": "the wave height counter beside a house silhouette",
+     "typed": "7.6 M"
+    },
+    {
+     "id": 9,
+     "text": "It moved at about 56 kilometres an hour, faster than anyone could run.",
+     "spoken": "It moved at about fifty-six kilometres an hour, faster than anyone could run.",
+     "hero": "speed counter as the wave sweeps across the board",
+     "typed": "56 KM/H"
+    },
+    {
+     "id": 10,
+     "text": "Slow as molasses? Not that day. Not even close.",
+     "spoken": "Slow as molasses? Not that day. Not even close.",
+     "hero": "the word SLOW from earlier, struck through",
+     "typed": "",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T04_the_cost",
+   "lines": [
+    {
+     "id": 11,
+     "text": "21 people died.",
+     "spoken": "Twenty-one people died.",
+     "hero": "the aftermath photo; the counter 21, quiet",
+     "typed": "21 DIED"
+    },
+    {
+     "id": 12,
+     "text": "About 150 more were hurt.",
+     "spoken": "About a hundred and fifty more were hurt.",
+     "hero": "a second quiet counter beside it",
+     "typed": "~150 INJURED"
+    },
+    {
+     "id": 13,
+     "text": "Syrup doesn't drain away like water. It clings, and it holds on.",
+     "spoken": "Syrup doesn't drain away like water. It clings, and it holds on.",
+     "hero": "the dark wave edge settles and thickens over the street photo",
+     "typed": "",
+     "gap_after": 0.8
+    }
+   ]
+  },
+  {
+   "take": "T05_close",
+   "lines": [
+    {
+     "id": 14,
+     "text": "And for decades afterwards, people say, the area still smelled sweet.",
+     "spoken": "And for decades afterwards, people say, the area still smelled sweet.",
+     "hero": "a hand-written note: 'smelled sweet for decades', marked as local lore",
+     "typed": "FOR DECADES · LOCAL LORE"
+    },
+    {
+     "id": 15,
+     "text": "So what else around us seems perfectly harmless, right up until the day it isn't?",
+     "spoken": "So what else around us seems perfectly harmless, right up until the day it isn't?",
+     "hero": "pull back: the whole board, the wave across it",
+     "typed": "",
+     "gap_after": 1.6
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "All facts come from the brief (owner-supplied fact list); no other numbers, names or dates are used.",
+  "Place and date: Boston, 15 January 1919 (brief).",
+  "Tank: about 8.7 million litres of molasses; it burst (brief).",
+  "Wave: up to about 7.6 m high, moving about 56 km/h (brief). 'About as tall as a two-storey house' and 'faster than anyone could run' are felt-scale comparisons derived from those two numbers, not new facts.",
+  "Toll: 21 people died, about 150 injured (brief).",
+  "Smell: 'people say the area smelled sweet for decades' (brief) - spoken as 'people say' and labelled LOCAL LORE on screen, since it is testimony, not a measured fact.",
+  "'Slow as molasses' is a common English idiom, used here as the set-up for the turn.",
+  "'Syrup doesn't drain away like water; it clings' is general physics of a thick liquid (why the flood was so hard to escape), not a claim about specific victims."
+ ]
+}

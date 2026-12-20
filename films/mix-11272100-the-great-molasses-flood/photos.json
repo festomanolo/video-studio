@@ -1,0 +1,83 @@
+{
+ "grade": "sepia",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Aftermath of the molasses flood, Boston 1919",
+   "kind": "photo",
+   "commons": "File:BostonMolassesDisaster.jpg",
+   "file": "P01_BostonMolassesDisaster.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:BostonMolassesDisaster.jpg",
+   "credit": "BPL",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "Taken on 15 January 1919",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "The molasses tank before it burst",
+   "kind": "photo",
+   "commons": "File:North End molasses tank.jpg",
+   "file": "P02_North_End_molasses_tank.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:North_End_molasses_tank.jpg",
+   "credit": "The Bostonian Society",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "Before 1919-01-15",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "Wreckage under the elevated railway, 1919",
+   "kind": "photo",
+   "commons": "File:Boston 1919 molasses disaster - el train structure.jpg",
+   "file": "P03_Boston_1919_molasses_disaster_el_train_structure.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Boston_1919_molasses_disaster_-_el_train_structure.jpg",
+   "credit": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1919",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "Elevated railway after the flood, January 1919",
+   "kind": "photo",
+   "commons": "File:Boston Elevated Railway after the Molasses Flood, January 1919, from the City of Boston Archives - 9800-018-054.jpg",
+   "file": "P05_Boston_Elevated_Railway_after_the_Molasses_Flood.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Boston_Elevated_Railway_after_the_Molasses_Flood,_January_1919,_from_the_City_of_Boston_Archives_-_9800-018-054.jpg",
+   "credit": "Boston Elevated Railway Company",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1919-01",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.12,
+    0.78,
+    1.0
+   ]
+  },
+  {
+   "id": "P06",
+   "what": "Wreckage under the elevated tracks",
+   "kind": "photo",
+   "commons": "File:GreatMolassesFlood 1919-Wreckage under the elevated tracks.jpg",
+   "file": "P06_GreatMolassesFlood_1919_Wreckage_under_the_eleva.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:GreatMolassesFlood_1919-Wreckage_under_the_elevated_tracks.jpg",
+   "credit": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1919",
+   "license_ok": true,
+   "crop": [
+    0.0,
+    0.0,
+    0.97,
+    1.0
+   ]
+  }
+ ],
+ "recreations": []
+}
