@@ -1,0 +1,15 @@
+The Man Who Survived Twice - credits
+
+Narration: Kokoro-82M voice af_heart (Apache-2.0).
+Music: "Dark Night - Piano Sad Mood Drama Slow Chill Thriller Cinematic Experimental Modern Atmo Music Surround" by szegvari - CC0 (via Openverse / Freesound)
+  https://freesound.org/s/610640/
+Sound effects: synthesised in code (no samples).
+Map: Natural Earth boundaries via world-atlas (public domain data, ISC-licensed package).
+
+Images (all public domain, via Wikimedia Commons):
+- Atomic cloud over Hiroshima, 6 August 1945 - George R. Caron - Public domain
+  https://commons.wikimedia.org/wiki/File:Atomic_cloud_over_Hiroshima.jpg
+- Atomic cloud over Nagasaki, 9 August 1945 - Charles Levy - Public domain
+  https://commons.wikimedia.org/wiki/File:Nagasakibomb.jpg
+
+Film engine: cinematic-film skill (MIT).
