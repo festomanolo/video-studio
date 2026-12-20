@@ -1,0 +1,310 @@
+{
+  "caption": "Face ID reads your face with about 30,000 dots of light you cannot see. #faceid #faceunlock #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-11260730-how-your-phone-recognises",
+  "mode": "explainer",
+  "music": {
+    "query": "curious ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Your phone sprays your face with invisible dots.",
+      "visual": {
+        "bgQuery": "woman using smartphone",
+        "kicker": "FACE UNLOCK",
+        "subtitle": "You just can't see them",
+        "title": "Your Face Is Covered In Dots",
+        "type": "title"
+      }
+    },
+    {
+      "say": "With Face ID, it's about thirty thousand, in light you can't see.",
+      "visual": {
+        "bgQuery": "light dots",
+        "label": "invisible dots, roughly",
+        "sub": "Made of infrared, light your eyes can't see",
+        "type": "stat",
+        "value": "30,000"
+      }
+    },
+    {
+      "say": "But why dots? Because a photo of you is flat, and your face isn't.",
+      "visual": {
+        "bgQuery": "portrait photograph",
+        "items": [
+          {
+            "cue": "photo",
+            "icon": "🖼️",
+            "text": "A photo is flat"
+          },
+          {
+            "cue": "face",
+            "icon": "🙂",
+            "text": "Your face has a shape"
+          }
+        ],
+        "title": "Why Not Just A Photo?",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Press your face into soft sand, and your nose leaves the deepest mark.",
+      "visual": {
+        "bgQuery": "beach sand",
+        "items": [
+          {
+            "cue": "Press",
+            "icon": "🏖️",
+            "text": "Press into soft sand"
+          },
+          {
+            "cue": "nose",
+            "icon": "👃",
+            "text": "Your nose goes deepest"
+          }
+        ],
+        "title": "Like A Face In Sand",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "The dots do that with light, showing which parts are close and which sit back.",
+      "visual": {
+        "bgQuery": "face sculpture",
+        "nodes": [
+          {
+            "cue": "dots",
+            "id": "dots",
+            "label": "Dots Land On You"
+          },
+          {
+            "cue": "close",
+            "id": "near",
+            "label": "Close Parts",
+            "sub": "like your nose"
+          },
+          {
+            "cue": "back",
+            "id": "far",
+            "label": "Parts Further Back",
+            "sub": "like your eyes"
+          }
+        ],
+        "title": "Feeling Your Face With Light",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Together they make a map of your face, and your phone checks it's you.",
+      "visual": {
+        "bgQuery": "topographic map",
+        "nodes": [
+          {
+            "cue": "Together",
+            "id": "all",
+            "label": "All The Dots"
+          },
+          {
+            "cue": "map",
+            "id": "map",
+            "label": "A Map Of Your Face",
+            "sub": "its shape, near and far"
+          },
+          {
+            "cue": "checks",
+            "id": "check",
+            "label": "Is It You?",
+            "sub": "your phone checks"
+          }
+        ],
+        "title": "From Dots To You",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Worried? Relax. All that math stays right there, on your phone.",
+      "visual": {
+        "bgQuery": "padlock",
+        "kicker": "WHERE DOES IT GO?",
+        "subtitle": "The math happens right there",
+        "title": "It Stays On Your Phone",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Each glance is a secret light show. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "night lights",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "A Secret Light Show",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Face ID throws about 30,000 dots of invisible light to feel out the shape of your face, like a face pressed into soft sand.\nAnd the math stays on your phone.\nDo you unlock with your face, your finger or a code?",
+    "card": {
+      "bottom": "They map the shape of your face, and the math stays on your phone.",
+      "top": "Your phone sprays your face with invisible dots"
+    },
+    "hashtags": [
+      "#faceid",
+      "#faceunlock",
+      "#infrared",
+      "#howitworks",
+      "#everydaytech"
+    ],
+    "hook": "Your phone sprays your face with invisible dots, and a flat photo shows you why it needs them.",
+    "ytDescription": "Face ID projects about 30,000 dots of infrared light to map the shape of your face, and the math stays on your phone. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "how face id works",
+      "face unlock explained",
+      "infrared dots",
+      "how phones recognise faces",
+      "how it works",
+      "tech for beginners"
+    ],
+    "ytTitle": "Your Phone Sprays Your Face With 30,000 Invisible Dots"
+  },
+  "style": "glow",
+  "theme": "neon",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Simu yako inamulika uso wako kwa vidoti visivyoonekana.",
+          "visual": {
+            "kicker": "KUFUNGUA SIMU KWA USO",
+            "subtitle": "Ila wewe huvioni",
+            "title": "Uso Wako Umejaa Vidoti"
+          }
+        },
+        {
+          "say": "Kwa Face ID, ni kama vidoti elfu thelathini, vya mwanga ambao macho yako hayauoni.",
+          "visual": {
+            "label": "vidoti visivyoonekana, takriban",
+            "sub": "Ni infrared, mwanga ambao macho yako hayauoni"
+          }
+        },
+        {
+          "say": "Kwa nini vidoti? Kwa sababu picha yako ni bapa, lakini uso wako una umbo.",
+          "visual": {
+            "items": [
+              {
+                "cue": "picha",
+                "icon": "🖼️",
+                "text": "Picha ni bapa"
+              },
+              {
+                "cue": "uso",
+                "icon": "🙂",
+                "text": "Uso wako una umbo"
+              }
+            ],
+            "title": "Kwa Nini Picha Haitoshi?"
+          }
+        },
+        {
+          "say": "Ukikandamiza uso wako kwenye mchanga laini, pua ndiyo inayoacha shimo refu zaidi.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Ukikandamiza",
+                "icon": "🏖️",
+                "text": "Kandamiza uso kwenye mchanga laini"
+              },
+              {
+                "cue": "pua",
+                "icon": "👃",
+                "text": "Pua inaingia ndani zaidi"
+              }
+            ],
+            "title": "Kama Uso Kwenye Mchanga"
+          }
+        },
+        {
+          "say": "Vidoti vinafanya hivyo kwa mwanga, vikionyesha sehemu zilizo karibu na zilizo mbali kidogo.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Vidoti",
+                "id": "dots",
+                "label": "Vidoti Vinatua Usoni"
+              },
+              {
+                "cue": "karibu",
+                "id": "near",
+                "label": "Sehemu Za Karibu",
+                "sub": "kama pua"
+              },
+              {
+                "cue": "mbali",
+                "id": "far",
+                "label": "Sehemu Za Mbali Kidogo",
+                "sub": "kama macho"
+              }
+            ],
+            "title": "Mwanga Unapima Uso Wako"
+          }
+        },
+        {
+          "say": "Vyote kwa pamoja vinachora ramani ya uso wako, kisha simu inahakikisha kuwa ni wewe.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Vyote",
+                "id": "all",
+                "label": "Vidoti Vyote"
+              },
+              {
+                "cue": "ramani",
+                "id": "map",
+                "label": "Ramani Ya Uso Wako",
+                "sub": "umbo lake, karibu na mbali"
+              },
+              {
+                "cue": "inahakikisha",
+                "id": "check",
+                "label": "Je, Ni Wewe?",
+                "sub": "simu inahakikisha"
+              }
+            ],
+            "title": "Kutoka Vidoti Hadi Wewe"
+          }
+        },
+        {
+          "say": "Una wasiwasi? Usijali. Hesabu zote zinabaki humo humo, kwenye simu yako.",
+          "visual": {
+            "kicker": "INAENDA WAPI?",
+            "subtitle": "Hesabu zote zinafanyika humo humo",
+            "title": "Inabaki Kwenye Simu Yako"
+          }
+        },
+        {
+          "say": "Kila ukitazama simu yako, kuna onyesho la siri la mwanga. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Onyesho La Siri La Mwanga"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Face ID inarusha vidoti kama 30,000 vya mwanga usioonekana ili kujua umbo la uso wako, kama uso uliokandamizwa kwenye mchanga laini.\nNa hesabu zote zinabaki kwenye simu yako.\nWewe unafungua simu kwa uso, kidole au namba ya siri?",
+        "hashtags": [
+          "#faceid",
+          "#simu",
+          "#teknolojia",
+          "#sayansi",
+          "#maajabu"
+        ],
+        "hook": "Simu yako inamulika uso wako kwa vidoti usivyoviona. Unajua ni vya nini?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}

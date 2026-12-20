@@ -1,0 +1,167 @@
+{
+  "caption": "Face ID reads your face with about 30,000 dots of light you cannot see. #faceid #faceunlock #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-11260730-how-your-phone-recognises-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "curious ambient electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Simu yako inamulika uso wako kwa vidoti visivyoonekana.",
+      "visual": {
+        "bgQuery": "woman using smartphone",
+        "kicker": "KUFUNGUA SIMU KWA USO",
+        "subtitle": "Ila wewe huvioni",
+        "title": "Uso Wako Umejaa Vidoti",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Kwa Face ID, ni kama vidoti elfu thelathini, vya mwanga ambao macho yako hayauoni.",
+      "visual": {
+        "bgQuery": "light dots",
+        "label": "vidoti visivyoonekana, takriban",
+        "sub": "Ni infrared, mwanga ambao macho yako hayauoni",
+        "type": "stat",
+        "value": "30,000"
+      }
+    },
+    {
+      "say": "Kwa nini vidoti? Kwa sababu picha yako ni bapa, lakini uso wako una umbo.",
+      "visual": {
+        "bgQuery": "portrait photograph",
+        "items": [
+          {
+            "cue": "picha",
+            "icon": "🖼️",
+            "text": "Picha ni bapa"
+          },
+          {
+            "cue": "uso",
+            "icon": "🙂",
+            "text": "Uso wako una umbo"
+          }
+        ],
+        "title": "Kwa Nini Picha Haitoshi?",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Ukikandamiza uso wako kwenye mchanga laini, pua ndiyo inayoacha shimo refu zaidi.",
+      "visual": {
+        "bgQuery": "beach sand",
+        "items": [
+          {
+            "cue": "Ukikandamiza",
+            "icon": "🏖️",
+            "text": "Kandamiza uso kwenye mchanga laini"
+          },
+          {
+            "cue": "pua",
+            "icon": "👃",
+            "text": "Pua inaingia ndani zaidi"
+          }
+        ],
+        "title": "Kama Uso Kwenye Mchanga",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Vidoti vinafanya hivyo kwa mwanga, vikionyesha sehemu zilizo karibu na zilizo mbali kidogo.",
+      "visual": {
+        "bgQuery": "face sculpture",
+        "nodes": [
+          {
+            "cue": "Vidoti",
+            "id": "dots",
+            "label": "Vidoti Vinatua Usoni"
+          },
+          {
+            "cue": "karibu",
+            "id": "near",
+            "label": "Sehemu Za Karibu",
+            "sub": "kama pua"
+          },
+          {
+            "cue": "mbali",
+            "id": "far",
+            "label": "Sehemu Za Mbali Kidogo",
+            "sub": "kama macho"
+          }
+        ],
+        "title": "Mwanga Unapima Uso Wako",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Vyote kwa pamoja vinachora ramani ya uso wako, kisha simu inahakikisha kuwa ni wewe.",
+      "visual": {
+        "bgQuery": "topographic map",
+        "nodes": [
+          {
+            "cue": "Vyote",
+            "id": "all",
+            "label": "Vidoti Vyote"
+          },
+          {
+            "cue": "ramani",
+            "id": "map",
+            "label": "Ramani Ya Uso Wako",
+            "sub": "umbo lake, karibu na mbali"
+          },
+          {
+            "cue": "inahakikisha",
+            "id": "check",
+            "label": "Je, Ni Wewe?",
+            "sub": "simu inahakikisha"
+          }
+        ],
+        "title": "Kutoka Vidoti Hadi Wewe",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Una wasiwasi? Usijali. Hesabu zote zinabaki humo humo, kwenye simu yako.",
+      "visual": {
+        "bgQuery": "padlock",
+        "kicker": "INAENDA WAPI?",
+        "subtitle": "Hesabu zote zinafanyika humo humo",
+        "title": "Inabaki Kwenye Simu Yako",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Kila ukitazama simu yako, kuna onyesho la siri la mwanga. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "night lights",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Onyesho La Siri La Mwanga",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Face ID inarusha vidoti kama 30,000 vya mwanga usioonekana ili kujua umbo la uso wako, kama uso uliokandamizwa kwenye mchanga laini.\nNa hesabu zote zinabaki kwenye simu yako.\nWewe unafungua simu kwa uso, kidole au namba ya siri?",
+    "hashtags": [
+      "#faceid",
+      "#simu",
+      "#teknolojia",
+      "#sayansi",
+      "#maajabu"
+    ],
+    "hook": "Simu yako inamulika uso wako kwa vidoti usivyoviona. Unajua ni vya nini?"
+  },
+  "style": "glow",
+  "theme": "neon",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
