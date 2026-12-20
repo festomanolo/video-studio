@@ -149,3 +149,14 @@
       "candle story",
       "cozy story",
       "original fiction",
+      "wholesome story"
+    ],
+    "ytTitle": "The Smallest Candle on Christmas Eve | A Cozy Short Story"
+  },
+  "style": "editorial",
+  "theme": "ember",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
