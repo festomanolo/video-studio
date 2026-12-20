@@ -95,3 +95,14 @@
     },
     {
       "say": "At home, her family was scattered in the dark, bumping into chairs and calling out names.",
+      "visual": {
+        "bgQuery": "dark room",
+        "imageQuery": "dark living room",
+        "label": "AT HOME",
+        "text": "Where is everyone?",
+        "transition": "wipe",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "She struck a match. One tiny flame. And it was enough. Enough to find each other, and sit down together.",
