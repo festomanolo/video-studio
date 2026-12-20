@@ -523,7 +523,7 @@
       "tries": 1
     },
     {
-      "authFails": 1,
+      "authFails": null,
       "channel": "mix",
       "date": "2026-11-25",
       "engine": "cinematic",
@@ -533,11 +533,12 @@
       "hook": "He survived Hiroshima. Then he went home to Nagasaki.",
       "id": "c0030",
       "job": "j1a2952293ef",
+      "output": "films/mix-11252100-the-man-who-survived/out/mix-11252100-the-man-who-survived.mp4",
       "project": "mix-11252100-the-man-who-survived",
       "resume": null,
-      "retryAfter": 1797794417.479508,
+      "retryAfter": null,
       "slot": "21:00",
-      "status": "making",
+      "status": "ready",
       "topic": "The man who survived both atomic bombs",
       "tries": 0
     },
@@ -2422,13 +2423,17 @@
     {
       "channel": "mix",
       "date": "2026-12-24",
+      "engine": "studio",
+      "error": null,
       "facts": "Original fiction, a warm 25-35 second story with a beginning, a small struggle and a happy ending: a tiny candle is left on the shelf while bigger candles are bought; on Christmas Eve the power goes out, a child buys the tiny candle, and it lights the way for the family to gather. Invent no real facts.",
       "format": "short story",
       "hook": "The smallest candle in the shop was sure nobody would choose it.",
       "id": "c0126",
+      "job": "j1a295c7f3b7",
       "planned": true,
+      "project": "mix-12241200-short-story-the-smallest",
       "slot": "12:00",
-      "status": "planned",
+      "status": "making",
       "topic": "Short story: the smallest candle on Christmas Eve"
     },
     {
