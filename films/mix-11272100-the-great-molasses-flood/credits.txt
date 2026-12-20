@@ -1,0 +1,18 @@
+The Great Molasses Flood - credits
+
+Narration: Kokoro-82M voice af_heart (Apache-2.0).
+Sound effects: synthesised in code (no samples).
+
+Images (all public domain, via Wikimedia Commons):
+- Aftermath of the molasses flood, Boston 1919 - BPL (Boston Public Library) - Public domain
+  https://commons.wikimedia.org/wiki/File:BostonMolassesDisaster.jpg
+- The molasses tank before it burst - The Bostonian Society - Public domain
+  https://commons.wikimedia.org/wiki/File:North_End_molasses_tank.jpg
+- Wreckage under the elevated railway, 1919 - Unknown author - Public domain
+  https://commons.wikimedia.org/wiki/File:Boston_1919_molasses_disaster_-_el_train_structure.jpg
+- Elevated railway after the flood, January 1919 - Boston Elevated Railway Company (City of Boston Archives) - Public domain
+  https://commons.wikimedia.org/wiki/File:Boston_Elevated_Railway_after_the_Molasses_Flood,_January_1919,_from_the_City_of_Boston_Archives_-_9800-018-054.jpg
+- Wreckage under the elevated tracks - Unknown author - Public domain
+  https://commons.wikimedia.org/wiki/File:GreatMolassesFlood_1919-Wreckage_under_the_elevated_tracks.jpg
+
+Film engine: cinematic-film skill (MIT).
