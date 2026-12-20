@@ -33,8 +33,8 @@ def build_film(doc):
     RX, RY = jp.sheet().right() + 5600, -300             # the record cluster, out on the cork
 
     # ============================================================ COLD OPEN (1-2)
-    film.add(XMarker(hx, hy, "HIROSHIMA", t_in=W(1, "Hiroshima") - 0.05, side="right", **LBL))
-    film.add(XMarker(nx, ny, "NAGASAKI", t_in=W(1, "Nagasaki") - 0.05, side="left", **LBL))
+    film.add(XMarker(hx, hy, "HIROSHIMA", t_in=0.25, side="left", **LBL))
+    film.add(XMarker(nx, ny, "NAGASAKI", t_in=W(1, "Nagasaki") - 0.05, side="right", **LBL))
     # a faint dotted hint of the trip to come, under the hook
     film.add(Route((hx, hy), (nx, ny), t_in=W(1, "home") - 0.1, dur=0.9, bend=0.22, width=14,
                    rgb=(120, 40, 30), t_out=L(2) + 0.6, sfx=False))
@@ -44,9 +44,10 @@ def build_film(doc):
     film.add(BigText("HIDDEN HISTORY", (hx + nx) / 2, ty + 620, 200, title_t + 0.35, rgb=INK, bar=HILITE, bar_h=0.92,
                      shadow=False, grunge=False))
 
-    shot(0.0, hx - 200, hy + 200, 0.62, -0.6, radius=3200, strength=0.3)
-    shot(W(1, "Hiroshima") + 0.35, hx + 200, hy, 0.66, -0.3, radius=3000, strength=0.3)
-    shot(W(1, "Nagasaki") + 0.25, (hx + nx) / 2 - 300, (hy + ny) / 2 + 100, 0.44, 0.3, radius=5200, strength=0.3)
+    shot(0.0, hx - 900, hy + 100, 0.56, -0.6, radius=3200, strength=0.3)
+    shot(W(1, "Hiroshima") + 0.35, hx - 800, hy + 100, 0.6, -0.3, radius=3000, strength=0.3)
+    shot(W(1, "home") - 0.1, (hx + nx) / 2 - 200, (hy + ny) / 2, 0.42, 0.1, radius=5400, strength=0.3)
+    shot(W(1, "Nagasaki") + 0.35, (hx + nx) / 2 - 300, (hy + ny) / 2 + 100, 0.43, 0.3, radius=5200, strength=0.3)
     shot(E(1) + 0.3, (hx + nx) / 2 - 300, (hy + ny) / 2, 0.42, 0.2, radius=5600, strength=0.3)
     shot(title_t + 0.3, (hx + nx) / 2, ty + 300, 0.48, 0.0, radius=6500, strength=0.3)
     shot(E(2) + 0.6, (hx + nx) / 2 + 100, ty + 400, 0.46, 0.3, radius=6500, strength=0.3)
@@ -58,7 +59,7 @@ def build_film(doc):
     film.add(BigText("6 AUGUST 1945", hx + 2700, hy - 2350, 420, W(4, "sixth") - 0.1, type_on=0.5, bar=HILITE, bar_h=0.92,
                      rgb=INK, shadow=False))
     s1x, s1y = doc.on(p01, 0.5, 0.8)
-    film.add(Stamp("SURVIVED", s1x, s1y, size=360, rot=-8, t_in=W(5, "lived") - 0.02))
+    film.add(Stamp("SURVIVED", s1x, s1y, size=420, rot=-8, t_in=W(5, "lived") - 0.02))
 
     shot(L(3) + 0.3, hx - 700, hy - 900, 0.62, -0.5, radius=2800)
     shot(W(3, "Hiroshima") + 0.35, hx - 1100, hy - 1200, 0.72, -0.2, radius=2400)
@@ -81,7 +82,7 @@ def build_film(doc):
     film.add(BigText("9 AUGUST 1945", nx - 2900, ny - 2300, 420, W(7, "later") - 0.1, type_on=0.5, bar=HILITE, bar_h=0.92,
                      rgb=INK, shadow=False))
     s2x, s2y = doc.on(p02, 0.5, 0.8)
-    film.add(Stamp("SURVIVED", s2x, s2y, size=360, rot=7, t_in=W(8, "again") - 0.02))
+    film.add(Stamp("SURVIVED", s2x, s2y, size=420, rot=7, t_in=W(8, "again") - 0.02))
 
     shot(L(7) + 0.3, nx - 300, ny - 200, 0.66, 0.3, radius=2600)
     shot(W(7, "Three") + 0.1, nx - 1600, ny - 1500, 0.62, 0.0, radius=2800)
@@ -100,10 +101,10 @@ def build_film(doc):
     film.add(PenMark("ellipse", RX, RY - 1700, 4200, 1200, t_in=W(10, "careful") - 0.25, dur=0.55, width=26, rgb=HILITE, seed=4))
     film.add(BigText("2009", RX, RY + 900, 1200, W(11, "two") - 0.1, rgb=WHITE, hit=0.6))
     film.add(Stamp("BOTH", RX + 1900, RY + 700, size=420, rot=-10, t_in=W(11, "both") - 0.02))
-    film.add(BigText("1945", RX - 2300, RY + 2700, 560, W(12, "decades") - 0.2, rgb=CREAM))
+    film.add(BigText("1945", RX - 2300, RY + 2700, 560, L(12) - 0.1, rgb=WHITE))
     film.add(Route((RX - 1500, RY + 2500), (RX + 1500, RY + 2500), t_in=W(12, "decades") + 0.05, dur=1.3, bend=-0.08, width=30,
                    rgb=HILITE, sfx=False))
-    film.add(BigText("2010", RX + 2300, RY + 2700, 560, W(12, "twenty") - 0.1, rgb=CREAM))
+    film.add(BigText("2010", RX + 2300, RY + 2700, 560, W(12, "twenty") - 0.1, rgb=WHITE))
     film.add(Counter(RX + 2300, RY + 3900, 620, 93, W(12, "ninety") - 0.1, dur=0.9, caption="YEARS OLD", rgb=WHITE, sfx=False))
 
     shot(L(10) + 0.7, RX - 200, RY - 1400, 0.56, -0.4, radius=3200)
@@ -112,9 +113,10 @@ def build_film(doc):
     shot(W(11, "two") + 0.3, RX + 400, RY + 500, 0.6, 0.3, radius=3000)
     shot(W(11, "both") + 0.2, RX + 700, RY + 500, 0.64, -0.1, radius=2900)
     shot(E(11) + 0.3, RX + 600, RY + 700, 0.6, -0.2, radius=3000)
-    shot(W(12, "decades") + 0.3, RX, RY + 2700, 0.54, 0.0, radius=3600)
-    shot(W(12, "ninety") + 0.3, RX + 900, RY + 3000, 0.58, 0.3, radius=3200)
-    shot(E(12) + 0.4, RX + 800, RY + 2900, 0.56, 0.1, radius=3400)
+    shot(L(12) + 0.45, RX - 900, RY + 2600, 0.52, -0.2, radius=4600, strength=0.3)
+    shot(W(12, "decades") + 0.3, RX, RY + 2900, 0.5, 0.0, radius=4800, strength=0.3)
+    shot(W(12, "ninety") + 0.3, RX + 200, RY + 3200, 0.52, 0.3, radius=4600, strength=0.3)
+    shot(E(12) + 0.4, RX + 150, RY + 3100, 0.51, 0.1, radius=4800, strength=0.3)
 
     # ============================================================ CLOSE (13-14)
     film.add(PenMark("ellipse", s1x, s1y, 3600, 1300, t_in=W(13, "Twice") - 0.05, dur=0.5, width=30, rgb=HILITE, seed=8))
@@ -122,6 +124,6 @@ def build_film(doc):
     shot(L(13) + 0.3, mx, my, 0.3, -0.2, radius=9000, strength=0.2)
     shot(E(13) + 0.3, mx + 300, my, 0.29, 0.1, radius=9500, strength=0.2)
     wx = (jp.sheet().left() + RX + 3000) / 2
-    shot(L(14) + 0.9, wx - 1500, -200, 0.18, 0.0, radius=16000, strength=0.15)
-    shot(film.duration, wx, -300, 0.15, -0.2, radius=22000, strength=0.1)
+    shot(L(14) + 0.9, wx - 300, -100, 0.15, 0.0, radius=18000, strength=0.15)
+    shot(film.duration, wx, -200, 0.132, -0.2, radius=24000, strength=0.1)
     return film
