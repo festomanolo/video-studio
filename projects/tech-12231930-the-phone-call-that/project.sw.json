@@ -1,0 +1,147 @@
+{
+  "caption": "One child's phone call started a Christmas Eve tradition. #noradtrackssanta #christmaseve #techhistory #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12231930-the-phone-call-that-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "gentle christmas piano",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Simu ya mtoto kwenye kambi ya jeshi ilianzisha utamaduni wa Krismasi.",
+      "visual": {
+        "bgQuery": "old telephone",
+        "fx": "snow",
+        "kicker": "ILIVYOANZA",
+        "subtitle": "Iliita kwenye kambi ya jeshi",
+        "title": "Simu Ya Kumtafuta Santa",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Mwaka elfu moja mia tisa hamsini na tano, tangazo la Sears gazetini liliwaalika watoto wampigie Santa simu.",
+      "visual": {
+        "bgQuery": "old newspaper",
+        "label": "tangazo la gazeti kuhusu kumpigia Santa",
+        "sub": "liliwekwa na Sears",
+        "type": "stat",
+        "value": "1955"
+      }
+    },
+    {
+      "say": "Lakini mtoto mmoja aliwapata wanajeshi wa ulinzi wa anga, kwenye kambi yao Colorado.",
+      "visual": {
+        "bgQuery": "colorado mountains",
+        "nodes": [
+          {
+            "cue": "mtoto",
+            "id": "child",
+            "label": "Mtoto Anampigia Santa"
+          },
+          {
+            "cue": "wanajeshi",
+            "id": "base",
+            "label": "Wanajeshi Wa Ulinzi Wa Anga",
+            "sub": "kambi ya jeshi"
+          },
+          {
+            "cue": "Colorado",
+            "id": "place",
+            "label": "Colorado"
+          }
+        ],
+        "title": "Nani Alipokea?",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kanali Harry Shoup alikuwa zamu. Je, angekata simu? Hapana, aliingia kwenye mchezo huo.",
+      "visual": {
+        "bgQuery": "rotary phone",
+        "items": [
+          {
+            "cue": "Kanali",
+            "icon": "🎖️",
+            "text": "Kanali Harry Shoup, yuko zamu"
+          },
+          {
+            "cue": "angekata",
+            "icon": "☎️",
+            "text": "Akate simu?"
+          },
+          {
+            "cue": "aliingia",
+            "icon": "🎅",
+            "text": "Aliingia kwenye mchezo"
+          }
+        ],
+        "title": "Je, Angekata Simu?",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Simu hiyo ya kwanza husimuliwa kwa namna tofauti, lakini wazo lake lilidumu.",
+      "visual": {
+        "bgQuery": "christmas lights",
+        "kicker": "SIMU YA KWANZA",
+        "subtitle": "Lakini wazo lilidumu",
+        "title": "Husimuliwa Kwa Namna Tofauti",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Mwaka elfu moja mia tisa hamsini na nane, kikosi kipya cha ulinzi, Norad, kiliundwa na kuendeleza utamaduni huo.",
+      "visual": {
+        "bgQuery": "radar antenna",
+        "label": "NORAD inaundwa",
+        "sub": "na utamaduni unaendelea",
+        "type": "stat",
+        "value": "1958"
+      }
+    },
+    {
+      "say": "Kila mkesha wa Krismasi, Norad hutuambia Santa yuko wapi, kama kufuatilia mzigo wako, kwa simu na mtandaoni.",
+      "visual": {
+        "bgQuery": "night sky",
+        "kicker": "KILA MKESHA WA KRISMASI",
+        "preset": "globe",
+        "subtitle": "Kwa simu na mtandaoni",
+        "title": "Santa Yuko Wapi?",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Jibu moja la upole linaweza kudumu kwa vizazi. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "christmas tree",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "fx": "snow",
+        "title": "Jibu Moja La Upole Hudumu",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kanali Harry Shoup angeweza kukata simu. Badala yake, aliingia kwenye mchezo.\nSimu hiyo husimuliwa kwa namna tofauti, lakini utamaduni wake bado upo kila mkesha wa Krismasi.\nWewe ungemjibu nini mtoto huyo?",
+    "hashtags": [
+      "#santa",
+      "#mkeshawakrismasi",
+      "#historiayateknolojia",
+      "#teknolojia",
+      "#jifunze"
+    ],
+    "hook": "Mtoto alimpigia Santa simu, ikapokelewa na jeshi. Unadhani kanali alifanya nini?"
+  },
+  "style": "cinematic",
+  "theme": "forest",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
