@@ -9,3 +9,15 @@ Prints a JSON report; the output video is silent (the narration track carries th
 
 --lead  seconds of picture before the voice starts, --dur  total length of the scene,
 --mux   add the voice (for review only).
+"""
+import argparse, json, os, subprocess, sys
+for k in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS"):
+    os.environ.setdefault(k, "1")
+import numpy as np
+from scipy.fftpack import dct
+
+SR, HOP, WIN = 16000, 160, 400
+
+
+def pcm(ff, path):
+    raw = subprocess.run([ff, "-nostdin", "-v", "error", "-i", path, "-vn", "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], check=True, capture_output=True).stdout
