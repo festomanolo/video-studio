@@ -26,8 +26,23 @@ const pub = fs.mkdtempSync(path.join(os.tmpdir(), 'lesson-pub-'));
 let serveUrl, browser;
 for (const s of ['SIGINT', 'SIGTERM']) process.on(s, () => { fs.rmSync(pub, { recursive: true, force: true }); if (serveUrl) fs.rmSync(serveUrl, { recursive: true, force: true }); process.exit(1); });
 
-const out = path.join(outDir, 'stills');
-if (stills) fs.rmSync(out, { recursive: true, force: true }); // only ever holds this script's own stills
+const stillSheet = async (id, tl, composition) => {
+  const end = tl.durationInFrames / tl.fps, every = Number(opt('every', Math.max(2, end / 24)));
+  const times = opt('at') ? opt('at').split(',').map(Number) : Array.from({ length: Math.ceil(end / every) }, (_, i) => (i + 0.9) * every).filter((t) => t < end);
+  const out = path.join(ROOT, 'projects', id, 'out/stills'); // only ever holds this script's own stills
+  fs.rmSync(out, { recursive: true, force: true });
+  fs.mkdirSync(out, { recursive: true });
+  const queue = times.map((t, i) => ({ t, i }));
+  await Promise.all(Array.from({ length: tabs }, async () => {
+    for (let job = queue.shift(); job; job = queue.shift()) {
+      await renderStill({ serveUrl, composition, puppeteerInstance: browser, frame: Math.min(tl.durationInFrames - 1, Math.round(job.t * tl.fps)), scale: 0.33, imageFormat: 'jpeg', jpegQuality: 85, output: path.join(out, `${String(job.i).padStart(2, '0')}.jpg`) });
+    }
+  }));
+  const cols = Math.min(8, times.length);
+  execFileSync(ff, ['-v', 'error', '-y', '-i', path.join(out, '%02d.jpg'), '-vf', `tile=${cols}x${Math.ceil(times.length / cols)}:padding=6`, '-frames:v', '1', '-update', '1', path.join(out, 'sheet.jpg')]);
+  console.log(path.join(out, 'sheet.jpg'), times.map((t) => t.toFixed(1)).join(' '));
+};
+
 fs.mkdirSync(stills ? out : outDir, { recursive: true });
 let serveUrl, browser;
 try {
