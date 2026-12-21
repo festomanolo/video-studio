@@ -73,33 +73,6 @@
     "vars": {
      "a": 0
     },
-    "objects": {
-     "wheel": {
-      "type": "circle",
-      "x": 0.7,
-      "y": 0,
-      "r": 3
-     },
-     "middle": {
-      "type": "line",
-      "x1": -2.3,
-      "y1": 0,
-      "x2": 3.7,
-      "y2": 0,
-      "width": 4
-     },
-     "hub": {
-      "type": "dot",
-      "x": 0.7,
-      "y": 0
-     },
-     "me": {
-      "type": "mascot",
-      "x": "0.7+3*cos(a)",
-      "y": "3*sin(a)",
-      "rot": "a-90"
-     }
-    },
     "do": [
      {
       "cue": "riding",
@@ -107,6 +80,37 @@
        "a": 50
       },
       "over": 2
+     }
+    ],
+    "objects": [
+     {
+      "id": "wheel",
+      "type": "circle",
+      "x": 0.7,
+      "y": 0,
+      "r": 2.8
+     },
+     {
+      "id": "middle",
+      "type": "line",
+      "x1": -2.1,
+      "y1": 0,
+      "x2": 3.5,
+      "y2": 0,
+      "width": 4
+     },
+     {
+      "id": "hub",
+      "type": "dot",
+      "x": 0.7,
+      "y": 0
+     },
+     {
+      "id": "me",
+      "type": "mascot",
+      "x": "0.7+2.8*cos(a)",
+      "y": "2.8*sin(a)",
+      "rot": "a-90"
      }
     ]
    }
@@ -127,19 +131,21 @@
       ]
      }
     ],
-    "objects": {
-     "height": {
+    "objects": [
+     {
+      "id": "height",
       "type": "rect",
       "cue": "Sine",
-      "x": "0.7+3*cos(a)",
+      "x": "0.7+2.8*cos(a)",
       "y": 0,
       "w": 0.3,
-      "h": "max(0,3*sin(a))",
+      "h": "max(0,2.8*sin(a))",
       "align": "bottom",
       "fill": "amber",
       "enter": "fade"
      },
-     "below": {
+     {
+      "id": "below",
       "type": "rect",
       "x": "0.7+3*cos(a)",
       "y": 0,
