@@ -67,6 +67,10 @@ pub fn write_variants(target: &str) -> Result<Vec<PathBuf>> {
         v.as_object_mut().unwrap().remove("translations");
         v["id"] = json!(format!("{}-{lang}", base["id"].as_str().unwrap_or("")));
         for (s, t) in v["scenes"].as_array_mut().unwrap().iter_mut().zip(&tr_scenes) {
+            // A host clip speaks the original language; a translation shows its own clip or the normal scene.
+            if let Some(o) = s["visual"].as_object_mut() {
+                o.remove("hostClip");
+            }
             if let Some(say) = t.get("say") {
                 s["say"] = say.clone();
             }
