@@ -47,3 +47,52 @@ export const LessonFilm: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) =
   }, [tl]);
   const Room = ROOMS[lesson.room] ?? ROOMS.class;
   const env = envAt(lesson, t);
+  const board = boardAt(lesson, t, env);
+  const card = lesson.cards.filter((c) => t >= c.t).at(-1);
+  // Objects there from the very first frame are simply there: the opening frame is never empty.
+  const settled = (p: Placed) => p.age - t > -0.001 && p.age - t < 0.001;
+  const speed = (p: Placed): [number, number] => {
+    const at = (s: number) => { const e = envAt(lesson, s), n = reader(defAt(lesson, p.inst, s, e), { ...e, i: 0 }); return [n('x'), n('y')]; };
+    const a = at(Math.max(0, t - 0.05)), b = at(t + 0.05);
+    return [(b[0] - a[0]) / 0.1, (b[1] - a[1]) / 0.1];
+  };
+  // Consecutive shapes share one <svg>; text sits between them in the same stacking order.
+  const layers: Placed[][] = [];
+  for (const p of board) {
+    const text = p.def.type === 'label', last = layers.at(-1);
+    if (last && (last[0].def.type === 'label') === text) last.push(p); else layers.push([p]);
+  }
+  const zoom = env.zoom ?? 1, cx = env.camx ?? 0, cy = env.camy ?? 0;
+  return (
+    <AbsoluteFill style={{ background: '#EEEBE6' }}>
+      <svg width={1080} height={1920} style={{ position: 'absolute' }}>
+        <Room />
+        {/* Easel: two posts, a wooden frame, squared paper. */}
+        {[52, 1000].map((x) => <g key={x}><rect x={x} y={BY - 58} width={28} height={BH + 190} rx={8} fill="#A86F42" stroke={INK} strokeWidth={5} /><circle cx={x + 14} cy={BY - 60} r={20} fill="#8A5A33" stroke={INK} strokeWidth={5} /></g>)}
+        <rect x={BX - 26} y={BY - 26} width={BW + 52} height={BH + 52} rx={24} fill="#B97B49" stroke={INK} strokeWidth={6} />
+        <rect x={BX} y={BY} width={BW} height={BH} rx={6} fill="#FCFBF9" />
+      </svg>
+      <div style={{ position: 'absolute', left: BX, top: BY, width: BW, height: BH, overflow: 'hidden', borderRadius: 6 }}>
+        <div style={{ position: 'absolute', inset: 0, transform: `scale(${zoom}) translate(${-cx * U}px, ${cy * U}px)` }}>
+          <svg width={BW} height={BH} style={{ position: 'absolute', overflow: 'visible' }}>
+            {Array.from({ length: 21 }, (_, i) => <path key={i} d={`M${(i * U) / 2} 0 V${BH}`} stroke={i % 2 ? '#EEF0F6' : '#DFE4EF'} strokeWidth={2} />)}
+            {Array.from({ length: 23 }, (_, i) => <path key={i} d={`M0 ${(i * U) / 2} H${BW}`} stroke={i % 2 ? '#DFE4EF' : '#EEF0F6'} strokeWidth={2} />)}
+          </svg>
+          {layers.map((ps) => ps[0].def.type === 'label'
+            ? ps.map((p) => <Label key={p.inst.key} p={p} env={env} w={BW} h={BH} settled={settled(p)} />)
+            : (
+              <svg key={ps[0].inst.key} width={BW} height={BH} viewBox={`${-BW / 2} ${-BH / 2} ${BW} ${BH}`} style={{ position: 'absolute', overflow: 'visible' }}>
+                {ps.map((p) => p.def.type === 'mascot'
+                  ? <Mascot key={p.inst.key} p={p} env={env} t={t} speed={speed(p)} settled={settled(p)} />
+                  : <Shape key={p.inst.key} p={p} env={env} t={t} settled={settled(p)} />)}
+              </svg>
+            ))}
+        </div>
+      </div>
+      <svg width={1080} height={1920} style={{ position: 'absolute' }}><rect x={BX} y={BY} width={BW} height={BH} rx={6} fill="none" stroke={INK} strokeWidth={6} /></svg>
+      {card?.text && <Card key={card.t} text={card.text} age={t - card.t} env={env} />}
+      <Captions tl={tl} t={t} />
+      {lesson.sounds.map((s, i) => <Sfx key={i} at={s.t * fps} name={s.name as SfxName} volume={s.name === 'pop' ? 0.22 : 0.3} />)}
+    </AbsoluteFill>
+  );
+};
