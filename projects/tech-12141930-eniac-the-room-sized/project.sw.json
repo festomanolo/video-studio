@@ -1,0 +1,156 @@
+{
+  "caption": "The first big computer filled a whole room. #ENIAC #techhistory #computerhistory #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12141930-eniac-the-room-sized-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "inspiring cinematic ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Kompyuta kubwa ya kwanza ilijaza chumba kizima, na simu yako inaishinda.",
+      "visual": {
+        "bgQuery": "vintage computer room",
+        "kicker": "HISTORIA YA TEKNOLOJIA",
+        "subtitle": "Na simu yako inaishinda",
+        "title": "Kompyuta Ya Ukubwa Wa Chumba",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Inaitwa Eniac, ilionyeshwa Februari elfu moja mia tisa arobaini na sita, Chuo Kikuu cha Pennsylvania.",
+      "visual": {
+        "bgQuery": "university building",
+        "nodes": [
+          {
+            "cue": "Eniac",
+            "id": "name",
+            "label": "ENIAC",
+            "sub": "kompyuta kubwa sana"
+          },
+          {
+            "cue": "Februari",
+            "id": "when",
+            "label": "Februari 1946",
+            "sub": "ilionyeshwa"
+          },
+          {
+            "cue": "Chuo",
+            "id": "where",
+            "label": "Chuo Kikuu Cha Pennsylvania"
+          }
+        ],
+        "title": "Hii Ni ENIAC",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Ndani kulikuwa na mirija ya kioo kama elfu kumi na nane, ikifanya kazi kama swichi ndogo za taa.",
+      "visual": {
+        "bgQuery": "vacuum tubes",
+        "label": "mirija ya kioo, takribani",
+        "sub": "kama swichi ndogo za taa",
+        "type": "stat",
+        "value": "18,000"
+      }
+    },
+    {
+      "say": "Mashine nzima ilikuwa na uzito wa kama tani thelathini. Je, iliweza kufanya nini?",
+      "visual": {
+        "bgQuery": "heavy machinery",
+        "items": [
+          {
+            "cue": "tani",
+            "icon": "⚖️",
+            "text": "Takribani tani 30"
+          },
+          {
+            "cue": "iliweza",
+            "icon": "❓",
+            "text": "Iliweza kufanya nini?"
+          }
+        ],
+        "title": "Mashine Kubwa Mno",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Iliweza kufanya hesabu za kujumlisha kama elfu tano kila sekunde.",
+      "visual": {
+        "bgQuery": "adding machine",
+        "label": "hesabu za kujumlisha kwa sekunde",
+        "sub": "kazi ya ENIAC, takribani",
+        "type": "stat",
+        "value": "5,000"
+      }
+    },
+    {
+      "say": "Simu yako hufanya mabilioni ya hesabu kila sekunde, na inakaa mfukoni.",
+      "visual": {
+        "bgQuery": "smartphone in pocket",
+        "nodes": [
+          {
+            "cue": "Simu",
+            "id": "phone",
+            "label": "Simu Yako"
+          },
+          {
+            "cue": "mabilioni",
+            "id": "speed",
+            "label": "Mabilioni Kila Sekunde",
+            "sub": "ya hesabu"
+          },
+          {
+            "cue": "mfukoni",
+            "id": "size",
+            "label": "Inakaa Mfukoni"
+          }
+        ],
+        "title": "Sasa Angalia Simu Yako",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kila kitu kikubwa huanza kikiwa kikubwa mno, kisha huwa kidogo.",
+      "visual": {
+        "kicker": "KUTOKA CHUMBA HADI MFUKONI",
+        "preset": "cubes",
+        "subtitle": "Kila jambo kubwa lina mwanzo",
+        "title": "Kikubwa, Kisha Kidogo",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Basi usiogope mwanzo mgumu. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "hand holding smartphone",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Anza Hata Kama Ni Vigumu",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "ENIAC ilikuwa na uzito wa kama tani 30. Leo simu yako inafanya mengi zaidi na inakaa mfukoni.\nNi wazo gani lako ambalo bado liko mwanzoni kabisa?",
+    "hashtags": [
+      "#ENIAC",
+      "#kompyuta",
+      "#teknolojia",
+      "#historiayateknolojia",
+      "#jifunze"
+    ],
+    "hook": "Kompyuta kubwa ya kwanza ilijaza chumba kizima. Mfuko wako unaishindaje?"
+  },
+  "style": "cinematic",
+  "theme": "charcoal",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
