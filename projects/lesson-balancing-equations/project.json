@@ -483,7 +483,7 @@
       "color": "softcoral",
       "size": 0.48
      }
-    }
+    ]
    }
   },
   {
@@ -527,71 +527,6 @@
    "say": "So add one more water. Now the oxygens are two, and two.",
    "visual": {
     "type": "lesson",
-    "objects": {
-     "wb0": {
-      "type": "circle",
-      "x": 2.42,
-      "y": 2.08,
-      "r": 0.42,
-      "fill": "white",
-      "width": 5,
-      "enter": "pop",
-      "cue": "add"
-     },
-     "wbt0": {
-      "type": "label",
-      "x": 2.42,
-      "y": 2.08,
-      "text": "H",
-      "color": "ink",
-      "style": "plain",
-      "size": 0.441,
-      "z": 1,
-      "cue": "add"
-     },
-     "wb1": {
-      "type": "circle",
-      "x": 3.7800000000000002,
-      "y": 2.08,
-      "r": 0.42,
-      "fill": "white",
-      "width": 5,
-      "enter": "pop",
-      "cue": "add"
-     },
-     "wbt1": {
-      "type": "label",
-      "x": 3.7800000000000002,
-      "y": 2.08,
-      "text": "H",
-      "color": "ink",
-      "style": "plain",
-      "size": 0.441,
-      "z": 1,
-      "cue": "add"
-     },
-     "wb2": {
-      "type": "circle",
-      "x": 3.1,
-      "y": 2.5,
-      "r": 0.58,
-      "fill": "coral",
-      "width": 5,
-      "enter": "pop",
-      "cue": "add"
-     },
-     "wbt2": {
-      "type": "label",
-      "x": 3.1,
-      "y": 2.5,
-      "text": "O",
-      "color": "ink",
-      "style": "plain",
-      "size": 0.609,
-      "z": 1,
-      "cue": "add"
-     }
-    },
     "do": [
      {
       "card": ""
@@ -618,6 +553,77 @@
        "rO"
       ]
      }
+    ],
+    "objects": [
+     {
+      "id": "wb0",
+      "type": "circle",
+      "x": 2.42,
+      "y": 2.08,
+      "r": 0.42,
+      "fill": "white",
+      "width": 5,
+      "enter": "pop",
+      "cue": "add"
+     },
+     {
+      "id": "wbt0",
+      "type": "label",
+      "x": 2.42,
+      "y": 2.08,
+      "text": "H",
+      "color": "ink",
+      "style": "plain",
+      "size": 0.441,
+      "z": 1,
+      "cue": "add"
+     },
+     {
+      "id": "wb1",
+      "type": "circle",
+      "x": 3.7800000000000002,
+      "y": 2.08,
+      "r": 0.42,
+      "fill": "white",
+      "width": 5,
+      "enter": "pop",
+      "cue": "add"
+     },
+     {
+      "id": "wbt1",
+      "type": "label",
+      "x": 3.7800000000000002,
+      "y": 2.08,
+      "text": "H",
+      "color": "ink",
+      "style": "plain",
+      "size": 0.441,
+      "z": 1,
+      "cue": "add"
+     },
+     {
+      "id": "wb2",
+      "type": "circle",
+      "x": 3.1,
+      "y": 2.5,
+      "r": 0.58,
+      "fill": "coral",
+      "width": 5,
+      "enter": "pop",
+      "cue": "add"
+     },
+     {
+      "id": "wbt2",
+      "type": "label",
+      "x": 3.1,
+      "y": 2.5,
+      "text": "O",
+      "color": "ink",
+      "style": "plain",
+      "size": 0.609,
+      "z": 1,
+      "cue": "add"
+     }
     ]
    }
   },
@@ -625,50 +631,6 @@
    "say": "But look at the hydrogens. Two on the left, four on the right. So add one more hydrogen.",
    "visual": {
     "type": "lesson",
-    "objects": {
-     "hb0": {
-      "type": "circle",
-      "x": -4.08,
-      "y": 2.6,
-      "r": 0.42,
-      "fill": "white",
-      "width": 5,
-      "enter": "pop",
-      "cue": "add"
-     },
-     "hbt0": {
-      "type": "label",
-      "x": -4.08,
-      "y": 2.6,
-      "text": "H",
-      "color": "ink",
-      "style": "plain",
-      "size": 0.441,
-      "z": 1,
-      "cue": "add"
-     },
-     "hb1": {
-      "type": "circle",
-      "x": -3.3200000000000003,
-      "y": 2.6,
-      "r": 0.42,
-      "fill": "white",
-      "width": 5,
-      "enter": "pop",
-      "cue": "add"
-     },
-     "hbt1": {
-      "type": "label",
-      "x": -3.3200000000000003,
-      "y": 2.6,
-      "text": "H",
-      "color": "ink",
-      "style": "plain",
-      "size": 0.441,
-      "z": 1,
-      "cue": "add"
-     }
-    },
     "do": [
      {
       "cue": "Two",
@@ -694,6 +656,54 @@
       },
       "ease": "bounce",
       "over": 0.9
+     }
+    ],
+    "objects": [
+     {
+      "id": "hb0",
+      "type": "circle",
+      "x": -4.08,
+      "y": 2.6,
+      "r": 0.42,
+      "fill": "white",
+      "width": 5,
+      "enter": "pop",
+      "cue": "add"
+     },
+     {
+      "id": "hbt0",
+      "type": "label",
+      "x": -4.08,
+      "y": 2.6,
+      "text": "H",
+      "color": "ink",
+      "style": "plain",
+      "size": 0.441,
+      "z": 1,
+      "cue": "add"
+     },
+     {
+      "id": "hb1",
+      "type": "circle",
+      "x": -3.3200000000000003,
+      "y": 2.6,
+      "r": 0.42,
+      "fill": "white",
+      "width": 5,
+      "enter": "pop",
+      "cue": "add"
+     },
+     {
+      "id": "hbt1",
+      "type": "label",
+      "x": -3.3200000000000003,
+      "y": 2.6,
+      "text": "H",
+      "color": "ink",
+      "style": "plain",
+      "size": 0.441,
+      "z": 1,
+      "cue": "add"
      }
     ]
    }
