@@ -61,3 +61,19 @@
             "cue": "words",
             "id": "words",
             "label": "Joseph Mohr",
+            "sub": "Priest: the words"
+          },
+          {
+            "cue": "Franz",
+            "id": "tune",
+            "label": "Franz Xaver Gruber",
+            "sub": "Schoolteacher: the melody"
+          },
+          {
+            "cue": "organist",
+            "id": "carol",
+            "label": "Stille Nacht",
+            "sub": "Silent Night"
+          }
+        ],
+        "title": "How the Carol Came Together",
