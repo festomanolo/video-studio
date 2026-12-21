@@ -79,3 +79,15 @@ def dtw(a, b, la, lb):
     both = np.maximum(la[:, None], lb[None, :])
     d = d * (0.25 + 0.75 * both) + 1.5 * np.abs(la[:, None] - lb[None, :])
     n, m = d.shape
+    D, B = np.full((n + 1, m + 1), np.inf), np.zeros((n + 1, m + 1), int)
+    D[0, 0] = 0
+    for i in range(1, n + 1):
+        for j in range(1, m + 1):
+            o = (D[i - 1, j - 1] + 2 * d[i - 1, j - 1], D[i - 1, j] + d[i - 1, j - 1], D[i, j - 1] + d[i - 1, j - 1])
+            k = int(np.argmin(o))
+            D[i, j], B[i, j] = o[k], k
+    path, i, j = [], n, m
+    while i > 0 and j > 0:
+        path.append((i - 1, j - 1))
+        k = B[i, j]
+        i, j = (i - 1, j - 1) if k == 0 else (i - 1, j) if k == 1 else (i, j - 1)
