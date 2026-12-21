@@ -99,7 +99,7 @@ const drawn: Record<string, (p: Draw) => React.ReactNode> = {
 };
 
 /** Little drawings, about 1.6 units tall at size 1, centred on (x, y). `level` 0..1 fills or lights the ones that can. */
-const S = { stroke: INK, strokeWidth: 5, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const };
+const S = { vectorEffect: 'non-scaling-stroke' as const, stroke: INK, strokeWidth: 5, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const };
 const props: Record<string, (level: number, c: string | undefined, t: number) => React.ReactNode> = {
   sun: (l, _, t) => <>{Array.from({ length: 10 }, (_, i) => <path key={i} d="M-8 -58 L0 -84 L8 -58 Z" transform={`rotate(${i * 36 + t * 8}) scale(${0.85 + 0.15 * l})`} fill="#F5A81C" {...S} />)}<circle r={46} fill="#FFD25E" {...S} /></>,
   bulb: (l) => <>{l > 0.02 && <circle cy={-14} r={74} fill="#FFD25E" opacity={0.38 * l} />}<path d="M-20 34 L-20 18 C-46 2 -46 -58 0 -60 C46 -58 46 2 20 18 L20 34 Z" fill={l > 0.5 ? '#FFD25E' : '#EDEFF1'} {...S} /><path d="M-10 16 L-10 -8 L0 -18 L10 -8 L10 16" fill="none" stroke={l > 0.5 ? '#C77A06' : '#8D9299'} strokeWidth={5} strokeLinejoin="round" /><rect x={-20} y={34} width={40} height={26} rx={6} fill="#8D9299" {...S} /></>,
@@ -114,7 +114,7 @@ const props: Record<string, (level: number, c: string | undefined, t: number) =>
   mango: () => <><path d="M-46 14 C-54 -34 -6 -60 26 -46 C62 -28 58 30 18 50 C-14 64 -42 44 -46 14 Z" fill="#F5A81C" {...S} /><path d="M10 -46 C48 -40 56 14 26 42 C40 6 34 -26 10 -46 Z" fill="#EE6148" opacity={0.75} /><path d="M20 -48 C22 -62 30 -70 36 -72" fill="none" {...S} /><path d="M24 -56 C2 -78 -24 -72 -34 -62 C-16 -48 6 -46 24 -56 Z" fill="#58B368" {...S} /></>,
   knife: () => <><path d="M-8 -78 C26 -56 28 0 24 30 L-8 30 Z" fill="#E3E7EA" {...S} /><rect x={-14} y={30} width={36} height={62} rx={10} fill="#8A5A33" {...S} /></>,
   car: (_, c) => <><path d="M-84 24 L-84 -4 L-52 -10 L-32 -44 L34 -44 L56 -10 L84 0 L84 24 Z" fill={c ?? '#EE6148'} {...S} /><path d="M-36 -12 L-22 -34 L-2 -34 L-2 -12 Z M10 -12 L10 -34 L28 -34 L40 -12 Z" fill="#DDF1F7" {...S} strokeWidth={4} />{[-46, 46].map((x) => <g key={x}><circle cx={x} cy={26} r={20} fill="#23262A" /><circle cx={x} cy={26} r={8} fill="#C9CED3" /></g>)}</>,
-  tree: () => <><path d="M-12 78 L-8 0 L-30 -22 M8 78 L8 0 L30 -24" fill="none" stroke="#8A5A33" strokeWidth={14} strokeLinecap="round" /><path d="M-88 -26 C-78 -66 -30 -62 -14 -74 C26 -82 78 -60 88 -26 C40 -12 -40 -12 -88 -26 Z" fill="#58B368" {...S} /></>,
+  tree: () => <><path d="M-13 80 L-9 14 L-40 -24 L-26 -28 L0 0 L28 -28 L42 -24 L10 14 L14 80 Z" fill="#8A5A33" {...S} /><path d="M-88 -26 C-78 -66 -30 -62 -14 -74 C26 -82 78 -60 88 -26 C40 -12 -40 -12 -88 -26 Z" fill="#58B368" {...S} /></>,
 };
 export const PROP_KINDS = Object.keys(props);
 
