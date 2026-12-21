@@ -37,3 +37,23 @@
     "why": "Water moves both ways. Side B gains the difference: 5 − 2 = 3."
    }
   ]
+ },
+ "scenes": [
+  {
+   "say": "Pure water here. Sugar water there. Same level. Wait. One side rises, but nobody poured anything in! Why?",
+   "visual": {
+    "type": "lesson",
+    "room": "lab",
+    "card": "Two sides, one wall",
+    "vars": { "k": 0, "u": 0, "b": 0 },
+    "do": [
+     { "cue": "rises", "at": -0.4, "set": { "k": 1 }, "until": "poured" },
+     { "cue": "rises", "set": { "me.mood": "wow" } },
+     { "cue": "Why", "card": "Why did it rise?", "set": { "me.mood": "think" } }
+    ],
+    "objects": [
+     { "id": "wl", "type": "rect", "x": -2.2, "y": -4.4, "w": 4.4, "h": "5-k", "align": "bottom", "r": 0, "fill": "softblue", "color": "blue", "width": 3 },
+     { "id": "wr", "type": "rect", "x": 2.2, "y": -4.4, "w": 4.4, "h": "5+k", "align": "bottom", "r": 0, "fill": "softblue", "color": "blue", "width": 3 },
+     { "id": "start", "type": "line", "x1": -4.3, "y1": 0.6, "x2": 4.3, "y2": 0.6, "color": "grey", "width": 4, "dash": true, "cue": "level" },
+     { "id": "tank", "type": "poly", "x": 0, "y": 0, "points": [[-4.4, 2.6], [-4.4, -4.4], [4.4, -4.4], [4.4, 2.6]], "open": true, "width": 9 },
+     { "id": "wall", "type": "rect", "repeat": 7, "x": 0, "y": "-4.1+i", "w": 0.22, "h": 0.6, "r": 0.05, "fill": "purple", "width": 3 },
