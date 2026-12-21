@@ -267,8 +267,9 @@
       "card": "[coral:3^2 = 9]"
      }
     ],
-    "objects": {
-     "t3": {
+    "objects": [
+     {
+      "id": "t3",
       "type": "rect",
       "repeat": "floor(n+0.001)",
       "w": "s*0.94",
@@ -280,16 +281,17 @@
       "y": "oy+s*mix((floor(i/3)+0.5),(3-0.6*(mod(i+0,5)+0.5)+0.8*(floor((i+0)/5)+0.5)),smooth(m-i-0))",
       "rot": "-36.87*smooth(m-i-0)"
      },
-     "c9": {
+     {
+      "id": "c9",
       "type": "label",
       "x": "ox-1.5*s",
       "y": "oy+3.55*s",
-      "text": "{{n}} tiles",
+      "text": "{{n}}",
       "cue": "fill",
       "color": "softcoral",
-      "size": 0.55
+      "size": 0.75
      }
-    }
+    ]
    }
   },
   {
