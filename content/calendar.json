@@ -2213,6 +2213,8 @@
       "output": "projects/tech-12240730-how-fridge-makes-things/out/tech-12240730-how-fridge-makes-things.mp4",
       "planned": true,
       "project": "tech-12240730-how-fridge-makes-things",
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How a fridge makes things cold"
