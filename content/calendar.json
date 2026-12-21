@@ -2220,6 +2220,7 @@
       "topic": "How a fridge makes things cold"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-24",
       "engine": "studio",
