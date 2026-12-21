@@ -237,3 +237,23 @@
        "y": "-4.4+5*if(mod(i,4)==0,0.15,if(mod(i,4)==1,0.38,if(mod(i,4)==2,0.62,0.84)))+0.07*sin(t*120+i*131)" },
      { "id": "sugar", "type": "dot", "repeat": 8, "r": 0.36, "color": "amber", "stroke": "ink",
        "x": "if(i<4,-1,1)*if(mod(i,4)==0,3.6,if(mod(i,4)==1,2.3,if(mod(i,4)==2,3.7,2.6)))+0.09*sin(t*95+i*77)",
+       "y": "-4.4+5*if(mod(i,4)==0,0.16,if(mod(i,4)==1,0.42,if(mod(i,4)==2,0.6,0.84)))+0.07*sin(t*120+i*131)" },
+     { "id": "go", "type": "dot", "repeat": 2, "r": 0.15, "color": "blue", "stroke": "ink", "x": "mix(-1.3,1.3,e)", "y": "2*i-3.6" },
+     { "id": "ret", "type": "dot", "repeat": 2, "r": 0.15, "color": "blue", "stroke": "ink", "x": "mix(1.2,-1.2,e)", "y": "2*i-2.6" },
+     { "id": "nl", "type": "label", "x": -2.2, "y": 4.4, "text": "6 water", "color": "softblue", "size": 0.7 },
+     { "id": "nr", "type": "label", "x": 2.2, "y": 4.4, "text": "6 water", "color": "softblue", "size": 0.7 }
+    ]
+   }
+  },
+  {
+   "say": "Roots drink like this. Soil water has little dissolved in it. Root cells have more. So water moves in.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "Roots do it too",
+    "do": [
+     { "cue": "drink", "pulse": ["plant"] },
+     { "cue": "cells", "pulse": ["cell"] },
+     { "cue": "water#2", "hide": ["sw"], "card": "[blue:water] moves in" },
+     { "cue": "in#2", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+    ],
