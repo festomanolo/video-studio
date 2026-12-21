@@ -1,0 +1,104 @@
+{
+  "caption": "AI predicts the next word. It can sound sure and still be wrong. #AI #chatbots #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-11291930-how-ai-chatbots-think",
+  "mode": "explainer",
+  "music": {
+    "query": "curious playful electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "AI doesn't know answers. It predicts the next word, very, very well.",
+      "visual": {
+        "bgQuery": "robot face",
+        "kicker": "HOW AI CHATBOTS THINK",
+        "subtitle": "It predicts the next word",
+        "title": "AI Doesn't Know Answers",
+        "type": "title"
+      }
+    },
+    {
+      "say": "So how does guessing give you a whole, clear answer?",
+      "visual": {
+        "bgQuery": "question mark",
+        "kicker": "THE BIG PUZZLE",
+        "preset": "orbit",
+        "subtitle": "Yet you get a clear answer",
+        "title": "Just Guessing?",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "It works like your phone keyboard suggesting your next word.",
+      "visual": {
+        "bgQuery": "smartphone keyboard",
+        "items": [
+          {
+            "cue": "works",
+            "icon": "⌨️",
+            "text": "You type a few words"
+          },
+          {
+            "cue": "suggesting",
+            "icon": "💡",
+            "text": "Your phone suggests the next one"
+          }
+        ],
+        "title": "Like Your Keyboard",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "A chatbot practised that guessing on a huge amount of text.",
+      "visual": {
+        "bgQuery": "library books",
+        "nodes": [
+          {
+            "cue": "chatbot",
+            "id": "text",
+            "label": "Huge Amounts Of Text"
+          },
+          {
+            "cue": "guessing",
+            "id": "practice",
+            "label": "Guessing Practice"
+          },
+          {
+            "cue": "huge",
+            "id": "better",
+            "label": "Better Guesses"
+          }
+        ],
+        "title": "Lots Of Practice",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "It picks a likely word, adds it, then guesses again.",
+      "visual": {
+        "bgQuery": "typing hands",
+        "nodes": [
+          {
+            "cue": "picks",
+            "id": "pick",
+            "label": "Pick A Likely Word"
+          },
+          {
+            "cue": "adds",
+            "id": "add",
+            "label": "Add It"
+          },
+          {
+            "cue": "guesses",
+            "id": "again",
+            "label": "Guess Again"
+          }
+        ],
+        "title": "One Word At A Time",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "But here is the catch: it can sound sure and be wrong.",
