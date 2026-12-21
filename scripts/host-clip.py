@@ -68,3 +68,14 @@ def feats(s):
 
 
 def loud(x, a, b):
+    """0 in pauses, 1 in speech, per frame, relative to this recording's own level."""
+    r = np.array([20 * np.log10(np.sqrt(np.mean(x[i * HOP : i * HOP + WIN] ** 2)) + 1e-9) for i in range(a, b)])
+    return np.clip((r - np.percentile(r, 90) + 24) / 14, 0, 1)
+
+
+def dtw(a, b, la, lb):
+    """Pauses only match pauses: skipping or holding a pause is cheap, speaking over one is not."""
+    d = np.sqrt(((a[:, None, :] - b[None, :, :]) ** 2).mean(-1))
+    both = np.maximum(la[:, None], lb[None, :])
+    d = d * (0.25 + 0.75 * both) + 1.5 * np.abs(la[:, None] - lb[None, :])
+    n, m = d.shape
