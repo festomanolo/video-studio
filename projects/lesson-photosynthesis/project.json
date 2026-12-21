@@ -168,17 +168,6 @@
       "x": 3.9,
       "y": -5.3
      }
-    },
-    "do": [
-     {
-      "cue": "kitchen",
-      "pulse": [
-       "leaf"
-      ],
-      "set": {
-       "me.mood": "happy"
-      }
-     }
     ]
    }
   },
@@ -190,11 +179,12 @@
     "do": [
      {
       "cue": "water",
-      "card": "[blue:water]"
+      "card": "[blue:H_2O]"
      }
     ],
-    "objects": {
-     "water": {
+    "objects": [
+     {
+      "id": "water",
       "type": "prop",
       "kind": "drop",
       "cue": "water",
@@ -206,7 +196,8 @@
       "size": 0.55,
       "z": 3
      },
-     "wl": {
+     {
+      "id": "wl",
       "type": "label",
       "x": -2.6,
       "y": -4.4,
@@ -215,7 +206,7 @@
       "color": "softblue",
       "size": 0.65
      }
-    }
+    ]
    }
   },
   {
@@ -225,7 +216,7 @@
     "do": [
      {
       "cue": "carbon",
-      "card": "[blue:water] + [ink:carbon dioxide]"
+      "card": "[blue:H_2O] + CO_2"
      }
     ],
     "objects": {
