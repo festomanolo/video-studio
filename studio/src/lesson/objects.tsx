@@ -166,3 +166,59 @@ export const Shape: React.FC<{ p: Placed; env: Env; t: number; settled: boolean 
 export const Label: React.FC<{ p: Placed; env: Env; w: number; h: number; settled: boolean }> = ({ p, env, w, h, settled }) => {
   const d = p.def;
   return (
+    <>
+      {copies(d, env).map((e, i) => {
+        const n = reader(d, e);
+        const { age, gone } = appear(p, i);
+        if (age < 0 && !settled) return null;
+        const size = n('size', 0.5) * U, style = d.style ?? 'sticker', align = String(d.align ?? 'center');
+        const s = (settled ? 1 : back(age / 0.36)) * n('scale', 1) * (1 + 0.2 * p.pulse);
+        const op = n('opacity', 1) * gone;
+        if (op <= 0.001 || s <= 0) return null;
+        const shift = align === 'left' ? '0%' : align === 'right' ? '-100%' : '-50%';
+        return (
+          <div key={i} style={{ position: 'absolute', left: w / 2 + px(n('x')), top: h / 2 + py(n('y')), transform: `translate(${shift}, -50%) rotate(${-n('rot')}deg) scale(${s})`, transformOrigin: align === 'left' ? 'left center' : align === 'right' ? 'right center' : 'center', opacity: op, fontFamily: ROUND, fontSize: size, lineHeight: 1.08, whiteSpace: 'pre', textAlign: align as 'left',
+            color: color(d.color, style === 'sticker' ? '#fff' : INK), ...(style === 'sticker' ? outlined(size) : {}), ...(style === 'chip' ? { background: color(d.fill, '#fff'), border: `4px solid ${INK}`, borderRadius: size * 0.4, padding: `${size * 0.18}px ${size * 0.42}px` } : {}) }}>
+            <Rich s={fillText(String(d.text ?? ''), e)} />
+          </div>
+        );
+      })}
+    </>
+  );
+};
+
+/**
+ * Tufe, the guide: a small teal globe in a kofia. (x, y) is where the feet stand, so it can walk along any
+ * line or circle; `rot` leans it (degrees, anticlockwise). mood: calm happy wow think sad.
+ */
+export const Mascot: React.FC<{ p: Placed; env: Env; t: number; speed: [number, number]; settled: boolean }> = ({ p, env, t, speed, settled }) => {
+  const d = p.def, n = reader(d, { ...env, i: 0 }), mood = String(d.mood ?? 'calm');
+  const v = Math.hypot(...speed), walking = Math.min(1, v / 0.6);
+  const pop = settled ? 1 : back(p.age / 0.4), gone = Math.min(1, Math.max(0, p.left / FADE));
+  const bob = walking * Math.abs(Math.sin(t * 13)) * 9 + (1 - walking) * (2 + 2 * Math.sin(t * 2.6));
+  const hop = p.pulse * 46, sway = walking * Math.sin(t * 13) * 5;
+  const size = n('size', 1) * pop, rot = -n('rot'), r = 50;
+  // Pupils lead the movement (in the mascot's own tilted frame).
+  const q = (-rot * Math.PI) / 180, lx = speed[0] * Math.cos(q) + speed[1] * Math.sin(q), ly = -speed[0] * Math.sin(q) + speed[1] * Math.cos(q);
+  const m = Math.max(1, Math.hypot(lx, ly)), gx = d.lookx !== undefined ? n('lookx') * 7 : (lx / m) * 7, gy = d.looky !== undefined ? -n('looky') * 7 : mood === 'think' ? -7 : (-ly / m) * 7;
+  const blink = (t * 0.31) % 1 > 0.965 ? 0.12 : 1, happy = mood === 'happy';
+  return (
+    <g transform={`translate(${px(n('x'))} ${py(n('y'))}) rotate(${rot}) scale(${Math.max(0, size)})`} opacity={gone * n('opacity', 1)}>
+      {[-1, 1].map((s) => <ellipse key={s} cx={s * 18} cy={-6 - walking * Math.max(0, Math.sin(t * 13) * s) * 12} rx={14} ry={8} fill={INK} />)}
+      <g transform={`translate(0 ${-r - 9 - bob - hop}) rotate(${sway})`}>
+        <circle r={r} fill="#0FA3B5" stroke={INK} strokeWidth={6} />
+        <path d="M-36 -8 C-20 6 -30 22 -14 34 C-34 32 -44 12 -36 -8 Z M20 24 C28 12 40 14 42 6 C44 24 30 38 18 40 Z" fill="#58B368" opacity={0.9} />
+        <path d={`M-38 -30 C-30 -76 30 -76 38 -30 C16 -40 -16 -40 -38 -30 Z`} fill="#fff" stroke={INK} strokeWidth={5.5} strokeLinejoin="round" />
+        <path d="M-37 -36 C-16 -47 16 -47 37 -36" fill="none" stroke="#F5A81C" strokeWidth={6} strokeDasharray="7 5" />
+        {[-1, 1].map((s) => (
+          <g key={s} transform={`translate(${s * 17} -8)`}>
+            {happy ? <path d="M-11 4 Q0 -12 11 4" fill="none" stroke={INK} strokeWidth={6} strokeLinecap="round" /> : (
+              <g transform={`scale(1 ${blink})`}><ellipse rx={mood === 'wow' ? 15 : 13} ry={mood === 'wow' ? 18 : 15} fill="#fff" stroke={INK} strokeWidth={3.5} /><circle cx={gx * 0.7} cy={gy * 0.7} r={6.5} fill={INK} /><circle cx={gx * 0.7 + 2} cy={gy * 0.7 - 2.5} r={2} fill="#fff" /></g>
+            )}
+          </g>
+        ))}
+        {mood === 'wow' ? <ellipse cy={24} rx={7} ry={10} fill={INK} /> : mood === 'sad' ? <path d="M-11 28 Q0 17 11 28" fill="none" stroke={INK} strokeWidth={5} strokeLinecap="round" /> : mood === 'think' ? <path d="M-8 23 L9 20" stroke={INK} strokeWidth={5} strokeLinecap="round" /> : happy ? <path d="M-16 13 Q0 38 16 13 Z" fill={INK} stroke={INK} strokeWidth={4} strokeLinejoin="round" /> : <path d="M-11 18 Q0 29 11 18" fill="none" stroke={INK} strokeWidth={5} strokeLinecap="round" />}
+      </g>
+    </g>
+  );
+};
