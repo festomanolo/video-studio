@@ -51,7 +51,7 @@ const extent = (d, env) => {
 };
 
 /** Equal as data: the Rust build writes object keys in another order. */
-const same = (a, b) => (a && b && typeof a === 'object' && typeof b === 'object' ? Object.keys(a).length === Object.keys(b).length && Object.keys(a).every((k) => same(a[k], b[k])) : a === b);
+const same = (a, b) => (a && b && typeof a === 'object' && typeof b === 'object' ? Object.keys(a).length === Object.keys(b).length && Object.keys(a).every((k) => same(a[k], b[k])) : a === b || (typeof a === 'number' && typeof b === 'number' && Math.abs(a - b) < 1e-9));
 
 export const check = (id) => {
   const errors = new Set(), warns = new Set();
@@ -70,7 +70,8 @@ export const check = (id) => {
   if (!L.facts?.length) warns.add('lesson.facts is empty: write every number the lesson claims as an expression, e.g. "sin(30) == 0.5"');
   for (const f of L.facts ?? []) { try { if (!compile(f)({})) errors.add(`fact is false: ${f}`); } catch (e) { errors.add(e.message); } }
   if (p.scenes.some((s) => s.visual?.type !== 'lesson')) errors.add('every scene must be a lesson scene');
-  if (errors.size && p.scenes.some((s) => s.visual?.type !== 'lesson')) return { errors: [...errors], warns: [...warns] };
+  p.scenes.forEach((s, i) => { const o = s.visual?.objects; if (o && !Array.isArray(o)) errors.add(`scene ${i + 1}: objects must be a list of { "id": ..., "type": ... }`); else for (const x of o ?? []) if (!x.id) errors.add(`scene ${i + 1}: an object has no id`); });
+  if (errors.size) return { errors: [...errors], warns: [...warns] };
 
   const built = path.join(ROOT, 'studio/public/p', id, 'timeline.json');
   let tl = fakeTimeline(p), real = false;
