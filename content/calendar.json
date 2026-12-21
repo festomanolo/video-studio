@@ -1560,6 +1560,7 @@
       "planned": true,
       "project": "tech-12141930-eniac-the-room-sized",
       "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "ENIAC: the room-sized computer",
