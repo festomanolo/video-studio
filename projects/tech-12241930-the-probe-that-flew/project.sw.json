@@ -78,3 +78,84 @@
             "cue": "mfuniko",
             "icon": "✋",
             "text": "Unachukua mfuniko"
+          },
+          {
+            "cue": "kujikinga",
+            "icon": "🛡️",
+            "text": "Unajikinga nyuma yake"
+          }
+        ],
+        "title": "Fikiria Jikoni Kwako",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Chombo nacho kina mfuniko wake: ngao ya kaboni, yenye unene wa takriban sentimita kumi na moja.",
+      "visual": {
+        "bgQuery": "carbon fiber",
+        "label": "sentimita za unene",
+        "sub": "Ngao ya joto ya kaboni",
+        "type": "stat",
+        "value": "11"
+      }
+    },
+    {
+      "say": "Ngao hiyo inapokea joto la Jua, na vifaa vya kisayansi vilivyo nyuma yake vinabaki salama.",
+      "visual": {
+        "bgQuery": "spacecraft",
+        "nodes": [
+          {
+            "cue": "ngao",
+            "id": "shield",
+            "label": "Ngao Ya Joto",
+            "sub": "inakabili hatari"
+          },
+          {
+            "cue": "joto",
+            "id": "heat",
+            "label": "Joto La Jua",
+            "sub": "linazuiwa hapa"
+          },
+          {
+            "cue": "vifaa",
+            "id": "tools",
+            "label": "Vifaa Vya Sayansi",
+            "sub": "viko salama nyuma"
+          }
+        ],
+        "title": "Ngao Moja Katikati",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Tukiwa na kinga sahihi, tunaweza kufika mahali palipoonekana hapafikiki. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "sunrise",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Pasipofikika Panafikika",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mkesha wa Krismasi 2024, Parker Solar Probe ya NASA ilipita karibu na Jua na kuweka rekodi mbili kwa mpigo.\nSiri yake ni ngao ya kaboni yenye unene wa takriban sentimita 11.\nKama ungeweza kutuma chombo popote, ungekituma wapi?",
+    "hashtags": [
+      "#ParkerSolarProbe",
+      "#NASA",
+      "#Jua",
+      "#Sayansi",
+      "#Teknolojia"
+    ],
+    "hook": "Chombo hiki kililikaribia Jua kuliko kingine chochote. Kwa nini joto halikukiharibu?"
+  },
+  "style": "glow",
+  "theme": "ember",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
