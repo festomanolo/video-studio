@@ -182,3 +182,29 @@ export const compileLesson = (tl: Pick<Timeline, 'scenes' | 'words'>): Compiled 
       const prev = live.get(id);
       if (prev) close(prev, from);
       const inst: Inst = { key: `${scene.index}:${id}`, id, def, order: out.insts.length, spans: def.hidden ? [] : [{ from, to: Infinity }], pulses: [], props: new Map() };
+      out.insts.push(inst);
+      live.set(id, inst);
+      if (def.cue && !def.hidden) out.sounds.push({ t: from, name: 'pop' });
+    }
+    const find = (id: string) => live.get(id) ?? (out.problems.push(`${where}: no object "${id}" on the board`), undefined);
+    for (const st of v.do ?? []) {
+      const t = cueTime(st.cue, scene.start) + (st.at ?? 0);
+      const t1 = st.until ? Math.max(t + 0.1, cueTime(st.until, t + 0.8, true)) : t + (st.over ?? 0.8);
+      for (const [k, to] of Object.entries(st.set ?? {})) {
+        const g: Glide = { t0: t, t1, to, ease: st.ease ?? 'smooth' };
+        const dot = k.indexOf('.');
+        if (dot > 0) {
+          const inst = find(k.slice(0, dot)), p = k.slice(dot + 1);
+          if (inst) inst.props.set(p, [...(inst.props.get(p) ?? []), g]);
+        } else if (out.vars.has(k)) out.vars.get(k)!.glides.push(g);
+        else out.problems.push(`${where}: "${k}" is set but never declared in vars`);
+      }
+      if (st.card !== undefined) { out.cards.push({ t, text: st.card }); if (st.card.includes('=')) out.sounds.push({ t, name: 'ding' }); }
+      for (const id of st.show ?? []) { const o = find(id); if (o) { close(o, t); o.spans.push({ from: t, to: Infinity }); out.sounds.push({ t, name: 'pop' }); } }
+      for (const id of st.hide ?? []) { const o = find(id); if (o) close(o, t); }
+      for (const id of st.pulse ?? []) find(id)?.pulses.push(t);
+      if (st.sfx) out.sounds.push({ t, name: st.sfx });
+    }
+  }
+  for (const v of out.vars.values()) v.glides.sort((a, b) => a.t0 - b.t0);
+  for (const o of out.insts) for (const g of o.props.values()) g.sort((a, b) => a.t0 - b.t0);
