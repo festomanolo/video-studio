@@ -17,3 +17,23 @@
   "topic": "Osmosis",
   "summary": "Water crosses a wall of tiny holes to the side where water is less crowded. Count the molecules and see the level rise.",
   "facts": ["6+4 == 10", "3-1 == 2", "10-3+1 == 8", "6+3-1 == 8", "2-2 == 0", "6-2+2 == 6", "5-2 == 3"],
+  "quiz": [
+   {
+    "q": "You leave a raisin (a dried grape) in pure water overnight. What happens to it?",
+    "options": ["It shrinks", "It swells", "Nothing changes"],
+    "answer": 1,
+    "why": "Inside the raisin there is a lot of sugar, so water is less crowded there. Water moves in and the raisin swells."
+   },
+   {
+    "q": "A strip of fresh potato sits in very salty water for an hour. How does it feel?",
+    "options": ["Soft, because water left its cells", "Harder, because water went into its cells", "The same as before"],
+    "answer": 0,
+    "why": "Water is less crowded in the very salty water, so water leaves the potato cells and the strip goes soft."
+   },
+   {
+    "q": "In one moment, 5 water molecules cross from side A to side B, and 2 cross back. How many does side B gain?",
+    "options": ["7 molecules", "2 molecules", "3 molecules"],
+    "answer": 2,
+    "why": "Water moves both ways. Side B gains the difference: 5 − 2 = 3."
+   }
+  ]
