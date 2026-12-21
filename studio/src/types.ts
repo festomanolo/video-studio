@@ -43,6 +43,8 @@ export type Visual =
       props?: import('./scenes/toon').ToonProp[];
       shots?: import('./scenes/toon').ToonShot[];
     }
+  // Visual lesson (src/lesson): one continuous animated board; every scene of the project must be a lesson scene.
+  | import('./lesson/core').LessonVisual
   // Uploaded screenshots in a real 3D device; `vs build` fills `shots` (mockup-core renders).
   | {
       type: 'mockup';
