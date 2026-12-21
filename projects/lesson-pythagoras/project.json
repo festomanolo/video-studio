@@ -312,8 +312,9 @@
       "card": "[blue:4^2 = 16]"
      }
     ],
-    "objects": {
-     "t4": {
+    "objects": [
+     {
+      "id": "t4",
       "type": "rect",
       "repeat": "floor(k+0.001)",
       "w": "s*0.94",
@@ -325,49 +326,23 @@
       "y": "oy+s*mix((-floor(i/4)-0.5),(3-0.6*(mod(i+9,5)+0.5)+0.8*(floor((i+9)/5)+0.5)),smooth(m-i-9))",
       "rot": "-36.87*smooth(m-i-9)"
      },
-     "c16": {
+     {
+      "id": "c16",
       "type": "label",
-      "x": "ox-1.5*s",
-      "y": "oy-1.6*s",
-      "text": "{{k}} tiles",
+      "x": "ox-0.6*s",
+      "y": "oy-2*s",
+      "text": "{{k}}",
       "cue": "Four#2",
       "color": "softblue",
-      "size": 0.55
+      "size": 0.75
      }
-    }
+    ]
    }
   },
   {
    "say": "Now draw a square on the short cut. It is empty. Pour in the nine. And pour in the sixteen.",
    "visual": {
     "type": "lesson",
-    "objects": {
-     "s5": {
-      "type": "poly",
-      "cue": "square",
-      "points": [
-       [
-        "ox+s*(0)",
-        "oy+s*(3)"
-       ],
-       [
-        "ox+s*(4)",
-        "oy+s*(0)"
-       ],
-       [
-        "ox+s*(7)",
-        "oy+s*(4)"
-       ],
-       [
-        "ox+s*(3)",
-        "oy+s*(7)"
-       ]
-      ],
-      "fill": "softamber",
-      "color": "deepamber",
-      "width": 8
-     }
-    },
     "do": [
      {
       "card": ""
