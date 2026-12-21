@@ -43,8 +43,23 @@ const stillSheet = async (id, tl, composition) => {
   console.log(path.join(out, 'sheet.jpg'), times.map((t) => t.toFixed(1)).join(' '));
 };
 
-fs.mkdirSync(stills ? out : outDir, { recursive: true });
-let serveUrl, browser;
+const video = async (id, tl, composition) => {
+  const dir = path.join(ROOT, 'projects', id, 'out'), mp4 = path.join(dir, `${id}.mp4`), part = path.join(dir, `${id}.part.mp4`);
+  const spec = JSON.parse(fs.readFileSync(path.join(ROOT, 'projects', id, 'project.json'), 'utf8'));
+  fs.mkdirSync(dir, { recursive: true });
+  await renderStill({ serveUrl, composition, puppeteerInstance: browser, frame: Math.round((spec.lesson?.cover ?? (tl.durationInFrames / tl.fps) * 0.6) * tl.fps), scale: 0.5, imageFormat: 'jpeg', jpegQuality: 82, output: path.join(dir, `${id}.jpg`) });
+  let shown = 0;
+  await renderMedia({
+    serveUrl, composition, puppeteerInstance: browser, scale: 2 / 3, codec: 'h264', crf: 23, x264Preset: 'medium', audioCodec: 'aac', audioBitrate: '96k', imageFormat: 'jpeg', jpegQuality: 90,
+    concurrency: tabs, mediaCacheSizeInBytes: 1e8, outputLocation: part,
+    onProgress: ({ progress }) => { if (progress - shown >= 0.1) { shown = progress; console.log(`${id} ${Math.round(progress * 100)}%`); } },
+  });
+  // Index at the front, so a phone starts playing at once over the school Wi-Fi.
+  execFileSync(ff, ['-v', 'error', '-y', '-i', part, '-c', 'copy', '-movflags', '+faststart', mp4]);
+  fs.rmSync(part);
+  console.log(mp4, `${(fs.statSync(mp4).size / 1e6).toFixed(1)} MB`);
+};
+
 try {
   serveUrl = await bundle({ entryPoint: path.join(ROOT, 'studio/src/index.ts'), publicDir: pub, rootDir: path.join(ROOT, 'studio') });
   browser = await openBrowser('chrome', { chromiumOptions: { gl: 'angle' } });
