@@ -64,3 +64,36 @@
     },
     {
       "say": "Huge tsunamis hit nearby coasts. More than 36,000 people died, most of them from the waves.",
+      "visual": {
+        "bgQuery": "rough dark sea",
+        "label": "More than 36,000 people died",
+        "sub": "Most from the tsunamis",
+        "type": "stat",
+        "value": "36,000+"
+      }
+    },
+    {
+      "say": "The blast's pressure waves also travelled around the world several times, and instruments recorded them.",
+      "visual": {
+        "bgQuery": "antique barometer",
+        "imageQuery": "antique barometer",
+        "label": "AROUND THE WORLD",
+        "text": "Recorded by instruments, several times over",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Then the sky changed. Ash made sunsets unusually colourful for months, and slightly cooled the world.",
+      "visual": {
+        "bgQuery": "red sunset sky",
+        "imageQuery": "vivid red orange sunset sky",
+        "label": "FOR MONTHS AFTER",
+        "text": "Vivid sunsets and a slightly cooler world",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "One volcanic island, and the whole world felt it. Could you imagine hearing it from that far away?",
+      "visual": {
+        "bgQuery": "volcano silhouette dusk",
+        "cta": "Tell us in the comments",
