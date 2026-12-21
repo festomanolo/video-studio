@@ -64,3 +64,25 @@ floor ceil round mod exp sign clamp(x,a,b) mix(a,b,k) ramp(x,at,width) smooth(k)
   stand-in. It should *do* the thing: ride, walk, measure. Needs about 1.3 units above its feet.
 - `label` { text, size 0.5, align, style sticker|plain|chip }: sticker = light colours with a dark edge; plain = `ink` text.
 - `circle` { r }, `dot` { r }, `line` { x1 y1 x2 y2, head end|both, dash }, `arc` { r, from, to }, `rect` { w, h, align "bottom"/"left" to grow
+  from its base, r }, `poly` { points [[x,y],...], open }, `spring` { x1 y1 x2 y2, w, coils }
+- `ruler` { dir up|right, min, max, step, unit, value }: a gauge that fills to `value`; add its numbers as plain labels.
+- `plot` { fn "sin(x)", from, to, x0, y0, sx, sy }: animate `to` to draw it. `axes` { left right up down }
+- `prop` { kind, size, level 0..1 }: sun bulb leaf plant battery drop cloud flame beaker weight mango knife car tree
+- `repeat: 12` draws copies; place them with `i`: tiles `"mod(i,3)"`, rows `"floor(i/3)"`; flow `"mix(-4,4,mod(t*0.3+i/6,1))"`.
+
+**Text** (labels and cards): `{1/2}` fraction, `x^2`, `x^{10}`, `H_2`, `[amber:word]` colour, `{{a}}` live value, `{{a|1}}` one decimal.
+**Colours:** ink grey line teal deepteal softteal amber deepamber softamber coral softcoral blue softblue green softgreen purple
+softpurple brown white paper. One colour per idea for the whole lesson, in the picture and in the formula. On cards use
+deepamber / deepteal / coral / blue (amber and soft colours are too pale there); on the board, stickers use the light ones.
+
+## Check, then look
+
+```sh
+node scripts/lesson-check.mjs <id>                   # must say ok; read every "look:" line
+scripts/vs build <id> --offline                      # voice + word timings
+node scripts/lesson-render.mjs <id> --stills         # projects/<id>/out/stills/sheet.jpg: look at it
+node scripts/lesson-render.mjs <id>                  # the video
+```
+
+On the sheet check: is anything covered or cut off; do labels sit clear of moving things; is the board ever empty for more than
+a moment; does each picture alone make its sentence true? Moving things leave the board on purpose only for endless flows.
