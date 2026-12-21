@@ -53,6 +53,18 @@ export const Captions: React.FC<{ variant: 'pop' | 'clean' | 'toon'; y: number; 
   if (!page) return null;
   const pageStart = Math.round((page[0].start - 0.08) * fps);
   const enter = spr(frame, pageStart, fps, variant === 'pop' ? SPR.pop : SPR.soft);
+  if (variant === 'toon') {
+    const s = layout.u * (layout.vertical ? 11 : 8.4);
+    return (
+      <div style={{ position: 'absolute', left: 0, width: layout.w, top: y, textAlign: 'center', fontFamily: CAPS, fontSize: s, lineHeight: 1, textTransform: 'uppercase', whiteSpace: 'nowrap', transform: `translateY(-50%) scale(${0.9 + 0.1 * enter})` }}>
+        {page.map((w, i) => (
+          <span key={i} style={{ marginLeft: i ? s * 0.22 : 0, color: isKeyWord(w.text) ? '#FFD23E' : '#FFFFFF', WebkitTextStroke: `${s * 0.13}px #17100b`, paintOrder: 'stroke fill', textShadow: `0 ${s * 0.05}px 0 #17100b` }}>
+            {w.text}
+          </span>
+        ))}
+      </div>
+    );
+  }
   const size = variant === 'pop' ? layout.u * 9.2 : layout.u * 5.8;
 
   return (
