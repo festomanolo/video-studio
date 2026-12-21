@@ -7,3 +7,12 @@ Chatterbox voice conversion (MIT), run with /Volumes/MacX/Apps/Chatterbox/.venv/
 import argparse, glob, logging, os, time, warnings
 warnings.filterwarnings("ignore"); logging.disable(logging.WARNING)
 ap = argparse.ArgumentParser()
+ap.add_argument("src"); ap.add_argument("out"); ap.add_argument("--ref", required=True); ap.add_argument("--threads", type=int, default=2)
+a = ap.parse_args()
+os.environ["OMP_NUM_THREADS"] = str(a.threads); os.environ["HF_HUB_OFFLINE"] = "1"
+import torch, soundfile as sf
+torch.set_num_threads(a.threads); torch.manual_seed(0)
+from chatterbox.models.s3gen import S3Gen
+from chatterbox.vc import ChatterboxVC
+
+t = time.time()
