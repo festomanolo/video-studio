@@ -109,3 +109,19 @@
           "title": "No Good Evidence"
         },
         "right": {
+          "items": [
+            "Sung with a guitar",
+            "Christmas Eve 1818"
+          ],
+          "title": "What We Know"
+        },
+        "title": "Story or History?",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "The carol didn't stay in Saint Nicholas Church. It has since been translated into many languages.",
+      "visual": {
+        "bgQuery": "burning candles",
+        "label": "FROM ST NICHOLAS CHURCH",
+        "text": "Now Sung in Many Languages",
