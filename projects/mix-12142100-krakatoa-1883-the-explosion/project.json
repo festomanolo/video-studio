@@ -97,3 +97,36 @@
       "visual": {
         "bgQuery": "volcano silhouette dusk",
         "cta": "Tell us in the comments",
+        "title": "Could you imagine hearing it?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Krakatoa's final explosions in August 1883 were heard nearly 5,000 km away.\nThen came tsunamis, pressure waves that travelled around the world, and months of unusually colourful sunsets.\nWhich part of this story surprised you most?",
+    "hashtags": [
+      "#krakatoa",
+      "#volcano1883",
+      "#tsunamihistory",
+      "#hiddenhistory",
+      "#minidocumentary"
+    ],
+    "hook": "A volcano in 1883 was heard almost 5,000 km away, and the sound was not the deadliest part.",
+    "ytDescription": "On 26 and 27 August 1883, Krakatoa in Indonesia, then the Dutch East Indies, had its biggest eruptions, followed by huge tsunamis and pressure waves that travelled around the world. Watch more Hidden History next.",
+    "ytTags": [
+      "krakatoa",
+      "krakatoa 1883",
+      "volcano eruption",
+      "tsunami history",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "Krakatoa 1883: The Explosion Heard Almost 5,000 km Away"
+  },
+  "style": "cinematic",
+  "theme": "ember",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
