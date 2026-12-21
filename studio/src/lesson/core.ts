@@ -155,3 +155,30 @@ export const compileLesson = (tl: Pick<Timeline, 'scenes' | 'words'>): Compiled 
   const out: Compiled = { room: 'class', vars: new Map(), insts: [], cards: [], sounds: [], problems: [] };
   const live = new Map<string, Inst>();
   const close = (inst: Inst, t: number) => { const s = inst.spans.at(-1); if (s && s.to > t) s.to = Math.max(t, s.from); };
+
+  for (const scene of tl.scenes) {
+    const v = scene.visual as unknown as LessonVisual;
+    const where = `scene ${scene.index + 1}`;
+    const words = tl.words.filter((w) => w.scene === scene.index);
+    const cueTime = (cue: string | undefined, fallback: number, end = false) => {
+      if (!cue) return fallback;
+      const [w, n] = cue.split('#');
+      const hits = words.filter((x) => norm(x.text).startsWith(norm(w)));
+      const hit = hits[Number(n ?? 1) - 1];
+      if (!hit) { out.problems.push(`${where}: cue "${cue}" is not spoken in "${scene.say ?? ''}"`); return fallback; }
+      return end ? hit.end : hit.start;
+    };
+    if (v.room) out.room = v.room;
+    if (v.clear) { for (const i of live.values()) close(i, scene.start); live.clear(); }
+    if (v.card !== undefined) out.cards.push({ t: scene.start, text: v.card });
+    for (const [k, init] of Object.entries(v.vars ?? {})) {
+      if (['x', 'i', 't', 'pi'].includes(k)) out.problems.push(`${where}: variable name "${k}" is reserved`);
+      const old = out.vars.get(k);
+      if (old) old.glides.push({ t0: scene.start, t1: scene.start, to: init, ease: 'linear' });
+      else out.vars.set(k, { init, since: scene.start, glides: [] });
+    }
+    for (const [id, def] of Object.entries(v.objects ?? {})) {
+      const from = cueTime(def.cue, scene.start) + (def.at ?? 0);
+      const prev = live.get(id);
+      if (prev) close(prev, from);
+      const inst: Inst = { key: `${scene.index}:${id}`, id, def, order: out.insts.length, spans: def.hidden ? [] : [{ from, to: Infinity }], pulses: [], props: new Map() };
