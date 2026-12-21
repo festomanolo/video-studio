@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "78772740-a3ae-4f77-a5c0-f5e1edeb2ca5",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/39zQ1Tulbj.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "33f3d1d7-4688-4ea2-bd19-1293ddb6a9df",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/GqN6j6hS8N.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797840897.483957,
+  "queuedAt": 1797840807.102066,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "The first big computer filled a whole room. So how does your pocket beat it?\n\nENIAC weighed about 30 tons. Today your phone does far more and slips into your pocket. What big idea of yours is still in its clumsy stage?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#ENIAC #computerhistory #techhistory #vacuumtubes #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-26T17:00:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "20:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxx01ukf000e9k4wsqkvbjxe"
+        }
+      ],
+      "scheduledAt": 1797840897.483574,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
