@@ -1,8 +1,8 @@
 #!/usr/bin/env node
-// Renders a built visual lesson (`vs build <id> --offline` first). Bundles only this lesson's assets, so it does
-// not copy every other project the way `vs render` does.
-//   node scripts/lesson-render.mjs <id> --stills [--every 3 | --at 1.5,8,20]   -> projects/<id>/out/stills/sheet.jpg (key moments, fast)
-//   node scripts/lesson-render.mjs <id> [--tabs 2]                             -> projects/<id>/out/<id>.mp4 (720x1280, for phones) + <id>.jpg
+// Renders built visual lessons (`vs build <id> --offline` first). One slim bundle and one browser for all of them:
+// it holds only these lessons' assets, not every project the way `vs render` does.
+//   node scripts/lesson-render.mjs <id>... --stills [--every 3 | --at 1.5,8,20]   -> projects/<id>/out/stills/sheet.jpg (key moments, fast)
+//   node scripts/lesson-render.mjs <id>... [--tabs 2]                             -> projects/<id>/out/<id>.mp4 (720x1280, for phones) + <id>.jpg
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
