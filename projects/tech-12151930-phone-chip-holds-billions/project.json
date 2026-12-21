@@ -1,0 +1,276 @@
+{
+  "caption": "Your phone runs on billions of tiny on/off switches. #smartphone #transistor #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12151930-phone-chip-holds-billions",
+  "mode": "explainer",
+  "music": {
+    "query": "calm curious electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Inside your phone, billions of tiny switches flip every second.",
+      "visual": {
+        "bgQuery": "phone in hand",
+        "kicker": "INSIDE YOUR PHONE",
+        "subtitle": "Flipping every second",
+        "title": "Billions Of Tiny Switches",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Picture the light switch on your wall: it is on or off.",
+      "visual": {
+        "bgQuery": "light switch",
+        "nodes": [
+          {
+            "cue": "is",
+            "id": "on",
+            "label": "On",
+            "sub": "the light shines"
+          },
+          {
+            "cue": "off",
+            "id": "off",
+            "label": "Off",
+            "sub": "the light is out"
+          }
+        ],
+        "title": "Like A Light Switch",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "A transistor is that same switch, only electric and incredibly tiny.",
+      "visual": {
+        "bgQuery": "electronic components",
+        "items": [
+          {
+            "cue": "electric",
+            "icon": "🔌",
+            "text": "An electric switch"
+          },
+          {
+            "cue": "tiny",
+            "icon": "🔍",
+            "text": "Incredibly tiny"
+          }
+        ],
+        "title": "Meet The Transistor",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "How tiny? Each is thousands of times thinner than your hair.",
+      "visual": {
+        "bgQuery": "human hair closeup",
+        "label": "Thousands of times thinner",
+        "sub": "than a human hair",
+        "type": "stat",
+        "value": "THIN"
+      }
+    },
+    {
+      "say": "Yet the very first one was made at Bell Labs in 1947.",
+      "visual": {
+        "bgQuery": "vintage laboratory",
+        "label": "The first transistor",
+        "sub": "made at Bell Labs",
+        "type": "stat",
+        "value": "1947"
+      }
+    },
+    {
+      "say": "Today, one phone chip holds billions of them, all working together.",
+      "visual": {
+        "kicker": "ONE PHONE CHIP",
+        "preset": "cubes",
+        "subtitle": "Switches working as a team",
+        "title": "Billions Together",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Your photos, calls and games all come from switches turning on and off.",
+      "visual": {
+        "bgQuery": "taking phone photo",
+        "items": [
+          {
+            "cue": "photos",
+            "icon": "📷",
+            "text": "Your photos"
+          },
+          {
+            "cue": "calls",
+            "icon": "📞",
+            "text": "Your calls"
+          },
+          {
+            "cue": "games",
+            "icon": "🎮",
+            "text": "Your games"
+          }
+        ],
+        "title": "All From On And Off",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Billions of simple steps make magic. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "city night lights",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Simple Steps, Big Magic",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Each one only turns on or off, like a light switch.\nBillions working together give you photos, calls and games.\nWhich everyday gadget should we open up next?",
+    "card": {
+      "bottom": "Thousands of times thinner than a hair, and each just turns on or off.",
+      "top": "Your phone hides billions of switches. How small is each one?"
+    },
+    "hashtags": [
+      "#transistor",
+      "#smartphone",
+      "#howitworks",
+      "#techexplained",
+      "#everydaytech"
+    ],
+    "hook": "Your phone hides billions of switches. How small must each one be?",
+    "ytDescription": "Your phone chip holds billions of transistors, tiny electric switches that are either on or off. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "transistor",
+      "how phones work",
+      "phone chip",
+      "tech explained",
+      "everyday tech"
+    ],
+    "ytTitle": "Billions Of Tiny Switches Inside Your Phone"
+  },
+  "style": "tech",
+  "theme": "royal",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Ndani ya simu yako, mabilioni ya swichi ndogo huwaka na kuzima kila sekunde.",
+          "visual": {
+            "kicker": "NDANI YA SIMU YAKO",
+            "subtitle": "Huwaka na kuzima kila sekunde",
+            "title": "Mabilioni Ya Swichi Ndogo"
+          }
+        },
+        {
+          "say": "Fikiria swichi ya taa ukutani: ama imewashwa, ama imezimwa.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "imewashwa",
+                "id": "on",
+                "label": "Imewashwa",
+                "sub": "taa inawaka"
+              },
+              {
+                "cue": "imezimwa",
+                "id": "off",
+                "label": "Imezimwa",
+                "sub": "taa haiwaki"
+              }
+            ],
+            "title": "Kama Swichi Ya Taa"
+          }
+        },
+        {
+          "say": "Transistor ni swichi kama hiyo, ila ya umeme na ndogo sana.",
+          "visual": {
+            "items": [
+              {
+                "cue": "umeme",
+                "icon": "🔌",
+                "text": "Swichi ya umeme"
+              },
+              {
+                "cue": "ndogo",
+                "icon": "🔍",
+                "text": "Ndogo sana"
+              }
+            ],
+            "title": "Hii Ni Transistor"
+          }
+        },
+        {
+          "say": "Ndogo kiasi gani? Kila moja ni nyembamba mara maelfu kuliko unywele wako.",
+          "visual": {
+            "label": "Nyembamba mara maelfu",
+            "sub": "kuliko unywele wa binadamu",
+            "value": "NDOGO"
+          }
+        },
+        {
+          "say": "Lakini ya kwanza kabisa ilitengenezwa Bell Labs, mwaka elfu moja mia tisa arobaini na saba.",
+          "visual": {
+            "label": "Transistor ya kwanza",
+            "sub": "ilitengenezwa Bell Labs",
+            "value": "1947"
+          }
+        },
+        {
+          "say": "Leo, chip moja ya simu ina mabilioni yake, yote yakifanya kazi pamoja.",
+          "visual": {
+            "kicker": "CHIP MOJA YA SIMU",
+            "subtitle": "Swichi zinazoshirikiana",
+            "title": "Mabilioni Pamoja"
+          }
+        },
+        {
+          "say": "Picha, simu na michezo yako vyote vinatokana na swichi hizo kuwaka na kuzima.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Picha",
+                "icon": "📷",
+                "text": "Picha zako"
+              },
+              {
+                "cue": "simu",
+                "icon": "📞",
+                "text": "Simu unazopiga"
+              },
+              {
+                "cue": "michezo",
+                "icon": "🎮",
+                "text": "Michezo yako"
+              }
+            ],
+            "title": "Yote Ni Kuwaka Na Kuzima"
+          }
+        },
+        {
+          "say": "Hatua rahisi, mara mabilioni, huzaa maajabu. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Hatua Rahisi, Maajabu Makubwa"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Kila moja inawaka au kuzima tu, kama swichi ya taa.\nMabilioni yakishirikiana unapata picha, simu na michezo.\nUnataka tufungue kifaa gani kingine?",
+        "hashtags": [
+          "#transistor",
+          "#simu",
+          "#teknolojia",
+          "#inavyofanyakazi",
+          "#jifunze"
+        ],
+        "hook": "Simu yako inaficha mabilioni ya swichi. Unadhani kila moja ni ndogo kiasi gani?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
