@@ -10,7 +10,7 @@ export type SetInfo = {
   /** Overview shot: camera position and target. */
   view: [P3, P3];
   indoor?: boolean;
-  /** Indoor camera limits. */
+  /** Camera limits [x, y, z], so it never passes through walls, houses or trees. */
   box?: [number, number, number];
   deck?: number;
 };
