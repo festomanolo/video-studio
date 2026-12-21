@@ -98,7 +98,7 @@ export const fillText = (s: string, env: Env) =>
 
 // ---- What a scene may say (projects/<id>/project.json, visual.type = "lesson") ----
 
-export type Obj = { type: string; cue?: string; at?: number; z?: number; repeat?: Num; x?: Num; y?: Num; [prop: string]: unknown };
+export type Obj = { id?: string; type: string; cue?: string; at?: number; z?: number; repeat?: Num; x?: Num; y?: Num; [prop: string]: unknown };
 export type Step = {
   /** Spoken word this happens on ("sine", or "sine#2" for its second time). None: the scene start. */
   cue?: string;
@@ -123,7 +123,8 @@ export type LessonVisual = {
   clear?: boolean;
   card?: string;
   vars?: Record<string, number>;
-  objects?: Record<string, Obj>;
+  /** Drawn in this order, later on top. A list, because `vs build` re-sorts the keys of JSON objects. */
+  objects?: (Obj & { id: string })[];
   do?: Step[];
 };
 
