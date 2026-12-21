@@ -86,6 +86,17 @@ export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
   const fullBleed = scene && ['quiz', 'wyr', 'story', 'hook'].includes(scene.visual.type);
   const plan = React.useMemo(() => planTransitions(tl), [tl]);
 
+  // Visual lessons are one continuous board: no per-scene cuts, host, overlays or grain.
+  if (tl.scenes.length && tl.scenes.every((s) => s.visual.type === 'lesson')) {
+    return (
+      <StudioProvider timeline={tl} theme={theme} layout={layout}>
+        <LessonFilm timeline={tl} />
+        {tl.narration && <Audio src={staticFile(tl.narration)} />}
+        <Music tl={tl} />
+      </StudioProvider>
+    );
+  }
+
   return (
     <StudioProvider timeline={tl} theme={theme} layout={layout}>
       <AbsoluteFill style={{ background: theme.bg, overflow: 'hidden', ['--vs-body' as string]: theme.style.bodyFont, ['--vs-display' as string]: theme.style.displayFont, fontFamily: theme.style.bodyFont }}>
