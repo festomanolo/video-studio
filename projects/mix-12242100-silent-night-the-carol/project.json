@@ -125,3 +125,19 @@
         "bgQuery": "burning candles",
         "label": "FROM ST NICHOLAS CHURCH",
         "text": "Now Sung in Many Languages",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "So forget the mice. It took a priest, a teacher and a guitar. Which language did you first hear it in?",
+      "visual": {
+        "bgQuery": "christmas candle",
+        "cta": "Tell us in the comments",
+        "fx": {
+          "name": "snow",
+          "opacity": 0.5
+        },
+        "title": "Which Language Did You Hear First?",
+        "type": "outro"
+      }
+    }
