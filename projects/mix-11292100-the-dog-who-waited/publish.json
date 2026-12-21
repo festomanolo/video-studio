@@ -1,0 +1,34 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "d3c8b284-9db2-47a7-85b3-18baaadfde32",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/wrzKwR4R57.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "26fc472f-761f-409c-9a2a-b45d1ac00a46",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/rNCnsqDjHU.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797836472.726968,
+  "queuedAt": 1797836409.446727,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Trains came and went at Shibuya. One dog kept waiting for the same person.\n\nHachiko's wait began in 1925 and lasted until 1935. Today a bronze statue at Shibuya remembers that wait. Who is the most loyal friend you have ever had?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#Hachiko #AkitaDog #Shibuya #HiddenHistory #storytime",
+      "channel": "florah_vista",
+      "date": "2026-12-21T09:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxwxf07p000c9k4wvlvyqkgc"
+        }
+      ],
+      "scheduledAt": 1797836472.429588,
+      "settings": {
+        "post_type": "post"
