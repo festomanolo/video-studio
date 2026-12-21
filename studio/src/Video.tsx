@@ -50,6 +50,7 @@ const SceneView: React.FC<{ scene: Scene }> = ({ scene }) => {
     case 'quote': return <X.QuoteScene v={v} />;
     case 'outro': return <X.OutroScene v={v} />;
     case 'scene3d': return <Scene3D v={v} />;
+    case 'toon': return <ToonScene v={v} />;
     case 'hook': return <T.HookScene v={v} />;
     case 'story': return <T.StoryScene v={v} />;
     case 'list': return <T.ListScene v={v} />;
