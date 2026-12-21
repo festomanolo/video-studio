@@ -2442,6 +2442,8 @@
       "output": "projects/mix-12241200-short-story-the-smallest/out/mix-12241200-short-story-the-smallest.mp4",
       "planned": true,
       "project": "mix-12241200-short-story-the-smallest",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Short story: the smallest candle on Christmas Eve"
