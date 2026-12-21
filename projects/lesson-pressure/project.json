@@ -1,0 +1,613 @@
+{
+ "id": "lesson-pressure",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": {
+  "style": "none"
+ },
+ "voice": {
+  "engine": "kokoro",
+  "speaker": "af_heart",
+  "sentenceGap": 0.35
+ },
+ "publish": {
+  "skip": true
+ },
+ "caption": "The same push, squeezed onto a smaller area, goes in deeper. Watch force divided by area happen.",
+ "lesson": {
+  "title": "Pressure: why a pin goes in",
+  "subject": "Physics",
+  "level": "Form 1",
+  "topic": "Pressure",
+  "summary": "The same push, squeezed onto a smaller area, goes in deeper. Watch force divided by area happen.",
+  "facts": [
+   "12/4 == 3",
+   "12/2 == 6",
+   "12/1 == 12",
+   "20/5 == 4"
+  ],
+  "quiz": [
+   {
+    "q": "A box pushes down with 20 N on an area of 5 m². What is the pressure?",
+    "options": [
+     "100 Pa",
+     "4 Pa",
+     "25 Pa"
+    ],
+    "answer": 1,
+    "why": "Pressure is force shared over area: 20 ÷ 5 = 4 pascals."
+   },
+   {
+    "q": "You keep the same push but make the area smaller. The pressure…",
+    "options": [
+     "gets bigger",
+     "gets smaller",
+     "stays the same"
+    ],
+    "answer": 0,
+    "why": "The same push is shared by fewer squares, so each square feels more."
+   },
+   {
+    "q": "Why do heavy tractors have very wide tyres?",
+    "options": [
+     "To press harder on the soil",
+     "To spread the weight, so they do not sink"
+    ],
+    "answer": 1,
+    "why": "A bigger area means less pressure, so the tractor does not sink into soft soil."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Press a table with your thumb. Nothing. Push a pin just as hard, and it goes straight in! Why?",
+   "visual": {
+    "type": "lesson",
+    "room": "lab",
+    "card": "Same push. Why?",
+    "vars": {
+     "d": 0,
+     "e": 0
+    },
+    "objects": {
+     "wood": {
+      "type": "rect",
+      "x": 0,
+      "y": -3.6,
+      "w": 10,
+      "h": 3.8,
+      "fill": "#E2B27C",
+      "color": "brown",
+      "r": 0
+     },
+     "thumb": {
+      "type": "rect",
+      "x": -2.4,
+      "y": "-0.75-d",
+      "w": 1.5,
+      "h": 1.9,
+      "r": 0.7,
+      "fill": "#A9714B"
+     },
+     "nail": {
+      "type": "rect",
+      "x": -2.4,
+      "y": "-0.75-d",
+      "w": 0.75,
+      "h": 0.8,
+      "r": 0.3,
+      "fill": "#E9C3A2",
+      "width": 3
+     },
+     "pinhead": {
+      "type": "rect",
+      "x": 2.4,
+      "y": "0.5-e",
+      "w": 1.2,
+      "h": 0.35,
+      "r": 0.15,
+      "fill": "coral"
+     },
+     "pin": {
+      "type": "poly",
+      "x": 2.4,
+      "y": "-e",
+      "points": [
+       [
+        -0.09,
+        0.32
+       ],
+       [
+        0.09,
+        0.32
+       ],
+       [
+        0,
+        -1.68
+       ]
+      ],
+      "fill": "line"
+     },
+     "f1": {
+      "type": "line",
+      "x1": -2.4,
+      "y1": "2.4-d",
+      "x2": -2.4,
+      "y2": "0.4-d",
+      "color": "teal",
+      "width": 16,
+      "head": "end"
+     },
+     "f2": {
+      "type": "line",
+      "x1": 2.4,
+      "y1": "3-e",
+      "x2": 2.4,
+      "y2": "0.85-e",
+      "color": "teal",
+      "width": 16,
+      "head": "end"
+     },
+     "me": {
+      "type": "mascot",
+      "x": 0,
+      "y": -1.7,
+      "size": 0.9
+     }
+    },
+    "do": [
+     {
+      "cue": "Press",
+      "set": {
+       "d": 0.04
+      },
+      "over": 0.4,
+      "pulse": [
+       "f1"
+      ]
+     },
+     {
+      "cue": "Nothing",
+      "set": {
+       "me.mood": "think"
+      }
+     },
+     {
+      "cue": "Push",
+      "pulse": [
+       "f2"
+      ]
+     },
+     {
+      "cue": "goes",
+      "set": {
+       "e": 1.4,
+       "me.mood": "wow"
+      },
+      "until": "in"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The push is the same. Only one thing changed: the area it lands on.",
+   "visual": {
+    "type": "lesson",
+    "objects": {
+     "big": {
+      "type": "label",
+      "x": -2.4,
+      "y": -2.6,
+      "text": "big area",
+      "cue": "area",
+      "color": "softteal",
+      "size": 0.5
+     },
+     "small": {
+      "type": "label",
+      "x": 2.4,
+      "y": -4,
+      "text": "tiny area",
+      "cue": "lands",
+      "color": "softcoral",
+      "size": 0.5
+     }
+    },
+    "do": [
+     {
+      "cue": "push",
+      "pulse": [
+       "f1",
+       "f2"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Let us count. Here is a push of twelve newtons. Twelve little arrows, on a floor of four squares.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "",
+    "vars": {
+     "w": 4,
+     "n": 0
+    },
+    "objects": {
+     "clay": {
+      "type": "rect",
+      "x": 0,
+      "y": -3.75,
+      "w": 10,
+      "h": 3.5,
+      "fill": "#D9A87E",
+      "color": "brown",
+      "r": 0
+     },
+     "block": {
+      "type": "rect",
+      "x": 0,
+      "y": "-1-((0.18*12/w)-0.54)*0.62",
+      "w": "w*1.6",
+      "h": 1.5,
+      "fill": "softteal"
+     },
+     "arr": {
+      "type": "line",
+      "cue": "Twelve",
+      "repeat": "floor(n+0.001)",
+      "x1": "((i+0.5)/12-0.5)*w*1.6",
+      "x2": "((i+0.5)/12-0.5)*w*1.6",
+      "y1": "2.2-((0.18*12/w)-0.54)*0.62",
+      "y2": "-0.2-((0.18*12/w)-0.54)*0.62",
+      "color": "coral",
+      "width": 8,
+      "head": "end",
+      "enter": "pop"
+     },
+     "sq": {
+      "type": "rect",
+      "cue": "four",
+      "repeat": "round(w)",
+      "x": "(i-(round(w)-1)/2)*1.6",
+      "y": "-2-((0.18*12/w)-0.54)*0.62",
+      "w": 1.6,
+      "h": 0.5,
+      "r": 0,
+      "fill": "softamber"
+     },
+     "num": {
+      "type": "label",
+      "x": 0,
+      "y": "3-((0.18*12/w)-0.54)*0.62",
+      "text": "12 N",
+      "cue": "newtons",
+      "color": "softcoral",
+      "size": 0.75
+     },
+     "me": {
+      "type": "mascot",
+      "x": -4.2,
+      "y": -1.95,
+      "size": 0.8
+     }
+    },
+    "do": [
+     {
+      "cue": "Twelve",
+      "set": {
+       "n": 12
+      },
+      "until": "arrows",
+      "ease": "linear"
+     },
+     {
+      "cue": "twelve",
+      "card": "[coral:12]"
+     },
+     {
+      "cue": "four",
+      "card": "[coral:12] ÷ [deepamber:4]"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Share them out. Each square gets three arrows. Twelve divided by four is three.",
+   "visual": {
+    "type": "lesson",
+    "objects": {
+     "each": {
+      "type": "label",
+      "x": "(i-1.5)*1.6",
+      "y": -2.9,
+      "text": "3",
+      "cue": "Each",
+      "repeat": 4,
+      "color": "amber",
+      "size": 0.8
+     }
+    },
+    "do": [
+     {
+      "cue": "three#2",
+      "card": "[coral:12] ÷ [deepamber:4] = 3",
+      "pulse": [
+       "each"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now make the area smaller. Two squares. Each one gets six! See how it sinks.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "hide": [
+       "each"
+      ],
+      "card": "[coral:12] ÷ [deepamber:{{w|1}}] = {{12/w|1}}"
+     },
+     {
+      "cue": "smaller",
+      "set": {
+       "w": 2
+      },
+      "until": "Two"
+     },
+     {
+      "cue": "six",
+      "card": "[coral:12] ÷ [deepamber:2] = 6",
+      "set": {
+       "me.mood": "wow"
+      },
+      "pulse": [
+       "me"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Only one square? It feels all twelve arrows, and in it goes. Same push, much more pressure!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "Only",
+      "set": {
+       "w": 1
+      },
+      "until": "square",
+      "sfx": "swoosh-deep"
+     },
+     {
+      "cue": "twelve",
+      "card": "[coral:12] ÷ [deepamber:1] = 12"
+     },
+     {
+      "cue": "pressure",
+      "set": {
+       "me.mood": "happy"
+      },
+      "pulse": [
+       "me"
+      ],
+      "card": "more pressure!"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So pressure is force, shared over area.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "pressure",
+      "card": "pressure"
+     },
+     {
+      "cue": "force",
+      "card": "pressure = {[coral:force]/[deepamber:area]}"
+     },
+     {
+      "cue": "force",
+      "pulse": [
+       "arr"
+      ]
+     },
+     {
+      "cue": "area",
+      "pulse": [
+       "sq"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "We measure it in pascals. One pascal is one newton on one square metre.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "pascals",
+      "card": "1 Pa = [coral:1 N] on [deepamber:1 m^2]"
+     },
+     {
+      "cue": "newton",
+      "pulse": [
+       "num"
+      ]
+     },
+     {
+      "cue": "metre",
+      "pulse": [
+       "sq"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "That is why a knife is sharp: tiny area, big pressure. And why a school bag has wide straps: big area, soft on your shoulders.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "",
+    "vars": {
+     "c": 0
+    },
+    "objects": {
+     "knife": {
+      "type": "prop",
+      "kind": "knife",
+      "x": -2.5,
+      "y": "2.6-c",
+      "size": 1.8,
+      "cue": "knife"
+     },
+     "mango": {
+      "type": "prop",
+      "kind": "mango",
+      "x": -2.5,
+      "y": -1,
+      "size": 1.6,
+      "cue": "knife",
+      "z": -1
+     },
+     "k1": {
+      "type": "label",
+      "x": -2.5,
+      "y": -3,
+      "text": "tiny area",
+      "cue": "tiny",
+      "color": "softcoral",
+      "size": 0.5
+     },
+     "k2": {
+      "type": "label",
+      "x": -2.5,
+      "y": -3.8,
+      "text": "BIG pressure",
+      "cue": "big",
+      "color": "amber",
+      "size": 0.5
+     },
+     "bag": {
+      "type": "rect",
+      "cue": "school",
+      "x": 2.5,
+      "y": 0.6,
+      "w": 2.9,
+      "h": 3.4,
+      "r": 0.6,
+      "fill": "blue"
+     },
+     "pocket": {
+      "type": "rect",
+      "cue": "school",
+      "x": 2.5,
+      "y": -0.2,
+      "w": 2,
+      "h": 1.2,
+      "r": 0.25,
+      "fill": "softblue"
+     },
+     "st1": {
+      "type": "rect",
+      "cue": "wide",
+      "x": 1.75,
+      "y": 1.9,
+      "w": 0.6,
+      "h": 2.6,
+      "r": 0.25,
+      "fill": "amber"
+     },
+     "st2": {
+      "type": "rect",
+      "cue": "wide",
+      "x": 3.25,
+      "y": 1.9,
+      "w": 0.6,
+      "h": 2.6,
+      "r": 0.25,
+      "fill": "amber"
+     },
+     "b1": {
+      "type": "label",
+      "x": 2.5,
+      "y": -3,
+      "text": "big area",
+      "cue": "big#2",
+      "color": "softteal",
+      "size": 0.5
+     },
+     "b2": {
+      "type": "label",
+      "x": 2.5,
+      "y": -3.8,
+      "text": "small pressure",
+      "cue": "soft",
+      "color": "softteal",
+      "size": 0.5
+     },
+     "me": {
+      "type": "mascot",
+      "x": 0,
+      "y": -5.3,
+      "size": 0.9
+     }
+    },
+    "do": [
+     {
+      "cue": "sharp",
+      "set": {
+       "c": 1.5
+      },
+      "over": 0.5
+     },
+     {
+      "cue": "shoulders",
+      "set": {
+       "me.mood": "happy"
+      },
+      "pulse": [
+       "me"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Small area, big pressure. Big area, small pressure.",
+   "visual": {
+    "type": "lesson",
+    "card": "pressure = {[coral:force]/[deepamber:area]}",
+    "do": [
+     {
+      "cue": "Small",
+      "pulse": [
+       "k1",
+       "k2"
+      ]
+     },
+     {
+      "cue": "Big#2",
+      "pulse": [
+       "b1",
+       "b2"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
