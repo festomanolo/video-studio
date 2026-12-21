@@ -83,6 +83,7 @@ export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
   const explainer = tl.mode === 'explainer';
   const scene = tl.scenes.find((s) => frame / fps >= s.start && frame / fps < s.end);
   const toon = scene?.visual.type === 'toon';
+  const clip = !!(scene?.visual as { hostVideo?: string } | undefined)?.hostVideo;
   const capVariant = toon ? 'toon' : explainer ? 'clean' : 'pop';
   const fullBleed = scene && ['quiz', 'wyr', 'story', 'hook'].includes(scene.visual.type);
   const plan = React.useMemo(() => planTransitions(tl), [tl]);
