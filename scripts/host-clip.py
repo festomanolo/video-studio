@@ -126,3 +126,15 @@ size = w * h * 3 // 2
 have = len(raw) // size
 pick = np.clip(np.floor(S * fps).astype(int), 0, have - 1)
 cmd = [o.ffmpeg, "-hide_banner", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-s", f"{w}x{h}", "-r", str(o.fps), "-i", "-"]
+if o.mux:
+    cmd += ["-itsoffset", str(o.lead), "-i", o.voice, "-c:a", "aac", "-b:a", "192k"]
+cmd += ["-c:v", "libx264", "-threads", "2", "-crf", "15", "-g", "15", "-pix_fmt", "yuv420p", "-movflags", "+faststart", o.out]
+p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+for i in pick:
+    p.stdin.write(raw[i * size : (i + 1) * size])
+p.stdin.close()
+if p.wait():
+    sys.exit("ffmpeg failed")
+speed = np.diff(st[::10]) / np.diff(vt[::10])
+print(json.dumps({"clipSpeech": [round(s0 * t, 2), round(s1 * t, 2)], "voiceSpeech": [round(r0 * t, 2), round(r1 * t, 2)], "frames": n, "sourceRange": [round(float(S.min()), 2), round(float(S.max()), 2)],
+                  "match": round(cost / chance, 3), "speed": [round(float(q), 2) for q in np.percentile(speed, [5, 50, 95])], "held": int(np.sum(np.diff(pick) == 0)), "maxJump": int(np.diff(pick).max())}))
