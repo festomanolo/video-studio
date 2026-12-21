@@ -136,7 +136,7 @@ export const buildSet = (b: Brush, name: SetName, seed: number, night: boolean):
       for (let i = 0; i < 50; i++) b.put('cone', [(rnd(i + 11) - 0.5) * 22, 0.1, 4 - rnd(i + 71) * 20], [0.1, 0.24, 0.1], '#6f9a45', { line: 0.5 });
       for (let i = 0; i < 7; i++) b.put('ball', [(rnd(i + 21) - 0.5) * 18, 0.1, -1 - rnd(i + 31) * 14], [0.8, 0.5, 0.6], '#b7b3a4');
       if (name === 'camp') for (const [x, z, k] of [[-5, -5, 0], [5.2, -5.6, 1], [-2.6, -9.5, 2], [3, -10, 3], [-7.5, -10, 4], [8, -10, 5]]) b.push().move(x, 0, z).put('roof', [0, 0, 0], [3.4, 2.6, 3.6], k % 2 ? '#efe5cf' : '#d9b98a').put('roof', [0, 0, 1.0], [1.1, 1.9, 1.7], '#4b3a2a', { line: 0.4 }).pop();
-      return { ...std, crowd: { hx: 7, z0: -2.4, z1: -11 }, view: [[7, 5.5, 13], [0, 1.4, -7]] };
+      return { ...std, ...(name === 'forest' ? { box: [2.9, 99, 99] as [number, number, number] } : {}), crowd: { hx: 7, z0: -2.4, z1: -11 }, view: [[7, 5.5, 13], [0, 1.4, -7]] };
     }
     case 'city': {
       ground(b, '#b9c777', 'sand'); hills(b, '#8bad5c');
