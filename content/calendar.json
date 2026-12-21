@@ -2429,6 +2429,7 @@
       "topic": "The Antikythera mechanism: a 2,000-year-old computer"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-24",
       "engine": "studio",
