@@ -45,8 +45,9 @@ const pick = <T,>(opts: [T, number][], r: number): T => {
   return opts[opts.length - 1][0];
 };
 
-/** Is the host on for this timeline? Explainers: yes unless style "none". Trend: only if style "video". */
-export const hostEnabled = (tl: Timeline) => (tl.mode === 'explainer' ? tl.avatar?.style !== 'none' : tl.avatar?.style === 'video');
+/** The old stock host clips show only when a project asks for them (`avatar.style: "video"`). Videos now use their own
+ *  Gemini clips instead: `hostClip` on a scene (components/HostClip.tsx). */
+export const hostEnabled = (tl: Timeline) => tl.avatar?.style === 'video' && !tl.scenes.some((s) => (s.visual as { hostVideo?: string }).hostVideo);
 
 export const planHost = (tl: Timeline, fps: number, layout: Layout): Appearance[] => {
   const landscape = !layout.vertical && layout.w !== layout.h;
