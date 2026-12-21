@@ -368,7 +368,7 @@ pub fn render(target: &str, o: &RenderOpts) -> Result<PathBuf> {
         .arg("--media-cache-size-in-bytes=300000000")
         .args(["--codec=h264", "--image-format=jpeg", "--audio-codec=aac", "--audio-bitrate=192k"]);
     // three.js scenes need a WebGL backend in headless Chrome.
-    if project.scenes.iter().any(|s| s.visual["type"] == "scene3d") {
+    if project.scenes.iter().any(|s| s.visual["type"] == "scene3d" || s.visual["type"] == "toon") {
         cmd.arg("--gl=angle");
     }
     if o.draft {
