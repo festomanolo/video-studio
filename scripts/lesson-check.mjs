@@ -17,7 +17,7 @@ const objSrc = fs.readFileSync(path.join(ROOT, 'studio/src/lesson/objects.tsx'),
 const KINDS = [...objSrc.slice(objSrc.indexOf('const props:'), objSrc.indexOf('export const PROP_KINDS')).matchAll(/^ {2}(\w+): \(/gm)].map((m) => m[1]);
 const inkSrc = fs.readFileSync(path.join(ROOT, 'studio/src/lesson/ink.tsx'), 'utf8');
 const COLOR = new Set([...inkSrc.slice(inkSrc.indexOf('COLORS'), inkSrc.indexOf('export const color')).matchAll(/(\w+): (?:'|INK)/g)].map((m) => m[1]));
-const WORDS = new Set(['type', 'cue', 'text', 'color', 'fill', 'stroke', 'fn', 'head', 'dir', 'kind', 'mood', 'align', 'style', 'enter', 'negative', 'dash', 'open', 'hidden', 'points', 'at', 'repeat']);
+const WORDS = new Set(['id', 'type', 'cue', 'text', 'color', 'fill', 'stroke', 'fn', 'head', 'dir', 'kind', 'mood', 'align', 'style', 'enter', 'negative', 'dash', 'open', 'hidden', 'points', 'at', 'repeat']);
 
 const fakeTimeline = (p) => {
   let t = 0;
