@@ -48,3 +48,28 @@
         "items": [
           {
             "cue": "umeme",
+            "icon": "🔌",
+            "text": "Swichi ya umeme"
+          },
+          {
+            "cue": "ndogo",
+            "icon": "🔍",
+            "text": "Ndogo sana"
+          }
+        ],
+        "title": "Hii Ni Transistor",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Ndogo kiasi gani? Kila moja ni nyembamba mara maelfu kuliko unywele wako.",
+      "visual": {
+        "bgQuery": "human hair closeup",
+        "label": "Nyembamba mara maelfu",
+        "sub": "kuliko unywele wa binadamu",
+        "type": "stat",
+        "value": "NDOGO"
+      }
+    },
+    {
+      "say": "Lakini ya kwanza kabisa ilitengenezwa Bell Labs, mwaka elfu moja mia tisa arobaini na saba.",
