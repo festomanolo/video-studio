@@ -117,7 +117,7 @@ export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
         {!fullBleed && (
           <Captions
             variant={capVariant}
-            y={explainer ? (layout.vertical ? layout.h * 0.635 : layout.h - layout.u * 11) : layout.h * 0.72}
+            y={toon ? layout.h * (layout.vertical ? 0.74 : 0.87) : explainer ? (layout.vertical ? layout.h * 0.635 : layout.h - layout.u * 11) : layout.h * 0.72}
             maxWidth={explainer && !layout.vertical ? layout.w * 0.62 : layout.w * 0.88}
             // Landscape explainers: keep captions under the content, clear of the host on the right.
             left={explainer && !layout.vertical && layout.w !== layout.h ? layout.stage.x : undefined}
