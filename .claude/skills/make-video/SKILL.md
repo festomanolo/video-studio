@@ -131,6 +131,7 @@ Product screenshots live in `/Volumes/MacX/Ads/<product>/` (env `VS_ADS_DIR`), s
 - `story` { community?, author?, title, upvotes?, comments? }: post card (generic, no platform branding); the following scenes narrate the story with pop captions (use `fact` or `captions` scenes)
 - `list` { rank, title, imageQuery? }: countdown entry
 - `fact` { text, label?, imageQuery? }
+- `toon`: a directed cartoon scene, see "Cartoon episodes" below
 - `captions`: nothing but the background + captions (story narration)
 
 ### Effects and sound (automatic)
