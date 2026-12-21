@@ -1,0 +1,33 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "volcano eruption ash cloud",
+  "caption": "Krakatoa's final explosions in August 1883 were heard nearly 5,000 km away.\nThen came tsunamis, pressure waves that travelled around the world, and months of unusually colourful sunsets.\nWhich part of this story surprised you most? #krakatoa #volcano1883 #tsunamihistory #hiddenhistory #minidocumentary",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12142100-krakatoa-1883-the-explosion",
+  "mode": "trend",
+  "music": {
+    "query": "dark cinematic ambient drone",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "In 1883, a volcano exploded so loudly it was heard almost 5,000 kilometres away.",
+      "visual": {
+        "bgQuery": "volcano eruption",
+        "emoji": "🌋",
+        "text": "Heard almost 5,000 km away",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "That volcano was Krakatoa, an island in Indonesia, then called the Dutch East Indies.",
+      "visual": {
+        "bgQuery": "volcanic island sea",
+        "imageQuery": "volcanic island sea",
+        "label": "INDONESIA · THEN THE DUTCH EAST INDIES",
+        "text": "Krakatoa, a volcanic island",
+        "type": "fact"
+      }
