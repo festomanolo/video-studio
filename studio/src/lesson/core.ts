@@ -129,3 +129,29 @@ export type LessonVisual = {
 
 // ---- Compiled lesson ----
 
+type Glide = { t0: number; t1: number; to: Num; ease: string };
+export type Inst = { key: string; id: string; def: Obj; order: number; spans: { from: number; to: number }[]; pulses: number[]; props: Map<string, Glide[]> };
+export type Compiled = {
+  room: string;
+  vars: Map<string, { init: number; since: number; glides: Glide[] }>;
+  insts: Inst[];
+  cards: { t: number; text: string }[];
+  sounds: { t: number; name: string }[];
+  problems: string[];
+};
+
+const EASE: Record<string, (k: number) => number> = {
+  smooth: (k) => (k < 0.5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2),
+  linear: (k) => k,
+  out: (k) => 1 - (1 - k) ** 4,
+  bounce: (k) => { const c = 1.70158; return 1 + (c + 1) * (k - 1) ** 3 + c * (k - 1) ** 2; },
+};
+
+const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+/** Properties that are words, not expressions. */
+export const TEXT_PROPS = new Set(['type', 'cue', 'text', 'color', 'fill', 'stroke', 'fn', 'head', 'dir', 'kind', 'mood', 'align', 'style', 'enter', 'xlabel', 'ylabel']);
+
+export const compileLesson = (tl: Pick<Timeline, 'scenes' | 'words'>): Compiled => {
+  const out: Compiled = { room: 'class', vars: new Map(), insts: [], cards: [], sounds: [], problems: [] };
+  const live = new Map<string, Inst>();
+  const close = (inst: Inst, t: number) => { const s = inst.spans.at(-1); if (s && s.to > t) s.to = Math.max(t, s.from); };
