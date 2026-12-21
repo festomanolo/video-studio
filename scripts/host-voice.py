@@ -16,3 +16,13 @@ from chatterbox.models.s3gen import S3Gen
 from chatterbox.vc import ChatterboxVC
 
 t = time.time()
+pt = glob.glob(os.path.expanduser("~/.cache/huggingface/hub/models--ResembleAI--chatterbox/snapshots/*/s3gen.pt"))[0]
+g = S3Gen(); g.load_state_dict(torch.load(pt, map_location="cpu", weights_only=True), strict=False); g.eval()
+vc = ChatterboxVC(g, "cpu"); vc.set_target_voice(a.ref)
+print(f"load {time.time() - t:.0f}s", flush=True); t = time.time()
+wav = vc.generate(a.src).squeeze(0).numpy()
+peak = abs(wav).max()
+if peak > 0.89:
+    wav = wav * (0.89 / peak)
+sf.write(a.out, wav, vc.sr)
+print(f"convert {time.time() - t:.0f}s, {len(wav) / vc.sr:.2f}s audio, peak {peak:.2f}")
