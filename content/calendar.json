@@ -2451,6 +2451,8 @@
     {
       "channel": "mix",
       "date": "2026-12-24",
+      "engine": "studio",
+      "error": null,
       "facts": "'Silent Night' (German: 'Stille Nacht') was first performed on Christmas Eve 1818 at St Nicholas Church in Oberndorf, near Salzburg, in Austria. Joseph Mohr, a young priest, had written the words in 1816. Franz Xaver Gruber, a schoolteacher and organist, composed the melody. It was sung with guitar accompaniment. A popular story says mice had damaged the organ; say plainly that there is no good evidence for the mice. The song has since been translated into many languages.",
       "format": "mini documentary",
       "hook": "One of the world's most famous songs began with two men and a guitar.",
