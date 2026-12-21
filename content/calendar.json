@@ -2466,6 +2466,8 @@
       "output": "projects/mix-12242100-silent-night-the-carol/out/mix-12242100-silent-night-the-carol.mp4",
       "planned": true,
       "project": "mix-12242100-silent-night-the-carol",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "Silent Night: the carol first sung in a small village church"
