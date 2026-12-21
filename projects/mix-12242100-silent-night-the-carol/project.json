@@ -93,3 +93,19 @@
       "say": "The popular answer is mice. They damaged the organ, the story goes, so a guitar saved Christmas.",
       "visual": {
         "bgQuery": "field mouse",
+        "label": "THE POPULAR STORY",
+        "text": "Mice Damaged the Organ",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Charming, but there is no good evidence for the mice. The guitar is the part we can trust.",
+      "visual": {
+        "bgQuery": "organ pipes",
+        "left": {
+          "items": [
+            "Mice damaged the organ"
+          ],
+          "title": "No Good Evidence"
+        },
+        "right": {
