@@ -277,3 +277,23 @@
    "visual": {
     "type": "lesson",
     "clear": true,
+    "card": "",
+    "vars": { "f": 0 },
+    "do": [
+     { "cue": "Salt", "set": { "f": 1 }, "until": "cut", "ease": "out" },
+     { "cue": "Osmosis", "card": "[deepteal:osmosis]", "set": { "me.mood": "happy" }, "pulse": ["me"] },
+     { "cue": "less", "card": "[blue:water] → where it is less crowded", "pulse": ["out"] }
+    ],
+    "objects": [
+     { "id": "skin", "type": "circle", "x": 0, "y": -0.8, "r": 2.2, "fill": "coral", "width": 7, "enter": "pop" },
+     { "id": "flesh", "type": "circle", "x": 0, "y": -0.8, "r": 1.85, "fill": "softcoral", "color": "coral", "width": 4, "enter": "pop" },
+     { "id": "pulp", "type": "circle", "repeat": 3, "x": "0.95*cos(90+120*i)", "y": "-0.8+0.95*sin(90+120*i)", "r": 0.55, "fill": "coral", "color": "coral", "enter": "pop" },
+     { "id": "salt", "type": "rect", "repeat": 18, "x": "(0.5+1.4*rand(i,1))*cos(i*137.5)", "y": "mix(4.6,-0.8+(0.5+1.4*rand(i,1))*sin(i*137.5),smooth(f*1.6-0.6*i/18))", "w": 0.17, "h": 0.17, "r": 0.03, "rot": "i*31", "fill": "white", "width": 3, "cue": "Salt", "enter": "fade" },
+     { "id": "sa", "type": "label", "x": -3.2, "y": 3.2, "text": "salt", "color": "white", "size": 0.65, "cue": "Salt" },
+     { "id": "out", "type": "prop", "kind": "drop", "repeat": 8, "x": "mix(1.8,3.4,mod(t*0.4+i*0.375,1))*cos(22.5+45*i)", "y": "-0.8+mix(1.8,3.4,mod(t*0.4+i*0.375,1))*sin(22.5+45*i)", "size": 0.48, "opacity": "min(1,min(mod(t*0.4+i*0.375,1),1-mod(t*0.4+i*0.375,1))*8)", "enter": "fade", "cue": "water" },
+     { "id": "me", "type": "mascot", "x": 3.9, "y": -5.3 }
+    ]
+   }
+  }
+ ]
+}
