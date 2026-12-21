@@ -12,5 +12,113 @@
   "nextAttempt": 0,
   "publishedAt": 1797832600.875103,
   "queuedAt": 1797832494.806816,
-  "status": "pending"
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Silent Night was first sung with a guitar. The famous reason why may not be true.\n\nChristmas Eve 1818, a church in Oberndorf, Austria: a priest's words, a schoolteacher's melody and one guitar. The story about mice damaging the organ? There is no good evidence for it. Which language did you first hear Silent Night in?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#silentnight #stillenacht #christmascarols #hiddenhistory #christmashistory",
+      "channel": "florah_vista",
+      "date": "2026-12-25T04:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxwv3zky00099k4wgxx0n3dv"
+        }
+      ],
+      "scheduledAt": 1797832599.508937,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Silent Night (Stille Nacht) was first performed on Christmas Eve 1818 at St Nicholas Church in Oberndorf, near Salzburg, with words by Joseph Mohr, a melody by Franz Xaver Gruber and a guitar accompaniment. The popular story about mice damaging the organ has no good evidence behind it. Watch more Hidden History next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#silentnight #stillenacht #christmascarols #hiddenhistory #christmashistory #Shorts",
+      "channel": "@the-templars",
+      "date": "2026-12-24T17:45:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "20:45 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxwv40nb000a9k4wnqzylx89"
+        }
+      ],
+      "scheduledAt": 1797832600.87504,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "silent night",
+            "value": "silent night"
+          },
+          {
+            "label": "stille nacht",
+            "value": "stille nacht"
+          },
+          {
+            "label": "silent night history",
+            "value": "silent night history"
+          },
+          {
+            "label": "joseph mohr",
+            "value": "joseph mohr"
+          },
+          {
+            "label": "franz xaver gruber",
+            "value": "franz xaver gruber"
+          },
+          {
+            "label": "oberndorf",
+            "value": "oberndorf"
+          },
+          {
+            "label": "christmas carol history",
+            "value": "christmas carol history"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "silentnight",
+            "value": "silentnight"
+          },
+          {
+            "label": "stillenacht",
+            "value": "stillenacht"
+          },
+          {
+            "label": "christmascarols",
+            "value": "christmascarols"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "christmashistory",
+            "value": "christmashistory"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Silent Night: The Guitar, the Village Church and the Mice Myth #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
 }
