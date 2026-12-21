@@ -217,3 +217,23 @@
     "card": "Same on both sides",
     "vars": { "e": 0 },
     "do": [
+     { "cue": "stop", "card": "Does the water stop?", "set": { "me.mood": "think" } },
+     { "cue": "No", "at": 0.2, "set": { "e": 1 }, "until": "back" },
+     { "cue": "Two", "card": "[blue:2] cross, [blue:2] come back" },
+     { "cue": "level", "card": "2 − 2 = 0", "set": { "me.mood": "happy" }, "pulse": ["start", "me"] }
+    ],
+    "objects": [
+     { "id": "wl", "type": "rect", "x": -2.2, "y": -4.4, "w": 4.4, "h": 5, "align": "bottom", "r": 0, "fill": "softblue", "color": "blue", "width": 3 },
+     { "id": "wr", "type": "rect", "x": 2.2, "y": -4.4, "w": 4.4, "h": 5, "align": "bottom", "r": 0, "fill": "softblue", "color": "blue", "width": 3 },
+     { "id": "start", "type": "line", "x1": -4.3, "y1": 0.6, "x2": 4.3, "y2": 0.6, "color": "grey", "width": 4, "dash": true },
+     { "id": "tank", "type": "poly", "x": 0, "y": 0, "points": [[-4.4, 2.6], [-4.4, -4.4], [4.4, -4.4], [4.4, 2.6]], "open": true, "width": 9 },
+     { "id": "wall", "type": "rect", "repeat": 7, "x": 0, "y": "-4.1+i", "w": 0.22, "h": 0.6, "r": 0.05, "fill": "purple", "width": 3 },
+     { "id": "raft", "type": "rect", "x": 2.2, "y": 0.7, "w": 1.7, "h": 0.2, "fill": "#B98555", "width": 4 },
+     { "id": "me", "type": "mascot", "x": 2.2, "y": 0.8, "size": 0.95 },
+     { "id": "sl", "type": "label", "x": -2.2, "y": -5, "text": "sugar water", "color": "amber", "size": 0.5 },
+     { "id": "sr", "type": "label", "x": 2.2, "y": -5, "text": "sugar water", "color": "amber", "size": 0.5 },
+     { "id": "w1", "type": "dot", "repeat": 8, "r": 0.15, "color": "blue", "stroke": "ink",
+       "x": "if(i<4,-1,1)*if(mod(i,4)==0,2.5,if(mod(i,4)==1,3.4,if(mod(i,4)==2,2.7,3.7)))+0.09*sin(t*95+i*77)",
+       "y": "-4.4+5*if(mod(i,4)==0,0.15,if(mod(i,4)==1,0.38,if(mod(i,4)==2,0.62,0.84)))+0.07*sin(t*120+i*131)" },
+     { "id": "sugar", "type": "dot", "repeat": 8, "r": 0.36, "color": "amber", "stroke": "ink",
+       "x": "if(i<4,-1,1)*if(mod(i,4)==0,3.6,if(mod(i,4)==1,2.3,if(mod(i,4)==2,3.7,2.6)))+0.09*sin(t*95+i*77)",
