@@ -21,6 +21,7 @@ const opt = (k, d) => { const i = rest.indexOf(`--${k}`); return i < 0 ? d : res
 const stills = rest.includes('--stills'), tabs = Number(opt('tabs', 2));
 if (!ids.length) { console.error('usage: lesson-render.mjs <id>... [--stills] [--every s] [--at s,s] [--tabs n]'); process.exit(2); }
 
+process.chdir(path.join(ROOT, 'studio')); // Remotion finds its installed Chrome from here
 const pub = fs.mkdtempSync(path.join(os.tmpdir(), 'lesson-pub-'));
 fs.mkdirSync(path.join(pub, 'p'));
 fs.cpSync(path.join(ROOT, 'studio/public/p', id), path.join(pub, 'p', id), { recursive: true });
