@@ -103,3 +103,29 @@ export type Step = {
   /** Spoken word this happens on ("sine", or "sine#2" for its second time). None: the scene start. */
   cue?: string;
   /** Seconds after the cue (may be negative). */
+  at?: number;
+  /** New values for variables ("a") or for one object's property ("ball.x"). Numbers glide, text switches. */
+  set?: Record<string, Num>;
+  /** Seconds the glide takes (default 0.8), or `until`: the word it must arrive on. */
+  over?: number;
+  until?: string;
+  ease?: 'smooth' | 'linear' | 'out' | 'bounce';
+  card?: string;
+  show?: string[];
+  hide?: string[];
+  pulse?: string[];
+  sfx?: string;
+};
+export type LessonVisual = {
+  type: 'lesson';
+  room?: 'class' | 'lab' | 'field';
+  /** Wipes the board before this scene. */
+  clear?: boolean;
+  card?: string;
+  vars?: Record<string, number>;
+  objects?: Record<string, Obj>;
+  do?: Step[];
+};
+
+// ---- Compiled lesson ----
+
