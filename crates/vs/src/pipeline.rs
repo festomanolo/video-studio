@@ -167,6 +167,11 @@ pub fn build(target: &str, engine: Engine, jobs: usize, offline: bool) -> Result
         scenes.push(TimedScene { index: i, start, end, speech_start, speech_end, say: spec.say.clone(), visual: spec.visual.clone() });
         cursor = end;
     }
+    for (i, (s, c)) in scenes.iter_mut().zip(&clips).enumerate() {
+        if let Some(c) = c {
+            crate::hostclip::place(c, &mut s.visual, i, LEAD, s.end - s.start, fps, &paths.public_dir, &paths.public_rel)?;
+        }
+    }
     let duration = cursor;
     let frames = (duration * fps as f32).ceil() as u32;
 
