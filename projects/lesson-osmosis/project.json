@@ -157,3 +157,23 @@
     "type": "lesson",
     "do": [
      { "hide": ["flow"] },
+     { "cue": "wall", "pulse": ["wall"] },
+     { "cue": "membrane", "pulse": ["wall", "mem"] }
+    ],
+    "objects": [
+     { "id": "mem", "type": "label", "x": 0, "y": 3.6, "text": "semi-permeable membrane", "color": "softpurple", "size": 0.5, "cue": "semi" },
+     { "id": "ptr", "type": "line", "x1": 0, "y1": 3.25, "x2": 0, "y2": 2.65, "color": "purple", "width": 9, "head": "end", "cue": "semi" }
+    ]
+   }
+  },
+  {
+   "say": "Now swap the sides. Sugar on the left. Which way now? Left! The right side sinks.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "Swap!",
+    "vars": { "q": 0 },
+    "do": [
+     { "cue": "Sugar", "pulse": ["sugar", "sl"] },
+     { "cue": "Which", "card": "Which way?", "set": { "me.mood": "think" } },
+     { "cue": "left#2", "set": { "q": 1 }, "until": "sinks", "card": "To the [deepamber:sugar] side!" },
