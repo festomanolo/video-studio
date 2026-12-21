@@ -150,7 +150,7 @@ const EASE: Record<string, (k: number) => number> = {
 
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 /** Properties that are words, not expressions. */
-export const TEXT_PROPS = new Set(['type', 'cue', 'text', 'color', 'fill', 'stroke', 'fn', 'head', 'dir', 'kind', 'mood', 'align', 'style', 'enter', 'xlabel', 'ylabel']);
+export const TEXT_PROPS = new Set(['id', 'type', 'cue', 'text', 'color', 'fill', 'stroke', 'fn', 'head', 'dir', 'kind', 'mood', 'align', 'style', 'enter', 'xlabel', 'ylabel']);
 
 export const compileLesson = (tl: Pick<Timeline, 'scenes' | 'words'>): Compiled => {
   const out: Compiled = { room: 'class', vars: new Map(), insts: [], cards: [], sounds: [], problems: [] };
@@ -180,7 +180,8 @@ export const compileLesson = (tl: Pick<Timeline, 'scenes' | 'words'>): Compiled 
       if (old) old.glides.push({ t0: scene.start, t1: scene.start, to: init, ease: 'linear' });
       else out.vars.set(k, { init, since: scene.start, glides: [] });
     }
-    for (const [id, def] of Object.entries(v.objects ?? {})) {
+    for (const def of v.objects ?? []) {
+      const id = def.id;
       const from = cueTime(def.cue, scene.start) + (def.at ?? 0);
       const prev = live.get(id);
       if (prev) close(prev, from);
