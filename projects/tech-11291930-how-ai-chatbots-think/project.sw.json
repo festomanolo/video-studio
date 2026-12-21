@@ -1,0 +1,169 @@
+{
+  "caption": "AI predicts the next word. It can sound sure and still be wrong. #AI #chatbots #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-11291930-how-ai-chatbots-think-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "curious playful electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "AI haijui majibu. Inakisia neno linalofuata, vizuri sana sana.",
+      "visual": {
+        "bgQuery": "robot face",
+        "kicker": "AI INAVYOFIKIRI",
+        "subtitle": "Inakisia neno linalofuata",
+        "title": "AI Haijui Majibu",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Sasa, kama inakisia tu, inakupaje jibu zima linaloeleweka?",
+      "visual": {
+        "bgQuery": "question mark",
+        "kicker": "FUMBO KUBWA",
+        "preset": "orbit",
+        "subtitle": "Lakini unapata jibu linaloeleweka",
+        "title": "Inakisia Tu?",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Ni kama kibodi ya simu yako inavyokupendekezea neno linalofuata.",
+      "visual": {
+        "bgQuery": "smartphone keyboard",
+        "items": [
+          {
+            "cue": "kama",
+            "icon": "⌨️",
+            "text": "Unaandika maneno machache"
+          },
+          {
+            "cue": "inavyokupendekezea",
+            "icon": "💡",
+            "text": "Simu inapendekeza linalofuata"
+          }
+        ],
+        "title": "Kama Kibodi Yako",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Chatbot ilifanya mazoezi ya kukisia hivyo kwa maandishi mengi sana.",
+      "visual": {
+        "bgQuery": "library books",
+        "nodes": [
+          {
+            "cue": "Chatbot",
+            "id": "text",
+            "label": "Maandishi Mengi Sana"
+          },
+          {
+            "cue": "kukisia",
+            "id": "practice",
+            "label": "Mazoezi Ya Kukisia"
+          },
+          {
+            "cue": "maandishi",
+            "id": "better",
+            "label": "Inakisia Vizuri Zaidi"
+          }
+        ],
+        "title": "Mazoezi Mengi",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Inachagua neno linaloelekea kufaa, inaliongeza, kisha inakisia tena.",
+      "visual": {
+        "bgQuery": "typing hands",
+        "nodes": [
+          {
+            "cue": "Inachagua",
+            "id": "pick",
+            "label": "Chagua Neno Linalofaa"
+          },
+          {
+            "cue": "inaliongeza",
+            "id": "add",
+            "label": "Liongeze"
+          },
+          {
+            "cue": "inakisia",
+            "id": "again",
+            "label": "Kisia Tena"
+          }
+        ],
+        "title": "Neno Moja Moja",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Lakini kuna tatizo: inaweza kuongea kwa uhakika na bado ikakosea.",
+      "visual": {
+        "bgQuery": "warning sign",
+        "kicker": "TATIZO",
+        "subtitle": "Kuongea kwa uhakika si ushahidi",
+        "title": "Uhakika, Lakini Imekosea",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Kwa hiyo jambo likiwa muhimu, hakikisha ukweli kwenye chanzo unachokiamini.",
+      "visual": {
+        "bgQuery": "magnifying glass",
+        "items": [
+          {
+            "cue": "muhimu",
+            "icon": "🤔",
+            "text": "Je, jibu hili ni muhimu?"
+          },
+          {
+            "cue": "hakikisha",
+            "icon": "🔍",
+            "text": "Hakikisha ukweli"
+          },
+          {
+            "cue": "chanzo",
+            "icon": "✅",
+            "text": "Tumia chanzo unachokiamini"
+          }
+        ],
+        "title": "Hakikisha Ukweli",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Wewe ndiye mwamuzi. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "person thinking",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Wewe Ndiye Mwamuzi",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Chatbot inakisia neno linalofuata, baada ya kufundishwa kwa maandishi mengi sana.\nInaweza kusaidia sana, lakini si sahihi kila mara, kwa hiyo hakikisha ukweli.\nJe, AI imewahi kukuambia jambo lisilo sahihi kwa uhakika kabisa?",
+    "hashtags": [
+      "#AI",
+      "#chatbot",
+      "#teknolojia",
+      "#akilibandia",
+      "#maajabu"
+    ],
+    "hook": "AI inaweza kuongea kwa uhakika kabisa na bado ikakosea. Hiki ndicho inachofanya."
+  },
+  "style": "tech",
+  "theme": "neon",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
