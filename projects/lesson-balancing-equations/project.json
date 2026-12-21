@@ -391,3 +391,396 @@
        "ha0",
        "ha1"
       ]
+     },
+     {
+      "cue": "two#2",
+      "pulse": [
+       "oa0",
+       "oa1"
+      ]
+     },
+     {
+      "cue": "two#3",
+      "pulse": [
+       "wa0",
+       "wa1"
+      ]
+     },
+     {
+      "cue": "one",
+      "pulse": [
+       "wa2",
+       "rO"
+      ],
+      "set": {
+       "tip": -13,
+       "me.mood": "wow"
+      },
+      "ease": "bounce",
+      "over": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "say": "One oxygen is missing, so the scale tips over. How do we fix it?",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "missing",
+      "pulse": [
+       "rO",
+       "wa2"
+      ]
+     },
+     {
+      "cue": "fix",
+      "set": {
+       "me.mood": "think"
+      },
+      "pulse": [
+       "me"
+      ]
+     }
+    ],
+    "objects": {
+     "miss": {
+      "type": "label",
+      "x": 3.6,
+      "y": 1.2,
+      "text": "O missing",
+      "cue": "missing",
+      "color": "softcoral",
+      "size": 0.48
+     }
+    }
+   }
+  },
+  {
+   "say": "You may not change the small numbers. That would not be water any more! You may only add whole molecules.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "hide": [
+       "miss"
+      ]
+     },
+     {
+      "cue": "not",
+      "card": "H_[coral:2]O"
+     },
+     {
+      "cue": "small",
+      "card": "H_2O  is water"
+     },
+     {
+      "cue": "not#2",
+      "card": "H_2O_2  is [coral:not] water"
+     },
+     {
+      "cue": "only",
+      "card": "add whole molecules",
+      "set": {
+       "me.mood": "calm"
+      },
+      "pulse": [
+       "wa0",
+       "wa1",
+       "wa2"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "So add one more water. Now the oxygens are two, and two.",
+   "visual": {
+    "type": "lesson",
+    "objects": {
+     "wb0": {
+      "type": "circle",
+      "x": 2.42,
+      "y": 2.08,
+      "r": 0.42,
+      "fill": "white",
+      "width": 5,
+      "enter": "pop",
+      "cue": "add"
+     },
+     "wbt0": {
+      "type": "label",
+      "x": 2.42,
+      "y": 2.08,
+      "text": "H",
+      "color": "ink",
+      "style": "plain",
+      "size": 0.441,
+      "z": 1,
+      "cue": "add"
+     },
+     "wb1": {
+      "type": "circle",
+      "x": 3.7800000000000002,
+      "y": 2.08,
+      "r": 0.42,
+      "fill": "white",
+      "width": 5,
+      "enter": "pop",
+      "cue": "add"
+     },
+     "wbt1": {
+      "type": "label",
+      "x": 3.7800000000000002,
+      "y": 2.08,
+      "text": "H",
+      "color": "ink",
+      "style": "plain",
+      "size": 0.441,
+      "z": 1,
+      "cue": "add"
+     },
+     "wb2": {
+      "type": "circle",
+      "x": 3.1,
+      "y": 2.5,
+      "r": 0.58,
+      "fill": "coral",
+      "width": 5,
+      "enter": "pop",
+      "cue": "add"
+     },
+     "wbt2": {
+      "type": "label",
+      "x": 3.1,
+      "y": 2.5,
+      "text": "O",
+      "color": "ink",
+      "style": "plain",
+      "size": 0.609,
+      "z": 1,
+      "cue": "add"
+     }
+    },
+    "do": [
+     {
+      "card": ""
+     },
+     {
+      "cue": "add",
+      "card": "H_2 + O_2 → [deepteal:2]H_2O",
+      "set": {
+       "tip": 5,
+       "rh": 4,
+       "ro": 2
+      },
+      "over": 0.7
+     },
+     {
+      "cue": "two",
+      "pulse": [
+       "lO"
+      ]
+     },
+     {
+      "cue": "two#2",
+      "pulse": [
+       "rO"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "But look at the hydrogens. Two on the left, four on the right. So add one more hydrogen.",
+   "visual": {
+    "type": "lesson",
+    "objects": {
+     "hb0": {
+      "type": "circle",
+      "x": -4.08,
+      "y": 2.6,
+      "r": 0.42,
+      "fill": "white",
+      "width": 5,
+      "enter": "pop",
+      "cue": "add"
+     },
+     "hbt0": {
+      "type": "label",
+      "x": -4.08,
+      "y": 2.6,
+      "text": "H",
+      "color": "ink",
+      "style": "plain",
+      "size": 0.441,
+      "z": 1,
+      "cue": "add"
+     },
+     "hb1": {
+      "type": "circle",
+      "x": -3.3200000000000003,
+      "y": 2.6,
+      "r": 0.42,
+      "fill": "white",
+      "width": 5,
+      "enter": "pop",
+      "cue": "add"
+     },
+     "hbt1": {
+      "type": "label",
+      "x": -3.3200000000000003,
+      "y": 2.6,
+      "text": "H",
+      "color": "ink",
+      "style": "plain",
+      "size": 0.441,
+      "z": 1,
+      "cue": "add"
+     }
+    },
+    "do": [
+     {
+      "cue": "Two",
+      "pulse": [
+       "lH"
+      ],
+      "set": {
+       "me.mood": "think"
+      }
+     },
+     {
+      "cue": "four",
+      "pulse": [
+       "rH"
+      ]
+     },
+     {
+      "cue": "add",
+      "card": "[deepteal:2]H_2 + O_2 → [deepteal:2]H_2O",
+      "set": {
+       "tip": 0,
+       "lh": 4
+      },
+      "ease": "bounce",
+      "over": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "say": "Four and four. Two and two. Perfectly level!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "Four",
+      "pulse": [
+       "lH",
+       "rH"
+      ]
+     },
+     {
+      "cue": "Two",
+      "pulse": [
+       "lO",
+       "rO"
+      ]
+     },
+     {
+      "cue": "level",
+      "set": {
+       "me.mood": "happy"
+      },
+      "pulse": [
+       "me"
+      ],
+      "sfx": "chime"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The big numbers count whole molecules. Two hydrogens, one oxygen, make two waters.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "big",
+      "card": "[teal:2]H_2 + O_2 → [teal:2]H_2O"
+     },
+     {
+      "cue": "Two",
+      "pulse": [
+       "ha0",
+       "hat0",
+       "ha1",
+       "hat1",
+       "hb0",
+       "hbt0",
+       "hb1",
+       "hbt1"
+      ]
+     },
+     {
+      "cue": "one",
+      "pulse": [
+       "oa0",
+       "oat0",
+       "oa1",
+       "oat1"
+      ]
+     },
+     {
+      "cue": "two#2",
+      "pulse": [
+       "wa0",
+       "wat0",
+       "wa1",
+       "wat1",
+       "wa2",
+       "wat2",
+       "wb0",
+       "wbt0",
+       "wb1",
+       "wbt1",
+       "wb2",
+       "wbt2"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Count. Add. Count again. That is all balancing is!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "Count",
+      "card": "Count"
+     },
+     {
+      "cue": "Add",
+      "card": "Count → Add"
+     },
+     {
+      "cue": "Count#2",
+      "card": "Count → Add → Count"
+     },
+     {
+      "cue": "balancing",
+      "pulse": [
+       "me"
+      ]
+     },
+     {
+      "cue": "balancing",
+      "card": "[teal:2]H_2 + O_2 → [teal:2]H_2O"
+     }
+    ]
+   }
+  }
+ ]
+}
