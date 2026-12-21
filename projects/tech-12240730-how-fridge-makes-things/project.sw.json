@@ -1,0 +1,215 @@
+{
+  "caption": "Your fridge does not make cold. It moves heat out. #fridge #refrigerator #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12240730-how-fridge-makes-things-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "curious light electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Friji yako haitengenezi baridi. Inatoa joto nje.",
+      "visual": {
+        "bgQuery": "open fridge",
+        "kicker": "INAVYOFANYA KAZI",
+        "subtitle": "Haitengenezi baridi",
+        "title": "Friji Yako Inatoa Joto",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Umewahi kuhisi jasho likikupoza? Linapokauka, linaondoka na joto la ngozi yako.",
+      "visual": {
+        "bgQuery": "sweat drops",
+        "items": [
+          {
+            "cue": "jasho",
+            "icon": "💧",
+            "text": "Jasho liko kwenye ngozi"
+          },
+          {
+            "cue": "Linapokauka",
+            "icon": "🌬️",
+            "text": "Linakauka hewani"
+          },
+          {
+            "cue": "joto",
+            "icon": "🔥",
+            "text": "Linaondoka na joto lako"
+          }
+        ],
+        "title": "Kama Jasho Mwilini",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Friji inatumia ujanja huo huo. Inasukuma kimiminika maalum, kinachoitwa refrigerant, kwenye mzunguko wa mabomba.",
+      "visual": {
+        "kicker": "KIMIMINIKA MAALUM",
+        "preset": "orbit",
+        "subtitle": "Kinazunguka kwenye mabomba",
+        "title": "Refrigerant",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Ndani ya friji, kimiminika kinageuka kuwa gesi, kama jasho, na kinanyonya joto.",
+      "visual": {
+        "bgQuery": "fridge shelves",
+        "nodes": [
+          {
+            "cue": "kimiminika",
+            "id": "liquid",
+            "label": "Kimiminika",
+            "sub": "kinapita ndani"
+          },
+          {
+            "cue": "gesi",
+            "id": "gas",
+            "label": "Kinakuwa Gesi",
+            "sub": "kama jasho likikauka"
+          },
+          {
+            "cue": "kinanyonya",
+            "id": "heat",
+            "label": "Kinanyonya Joto",
+            "sub": "chakula kinapoa"
+          }
+        ],
+        "title": "Ndani: Joto Linanyonywa",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Lakini joto hilo lazima liende mahali. Kwa hiyo compressor inaibana gesi, nayo inakuwa moto.",
+      "visual": {
+        "bgQuery": "fridge compressor",
+        "nodes": [
+          {
+            "cue": "joto",
+            "id": "warm",
+            "label": "Gesi Yenye Joto"
+          },
+          {
+            "cue": "compressor",
+            "id": "comp",
+            "label": "Compressor",
+            "sub": "inaibana"
+          },
+          {
+            "cue": "moto",
+            "id": "hot",
+            "label": "Gesi Ya Moto"
+          }
+        ],
+        "title": "Ibane Iwe Moto",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Mabomba ya nyuma yanatoa joto hilo jikoni kwako, na gesi inarudi kuwa kimiminika.",
+      "visual": {
+        "bgQuery": "kitchen",
+        "items": [
+          {
+            "cue": "Mabomba",
+            "icon": "🔧",
+            "text": "Mabomba ya nyuma au pembeni"
+          },
+          {
+            "cue": "jikoni",
+            "icon": "🏠",
+            "text": "Joto linaingia jikoni"
+          },
+          {
+            "cue": "kimiminika",
+            "icon": "💧",
+            "text": "Gesi inarudi kuwa kimiminika"
+          }
+        ],
+        "title": "Joto Linatoka Nyuma",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kisha kinapita kwenye tundu jembamba, shinikizo linashuka, kinakuwa baridi sana, na mzunguko unaanza upya.",
+      "visual": {
+        "bgQuery": "frost ice",
+        "edges": [
+          [
+            "gap",
+            "drop"
+          ],
+          [
+            "drop",
+            "cold"
+          ],
+          [
+            "cold",
+            "loop"
+          ],
+          [
+            "loop",
+            "gap"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "tundu",
+            "id": "gap",
+            "label": "Tundu Jembamba"
+          },
+          {
+            "cue": "shinikizo",
+            "id": "drop",
+            "label": "Shinikizo Linashuka"
+          },
+          {
+            "cue": "baridi",
+            "id": "cold",
+            "label": "Baridi Sana"
+          },
+          {
+            "cue": "mzunguko",
+            "id": "loop",
+            "label": "Mzunguko Upya"
+          }
+        ],
+        "title": "Baridi Tena, Mzunguko Tena",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kumbe baridi ni kile kinachobaki joto likishatolewa nje. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "frozen glass",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Baridi Ni Joto Lililotolewa",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kimiminika maalum kinanyonya joto ndani ya friji, kisha kinalitoa jikoni kupitia mabomba ya nyuma.\nNi ujanja ule ule wa jasho kwenye ngozi yako.\nJe, ulijua friji yako inapasha jiko lako joto?",
+    "hashtags": [
+      "#friji",
+      "#teknolojia",
+      "#sayansi",
+      "#maajabu",
+      "#jifunze"
+    ],
+    "hook": "Friji yako haijawahi kutengeneza baridi hata kidogo. Hiki ndicho inachofanya kweli."
+  },
+  "style": "clean",
+  "theme": "ocean",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
