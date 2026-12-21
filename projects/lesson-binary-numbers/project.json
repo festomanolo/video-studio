@@ -1,0 +1,542 @@
+{
+ "id": "lesson-binary-numbers",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": {
+  "style": "none"
+ },
+ "voice": {
+  "engine": "kokoro",
+  "speaker": "af_heart",
+  "sentenceGap": 0.35
+ },
+ "publish": {
+  "skip": true
+ },
+ "caption": "Four lamps, each on or off, can hold any number from 0 to 15. That is how a computer counts.",
+ "lesson": {
+  "title": "Binary: counting with lamps",
+  "subject": "Computer Science",
+  "level": "Form 1",
+  "topic": "Data representation",
+  "summary": "Four lamps, each on or off, can hold any number from 0 to 15. That is how a computer counts.",
+  "facts": [
+   "8+4+1 == 13",
+   "8+4+2+1 == 15",
+   "2^4-1 == 15",
+   "2^5-1 == 31",
+   "4+2 == 6",
+   "8+2 == 10"
+  ],
+  "quiz": [
+   {
+    "q": "The lamps show 0110. Which number is it?",
+    "options": [
+     "6",
+     "110",
+     "3"
+    ],
+    "answer": 0,
+    "why": "The 4 lamp and the 2 lamp are on: 4 + 2 = 6."
+   },
+   {
+    "q": "How do you write 10 in binary with four lamps?",
+    "options": [
+     "1010",
+     "1100",
+     "0101"
+    ],
+    "answer": 0,
+    "why": "10 = 8 + 2, so the 8 lamp and the 2 lamp are on: 1 0 1 0."
+   },
+   {
+    "q": "You have five lamps: 16, 8, 4, 2, 1. What is the biggest number?",
+    "options": [
+     "16",
+     "30",
+     "31"
+    ],
+    "answer": 2,
+    "why": "Switch them all on: 16 + 8 + 4 + 2 + 1 = 31."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Inside a computer there are billions of tiny switches. And a switch knows only two things: off, and on.",
+   "visual": {
+    "type": "lesson",
+    "room": "class",
+    "card": "off  or  on?",
+    "vars": {
+     "one": 0,
+     "n": 0,
+     "sp": 2.4,
+     "off": 0
+    },
+    "objects": {
+     "glow": {
+      "type": "prop",
+      "kind": "bulb",
+      "x": 0,
+      "y": 1,
+      "size": 2.8,
+      "level": "one"
+     },
+     "st": {
+      "type": "label",
+      "x": 0,
+      "y": -2.4,
+      "text": "OFF",
+      "cue": "off",
+      "color": "line",
+      "size": 0.9
+     },
+     "me": {
+      "type": "mascot",
+      "x": -3.2,
+      "y": -5.2
+     }
+    },
+    "do": [
+     {
+      "cue": "tiny",
+      "set": {
+       "one": 1
+      },
+      "over": 0.15,
+      "sfx": "switch"
+     },
+     {
+      "cue": "knows",
+      "set": {
+       "one": 0
+      },
+      "over": 0.15,
+      "sfx": "switch"
+     },
+     {
+      "cue": "on",
+      "set": {
+       "one": 1,
+       "st.text": "ON",
+       "st.color": "amber",
+       "me.mood": "happy"
+      },
+      "over": 0.15,
+      "sfx": "switch"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So how can it remember a number, like thirteen?",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "thirteen",
+      "card": "13 = ?",
+      "set": {
+       "me.mood": "think"
+      },
+      "hide": [
+       "st"
+      ]
+     }
+    ],
+    "objects": {
+     "q": {
+      "type": "label",
+      "x": 3,
+      "y": 3,
+      "text": "13",
+      "cue": "thirteen",
+      "color": "amber",
+      "size": 1.4
+     }
+    }
+   }
+  },
+  {
+   "say": "Take four lamps, and give each one a value. One. Two. Four. Eight. Every time, double!",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "",
+    "objects": {
+     "lamps": {
+      "type": "prop",
+      "kind": "bulb",
+      "repeat": 4,
+      "x": "(i-1.5)*sp+off",
+      "y": 2,
+      "size": 1.45,
+      "level": "mod(floor((n+0.001)/2^(3-i)),2)"
+     },
+     "v1": {
+      "type": "label",
+      "x": "1.5*sp+off",
+      "y": 0.2,
+      "text": "1",
+      "cue": "One#2",
+      "color": "softteal",
+      "size": 0.8
+     },
+     "v2": {
+      "type": "label",
+      "x": "0.5*sp+off",
+      "y": 0.2,
+      "text": "2",
+      "cue": "Two",
+      "color": "softteal",
+      "size": 0.8
+     },
+     "v4": {
+      "type": "label",
+      "x": "-0.5*sp+off",
+      "y": 0.2,
+      "text": "4",
+      "cue": "Four#2",
+      "color": "softteal",
+      "size": 0.8
+     },
+     "v8": {
+      "type": "label",
+      "x": "-1.5*sp+off",
+      "y": 0.2,
+      "text": "8",
+      "cue": "Eight",
+      "color": "softteal",
+      "size": 0.8
+     },
+     "me": {
+      "type": "mascot",
+      "x": -3.6,
+      "y": -5.2
+     }
+    },
+    "do": [
+     {
+      "cue": "double",
+      "card": "8   4   2   1",
+      "set": {
+       "me.mood": "happy"
+      },
+      "pulse": [
+       "v2",
+       "v4",
+       "v8"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now switch on some lamps, and add up the ones that shine. Eight. Plus four. Plus one. Thirteen!",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "objects": {
+     "sum": {
+      "type": "label",
+      "x": 0,
+      "y": -3.2,
+      "text": "{{floor(n+0.001)}}",
+      "cue": "Eight",
+      "color": "amber",
+      "size": 1.7
+     }
+    },
+    "do": [
+     {
+      "cue": "Eight",
+      "set": {
+       "n": 8
+      },
+      "over": 0,
+      "card": "8",
+      "sfx": "switch",
+      "pulse": [
+       "v8"
+      ]
+     },
+     {
+      "cue": "four",
+      "set": {
+       "n": 12
+      },
+      "over": 0,
+      "card": "8 + 4",
+      "sfx": "switch",
+      "pulse": [
+       "v4"
+      ]
+     },
+     {
+      "cue": "one",
+      "set": {
+       "n": 13
+      },
+      "over": 0,
+      "card": "8 + 4 + 1",
+      "sfx": "switch",
+      "pulse": [
+       "v1"
+      ]
+     },
+     {
+      "cue": "Thirteen",
+      "card": "8 + 4 + 1 = [deepamber:13]",
+      "set": {
+       "me.mood": "wow"
+      },
+      "pulse": [
+       "me",
+       "sum"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "On is one. Off is zero. So the computer writes thirteen as: one, one, zero, one.",
+   "visual": {
+    "type": "lesson",
+    "objects": {
+     "bits": {
+      "type": "label",
+      "x": "(i-1.5)*sp+off",
+      "y": -1.2,
+      "text": "{{mod(floor((n+0.001)/2^(3-i)),2)}}",
+      "cue": "one#2",
+      "repeat": 4,
+      "color": "ink",
+      "style": "chip",
+      "size": 0.8
+     }
+    },
+    "do": [
+     {
+      "cue": "thirteen",
+      "pulse": [
+       "sum"
+      ]
+     },
+     {
+      "cue": "one#2",
+      "card": "13 = [deepteal:1]"
+     },
+     {
+      "cue": "one#3",
+      "card": "13 = [deepteal:1 1]"
+     },
+     {
+      "cue": "zero#2",
+      "card": "13 = [deepteal:1 1 0]"
+     },
+     {
+      "cue": "one#4",
+      "card": "13 = [deepteal:1 1 0 1]",
+      "pulse": [
+       "bits"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "This is called binary. Watch it count! Zero, one, two, three, and all the way up to fifteen.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "binary",
+      "card": "[deepteal:binary]"
+     },
+     {
+      "cue": "Watch",
+      "set": {
+       "n": 0,
+       "me.mood": "happy"
+      },
+      "over": 0
+     },
+     {
+      "cue": "Zero",
+      "card": ""
+     },
+     {
+      "cue": "one",
+      "set": {
+       "n": 1
+      },
+      "over": 0
+     },
+     {
+      "cue": "two",
+      "set": {
+       "n": 2
+      },
+      "over": 0
+     },
+     {
+      "cue": "three",
+      "set": {
+       "n": 3
+      },
+      "over": 0
+     },
+     {
+      "cue": "three",
+      "at": 0.3,
+      "set": {
+       "n": 15
+      },
+      "until": "fifteen",
+      "ease": "linear"
+     },
+     {
+      "cue": "fifteen",
+      "card": "all on = [deepamber:15]",
+      "pulse": [
+       "sum",
+       "me"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Want bigger numbers? Add one more lamp. It is worth sixteen. Now you can reach thirty one!",
+   "visual": {
+    "type": "lesson",
+    "objects": {
+     "lamp5": {
+      "type": "prop",
+      "kind": "bulb",
+      "cue": "Add",
+      "at": 0.4,
+      "x": "-2.5*sp+off",
+      "y": 2,
+      "size": 1.45,
+      "level": 1
+     },
+     "v16": {
+      "type": "label",
+      "x": "-2.5*sp+off",
+      "y": 0.2,
+      "text": "16",
+      "cue": "sixteen",
+      "color": "softteal",
+      "size": 0.8
+     },
+     "b5": {
+      "type": "label",
+      "x": "-2.5*sp+off",
+      "y": -1.2,
+      "text": "1",
+      "cue": "sixteen",
+      "color": "ink",
+      "style": "chip",
+      "size": 0.8
+     }
+    },
+    "do": [
+     {
+      "cue": "Add",
+      "set": {
+       "sp": 1.9,
+       "off": 0.95
+      },
+      "over": 0.7
+     },
+     {
+      "cue": "thirty",
+      "set": {
+       "sum.text": "31"
+      },
+      "pulse": [
+       "sum",
+       "me"
+      ],
+      "card": "16 + 8 + 4 + 2 + 1 = [deepamber:31]"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Your photos, your music, even this video: for the computer, it is all just lamps. On, and off.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "hide": [
+       "lamp5",
+       "v16",
+       "b5",
+       "sum"
+      ],
+      "set": {
+       "n": 5,
+       "sp": 2.4,
+       "off": 0
+      },
+      "card": ""
+     },
+     {
+      "cue": "photos",
+      "set": {
+       "n": 10
+      },
+      "over": 0
+     },
+     {
+      "cue": "music",
+      "set": {
+       "n": 5
+      },
+      "over": 0
+     },
+     {
+      "cue": "video",
+      "set": {
+       "n": 9
+      },
+      "over": 0
+     },
+     {
+      "cue": "lamps",
+      "card": "1 0 1 1 0 0 1",
+      "set": {
+       "n": 6
+      },
+      "over": 0
+     },
+     {
+      "cue": "On",
+      "set": {
+       "n": 15
+      },
+      "over": 0,
+      "sfx": "switch"
+     },
+     {
+      "cue": "off",
+      "set": {
+       "n": 0
+      },
+      "over": 0,
+      "sfx": "switch",
+      "pulse": [
+       "me"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
