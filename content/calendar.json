@@ -2279,7 +2279,7 @@
       "slot": "19:30",
       "status": "planned",
       "topic": "Storing files inside DNA",
-      "topic": "Storing files inside DNA"
+      "retryAfter": 1798081200.0
     },
     {
       "channel": "tech",
