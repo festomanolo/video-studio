@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "285fed48-497d-48ca-978b-d9921c6e1b2b",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/JttkwFlcZk.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "e6c6358f-119f-4ca3-a45f-c1ec2a56b33b",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/T8dqfdSrXL.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797835924.88911,
+  "queuedAt": 1797835885.412667,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "AI can sound completely sure and still be wrong. Here is what it is really doing.\n\nA chatbot predicts the next word, after training on huge amounts of text. That can be really helpful, but it isn't always right, so check the facts. Has AI ever told you something wrong with total confidence?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#AIchatbots #artificialintelligence #howitworks #techexplained #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2026-12-22T09:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxwx39lh000b9k4wovrh8mpi"
+        }
+      ],
+      "scheduledAt": 1797835924.889005,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
