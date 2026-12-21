@@ -80,3 +80,23 @@
       "visual": {
         "bgQuery": "Hachiko statue",
         "label": "TODAY",
+        "text": "A bronze statue at Shibuya",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.0,
+      "say": "So who would you wait for, every single day?",
+      "visual": {
+        "bgQuery": "dog at sunset",
+        "label": "YOUR TURN",
+        "text": "Who would you wait for?",
+        "type": "fact"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Hachiko's wait began in 1925 and lasted until 1935.\nToday a bronze statue at Shibuya remembers that wait.\nWho is the most loyal friend you have ever had?",
+    "hashtags": [
+      "#Hachiko",
+      "#AkitaDog",
