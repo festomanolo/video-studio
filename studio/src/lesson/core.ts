@@ -50,3 +50,29 @@ export const compile = (src: string): Expr => {
   let i = 0;
   const fail = (m: string): never => { throw new Error(`expression "${src}": ${m}`); };
   const eat = (t: string) => (toks[i] === t ? (i++, true) : false);
+  const bin = (next: () => Expr, ops: Record<string, (a: number, b: number) => number>) => (): Expr => {
+    let l = next();
+    while (toks[i] !== undefined && Object.hasOwn(ops, toks[i])) {
+      const f = ops[toks[i++]], a = l, b = next();
+      l = (e) => f(a(e), b(e));
+    }
+    return l;
+  };
+  const atom = (): Expr => {
+    const t = toks[i++];
+    if (t === undefined) return fail('ends too early');
+    if (t === '(') { const e = or(); if (!eat(')')) fail('missing )'); return e; }
+    if (/^[\d.]/.test(t)) { const n = Number(t); return () => n; }
+    if (!/^[A-Za-z_]/.test(t)) return fail(`unexpected "${t}"`);
+    if (eat('(')) {
+      const f = Object.hasOwn(FUNCS, t) ? FUNCS[t] : fail(`unknown function ${t}()`);
+      const args: Expr[] = [];
+      if (!eat(')')) { do args.push(or()); while (eat(',')); if (!eat(')')) fail('missing )'); }
+      return (e) => f(...args.map((a) => a(e)));
+    }
+    if (t === 'pi') return () => Math.PI;
+    return (e) => (Object.hasOwn(e, t) ? e[t] : fail(`unknown variable ${t}`));
+  };
+  const pow = (): Expr => { const a = atom(); if (!eat('^')) return a; const b = unary(); return (e) => a(e) ** b(e); };
+  const unary = (): Expr => { if (eat('-')) { const a = unary(); return (e) => -a(e); } eat('+'); return pow(); };
+  const mul = bin(unary, { '*': (a, b) => a * b, '/': (a, b) => a / b });
