@@ -30,6 +30,19 @@ export type Visual =
   | { type: 'outro'; title: string; cta?: string; handle?: string }
   // three.js scene (scenes/scene3d.tsx): hero = screenshot on a floating device slab; orbit / cubes / globe = abstract tech
   | { type: 'scene3d'; preset?: 'hero' | 'orbit' | 'cubes' | 'globe'; kicker?: string; title?: string; subtitle?: string; image?: string; imageQuery?: string }
+  // cel-shaded cartoon scene (scenes/toon.tsx, src/toon): a set, a cast, an optional crowd, camera shots cut on spoken words
+  | {
+      type: 'toon';
+      set?: string;
+      time?: 'day' | 'dawn' | 'dusk' | 'night' | 'grey';
+      era?: 'medieval' | 'ancient' | 'egypt' | 'modern';
+      weather?: 'snow' | 'rain' | 'ash' | 'embers' | 'confetti';
+      label?: string;
+      cast?: import('./scenes/toon').ToonActor[];
+      crowd?: { count?: number; look?: string; act?: import('./toon/actors').Act; mood?: import('./toon/actors').Mood; face?: 'camera' | 'away' | 'left' | 'right'; hold?: import('./toon/actors').Hold; holdShare?: number };
+      props?: import('./scenes/toon').ToonProp[];
+      shots?: import('./scenes/toon').ToonShot[];
+    }
   // Uploaded screenshots in a real 3D device; `vs build` fills `shots` (mockup-core renders).
   | {
       type: 'mockup';
