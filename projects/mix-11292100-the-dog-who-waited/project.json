@@ -1,0 +1,20 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "He kept waiting at Shibuya station. Who is the most loyal friend you have ever had? #Hachiko #AkitaDog #Shibuya #HiddenHistory",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-11292100-the-dog-who-waited",
+  "mode": "trend",
+  "music": {
+    "query": "soft emotional piano",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "He waited at the station every day for nine years.",
+      "visual": {
+        "bgQuery": "akita dog",
+        "emoji": "🐕",
+        "text": "HE WAITED NINE YEARS",
