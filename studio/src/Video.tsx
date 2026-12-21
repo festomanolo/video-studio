@@ -113,7 +113,7 @@ export const Video: React.FC<{ timeline: Timeline }> = ({ timeline: tl }) => {
               <SceneProvider scene={s}>
                 {s.visual.bg && <ScenePhoto src={s.visual.bg} move={s.index} />}
                 <SceneFrame kind={plan[s.index]?.kind ?? 'cut'} calm={explainer}>
-                  <SceneView scene={s} />
+                  {(s.visual as { hostVideo?: string }).hostVideo ? <HostClip src={(s.visual as { hostVideo?: string }).hostVideo!} dur={dur} /> : <SceneView scene={s} />}
                 </SceneFrame>
                 {/* `"fx"` on the visual: OpenFilm library effects over this scene (Library.tsx). */}
                 <Effects fx={(s.visual as { fx?: unknown }).fx} accent={theme.accent} accent2={theme.accent2} />
