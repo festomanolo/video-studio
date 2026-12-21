@@ -379,7 +379,7 @@
        "w": 2
       },
       "until": "Two",
-      "card": "[coral:12] ÷ [deepamber:{{w|1}}] = {{12/w|1}}"
+      "card": "[coral:12] ÷ [deepamber:{{w|1}}] = {{12/(round(w*10)/10)|1}}"
      },
      {
       "cue": "six",
