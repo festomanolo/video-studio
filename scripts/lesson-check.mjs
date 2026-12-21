@@ -29,7 +29,7 @@ const fakeTimeline = (p) => {
   });
   return { scenes, words };
 };
-const plain = (s) => s.replace(/\[[a-z]+:|[\]{}^_]/g, '');
+const plain = (s) => s.replace(/\{([^{}/]+)\/([^{}]+)\}/g, (_, a, b) => (a.length > b.length ? a : b)).replace(/\[[a-z]+:|[\]{}^_]/g, '');
 /** Rough box of a label in board units: [x0, y0, x1, y1]. */
 const labelBox = (d, env) => {
   const size = num(d.size, env, 0.5), text = plain(fillText(String(d.text), env)), lines = text.split('\n');
