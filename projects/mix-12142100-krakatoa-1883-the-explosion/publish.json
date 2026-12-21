@@ -1,0 +1,108 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "ca34ebc8-869d-4d36-ae0b-687d383e1a4d",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/4sKtrtEdYU.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "961f0b52-8363-493b-b78b-6737cc5522fb",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Uya1VyaLL3.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797841358.734374,
+  "queuedAt": 1797841296.896347,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "A volcano in 1883 was heard almost 5,000 km away, and the sound was not the deadliest part.\n\nKrakatoa's final explosions in August 1883 were heard nearly 5,000 km away. Then came tsunamis, pressure waves that travelled around the world, and months of unusually colourful sunsets. Which part of this story surprised you most?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#krakatoa #volcano1883 #tsunamihistory #hiddenhistory #minidocumentary",
+      "channel": "florah_vista",
+      "date": "2026-12-25T16:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxx0bqhg000f9k4w7p2gd98k"
+        }
+      ],
+      "scheduledAt": 1797841358.625453,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "On 26 and 27 August 1883, Krakatoa in Indonesia, then the Dutch East Indies, had its biggest eruptions, followed by huge tsunamis and pressure waves that travelled around the world. Watch more Hidden History next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#krakatoa #volcano1883 #tsunamihistory #hiddenhistory #minidocumentary #Shorts",
+      "channel": "@the-templars",
+      "date": "2026-12-26T14:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "17:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxx0bql9000g9k4w6ivf1mk7"
+        }
+      ],
+      "scheduledAt": 1797841358.734331,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "krakatoa",
+            "value": "krakatoa"
+          },
+          {
+            "label": "krakatoa 1883",
+            "value": "krakatoa 1883"
+          },
+          {
+            "label": "volcano eruption",
+            "value": "volcano eruption"
+          },
+          {
+            "label": "tsunami history",
+            "value": "tsunami history"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "volcano1883",
+            "value": "volcano1883"
+          },
+          {
+            "label": "tsunamihistory",
+            "value": "tsunamihistory"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "minidocumentary",
+            "value": "minidocumentary"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Krakatoa 1883: The Explosion Heard Almost 5,000 km Away #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
