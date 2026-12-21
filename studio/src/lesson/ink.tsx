@@ -29,7 +29,7 @@ export const Rich: React.FC<{ s: string }> = ({ s }) => {
       out.push(
         <span key={key} style={{ display: 'inline-flex', flexDirection: 'column', alignItems: 'center', verticalAlign: 'middle', fontSize: '0.68em', lineHeight: 1.02, margin: '0 0.12em' }}>
           <span><Rich s={m[1]} /></span>
-          <span style={{ alignSelf: 'stretch', height: '0.1em', minWidth: '0.8em', background: 'currentColor', borderRadius: 9, margin: '0.05em 0' }} />
+          <span style={{ alignSelf: 'stretch', height: '0.11em', minWidth: '0.8em', background: 'currentColor', borderRadius: 9, margin: '0.08em 0', position: 'relative', zIndex: 1, boxShadow: 'var(--edge, none)' }} />
           <span><Rich s={m[2]} /></span>
         </span>,
       );
@@ -42,4 +42,4 @@ export const Rich: React.FC<{ s: string }> = ({ s }) => {
 };
 
 /** Sticker text: coloured letters with a thick ink edge, readable over anything. */
-export const outlined = (size: number, edge = INK): React.CSSProperties => ({ WebkitTextStroke: `${size * 0.2}px ${edge}`, paintOrder: 'stroke fill', strokeLinejoin: 'round' } as React.CSSProperties);
+export const outlined = (size: number, edge = INK): React.CSSProperties => ({ ['--edge' as string]: `0 0 0 ${size * 0.07}px ${edge}`, WebkitTextStroke: `${size * 0.2}px ${edge}`, paintOrder: 'stroke fill', strokeLinejoin: 'round' } as React.CSSProperties);
