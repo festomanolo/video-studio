@@ -17,3 +17,23 @@
     "instagram-owner": {
       "caption": "Your phone hides billions of switches. How small must each one be?\n\nEach one only turns on or off, like a light switch. Billions working together give you photos, calls and games. Which everyday gadget should we open up next?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#transistor #smartphone #howitworks #techexplained #EverydayTechMagic\n\nCredits:\nimage \"Plane Window\" by Humphrey Muleba (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/plane-window-Q1YNKWUXYC\nimage \"Light switch clipart, illustration\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/8707119/image-people-pattern-illustrations\nimage \"Computer Board\" by Lenharth Systems (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/computer-board-FVH1SDZJGI\nimage \"Lips Closeup\" by Candace McDaniel (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/lips-closeup-ONUZ3W51V4\nimage \"Laboratory Henry Alexander\" by themet (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/9182815/the-laboratory-henry-alexander\nimage \"Blurry Lights\" by Thong Vo (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/blurry-lights-5607D011AC",
       "channel": "_festomanolo",
+      "date": "2026-12-23T09:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmxx9ahaf0000tlidx6vxdhtt"
+        }
+      ],
+      "scheduledAt": 1797856416.620415,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
