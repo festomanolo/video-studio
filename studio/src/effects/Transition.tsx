@@ -72,6 +72,8 @@ export const planTransitions = (tl: Timeline): Plan => {
     }
     if (kind === 'lib' && !lib) kind = 'cut';
     if (i === 0 && !forced) kind = tl.mode === 'trend' ? 'zoom' : 'push';
+    // cartoon scenes cut like film
+    if (!forced && s.visual.type === 'toon') kind = 'cut';
     if (kind !== 'lib') lib = undefined;
     if (lib) usedLib.add(lib);
     const opts = lib ? libSound(lib) : SOUNDS[kind];
