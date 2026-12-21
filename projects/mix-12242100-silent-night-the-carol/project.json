@@ -157,3 +157,19 @@
       "silent night",
       "stille nacht",
       "silent night history",
+      "joseph mohr",
+      "franz xaver gruber",
+      "oberndorf",
+      "christmas carol history",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "Silent Night: The Guitar, the Village Church and the Mice Myth"
+  },
+  "style": "editorial",
+  "theme": "forest",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
