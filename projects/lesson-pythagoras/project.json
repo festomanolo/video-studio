@@ -1,0 +1,576 @@
+{
+ "id": "lesson-pythagoras",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": {
+  "style": "none"
+ },
+ "voice": {
+  "engine": "kokoro",
+  "speaker": "af_heart",
+  "sentenceGap": 0.35
+ },
+ "publish": {
+  "skip": true
+ },
+ "caption": "Pour nine tiles and sixteen tiles into one big square and see why a² + b² = c².",
+ "lesson": {
+  "title": "Pythagoras: the short cut",
+  "subject": "Mathematics",
+  "level": "Form 2",
+  "topic": "Pythagoras theorem",
+  "summary": "Pour nine tiles and sixteen tiles into one big square and see why a² + b² = c².",
+  "facts": [
+   "3^2 == 9",
+   "4^2 == 16",
+   "9+16 == 25",
+   "sqrt(25) == 5",
+   "sqrt(6^2+8^2) == 10",
+   "0.6^2+0.8^2 == 1"
+  ],
+  "quiz": [
+   {
+    "q": "You walk 6 steps down, then 8 steps across. How long is the short cut?",
+    "options": [
+     "10 steps",
+     "14 steps",
+     "48 steps"
+    ],
+    "answer": 0,
+    "why": "36 + 64 = 100 tiles, and 10 × 10 makes 100. The short cut is 10 steps."
+   },
+   {
+    "q": "Which triangles does this rule work for?",
+    "options": [
+     "Every triangle",
+     "Only triangles with a square corner"
+    ],
+    "answer": 1,
+    "why": "It needs a right angle (90°) between the two short sides."
+   },
+   {
+    "q": "One short side is 5 and the long side is 13. What is the other short side?",
+    "options": [
+     "8",
+     "12",
+     "18"
+    ],
+    "answer": 1,
+    "why": "169 − 25 = 144 tiles are left, and 12 × 12 = 144."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Walk three steps down. Then four steps across. But how long is the short cut?",
+   "visual": {
+    "type": "lesson",
+    "room": "field",
+    "card": "How long is the short cut?",
+    "vars": {
+     "ox": -1.84,
+     "oy": -1.38,
+     "s": 0.92,
+     "p": 0,
+     "m": 0,
+     "n": 0,
+     "k": 0,
+     "h": 0
+    },
+    "objects": {
+     "tri": {
+      "type": "poly",
+      "points": [
+       [
+        "ox+s*(0)",
+        "oy+s*(3)"
+       ],
+       [
+        "ox+s*(0)",
+        "oy+s*(0)"
+       ],
+       [
+        "ox+s*(4)",
+        "oy+s*(0)"
+       ]
+      ],
+      "fill": "softteal",
+      "color": "ink",
+      "width": 7
+     },
+     "corner": {
+      "type": "poly",
+      "points": [
+       [
+        "ox+s*(0)",
+        "oy+s*(0.4)"
+       ],
+       [
+        "ox+s*(0.4)",
+        "oy+s*(0.4)"
+       ],
+       [
+        "ox+s*(0.4)",
+        "oy+s*(0)"
+       ]
+      ],
+      "open": true,
+      "width": 4
+     },
+     "l3": {
+      "type": "label",
+      "x": "ox-0.5",
+      "y": "oy+1.5*s",
+      "text": "3",
+      "cue": "three",
+      "color": "softcoral",
+      "size": 0.7
+     },
+     "l4": {
+      "type": "label",
+      "x": "ox+2*s",
+      "y": "oy-0.5",
+      "text": "4",
+      "cue": "four",
+      "color": "softblue",
+      "size": 0.7
+     },
+     "cut": {
+      "type": "line",
+      "cue": "short",
+      "x1": "ox",
+      "y1": "oy+3*s",
+      "x2": "ox+4*s",
+      "y2": "oy",
+      "color": "deepamber",
+      "width": 12
+     },
+     "q": {
+      "type": "label",
+      "x": "ox+2.5*s",
+      "y": "oy+2.2*s",
+      "text": "?",
+      "cue": "short",
+      "color": "amber",
+      "size": 1
+     },
+     "me": {
+      "type": "mascot",
+      "x": "ox+s*clamp(p-3,0,4)",
+      "y": "oy+s*(3-clamp(p,0,3))",
+      "size": 0.8
+     }
+    },
+    "do": [
+     {
+      "cue": "Walk",
+      "set": {
+       "p": 3
+      },
+      "until": "down",
+      "ease": "linear"
+     },
+     {
+      "cue": "four",
+      "set": {
+       "p": 7
+      },
+      "until": "across",
+      "ease": "linear"
+     },
+     {
+      "cue": "But",
+      "set": {
+       "me.mood": "think"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "There is a trick, and it is more than two thousand years old. Squares!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "trick",
+      "pulse": [
+       "q"
+      ],
+      "set": {
+       "me.mood": "wow"
+      }
+     },
+     {
+      "cue": "Squares",
+      "hide": [
+       "me",
+       "q",
+       "l3",
+       "l4"
+      ],
+      "card": "Make squares!"
+     }
+    ],
+    "objects": {
+     "s3": {
+      "type": "rect",
+      "cue": "Squares",
+      "x": "ox-1.5*s",
+      "y": "oy+1.5*s",
+      "w": "3*s",
+      "h": "3*s",
+      "fill": "none",
+      "color": "coral"
+     },
+     "s4": {
+      "type": "rect",
+      "cue": "Squares",
+      "at": 0.2,
+      "x": "ox+2*s",
+      "y": "oy-2*s",
+      "w": "4*s",
+      "h": "4*s",
+      "fill": "none",
+      "color": "blue"
+     }
+    }
+   }
+  },
+  {
+   "say": "The first side is three. So fill three rows of three. That is nine tiles.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "fill",
+      "set": {
+       "n": 9
+      },
+      "until": "three#3",
+      "ease": "linear"
+     },
+     {
+      "cue": "nine",
+      "card": "[coral:3^2 = 9]"
+     }
+    ],
+    "objects": {
+     "t3": {
+      "type": "rect",
+      "repeat": "floor(n+0.001)",
+      "w": "s*0.94",
+      "h": "s*0.94",
+      "fill": "softcoral",
+      "width": 4,
+      "z": 5,
+      "x": "ox+s*mix((mod(i,3)-2.5),(0.8*(mod(i+0,5)+0.5)+0.6*(floor((i+0)/5)+0.5)),smooth(m-i-0))",
+      "y": "oy+s*mix((floor(i/3)+0.5),(3-0.6*(mod(i+0,5)+0.5)+0.8*(floor((i+0)/5)+0.5)),smooth(m-i-0))",
+      "rot": "-36.87*smooth(m-i-0)"
+     },
+     "c9": {
+      "type": "label",
+      "x": "ox-1.5*s",
+      "y": "oy+3.55*s",
+      "text": "{{n}} tiles",
+      "cue": "fill",
+      "color": "softcoral",
+      "size": 0.55
+     }
+    }
+   }
+  },
+  {
+   "say": "The next side is four. Four rows of four. That is sixteen tiles.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "Four#2",
+      "set": {
+       "k": 16
+      },
+      "until": "four#3",
+      "ease": "linear"
+     },
+     {
+      "cue": "sixteen",
+      "card": "[blue:4^2 = 16]"
+     }
+    ],
+    "objects": {
+     "t4": {
+      "type": "rect",
+      "repeat": "floor(k+0.001)",
+      "w": "s*0.94",
+      "h": "s*0.94",
+      "fill": "softblue",
+      "width": 4,
+      "z": 5,
+      "x": "ox+s*mix((mod(i,4)+0.5),(0.8*(mod(i+9,5)+0.5)+0.6*(floor((i+9)/5)+0.5)),smooth(m-i-9))",
+      "y": "oy+s*mix((-floor(i/4)-0.5),(3-0.6*(mod(i+9,5)+0.5)+0.8*(floor((i+9)/5)+0.5)),smooth(m-i-9))",
+      "rot": "-36.87*smooth(m-i-9)"
+     },
+     "c16": {
+      "type": "label",
+      "x": "ox-1.5*s",
+      "y": "oy-1.6*s",
+      "text": "{{k}} tiles",
+      "cue": "Four#2",
+      "color": "softblue",
+      "size": 0.55
+     }
+    }
+   }
+  },
+  {
+   "say": "Now draw a square on the short cut. It is empty. Pour in the nine. And pour in the sixteen.",
+   "visual": {
+    "type": "lesson",
+    "objects": {
+     "s5": {
+      "type": "poly",
+      "cue": "square",
+      "points": [
+       [
+        "ox+s*(0)",
+        "oy+s*(3)"
+       ],
+       [
+        "ox+s*(4)",
+        "oy+s*(0)"
+       ],
+       [
+        "ox+s*(7)",
+        "oy+s*(4)"
+       ],
+       [
+        "ox+s*(3)",
+        "oy+s*(7)"
+       ]
+      ],
+      "fill": "softamber",
+      "color": "deepamber",
+      "width": 8
+     }
+    },
+    "do": [
+     {
+      "card": ""
+     },
+     {
+      "cue": "square",
+      "hide": [
+       "cut"
+      ]
+     },
+     {
+      "cue": "Pour",
+      "set": {
+       "m": 9
+      },
+      "until": "nine",
+      "ease": "linear",
+      "hide": [
+       "c9"
+      ],
+      "sfx": "swoosh-soft"
+     },
+     {
+      "cue": "pour#2",
+      "set": {
+       "m": 25
+      },
+      "until": "sixteen",
+      "ease": "linear",
+      "hide": [
+       "c16"
+      ],
+      "sfx": "swoosh-air"
+     }
+    ]
+   }
+  },
+  {
+   "say": "They fit exactly! Nine plus sixteen is twenty five.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "exactly",
+      "sfx": "sparkle"
+     },
+     {
+      "cue": "Nine",
+      "card": "[coral:9] + [blue:16]"
+     },
+     {
+      "cue": "twenty",
+      "card": "[coral:9] + [blue:16] = [deepamber:25]"
+     }
+    ],
+    "objects": {
+     "cheer": {
+      "type": "mascot",
+      "x": -3.2,
+      "y": -5.3,
+      "cue": "fit",
+      "mood": "happy"
+     },
+     "c25": {
+      "type": "label",
+      "x": "ox+s*3.5",
+      "y": "oy+s*3.5",
+      "text": "25",
+      "cue": "twenty",
+      "color": "amber",
+      "size": 1.3,
+      "z": 9
+     }
+    }
+   }
+  },
+  {
+   "say": "Twenty five tiles make five rows of five. So the short cut is five steps!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "five#2",
+      "hide": [
+       "c25"
+      ],
+      "pulse": [
+       "cheer"
+      ]
+     },
+     {
+      "cue": "five#4",
+      "card": "[deepamber:short cut = 5]"
+     },
+     {
+      "cue": "So",
+      "set": {
+       "h": 5
+      },
+      "until": "five#4",
+      "ease": "linear"
+     }
+    ],
+    "objects": {
+     "five": {
+      "type": "label",
+      "x": "ox+s*5.9",
+      "y": "oy+s*1.55",
+      "text": "5",
+      "cue": "five#4",
+      "color": "amber",
+      "size": 0.9,
+      "z": 9
+     },
+     "run": {
+      "type": "mascot",
+      "x": "ox+s*0.8*h",
+      "y": "oy+s*(3-0.6*h)",
+      "cue": "So",
+      "size": 0.75,
+      "rot": -36.87
+     }
+    }
+   }
+  },
+  {
+   "say": "It works for every triangle with a square corner. A squared, plus B squared, equals C squared.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "corner",
+      "pulse": [
+       "corner"
+      ],
+      "hide": [
+       "run",
+       "five"
+      ]
+     },
+     {
+      "cue": "A",
+      "card": "[coral:a^2]"
+     },
+     {
+      "cue": "plus",
+      "card": "[coral:a^2] + [blue:b^2]"
+     },
+     {
+      "cue": "equals",
+      "card": "[coral:a^2] + [blue:b^2] = [deepamber:c^2]",
+      "sfx": "chime"
+     }
+    ],
+    "objects": {
+     "la": {
+      "type": "label",
+      "x": "ox-1.5*s",
+      "y": "oy+1.5*s",
+      "text": "a^2",
+      "cue": "A",
+      "color": "softcoral",
+      "size": 0.95,
+      "z": 9
+     },
+     "lb": {
+      "type": "label",
+      "x": "ox+2*s",
+      "y": "oy-2*s",
+      "text": "b^2",
+      "cue": "B",
+      "color": "softblue",
+      "size": 0.95,
+      "z": 9
+     },
+     "lc": {
+      "type": "label",
+      "x": "ox+3.5*s",
+      "y": "oy+3.5*s",
+      "text": "c^2",
+      "cue": "C",
+      "color": "amber",
+      "size": 1.1,
+      "z": 9
+     }
+    }
+   }
+  },
+  {
+   "say": "Two small squares make the big one. That is Pythagoras.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "small",
+      "pulse": [
+       "la",
+       "lb"
+      ]
+     },
+     {
+      "cue": "big",
+      "pulse": [
+       "lc"
+      ]
+     },
+     {
+      "cue": "Pythagoras",
+      "pulse": [
+       "cheer"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
