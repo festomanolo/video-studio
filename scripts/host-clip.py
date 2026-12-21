@@ -103,3 +103,14 @@ o = ap.parse_args()
 
 src, ref = pcm(o.ffmpeg, o.clip), pcm(o.ffmpeg, o.voice)
 s0, s1 = speech(src); r0, r1 = speech(ref)
+path, cost, chance = dtw(feats(spectra(src)[s0:s1]), feats(spectra(ref)[r0:r1]), loud(src, s0, s1), loud(ref, r0, r1))
+t = HOP / SR
+# Source time for each voice frame, smoothed (~70 ms) and kept monotonic.
+m = np.array([np.mean([i for i, j in path if j == k]) for k in range(path[-1][1] + 1)])
+k = np.hanning(9)[1:-1]; k /= k.sum()
+m = np.maximum.accumulate(np.convolve(np.pad(m, 3, mode="edge"), k, "valid"))
+vt, st = o.lead + (r0 + np.arange(len(m))) * t, (s0 + m) * t
+
+dur = o.dur or o.lead + len(ref) / SR + 0.42
+n = int(round(dur * o.fps))
+T = (np.arange(n) + 0.5) / o.fps
