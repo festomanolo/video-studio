@@ -19,6 +19,7 @@
  "caption": "Four lamps, each on or off, can hold any number from 0 to 15. That is how a computer counts.",
  "lesson": {
   "title": "Binary: counting with lamps",
+  "cover": 20,
   "subject": "Computer Science",
   "level": "Form 1",
   "topic": "Data representation",
