@@ -18,3 +18,24 @@
         "bgQuery": "akita dog",
         "emoji": "🐕",
         "text": "HE WAITED NINE YEARS",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "His name was Hachiko, an Akita dog living in Tokyo.",
+      "visual": {
+        "bgQuery": "akita inu",
+        "label": "HIDDEN HISTORY",
+        "text": "Hachiko, an Akita in Tokyo",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The person he was waiting for was his owner, Professor Ueno.",
+      "visual": {
+        "bgQuery": "dog looking up",
+        "label": "WAITING FOR",
+        "text": "His owner, Professor Ueno",
+        "type": "fact"
+      }
+    },
