@@ -156,7 +156,8 @@
         "bgQuery": "light trails",
         "cta": "Follow for the magic hiding in your everyday tech",
         "title": "You Speak In Light",
-        "type": "outro"
+        "type": "outro",
+        "hostClip": "assets/avatar-video/gemini/tech-12230730-how-tv-remote-talks/outro.mp4"
       }
     }
   ],
