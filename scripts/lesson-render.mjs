@@ -23,13 +23,8 @@ if (!ids.length) { console.error('usage: lesson-render.mjs <id>... [--stills] [-
 
 process.chdir(path.join(ROOT, 'studio')); // Remotion finds its installed Chrome from here
 const pub = fs.mkdtempSync(path.join(os.tmpdir(), 'lesson-pub-'));
-fs.mkdirSync(path.join(pub, 'p'));
-fs.cpSync(path.join(ROOT, 'studio/public/p', id), path.join(pub, 'p', id), { recursive: true });
-fs.cpSync(path.join(ROOT, 'studio/public/sfx'), path.join(pub, 'sfx'), { recursive: true });
-const tl = JSON.parse(fs.readFileSync(path.join(pub, 'p', id, 'timeline.json'), 'utf8'));
-const end = tl.durationInFrames / tl.fps;
-const every = Number(opt('every', Math.max(2, end / 24)));
-const times = opt('at') ? opt('at').split(',').map(Number) : Array.from({ length: Math.floor(end / every) }, (_, i) => (i + 0.9) * every).filter((t) => t < end);
+let serveUrl, browser;
+for (const s of ['SIGINT', 'SIGTERM']) process.on(s, () => { fs.rmSync(pub, { recursive: true, force: true }); if (serveUrl) fs.rmSync(serveUrl, { recursive: true, force: true }); process.exit(1); });
 
 const out = path.join(outDir, 'stills');
 if (stills) fs.rmSync(out, { recursive: true, force: true }); // only ever holds this script's own stills
