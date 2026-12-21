@@ -1605,7 +1605,7 @@
       "resume": null,
       "retryAfter": null,
       "slot": "19:30",
-      "status": "making",
+      "status": "ready",
       "topic": "A phone chip holds billions of tiny switches",
       "tries": 0
     },
