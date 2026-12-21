@@ -100,3 +100,24 @@
     "hashtags": [
       "#Hachiko",
       "#AkitaDog",
+      "#Shibuya",
+      "#HiddenHistory"
+    ],
+    "hook": "Trains came and went at Shibuya. One dog kept waiting for the same person.",
+    "ytDescription": "The short story of Hachiko, the Akita who waited for Professor Ueno at Shibuya station in Tokyo. Follow for more Hidden History.",
+    "ytTags": [
+      "Hachiko",
+      "Akita dog",
+      "Shibuya station",
+      "loyal dog story",
+      "hidden history"
+    ],
+    "ytTitle": "Hidden History: the dog who waited nine years"
+  },
+  "style": "cinematic",
+  "theme": "night",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
