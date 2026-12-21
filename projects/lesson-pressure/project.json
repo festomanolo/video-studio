@@ -72,92 +72,6 @@
      "d": 0,
      "e": 0
     },
-    "objects": {
-     "wood": {
-      "type": "rect",
-      "x": 0,
-      "y": -3.6,
-      "w": 10,
-      "h": 3.8,
-      "fill": "#E2B27C",
-      "color": "brown",
-      "r": 0
-     },
-     "thumb": {
-      "type": "rect",
-      "x": -2.4,
-      "y": "-0.75-d",
-      "w": 1.5,
-      "h": 1.9,
-      "r": 0.7,
-      "fill": "#A9714B"
-     },
-     "nail": {
-      "type": "rect",
-      "x": -2.4,
-      "y": "-0.75-d",
-      "w": 0.75,
-      "h": 0.8,
-      "r": 0.3,
-      "fill": "#E9C3A2",
-      "width": 3
-     },
-     "pinhead": {
-      "type": "rect",
-      "x": 2.4,
-      "y": "0.5-e",
-      "w": 1.2,
-      "h": 0.35,
-      "r": 0.15,
-      "fill": "coral"
-     },
-     "pin": {
-      "type": "poly",
-      "x": 2.4,
-      "y": "-e",
-      "points": [
-       [
-        -0.09,
-        0.32
-       ],
-       [
-        0.09,
-        0.32
-       ],
-       [
-        0,
-        -1.68
-       ]
-      ],
-      "fill": "line"
-     },
-     "f1": {
-      "type": "line",
-      "x1": -2.4,
-      "y1": "2.4-d",
-      "x2": -2.4,
-      "y2": "0.4-d",
-      "color": "teal",
-      "width": 16,
-      "head": "end"
-     },
-     "f2": {
-      "type": "line",
-      "x1": 2.4,
-      "y1": "3-e",
-      "x2": 2.4,
-      "y2": "0.85-e",
-      "color": "teal",
-      "width": 16,
-      "head": "end"
-     },
-     "me": {
-      "type": "mascot",
-      "x": 0,
-      "y": -1.7,
-      "size": 0.9
-     }
-    },
     "do": [
      {
       "cue": "Press",
@@ -189,6 +103,100 @@
       },
       "until": "in"
      }
+    ],
+    "objects": [
+     {
+      "id": "wood",
+      "type": "rect",
+      "x": 0,
+      "y": -3.6,
+      "w": 10,
+      "h": 3.8,
+      "fill": "#E2B27C",
+      "color": "brown",
+      "r": 0
+     },
+     {
+      "id": "thumb",
+      "type": "rect",
+      "x": -2.4,
+      "y": "-0.75-d",
+      "w": 1.5,
+      "h": 1.9,
+      "r": 0.7,
+      "fill": "#A9714B"
+     },
+     {
+      "id": "nail",
+      "type": "rect",
+      "x": -2.4,
+      "y": "-0.75-d",
+      "w": 0.75,
+      "h": 0.8,
+      "r": 0.3,
+      "fill": "#E9C3A2",
+      "width": 3
+     },
+     {
+      "id": "pinhead",
+      "type": "rect",
+      "x": 2.4,
+      "y": "0.5-e",
+      "w": 1.2,
+      "h": 0.35,
+      "r": 0.15,
+      "fill": "coral"
+     },
+     {
+      "id": "pin",
+      "type": "poly",
+      "x": 2.4,
+      "y": "-e",
+      "points": [
+       [
+        -0.09,
+        0.32
+       ],
+       [
+        0.09,
+        0.32
+       ],
+       [
+        0,
+        -1.68
+       ]
+      ],
+      "fill": "line"
+     },
+     {
+      "id": "f1",
+      "type": "line",
+      "x1": -2.4,
+      "y1": "2.4-d",
+      "x2": -2.4,
+      "y2": "0.4-d",
+      "color": "teal",
+      "width": 16,
+      "head": "end"
+     },
+     {
+      "id": "f2",
+      "type": "line",
+      "x1": 2.4,
+      "y1": "3-e",
+      "x2": 2.4,
+      "y2": "0.85-e",
+      "color": "teal",
+      "width": 16,
+      "head": "end"
+     },
+     {
+      "id": "me",
+      "type": "mascot",
+      "x": 0,
+      "y": -1.7,
+      "size": 0.9
+     }
     ]
    }
   },
@@ -196,8 +204,18 @@
    "say": "The push is the same. Only one thing changed: the area it lands on.",
    "visual": {
     "type": "lesson",
-    "objects": {
-     "big": {
+    "do": [
+     {
+      "cue": "push",
+      "pulse": [
+       "f1",
+       "f2"
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "id": "big",
       "type": "label",
       "x": -2.4,
       "y": -2.6,
@@ -206,7 +224,8 @@
       "color": "softteal",
       "size": 0.5
      },
-     "small": {
+     {
+      "id": "small",
       "type": "label",
       "x": 2.4,
       "y": -4,
@@ -214,15 +233,6 @@
       "cue": "lands",
       "color": "softcoral",
       "size": 0.5
-     }
-    },
-    "do": [
-     {
-      "cue": "push",
-      "pulse": [
-       "f1",
-       "f2"
-      ]
      }
     ]
    }
