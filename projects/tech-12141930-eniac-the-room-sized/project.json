@@ -1,0 +1,143 @@
+{
+  "caption": "The first big computer filled a whole room. #ENIAC #techhistory #computerhistory #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12141930-eniac-the-room-sized",
+  "mode": "explainer",
+  "music": {
+    "query": "inspiring cinematic ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The first big computer filled a whole room, and your phone beats it.",
+      "visual": {
+        "bgQuery": "vintage computer room",
+        "kicker": "TECH HISTORY",
+        "subtitle": "And your phone beats it",
+        "title": "A Room-Sized Computer",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Meet Eniac, shown in February nineteen forty-six at the University of Pennsylvania.",
+      "visual": {
+        "bgQuery": "university building",
+        "nodes": [
+          {
+            "cue": "Eniac",
+            "id": "name",
+            "label": "ENIAC",
+            "sub": "a giant computer"
+          },
+          {
+            "cue": "February",
+            "id": "when",
+            "label": "February 1946",
+            "sub": "unveiled"
+          },
+          {
+            "cue": "University",
+            "id": "where",
+            "label": "University Of Pennsylvania"
+          }
+        ],
+        "title": "Meet ENIAC",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Inside were about eighteen thousand glass tubes, working like tiny light switches.",
+      "visual": {
+        "bgQuery": "vacuum tubes",
+        "label": "vacuum tubes, about",
+        "sub": "working like tiny light switches",
+        "type": "stat",
+        "value": "18,000"
+      }
+    },
+    {
+      "say": "The whole machine weighed about thirty tons. So what could it do?",
+      "visual": {
+        "bgQuery": "heavy machinery",
+        "items": [
+          {
+            "cue": "thirty",
+            "icon": "⚖️",
+            "text": "About 30 tons"
+          },
+          {
+            "cue": "what",
+            "icon": "❓",
+            "text": "So what could it do?"
+          }
+        ],
+        "title": "One Huge Machine",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "It could do about five thousand additions in every single second.",
+      "visual": {
+        "bgQuery": "adding machine",
+        "label": "additions per second, about",
+        "sub": "ENIAC doing sums",
+        "type": "stat",
+        "value": "5,000"
+      }
+    },
+    {
+      "say": "Your phone does billions of calculations a second, and fits your pocket.",
+      "visual": {
+        "bgQuery": "smartphone in pocket",
+        "nodes": [
+          {
+            "cue": "phone",
+            "id": "phone",
+            "label": "Your Phone"
+          },
+          {
+            "cue": "billions",
+            "id": "speed",
+            "label": "Billions Every Second",
+            "sub": "calculations"
+          },
+          {
+            "cue": "pocket",
+            "id": "size",
+            "label": "Fits In A Pocket"
+          }
+        ],
+        "title": "Now Look At Your Phone",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Every big thing starts huge, and then it gets small.",
+      "visual": {
+        "kicker": "ROOM TO POCKET",
+        "preset": "cubes",
+        "subtitle": "Every big thing starts somewhere",
+        "title": "Huge, Then Small",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "So let your big ideas start clumsy. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "hand holding smartphone",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Start Big And Clumsy",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "ENIAC weighed about 30 tons. Today your phone does far more and slips into your pocket.\nWhat big idea of yours is still in its clumsy stage?",
+    "card": {
+      "bottom": "Every big thing starts huge, and then it gets small.",
+      "top": "The first big computer filled a whole room"
+    },
+    "hashtags": [
+      "#ENIAC",
+      "#computerhistory",
