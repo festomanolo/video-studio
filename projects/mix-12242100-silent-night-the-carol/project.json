@@ -45,3 +45,19 @@
     },
     {
       "say": "Its words were already two years old. Joseph Mohr, a young priest, had written them in 1816.",
+      "visual": {
+        "bgQuery": "old handwriting",
+        "label": "THE WORDS · 1816",
+        "text": "Joseph Mohr, a Young Priest",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "But words need a tune. That came from Franz Xaver Gruber, a schoolteacher who was also an organist.",
+      "visual": {
+        "bgQuery": "sheet music",
+        "nodes": [
+          {
+            "cue": "words",
+            "id": "words",
+            "label": "Joseph Mohr",
