@@ -2210,6 +2210,7 @@
       "hook": "Your fridge does not make cold. It moves heat out.",
       "id": "c0112",
       "job": "j1a2955dd861",
+      "output": "projects/tech-12240730-how-fridge-makes-things/out/tech-12240730-how-fridge-makes-things.mp4",
       "planned": true,
       "project": "tech-12240730-how-fridge-makes-things",
       "slot": "07:30",
