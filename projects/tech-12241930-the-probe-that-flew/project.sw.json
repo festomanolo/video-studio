@@ -1,0 +1,80 @@
+{
+  "caption": "On Christmas Eve 2024, a spacecraft flew closer to the Sun than ever before. #ParkerSolarProbe #NASA #TheSun #SpaceFacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12241930-the-probe-that-flew-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "epic ambient space",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Mkesha wa Krismasi elfu mbili ishirini na nne, chombo cha anga kililikaribia Jua kuliko wakati wowote.",
+      "visual": {
+        "bgQuery": "sun surface",
+        "kicker": "MKESHA WA KRISMASI 2024",
+        "subtitle": "Kuliko chombo chochote kabla yake",
+        "title": "Karibu Zaidi Na Jua",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Ni Parker Solar Probe ya NASA, iliyorushwa mwaka elfu mbili kumi na nane. Je, ilistahimilije joto?",
+      "visual": {
+        "bgQuery": "rocket launch",
+        "items": [
+          {
+            "cue": "NASA",
+            "icon": "🛰️",
+            "text": "Chombo cha NASA"
+          },
+          {
+            "cue": "iliyorushwa",
+            "icon": "🚀",
+            "text": "Kilirushwa mwaka 2018"
+          },
+          {
+            "cue": "ilistahimilije",
+            "icon": "🔥",
+            "text": "Kilistahimilije joto?"
+          }
+        ],
+        "title": "Parker Solar Probe",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Ilipita takriban kilomita milioni sita na laki moja kutoka uso wa Jua. Haijawahi kutokea kabla.",
+      "visual": {
+        "bgQuery": "solar flare",
+        "label": "milioni za kilomita kutoka uso wa Jua",
+        "sub": "Karibu kuliko chombo chochote cha binadamu",
+        "type": "stat",
+        "value": "6.1"
+      }
+    },
+    {
+      "say": "Na kasi yake? Takriban kilomita laki sita na elfu tisini na mbili kwa saa. Rekodi nyingine!",
+      "visual": {
+        "bgQuery": "star trails",
+        "label": "kilomita kwa saa",
+        "sub": "Rekodi ya kasi ya chombo cha binadamu",
+        "type": "stat",
+        "value": "692,000"
+      }
+    },
+    {
+      "say": "Sasa fikiria mafuta ya moto yakiruka kutoka kwenye kikaango. Unachukua mfuniko na kujikinga nyuma yake.",
+      "visual": {
+        "bgQuery": "frying pan",
+        "items": [
+          {
+            "cue": "mafuta",
+            "icon": "🍳",
+            "text": "Mafuta ya moto yanaruka"
+          },
+          {
+            "cue": "mfuniko",
+            "icon": "✋",
+            "text": "Unachukua mfuniko"
