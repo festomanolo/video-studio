@@ -92,6 +92,7 @@ export const check = (id) => {
       const env = envAt(c, t), board = boardAt(c, t, env), boxes = [], sig = [c.cards.filter((x) => x.t <= t).at(-1)?.text ?? ''];
       const card = c.cards.filter((x) => t >= x.t).at(-1); if (card?.text) sig.push(fillText(card.text, env));
       for (const b of board) {
+        if (b.pulse > 0.05) sig.push(`p${b.pulse.toFixed(1)}`);
         const d = b.def, count = d.repeat === undefined ? 1 : Math.round(num(d.repeat, { ...env, i: 0 }));
         for (let i = 0; i < count; i++) {
           const e = { ...env, i };
