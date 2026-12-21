@@ -13,3 +13,19 @@
   },
   "palette": {
     "accent": "#E9C46A",
+    "accent2": "#52B788"
+  },
+  "scenes": [
+    {
+      "say": "One of the world's most famous songs began with two men and a guitar.",
+      "visual": {
+        "bgQuery": "acoustic guitar",
+        "fx": {
+          "name": "snow",
+          "opacity": 0.5
+        },
+        "kicker": "HIDDEN HISTORY",
+        "subtitle": "The first Silent Night",
+        "title": "Two Men and a Guitar",
+        "type": "title"
+      }
