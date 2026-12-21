@@ -171,58 +171,6 @@
     "type": "lesson",
     "clear": true,
     "card": "",
-    "objects": {
-     "lamps": {
-      "type": "prop",
-      "kind": "bulb",
-      "repeat": 4,
-      "x": "(i-1.5)*sp+off",
-      "y": 2,
-      "size": 1.45,
-      "level": "mod(floor((n+0.001)/2^(3-i)),2)"
-     },
-     "v1": {
-      "type": "label",
-      "x": "1.5*sp+off",
-      "y": 0.2,
-      "text": "1",
-      "cue": "One#2",
-      "color": "softteal",
-      "size": 0.8
-     },
-     "v2": {
-      "type": "label",
-      "x": "0.5*sp+off",
-      "y": 0.2,
-      "text": "2",
-      "cue": "Two",
-      "color": "softteal",
-      "size": 0.8
-     },
-     "v4": {
-      "type": "label",
-      "x": "-0.5*sp+off",
-      "y": 0.2,
-      "text": "4",
-      "cue": "Four#2",
-      "color": "softteal",
-      "size": 0.8
-     },
-     "v8": {
-      "type": "label",
-      "x": "-1.5*sp+off",
-      "y": 0.2,
-      "text": "8",
-      "cue": "Eight",
-      "color": "softteal",
-      "size": 0.8
-     },
-     "me": {
-      "type": "mascot",
-      "x": -3.6,
-      "y": -5.2
-     }
-    },
     "do": [
      {
       "cue": "double",
@@ -236,6 +184,64 @@
        "v8"
       ]
      }
+    ],
+    "objects": [
+     {
+      "id": "lamps",
+      "type": "prop",
+      "kind": "bulb",
+      "repeat": 4,
+      "x": "(i-1.5)*sp+off",
+      "y": 2,
+      "size": 1.45,
+      "level": "mod(floor((n+0.001)/2^(3-i)),2)"
+     },
+     {
+      "id": "v1",
+      "type": "label",
+      "x": "1.5*sp+off",
+      "y": 0.2,
+      "text": "1",
+      "cue": "One#2",
+      "color": "softteal",
+      "size": 0.8
+     },
+     {
+      "id": "v2",
+      "type": "label",
+      "x": "0.5*sp+off",
+      "y": 0.2,
+      "text": "2",
+      "cue": "Two",
+      "color": "softteal",
+      "size": 0.8
+     },
+     {
+      "id": "v4",
+      "type": "label",
+      "x": "-0.5*sp+off",
+      "y": 0.2,
+      "text": "4",
+      "cue": "Four#2",
+      "color": "softteal",
+      "size": 0.8
+     },
+     {
+      "id": "v8",
+      "type": "label",
+      "x": "-1.5*sp+off",
+      "y": 0.2,
+      "text": "8",
+      "cue": "Eight",
+      "color": "softteal",
+      "size": 0.8
+     },
+     {
+      "id": "me",
+      "type": "mascot",
+      "x": -3.6,
+      "y": -5.2
+     }
     ]
    }
   },
@@ -244,17 +250,6 @@
    "visual": {
     "type": "lesson",
     "card": "",
-    "objects": {
-     "sum": {
-      "type": "label",
-      "x": 0,
-      "y": -3.2,
-      "text": "{{floor(n+0.001)}}",
-      "cue": "Eight",
-      "color": "amber",
-      "size": 1.7
-     }
-    },
     "do": [
      {
       "cue": "Eight",
@@ -302,6 +297,18 @@
        "me",
        "sum"
       ]
+     }
+    ],
+    "objects": [
+     {
+      "id": "sum",
+      "type": "label",
+      "x": 0,
+      "y": -3.2,
+      "text": "{{floor(n+0.001)}}",
+      "cue": "Eight",
+      "color": "amber",
+      "size": 1.7
      }
     ]
    }
