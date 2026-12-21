@@ -8,6 +8,7 @@ AI videos made from React frames, narrated in the owner's cloned voice. Two outp
 **explainer** (the owner's talking video avatar teaches tech/programming) and **trend** (faceless viral formats for growth accounts).
 
 To make a video, follow `.claude/skills/make-video/SKILL.md`, unless the content fits a skill engine better (below).
+For a **visual lesson** (animated maths/science concept for Scholar's Sphere students) follow `.claude/skills/visual-lesson/SKILL.md`.
 
 ## Skill engines and craft layers (`skills.json`)
 
