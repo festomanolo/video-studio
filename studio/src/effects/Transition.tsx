@@ -93,6 +93,7 @@ export const SceneFrame: React.FC<{ kind: TransitionKind; calm: boolean; childre
   const { frame, fps, dur, scene } = useScene();
   const { layout } = useStudio();
   const k = calm ? 0.5 : 1;
+  const toon = scene.visual.type === 'toon'; // full frame with its own 3D camera: no drift that would show its edges
   const p = prog(frame, 0, kind === 'whip' ? 8 : 13, E.out);
   let tx = 0;
   let ty = 0;
