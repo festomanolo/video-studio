@@ -59,3 +59,24 @@
     },
     {
       "say": "You might expect a dog to give up. Hachiko kept waiting.",
+      "visual": {
+        "bgQuery": "dog waiting",
+        "label": "GIVE UP?",
+        "text": "He kept waiting",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The seasons turned, the years piled up, and his wait lasted until nineteen thirty five.",
+      "visual": {
+        "bgQuery": "falling autumn leaves",
+        "label": "1925 – 1935",
+        "text": "About 9 to 10 years",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Today, at Shibuya, a bronze statue remembers the dog who would not stop waiting.",
+      "visual": {
+        "bgQuery": "Hachiko statue",
+        "label": "TODAY",
