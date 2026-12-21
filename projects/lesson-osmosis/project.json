@@ -57,3 +57,23 @@
      { "id": "start", "type": "line", "x1": -4.3, "y1": 0.6, "x2": 4.3, "y2": 0.6, "color": "grey", "width": 4, "dash": true, "cue": "level" },
      { "id": "tank", "type": "poly", "x": 0, "y": 0, "points": [[-4.4, 2.6], [-4.4, -4.4], [4.4, -4.4], [4.4, 2.6]], "open": true, "width": 9 },
      { "id": "wall", "type": "rect", "repeat": 7, "x": 0, "y": "-4.1+i", "w": 0.22, "h": 0.6, "r": 0.05, "fill": "purple", "width": 3 },
+     { "id": "raft", "type": "rect", "x": 2.2, "y": "0.7+k", "w": 1.7, "h": 0.2, "fill": "#B98555", "width": 4 },
+     { "id": "me", "type": "mascot", "x": 2.2, "y": "0.8+k", "size": 0.95 },
+     { "id": "sl", "type": "label", "x": -2.2, "y": -5, "text": "pure water", "color": "softblue", "size": 0.5, "cue": "Pure" },
+     { "id": "sr", "type": "label", "x": 2.2, "y": -5, "text": "sugar water", "color": "amber", "size": 0.5, "cue": "Sugar" }
+    ]
+   }
+  },
+  {
+   "say": "Now look closer. The wall has tiny holes. Small water molecules fit through. Big sugar molecules do not.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "set": { "k": 0, "me.mood": "calm" }, "over": 0.7 },
+     { "cue": "wall", "card": "The wall has tiny holes", "pulse": ["wall"] },
+     { "cue": "water", "set": { "u": 0.75 }, "until": "through" },
+     { "cue": "Big", "set": { "u": 0 }, "over": 0.9 },
+     { "cue": "sugar", "set": { "b": 1 }, "over": 0.7, "card": "[blue:water] fits, [deepamber:sugar] does not" },
+     { "cue": "not", "set": { "b": 0 }, "over": 0.6 }
+    ],
+    "objects": [
