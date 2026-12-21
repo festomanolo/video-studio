@@ -43,7 +43,7 @@ export const isKeyWord = (text: string) => {
  *  - "clean": explainer style. A calm line, the spoken word highlighted.
  *  - "toon": cartoon scenes. Two words at a time in condensed caps with an ink stroke; key words in yellow.
  */
-export const Captions: React.FC<{ variant: 'pop' | 'clean'; y: number; maxWidth: number; left?: number }> = ({ variant, y, maxWidth, left }) => {
+export const Captions: React.FC<{ variant: 'pop' | 'clean' | 'toon'; y: number; maxWidth: number; left?: number }> = ({ variant, y, maxWidth, left }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const { timeline, theme, layout } = useStudio();
