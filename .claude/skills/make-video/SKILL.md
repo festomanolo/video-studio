@@ -134,6 +134,28 @@ Product screenshots live in `/Volumes/MacX/Ads/<product>/` (env `VS_ADS_DIR`), s
 - `toon`: a directed cartoon scene, see "Cartoon episodes" below
 - `captions`: nothing but the background + captions (story narration)
 
+### Cartoon episodes (`toon` scenes)
+Cel-shaded 3D cartoon: chunky people with ink outlines, crowds, sets, film cuts on the narrator's words (style reference the owner chose, Dec 2026). **For the faceless channel only** (stories, history, myths, "what if"), never the owner's `_festomanolo` videos. Use `"mode": "trend"`, `"photos": false`, no `backgroundQuery`, and make **every** scene `toon`: don't mix with cards or photos. Example: `projects/toon-dancing-plague-1518`. Vertical for Reels/Shorts, `landscape` for long YouTube episodes.
+
+```jsonc
+{ "say": "So the city asked its doctors. Their answer? More dancing.",
+  "visual": { "type": "toon", "set": "hall", "time": "day", "label": "Strasbourg, 1518",
+    "cast": [ { "id": "mayor", "look": "merchant", "at": [-0.75, 0], "face": "doc", "act": "think" },
+              { "id": "doc", "look": "scholar", "at": [0.75, 0], "face": "mayor", "act": "talk", "hold": "scroll" } ],
+    "crowd": { "count": 40, "act": "look", "mood": "scared" },
+    "props": [ { "kind": "table", "at": [2, -1] }, { "kind": "books", "at": [2, -1], "y": 0.85 } ],
+    "shots": [ { "cam": "medium" }, { "cue": "Their", "cam": "close", "focus": "doc" },
+               { "cue": "More", "cam": "close", "focus": "mayor", "do": { "mayor": "scared" } } ] } }
+```
+- `set`: gate castle street room hall church field forest city sea harbor desert temple ice cave camp tavern lab. `city` is an aerial model (no people). `time`: day dawn dusk night grey. `weather`: snow rain ash embers confetti. `era` (who fills crowds): medieval ancient egypt modern; set `modern` for anything after about 1800.
+- `cast` (1-4 people): `look`: traveller king queen pope bishop monk nun knight templar guard merchant doctor scholar peasant woman man child roman senator greek pharaoh egyptian viking sailor captain soldier explorer polar scientist gentleman sultan worker. `traveller` is the channel's own guide: use him to open, ask the question or close. `outfit` overrides colours and pieces ({"top": "#2f5d9b", "hat": "crown", "beard": "#333333", "skin": "#7b4a2d"}). `at` = [x, z] in metres, x -3..3 (vertical: -1.2..1.2), z 0 is the front. `to` = walks there during the scene. `face`: camera left right away, degrees, or another id.
+- `act`: idle walk run talk cheer point scared angry think pray work fight give read wave kneel sit lie look laugh dance. Only the person speaking gets `talk` (lip-synced to the narrator). `mood`: calm happy sad angry scared smug. `hold`: torch sword spear book scroll coin cup candle cross lantern telescope hammer bag flag shield key staff axe.
+- `crowd`: count up to 140, optional `look` (one look for all: `guard`, `templar`), `act`, `mood`, `face` (away = towards the set), `hold` + `holdShare` 0..1.
+- `props`: table chair throne barrel crate bed chest candles fire tree pine rock cart ship tent cross bell statue well books gold cannon house tower hay gears globe sarcophagus banner map telescope pot rat column skull cake computer rocket planet coffin loom letter lantern; `at`, `y` (height; a table top is 0.85), `size`, `face` in degrees. Focus a prop with `"cam": "insert", "focus": "<id or kind>"`.
+- `shots`: `cue` = start of a word in `say`; the camera cuts there. `cam`: establish wide medium close extreme low top over crane orbit push pull track insert. `focus` = id. `do` / `mood` change someone from that shot on; `shake` for impacts.
+- **Direct it like a film**: 2-3 shots per scene, a cut every 2-4 s, never the same `cam` twice in a row; open wide or on a crane, then faces for reactions, an insert for the object being named. Every line must be *acted*: show what the words say. Change `set` or `time` at least every second scene. One gag or reaction shot every 15 s.
+- History stays true: the staging is illustrative, but names, dates and numbers come only from the facts given, and debated points are said to be debated. Violence and death stay bloodless.
+
 ### Effects and sound (automatic)
 Every video gets these with no extra fields:
 - **Cut transitions**: one per scene, never the same twice in a row, each with its own swoosh. Explainers use calm push, slide, zoom and wipe; trend videos use whip with motion lines, zoom-through, flash and wipe.
