@@ -1,0 +1,296 @@
+{
+  "caption": "On Christmas Eve 2024, a spacecraft flew closer to the Sun than ever before. #ParkerSolarProbe #NASA #TheSun #SpaceFacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12241930-the-probe-that-flew",
+  "mode": "explainer",
+  "music": {
+    "query": "epic ambient space",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "On Christmas Eve twenty twenty-four, a spacecraft flew closer to the Sun than ever.",
+      "visual": {
+        "bgQuery": "sun surface",
+        "kicker": "CHRISTMAS EVE 2024",
+        "subtitle": "Than any spacecraft before",
+        "title": "Closer To The Sun",
+        "type": "title"
+      }
+    },
+    {
+      "say": "NASA's Parker Solar Probe launched in twenty eighteen. So how did it survive the heat?",
+      "visual": {
+        "bgQuery": "rocket launch",
+        "items": [
+          {
+            "cue": "NASA",
+            "icon": "🛰️",
+            "text": "A NASA spacecraft"
+          },
+          {
+            "cue": "launched",
+            "icon": "🚀",
+            "text": "Launched in 2018"
+          },
+          {
+            "cue": "how",
+            "icon": "🔥",
+            "text": "How did it survive?"
+          }
+        ],
+        "title": "Parker Solar Probe",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "It passed about six point one million kilometres from the surface. Nothing human-made had come closer.",
+      "visual": {
+        "bgQuery": "solar flare",
+        "label": "million kilometres from the Sun's surface",
+        "sub": "Closer than anything humans had built",
+        "type": "stat",
+        "value": "6.1"
+      }
+    },
+    {
+      "say": "And its speed? About six hundred ninety-two thousand kilometres an hour, another record.",
+      "visual": {
+        "bgQuery": "star trails",
+        "label": "kilometres per hour",
+        "sub": "A speed record for a human-made object",
+        "type": "stat",
+        "value": "692,000"
+      }
+    },
+    {
+      "say": "Now picture hot oil spitting from a pan. You grab the lid and hide behind it.",
+      "visual": {
+        "bgQuery": "frying pan",
+        "items": [
+          {
+            "cue": "oil",
+            "icon": "🍳",
+            "text": "Hot oil spits at you"
+          },
+          {
+            "cue": "lid",
+            "icon": "✋",
+            "text": "You grab the lid"
+          },
+          {
+            "cue": "hide",
+            "icon": "🛡️",
+            "text": "You stay safe behind it"
+          }
+        ],
+        "title": "Think Of Your Kitchen",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "The probe has its own lid: a carbon heat shield, about eleven centimetres thick.",
+      "visual": {
+        "bgQuery": "carbon fiber",
+        "label": "centimetres thick",
+        "sub": "A heat shield made of carbon material",
+        "type": "stat",
+        "value": "11"
+      }
+    },
+    {
+      "say": "The shield takes the Sun's heat, so the science tools hiding behind it stay protected.",
+      "visual": {
+        "bgQuery": "spacecraft",
+        "nodes": [
+          {
+            "cue": "shield",
+            "id": "shield",
+            "label": "Heat Shield",
+            "sub": "faces the danger"
+          },
+          {
+            "cue": "heat",
+            "id": "heat",
+            "label": "The Sun's Heat",
+            "sub": "held back here"
+          },
+          {
+            "cue": "tools",
+            "id": "tools",
+            "label": "Science Tools",
+            "sub": "protected behind it"
+          }
+        ],
+        "title": "One Shield In Between",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "With the right protection, we can explore places that seemed impossible. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "sunrise",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Explore The Impossible",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "On Christmas Eve 2024, NASA's Parker Solar Probe raced past the Sun and set two records at once.\nIts secret is a carbon shield about 11 centimetres thick.\nIf you could send a probe anywhere, where would it go?",
+    "card": {
+      "bottom": "A carbon shield about 11 centimetres thick kept it safe.",
+      "top": "This spacecraft flew closer to the Sun than ever"
+    },
+    "hashtags": [
+      "#ParkerSolarProbe",
+      "#NASA",
+      "#TheSun",
+      "#SpaceFacts",
+      "#SpaceExploration"
+    ],
+    "hook": "A spacecraft flew closer to the Sun than anything we've ever built. Why didn't the heat destroy it?",
+    "ytDescription": "On 24 December 2024, NASA's Parker Solar Probe passed about 6.1 million kilometres from the Sun's surface, protected by a carbon heat shield about 11 centimetres thick. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "Parker Solar Probe",
+      "closest spacecraft to the Sun",
+      "NASA Sun mission",
+      "fastest human-made object",
+      "heat shield explained",
+      "space facts"
+    ],
+    "ytTitle": "How Did This Spacecraft Survive Flying So Close to the Sun?"
+  },
+  "style": "glow",
+  "theme": "ember",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Mkesha wa Krismasi elfu mbili ishirini na nne, chombo cha anga kililikaribia Jua kuliko wakati wowote.",
+          "visual": {
+            "kicker": "MKESHA WA KRISMASI 2024",
+            "subtitle": "Kuliko chombo chochote kabla yake",
+            "title": "Karibu Zaidi Na Jua"
+          }
+        },
+        {
+          "say": "Ni Parker Solar Probe ya NASA, iliyorushwa mwaka elfu mbili kumi na nane. Je, ilistahimilije joto?",
+          "visual": {
+            "items": [
+              {
+                "cue": "NASA",
+                "icon": "🛰️",
+                "text": "Chombo cha NASA"
+              },
+              {
+                "cue": "iliyorushwa",
+                "icon": "🚀",
+                "text": "Kilirushwa mwaka 2018"
+              },
+              {
+                "cue": "ilistahimilije",
+                "icon": "🔥",
+                "text": "Kilistahimilije joto?"
+              }
+            ],
+            "title": "Parker Solar Probe"
+          }
+        },
+        {
+          "say": "Ilipita takriban kilomita milioni sita na laki moja kutoka uso wa Jua. Haijawahi kutokea kabla.",
+          "visual": {
+            "label": "milioni za kilomita kutoka uso wa Jua",
+            "sub": "Karibu kuliko chombo chochote cha binadamu"
+          }
+        },
+        {
+          "say": "Na kasi yake? Takriban kilomita laki sita na elfu tisini na mbili kwa saa. Rekodi nyingine!",
+          "visual": {
+            "label": "kilomita kwa saa",
+            "sub": "Rekodi ya kasi ya chombo cha binadamu"
+          }
+        },
+        {
+          "say": "Sasa fikiria mafuta ya moto yakiruka kutoka kwenye kikaango. Unachukua mfuniko na kujikinga nyuma yake.",
+          "visual": {
+            "items": [
+              {
+                "cue": "mafuta",
+                "icon": "🍳",
+                "text": "Mafuta ya moto yanaruka"
+              },
+              {
+                "cue": "mfuniko",
+                "icon": "✋",
+                "text": "Unachukua mfuniko"
+              },
+              {
+                "cue": "kujikinga",
+                "icon": "🛡️",
+                "text": "Unajikinga nyuma yake"
+              }
+            ],
+            "title": "Fikiria Jikoni Kwako"
+          }
+        },
+        {
+          "say": "Chombo nacho kina mfuniko wake: ngao ya kaboni, yenye unene wa takriban sentimita kumi na moja.",
+          "visual": {
+            "label": "sentimita za unene",
+            "sub": "Ngao ya joto ya kaboni"
+          }
+        },
+        {
+          "say": "Ngao hiyo inapokea joto la Jua, na vifaa vya kisayansi vilivyo nyuma yake vinabaki salama.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "ngao",
+                "id": "shield",
+                "label": "Ngao Ya Joto",
+                "sub": "inakabili hatari"
+              },
+              {
+                "cue": "joto",
+                "id": "heat",
+                "label": "Joto La Jua",
+                "sub": "linazuiwa hapa"
+              },
+              {
+                "cue": "vifaa",
+                "id": "tools",
+                "label": "Vifaa Vya Sayansi",
+                "sub": "viko salama nyuma"
+              }
+            ],
+            "title": "Ngao Moja Katikati"
+          }
+        },
+        {
+          "say": "Tukiwa na kinga sahihi, tunaweza kufika mahali palipoonekana hapafikiki. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Pasipofikika Panafikika"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Mkesha wa Krismasi 2024, Parker Solar Probe ya NASA ilipita karibu na Jua na kuweka rekodi mbili kwa mpigo.\nSiri yake ni ngao ya kaboni yenye unene wa takriban sentimita 11.\nKama ungeweza kutuma chombo popote, ungekituma wapi?",
+        "hashtags": [
+          "#ParkerSolarProbe",
+          "#NASA",
+          "#Jua",
+          "#Sayansi",
+          "#Teknolojia"
+        ],
+        "hook": "Chombo hiki kililikaribia Jua kuliko kingine chochote. Kwa nini joto halikukiharibu?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
