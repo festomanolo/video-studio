@@ -163,7 +163,9 @@ export const compileLesson = (tl: Pick<Timeline, 'scenes' | 'words'>): Compiled 
     const cueTime = (cue: string | undefined, fallback: number, end = false) => {
       if (!cue) return fallback;
       const [w, n] = cue.split('#');
-      const hits = words.filter((x) => norm(x.text).startsWith(norm(w)));
+      // The word itself if it is spoken ("one" is not "ones"), else words that start with it.
+      const exact = words.filter((x) => norm(x.text) === norm(w));
+      const hits = exact.length ? exact : words.filter((x) => norm(x.text).startsWith(norm(w)));
       const hit = hits[Number(n ?? 1) - 1];
       if (!hit) { out.problems.push(`${where}: cue "${cue}" is not spoken in "${scene.say ?? ''}"`); return fallback; }
       return end ? hit.end : hit.start;
