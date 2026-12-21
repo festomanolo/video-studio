@@ -1,0 +1,389 @@
+{
+ "id": "toon-dancing-plague-1518",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "theme": "ember",
+ "style": "cinematic",
+ "avatar": {
+  "style": "none"
+ },
+ "voice": {
+  "engine": "kokoro",
+  "speaker": "af_heart"
+ },
+ "photos": false,
+ "music": {
+  "query": "medieval lute",
+  "volume": 0.07
+ },
+ "publish": {
+  "skip": true
+ },
+ "caption": "In 1518 a whole city could not stop dancing. What do you think caused it?",
+ "scenes": [
+  {
+   "say": "In 1518, one woman started dancing in the street. And she could not stop.",
+   "visual": {
+    "type": "toon",
+    "set": "street",
+    "label": "Strasbourg, 1518",
+    "cast": [
+     {
+      "id": "frau",
+      "look": "woman",
+      "at": [
+       0,
+       0
+      ],
+      "act": "dance",
+      "mood": "scared"
+     }
+    ],
+    "crowd": {
+     "count": 26,
+     "act": "look",
+     "mood": "scared"
+    },
+    "shots": [
+     {
+      "cam": "push",
+      "focus": "frau"
+     },
+     {
+      "cue": "stop",
+      "cam": "close",
+      "focus": "frau"
+     }
+    ]
+   }
+  },
+  {
+   "say": "There was no music. She danced for days.",
+   "visual": {
+    "type": "toon",
+    "set": "street",
+    "time": "night",
+    "cast": [
+     {
+      "id": "frau",
+      "look": "woman",
+      "at": [
+       0,
+       0
+      ],
+      "act": "dance",
+      "mood": "sad"
+     },
+     {
+      "id": "guard",
+      "look": "guard",
+      "at": [
+       1.7,
+       -0.9
+      ],
+      "act": "think",
+      "hold": "torch",
+      "face": "frau"
+     }
+    ],
+    "shots": [
+     {
+      "cam": "orbit"
+     },
+     {
+      "cue": "days",
+      "cam": "low",
+      "focus": "frau"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Within a week, dozens had joined her. By August, up to four hundred people.",
+   "visual": {
+    "type": "toon",
+    "set": "street",
+    "cast": [
+     {
+      "id": "frau",
+      "look": "woman",
+      "at": [
+       0,
+       0
+      ],
+      "act": "dance",
+      "mood": "scared"
+     }
+    ],
+    "crowd": {
+     "count": 80,
+     "act": "dance",
+     "mood": "scared"
+    },
+    "shots": [
+     {
+      "cam": "crane"
+     },
+     {
+      "cue": "August",
+      "cam": "establish"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So the city asked its doctors. Their answer? Hot blood. The cure was more dancing.",
+   "visual": {
+    "type": "toon",
+    "set": "hall",
+    "cast": [
+     {
+      "id": "mayor",
+      "look": "king",
+      "outfit": {
+       "hat": "cap",
+       "hatColor": "#25233f"
+      },
+      "at": [
+       -0.75,
+       0
+      ],
+      "face": "doc",
+      "act": "think"
+     },
+     {
+      "id": "doc",
+      "look": "scholar",
+      "at": [
+       0.75,
+       0
+      ],
+      "face": "mayor",
+      "act": "talk",
+      "hold": "scroll"
+     }
+    ],
+    "shots": [
+     {
+      "cam": "medium"
+     },
+     {
+      "cue": "Their",
+      "cam": "close",
+      "focus": "doc"
+     },
+     {
+      "cue": "more",
+      "cam": "close",
+      "focus": "mayor",
+      "do": {
+       "mayor": "laugh"
+      },
+      "mood": {
+       "mayor": "smug"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "They built a stage, and even hired musicians. It only got worse.",
+   "visual": {
+    "type": "toon",
+    "set": "gate",
+    "cast": [
+     {
+      "id": "a",
+      "look": "merchant",
+      "at": [
+       -1.2,
+       0
+      ],
+      "act": "cheer"
+     },
+     {
+      "id": "b",
+      "look": "man",
+      "at": [
+       0,
+       0.2
+      ],
+      "act": "dance"
+     },
+     {
+      "id": "c",
+      "look": "woman",
+      "at": [
+       1.2,
+       0
+      ],
+      "act": "dance"
+     }
+    ],
+    "crowd": {
+     "count": 70,
+     "act": "dance"
+    },
+    "weather": "confetti",
+    "shots": [
+     {
+      "cam": "establish"
+     },
+     {
+      "cue": "musicians",
+      "cam": "medium"
+     },
+     {
+      "cue": "worse",
+      "cam": "close",
+      "focus": "b",
+      "mood": {
+       "b": "scared"
+      },
+      "shake": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "In the end, the dancers were taken to a shrine to pray. And slowly, it faded.",
+   "visual": {
+    "type": "toon",
+    "set": "church",
+    "cast": [
+     {
+      "id": "frau",
+      "look": "woman",
+      "at": [
+       -0.6,
+       0
+      ],
+      "act": "pray",
+      "mood": "sad"
+     },
+     {
+      "id": "monk",
+      "look": "monk",
+      "at": [
+       0.7,
+       -0.3
+      ],
+      "act": "pray",
+      "hold": "candle"
+     }
+    ],
+    "crowd": {
+     "count": 24,
+     "act": "pray"
+    },
+    "props": [
+     {
+      "kind": "candles",
+      "at": [
+       1.7,
+       -0.9
+      ]
+     }
+    ],
+    "shots": [
+     {
+      "cam": "wide"
+     },
+     {
+      "cue": "slowly",
+      "cam": "insert",
+      "focus": "candles"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Was it stress? Bad bread? Historians still debate it.",
+   "visual": {
+    "type": "toon",
+    "set": "lab",
+    "time": "night",
+    "cast": [
+     {
+      "id": "guide",
+      "look": "traveller",
+      "at": [
+       0,
+       0
+      ],
+      "act": "talk"
+     }
+    ],
+    "props": [
+     {
+      "kind": "table",
+      "at": [
+       1.7,
+       -1.4
+      ]
+     },
+     {
+      "kind": "books",
+      "at": [
+       1.7,
+       -1.4
+      ],
+      "y": 0.85
+     }
+    ],
+    "shots": [
+     {
+      "cam": "medium",
+      "focus": "guide"
+     },
+     {
+      "cue": "Historians",
+      "cam": "extreme",
+      "focus": "guide",
+      "do": {
+       "guide": "think"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "So, what would make you dance until you dropped?",
+   "visual": {
+    "type": "toon",
+    "set": "sea",
+    "time": "dusk",
+    "cast": [
+     {
+      "id": "guide",
+      "look": "traveller",
+      "at": [
+       -0.5,
+       0
+      ],
+      "act": "point"
+     },
+     {
+      "id": "cap",
+      "look": "captain",
+      "at": [
+       0.8,
+       -0.1
+      ],
+      "act": "dance"
+     }
+    ],
+    "shots": [
+     {
+      "cam": "establish"
+     },
+     {
+      "cue": "dance",
+      "cam": "medium"
+     }
+    ]
+   }
+  }
+ ]
+}
