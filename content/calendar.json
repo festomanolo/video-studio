@@ -2222,6 +2222,8 @@
     {
       "channel": "tech",
       "date": "2026-12-24",
+      "engine": "studio",
+      "error": null,
       "facts": "NASA's Parker Solar Probe was launched in 2018. On 24 December 2024 it passed about 6.1 million kilometres from the Sun's surface, closer than any human-made object before. It was moving at about 692,000 kilometres per hour, a speed record for a human-made object. A heat shield made of carbon material, about 11 centimetres thick, protects its instruments. Inspiring idea: with the right protection, we can explore places that seemed impossible.",
       "format": "mind-blowing scale",
       "hook": "On Christmas Eve 2024, a spacecraft flew closer to the Sun than ever.",
