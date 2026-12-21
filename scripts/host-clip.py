@@ -21,3 +21,15 @@ SR, HOP, WIN = 16000, 160, 400
 
 def pcm(ff, path):
     raw = subprocess.run([ff, "-nostdin", "-v", "error", "-i", path, "-vn", "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], check=True, capture_output=True).stdout
+    return np.frombuffer(raw, np.float32).astype(np.float64)
+
+
+def spectra(x):
+    x = np.append(x[0], x[1:] - 0.97 * x[:-1])
+    n = 1 + max(0, (len(x) - WIN) // HOP)
+    f = np.stack([x[i * HOP : i * HOP + WIN] for i in range(n)]) * np.hamming(WIN)
+    p = np.abs(np.fft.rfft(f, 512)) ** 2
+    mel = np.linspace(2595 * np.log10(1 + 100 / 700), 2595 * np.log10(1 + 7000 / 700), 28)
+    b = np.floor(513 * 700 * (10 ** (mel / 2595) - 1) / SR).astype(int)
+    fb = np.zeros((26, 257))
+    for m in range(26):
