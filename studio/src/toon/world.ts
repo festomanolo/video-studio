@@ -97,7 +97,7 @@ export const buildSet = (b: Brush, name: SetName, seed: number, night: boolean):
         b.put('box', [13.5, 0.02, -10], [22, 0.1, 70], '#3f93b5', { pat: 'water', line: 0 });
         b.push().move(7.6, 0.6, -9).turn(0, -Math.PI / 2 + 0.12, 0).size(0.85); ship(b, 0); b.pop();
         for (let i = 0; i < 6; i++) b.put('cyl', [2.55, 0.4, 3 - i * 3.4], [0.34, 1.3, 0.34], DARK);
-        return { ...std, crowd: { hx: 2.2, z0: -2.4, z1: -13 }, view: [[1, 6, 13], [2.5, 1.6, -8]] };
+        return { ...std, box: [3.1, 99, 99], crowd: { hx: 2.2, z0: -2.4, z1: -13 }, view: [[1, 6, 13], [2.5, 1.6, -8]] };
       }
       b.push().move(0, 0, -31); tower(b, 0, 0, 2.2, 11, STONE, '#8a4a33'); b.pop();
       for (let i = 0; i < 4; i++) { const z = -4 - i * 6; b.put('cyl', [0, 5.6, z], [0.03, 7.6, 0.03], DARK, { rot: [0, 0, Math.PI / 2], line: 0.4 }); for (let k = 0; k < 7; k++) b.put('blade', [-2.7 + k * 0.9, 5.6, z], [0.45, 0.6, 0.02], pick(['#e4572e', '#f0b541', '#2f6f73', '#f4efe2'], k + i), { rot: [0, 0, Math.PI] }); }
