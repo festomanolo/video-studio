@@ -12,6 +12,9 @@ export type AvatarConfig = {
   style?: 'video' | 'none';
 };
 
+/** Any visual can carry `hostClip` (a Gemini clip of the owner saying this scene's line); the build adds `hostVideo`,
+ *  which replaces the scene's picture (components/HostClip.tsx). */
+
 /** Per-scene host override: put `"host": "<presentation>"` inside a scene's `visual`. */
 export type HostPresentation = 'full' | 'corner' | 'bubble' | 'closeup' | 'side' | 'hidden';
 
