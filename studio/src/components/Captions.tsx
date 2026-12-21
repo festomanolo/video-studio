@@ -48,7 +48,7 @@ export const Captions: React.FC<{ variant: 'pop' | 'clean' | 'toon'; y: number; 
   const { fps } = useVideoConfig();
   const { timeline, theme, layout } = useStudio();
   const t = frame / fps;
-  const pages = React.useMemo(() => paginate(timeline.words, variant === 'pop' ? 3 : 6), [timeline.words, variant]);
+  const pages = React.useMemo(() => paginate(timeline.words, variant === 'toon' ? 2 : variant === 'pop' ? 3 : 6), [timeline.words, variant]);
   const page = pages.find((p) => t >= p[0].start - 0.08 && t <= p[p.length - 1].end + 0.25);
   if (!page) return null;
   const pageStart = Math.round((page[0].start - 0.08) * fps);
