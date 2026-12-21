@@ -115,6 +115,11 @@ impl Voice {
         })
     }
 
+    /// The 10 s reference of the voice sample.
+    pub fn sample_wav(&self) -> &Path {
+        &self.ref_short
+    }
+
     fn chunk_key(&self, text: &str, s: &VoiceSettings) -> String {
         let mut settings = format!("{:?}|{}|{}|{}|{}", self.engine, s.timesteps, s.cfg, s.seed, s.clone);
         // Only non-default engines extend the key, so existing VoxCPM2 chunks stay cached.
