@@ -1845,7 +1845,7 @@
       "resume": null,
       "retryAfter": null,
       "slot": "21:00",
-      "status": "making",
+      "status": "ready",
       "topic": "Krakatoa, 1883: the explosion heard across an ocean",
       "tries": 0
     },
