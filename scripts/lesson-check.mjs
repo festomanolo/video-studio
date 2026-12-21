@@ -50,6 +50,9 @@ const extent = (d, env) => {
   }
 };
 
+/** Equal as data: the Rust build writes object keys in another order. */
+const same = (a, b) => (a && b && typeof a === 'object' && typeof b === 'object' ? Object.keys(a).length === Object.keys(b).length && Object.keys(a).every((k) => same(a[k], b[k])) : a === b);
+
 export const check = (id) => {
   const errors = new Set(), warns = new Set();
   const p = JSON.parse(fs.readFileSync(path.join(ROOT, 'projects', id, 'project.json'), 'utf8'));
