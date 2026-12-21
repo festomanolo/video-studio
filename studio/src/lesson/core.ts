@@ -76,3 +76,30 @@ export const compile = (src: string): Expr => {
   const pow = (): Expr => { const a = atom(); if (!eat('^')) return a; const b = unary(); return (e) => a(e) ** b(e); };
   const unary = (): Expr => { if (eat('-')) { const a = unary(); return (e) => -a(e); } eat('+'); return pow(); };
   const mul = bin(unary, { '*': (a, b) => a * b, '/': (a, b) => a / b });
+  const add = bin(mul, { '+': (a, b) => a + b, '-': (a, b) => a - b });
+  const cmp = bin(add, { '<': (a, b) => +(a < b), '>': (a, b) => +(a > b), '<=': (a, b) => +(a <= b), '>=': (a, b) => +(a >= b), '==': (a, b) => +(Math.abs(a - b) < 1e-9), '!=': (a, b) => +(Math.abs(a - b) >= 1e-9) });
+  const and = bin(cmp, { '&&': (a, b) => +(!!a && !!b) });
+  const or = bin(and, { '||': (a, b) => +(!!a || !!b) });
+  const e = or();
+  if (i < toks.length) fail(`unexpected "${toks[i]}"`);
+  cache.set(src, e);
+  return e;
+};
+
+export const num = (v: Num | undefined, env: Env, fallback = 0): number => (v === undefined ? fallback : typeof v === 'number' ? v : compile(v)(env));
+
+/** `{{expr}}` or `{{expr|2}}` (decimals) inside a text becomes its live value, with a real minus sign. */
+export const fillText = (s: string, env: Env) =>
+  s.replace(/\{\{(.+?)(?:\|(\d))?\}\}/g, (_, e, d) => {
+    const v = compile(e)(env);
+    const p = Number(d ?? 0);
+    return (Math.abs(v) < 0.5 / 10 ** p ? 0 : v).toFixed(p).replace('-', '−');
+  });
+
+// ---- What a scene may say (projects/<id>/project.json, visual.type = "lesson") ----
+
+export type Obj = { type: string; cue?: string; at?: number; z?: number; repeat?: Num; x?: Num; y?: Num; [prop: string]: unknown };
+export type Step = {
+  /** Spoken word this happens on ("sine", or "sine#2" for its second time). None: the scene start. */
+  cue?: string;
+  /** Seconds after the cue (may be negative). */
