@@ -33,3 +33,14 @@ def spectra(x):
     b = np.floor(513 * 700 * (10 ** (mel / 2595) - 1) / SR).astype(int)
     fb = np.zeros((26, 257))
     for m in range(26):
+        l, c, r = b[m], max(b[m + 1], b[m] + 1), max(b[m + 2], b[m + 1] + 2)
+        fb[m, l:c] = (np.arange(l, c) - l) / (c - l)
+        fb[m, c:r] = (r - np.arange(c, r)) / (r - c)
+    return p @ fb.T
+
+
+def speech(x):
+    """First and last speech frame. Short isolated noises after the line (room sounds) are ignored."""
+    r = np.array([np.sqrt(np.mean(x[i : i + WIN] ** 2)) for i in range(0, len(x) - WIN, HOP)])
+    v = r > max(np.percentile(r, 97) * 0.12, 10 ** (-42 / 20))
+    runs, i = [], 0
