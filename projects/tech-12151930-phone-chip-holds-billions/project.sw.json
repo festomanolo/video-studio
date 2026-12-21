@@ -98,3 +98,28 @@
         "items": [
           {
             "cue": "Picha",
+            "icon": "📷",
+            "text": "Picha zako"
+          },
+          {
+            "cue": "simu",
+            "icon": "📞",
+            "text": "Simu unazopiga"
+          },
+          {
+            "cue": "michezo",
+            "icon": "🎮",
+            "text": "Michezo yako"
+          }
+        ],
+        "title": "Yote Ni Kuwaka Na Kuzima",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Hatua rahisi, mara mabilioni, huzaa maajabu. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "city night lights",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Hatua Rahisi, Maajabu Makubwa",
+        "type": "outro"
