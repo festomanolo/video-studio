@@ -61,6 +61,9 @@ const video = async (id, tl, composition) => {
 };
 
 try {
+  fs.mkdirSync(path.join(pub, 'p'));
+  fs.cpSync(path.join(ROOT, 'studio/public/sfx'), path.join(pub, 'sfx'), { recursive: true });
+  for (const id of ids) fs.cpSync(path.join(ROOT, 'studio/public/p', id), path.join(pub, 'p', id), { recursive: true });
   serveUrl = await bundle({ entryPoint: path.join(ROOT, 'studio/src/index.ts'), publicDir: pub, rootDir: path.join(ROOT, 'studio') });
   browser = await openBrowser('chrome', { chromiumOptions: { gl: 'angle' } });
   const composition = await selectComposition({ serveUrl, id, puppeteerInstance: browser });
