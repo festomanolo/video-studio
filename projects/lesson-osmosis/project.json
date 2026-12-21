@@ -257,3 +257,23 @@
      { "cue": "water#2", "hide": ["sw"], "card": "[blue:water] moves in" },
      { "cue": "in#2", "set": { "me.mood": "happy" }, "pulse": ["me"] }
     ],
+    "objects": [
+     { "id": "ground", "type": "rect", "x": 0, "y": -2, "w": 10, "h": 7, "r": 0, "fill": "#C99A6B", "color": "brown" },
+     { "id": "root", "type": "line", "x1": -2.6, "y1": 1.5, "x2": -2.6, "y2": -4.6, "color": "#F3E3C3", "width": 44, "enter": "fade" },
+     { "id": "plant", "type": "prop", "kind": "plant", "x": -2.6, "y": 2.7, "size": 1.6 },
+     { "id": "cell", "type": "rect", "x": 0, "y": -1.6, "w": 4.8, "h": 3, "r": 0.7, "fill": "softgreen", "color": "green", "width": 9 },
+     { "id": "me", "type": "mascot", "x": 2.6, "y": 1.55 },
+     { "id": "cl", "type": "label", "x": 0, "y": -3.7, "text": "root cell", "color": "softgreen", "size": 0.5, "cue": "Root" },
+     { "id": "so", "type": "label", "x": 3.2, "y": 0.7, "text": "soil water", "color": "softblue", "size": 0.5, "cue": "Soil" },
+     { "id": "sw", "type": "prop", "kind": "drop", "repeat": 5, "x": "3.3+1.1*mod(i,2)", "y": "-0.3-0.65*i", "size": 0.45, "cue": "Soil" },
+     { "id": "few", "type": "dot", "x": 3.4, "y": -4.2, "r": 0.24, "color": "amber", "stroke": "ink", "cue": "little" },
+     { "id": "many", "type": "dot", "repeat": 6, "x": "-1.6+0.62*i+0.09*sin(t*95+i*77)", "y": "-1.6+0.85*(1-2*mod(i,2))+0.07*sin(t*120+i*131)", "r": 0.24, "color": "amber", "stroke": "ink", "cue": "more" },
+     { "id": "in", "type": "prop", "kind": "drop", "repeat": 5, "x": "mix(4.6,0.2,mod(t*0.35+i*0.4,1))", "y": "-0.5-0.55*i", "size": 0.45, "opacity": "min(1,min(mod(t*0.35+i*0.4,1),1-mod(t*0.35+i*0.4,1))*8)", "enter": "fade", "cue": "water#2" }
+    ]
+   }
+  },
+  {
+   "say": "Salt on a cut tomato pulls water out. Osmosis! Water moves to where it is less crowded.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
