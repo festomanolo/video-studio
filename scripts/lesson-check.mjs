@@ -64,3 +64,69 @@ export const check = (id) => {
     if (!(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < (q.options?.length ?? 0))) errors.add(`quiz ${i + 1}: answer is not one of the options`);
     if (new Set(q.options).size !== q.options?.length) errors.add(`quiz ${i + 1}: two options are the same`);
   }
+  if (!L.facts?.length) warns.add('lesson.facts is empty: write every number the lesson claims as an expression, e.g. "sin(30) == 0.5"');
+  for (const f of L.facts ?? []) { try { if (!compile(f)({})) errors.add(`fact is false: ${f}`); } catch (e) { errors.add(e.message); } }
+  if (p.scenes.some((s) => s.visual?.type !== 'lesson')) errors.add('every scene must be a lesson scene');
+  if (errors.size && p.scenes.some((s) => s.visual?.type !== 'lesson')) return { errors: [...errors], warns: [...warns] };
+
+  const built = path.join(ROOT, 'studio/public/p', id, 'timeline.json');
+  let tl = fakeTimeline(p), real = false;
+  if (fs.existsSync(built)) { const b = JSON.parse(fs.readFileSync(built, 'utf8')); if (JSON.stringify(b.scenes.map((s) => [s.say, s.visual])) === JSON.stringify(p.scenes.map((s) => [s.say, s.visual]))) { tl = b; real = true; } }
+  const c = compileLesson(tl);
+  c.problems.forEach((x) => errors.add(x));
+  if (!['class', 'lab', 'field'].includes(c.room)) errors.add(`unknown room ${c.room}`);
+  for (const o of c.insts) {
+    const who = `${o.id} (scene ${Number(o.key.split(':')[0]) + 1})`, need = NEED[o.def.type];
+    if (!need) { errors.add(`${who}: unknown type ${o.def.type}`); continue; }
+    need.filter((k) => o.def[k] === undefined).forEach((k) => errors.add(`${who}: ${o.def.type} needs ${k}`));
+    if (o.def.type === 'prop' && !KINDS.includes(o.def.kind)) errors.add(`${who}: no drawing called ${o.def.kind} (${KINDS.join(' ')})`);
+    for (const k of ['color', 'fill', 'stroke', 'negative']) if (typeof o.def[k] === 'string' && !COLOR.has(o.def[k]) && !/^#[0-9a-f]{3,8}$/i.test(o.def[k])) errors.add(`${who}: unknown colour ${o.def[k]}`);
+  }
+  if (errors.size) return { errors: [...errors], warns: [...warns] };
+
+  const end = tl.scenes.at(-1).end;
+  let last = '', since = 0;
+  for (let t = 0; t < end; t += 0.1) {
+    const sc = tl.scenes.findIndex((s) => t < s.end) + 1, at = `scene ${sc}, ${t.toFixed(1)} s`;
+    try {
+      const env = envAt(c, t), board = boardAt(c, t, env), boxes = [], sig = [c.cards.filter((x) => x.t <= t).at(-1)?.text ?? ''];
+      const card = c.cards.filter((x) => t >= x.t).at(-1); if (card?.text) sig.push(fillText(card.text, env));
+      for (const b of board) {
+        const d = b.def, count = d.repeat === undefined ? 1 : Math.round(num(d.repeat, { ...env, i: 0 }));
+        for (let i = 0; i < count; i++) {
+          const e = { ...env, i };
+          for (const [k, v] of Object.entries(d)) if (!WORDS.has(k) && (typeof v === 'number' || typeof v === 'string') && !Number.isFinite(num(v, e))) errors.add(`${at}: ${b.inst.id}.${k} is not a number`);
+          if (d.type === 'plot') for (const x of [num(d.from, e), num(d.to, e)]) if (!Number.isFinite(compile(d.fn)({ ...e, x }))) errors.add(`${at}: ${b.inst.id}.fn breaks at x = ${x}`);
+          if (num(d.opacity, e, 1) < 0.05 || num(d.scale, e, 1) < 0.05) continue;
+          const x = extent(d, e);
+          if (!x) continue;
+          sig.push(x.map((q) => q.toFixed(1)).join());
+          const zoomed = (env.zoom ?? 1) !== 1;
+          if (!zoomed && (x[0] < -BOARD.x - 0.05 || x[2] > BOARD.x + 0.05 || x[1] < -BOARD.y - 0.05 || x[3] > BOARD.y + 0.05)) warns.add(`scene ${sc}: ${b.inst.id} runs off the board`);
+          if (d.type === 'label' && b.left > 0.3 && b.age > 0.3) boxes.push([b.inst.id, x]);
+        }
+      }
+      for (let i = 0; i < boxes.length; i++) for (let j = i + 1; j < boxes.length; j++) {
+        const [a, p] = boxes[i], [b, q] = boxes[j];
+        const w = Math.min(p[2], q[2]) - Math.max(p[0], q[0]), h = Math.min(p[3], q[3]) - Math.max(p[1], q[1]);
+        if (w > 0.12 && h > 0.12) warns.add(`scene ${sc}: labels ${a} and ${b} overlap`);
+      }
+      const s = sig.join('|');
+      if (s !== last) { last = s; since = t; } else if (t - since > 3.5) { warns.add(`scene ${sc}: nothing moves for more than 3.5 s (from ${since.toFixed(1)} s)`); since = t; }
+    } catch (e) { errors.add(`${at}: ${e.message}`); break; }
+  }
+  return { errors: [...errors], warns: [...warns], seconds: end, real };
+};
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+  let bad = false;
+  for (const id of process.argv.slice(2)) {
+    let r;
+    try { r = check(id); } catch (e) { r = { errors: [e.message], warns: [] }; }
+    console.log(`${r.errors.length ? 'FAIL' : 'ok  '} ${id}${r.seconds ? `  ${r.seconds.toFixed(0)} s${r.real ? '' : ' (estimated)'}` : ''}`);
+    r.errors.forEach((e) => console.log(`  error: ${e}`));
+    r.warns.forEach((w) => console.log(`  look:  ${w}`));
+    bad ||= r.errors.length > 0;
+  }
+  process.exit(bad ? 1 : 0);
+}
