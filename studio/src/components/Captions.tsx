@@ -1,7 +1,7 @@
 import React from 'react';
 import { useCurrentFrame, useVideoConfig } from 'remotion';
 import { useStudio } from '../context';
-import { SANS } from '../fonts';
+import { CAPS, SANS } from '../fonts';
 import { E, prog, spr, SPR } from '../lib/anim';
 import type { Word } from '../types';
 
