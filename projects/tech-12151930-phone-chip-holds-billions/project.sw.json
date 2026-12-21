@@ -23,3 +23,28 @@
       "say": "Fikiria swichi ya taa ukutani: ama imewashwa, ama imezimwa.",
       "visual": {
         "bgQuery": "light switch",
+        "nodes": [
+          {
+            "cue": "imewashwa",
+            "id": "on",
+            "label": "Imewashwa",
+            "sub": "taa inawaka"
+          },
+          {
+            "cue": "imezimwa",
+            "id": "off",
+            "label": "Imezimwa",
+            "sub": "taa haiwaki"
+          }
+        ],
+        "title": "Kama Swichi Ya Taa",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Transistor ni swichi kama hiyo, ila ya umeme na ndogo sana.",
+      "visual": {
+        "bgQuery": "electronic components",
+        "items": [
+          {
+            "cue": "umeme",
