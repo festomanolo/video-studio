@@ -15,7 +15,8 @@ const req = createRequire(path.join(ROOT, 'studio/node_modules/@remotion/cli/pac
 const { bundle } = req('@remotion/bundler');
 const { renderMedia, renderStill, selectComposition, openBrowser } = req('@remotion/renderer');
 const ff = process.env.FFMPEG ?? '/Volumes/MacX/Apps/VoxCPM2/ffmpeg';
-const [id, ...rest] = process.argv.slice(2);
+const args = process.argv.slice(2), cut = args.findIndex((a) => a.startsWith('--'));
+const ids = cut < 0 ? args : args.slice(0, cut), rest = cut < 0 ? [] : args.slice(cut);
 const opt = (k, d) => { const i = rest.indexOf(`--${k}`); return i < 0 ? d : rest[i + 1]; };
 const stills = rest.includes('--stills');
 const scale = stills ? 0.33 : 2 / 3;
