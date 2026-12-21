@@ -39,3 +39,23 @@
         "type": "fact"
       }
     },
+    {
+      "say": "His place was Shibuya station, where trains pull in and people hurry past.",
+      "visual": {
+        "bgQuery": "train station platform",
+        "label": "THE PLACE",
+        "text": "Shibuya station",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "In nineteen twenty five, the waiting began. Train after train, his person did not appear.",
+      "visual": {
+        "bgQuery": "empty train platform",
+        "label": "1925",
+        "text": "The waiting begins",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "You might expect a dog to give up. Hachiko kept waiting.",
