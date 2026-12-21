@@ -123,3 +123,28 @@
         "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
         "title": "Hatua Rahisi, Maajabu Makubwa",
         "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kila moja inawaka au kuzima tu, kama swichi ya taa.\nMabilioni yakishirikiana unapata picha, simu na michezo.\nUnataka tufungue kifaa gani kingine?",
+    "hashtags": [
+      "#transistor",
+      "#simu",
+      "#teknolojia",
+      "#inavyofanyakazi",
+      "#jifunze"
+    ],
+    "hook": "Simu yako inaficha mabilioni ya swichi. Unadhani kila moja ni ndogo kiasi gani?"
+  },
+  "style": "tech",
+  "theme": "royal",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
