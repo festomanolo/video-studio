@@ -111,7 +111,18 @@ pub fn build(target: &str, engine: Engine, jobs: usize, offline: bool) -> Result
         .iter()
         .map(|s| s.say.clone().filter(|t| !t.trim().is_empty()))
         .collect();
-    let buffers = voice.narrate(&lines, &project.voice, jobs)?;
+    // Scenes with a Gemini clip of the owner bring their own speech (hostclip.rs).
+    let mut clips = Vec::new();
+    for s in &project.scenes {
+        clips.push(crate::hostclip::load(&s.visual, &paths.root, &paths.project_dir, &paths.cache, voice.sample_wav())?);
+    }
+    let spoken: Vec<Option<String>> = lines.iter().zip(&clips).map(|(l, c)| if c.is_some() { None } else { l.clone() }).collect();
+    let mut buffers = voice.narrate(&spoken, &project.voice, jobs)?;
+    for (b, c) in buffers.iter_mut().zip(&clips) {
+        if let Some(c) = c {
+            *b = Some(c.voice.clone());
+        }
+    }
 
     // 2. Scene timing from the speech lengths.
     const LEAD: f32 = 0.18;
