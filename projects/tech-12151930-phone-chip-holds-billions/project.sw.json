@@ -1,0 +1,25 @@
+{
+  "caption": "Your phone runs on billions of tiny on/off switches. #smartphone #transistor #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12151930-phone-chip-holds-billions-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "calm curious electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Ndani ya simu yako, mabilioni ya swichi ndogo huwaka na kuzima kila sekunde.",
+      "visual": {
+        "bgQuery": "phone in hand",
+        "kicker": "NDANI YA SIMU YAKO",
+        "subtitle": "Huwaka na kuzima kila sekunde",
+        "title": "Mabilioni Ya Swichi Ndogo",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Fikiria swichi ya taa ukutani: ama imewashwa, ama imezimwa.",
+      "visual": {
+        "bgQuery": "light switch",
