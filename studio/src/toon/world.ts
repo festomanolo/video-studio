@@ -101,7 +101,7 @@ export const buildSet = (b: Brush, name: SetName, seed: number, night: boolean):
       }
       b.push().move(0, 0, -31); tower(b, 0, 0, 2.2, 11, STONE, '#8a4a33'); b.pop();
       for (let i = 0; i < 4; i++) { const z = -4 - i * 6; b.put('cyl', [0, 5.6, z], [0.03, 7.6, 0.03], DARK, { rot: [0, 0, Math.PI / 2], line: 0.4 }); for (let k = 0; k < 7; k++) b.put('blade', [-2.7 + k * 0.9, 5.6, z], [0.45, 0.6, 0.02], pick(['#e4572e', '#f0b541', '#2f6f73', '#f4efe2'], k + i), { rot: [0, 0, Math.PI] }); }
-      return { ...std, crowd: { hx: 3.1, z0: -2.2, z1: -18, aisle: 0 }, view: [[0.6, 7.5, 12], [0, 1.6, -9]] };
+      return { ...std, box: [3.1, 99, 99], crowd: { hx: 3.1, z0: -2.2, z1: -18, aisle: 0 }, view: [[0.6, 7.5, 12], [0, 1.6, -9]] };
     }
     case 'room': case 'tavern': case 'lab': {
       const c = name === 'lab' ? '#c7d0c4' : name === 'tavern' ? '#b97a4a' : '#d8c39a';
