@@ -71,30 +71,6 @@
     "vars": {
      "g": 0.12
     },
-    "objects": {
-     "ground": {
-      "type": "rect",
-      "x": 0,
-      "y": -4.6,
-      "w": 10,
-      "h": 1.8,
-      "fill": "#B98555",
-      "color": "brown",
-      "r": 0
-     },
-     "tree": {
-      "type": "prop",
-      "kind": "tree",
-      "x": 0,
-      "y": "-3.75+0.86*g*4.4",
-      "size": "g*4.4"
-     },
-     "me": {
-      "type": "mascot",
-      "x": -3.7,
-      "y": -3.7
-     }
-    },
     "do": [
      {
       "cue": "tree",
@@ -119,6 +95,33 @@
        "ground"
       ]
      }
+    ],
+    "objects": [
+     {
+      "id": "ground",
+      "type": "rect",
+      "x": 0,
+      "y": -4.6,
+      "w": 10,
+      "h": 1.8,
+      "fill": "#B98555",
+      "color": "brown",
+      "r": 0
+     },
+     {
+      "id": "tree",
+      "type": "prop",
+      "kind": "tree",
+      "x": 0,
+      "y": "-3.75+0.86*g*4.4",
+      "size": "g*4.4"
+     },
+     {
+      "id": "me",
+      "type": "mascot",
+      "x": -3.7,
+      "y": -3.7
+     }
     ]
    }
   },
@@ -128,8 +131,20 @@
     "type": "lesson",
     "clear": true,
     "card": "The leaf is a kitchen",
-    "objects": {
-     "stem": {
+    "do": [
+     {
+      "cue": "kitchen",
+      "pulse": [
+       "leaf"
+      ],
+      "set": {
+       "me.mood": "happy"
+      }
+     }
+    ],
+    "objects": [
+     {
+      "id": "stem",
       "type": "line",
       "x1": 0,
       "y1": -2.6,
@@ -139,14 +154,16 @@
       "width": 22,
       "enter": "fade"
      },
-     "leaf": {
+     {
+      "id": "leaf",
       "type": "prop",
       "kind": "leaf",
       "x": 0,
       "y": -0.2,
       "size": 3.3
      },
-     "me": {
+     {
+      "id": "me",
       "type": "mascot",
       "x": 3.9,
       "y": -5.3
