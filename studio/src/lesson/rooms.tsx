@@ -56,12 +56,11 @@ const Lab = () => (
 const Field = () => (
   <>
     <rect width={1080} height={1920} fill="#CDEAF3" />
-    <path d="M0 1500 L300 1120 Q360 1060 430 1120 L780 1500 Z" fill="#9DB7C9" transform="translate(300 60)" /><path d="M560 1240 L660 1118 Q664 1112 700 1140 L770 1240 L730 1220 L690 1250 L650 1218 L610 1252 Z" fill="#fff" />
     <SphereBadge />
     <g transform="translate(470 100)"><path d="M-92 44 A40 40 0 0 1 -80 -28 A56 56 0 0 1 24 -46 A44 44 0 0 1 90 -4 A28 28 0 0 1 82 44 Z" fill="#fff" {...S} /></g>
     <g transform="translate(760 70) scale(.72)"><path d="M-92 44 A40 40 0 0 1 -80 -28 A56 56 0 0 1 24 -46 A44 44 0 0 1 90 -4 A28 28 0 0 1 82 44 Z" fill="#fff" {...S} /></g>
     <g transform="translate(972 96)">{Array.from({ length: 10 }, (_, i) => <path key={i} d="M0 -72 L0 -88" transform={`rotate(${i * 36})`} stroke="#F5A81C" strokeWidth={10} strokeLinecap="round" />)}<circle r={56} fill="#FFD25E" {...S} /></g>
-    <path d="M0 1600 Q280 1540 560 1600 T1080 1590 L1080 1920 L0 1920 Z" fill="#8CC98B" {...S} />
+    <path d="M0 1570 Q280 1530 560 1575 T1080 1560 L1080 1920 L0 1920 Z" fill="#8CC98B" {...S} />
     <path d="M0 1740 Q300 1690 620 1745 T1080 1735 L1080 1920 L0 1920 Z" fill="#6DB56F" />
     {[60, 210, 860, 1010].map((x, i) => <path key={x} d="M0 0 C-6 -22 -16 -32 -24 -38 M0 0 C0 -26 2 -40 4 -50 M0 0 C8 -20 18 -28 26 -32" transform={`translate(${x} ${1770 + (i % 2) * 70})`} fill="none" stroke="#3E9B57" strokeWidth={8} strokeLinecap="round" />)}
   </>
