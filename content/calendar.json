@@ -2319,7 +2319,7 @@
       "slot": "07:30",
       "status": "planned",
       "topic": "Quiz recap: this week's everyday tech magic",
-      "topic": "Quiz recap: this week's everyday tech magic"
+      "retryAfter": 1798081200.0
     },
     {
       "channel": "tech",
