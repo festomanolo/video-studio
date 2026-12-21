@@ -102,3 +102,107 @@
     },
     {
       "say": "But here is the catch: it can sound sure and be wrong.",
+      "visual": {
+        "bgQuery": "warning sign",
+        "kicker": "THE CATCH",
+        "subtitle": "A confident voice is not proof",
+        "title": "Sure, But Wrong",
+        "type": "title"
+      }
+    },
+    {
+      "say": "So when it matters, check the facts somewhere you trust.",
+      "visual": {
+        "bgQuery": "magnifying glass",
+        "items": [
+          {
+            "cue": "matters",
+            "icon": "🤔",
+            "text": "Does this answer matter?"
+          },
+          {
+            "cue": "check",
+            "icon": "🔍",
+            "text": "Check the facts"
+          },
+          {
+            "cue": "trust",
+            "icon": "✅",
+            "text": "Use a source you trust"
+          }
+        ],
+        "title": "Check The Facts",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "You are still the judge. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "person thinking",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "You Are The Judge",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "A chatbot predicts the next word, after training on huge amounts of text.\nThat can be really helpful, but it isn't always right, so check the facts.\nHas AI ever told you something wrong with total confidence?",
+    "card": {
+      "bottom": "It predicts the next word, and it can sound sure while being wrong.",
+      "top": "AI doesn't know answers. So what is it actually doing?"
+    },
+    "hashtags": [
+      "#AIchatbots",
+      "#artificialintelligence",
+      "#howitworks",
+      "#techexplained",
+      "#everydaytech"
+    ],
+    "hook": "AI can sound completely sure and still be wrong. Here is what it is really doing.",
+    "ytDescription": "A simple look at how AI chatbots build a reply one word at a time, and why you should check the facts. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "how ai chatbots work",
+      "ai explained simply",
+      "next word prediction",
+      "can ai be wrong",
+      "tech for beginners"
+    ],
+    "ytTitle": "AI Doesn't Know Answers. It Predicts the Next Word"
+  },
+  "style": "tech",
+  "theme": "neon",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "AI haijui majibu. Inakisia neno linalofuata, vizuri sana sana.",
+          "visual": {
+            "kicker": "AI INAVYOFIKIRI",
+            "subtitle": "Inakisia neno linalofuata",
+            "title": "AI Haijui Majibu"
+          }
+        },
+        {
+          "say": "Sasa, kama inakisia tu, inakupaje jibu zima linaloeleweka?",
+          "visual": {
+            "kicker": "FUMBO KUBWA",
+            "subtitle": "Lakini unapata jibu linaloeleweka",
+            "title": "Inakisia Tu?"
+          }
+        },
+        {
+          "say": "Ni kama kibodi ya simu yako inavyokupendekezea neno linalofuata.",
+          "visual": {
+            "items": [
+              {
+                "cue": "kama",
+                "icon": "⌨️",
+                "text": "Unaandika maneno machache"
+              },
+              {
+                "cue": "inavyokupendekezea",
+                "icon": "💡",
+                "text": "Simu inapendekeza linalofuata"
+              }
+            ],
+            "title": "Kama Kibodi Yako"
