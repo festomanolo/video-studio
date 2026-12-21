@@ -76,8 +76,3 @@ try {
   fs.rmSync(pub, { recursive: true, force: true });
   if (serveUrl) fs.rmSync(serveUrl, { recursive: true, force: true });
 }
-if (stills) {
-  const cols = Math.min(8, times.length);
-  execFileSync(ff, ['-v', 'error', '-y', '-i', path.join(out, '%02d.jpg'), '-vf', `tile=${cols}x${Math.ceil(times.length / cols)}:padding=6`, '-frames:v', '1', '-update', '1', path.join(out, 'sheet.jpg')]);
-  console.log(path.join(out, 'sheet.jpg'), times.map((t) => t.toFixed(1)).join(' '));
-}
