@@ -551,6 +551,65 @@
        "far"
       ]
      }
+    ],
+    "objects": [
+     {
+      "id": "flat",
+      "type": "ruler",
+      "cue": "How#2",
+      "x": 0.7,
+      "y": -4.1,
+      "min": -1,
+      "max": 1,
+      "step": 0.5,
+      "unit": 2.8,
+      "value": "cos(a)",
+      "dir": "right",
+      "w": 0.6,
+      "fill": "softblue"
+     },
+     {
+      "id": "f0",
+      "type": "label",
+      "x": 0.7,
+      "y": -4.95,
+      "text": "0",
+      "cue": "far",
+      "color": "ink",
+      "style": "plain"
+     },
+     {
+      "id": "f1",
+      "type": "label",
+      "x": 3.5,
+      "y": -4.95,
+      "text": "1",
+      "cue": "far",
+      "color": "ink",
+      "style": "plain"
+     },
+     {
+      "id": "fm",
+      "type": "label",
+      "x": -2.1,
+      "y": -4.95,
+      "text": "−1",
+      "cue": "far",
+      "color": "ink",
+      "style": "plain"
+     },
+     {
+      "id": "far",
+      "type": "rect",
+      "cue": "different",
+      "x": 0.7,
+      "y": "2.8*sin(a)",
+      "w": "2.8*cos(a)",
+      "h": 0.3,
+      "align": "left",
+      "fill": "blue",
+      "enter": "fade"
+     }
     ]
    }
   },
@@ -558,48 +617,6 @@
    "say": "At sixty degrees, you are half way across. So cosine of sixty is one half.",
    "visual": {
     "type": "lesson",
-    "objects": {
-     "drop": {
-      "type": "line",
-      "cue": "half",
-      "x1": "0.7+3*cos(a)",
-      "y1": "3*sin(a)-0.15",
-      "x2": "0.7+3*cos(a)",
-      "y2": -3.75,
-      "color": "blue",
-      "dash": true,
-      "head": "end"
-     },
-     "deg2": {
-      "type": "label",
-      "x": 2.65,
-      "y": 0.75,
-      "text": "{{a}}°",
-      "cue": "sixty",
-      "color": "softteal",
-      "size": 0.5
-     },
-     "path2": {
-      "type": "arc",
-      "cue": "sixty",
-      "x": 0.7,
-      "y": 0,
-      "r": 3,
-      "from": 0,
-      "to": "a",
-      "color": "teal",
-      "width": 12
-     },
-     "ch": {
-      "type": "label",
-      "x": 1.45,
-      "y": 1.5,
-      "text": "{1/2}",
-      "cue": "half#2",
-      "color": "softblue",
-      "size": 0.9
-     }
-    },
     "do": [
      {
       "cue": "sixty",
@@ -615,6 +632,52 @@
        "me"
       ]
      }
+    ],
+    "objects": [
+     {
+      "id": "drop",
+      "type": "line",
+      "cue": "half",
+      "x1": "0.7+2.8*cos(a)",
+      "y1": "2.8*sin(a)-0.15",
+      "x2": "0.7+2.8*cos(a)",
+      "y2": -3.75,
+      "color": "blue",
+      "dash": true,
+      "head": "end"
+     },
+     {
+      "id": "deg2",
+      "type": "label",
+      "x": 1.95,
+      "y": 0.6,
+      "text": "{{a}}°",
+      "cue": "sixty",
+      "color": "softteal",
+      "size": 0.5
+     },
+     {
+      "id": "path2",
+      "type": "arc",
+      "cue": "sixty",
+      "x": 0.7,
+      "y": 0,
+      "r": 2.8,
+      "from": 0,
+      "to": "a",
+      "color": "teal",
+      "width": 12
+     },
+     {
+      "id": "ch",
+      "type": "label",
+      "x": 1.45,
+      "y": 1.5,
+      "text": "{1/2}",
+      "cue": "half#2",
+      "color": "softblue",
+      "size": 0.9
+     }
     ]
    }
   },
@@ -626,67 +689,6 @@
     "card": "",
     "vars": {
      "b": 0
-    },
-    "objects": {
-     "w": {
-      "type": "circle",
-      "x": -3,
-      "y": 0.6,
-      "r": 1.3
-     },
-     "ax": {
-      "type": "line",
-      "x1": -4.8,
-      "y1": 0.6,
-      "x2": 4.8,
-      "y2": 0.6,
-      "width": 4,
-      "color": "grey"
-     },
-     "h2": {
-      "type": "dot",
-      "x": -3,
-      "y": 0.6
-     },
-     "wave": {
-      "type": "plot",
-      "fn": "sin(x)",
-      "from": 0,
-      "to": "b",
-      "x0": -1,
-      "y0": 0.6,
-      "sx": 0.0078,
-      "sy": 1.3,
-      "color": "deepamber",
-      "width": 12,
-      "enter": "pop"
-     },
-     "link": {
-      "type": "line",
-      "x1": "-3+1.3*cos(b)",
-      "y1": "0.6+1.3*sin(b)",
-      "x2": "-1+b*0.0078",
-      "y2": "0.6+1.3*sin(b)",
-      "dash": true,
-      "color": "deepamber",
-      "width": 4,
-      "enter": "fade"
-     },
-     "tip": {
-      "type": "dot",
-      "x": "-1+b*0.0078",
-      "y": "0.6+1.3*sin(b)",
-      "r": 0.16,
-      "color": "amber",
-      "stroke": "ink"
-     },
-     "me": {
-      "type": "mascot",
-      "x": "-3+1.3*cos(b)",
-      "y": "0.6+1.3*sin(b)",
-      "rot": "b-90",
-      "size": 0.7
-     }
     },
     "do": [
      {
@@ -705,6 +707,74 @@
       },
       "sfx": "sparkle"
      }
+    ],
+    "objects": [
+     {
+      "id": "w",
+      "type": "circle",
+      "x": -3,
+      "y": 0.6,
+      "r": 1.3
+     },
+     {
+      "id": "ax",
+      "type": "line",
+      "x1": -4.8,
+      "y1": 0.6,
+      "x2": 4.8,
+      "y2": 0.6,
+      "width": 4,
+      "color": "grey"
+     },
+     {
+      "id": "h2",
+      "type": "dot",
+      "x": -3,
+      "y": 0.6
+     },
+     {
+      "id": "wave",
+      "type": "plot",
+      "fn": "sin(x)",
+      "from": 0,
+      "to": "b",
+      "x0": -0.8,
+      "y0": 0.6,
+      "sx": 0.0074,
+      "sy": 1.3,
+      "color": "deepamber",
+      "width": 12,
+      "enter": "pop"
+     },
+     {
+      "id": "link",
+      "type": "line",
+      "x1": "-3+1.3*cos(b)",
+      "y1": "0.6+1.3*sin(b)",
+      "x2": "-0.8+b*0.0074",
+      "y2": "0.6+1.3*sin(b)",
+      "dash": true,
+      "color": "deepamber",
+      "width": 4,
+      "enter": "fade"
+     },
+     {
+      "id": "tip",
+      "type": "dot",
+      "x": "-0.8+b*0.0074",
+      "y": "0.6+1.3*sin(b)",
+      "r": 0.16,
+      "color": "amber",
+      "stroke": "ink"
+     },
+     {
+      "id": "me",
+      "type": "mascot",
+      "x": "-3+1.3*cos(b)",
+      "y": "0.6+1.3*sin(b)",
+      "rot": "b-90",
+      "size": 0.7
+     }
     ]
    }
   },
@@ -712,24 +782,6 @@
    "say": "Sound moves like this. So do waves on the lake. Remember: sine is how high. Cosine is how far across.",
    "visual": {
     "type": "lesson",
-    "objects": {
-     "a1": {
-      "type": "label",
-      "x": 0,
-      "y": -2.6,
-      "text": "[amber:sin] = how high",
-      "cue": "sine",
-      "size": 0.62
-     },
-     "a2": {
-      "type": "label",
-      "x": 0,
-      "y": -3.8,
-      "text": "[softblue:cos] = how far across",
-      "cue": "Cosine",
-      "size": 0.62
-     }
-    },
     "do": [
      {
       "cue": "Sound",
@@ -743,6 +795,26 @@
       "pulse": [
        "me"
       ]
+     }
+    ],
+    "objects": [
+     {
+      "id": "a1",
+      "type": "label",
+      "x": 0,
+      "y": -2.6,
+      "text": "[amber:sin] = how high",
+      "cue": "sine",
+      "size": 0.62
+     },
+     {
+      "id": "a2",
+      "type": "label",
+      "x": 0,
+      "y": -3.8,
+      "text": "[softblue:cos] = how far across",
+      "cue": "Cosine",
+      "size": 0.62
      }
     ]
    }
