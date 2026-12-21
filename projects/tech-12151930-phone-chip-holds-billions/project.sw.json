@@ -73,3 +73,28 @@
     },
     {
       "say": "Lakini ya kwanza kabisa ilitengenezwa Bell Labs, mwaka elfu moja mia tisa arobaini na saba.",
+      "visual": {
+        "bgQuery": "vintage laboratory",
+        "label": "Transistor ya kwanza",
+        "sub": "ilitengenezwa Bell Labs",
+        "type": "stat",
+        "value": "1947"
+      }
+    },
+    {
+      "say": "Leo, chip moja ya simu ina mabilioni yake, yote yakifanya kazi pamoja.",
+      "visual": {
+        "kicker": "CHIP MOJA YA SIMU",
+        "preset": "cubes",
+        "subtitle": "Swichi zinazoshirikiana",
+        "title": "Mabilioni Pamoja",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Picha, simu na michezo yako vyote vinatokana na swichi hizo kuwaka na kuzima.",
+      "visual": {
+        "bgQuery": "taking phone photo",
+        "items": [
+          {
+            "cue": "Picha",
