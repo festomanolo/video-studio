@@ -1,5 +1,6 @@
 mod audio;
 mod gui;
+mod hostclip;
 mod mockup;
 mod openverse;
 mod palette;
