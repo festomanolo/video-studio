@@ -234,3 +234,30 @@ export const envAt = (c: Compiled, t: number): Env => {
   for (const [k, v] of c.vars) env[k] = glideAt(v.init, v.glides, t, (s) => envAt(c, s));
   return env;
 };
+
+/** The object's definition at time t, with its own `set` changes applied. */
+export const defAt = (c: Compiled, inst: Inst, t: number, env: Env): Obj => {
+  if (!inst.props.size) return inst.def;
+  const def: Obj = { ...inst.def };
+  for (const [p, glides] of inst.props) {
+    if (TEXT_PROPS.has(p)) { for (const g of glides) if (t >= g.t0) def[p] = g.to; continue; }
+    if (t < glides[0].t0) continue; // still following its expression
+    const base = num(inst.def[p] as Num | undefined, { ...envAt(c, glides[0].t0), i: 0 }, p === 'opacity' || p === 'scale' ? 1 : 0);
+    def[p] = glideAt(base, glides, t, (s) => ({ ...env, ...envAt(c, s) }));
+  }
+  return def;
+};
+
+export type Placed = { inst: Inst; def: Obj; age: number; left: number; pulse: number };
+/** Everything visible at t. `age`: seconds since it appeared; `left`: seconds until it is gone (fades over the last FADE). */
+export const FADE = 0.25;
+export const boardAt = (c: Compiled, t: number, env: Env): Placed[] =>
+  c.insts.flatMap((inst) => {
+    const s = inst.spans.find((x) => t >= x.from && t < x.to + FADE && x.to > x.from);
+    if (!s) return [];
+    const p = inst.pulses.filter((x) => t >= x).at(-1);
+    return [{ inst, def: defAt(c, inst, t, env), age: t - s.from, left: s.to + FADE - t, pulse: p === undefined ? 0 : Math.exp(-(t - p) * 3) * Math.abs(Math.sin((t - p) * 9)) }];
+  }).sort((a, b) => num(a.def.z as Num, env, a.def.type === 'mascot' ? 50 : 0) - num(b.def.z as Num, env, b.def.type === 'mascot' ? 50 : 0) || a.inst.order - b.inst.order);
+
+/** Board half-size in units: x -5..5, y -5.5..5.5, y up. */
+export const BOARD = { x: 5, y: 5.5 };
