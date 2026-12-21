@@ -31,3 +31,36 @@
         "text": "Krakatoa, a volcanic island",
         "type": "fact"
       }
+    },
+    {
+      "say": "Its biggest eruptions came on the 26th and 27th of August.",
+      "visual": {
+        "bgQuery": "volcano ash plume",
+        "label": "1883",
+        "sub": "Krakatoa's biggest eruptions",
+        "type": "stat",
+        "value": "Aug 26–27"
+      }
+    },
+    {
+      "say": "The final explosions carried far into the Indian Ocean, reaching people on Rodrigues island.",
+      "visual": {
+        "bgQuery": "tropical island ocean",
+        "imageQuery": "tropical island ocean horizon",
+        "label": "INDIAN OCEAN",
+        "text": "Heard on Rodrigues island",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "But the sound wasn't the deadliest part. The sea was.",
+      "visual": {
+        "bgQuery": "ocean wave",
+        "imageQuery": "huge ocean wave storm",
+        "label": "THE REAL DANGER",
+        "text": "Then came the water",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Huge tsunamis hit nearby coasts. More than 36,000 people died, most of them from the waves.",
