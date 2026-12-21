@@ -206,3 +206,108 @@
               }
             ],
             "title": "Kama Kibodi Yako"
+          }
+        },
+        {
+          "say": "Chatbot ilifanya mazoezi ya kukisia hivyo kwa maandishi mengi sana.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Chatbot",
+                "id": "text",
+                "label": "Maandishi Mengi Sana"
+              },
+              {
+                "cue": "kukisia",
+                "id": "practice",
+                "label": "Mazoezi Ya Kukisia"
+              },
+              {
+                "cue": "maandishi",
+                "id": "better",
+                "label": "Inakisia Vizuri Zaidi"
+              }
+            ],
+            "title": "Mazoezi Mengi"
+          }
+        },
+        {
+          "say": "Inachagua neno linaloelekea kufaa, inaliongeza, kisha inakisia tena.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Inachagua",
+                "id": "pick",
+                "label": "Chagua Neno Linalofaa"
+              },
+              {
+                "cue": "inaliongeza",
+                "id": "add",
+                "label": "Liongeze"
+              },
+              {
+                "cue": "inakisia",
+                "id": "again",
+                "label": "Kisia Tena"
+              }
+            ],
+            "title": "Neno Moja Moja"
+          }
+        },
+        {
+          "say": "Lakini kuna tatizo: inaweza kuongea kwa uhakika na bado ikakosea.",
+          "visual": {
+            "kicker": "TATIZO",
+            "subtitle": "Kuongea kwa uhakika si ushahidi",
+            "title": "Uhakika, Lakini Imekosea"
+          }
+        },
+        {
+          "say": "Kwa hiyo jambo likiwa muhimu, hakikisha ukweli kwenye chanzo unachokiamini.",
+          "visual": {
+            "items": [
+              {
+                "cue": "muhimu",
+                "icon": "🤔",
+                "text": "Je, jibu hili ni muhimu?"
+              },
+              {
+                "cue": "hakikisha",
+                "icon": "🔍",
+                "text": "Hakikisha ukweli"
+              },
+              {
+                "cue": "chanzo",
+                "icon": "✅",
+                "text": "Tumia chanzo unachokiamini"
+              }
+            ],
+            "title": "Hakikisha Ukweli"
+          }
+        },
+        {
+          "say": "Wewe ndiye mwamuzi. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Wewe Ndiye Mwamuzi"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Chatbot inakisia neno linalofuata, baada ya kufundishwa kwa maandishi mengi sana.\nInaweza kusaidia sana, lakini si sahihi kila mara, kwa hiyo hakikisha ukweli.\nJe, AI imewahi kukuambia jambo lisilo sahihi kwa uhakika kabisa?",
+        "hashtags": [
+          "#AI",
+          "#chatbot",
+          "#teknolojia",
+          "#akilibandia",
+          "#maajabu"
+        ],
+        "hook": "AI inaweza kuongea kwa uhakika kabisa na bado ikakosea. Hiki ndicho inachofanya."
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
