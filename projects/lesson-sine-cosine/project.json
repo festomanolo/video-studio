@@ -1,0 +1,784 @@
+{
+ "id": "lesson-sine-cosine",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": {
+  "style": "none"
+ },
+ "voice": {
+  "engine": "kokoro",
+  "speaker": "af_heart",
+  "sentenceGap": 0.35
+ },
+ "publish": {
+  "skip": true
+ },
+ "caption": "Ride a big wheel and see that sine is only your height, and cosine is only how far across you are.",
+ "lesson": {
+  "title": "Sine and cosine: how high, how far",
+  "subject": "Mathematics",
+  "level": "Form 2",
+  "topic": "Trigonometry",
+  "summary": "Ride a big wheel and see that sine is only your height, and cosine is only how far across you are.",
+  "facts": [
+   "sin(90) == 1",
+   "sin(30) == 0.5",
+   "sin(210) == 0-0.5",
+   "cos(60) == 0.5",
+   "sin(180) == 0",
+   "cos(0) == 1"
+  ],
+  "quiz": [
+   {
+    "q": "You ride half way round the wheel, to 180°. How high are you? sin 180° = ?",
+    "options": [
+     "0",
+     "1",
+     "−1"
+    ],
+    "answer": 0,
+    "why": "Half way round, you are back on the middle line, and the middle line is zero."
+   },
+   {
+    "q": "What does cosine tell you?",
+    "options": [
+     "How high you are",
+     "How far across you are",
+     "How fast the wheel turns"
+    ],
+    "answer": 1,
+    "why": "Same ride, different question: sine is how high, cosine is how far across."
+   },
+   {
+    "q": "Can sine on this wheel ever be 2?",
+    "options": [
+     "Yes, after two turns",
+     "No, the top is only 1"
+    ],
+    "answer": 1,
+    "why": "The top of the wheel is 1 and the bottom is −1. You can never be higher than the top."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "This is a big wheel, and you are riding it. How high are you?",
+   "visual": {
+    "type": "lesson",
+    "room": "class",
+    "card": "How high are you?",
+    "vars": {
+     "a": 0
+    },
+    "objects": {
+     "wheel": {
+      "type": "circle",
+      "x": 0.7,
+      "y": 0,
+      "r": 3
+     },
+     "middle": {
+      "type": "line",
+      "x1": -2.3,
+      "y1": 0,
+      "x2": 3.7,
+      "y2": 0,
+      "width": 4
+     },
+     "hub": {
+      "type": "dot",
+      "x": 0.7,
+      "y": 0
+     },
+     "me": {
+      "type": "mascot",
+      "x": "0.7+3*cos(a)",
+      "y": "3*sin(a)",
+      "rot": "a-90"
+     }
+    },
+    "do": [
+     {
+      "cue": "riding",
+      "set": {
+       "a": 50
+      },
+      "over": 2
+     }
+    ]
+   }
+  },
+  {
+   "say": "That question has a name. Sine. Sine only means: how high?",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "Sine",
+      "card": "[deepamber:sin] = how high"
+     },
+     {
+      "cue": "how",
+      "pulse": [
+       "height"
+      ]
+     }
+    ],
+    "objects": {
+     "height": {
+      "type": "rect",
+      "cue": "Sine",
+      "x": "0.7+3*cos(a)",
+      "y": 0,
+      "w": 0.3,
+      "h": "max(0,3*sin(a))",
+      "align": "bottom",
+      "fill": "amber",
+      "enter": "fade"
+     },
+     "below": {
+      "type": "rect",
+      "x": "0.7+3*cos(a)",
+      "y": 0,
+      "w": 0.3,
+      "h": "min(0,3*sin(a))",
+      "align": "bottom",
+      "fill": "coral",
+      "enter": "fade"
+     },
+     "hl": {
+      "type": "label",
+      "x": "0.7+3*cos(a)-1",
+      "y": "1.5*sin(a)",
+      "text": "height",
+      "cue": "how",
+      "color": "amber",
+      "size": 0.46
+     }
+    }
+   }
+  },
+  {
+   "say": "The middle line is zero. The very top is one. The very bottom is minus one.",
+   "visual": {
+    "type": "lesson",
+    "objects": {
+     "ruler": {
+      "type": "ruler",
+      "x": -3.6,
+      "y": 0,
+      "min": -1,
+      "max": 1,
+      "step": 0.5,
+      "unit": 3,
+      "value": "sin(a)",
+      "w": 0.6
+     },
+     "r0": {
+      "type": "label",
+      "x": -4.35,
+      "y": 0,
+      "text": "0",
+      "cue": "zero",
+      "color": "ink",
+      "style": "plain"
+     },
+     "r1": {
+      "type": "label",
+      "x": -4.35,
+      "y": 3,
+      "text": "1",
+      "cue": "one",
+      "color": "ink",
+      "style": "plain"
+     },
+     "rm": {
+      "type": "label",
+      "x": -4.4,
+      "y": -3,
+      "text": "−1",
+      "cue": "minus",
+      "color": "ink",
+      "style": "plain"
+     }
+    },
+    "do": [
+     {
+      "hide": [
+       "hl"
+      ]
+     },
+     {
+      "cue": "middle",
+      "set": {
+       "a": 0
+      },
+      "until": "zero"
+     },
+     {
+      "cue": "very",
+      "set": {
+       "a": 90
+      },
+      "until": "one"
+     },
+     {
+      "cue": "very#2",
+      "set": {
+       "a": 270
+      },
+      "until": "minus"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now start here. Ride a quarter turn, that is ninety degrees. You are at the very top! So sine of ninety is one.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "objects": {
+     "start": {
+      "type": "label",
+      "x": 2.75,
+      "y": -0.42,
+      "text": "start",
+      "cue": "here",
+      "color": "softteal",
+      "size": 0.4
+     },
+     "path": {
+      "type": "arc",
+      "cue": "Ride",
+      "x": 0.7,
+      "y": 0,
+      "r": 3,
+      "from": 0,
+      "to": "a",
+      "color": "teal",
+      "width": 12,
+      "enter": "pop"
+     },
+     "deg": {
+      "type": "label",
+      "x": "0.7+2.3*cos(a/2)",
+      "y": "2.3*sin(a/2)",
+      "text": "{{a}}°",
+      "cue": "quarter",
+      "color": "softteal",
+      "size": 0.5
+     },
+     "big": {
+      "type": "label",
+      "x": -0.35,
+      "y": 1.7,
+      "text": "1",
+      "cue": "So",
+      "color": "amber",
+      "size": 1.1
+     }
+    },
+    "do": [
+     {
+      "set": {
+       "a": 360
+      },
+      "until": "here"
+     },
+     {
+      "cue": "Ride",
+      "set": {
+       "a": 0
+      },
+      "over": 0
+     },
+     {
+      "cue": "Ride",
+      "at": 0.02,
+      "set": {
+       "a": 90
+      },
+      "until": "degrees"
+     },
+     {
+      "cue": "ninety",
+      "card": "[deepamber:sin] [deepteal:90°]"
+     },
+     {
+      "cue": "one",
+      "card": "[deepamber:sin] [deepteal:90°] = [deepamber:1]",
+      "set": {
+       "me.mood": "happy"
+      },
+      "pulse": [
+       "me",
+       "big"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Try a smaller ride. Only thirty degrees. Now stop, and measure.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "hide": [
+       "big"
+      ],
+      "set": {
+       "a": 0,
+       "me.mood": "calm"
+      },
+      "over": 0.9,
+      "card": ""
+     },
+     {
+      "cue": "Only",
+      "set": {
+       "a": 30
+      },
+      "until": "degrees"
+     },
+     {
+      "cue": "thirty",
+      "card": "[deepamber:sin] [deepteal:30°]"
+     },
+     {
+      "cue": "measure",
+      "pulse": [
+       "height"
+      ],
+      "set": {
+       "me.mood": "think"
+      }
+     }
+    ],
+    "objects": {
+     "across": {
+      "type": "line",
+      "cue": "measure",
+      "x1": "0.7+3*cos(a)",
+      "y1": "3*sin(a)",
+      "x2": -3.3,
+      "y2": "3*sin(a)",
+      "color": "deepamber",
+      "dash": true,
+      "head": "end"
+     }
+    }
+   }
+  },
+  {
+   "say": "You are exactly half way up. So sine of thirty is one half.",
+   "visual": {
+    "type": "lesson",
+    "objects": {
+     "half": {
+      "type": "label",
+      "x": -1.2,
+      "y": 2.3,
+      "text": "{1/2}",
+      "cue": "half",
+      "color": "amber",
+      "size": 1
+     },
+     "hm": {
+      "type": "label",
+      "x": -4.35,
+      "y": 1.5,
+      "text": "{1/2}",
+      "cue": "half",
+      "color": "ink",
+      "style": "plain",
+      "size": 0.55
+     }
+    },
+    "do": [
+     {
+      "cue": "one",
+      "card": "[deepamber:sin] [deepteal:30°] = [deepamber:{1/2}]",
+      "set": {
+       "me.mood": "happy"
+      },
+      "pulse": [
+       "me"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now go over the top, and down the other side. Two hundred and ten degrees.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "hide": [
+       "half",
+       "across"
+      ],
+      "card": "",
+      "set": {
+       "me.mood": "wow"
+      }
+     },
+     {
+      "cue": "go",
+      "set": {
+       "a": 210
+      },
+      "until": "hundred"
+     },
+     {
+      "cue": "ten",
+      "card": "[deepamber:sin] [deepteal:210°]"
+     }
+    ]
+   }
+  },
+  {
+   "say": "You are below the middle line now. Half way down. So the answer is minus one half.",
+   "visual": {
+    "type": "lesson",
+    "objects": {
+     "mh": {
+      "type": "label",
+      "x": -4.42,
+      "y": -1.5,
+      "text": "−{1/2}",
+      "cue": "Half",
+      "color": "ink",
+      "style": "plain",
+      "size": 0.55
+     },
+     "down": {
+      "type": "line",
+      "cue": "Half",
+      "x1": "0.7+3*cos(a)",
+      "y1": "3*sin(a)",
+      "x2": -3.3,
+      "y2": "3*sin(a)",
+      "color": "coral",
+      "dash": true,
+      "enter": "fade"
+     },
+     "neg": {
+      "type": "label",
+      "x": 0.4,
+      "y": -1.4,
+      "text": "−{1/2}",
+      "cue": "minus",
+      "color": "coral",
+      "size": 1
+     }
+    },
+    "do": [
+     {
+      "cue": "below",
+      "pulse": [
+       "below"
+      ],
+      "set": {
+       "me.mood": "calm"
+      }
+     },
+     {
+      "cue": "minus",
+      "card": "[deepamber:sin] [deepteal:210°] = [coral:−{1/2}]"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And cosine? Same ride, different question. Not how high. How far across!",
+   "visual": {
+    "type": "lesson",
+    "card": "[blue:cos] = how far across",
+    "objects": {
+     "flat": {
+      "type": "ruler",
+      "cue": "How#2",
+      "x": 0.7,
+      "y": -4.1,
+      "min": -1,
+      "max": 1,
+      "step": 0.5,
+      "unit": 3,
+      "value": "cos(a)",
+      "dir": "right",
+      "w": 0.6,
+      "fill": "softblue"
+     },
+     "f0": {
+      "type": "label",
+      "x": 0.7,
+      "y": -4.95,
+      "text": "0",
+      "cue": "far",
+      "color": "ink",
+      "style": "plain"
+     },
+     "f1": {
+      "type": "label",
+      "x": 3.7,
+      "y": -4.95,
+      "text": "1",
+      "cue": "far",
+      "color": "ink",
+      "style": "plain"
+     },
+     "fm": {
+      "type": "label",
+      "x": -2.3,
+      "y": -4.95,
+      "text": "−1",
+      "cue": "far",
+      "color": "ink",
+      "style": "plain"
+     },
+     "far": {
+      "type": "rect",
+      "cue": "different",
+      "x": 0.7,
+      "y": "3*sin(a)",
+      "w": "3*cos(a)",
+      "h": 0.3,
+      "align": "left",
+      "fill": "blue",
+      "enter": "fade"
+     }
+    },
+    "do": [
+     {
+      "hide": [
+       "neg",
+       "down",
+       "mh",
+       "hm",
+       "ruler",
+       "r0",
+       "r1",
+       "rm",
+       "height",
+       "below",
+       "path",
+       "deg",
+       "start"
+      ]
+     },
+     {
+      "cue": "Same",
+      "set": {
+       "a": 60
+      },
+      "until": "question"
+     },
+     {
+      "cue": "across",
+      "pulse": [
+       "far"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "At sixty degrees, you are half way across. So cosine of sixty is one half.",
+   "visual": {
+    "type": "lesson",
+    "objects": {
+     "drop": {
+      "type": "line",
+      "cue": "half",
+      "x1": "0.7+3*cos(a)",
+      "y1": "3*sin(a)-0.15",
+      "x2": "0.7+3*cos(a)",
+      "y2": -3.75,
+      "color": "blue",
+      "dash": true,
+      "head": "end"
+     },
+     "deg2": {
+      "type": "label",
+      "x": 2.65,
+      "y": 0.75,
+      "text": "{{a}}°",
+      "cue": "sixty",
+      "color": "softteal",
+      "size": 0.5
+     },
+     "path2": {
+      "type": "arc",
+      "cue": "sixty",
+      "x": 0.7,
+      "y": 0,
+      "r": 3,
+      "from": 0,
+      "to": "a",
+      "color": "teal",
+      "width": 12
+     },
+     "ch": {
+      "type": "label",
+      "x": 1.45,
+      "y": 1.5,
+      "text": "{1/2}",
+      "cue": "half#2",
+      "color": "softblue",
+      "size": 0.9
+     }
+    },
+    "do": [
+     {
+      "cue": "sixty",
+      "card": "[blue:cos] [deepteal:60°]"
+     },
+     {
+      "cue": "one",
+      "card": "[blue:cos] [deepteal:60°] = [blue:{1/2}]",
+      "set": {
+       "me.mood": "happy"
+      },
+      "pulse": [
+       "me"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now the magic. Keep riding, and draw your height as you go. Up, and down, and up again. That is the sine wave!",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "",
+    "vars": {
+     "b": 0
+    },
+    "objects": {
+     "w": {
+      "type": "circle",
+      "x": -3,
+      "y": 0.6,
+      "r": 1.3
+     },
+     "ax": {
+      "type": "line",
+      "x1": -4.8,
+      "y1": 0.6,
+      "x2": 4.8,
+      "y2": 0.6,
+      "width": 4,
+      "color": "grey"
+     },
+     "h2": {
+      "type": "dot",
+      "x": -3,
+      "y": 0.6
+     },
+     "wave": {
+      "type": "plot",
+      "fn": "sin(x)",
+      "from": 0,
+      "to": "b",
+      "x0": -1,
+      "y0": 0.6,
+      "sx": 0.0078,
+      "sy": 1.3,
+      "color": "deepamber",
+      "width": 12,
+      "enter": "pop"
+     },
+     "link": {
+      "type": "line",
+      "x1": "-3+1.3*cos(b)",
+      "y1": "0.6+1.3*sin(b)",
+      "x2": "-1+b*0.0078",
+      "y2": "0.6+1.3*sin(b)",
+      "dash": true,
+      "color": "deepamber",
+      "width": 4,
+      "enter": "fade"
+     },
+     "tip": {
+      "type": "dot",
+      "x": "-1+b*0.0078",
+      "y": "0.6+1.3*sin(b)",
+      "r": 0.16,
+      "color": "amber",
+      "stroke": "ink"
+     },
+     "me": {
+      "type": "mascot",
+      "x": "-3+1.3*cos(b)",
+      "y": "0.6+1.3*sin(b)",
+      "rot": "b-90",
+      "size": 0.7
+     }
+    },
+    "do": [
+     {
+      "cue": "Keep",
+      "set": {
+       "b": 720
+      },
+      "until": "wave",
+      "ease": "linear"
+     },
+     {
+      "cue": "sine",
+      "card": "[deepamber:the sine wave]",
+      "set": {
+       "me.mood": "happy"
+      },
+      "sfx": "sparkle"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sound moves like this. So do waves on the lake. Remember: sine is how high. Cosine is how far across.",
+   "visual": {
+    "type": "lesson",
+    "objects": {
+     "a1": {
+      "type": "label",
+      "x": 0,
+      "y": -2.6,
+      "text": "[amber:sin] = how high",
+      "cue": "sine",
+      "size": 0.62
+     },
+     "a2": {
+      "type": "label",
+      "x": 0,
+      "y": -3.8,
+      "text": "[softblue:cos] = how far across",
+      "cue": "Cosine",
+      "size": 0.62
+     }
+    },
+    "do": [
+     {
+      "cue": "Sound",
+      "pulse": [
+       "wave",
+       "me"
+      ]
+     },
+     {
+      "cue": "waves",
+      "pulse": [
+       "me"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
