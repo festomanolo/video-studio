@@ -29,3 +29,19 @@
         "title": "Two Men and a Guitar",
         "type": "title"
       }
+    },
+    {
+      "say": "Christmas Eve, 1818. In a small church in Oberndorf, near Salzburg in Austria, people hear a brand new carol.",
+      "visual": {
+        "bgQuery": "snowy church",
+        "fx": {
+          "name": "snow",
+          "opacity": 0.5
+        },
+        "label": "CHRISTMAS EVE 1818",
+        "text": "Oberndorf, near Salzburg, Austria",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Its words were already two years old. Joseph Mohr, a young priest, had written them in 1816.",
