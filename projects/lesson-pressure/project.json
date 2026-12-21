@@ -247,65 +247,6 @@
      "w": 4,
      "n": 0
     },
-    "objects": {
-     "clay": {
-      "type": "rect",
-      "x": 0,
-      "y": -3.75,
-      "w": 10,
-      "h": 3.5,
-      "fill": "#D9A87E",
-      "color": "brown",
-      "r": 0
-     },
-     "block": {
-      "type": "rect",
-      "x": 0,
-      "y": "-1-((0.18*12/w)-0.54)*0.62",
-      "w": "w*1.6",
-      "h": 1.5,
-      "fill": "softteal"
-     },
-     "arr": {
-      "type": "line",
-      "cue": "Twelve",
-      "repeat": "floor(n+0.001)",
-      "x1": "((i+0.5)/12-0.5)*w*1.6",
-      "x2": "((i+0.5)/12-0.5)*w*1.6",
-      "y1": "2.2-((0.18*12/w)-0.54)*0.62",
-      "y2": "-0.2-((0.18*12/w)-0.54)*0.62",
-      "color": "coral",
-      "width": 8,
-      "head": "end",
-      "enter": "pop"
-     },
-     "sq": {
-      "type": "rect",
-      "cue": "four",
-      "repeat": "round(w)",
-      "x": "(i-(round(w)-1)/2)*1.6",
-      "y": "-2-((0.18*12/w)-0.54)*0.62",
-      "w": 1.6,
-      "h": 0.5,
-      "r": 0,
-      "fill": "softamber"
-     },
-     "num": {
-      "type": "label",
-      "x": 0,
-      "y": "3-((0.18*12/w)-0.54)*0.62",
-      "text": "12 N",
-      "cue": "newtons",
-      "color": "softcoral",
-      "size": 0.75
-     },
-     "me": {
-      "type": "mascot",
-      "x": -4.2,
-      "y": -1.95,
-      "size": 0.8
-     }
-    },
     "do": [
      {
       "cue": "Twelve",
@@ -323,6 +264,71 @@
       "cue": "four",
       "card": "[coral:12] ÷ [deepamber:4]"
      }
+    ],
+    "objects": [
+     {
+      "id": "clay",
+      "type": "rect",
+      "x": 0,
+      "y": -3.75,
+      "w": 10,
+      "h": 3.5,
+      "fill": "#D9A87E",
+      "color": "brown",
+      "r": 0
+     },
+     {
+      "id": "block",
+      "type": "rect",
+      "x": 0,
+      "y": "-1-((0.18*12/w)-0.54)*0.62",
+      "w": "w*1.6",
+      "h": 1.5,
+      "fill": "softteal"
+     },
+     {
+      "id": "arr",
+      "type": "line",
+      "cue": "Twelve",
+      "repeat": "floor(n+0.001)",
+      "x1": "((i+0.5)/12-0.5)*w*1.6",
+      "x2": "((i+0.5)/12-0.5)*w*1.6",
+      "y1": "2.2-((0.18*12/w)-0.54)*0.62",
+      "y2": "-0.2-((0.18*12/w)-0.54)*0.62",
+      "color": "coral",
+      "width": 8,
+      "head": "end",
+      "enter": "pop"
+     },
+     {
+      "id": "sq",
+      "type": "rect",
+      "cue": "four",
+      "repeat": "round(w)",
+      "x": "(i-(round(w)-1)/2)*1.6",
+      "y": "-2-((0.18*12/w)-0.54)*0.62",
+      "w": 1.6,
+      "h": 0.5,
+      "r": 0,
+      "fill": "softamber"
+     },
+     {
+      "id": "num",
+      "type": "label",
+      "x": 0,
+      "y": "3-((0.18*12/w)-0.54)*0.62",
+      "text": "12 N",
+      "cue": "newtons",
+      "color": "softcoral",
+      "size": 0.75
+     },
+     {
+      "id": "me",
+      "type": "mascot",
+      "x": -4.2,
+      "y": -1.95,
+      "size": 0.8
+     }
     ]
    }
   },
@@ -330,8 +336,18 @@
    "say": "Share them out. Each square gets three arrows. Twelve divided by four is three.",
    "visual": {
     "type": "lesson",
-    "objects": {
-     "each": {
+    "do": [
+     {
+      "cue": "three#2",
+      "card": "[coral:12] ÷ [deepamber:4] = 3",
+      "pulse": [
+       "each"
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "id": "each",
       "type": "label",
       "x": "(i-1.5)*1.6",
       "y": -2.9,
@@ -340,15 +356,6 @@
       "repeat": 4,
       "color": "amber",
       "size": 0.8
-     }
-    },
-    "do": [
-     {
-      "cue": "three#2",
-      "card": "[coral:12] ÷ [deepamber:4] = 3",
-      "pulse": [
-       "each"
-      ]
      }
     ]
    }
@@ -361,8 +368,7 @@
      {
       "hide": [
        "each"
-      ],
-      "card": "[coral:12] ÷ [deepamber:{{w|1}}] = {{12/w|1}}"
+      ]
      },
      {
       "cue": "smaller",
