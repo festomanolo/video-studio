@@ -42,3 +42,25 @@ numbers shown. If a simplification is used, it must not be something a teacher w
       "clear": true,                      // wipes the board first
       "card": "sin 90°",                  // text above the board from the start of the scene ("" removes it)
       "vars": { "a": 0 },                 // declare variables (names: letters; not x, i, t, pi)
+      "objects": [ { "id": "me", "type": "mascot", "x": "3*cos(a)", "y": "3*sin(a)", "rot": "a-90" } ],  // a LIST: later = on top
+      "do": [ { "cue": "Ride", "set": { "a": 90 }, "until": "turn" } ] } } ] }
+```
+
+**Board:** x -5..5, y -5.5..5.5, y up, (0,0) in the middle. Objects stay until `hide` or a scene with `clear`.
+
+**Timing.** `cue` is a word spoken in that scene ("one#2" = its second time; an exact word wins over a longer one).
+An object with a `cue` appears then, otherwise at the scene start. `at` adds seconds.
+**`do` steps:** `set` { variable or "object.property": number or expression } with `over` seconds (0 = jump, default 0.8) or
+`until` a word; `ease` smooth | linear | out | bounce; `card`; `show` / `hide` / `pulse` [ids]; `sfx` (chime sparkle tick
+switch swoosh-soft swoosh-air swoosh-deep impact). Pops and dings are automatic. Text switches at once:
+`"set": { "me.mood": "happy", "label.text": "ON" }`.
+
+**Expressions** (any numeric property): + - * / ^, comparisons, && ||, `sin cos tan atan2` (degrees), `sqrt abs min max
+floor ceil round mod exp sign clamp(x,a,b) mix(a,b,k) ramp(x,at,width) smooth(k) if(c,a,b) rand(n)`, your variables,
+`t` (seconds, for endless motion), `i` (copy number when the object has `repeat`).
+
+**Objects** (all take `x y rot scale opacity z color fill width repeat cue`, sizes in board units)
+- `mascot` { x, y = where the feet stand; rot leans it; size; mood calm|happy|wow|think|sad; lookx, looky }: Tufe, the student's
+  stand-in. It should *do* the thing: ride, walk, measure. Needs about 1.3 units above its feet.
+- `label` { text, size 0.5, align, style sticker|plain|chip }: sticker = light colours with a dark edge; plain = `ink` text.
+- `circle` { r }, `dot` { r }, `line` { x1 y1 x2 y2, head end|both, dash }, `arc` { r, from, to }, `rect` { w, h, align "bottom"/"left" to grow
