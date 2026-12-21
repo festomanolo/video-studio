@@ -1,0 +1,548 @@
+{
+ "id": "lesson-photosynthesis",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": {
+  "style": "none"
+ },
+ "voice": {
+  "engine": "kokoro",
+  "speaker": "af_heart",
+  "sentenceGap": 0.35
+ },
+ "publish": {
+  "skip": true
+ },
+ "caption": "A tree is built out of air and water. See the leaf cook them into sugar with sunlight.",
+ "lesson": {
+  "title": "Photosynthesis: the leaf is a kitchen",
+  "subject": "Biology",
+  "level": "Form 2",
+  "topic": "Nutrition in plants",
+  "summary": "A tree is built out of air and water. See the leaf cook them into sugar with sunlight.",
+  "facts": [
+   "6*1 == 6",
+   "6*2 == 12",
+   "6*2+6*1 == 6+6*2"
+  ],
+  "quiz": [
+   {
+    "q": "Where does most of a tree’s dry wood come from?",
+    "options": [
+     "The soil",
+     "Carbon dioxide in the air",
+     "Sunlight"
+    ],
+    "answer": 1,
+    "why": "The carbon in wood comes from carbon dioxide in the air. The soil gives water and only a little minerals."
+   },
+   {
+    "q": "What does the leaf let out as a leftover?",
+    "options": [
+     "Oxygen",
+     "Carbon dioxide",
+     "Glucose"
+    ],
+    "answer": 0,
+    "why": "Oxygen is left over when the leaf makes sugar, and it goes out into the air."
+   },
+   {
+    "q": "Why does photosynthesis stop at night?",
+    "options": [
+     "The leaves are asleep",
+     "There is no light energy",
+     "There is no air"
+    ],
+    "answer": 1,
+    "why": "Sunlight is the energy, the cooking fire. Without light the leaf cannot make sugar."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "This big tree was once a tiny seed. So where did all that wood come from? Not from the soil!",
+   "visual": {
+    "type": "lesson",
+    "room": "field",
+    "card": "Where does wood come from?",
+    "vars": {
+     "g": 0.12
+    },
+    "objects": {
+     "ground": {
+      "type": "rect",
+      "x": 0,
+      "y": -4.6,
+      "w": 10,
+      "h": 1.8,
+      "fill": "#B98555",
+      "color": "brown",
+      "r": 0
+     },
+     "tree": {
+      "type": "prop",
+      "kind": "tree",
+      "x": 0,
+      "y": "-3.75+0.86*g*4.4",
+      "size": "g*4.4"
+     },
+     "me": {
+      "type": "mascot",
+      "x": -3.7,
+      "y": -3.7
+     }
+    },
+    "do": [
+     {
+      "cue": "tree",
+      "set": {
+       "g": 1
+      },
+      "until": "seed",
+      "ease": "out"
+     },
+     {
+      "cue": "where",
+      "set": {
+       "me.mood": "think"
+      }
+     },
+     {
+      "cue": "Not",
+      "set": {
+       "me.mood": "wow"
+      },
+      "pulse": [
+       "ground"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "The secret is in the leaf. A leaf is a little kitchen.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "The leaf is a kitchen",
+    "objects": {
+     "stem": {
+      "type": "line",
+      "x1": 0,
+      "y1": -2.6,
+      "x2": 0,
+      "y2": -5.4,
+      "color": "green",
+      "width": 22,
+      "enter": "fade"
+     },
+     "leaf": {
+      "type": "prop",
+      "kind": "leaf",
+      "x": 0,
+      "y": -0.2,
+      "size": 3.3
+     },
+     "me": {
+      "type": "mascot",
+      "x": 3.9,
+      "y": -5.3
+     }
+    },
+    "do": [
+     {
+      "cue": "kitchen",
+      "pulse": [
+       "leaf"
+      ],
+      "set": {
+       "me.mood": "happy"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "First ingredient: water. The roots drink it, and send it up the stem.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     {
+      "cue": "water",
+      "card": "[blue:water]"
+     }
+    ],
+    "objects": {
+     "water": {
+      "type": "prop",
+      "kind": "drop",
+      "cue": "water",
+      "repeat": 5,
+      "x": "mix(0,0,mod(t*0.35+i/5,1))",
+      "y": "mix(-5.2,-0.6,mod(t*0.35+i/5,1))",
+      "opacity": "min(1,min(mod(t*0.35+i/5,1),1-mod(t*0.35+i/5,1))*8)",
+      "enter": "fade",
+      "size": 0.55,
+      "z": 3
+     },
+     "wl": {
+      "type": "label",
+      "x": -2.6,
+      "y": -4.4,
+      "text": "H_2O",
+      "cue": "water",
+      "color": "softblue",
+      "size": 0.65
+     }
+    }
+   }
+  },
+  {
+   "say": "Second: carbon dioxide, a gas from the air. It slips in through tiny holes in the leaf.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "carbon",
+      "card": "[blue:water] + [ink:carbon dioxide]"
+     }
+    ],
+    "objects": {
+     "gas": {
+      "type": "dot",
+      "cue": "carbon",
+      "repeat": 6,
+      "x": "mix(-4.8,-0.8,mod(t*0.3+i/6,1))",
+      "y": "mix(2.6-0.7*i,1-0.35*i,mod(t*0.3+i/6,1))",
+      "opacity": "min(1,min(mod(t*0.3+i/6,1),1-mod(t*0.3+i/6,1))*8)",
+      "enter": "fade",
+      "r": 0.26,
+      "color": "grey",
+      "stroke": "ink",
+      "z": 3
+     },
+     "gl": {
+      "type": "label",
+      "x": -3.6,
+      "y": 3.5,
+      "text": "CO_2",
+      "cue": "carbon",
+      "color": "line",
+      "size": 0.65
+     }
+    }
+   }
+  },
+  {
+   "say": "And the cooking fire? Sunlight! The green stuff in the leaf, chlorophyll, catches it.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "Sunlight",
+      "card": "+ [deepamber:sunlight]",
+      "sfx": "sparkle"
+     },
+     {
+      "cue": "chlorophyll",
+      "pulse": [
+       "leaf"
+      ]
+     }
+    ],
+    "objects": {
+     "sun": {
+      "type": "prop",
+      "kind": "sun",
+      "cue": "Sunlight",
+      "x": 3.8,
+      "y": 4.3,
+      "size": 1.05
+     },
+     "rays": {
+      "type": "line",
+      "cue": "Sunlight",
+      "repeat": 5,
+      "x1": "3.1-0.25*i",
+      "y1": "3.2+0.3*i",
+      "x2": "1-0.42*i",
+      "y2": "0.6+0.42*i",
+      "color": "amber",
+      "width": 9,
+      "head": "end"
+     },
+     "chl": {
+      "type": "label",
+      "x": 0,
+      "y": -0.4,
+      "text": "chlorophyll",
+      "cue": "chlorophyll",
+      "color": "softgreen",
+      "size": 0.5,
+      "z": 6
+     }
+    }
+   }
+  },
+  {
+   "say": "Inside, the leaf cooks them into sugar, called glucose. That is food for the whole plant.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "cooks",
+      "hide": [
+       "chl"
+      ],
+      "pulse": [
+       "leaf"
+      ]
+     },
+     {
+      "cue": "glucose",
+      "card": "= [deepamber:glucose]",
+      "sfx": "ding"
+     },
+     {
+      "cue": "food",
+      "pulse": [
+       "sugar"
+      ]
+     }
+    ],
+    "objects": {
+     "sugar": {
+      "type": "poly",
+      "cue": "sugar",
+      "x": 0,
+      "y": 0.2,
+      "points": [
+       [
+        "0.85*cos(0)",
+        "0.85*sin(0)"
+       ],
+       [
+        "0.85*cos(60)",
+        "0.85*sin(60)"
+       ],
+       [
+        "0.85*cos(120)",
+        "0.85*sin(120)"
+       ],
+       [
+        "0.85*cos(180)",
+        "0.85*sin(180)"
+       ],
+       [
+        "0.85*cos(240)",
+        "0.85*sin(240)"
+       ],
+       [
+        "0.85*cos(300)",
+        "0.85*sin(300)"
+       ]
+      ],
+      "fill": "amber",
+      "enter": "pop",
+      "z": 5
+     },
+     "sl": {
+      "type": "label",
+      "x": 0,
+      "y": 0.2,
+      "text": "sugar",
+      "cue": "sugar",
+      "color": "ink",
+      "style": "plain",
+      "size": 0.42,
+      "z": 6
+     }
+    }
+   }
+  },
+  {
+   "say": "Something is left over: oxygen. The leaf lets it out. And you breathe it in!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "oxygen",
+      "card": "+ [deepteal:oxygen]"
+     },
+     {
+      "cue": "breathe",
+      "set": {
+       "me.mood": "happy"
+      },
+      "pulse": [
+       "me"
+      ]
+     }
+    ],
+    "objects": {
+     "ox": {
+      "type": "dot",
+      "cue": "oxygen",
+      "repeat": 6,
+      "x": "mix(0.9,4.6,mod(t*0.3+i/6,1))",
+      "y": "mix(-0.2-0.3*i,-0.5-0.75*i,mod(t*0.3+i/6,1))",
+      "opacity": "min(1,min(mod(t*0.3+i/6,1),1-mod(t*0.3+i/6,1))*8)",
+      "enter": "fade",
+      "r": 0.26,
+      "color": "teal",
+      "stroke": "ink",
+      "z": 3
+     },
+     "ol": {
+      "type": "label",
+      "x": 3.7,
+      "y": 0.7,
+      "text": "O_2",
+      "cue": "oxygen",
+      "color": "softteal",
+      "size": 0.65
+     }
+    }
+   }
+  },
+  {
+   "say": "Scientists write the recipe like this. Six carbon dioxide, and six water, make one glucose, and six oxygen.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "recipe",
+      "card": "the recipe"
+     },
+     {
+      "cue": "Six",
+      "card": "6CO_2",
+      "pulse": [
+       "gl"
+      ]
+     },
+     {
+      "cue": "water",
+      "card": "6CO_2 + [blue:6H_2O]",
+      "pulse": [
+       "wl"
+      ]
+     },
+     {
+      "cue": "glucose",
+      "card": "6CO_2 + [blue:6H_2O] → [deepamber:C_6H_{12}O_6]",
+      "pulse": [
+       "sugar"
+      ]
+     },
+     {
+      "cue": "oxygen",
+      "card": "6CO_2 + [blue:6H_2O] → [deepamber:C_6H_{12}O_6] + [deepteal:6O_2]",
+      "pulse": [
+       "ol"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "So a tree is made of air and water, joined together with sunlight!",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "vars": {
+     "g": 0.2
+    },
+    "objects": {
+     "ground": {
+      "type": "rect",
+      "x": 0,
+      "y": -4.6,
+      "w": 10,
+      "h": 1.8,
+      "fill": "#B98555",
+      "color": "brown",
+      "r": 0
+     },
+     "sun": {
+      "type": "prop",
+      "kind": "sun",
+      "x": 3.8,
+      "y": 4.2,
+      "size": 1
+     },
+     "tree": {
+      "type": "prop",
+      "kind": "tree",
+      "x": 0,
+      "y": "-3.75+0.86*g*4.4",
+      "size": "g*4.4"
+     },
+     "me": {
+      "type": "mascot",
+      "x": -3.7,
+      "y": -3.7,
+      "mood": "happy"
+     },
+     "air": {
+      "type": "dot",
+      "cue": "air",
+      "repeat": 5,
+      "x": "mix(-4.7,-1,mod(t*0.4+i/5,1))",
+      "y": "mix(3.6-0.5*i,0.6-0.2*i,mod(t*0.4+i/5,1))",
+      "opacity": "min(1,min(mod(t*0.4+i/5,1),1-mod(t*0.4+i/5,1))*8)",
+      "enter": "fade",
+      "r": 0.24,
+      "color": "grey",
+      "stroke": "ink"
+     },
+     "wat": {
+      "type": "prop",
+      "kind": "drop",
+      "cue": "water",
+      "repeat": 3,
+      "x": "mix(0,0,mod(t*0.4+i/3,1))",
+      "y": "mix(-5,-1,mod(t*0.4+i/3,1))",
+      "opacity": "min(1,min(mod(t*0.4+i/3,1),1-mod(t*0.4+i/3,1))*8)",
+      "enter": "fade",
+      "size": 0.45,
+      "z": 3
+     },
+     "ray": {
+      "type": "line",
+      "cue": "sunlight",
+      "repeat": 4,
+      "x1": "3.1-0.2*i",
+      "y1": "3.2+0.25*i",
+      "x2": "1.7-0.35*i",
+      "y2": "1.2+0.35*i",
+      "color": "amber",
+      "width": 9,
+      "head": "end"
+     }
+    },
+    "do": [
+     {
+      "cue": "tree",
+      "set": {
+       "g": 1
+      },
+      "until": "water",
+      "ease": "out"
+     },
+     {
+      "cue": "sunlight",
+      "pulse": [
+       "me"
+      ],
+      "sfx": "sparkle"
+     }
+    ]
+   }
+  }
+ ]
+}
