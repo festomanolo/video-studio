@@ -74,7 +74,7 @@ export const check = (id) => {
 
   const built = path.join(ROOT, 'studio/public/p', id, 'timeline.json');
   let tl = fakeTimeline(p), real = false;
-  if (fs.existsSync(built)) { const b = JSON.parse(fs.readFileSync(built, 'utf8')); if (JSON.stringify(b.scenes.map((s) => [s.say, s.visual])) === JSON.stringify(p.scenes.map((s) => [s.say, s.visual]))) { tl = b; real = true; } }
+  if (fs.existsSync(built)) { const b = JSON.parse(fs.readFileSync(built, 'utf8')); if (same(b.scenes.map((s) => [s.say, s.visual]), p.scenes.map((s) => [s.say, s.visual]))) { tl = b; real = true; } }
   const c = compileLesson(tl);
   c.problems.forEach((x) => errors.add(x));
   if (!['class', 'lab', 'field'].includes(c.room)) errors.add(`unknown room ${c.room}`);
