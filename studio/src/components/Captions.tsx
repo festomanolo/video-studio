@@ -41,6 +41,7 @@ export const isKeyWord = (text: string) => {
  * Word-synced captions.
  *  - "pop": trend style. 1-3 huge words, the spoken word pops and takes the accent colour.
  *  - "clean": explainer style. A calm line, the spoken word highlighted.
+ *  - "toon": cartoon scenes. Two words at a time in condensed caps with an ink stroke; key words in yellow.
  */
 export const Captions: React.FC<{ variant: 'pop' | 'clean'; y: number; maxWidth: number; left?: number }> = ({ variant, y, maxWidth, left }) => {
   const frame = useCurrentFrame();
