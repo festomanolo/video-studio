@@ -386,34 +386,13 @@
       "dash": true,
       "head": "end"
      }
-    }
+    ]
    }
   },
   {
    "say": "You are exactly half way up. So sine of thirty is one half.",
    "visual": {
     "type": "lesson",
-    "objects": {
-     "half": {
-      "type": "label",
-      "x": -1.2,
-      "y": 2.3,
-      "text": "{1/2}",
-      "cue": "half",
-      "color": "amber",
-      "size": 1
-     },
-     "hm": {
-      "type": "label",
-      "x": -4.35,
-      "y": 1.5,
-      "text": "{1/2}",
-      "cue": "half",
-      "color": "ink",
-      "style": "plain",
-      "size": 0.55
-     }
-    },
     "do": [
      {
       "cue": "one",
@@ -424,6 +403,29 @@
       "pulse": [
        "me"
       ]
+     }
+    ],
+    "objects": [
+     {
+      "id": "half",
+      "type": "label",
+      "x": -1.2,
+      "y": 2.3,
+      "text": "{1/2}",
+      "cue": "half",
+      "color": "amber",
+      "size": 1
+     },
+     {
+      "id": "hm",
+      "type": "label",
+      "x": -4.35,
+      "y": 1.4,
+      "text": "{1/2}",
+      "cue": "half",
+      "color": "ink",
+      "style": "plain",
+      "size": 0.55
      }
     ]
    }
@@ -461,38 +463,6 @@
    "say": "You are below the middle line now. Half way down. So the answer is minus one half.",
    "visual": {
     "type": "lesson",
-    "objects": {
-     "mh": {
-      "type": "label",
-      "x": -4.42,
-      "y": -1.5,
-      "text": "−{1/2}",
-      "cue": "Half",
-      "color": "ink",
-      "style": "plain",
-      "size": 0.55
-     },
-     "down": {
-      "type": "line",
-      "cue": "Half",
-      "x1": "0.7+3*cos(a)",
-      "y1": "3*sin(a)",
-      "x2": -3.3,
-      "y2": "3*sin(a)",
-      "color": "coral",
-      "dash": true,
-      "enter": "fade"
-     },
-     "neg": {
-      "type": "label",
-      "x": 0.4,
-      "y": -1.4,
-      "text": "−{1/2}",
-      "cue": "minus",
-      "color": "coral",
-      "size": 1
-     }
-    },
     "do": [
      {
       "cue": "below",
@@ -507,6 +477,41 @@
       "cue": "minus",
       "card": "[deepamber:sin] [deepteal:210°] = [coral:−{1/2}]"
      }
+    ],
+    "objects": [
+     {
+      "id": "mh",
+      "type": "label",
+      "x": -4.42,
+      "y": -1.4,
+      "text": "−{1/2}",
+      "cue": "Half",
+      "color": "ink",
+      "style": "plain",
+      "size": 0.55
+     },
+     {
+      "id": "down",
+      "type": "line",
+      "cue": "Half",
+      "x1": "0.7+2.8*cos(a)",
+      "y1": "2.8*sin(a)",
+      "x2": -3.3,
+      "y2": "2.8*sin(a)",
+      "color": "coral",
+      "dash": true,
+      "enter": "fade"
+     },
+     {
+      "id": "neg",
+      "type": "label",
+      "x": 0.4,
+      "y": -1.4,
+      "text": "−{1/2}",
+      "cue": "minus",
+      "color": "coral",
+      "size": 1
+     }
     ]
    }
   },
@@ -515,60 +520,6 @@
    "visual": {
     "type": "lesson",
     "card": "[blue:cos] = how far across",
-    "objects": {
-     "flat": {
-      "type": "ruler",
-      "cue": "How#2",
-      "x": 0.7,
-      "y": -4.1,
-      "min": -1,
-      "max": 1,
-      "step": 0.5,
-      "unit": 3,
-      "value": "cos(a)",
-      "dir": "right",
-      "w": 0.6,
-      "fill": "softblue"
-     },
-     "f0": {
-      "type": "label",
-      "x": 0.7,
-      "y": -4.95,
-      "text": "0",
-      "cue": "far",
-      "color": "ink",
-      "style": "plain"
-     },
-     "f1": {
-      "type": "label",
-      "x": 3.7,
-      "y": -4.95,
-      "text": "1",
-      "cue": "far",
-      "color": "ink",
-      "style": "plain"
-     },
-     "fm": {
-      "type": "label",
-      "x": -2.3,
-      "y": -4.95,
-      "text": "−1",
-      "cue": "far",
-      "color": "ink",
-      "style": "plain"
-     },
-     "far": {
-      "type": "rect",
-      "cue": "different",
-      "x": 0.7,
-      "y": "3*sin(a)",
-      "w": "3*cos(a)",
-      "h": 0.3,
-      "align": "left",
-      "fill": "blue",
-      "enter": "fade"
-     }
-    },
     "do": [
      {
       "hide": [
