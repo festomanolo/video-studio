@@ -693,6 +693,7 @@
       "output": "projects/mix-11292100-the-dog-who-waited/out/mix-11292100-the-dog-who-waited.mp4",
       "project": "mix-11292100-the-dog-who-waited",
       "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "The dog who waited nine years (short story)",
