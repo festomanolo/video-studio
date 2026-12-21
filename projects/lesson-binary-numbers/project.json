@@ -77,30 +77,6 @@
      "sp": 2.4,
      "off": 0
     },
-    "objects": {
-     "glow": {
-      "type": "prop",
-      "kind": "bulb",
-      "x": 0,
-      "y": 1,
-      "size": 2.8,
-      "level": "one"
-     },
-     "st": {
-      "type": "label",
-      "x": 0,
-      "y": -2.4,
-      "text": "OFF",
-      "cue": "off",
-      "color": "line",
-      "size": 0.9
-     },
-     "me": {
-      "type": "mascot",
-      "x": -3.2,
-      "y": -5.2
-     }
-    },
     "do": [
      {
       "cue": "tiny",
@@ -129,6 +105,33 @@
       "over": 0.15,
       "sfx": "switch"
      }
+    ],
+    "objects": [
+     {
+      "id": "glow",
+      "type": "prop",
+      "kind": "bulb",
+      "x": 0,
+      "y": 1,
+      "size": 2.8,
+      "level": "one"
+     },
+     {
+      "id": "st",
+      "type": "label",
+      "x": 0,
+      "y": -2.4,
+      "text": "OFF",
+      "cue": "off",
+      "color": "line",
+      "size": 0.9
+     },
+     {
+      "id": "me",
+      "type": "mascot",
+      "x": -3.2,
+      "y": -5.2
+     }
     ]
    }
   },
@@ -148,8 +151,9 @@
       ]
      }
     ],
-    "objects": {
-     "q": {
+    "objects": [
+     {
+      "id": "q",
       "type": "label",
       "x": 3,
       "y": 3,
@@ -158,7 +162,7 @@
       "color": "amber",
       "size": 1.4
      }
-    }
+    ]
    }
   },
   {
