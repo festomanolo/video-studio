@@ -6,7 +6,7 @@ import { E, prog, spr, SPR } from '../lib/anim';
 import type { Word } from '../types';
 
 /** Groups words into short pages: breaks on punctuation, pauses, or `max` words. */
-const paginate = (words: Word[], max: number) => {
+export const paginate = (words: Word[], max: number) => {
   const pages: Word[][] = [];
   let cur: Word[] = [];
   words.forEach((w, i) => {
