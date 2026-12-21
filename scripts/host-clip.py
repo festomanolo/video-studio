@@ -56,3 +56,15 @@ def speech(x):
     if not runs:
         sys.exit("no speech found")
     big = max(e for *_, e in runs)
+    runs = [q for q in runs if q[2] > 0.04 * big]
+    return runs[0][0], runs[-1][1]
+
+
+def feats(s):
+    c = dct(np.log(s + 1e-8), norm="ortho", axis=1)[:, :13]
+    c[:, 0] *= 0.6
+    c = (c - c.mean(0)) / (c.std(0) + 1e-6)
+    return np.hstack([c, np.gradient(c, axis=0)])
+
+
+def loud(x, a, b):
