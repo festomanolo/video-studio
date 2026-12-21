@@ -44,3 +44,15 @@ def speech(x):
     r = np.array([np.sqrt(np.mean(x[i : i + WIN] ** 2)) for i in range(0, len(x) - WIN, HOP)])
     v = r > max(np.percentile(r, 97) * 0.12, 10 ** (-42 / 20))
     runs, i = [], 0
+    while i < len(v):
+        if v[i]:
+            j = i
+            while j < len(v) and v[j : j + 12].any():
+                j += 1
+            runs.append((i, j, float(np.sum(r[i:j] ** 2))))
+            i = j
+        else:
+            i += 1
+    if not runs:
+        sys.exit("no speech found")
+    big = max(e for *_, e in runs)
