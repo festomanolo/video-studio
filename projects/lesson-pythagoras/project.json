@@ -517,6 +517,9 @@
       "hide": [
        "run",
        "five"
+      ],
+      "show": [
+       "cheer"
       ]
      },
      {
