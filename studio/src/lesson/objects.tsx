@@ -110,3 +110,59 @@ const props: Record<string, (level: number, c: string | undefined, t: number) =>
   cloud: (_, c) => <path d="M-62 34 A30 30 0 0 1 -56 -24 A40 40 0 0 1 18 -40 A32 32 0 0 1 62 -6 A22 22 0 0 1 58 34 Z" fill={c ?? '#fff'} {...S} />,
   flame: (_, __, t) => <g transform={`scale(${1 + 0.04 * Math.sin(t * 17)} ${1 + 0.06 * Math.sin(t * 13)})`}><path d="M0 66 C-56 62 -52 6 -22 -14 C-20 6 -8 4 -8 -16 C-10 -42 2 -62 14 -74 C12 -46 52 -20 48 20 C46 48 26 66 0 66 Z" fill="#EE6148" {...S} /><path d="M2 58 C-24 54 -22 26 0 6 C6 22 26 26 24 42 C22 54 12 58 2 58 Z" fill="#FFD25E" /></g>,
   beaker: (l, c) => <><path d={`M-50 ${62 - 116 * l} L50 ${62 - 116 * l} L50 54 Q50 66 38 66 L-38 66 Q-50 66 -50 54 Z`} fill={c ?? '#5AA9F0'} opacity={0.75} /><path d="M-60 -72 L-50 -62 L-50 54 Q-50 66 -38 66 L38 66 Q50 66 50 54 L50 -62 L60 -72" fill="none" {...S} />{[-30, 0, 30].map((y) => <path key={y} d={`M50 ${y} L30 ${y}`} {...S} strokeWidth={4} />)}</>,
+  weight: (_, c) => <><path d="M-18 -44 A18 18 0 1 1 18 -44" fill="none" {...S} strokeWidth={9} /><path d="M-36 -44 L36 -44 L58 58 Q58 66 48 66 L-48 66 Q-58 66 -58 58 Z" fill={c ?? '#5B626B'} {...S} /></>,
+  mango: () => <><path d="M-46 14 C-54 -34 -6 -60 26 -46 C62 -28 58 30 18 50 C-14 64 -42 44 -46 14 Z" fill="#F5A81C" {...S} /><path d="M10 -46 C48 -40 56 14 26 42 C40 6 34 -26 10 -46 Z" fill="#EE6148" opacity={0.75} /><path d="M20 -48 C22 -62 30 -70 36 -72" fill="none" {...S} /><path d="M24 -56 C2 -78 -24 -72 -34 -62 C-16 -48 6 -46 24 -56 Z" fill="#58B368" {...S} /></>,
+  knife: () => <><path d="M-8 -78 C26 -56 28 0 24 30 L-8 30 Z" fill="#E3E7EA" {...S} /><rect x={-14} y={30} width={36} height={62} rx={10} fill="#8A5A33" {...S} /></>,
+  car: (_, c) => <><path d="M-84 24 L-84 -4 L-52 -10 L-32 -44 L34 -44 L56 -10 L84 0 L84 24 Z" fill={c ?? '#EE6148'} {...S} /><path d="M-36 -12 L-22 -34 L-2 -34 L-2 -12 Z M10 -12 L10 -34 L28 -34 L40 -12 Z" fill="#DDF1F7" {...S} strokeWidth={4} />{[-46, 46].map((x) => <g key={x}><circle cx={x} cy={26} r={20} fill="#23262A" /><circle cx={x} cy={26} r={8} fill="#C9CED3" /></g>)}</>,
+  tree: () => <><path d="M-12 78 L-8 0 L-30 -22 M8 78 L8 0 L30 -24" fill="none" stroke="#8A5A33" strokeWidth={14} strokeLinecap="round" /><path d="M-88 -26 C-78 -66 -30 -62 -14 -74 C26 -82 78 -60 88 -26 C40 -12 -40 -12 -88 -26 Z" fill="#58B368" {...S} /></>,
+};
+export const PROP_KINDS = Object.keys(props);
+
+const DRAW_IN = new Set(['circle', 'line', 'arc', 'plot', 'poly', 'axes']);
+/** Objects whose own coordinates are not `x`,`y`: they pop around this point instead. */
+const centre = (d: Obj, n: Draw['n']): [number, number] => {
+  if (d.x1 !== undefined) return [(n('x1') + n('x2')) / 2, (n('y1') + n('y2')) / 2];
+  if (d.points) { const e = d.points as [Num, Num][]; return [n('x') + (typeof e[0][0] === 'number' ? (e.reduce((s, p) => s + Number(p[0]), 0) / e.length || 0) : 0), n('y') + (typeof e[0][1] === 'number' ? (e.reduce((s, p) => s + Number(p[1]), 0) / e.length || 0) : 0)]; }
+  return [n('x'), n('y')];
+};
+
+/** One reader for a property at one copy of a repeated object. */
+export const reader = (d: Obj, env: Env) => (key: string, fallback = 0) => num(d[key] as Num | undefined, env, fallback);
+export const copies = (d: Obj, env: Env): Env[] => (d.repeat === undefined ? [{ ...env, i: 0 }] : Array.from({ length: Math.max(0, Math.round(num(d.repeat, { ...env, i: 0 }))) }, (_, i) => ({ ...env, i })));
+
+const appear = (p: Placed, i: number) => {
+  const age = p.age - i * Math.min(0.06, 0.9 / Math.max(1, i + 1));
+  return { age, gone: Math.min(1, Math.max(0, p.left / FADE)) };
+};
+
+/** All non-text objects. */
+export const Shape: React.FC<{ p: Placed; env: Env; t: number; settled: boolean }> = ({ p, env, t, settled }) => {
+  const d = p.def;
+  return (
+    <>
+      {copies(d, env).map((e, i) => {
+        const n = reader(d, e);
+        const { age, gone } = appear(p, i);
+        if (age < 0 && !settled) return null;
+        const draw = DRAW_IN.has(d.type) && d.enter !== 'pop';
+        const k = settled ? 1 : draw ? out(age / (d.type === 'plot' ? 1 : 0.55)) : 1;
+        const pop = settled || draw || d.enter === 'fade' ? 1 : back(age / 0.38);
+        const op = n('opacity', 1) * gone * (d.enter === 'fade' && !settled ? Math.min(1, age / 0.4) : 1);
+        if (op <= 0.001) return null;
+        const [cx, cy] = centre(d, n);
+        const s = Math.max(0, pop * n('scale', 1) * (1 + 0.16 * p.pulse)), rot = -n('rot');
+        const X = px(cx), Y = py(cy);
+        const tf = s === 1 && rot === 0 ? undefined : `translate(${X} ${Y}) rotate(${rot}) scale(${s}) translate(${-X} ${-Y})`;
+        const body = d.type === 'prop'
+          ? <g transform={`translate(${X} ${Y}) scale(${(U / 92) * n('size', 1)})`}>{props[d.kind as string]?.(n('level', 1), d.color ? color(d.color) : undefined, t)}</g>
+          : drawn[d.type]?.({ d, env: e, n, k, t });
+        return <g key={i} transform={tf} opacity={op}>{body}</g>;
+      })}
+    </>
+  );
+};
+
+/** Text on the board. style: sticker (default: coloured, ink edge), plain, chip. */
+export const Label: React.FC<{ p: Placed; env: Env; w: number; h: number; settled: boolean }> = ({ p, env, w, h, settled }) => {
+  const d = p.def;
+  return (
