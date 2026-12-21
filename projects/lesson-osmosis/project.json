@@ -117,3 +117,23 @@
     "type": "lesson",
     "do": [
      { "cue": "moving", "pulse": ["go", "ret", "w1", "w2"] },
+     { "cue": "three", "set": { "k": 1 }, "until": "back", "card": "[blue:3] cross over" },
+     { "cue": "one", "card": "[blue:3] cross over, [blue:1] comes back" }
+    ]
+   }
+  },
+  {
+   "say": "Three minus one is two. The sugar side gains two, so its level goes up!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "two", "card": "3 − 1 = [blue:2]" },
+     { "cue": "gains", "pulse": ["nr"] },
+     { "cue": "up", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+    ],
+    "objects": [
+     { "id": "up", "type": "line", "x1": 0.7, "y1": 0.65, "x2": 0.7, "y2": 1.55, "color": "coral", "width": 13, "head": "end", "cue": "level" }
+    ]
+   }
+  },
+  {
