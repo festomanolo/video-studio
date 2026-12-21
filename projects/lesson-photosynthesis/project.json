@@ -219,8 +219,9 @@
       "card": "[blue:H_2O] + CO_2"
      }
     ],
-    "objects": {
-     "gas": {
+    "objects": [
+     {
+      "id": "gas",
       "type": "dot",
       "cue": "carbon",
       "repeat": 6,
@@ -233,7 +234,8 @@
       "stroke": "ink",
       "z": 3
      },
-     "gl": {
+     {
+      "id": "gl",
       "type": "label",
       "x": -3.6,
       "y": 3.5,
@@ -242,7 +244,7 @@
       "color": "line",
       "size": 0.65
      }
-    }
+    ]
    }
   },
   {
@@ -252,7 +254,7 @@
     "do": [
      {
       "cue": "Sunlight",
-      "card": "+ [deepamber:sunlight]",
+      "card": "[blue:H_2O] + CO_2 + [deepamber:light]",
       "sfx": "sparkle"
      },
      {
@@ -262,8 +264,9 @@
       ]
      }
     ],
-    "objects": {
-     "sun": {
+    "objects": [
+     {
+      "id": "sun",
       "type": "prop",
       "kind": "sun",
       "cue": "Sunlight",
@@ -271,7 +274,8 @@
       "y": 4.3,
       "size": 1.05
      },
-     "rays": {
+     {
+      "id": "rays",
       "type": "line",
       "cue": "Sunlight",
       "repeat": 5,
