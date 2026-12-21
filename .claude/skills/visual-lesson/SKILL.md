@@ -71,6 +71,8 @@ floor ceil round mod exp sign clamp(x,a,b) mix(a,b,k) ramp(x,at,width) smooth(k)
 - `repeat: 12` draws copies; place them with `i`: tiles `"mod(i,3)"`, rows `"floor(i/3)"`; flow `"mix(-4,4,mod(t*0.3+i/6,1))"`.
 
 **Text** (labels and cards): `{1/2}` fraction, `x^2`, `x^{10}`, `H_2`, `[amber:word]` colour, `{{a}}` live value, `{{a|1}}` one decimal.
+A live sum must be true at every moment, not only at the end: work out the answer from the rounded number that is shown,
+`12 ÷ {{w|1}} = {{12/(round(w*10)/10)|1}}`. Never have two mascots on the board at once: `hide` one as the other arrives.
 **Colours:** ink grey line teal deepteal softteal amber deepamber softamber coral softcoral blue softblue green softgreen purple
 softpurple brown white paper. One colour per idea for the whole lesson, in the picture and in the formula. On cards use
 deepamber / deepteal / coral / blue (amber and soft colours are too pale there); on the board, stickers use the light ones.
