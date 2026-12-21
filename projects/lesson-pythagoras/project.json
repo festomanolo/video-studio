@@ -377,6 +377,34 @@
       ],
       "sfx": "swoosh-air"
      }
+    ],
+    "objects": [
+     {
+      "id": "s5",
+      "type": "poly",
+      "cue": "square",
+      "points": [
+       [
+        "ox+s*(0)",
+        "oy+s*(3)"
+       ],
+       [
+        "ox+s*(4)",
+        "oy+s*(0)"
+       ],
+       [
+        "ox+s*(7)",
+        "oy+s*(4)"
+       ],
+       [
+        "ox+s*(3)",
+        "oy+s*(7)"
+       ]
+      ],
+      "fill": "softamber",
+      "color": "deepamber",
+      "width": 8
+     }
     ]
    }
   },
@@ -398,15 +426,17 @@
       "card": "[coral:9] + [blue:16] = [deepamber:25]"
      }
     ],
-    "objects": {
-     "cheer": {
+    "objects": [
+     {
+      "id": "cheer",
       "type": "mascot",
       "x": -3.2,
       "y": -5.3,
       "cue": "fit",
       "mood": "happy"
      },
-     "c25": {
+     {
+      "id": "c25",
       "type": "label",
       "x": "ox+s*3.5",
       "y": "oy+s*3.5",
@@ -416,7 +446,7 @@
       "size": 1.3,
       "z": 9
      }
-    }
+    ]
    }
   },
   {
@@ -446,8 +476,9 @@
       "ease": "linear"
      }
     ],
-    "objects": {
-     "five": {
+    "objects": [
+     {
+      "id": "five",
       "type": "label",
       "x": "ox+s*5.9",
       "y": "oy+s*1.55",
