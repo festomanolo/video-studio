@@ -2453,6 +2453,7 @@
       "topic": "Short story: the smallest candle on Christmas Eve"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-24",
       "engine": "studio",
