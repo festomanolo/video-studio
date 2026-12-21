@@ -137,3 +137,23 @@
    }
   },
   {
+   "say": "This is osmosis. Water moves from where it is crowded to where it is less crowded.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "hide": ["up"] },
+     { "cue": "osmosis", "card": "[deepteal:osmosis]", "sfx": "chime" },
+     { "cue": "crowded", "set": { "sl.text": "crowded" }, "pulse": ["sl"] },
+     { "cue": "less", "set": { "sr.text": "less crowded", "sr.color": "softblue" }, "pulse": ["sr"] }
+    ],
+    "objects": [
+     { "id": "flow", "type": "line", "x1": -2.4, "y1": 3.2, "x2": 1.1, "y2": 3.2, "color": "coral", "width": 15, "head": "end", "cue": "moves" }
+    ]
+   }
+  },
+  {
+   "say": "This wall is called a semi-permeable membrane.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "hide": ["flow"] },
