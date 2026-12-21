@@ -263,7 +263,10 @@
      },
      {
       "cue": "four",
-      "card": "[coral:12] ÷ [deepamber:4]"
+      "card": "[coral:12] ÷ [deepamber:4]",
+      "pulse": [
+       "sq"
+      ]
      }
     ],
     "objects": [
