@@ -375,7 +375,8 @@
       "set": {
        "w": 2
       },
-      "until": "Two"
+      "until": "Two",
+      "card": "[coral:12] ÷ [deepamber:{{w|1}}] = {{12/w|1}}"
      },
      {
       "cue": "six",
@@ -401,7 +402,8 @@
        "w": 1
       },
       "until": "square",
-      "sfx": "swoosh-deep"
+      "sfx": "swoosh-deep",
+      "card": "[coral:12] ÷ [deepamber:{{w|1}}] = {{12/w|1}}"
      },
      {
       "cue": "twelve",
@@ -481,112 +483,11 @@
     "vars": {
      "c": 0
     },
-    "objects": {
-     "knife": {
-      "type": "prop",
-      "kind": "knife",
-      "x": -2.5,
-      "y": "2.6-c",
-      "size": 1.8,
-      "cue": "knife"
-     },
-     "mango": {
-      "type": "prop",
-      "kind": "mango",
-      "x": -2.5,
-      "y": -1,
-      "size": 1.6,
-      "cue": "knife",
-      "z": -1
-     },
-     "k1": {
-      "type": "label",
-      "x": -2.5,
-      "y": -3,
-      "text": "tiny area",
-      "cue": "tiny",
-      "color": "softcoral",
-      "size": 0.5
-     },
-     "k2": {
-      "type": "label",
-      "x": -2.5,
-      "y": -3.8,
-      "text": "BIG pressure",
-      "cue": "big",
-      "color": "amber",
-      "size": 0.5
-     },
-     "bag": {
-      "type": "rect",
-      "cue": "school",
-      "x": 2.5,
-      "y": 0.6,
-      "w": 2.9,
-      "h": 3.4,
-      "r": 0.6,
-      "fill": "blue"
-     },
-     "pocket": {
-      "type": "rect",
-      "cue": "school",
-      "x": 2.5,
-      "y": -0.2,
-      "w": 2,
-      "h": 1.2,
-      "r": 0.25,
-      "fill": "softblue"
-     },
-     "st1": {
-      "type": "rect",
-      "cue": "wide",
-      "x": 1.75,
-      "y": 1.9,
-      "w": 0.6,
-      "h": 2.6,
-      "r": 0.25,
-      "fill": "amber"
-     },
-     "st2": {
-      "type": "rect",
-      "cue": "wide",
-      "x": 3.25,
-      "y": 1.9,
-      "w": 0.6,
-      "h": 2.6,
-      "r": 0.25,
-      "fill": "amber"
-     },
-     "b1": {
-      "type": "label",
-      "x": 2.5,
-      "y": -3,
-      "text": "big area",
-      "cue": "big#2",
-      "color": "softteal",
-      "size": 0.5
-     },
-     "b2": {
-      "type": "label",
-      "x": 2.5,
-      "y": -3.8,
-      "text": "small pressure",
-      "cue": "soft",
-      "color": "softteal",
-      "size": 0.5
-     },
-     "me": {
-      "type": "mascot",
-      "x": 0,
-      "y": -5.3,
-      "size": 0.9
-     }
-    },
     "do": [
      {
       "cue": "sharp",
       "set": {
-       "c": 1.5
+       "c": 1.9
       },
       "over": 0.5
      },
@@ -598,6 +499,119 @@
       "pulse": [
        "me"
       ]
+     }
+    ],
+    "objects": [
+     {
+      "id": "knife",
+      "type": "prop",
+      "kind": "knife",
+      "x": -2.5,
+      "y": "3-c",
+      "size": 1.8,
+      "rot": 180,
+      "cue": "knife"
+     },
+     {
+      "id": "mango",
+      "type": "prop",
+      "kind": "mango",
+      "x": -2.5,
+      "y": -1,
+      "size": 1.6,
+      "cue": "knife",
+      "z": 1
+     },
+     {
+      "id": "k1",
+      "type": "label",
+      "x": -2.5,
+      "y": -3,
+      "text": "tiny area",
+      "cue": "tiny",
+      "color": "softcoral",
+      "size": 0.5
+     },
+     {
+      "id": "k2",
+      "type": "label",
+      "x": -2.5,
+      "y": -3.8,
+      "text": "BIG pressure",
+      "cue": "big",
+      "color": "amber",
+      "size": 0.5
+     },
+     {
+      "id": "bag",
+      "type": "rect",
+      "cue": "school",
+      "x": 2.5,
+      "y": 0.6,
+      "w": 2.9,
+      "h": 3.4,
+      "r": 0.6,
+      "fill": "blue"
+     },
+     {
+      "id": "pocket",
+      "type": "rect",
+      "cue": "school",
+      "x": 2.5,
+      "y": -0.2,
+      "w": 2,
+      "h": 1.2,
+      "r": 0.25,
+      "fill": "softblue"
+     },
+     {
+      "id": "st1",
+      "type": "rect",
+      "cue": "wide",
+      "x": 1.75,
+      "y": 1.9,
+      "w": 0.6,
+      "h": 2.6,
+      "r": 0.25,
+      "fill": "amber"
+     },
+     {
+      "id": "st2",
+      "type": "rect",
+      "cue": "wide",
+      "x": 3.25,
+      "y": 1.9,
+      "w": 0.6,
+      "h": 2.6,
+      "r": 0.25,
+      "fill": "amber"
+     },
+     {
+      "id": "b1",
+      "type": "label",
+      "x": 2.5,
+      "y": -3,
+      "text": "big area",
+      "cue": "big#2",
+      "color": "softteal",
+      "size": 0.5
+     },
+     {
+      "id": "b2",
+      "type": "label",
+      "x": 2.5,
+      "y": -3.8,
+      "text": "small pressure",
+      "cue": "soft",
+      "color": "softteal",
+      "size": 0.5
+     },
+     {
+      "id": "me",
+      "type": "mascot",
+      "x": 0,
+      "y": -5.3,
+      "size": 0.9
      }
     ]
    }
