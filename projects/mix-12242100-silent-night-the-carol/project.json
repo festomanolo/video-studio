@@ -77,3 +77,19 @@
           }
         ],
         "title": "How the Carol Came Together",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "An organist, in a church. So why was the carol sung with a guitar?",
+      "visual": {
+        "bgQuery": "church organ",
+        "label": "THE PUZZLE",
+        "text": "Why a Guitar?",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The popular answer is mice. They damaged the organ, the story goes, so a guitar saved Christmas.",
+      "visual": {
+        "bgQuery": "field mouse",
