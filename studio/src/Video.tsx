@@ -6,6 +6,7 @@ import { SceneProvider, StudioProvider, type Layout } from './context';
 import { getTheme } from './theme';
 import { Scene3D } from './scenes/scene3d';
 import { ToonScene } from './scenes/toon';
+import { LessonFilm } from './lesson/LessonFilm';
 import type { Scene, Timeline } from './types';
 import { Ambient, PhotoBg, ScenePhoto } from './components/Background';
 import { Host } from './avatar/VideoAvatar';
