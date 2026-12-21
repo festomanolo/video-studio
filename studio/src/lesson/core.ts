@@ -208,3 +208,29 @@ export const compileLesson = (tl: Pick<Timeline, 'scenes' | 'words'>): Compiled 
   }
   for (const v of out.vars.values()) v.glides.sort((a, b) => a.t0 - b.t0);
   for (const o of out.insts) for (const g of o.props.values()) g.sort((a, b) => a.t0 - b.t0);
+  out.cards.sort((a, b) => a.t - b.t);
+  // One sound at a time: several things landing together make a single pop, and an explicit sound wins.
+  const rank = (n: string) => (n === 'pop' ? 0 : n === 'ding' ? 1 : 2);
+  out.sounds = out.sounds.sort((a, b) => a.t - b.t || rank(b.name) - rank(a.name)).filter((s, i, all) => !all.some((o, j) => j !== i && Math.abs(o.t - s.t) < 0.3 && (rank(o.name) > rank(s.name) || (rank(o.name) === rank(s.name) && j < i))));
+  return out;
+};
+
+/** A glide starts from wherever the value is at that moment, so an interrupted move never jumps. */
+const glideAt = (init: number, glides: Glide[], t: number, envAt: (t: number) => Env): number => {
+  let v = init;
+  for (let i = 0; i < glides.length; i++) {
+    const g = glides[i];
+    if (t < g.t0) break;
+    const until = Math.min(t, glides[i + 1]?.t0 ?? Infinity);
+    const k = g.t1 <= g.t0 ? 1 : clamp((until - g.t0) / (g.t1 - g.t0), 0, 1);
+    const to = typeof g.to === 'number' ? g.to : compile(g.to)(envAt(g.t0 - 1e-4));
+    v = v + (to - v) * EASE[g.ease](k);
+  }
+  return v;
+};
+
+export const envAt = (c: Compiled, t: number): Env => {
+  const env: Env = { t };
+  for (const [k, v] of c.vars) env[k] = glideAt(v.init, v.glides, t, (s) => envAt(c, s));
+  return env;
+};
