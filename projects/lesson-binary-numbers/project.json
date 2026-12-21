@@ -317,19 +317,6 @@
    "say": "On is one. Off is zero. So the computer writes thirteen as: one, one, zero, one.",
    "visual": {
     "type": "lesson",
-    "objects": {
-     "bits": {
-      "type": "label",
-      "x": "(i-1.5)*sp+off",
-      "y": -1.2,
-      "text": "{{mod(floor((n+0.001)/2^(3-i)),2)}}",
-      "cue": "one#2",
-      "repeat": 4,
-      "color": "ink",
-      "style": "chip",
-      "size": 0.8
-     }
-    },
     "do": [
      {
       "cue": "thirteen",
@@ -355,6 +342,20 @@
       "pulse": [
        "bits"
       ]
+     }
+    ],
+    "objects": [
+     {
+      "id": "bits",
+      "type": "label",
+      "x": "(i-1.5)*sp+off",
+      "y": -1.2,
+      "text": "{{mod(floor((n+0.001)/2^(3-i)),2)}}",
+      "cue": "one#2",
+      "repeat": 4,
+      "color": "ink",
+      "style": "chip",
+      "size": 0.8
      }
     ]
    }
@@ -425,37 +426,6 @@
    "say": "Want bigger numbers? Add one more lamp. It is worth sixteen. Now you can reach thirty one!",
    "visual": {
     "type": "lesson",
-    "objects": {
-     "lamp5": {
-      "type": "prop",
-      "kind": "bulb",
-      "cue": "Add",
-      "at": 0.4,
-      "x": "-2.5*sp+off",
-      "y": 2,
-      "size": 1.45,
-      "level": 1
-     },
-     "v16": {
-      "type": "label",
-      "x": "-2.5*sp+off",
-      "y": 0.2,
-      "text": "16",
-      "cue": "sixteen",
-      "color": "softteal",
-      "size": 0.8
-     },
-     "b5": {
-      "type": "label",
-      "x": "-2.5*sp+off",
-      "y": -1.2,
-      "text": "1",
-      "cue": "sixteen",
-      "color": "ink",
-      "style": "chip",
-      "size": 0.8
-     }
-    },
     "do": [
      {
       "cue": "Add",
@@ -475,6 +445,40 @@
        "me"
       ],
       "card": "16 + 8 + 4 + 2 + 1 = [deepamber:31]"
+     }
+    ],
+    "objects": [
+     {
+      "id": "lamp5",
+      "type": "prop",
+      "kind": "bulb",
+      "cue": "Add",
+      "at": 0.4,
+      "x": "-2.5*sp+off",
+      "y": 2,
+      "size": 1.45,
+      "level": 1
+     },
+     {
+      "id": "v16",
+      "type": "label",
+      "x": "-2.5*sp+off",
+      "y": 0.2,
+      "text": "16",
+      "cue": "sixteen",
+      "color": "softteal",
+      "size": 0.8
+     },
+     {
+      "id": "b5",
+      "type": "label",
+      "x": "-2.5*sp+off",
+      "y": -1.2,
+      "text": "1",
+      "cue": "sixteen",
+      "color": "ink",
+      "style": "chip",
+      "size": 0.8
      }
     ]
    }
@@ -521,7 +525,7 @@
      },
      {
       "cue": "lamps",
-      "card": "1 0 1 1 0 0 1",
+      "card": "on  and  off",
       "set": {
        "n": 6
       },
