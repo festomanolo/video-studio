@@ -18,9 +18,8 @@ const ff = process.env.FFMPEG ?? '/Volumes/MacX/Apps/VoxCPM2/ffmpeg';
 const args = process.argv.slice(2), cut = args.findIndex((a) => a.startsWith('--'));
 const ids = cut < 0 ? args : args.slice(0, cut), rest = cut < 0 ? [] : args.slice(cut);
 const opt = (k, d) => { const i = rest.indexOf(`--${k}`); return i < 0 ? d : rest[i + 1]; };
-const stills = rest.includes('--stills');
-const scale = stills ? 0.33 : 2 / 3;
-const outDir = path.join(ROOT, 'projects', id, 'out');
+const stills = rest.includes('--stills'), tabs = Number(opt('tabs', 2));
+if (!ids.length) { console.error('usage: lesson-render.mjs <id>... [--stills] [--every s] [--at s,s] [--tabs n]'); process.exit(2); }
 
 const pub = fs.mkdtempSync(path.join(os.tmpdir(), 'lesson-pub-'));
 fs.mkdirSync(path.join(pub, 'p'));
