@@ -199,6 +199,50 @@
       },
       "until": "minus"
      }
+    ],
+    "objects": [
+     {
+      "id": "ruler",
+      "type": "ruler",
+      "x": -3.6,
+      "y": 0,
+      "min": -1,
+      "max": 1,
+      "step": 0.5,
+      "unit": 2.8,
+      "value": "sin(a)",
+      "w": 0.6
+     },
+     {
+      "id": "r0",
+      "type": "label",
+      "x": -4.35,
+      "y": 0,
+      "text": "0",
+      "cue": "zero",
+      "color": "ink",
+      "style": "plain"
+     },
+     {
+      "id": "r1",
+      "type": "label",
+      "x": -4.35,
+      "y": 2.8,
+      "text": "1",
+      "cue": "one",
+      "color": "ink",
+      "style": "plain"
+     },
+     {
+      "id": "rm",
+      "type": "label",
+      "x": -4.4,
+      "y": -2.8,
+      "text": "−1",
+      "cue": "minus",
+      "color": "ink",
+      "style": "plain"
+     }
     ]
    }
   },
@@ -207,47 +251,6 @@
    "visual": {
     "type": "lesson",
     "card": "",
-    "objects": {
-     "start": {
-      "type": "label",
-      "x": 2.75,
-      "y": -0.42,
-      "text": "start",
-      "cue": "here",
-      "color": "softteal",
-      "size": 0.4
-     },
-     "path": {
-      "type": "arc",
-      "cue": "Ride",
-      "x": 0.7,
-      "y": 0,
-      "r": 3,
-      "from": 0,
-      "to": "a",
-      "color": "teal",
-      "width": 12,
-      "enter": "pop"
-     },
-     "deg": {
-      "type": "label",
-      "x": "0.7+2.3*cos(a/2)",
-      "y": "2.3*sin(a/2)",
-      "text": "{{a}}°",
-      "cue": "quarter",
-      "color": "softteal",
-      "size": 0.5
-     },
-     "big": {
-      "type": "label",
-      "x": -0.35,
-      "y": 1.7,
-      "text": "1",
-      "cue": "So",
-      "color": "amber",
-      "size": 1.1
-     }
-    },
     "do": [
      {
       "set": {
@@ -284,6 +287,51 @@
        "me",
        "big"
       ]
+     }
+    ],
+    "objects": [
+     {
+      "id": "start",
+      "type": "label",
+      "x": 2.6,
+      "y": -0.45,
+      "text": "start",
+      "cue": "here",
+      "color": "softteal",
+      "size": 0.5
+     },
+     {
+      "id": "path",
+      "type": "arc",
+      "cue": "Ride",
+      "x": 0.7,
+      "y": 0,
+      "r": 2.8,
+      "from": 0,
+      "to": "a",
+      "color": "teal",
+      "width": 12,
+      "enter": "pop"
+     },
+     {
+      "id": "deg",
+      "type": "label",
+      "x": "0.7+1.15*cos(a/2)",
+      "y": "1.15*sin(a/2)+0.1",
+      "text": "{{a}}°",
+      "cue": "quarter",
+      "color": "softteal",
+      "size": 0.5
+     },
+     {
+      "id": "big",
+      "type": "label",
+      "x": -0.35,
+      "y": 1.7,
+      "text": "1",
+      "cue": "So",
+      "color": "amber",
+      "size": 1.1
      }
     ]
    }
@@ -325,14 +373,15 @@
       }
      }
     ],
-    "objects": {
-     "across": {
+    "objects": [
+     {
+      "id": "across",
       "type": "line",
       "cue": "measure",
-      "x1": "0.7+3*cos(a)",
-      "y1": "3*sin(a)",
+      "x1": "0.7+2.8*cos(a)",
+      "y1": "2.8*sin(a)",
       "x2": -3.3,
-      "y2": "3*sin(a)",
+      "y2": "2.8*sin(a)",
       "color": "deepamber",
       "dash": true,
       "head": "end"
