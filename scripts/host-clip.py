@@ -114,3 +114,15 @@ vt, st = o.lead + (r0 + np.arange(len(m))) * t, (s0 + m) * t
 dur = o.dur or o.lead + len(ref) / SR + 0.42
 n = int(round(dur * o.fps))
 T = (np.arange(n) + 0.5) / o.fps
+S = np.interp(T, vt, st)
+S = np.where(T < vt[0], st[0] - (vt[0] - T), np.where(T > vt[-1], st[-1] + (T - vt[-1]), S))
+
+info = subprocess.run([o.ffmpeg, "-hide_banner", "-i", o.clip], capture_output=True, text=True).stderr
+line = next(l for l in info.splitlines() if "Video:" in l)
+fps = float(line.split(" fps")[0].split()[-1])
+w, h = next(tuple(map(int, p.split()[0].split("x"))) for p in line.split(", ") if "x" in p.split()[0] and p.split()[0].replace("x", "").isdigit())
+raw = subprocess.run([o.ffmpeg, "-nostdin", "-v", "error", "-threads", "2", "-i", o.clip, "-t", str(S.max() + 0.5), "-pix_fmt", "yuv420p", "-f", "rawvideo", "-"], check=True, capture_output=True).stdout
+size = w * h * 3 // 2
+have = len(raw) // size
+pick = np.clip(np.floor(S * fps).astype(int), 0, have - 1)
+cmd = [o.ffmpeg, "-hide_banner", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-s", f"{w}x{h}", "-r", str(o.fps), "-i", "-"]
