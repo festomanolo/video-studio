@@ -97,3 +97,23 @@
   },
   {
    "say": "Count the water. Ten on this side. Only six on that side, because sugar takes up room.",
+   "visual": {
+    "type": "lesson",
+    "card": "Count the [blue:water]",
+    "do": [
+     { "cue": "Ten", "pulse": ["w1", "go"] },
+     { "cue": "six", "pulse": ["w2", "ret"] },
+     { "cue": "sugar", "pulse": ["sugar"] }
+    ],
+    "objects": [
+     { "id": "nl", "type": "label", "x": -2.2, "y": 4.4, "text": "{{10-2*k}} water", "color": "softblue", "size": 0.7, "cue": "Ten" },
+     { "id": "nr", "type": "label", "x": 2.2, "y": 4.4, "text": "{{6+2*k}} water", "color": "softblue", "size": 0.7, "cue": "six" }
+    ]
+   }
+  },
+  {
+   "say": "They all keep moving. Three cross over, while only one comes back.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "moving", "pulse": ["go", "ret", "w1", "w2"] },
