@@ -65,28 +65,11 @@ try {
   fs.cpSync(path.join(ROOT, 'studio/public/sfx'), path.join(pub, 'sfx'), { recursive: true });
   for (const id of ids) fs.cpSync(path.join(ROOT, 'studio/public/p', id), path.join(pub, 'p', id), { recursive: true });
   serveUrl = await bundle({ entryPoint: path.join(ROOT, 'studio/src/index.ts'), publicDir: pub, rootDir: path.join(ROOT, 'studio') });
-  browser = await openBrowser('chrome', { chromiumOptions: { gl: 'angle' } });
-  const composition = await selectComposition({ serveUrl, id, puppeteerInstance: browser });
-  if (stills) {
-    const queue = times.map((t, i) => ({ t, i }));
-    await Promise.all([0, 1].map(async () => {
-      for (let job = queue.shift(); job; job = queue.shift()) {
-        await renderStill({ serveUrl, composition, puppeteerInstance: browser, frame: Math.min(tl.durationInFrames - 1, Math.round(job.t * tl.fps)), scale, imageFormat: 'jpeg', jpegQuality: 85, output: path.join(out, `${String(job.i).padStart(2, '0')}.jpg`) });
-      }
-    }));
-  } else {
-    const mp4 = path.join(outDir, `${id}.mp4`), part = path.join(outDir, `${id}.part.mp4`), cover = Number(opt('cover', JSON.parse(fs.readFileSync(path.join(ROOT, 'projects', id, 'project.json'), 'utf8')).lesson?.cover ?? end * 0.6));
-    await renderStill({ serveUrl, composition, puppeteerInstance: browser, frame: Math.round(cover * tl.fps), scale: 0.5, imageFormat: 'jpeg', jpegQuality: 82, output: path.join(outDir, `${id}.jpg`) });
-    let shown = 0;
-    await renderMedia({
-      serveUrl, composition, puppeteerInstance: browser, scale, codec: 'h264', crf: 23, x264Preset: 'medium', audioCodec: 'aac', audioBitrate: '96k', imageFormat: 'jpeg', jpegQuality: 90,
-      concurrency: Number(opt('tabs', 2)), offthreadVideoCacheSizeInBytes: 1e8, mediaCacheSizeInBytes: 1e8, outputLocation: part,
-      onProgress: ({ progress }) => { if (progress - shown >= 0.1) { shown = progress; console.log(`${id} ${Math.round(progress * 100)}%`); } },
-    });
-    // Index at the front, so a phone starts playing at once over the school Wi-Fi.
-    execFileSync(ff, ['-v', 'error', '-y', '-i', part, '-c', 'copy', '-movflags', '+faststart', mp4]);
-    fs.rmSync(part);
-    console.log(mp4, `${(fs.statSync(mp4).size / 1e6).toFixed(1)} MB`);
+  browser = await openBrowser('chrome', { chromiumOptions: { gl: 'angle' }, onBrowserDownload: () => { throw new Error('Chrome Headless Shell is missing: run `npx remotion browser ensure` in studio/'); } });
+  for (const id of ids) {
+    const tl = JSON.parse(fs.readFileSync(path.join(pub, 'p', id, 'timeline.json'), 'utf8'));
+    const composition = await selectComposition({ serveUrl, id, puppeteerInstance: browser });
+    await (stills ? stillSheet : video)(id, tl, composition);
   }
 } finally {
   await browser?.close({ silent: true });
