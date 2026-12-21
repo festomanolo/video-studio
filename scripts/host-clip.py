@@ -91,3 +91,15 @@ def dtw(a, b, la, lb):
         path.append((i - 1, j - 1))
         k = B[i, j]
         i, j = (i - 1, j - 1) if k == 0 else (i - 1, j) if k == 1 else (i, j - 1)
+    path = path[::-1]
+    return path, float(np.mean([d[p] for p in path])), float(d.mean())
+
+
+ap = argparse.ArgumentParser()
+ap.add_argument("clip"); ap.add_argument("voice"); ap.add_argument("out")
+ap.add_argument("--fps", type=int, default=30); ap.add_argument("--lead", type=float, default=0.18)
+ap.add_argument("--dur", type=float); ap.add_argument("--mux", action="store_true"); ap.add_argument("--ffmpeg", default="ffmpeg")
+o = ap.parse_args()
+
+src, ref = pcm(o.ffmpeg, o.clip), pcm(o.ffmpeg, o.voice)
+s0, s1 = speech(src); r0, r1 = speech(ref)
