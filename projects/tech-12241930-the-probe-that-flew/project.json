@@ -24,7 +24,8 @@
       "visual": {
         "type": "fact",
         "imageQuery": "Parker Solar Probe launch Delta IV Heavy",
-        "label": "Launched 2018"
+        "label": "LAUNCHED 2018",
+        "text": "NASA's Parker Solar Probe"
       }
     },
     {
