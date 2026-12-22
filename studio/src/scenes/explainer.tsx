@@ -1,6 +1,6 @@
 import React from 'react';
 import { Highlight, type PrismTheme } from 'prism-react-renderer';
-import { Img, staticFile } from 'remotion';
+import { AbsoluteFill, Img, Loop, OffthreadVideo, staticFile } from 'remotion';
 import { useScene, useStudio } from '../context';
 import { MONO, SANS } from '../fonts';
 import { display } from '../theme';
