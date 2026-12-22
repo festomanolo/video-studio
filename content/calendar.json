@@ -2497,6 +2497,8 @@
     {
       "channel": "mix",
       "date": "2026-12-25",
+      "engine": "studio",
+      "error": null,
       "facts": "Write 5 or 6 fresh, original, kind jokes about Christmas food, presents, trees, snowmen and wrapping paper. No religious jokes. No facts needed.",
       "format": "jokes",
       "hook": "Why was the Christmas tree bad at sewing? It kept dropping its needles.",
