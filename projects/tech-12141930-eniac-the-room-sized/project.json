@@ -24,7 +24,8 @@
       "visual": {
         "type": "fact",
         "imageQuery": "ENIAC Penn",
-        "label": "ENIAC, 1946"
+        "label": "ENIAC, 1946",
+        "text": "Meet ENIAC, The Room-Sized Computer"
       }
     },
     {
