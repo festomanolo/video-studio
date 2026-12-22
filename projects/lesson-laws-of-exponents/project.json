@@ -478,7 +478,7 @@
      },
      {
       "cue": "over",
-      "card": "2^[deepamber:3] ÷ 2^[deepteal:3]"
+      "card": "2[deepamber:^3] ÷ 2[deepteal:^3]"
      },
      {
       "cue": "Every",
