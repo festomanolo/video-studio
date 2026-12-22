@@ -2557,6 +2557,8 @@
     {
       "channel": "mix",
       "date": "2026-12-26",
+      "engine": "studio",
+      "error": null,
       "facts": "In November 1922 the British archaeologist Howard Carter, funded by Lord Carnarvon, found the tomb of the Egyptian king Tutankhamun in the Valley of the Kings. A buried step was found on 4 November. On 26 November Carter made a small hole in a sealed door and looked in by candlelight. Asked if he could see anything, he later wrote that he answered: 'Yes, wonderful things.' Tutankhamun became king as a child, at about nine, and died at about nineteen, more than 3,000 years ago. His gold mask is world famous. The 'curse of the pharaoh' is a myth: say so plainly; Carter himself lived until 1939.",
       "format": "mini documentary",
       "hook": "One small hole in a sealed door revealed a room full of treasure.",
