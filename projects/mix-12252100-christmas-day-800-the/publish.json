@@ -1,0 +1,120 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "9d9b5d80-5850-47c3-ad72-0012c7433beb",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/5jiOxn4N9l.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "b5258333-9ab4-46f0-a060-043b346912ec",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/ELWqENOpWm.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797978283.297438,
+  "queuedAt": 1797978218.744211,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "He walked into church on Christmas Day a king and came out an emperor. Did he know it was coming?\n\nRome, 25 December 800: Pope Leo III crowns Charlemagne emperor. His biographer says he would have stayed away had he known the plan. Historians debate it. Do you think he was really surprised?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#charlemagne #christmasday800 #medievalhistory #hiddenhistory #historyfacts",
+      "channel": "florah_vista",
+      "date": "2026-12-23T09:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxz9ui3m00039k2fonb20s0s"
+        }
+      ],
+      "scheduledAt": 1797978283.116449,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "On 25 December 800, Pope Leo III crowned Charlemagne, king of the Franks, emperor in Saint Peter's Church in Rome. His biographer Einhard wrote that he would not have entered the church had he known the plan, and historians debate whether he was really surprised. Watch more Hidden History next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#charlemagne #christmasday800 #medievalhistory #hiddenhistory #historyfacts #Shorts",
+      "channel": "@the-templars",
+      "date": "2026-12-25T17:45:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "20:45 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxz9ui8300049k2f3ewd63s2"
+        }
+      ],
+      "scheduledAt": 1797978283.297381,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "charlemagne",
+            "value": "charlemagne"
+          },
+          {
+            "label": "charlemagne crowned emperor",
+            "value": "charlemagne crowned emperor"
+          },
+          {
+            "label": "christmas day 800",
+            "value": "christmas day 800"
+          },
+          {
+            "label": "pope leo iii",
+            "value": "pope leo iii"
+          },
+          {
+            "label": "einhard",
+            "value": "einhard"
+          },
+          {
+            "label": "king of the franks",
+            "value": "king of the franks"
+          },
+          {
+            "label": "medieval history",
+            "value": "medieval history"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "christmasday800",
+            "value": "christmasday800"
+          },
+          {
+            "label": "medievalhistory",
+            "value": "medievalhistory"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "historyfacts",
+            "value": "historyfacts"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Christmas Day 800: Was Charlemagne's Crown Really a Surprise? #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
