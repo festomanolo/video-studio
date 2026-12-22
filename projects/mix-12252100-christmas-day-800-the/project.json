@@ -256,3 +256,46 @@
             "cam": "extreme",
             "cue": "stranger",
             "do": {
+              "einhard": "look"
+            },
+            "focus": "einhard",
+            "mood": {
+              "einhard": "smug"
+            }
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "He wrote that Charlemagne said he would never have entered the church, had he known what the pope planned.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "pope",
+            "id": "king",
+            "look": "king",
+            "mood": "angry"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.65,
+              -0.1
+            ],
+            "face": "king",
+            "id": "pope",
+            "look": "pope",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 30,
+          "mood": "scared"
