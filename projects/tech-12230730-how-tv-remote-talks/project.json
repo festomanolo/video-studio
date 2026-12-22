@@ -32,21 +32,10 @@
     {
       "say": "Think of a friend signalling you with a flashlight.",
       "visual": {
-        "bgQuery": "flashlight",
-        "items": [
-          {
-            "cue": "friend",
-            "icon": "🙋",
-            "text": "A friend in the dark"
-          },
-          {
-            "cue": "signalling",
-            "icon": "🔦",
-            "text": "Flashes that carry a message"
-          }
-        ],
-        "title": "Like A Flashlight Signal",
-        "type": "bullets"
+        "type": "footage",
+        "videoQuery": "flashlight in the dark",
+        "imageQuery": "flashlight",
+        "label": "Like a flashlight signal"
       }
     },
     {
