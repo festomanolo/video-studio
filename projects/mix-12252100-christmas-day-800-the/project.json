@@ -84,3 +84,46 @@
             "look": "king",
             "mood": "smug",
             "outfit": {
+              "hat": "none"
+            }
+          },
+          {
+            "act": "idle",
+            "at": [
+              -1.3,
+              -0.9
+            ],
+            "hold": "spear",
+            "id": "guard",
+            "look": "guard"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 40,
+          "hold": "flag",
+          "holdShare": 0.2,
+          "look": "guard",
+          "mood": "happy"
+        },
+        "label": "Charlemagne, king of the Franks",
+        "props": [
+          {
+            "at": [
+              1.7,
+              -1.1
+            ],
+            "face": -15,
+            "kind": "map"
+          }
+        ],
+        "set": "camp",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "insert",
+            "cue": "already",
+            "focus": "map"
+          },
