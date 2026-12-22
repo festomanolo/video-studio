@@ -729,7 +729,10 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
                         _ => bail!("waiting for {base} to be scheduled (this version posts at the same time)"),
                     }
                 }
-                None => best_slot(&cfg, &platform, t0 + lead, &occupied, preferred),
+                None => match prior["date"].as_str().and_then(parse_iso).filter(|_| replacing) {
+                    Some(d) => d,
+                    None => best_slot(&cfg, &platform, t0 + lead, &occupied, preferred),
+                },
             };
             let composed = match var {
                 Some(var) => compose_for(root, var, &cfg, account),
