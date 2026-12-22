@@ -23,11 +23,9 @@
     {
       "say": "In nineteen fifty-five, a Sears newspaper ad invited children to call Santa.",
       "visual": {
-        "bgQuery": "old newspaper",
-        "label": "a newspaper ad about calling Santa",
-        "sub": "placed by Sears",
-        "type": "stat",
-        "value": "1955"
+        "type": "footage",
+        "imageQuery": "1955 Sears Santa Claus advertisement",
+        "label": "Sears ad, 1955"
       }
     },
     {
