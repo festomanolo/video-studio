@@ -1,0 +1,43 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "On Christmas Day 800, Pope Leo III crowned Charlemagne emperor in Rome. His biographer wrote that he'd have stayed out of the church had he known the plan, but historians debate it. Do you think he was really surprised? #charlemagne #christmasday800 #hiddenhistory #medievalhistory #historyfacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12252100-christmas-day-800-the",
+  "mode": "trend",
+  "music": {
+    "query": "medieval choir calm",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "On Christmas Day in the year 800, a king knelt and rose an emperor.",
+      "visual": {
+        "cast": [
+          {
+            "act": "kneel",
+            "at": [
+              -0.5,
+              0
+            ],
+            "face": "pope",
+            "id": "king",
+            "look": "king",
+            "mood": "calm"
+          },
+          {
+            "act": "give",
+            "at": [
+              0.55,
+              -0.1
+            ],
+            "face": "king",
+            "id": "pope",
+            "look": "pope",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
