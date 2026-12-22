@@ -545,3 +545,45 @@
      }
     ]
    }
+  },
+  {
+   "say": "Fold a paper three times, then two more times. That makes thirty two layers. Two to the power five!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "hide": [
+       "valQ",
+       "left1"
+      ],
+      "card": "",
+      "set": {
+       "d": 0,
+       "c": 0,
+       "k": 0,
+       "g": 0,
+       "p": 0,
+       "me.mood": "calm"
+      },
+      "over": 0.8
+     },
+     {
+      "cue": "three",
+      "set": {
+       "p": 2
+      },
+      "over": 0.6,
+      "pulse": [
+       "amb"
+      ]
+     },
+     {
+      "cue": "more",
+      "set": {
+       "k": 2,
+       "p": 4
+      },
+      "over": 0.8
+     },
+     {
+      "cue": "layers",
