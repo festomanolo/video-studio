@@ -382,7 +382,7 @@
      },
      {
       "cue": "over",
-      "card": "2^[deepamber:5] ÷ 2^[deepteal:2]"
+      "card": "2[deepamber:^5] ÷ 2[deepteal:^2]"
      }
     ],
     "objects": [
