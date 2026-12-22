@@ -601,3 +601,47 @@
             "cue": "would",
             "do": {
               "guide": "point"
+            },
+            "focus": "guide",
+            "mood": {
+              "guide": "happy"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "snow"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Rome, 25 December 800: Pope Leo III crowns Charlemagne emperor.\nHis biographer says he would have stayed away had he known the plan. Historians debate it.\nDo you think he was really surprised?",
+    "hashtags": [
+      "#charlemagne",
+      "#christmasday800",
+      "#medievalhistory",
+      "#hiddenhistory",
+      "#historyfacts"
+    ],
+    "hook": "He walked into church on Christmas Day a king and came out an emperor. Did he know it was coming?",
+    "ytDescription": "On 25 December 800, Pope Leo III crowned Charlemagne, king of the Franks, emperor in Saint Peter's Church in Rome. His biographer Einhard wrote that he would not have entered the church had he known the plan, and historians debate whether he was really surprised. Watch more Hidden History next.",
+    "ytTags": [
+      "charlemagne",
+      "charlemagne crowned emperor",
+      "christmas day 800",
+      "pope leo iii",
+      "einhard",
+      "king of the franks",
+      "medieval history",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "Christmas Day 800: Was Charlemagne's Crown Really a Surprise?"
+  },
+  "style": "cinematic",
+  "theme": "royal",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
