@@ -52,3 +52,21 @@
      { "cue": "lifts", "card": "What lifts the water?", "set": { "me.mood": "wow" }, "pulse": ["water"] }
     ],
     "objects": [
+     { "id": "ground", "type": "rect", "x": 0, "y": -4.6, "w": 10, "h": 1.8, "fill": "#B98555", "color": "brown", "r": 0 },
+     { "id": "roots", "type": "line", "repeat": 3, "x1": 0, "y1": -4.3, "x2": "-1.8+1.8*i", "y2": "-5.3+0.3*(i==1)", "color": "#8A5A33", "width": 10 },
+     { "id": "stem", "type": "rect", "x": 0, "y": -5.1, "w": 1.5, "h": 7.8, "align": "bottom", "r": 0.3, "fill": "softgreen", "color": "green", "width": 5 },
+     { "id": "tube", "type": "rect", "x": 0, "y": -5.0, "w": 0.7, "h": 7.6, "align": "bottom", "r": 0.2, "fill": "white", "color": "blue", "width": 3 },
+     { "id": "link", "type": "line", "x1": 0, "y1": -4.8, "x2": 0, "y2": 2.4, "color": "blue", "width": 5, "z": 2, "hidden": true },
+     { "id": "water", "type": "dot", "repeat": 13, "r": 0.2, "color": "blue", "stroke": "ink", "z": 3,
+       "x": "0.04*sin(t*90+i*70)",
+       "y": "-4.8+0.55*mod(i+s,13)",
+       "opacity": "clamp(min(mod(i+s,13)*2.5,(12.6-mod(i+s,13))*2.5),0,1)" },
+     { "id": "leaf", "type": "prop", "kind": "leaf", "x": 0, "y": 3.9, "size": 2, "z": 5 },
+     { "id": "me", "type": "mascot", "x": 3.2, "y": -3.7 }
+    ]
+   }
+  },
+  {
+   "say": "Inside the stem, thin tubes run from root to leaf. They are the xylem.",
+   "visual": {
+    "type": "lesson",
