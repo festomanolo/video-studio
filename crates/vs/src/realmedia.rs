@@ -27,6 +27,8 @@ fn agent() -> ureq::Agent {
 fn fetch(agent: &ureq::Agent, url: &str, auth: Option<&str>, cap: u64) -> Result<Vec<u8>> {
     let mut wait = 4;
     for attempt in 0..5 {
+        let mut req = agent.get(url);
+        if let Some(a) = auth {
     let mut req = agent.get(url);
     if let Some(a) = auth {
         req = req.set("Authorization", a);
