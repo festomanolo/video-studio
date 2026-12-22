@@ -141,7 +141,7 @@
    "visual": {
     "type": "lesson",
     "do": [
-     { "hide": ["up"] },
+     { "hide": ["up"], "set": { "k": 0 }, "over": 0.7 },
      { "cue": "osmosis", "card": "[deepteal:osmosis]", "sfx": "chime" },
      { "cue": "crowded", "set": { "sl.text": "crowded" }, "pulse": ["sl"] },
      { "cue": "less", "set": { "sr.text": "less crowded", "sr.color": "softblue" }, "pulse": ["sr"] }
