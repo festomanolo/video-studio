@@ -49,26 +49,10 @@
     {
       "say": "Now picture hot oil spitting from a pan. You grab the lid and hide behind it.",
       "visual": {
-        "bgQuery": "frying pan",
-        "items": [
-          {
-            "cue": "oil",
-            "icon": "🍳",
-            "text": "Hot oil spits at you"
-          },
-          {
-            "cue": "lid",
-            "icon": "✋",
-            "text": "You grab the lid"
-          },
-          {
-            "cue": "hide",
-            "icon": "🛡️",
-            "text": "You stay safe behind it"
-          }
-        ],
-        "title": "Think Of Your Kitchen",
-        "type": "bullets"
+        "type": "footage",
+        "videoQuery": "frying pan oil splatter",
+        "imageQuery": "frying pan oil",
+        "label": "Hide behind the lid"
       }
     },
     {
