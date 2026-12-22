@@ -162,6 +162,9 @@ enum Cmd {
         project: String,
         #[arg(long)]
         dry_run: bool,
+        /// swap the already scheduled post for the current render, same time slot
+        #[arg(long)]
+        replace: bool,
     },
     /// Render the Instagram feed card (template artwork + large text) for a video, or for every owner video
     Cards {
