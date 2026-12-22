@@ -377,3 +377,45 @@
       "at": 0.9,
       "set": {
        "m": 5
+      },
+      "over": 0.6
+     },
+     {
+      "cue": "over",
+      "card": "2^[deepamber:5] ÷ 2^[deepteal:2]"
+     }
+    ],
+    "objects": [
+     {
+      "id": "valQ",
+      "type": "label",
+      "x": 0,
+      "y": -2.8,
+      "text": "{{2^round(m)}} ÷ {{2^round(k)}} = {{2^(round(m)-round(k))}}",
+      "cue": "over",
+      "color": "softamber",
+      "size": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "say": "Each two below cancels one two on top. Two over two is one.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "below",
+      "pulse": [
+       "tea"
+      ]
+     },
+     {
+      "cue": "cancels",
+      "set": {
+       "c": 2,
+       "me.mood": "think"
+      },
+      "over": 1,
+      "ease": "linear"
+     },
