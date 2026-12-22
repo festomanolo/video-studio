@@ -41,8 +41,7 @@
     {
       "say": "Colonel Harry Shoup was on duty. Would he hang up? No, he played along.",
       "visual": {
-        "type": "footage",
-        "videoQuery": "vintage rotary phone",
+        "type": "fact",
         "imageQuery": "rotary telephone",
         "label": "Colonel Shoup played along"
       }
