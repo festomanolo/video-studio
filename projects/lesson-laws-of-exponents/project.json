@@ -82,3 +82,45 @@
     "card": "2",
     "vars": {
      "m": 1,
+     "k": 0,
+     "d": 0,
+     "c": 0,
+     "p": 0,
+     "g": 0
+    },
+    "do": [
+     {
+      "cue": "times",
+      "set": {
+       "m": 2
+      },
+      "over": 0.4,
+      "card": "2 × 2"
+     },
+     {
+      "cue": "times#2",
+      "set": {
+       "m": 3
+      },
+      "over": 0.4,
+      "card": "2 × 2 × 2"
+     },
+     {
+      "cue": "shorter",
+      "set": {
+       "me.mood": "think"
+      },
+      "pulse": [
+       "amb"
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "id": "bar",
+      "type": "line",
+      "x1": -4.5,
+      "y1": 0.5,
+      "x2": "-3.85+(max(m,k)-1)*1.1+0.65",
+      "y2": 0.5,
+      "width": 8,
