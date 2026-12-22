@@ -250,3 +250,45 @@
    }
   },
   {
+   "say": "The big two is the base. The small number is the exponent. It counts the twos.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "base",
+      "card": "[blue:2]^3    base [blue:2]",
+      "pulse": [
+       "ambt"
+      ]
+     },
+     {
+      "cue": "exponent",
+      "card": "2^[deepamber:3]    exponent [deepamber:3]"
+     },
+     {
+      "cue": "counts",
+      "pulse": [
+       "amb"
+      ],
+      "set": {
+       "me.mood": "calm"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now multiply by two to the power two. Two more twos join the row.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "hide": [
+       "v8"
+      ],
+      "card": ""
+     },
+     {
+      "cue": "power",
+      "card": "2^[deepamber:3] × 2^[deepteal:2]"
+     },
