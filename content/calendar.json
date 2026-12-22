@@ -2329,6 +2329,7 @@
       "hook": "The first digital camera needed 23 seconds to save one photo.",
       "id": "c0119",
       "planned": true,
+      "retryAfter": 1798081200.0,
       "slot": "19:30",
       "status": "planned",
       "topic": "The first digital camera was a heavy box with tiny pictures",
