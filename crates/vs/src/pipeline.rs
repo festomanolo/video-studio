@@ -255,7 +255,11 @@ pub fn build(target: &str, engine: Engine, jobs: usize, offline: bool) -> Result
         },
         _ => None,
     };
-    if let Some(ov) = &ov {
+    // Real footage of the thing a scene talks about (`footage` visuals, Pexels), then every imageQuery
+    // (Wikimedia Commons first for real objects, Openverse as the fallback).
+    if !offline {
+        let key = paths.project_dir.file_name().map(|f| f.to_string_lossy().to_string()).unwrap_or_else(|| project.id.clone());
+        resolve_footage(&mut scenes, &key, aspect, &paths, &mut credits);
         let mut n = 0;
         for s in scenes.iter_mut() {
             resolve_images(&mut s.visual, ov, aspect, &paths, &mut credits, &mut n);
