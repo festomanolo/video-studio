@@ -367,6 +367,12 @@ pub fn mark_replace(root: &Path, id: &str) -> Result<usize> {
     let mut n = 0;
     if let Some(ts) = s["targets"].as_object_mut() {
         for (tid, t) in ts.iter_mut() {
+            if main.contains(tid) && t["status"] == "scheduled" {
+                t["status"] = json!("replace");
+                n += 1;
+            }
+        }
+    }
 pub fn enqueue(root: &Path, id: &str, force: bool) -> Result<()> {
     let cfg = config(root);
     if cfg["enabled"] != true && !force {
