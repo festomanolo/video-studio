@@ -9,6 +9,7 @@ mod post;
 mod product;
 mod project;
 mod publish;
+mod realmedia;
 mod scenery;
 mod skills;
 mod supervisor;
