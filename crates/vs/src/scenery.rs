@@ -51,7 +51,7 @@ pub fn resolve(scenes: &mut [Scene], key: &str, ov: &Client, aspect: &str, root:
     let mut used: HashSet<String> = ledger.as_object().into_iter().flat_map(|m| m.values()).filter_map(|v| v["id"].as_str().map(String::from)).collect();
     for (i, s) in scenes.iter_mut().enumerate() {
         let kind = s.visual["type"].as_str().unwrap_or("").to_string();
-        if OWN_PICTURES.contains(&kind.as_str()) || s.visual.get("hostClip").is_some() || s.visual.get("bg").is_some() || s.visual.get("image").is_some() {
+        if OWN_PICTURES.contains(&kind.as_str()) || s.visual.get("hostClip").is_some() || s.visual.get("bg").is_some() || s.visual.get("image").is_some() || s.visual.get("video").is_some() {
             continue;
         }
         let slot = format!("{key}:{i}");
