@@ -386,3 +386,46 @@
           {
             "cam": "wide",
             "cue": "Historians",
+            "do": {
+              "guide": "scared",
+              "left": "angry",
+              "right": "angry"
+            },
+            "mood": {
+              "guide": "scared",
+              "left": "angry",
+              "right": "angry"
+            }
+          }
+        ],
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Einhard noticed something else, too. Late in life, the emperor tried to learn to write.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              0.55,
+              0
+            ],
+            "hold": "scroll",
+            "id": "king",
+            "look": "king",
+            "outfit": {
+              "beard": "#d8d4cb",
+              "hair": "#d8d4cb"
+            }
+          },
+          {
+            "act": "look",
+            "at": [
+              -0.75,
+              -0.3
+            ],
+            "face": "king",
+            "id": "einhard",
+            "look": "scholar",
+            "mood": "happy",
