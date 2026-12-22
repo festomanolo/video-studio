@@ -22,7 +22,7 @@
     {
       "say": "Meet Eniac, shown in February nineteen forty-six at the University of Pennsylvania.",
       "visual": {
-        "type": "footage",
+        "type": "fact",
         "imageQuery": "ENIAC Penn",
         "label": "ENIAC, 1946"
       }
