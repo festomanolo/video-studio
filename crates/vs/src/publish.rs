@@ -360,6 +360,13 @@ fn write_state(v: &Video, s: &Value) {
 pub fn mark_replace(root: &Path, id: &str) -> Result<usize> {
     let v = load(root, id)?;
     let cfg = config(root);
+    let account = account_of(&v.project, v.film);
+    let main: Vec<String> = cfg["accounts"][account]["targets"].as_array().into_iter().flatten().filter_map(|t| t["id"].as_str().map(String::from)).collect();
+    let _g = lock();
+    let mut s = read_state(&v);
+    let mut n = 0;
+    if let Some(ts) = s["targets"].as_object_mut() {
+        for (tid, t) in ts.iter_mut() {
 pub fn enqueue(root: &Path, id: &str, force: bool) -> Result<()> {
     let cfg = config(root);
     if cfg["enabled"] != true && !force {
