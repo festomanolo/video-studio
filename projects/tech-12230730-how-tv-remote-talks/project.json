@@ -23,11 +23,10 @@
     {
       "say": "Most remotes have a small front light that human eyes cannot see: infrared.",
       "visual": {
-        "kicker": "THE HIDDEN LIGHT",
-        "preset": "orbit",
-        "subtitle": "Light that human eyes cannot see",
-        "title": "Infrared",
-        "type": "scene3d"
+        "type": "footage",
+        "videoQuery": "tv remote control",
+        "imageQuery": "television remote control",
+        "label": "Infrared: light you can't see"
       }
     },
     {
