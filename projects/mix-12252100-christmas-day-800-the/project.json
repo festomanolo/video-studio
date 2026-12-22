@@ -343,3 +343,46 @@
             "act": "think",
             "at": [
               -1.1,
+              -0.7
+            ],
+            "face": "right",
+            "hold": "book",
+            "id": "left",
+            "look": "scholar"
+          },
+          {
+            "act": "think",
+            "at": [
+              1.1,
+              -0.7
+            ],
+            "face": "left",
+            "id": "right",
+            "look": "scholar",
+            "outfit": {
+              "beard": "#6a4326",
+              "hair": "#6a4326",
+              "top": "#7a3b2e"
+            }
+          }
+        ],
+        "set": "tavern",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "guide"
+          },
+          {
+            "cam": "close",
+            "cue": "know",
+            "do": {
+              "guide": "think"
+            },
+            "focus": "guide",
+            "mood": {
+              "guide": "smug"
+            }
+          },
+          {
+            "cam": "wide",
+            "cue": "Historians",
