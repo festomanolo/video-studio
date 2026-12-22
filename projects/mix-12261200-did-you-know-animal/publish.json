@@ -1,0 +1,116 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "f250c062-ffbc-4378-ac85-6e3361e71ec9",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/aVSvO3kWmv.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "a1c9af49-0ce2-41b0-9e99-d0469f4f7cbc",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/GMIwh1jOw2.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1797978948.837071,
+  "queuedAt": 1797978911.942267,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "One animal's droppings come out shaped like cubes. And that may not be the strangest fact here.\n\nWombats leave cubes. Sea otters sometimes hold paws while they rest. And in one of these animals, the dad gives birth. Which one would you have called fake?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#animalfacts #didyouknow #wombat #seahorse #flamingo\n\nCredits:\nmusic \"Light_Playful_sounds3.wav\" by bainmack (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/bainmack/sounds/639248\nimage \"Makai's Ocean Thermal Energy Conversion\" by Vitafougue (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://commons.wikimedia.org/w/index.php?curid=85033746\nimage \"Wombat Hotel 2011\" by Mattinbgn (CC BY 3.0, https://creativecommons.org/licenses/by/3.0) https://commons.wikimedia.org/wiki/File:Wombat_Hotel_2011.JPG\nimage \"Sea-otter-morro-bay 13\" by Mike Baird from Morro Bay, USA (bairdphotos.com) (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Sea-otter-morro-bay_13.jpg\nimage \"Reflection of the Flamingo Hotel in front of the Bellagio\" by Julian Lupyan (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Reflection_of_the_Flamingo_Hotel_in_front_of_the_Bellagio.jpg\nimage \"Flock of Flamingos (Unsplash)\" by Shoot N' Design shootndesign (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Flock_of_Flamingos_(Unsplash).jpg\nimage \"Sculpture of a seahorse in Katowicki Park Leśny (Katowice, Poland)\" by Leszek Dobrowolski (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Sculpture_of_a_seahorse_in_Katowicki_Park_Le%C5%9Bny_(Katowice,_Poland).jpg",
+      "channel": "florah_vista",
+      "date": "2026-12-27T17:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "20:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmxza8rq300059k2fuohufliz"
+        }
+      ],
+      "scheduledAt": 1797978948.746954,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Wombats produce cube-shaped droppings, sea otters sometimes hold paws while resting, and male seahorses give birth. Watch our fruit facts next, where a banana is a berry and a strawberry is not.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#animalfacts #didyouknow #wombat #seahorse #flamingo #Shorts\n\nCredits:\nmusic \"Light_Playful_sounds3.wav\" by bainmack (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/bainmack/sounds/639248\nimage \"Makai's Ocean Thermal Energy Conversion\" by Vitafougue (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://commons.wikimedia.org/w/index.php?curid=85033746\nimage \"Wombat Hotel 2011\" by Mattinbgn (CC BY 3.0, https://creativecommons.org/licenses/by/3.0) https://commons.wikimedia.org/wiki/File:Wombat_Hotel_2011.JPG\nimage \"Sea-otter-morro-bay 13\" by Mike Baird from Morro Bay, USA (bairdphotos.com) (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Sea-otter-morro-bay_13.jpg\nimage \"Reflection of the Flamingo Hotel in front of the Bellagio\" by Julian Lupyan (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Reflection_of_the_Flamingo_Hotel_in_front_of_the_Bellagio.jpg\nimage \"Flock of Flamingos (Unsplash)\" by Shoot N' Design shootndesign (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Flock_of_Flamingos_(Unsplash).jpg\nimage \"Sculpture of a seahorse in Katowicki Park Leśny (Katowice, Poland)\" by Leszek Dobrowolski (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Sculpture_of_a_seahorse_in_Katowicki_Park_Le%C5%9Bny_(Katowice,_Poland).jpg",
+      "channel": "@the-templars",
+      "date": "2026-12-23T10:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "13:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmxza8rsr00069k2fkioyhx3y"
+        }
+      ],
+      "scheduledAt": 1797978948.837045,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "animal facts",
+            "value": "animal facts"
+          },
+          {
+            "label": "did you know",
+            "value": "did you know"
+          },
+          {
+            "label": "wombat cube poop",
+            "value": "wombat cube poop"
+          },
+          {
+            "label": "sea otters holding paws",
+            "value": "sea otters holding paws"
+          },
+          {
+            "label": "why flamingos are pink",
+            "value": "why flamingos are pink"
+          },
+          {
+            "label": "flamboyance of flamingos",
+            "value": "flamboyance of flamingos"
+          },
+          {
+            "label": "male seahorse gives birth",
+            "value": "male seahorse gives birth"
+          },
+          {
+            "label": "animalfacts",
+            "value": "animalfacts"
+          },
+          {
+            "label": "didyouknow",
+            "value": "didyouknow"
+          },
+          {
+            "label": "wombat",
+            "value": "wombat"
+          },
+          {
+            "label": "seahorse",
+            "value": "seahorse"
+          },
+          {
+            "label": "flamingo",
+            "value": "flamingo"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Which Animal Has Cube-Shaped Droppings? Animal Facts That Sound Made Up #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
