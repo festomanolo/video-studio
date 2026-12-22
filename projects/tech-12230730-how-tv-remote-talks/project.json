@@ -42,7 +42,7 @@
       "say": "Press a button, and the light flashes very fast, in a code for that button.",
       "visual": {
         "type": "fact",
-        "imageQuery": "remote control buttons",
+        "imageQuery": "Netflix and chill",
         "label": "ONE PRESS, ONE CODE",
         "text": "Every Button Has Its Own Code"
       }
