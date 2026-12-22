@@ -24,7 +24,8 @@
       "visual": {
         "type": "fact",
         "imageQuery": "face recognition smartphone",
-        "label": "30,000 invisible dots"
+        "label": "30,000 INVISIBLE DOTS",
+        "text": "30,000 Invisible Dots"
       }
     },
     {
@@ -50,8 +51,7 @@
     {
       "say": "Press your face into soft sand, and your nose leaves the deepest mark.",
       "visual": {
-        "type": "footage",
-        "videoQuery": "hand pressing sand",
+        "type": "fact",
         "imageQuery": "imprint in sand",
         "label": "Like a face in sand"
       }
