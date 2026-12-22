@@ -186,3 +186,66 @@ pub fn pexels_video(cache_root: &Path, q: &str, aspect: &str, min_secs: f64, use
         std::fs::write(&cached, serde_json::to_vec(&v)?)?;
         Ok(v)
     };
+    let mut videos: Vec<Value> = search(orientation)?["videos"].as_array().cloned().unwrap_or_default();
+    if videos.len() < 3 {
+        // any orientation: the scene crops to fill the frame
+        videos.extend(search("")?["videos"].as_array().cloned().unwrap_or_default());
+    }
+    videos.retain(|v| !used.contains(&format!("pexels:{}", v["id"])));
+    // relevance first, but skip clips too short to cover the line when a longer one is close by
+    let top: Vec<&Value> = videos.iter().take(6).collect();
+    let pick = top.iter().find(|v| v["duration"].as_f64().unwrap_or(0.0) >= min_secs).or(top.first()).copied().context(format!("no Pexels footage for {q:?}"))?;
+    let target = 1920.0;
+    let file = pick["video_files"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .filter(|f| f["file_type"].as_str() == Some("video/mp4") && f["link"].is_string())
+        .min_by_key(|f| {
+            let long = f["width"].as_f64().unwrap_or(0.0).max(f["height"].as_f64().unwrap_or(0.0));
+            // nearest to full HD, never above 4K, prefer sizes over the target
+            let over = if long > 2200.0 { 10_000.0 } else { 0.0 };
+            ((target - long).abs() + over + if long < target { 500.0 } else { 0.0 }) as i64
+        })
+        .context("no mp4 file in the Pexels result")?;
+    let id = pick["id"].as_u64().unwrap_or(0);
+    let cached = cache.join(format!("{id}-{}.mp4", file["id"].as_u64().unwrap_or(0)));
+    if !cached.exists() {
+        log(format!("downloading Pexels video {id} for {q:?}"));
+        let b = fetch(&ag, file["link"].as_str().unwrap(), None, 400 << 20)?;
+        if b.len() < 50_000 {
+            bail!("Pexels download too small");
+        }
+        std::fs::write(&cached, &b)?;
+    }
+    let page = pick["url"].as_str().unwrap_or("").to_string();
+    let title = page.trim_end_matches('/').rsplit('/').next().unwrap_or("").rsplit_once('-').map(|(a, _)| a.replace('-', " ")).filter(|t| !t.is_empty()).unwrap_or_else(|| format!("Pexels video {id}"));
+    Ok(Footage {
+        credit: Credit {
+            kind: "video".into(),
+            title,
+            creator: pick["user"]["name"].as_str().map(String::from),
+            license: "Pexels License".into(),
+            license_url: Some("https://www.pexels.com/license/".into()),
+            source_url: Some(page),
+            file: cached.file_name().unwrap().to_string_lossy().into(),
+        },
+        file: cached,
+        id: format!("pexels:{id}"),
+        secs: pick["duration"].as_f64().unwrap_or(0.0),
+    })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::allowed;
+    #[test]
+    fn licences() {
+        for ok in ["Public domain", "PD-USGov", "CC0", "CC BY 4.0", "CC BY 2.0"] {
+            assert!(allowed(ok), "{ok}");
+        }
+        for no in ["CC BY-SA 4.0", "CC BY-SA 3.0", "CC BY-NC 2.0", "CC BY-ND 4.0", "GFDL"] {
+            assert!(!allowed(no), "{no}");
+        }
+    }
+}
