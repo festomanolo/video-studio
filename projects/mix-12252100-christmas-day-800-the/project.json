@@ -213,3 +213,46 @@
               -0.65,
               0
             ],
+            "id": "king",
+            "look": "king",
+            "mood": "happy"
+          },
+          {
+            "act": "read",
+            "at": [
+              0.7,
+              -0.2
+            ],
+            "hold": "scroll",
+            "id": "einhard",
+            "look": "scholar",
+            "outfit": {
+              "glasses": false
+            }
+          }
+        ],
+        "label": "Einhard, his biographer",
+        "props": [
+          {
+            "at": [
+              1.9,
+              -1.2
+            ],
+            "kind": "candles"
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "king"
+          },
+          {
+            "cam": "medium",
+            "cue": "biographer",
+            "focus": "einhard"
+          },
+          {
+            "cam": "extreme",
+            "cue": "stranger",
+            "do": {
