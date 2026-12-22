@@ -419,3 +419,45 @@
       "over": 1,
       "ease": "linear"
      },
+     {
+      "cue": "top",
+      "pulse": [
+       "amb"
+      ]
+     },
+     {
+      "cue": "one#2",
+      "card": "{2/2} = 1",
+      "pulse": [
+       "cut"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Three twos are left. To divide, subtract the exponents.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "Three",
+      "card": "2^[deepamber:5] ÷ 2^[deepteal:2] = 2^3",
+      "pulse": [
+       "valQ"
+      ]
+     },
+     {
+      "cue": "subtract",
+      "card": "a^[deepamber:m] ÷ a^[deepteal:n] = a^{m−n}",
+      "set": {
+       "me.mood": "happy"
+      },
+      "sfx": "chime"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now a surprise. Two to the power three, over two to the power three. Every two cancels!",
+   "visual": {
