@@ -208,3 +208,45 @@
    "say": "Count the twos. There are three. So we write two to the power three. That is eight.",
    "visual": {
     "type": "lesson",
+    "do": [
+     {
+      "cue": "Count",
+      "set": {
+       "p": 2
+      },
+      "until": "three",
+      "ease": "linear"
+     },
+     {
+      "cue": "three",
+      "pulse": [
+       "amb"
+      ]
+     },
+     {
+      "cue": "power",
+      "card": "2^[deepamber:3]"
+     },
+     {
+      "cue": "eight",
+      "card": "2^[deepamber:3] = 8",
+      "set": {
+       "me.mood": "happy"
+      }
+     }
+    ],
+    "objects": [
+     {
+      "id": "v8",
+      "type": "label",
+      "x": 0,
+      "y": -2.8,
+      "text": "2 × 2 × 2 = 8",
+      "cue": "eight",
+      "color": "softamber",
+      "size": 0.8
+     }
+    ]
+   }
+  },
+  {
