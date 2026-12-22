@@ -420,6 +420,7 @@ fn run() -> Result<()> {
                     anyhow::bail!("{project} has no scheduled post to replace");
                 }
             }
+            // a replacement runs here and now; queueing it would also hand it to a running GUI's publisher
             if !dry_run {
                 publish::enqueue(&root, &project, true)?;
             }
