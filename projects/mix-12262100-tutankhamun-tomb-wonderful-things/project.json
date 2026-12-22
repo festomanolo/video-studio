@@ -1,0 +1,887 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "In November 1922, Howard Carter looked into Tutankhamun's tomb by candlelight. His reply, as he later wrote it: \"Yes, wonderful things.\" The famous curse? A myth. What would you hope to see through that hole? #tutankhamun #howardcarter #ancientegypt #hiddenhistory #historyfacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12262100-tutankhamun-tomb-wonderful-things",
+  "mode": "trend",
+  "music": {
+    "query": "ancient egypt ambient calm",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "One small hole in a sealed door revealed a room full of treasure.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.85,
+              -0.7
+            ],
+            "face": 140,
+            "hold": "candle",
+            "id": "carter",
+            "look": "man",
+            "outfit": {
+              "hat": "pith",
+              "hatColor": "#dcc793",
+              "legs": "#8f7242",
+              "top": "#c2a066",
+              "trim": "#7d5e33"
+            }
+          }
+        ],
+        "label": "Egypt, 1922",
+        "props": [
+          {
+            "at": [
+              0.3,
+              -2.6
+            ],
+            "id": "door",
+            "kind": "crate",
+            "size": 2.6
+          },
+          {
+            "at": [
+              0.3,
+              -1.52
+            ],
+            "id": "hole",
+            "kind": "lantern",
+            "size": 0.8,
+            "y": 1.2
+          },
+          {
+            "at": [
+              2.9,
+              -1.6
+            ],
+            "id": "treasure",
+            "kind": "gold",
+            "size": 1.7
+          },
+          {
+            "at": [
+              4.0,
+              -2.8
+            ],
+            "face": -20,
+            "kind": "throne"
+          },
+          {
+            "at": [
+              2.1,
+              -2.9
+            ],
+            "kind": "chest"
+          }
+        ],
+        "set": "cave",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "door"
+          },
+          {
+            "cam": "insert",
+            "cue": "revealed",
+            "focus": "treasure"
+          },
+          {
+            "cam": "extreme",
+            "cue": "treasure",
+            "do": {
+              "carter": "cheer"
+            },
+            "focus": "carter",
+            "mood": {
+              "carter": "happy"
+            }
+          }
+        ],
+        "type": "toon"
+      }
+    },
+    {
+      "say": "November 1922, the Valley of the Kings in Egypt. Lord Carnarvon was paying. Howard Carter, a British archaeologist, was digging.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.65,
+              0
+            ],
+            "id": "lord",
+            "look": "gentleman",
+            "mood": "smug",
+            "outfit": {
+              "hat": "straw",
+              "top": "#6b6f78"
+            }
+          },
+          {
+            "act": "point",
+            "at": [
+              0.65,
+              -0.1
+            ],
+            "hold": "hammer",
+            "id": "carter",
+            "look": "man",
+            "outfit": {
+              "hat": "pith",
+              "hatColor": "#dcc793",
+              "legs": "#8f7242",
+              "top": "#c2a066",
+              "trim": "#7d5e33"
+            }
+          }
+        ],
+        "crowd": {
+          "act": "work",
+          "count": 26,
+          "hold": "hammer",
+          "holdShare": 0.5,
+          "look": "egyptian"
+        },
+        "label": "Valley of the Kings",
+        "props": [
+          {
+            "at": [
+              -3.4,
+              -3.6
+            ],
+            "kind": "tent"
+          },
+          {
+            "at": [
+              2.2,
+              -1.4
+            ],
+            "kind": "crate"
+          },
+          {
+            "at": [
+              1.6,
+              -0.9
+            ],
+            "kind": "pot"
+          }
+        ],
+        "set": "desert",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "close",
+            "cue": "Lord",
+            "focus": "lord"
+          },
+          {
+            "cam": "medium",
+            "cue": "Howard",
+            "do": {
+              "carter": "work"
+            },
+            "focus": "carter"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "On the fourth, a buried step turned up. And steps lead somewhere.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.75,
+              -0.2
+            ],
+            "face": "right",
+            "hold": "hammer",
+            "id": "carter",
+            "look": "man",
+            "outfit": {
+              "hat": "pith",
+              "hatColor": "#dcc793",
+              "legs": "#8f7242",
+              "top": "#c2a066",
+              "trim": "#7d5e33"
+            }
+          },
+          {
+            "act": "look",
+            "at": [
+              1.15,
+              -1.0
+            ],
+            "id": "digger",
+            "look": "egyptian",
+            "mood": "calm"
+          }
+        ],
+        "label": "4 November 1922",
+        "props": [
+          {
+            "at": [
+              0.45,
+              0.1
+            ],
+            "id": "step",
+            "kind": "column",
+            "size": 1.4,
+            "y": -5.4
+          },
+          {
+            "at": [
+              0.45,
+              0.1
+            ],
+            "id": "marker",
+            "kind": "lantern",
+            "size": 1.3,
+            "y": 0.16
+          },
+          {
+            "at": [
+              2.4,
+              -1.6
+            ],
+            "kind": "rock"
+          }
+        ],
+        "set": "desert",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "buried",
+            "do": {
+              "carter": "kneel",
+              "digger": "cheer"
+            },
+            "focus": "marker",
+            "mood": {
+              "carter": "happy",
+              "digger": "happy"
+            }
+          },
+          {
+            "cam": "close",
+            "cue": "steps",
+            "do": {
+              "carter": "think"
+            },
+            "focus": "carter",
+            "mood": {
+              "carter": "smug"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "By the twenty-sixth, Carter was at a sealed door. He made a small hole, lifted a candle, and looked in.",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              -0.8,
+              -0.7
+            ],
+            "face": 140,
+            "hold": "candle",
+            "id": "carter",
+            "look": "man",
+            "outfit": {
+              "hat": "pith",
+              "hatColor": "#dcc793",
+              "legs": "#8f7242",
+              "top": "#c2a066",
+              "trim": "#7d5e33"
+            }
+          },
+          {
+            "act": "look",
+            "at": [
+              1.45,
+              -0.3
+            ],
+            "face": "carter",
+            "id": "lord",
+            "look": "gentleman",
+            "outfit": {
+              "hat": "straw",
+              "top": "#6b6f78"
+            }
+          }
+        ],
+        "label": "26 November 1922",
+        "props": [
+          {
+            "at": [
+              0.3,
+              -2.6
+            ],
+            "id": "door",
+            "kind": "crate",
+            "size": 2.6
+          },
+          {
+            "at": [
+              0.3,
+              -1.52
+            ],
+            "id": "hole",
+            "kind": "lantern",
+            "size": 0.8,
+            "y": 1.2
+          }
+        ],
+        "set": "cave",
+        "shots": [
+          {
+            "cam": "pull"
+          },
+          {
+            "cam": "insert",
+            "cue": "small",
+            "focus": "hole"
+          },
+          {
+            "cam": "push",
+            "cue": "lifted",
+            "do": {
+              "carter": "look"
+            },
+            "focus": "carter"
+          },
+          {
+            "cam": "close",
+            "cue": "looked",
+            "do": {
+              "lord": "think"
+            },
+            "focus": "lord",
+            "mood": {
+              "lord": "scared"
+            }
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Could he see anything? Carter later wrote that he answered: \"Yes, wonderful things.\"",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "face": "right",
+            "hold": "candle",
+            "id": "carter",
+            "look": "man",
+            "outfit": {
+              "hat": "pith",
+              "hatColor": "#dcc793",
+              "legs": "#8f7242",
+              "top": "#c2a066",
+              "trim": "#7d5e33"
+            }
+          },
+          {
+            "act": "give",
+            "at": [
+              0.65,
+              -0.1
+            ],
+            "face": "carter",
+            "id": "lord",
+            "look": "gentleman",
+            "mood": "scared",
+            "outfit": {
+              "hat": "straw",
+              "top": "#6b6f78"
+            }
+          }
+        ],
+        "props": [
+          {
+            "at": [
+              2.6,
+              -2.2
+            ],
+            "id": "treasure",
+            "kind": "gold",
+            "size": 1.7
+          },
+          {
+            "at": [
+              3.6,
+              -3.3
+            ],
+            "face": -20,
+            "kind": "throne"
+          },
+          {
+            "at": [
+              1.7,
+              -3.2
+            ],
+            "kind": "chest"
+          },
+          {
+            "at": [
+              -2.6,
+              -3.0
+            ],
+            "kind": "statue"
+          }
+        ],
+        "set": "cave",
+        "shots": [
+          {
+            "cam": "medium"
+          },
+          {
+            "cam": "close",
+            "cue": "Carter",
+            "focus": "carter"
+          },
+          {
+            "cam": "extreme",
+            "cue": "Yes",
+            "do": {
+              "carter": "talk",
+              "lord": "cheer"
+            },
+            "focus": "carter",
+            "mood": {
+              "carter": "happy",
+              "lord": "happy"
+            }
+          },
+          {
+            "cam": "insert",
+            "cue": "wonderful",
+            "focus": "treasure"
+          }
+        ],
+        "type": "toon"
+      }
+    },
+    {
+      "say": "It was the tomb of King Tutankhamun, dead for more than three thousand years. And he'd barely grown up.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -1.15,
+              -0.5
+            ],
+            "face": "right",
+            "hold": "lantern",
+            "id": "carter",
+            "look": "man",
+            "outfit": {
+              "hat": "pith",
+              "hatColor": "#dcc793",
+              "legs": "#8f7242",
+              "top": "#c2a066",
+              "trim": "#7d5e33"
+            }
+          }
+        ],
+        "label": "The tomb of Tutankhamun",
+        "props": [
+          {
+            "at": [
+              0.6,
+              -1.1
+            ],
+            "face": 40,
+            "kind": "sarcophagus"
+          },
+          {
+            "at": [
+              2.3,
+              -2.4
+            ],
+            "kind": "gold",
+            "size": 1.3
+          },
+          {
+            "at": [
+              -0.5,
+              -2.2
+            ],
+            "kind": "candles"
+          },
+          {
+            "at": [
+              1.9,
+              -0.7
+            ],
+            "kind": "pot"
+          }
+        ],
+        "set": "cave",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "insert",
+            "cue": "Tutankhamun",
+            "focus": "sarcophagus"
+          },
+          {
+            "cam": "close",
+            "cue": "barely",
+            "do": {
+              "carter": "think"
+            },
+            "focus": "carter",
+            "mood": {
+              "carter": "sad"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "He became king at about nine, an age for lost teeth and scraped knees. By about nineteen, he was dead.",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              -0.75,
+              0.1
+            ],
+            "hold": "staff",
+            "id": "boy",
+            "look": "pharaoh",
+            "mood": "calm",
+            "outfit": {
+              "size": 0.72
+            }
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.85,
+              -0.1
+            ],
+            "hold": "staff",
+            "id": "king",
+            "look": "pharaoh"
+          }
+        ],
+        "crowd": {
+          "act": "kneel",
+          "count": 36,
+          "look": "egyptian"
+        },
+        "props": [
+          {
+            "at": [
+              -0.75,
+              -0.95
+            ],
+            "kind": "throne"
+          },
+          {
+            "at": [
+              -2.1,
+              -1.8
+            ],
+            "kind": "column"
+          },
+          {
+            "at": [
+              2.2,
+              -2.0
+            ],
+            "kind": "column"
+          },
+          {
+            "at": [
+              3.6,
+              -0.8
+            ],
+            "face": 40,
+            "kind": "sarcophagus"
+          }
+        ],
+        "set": "desert",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "boy"
+          },
+          {
+            "cam": "close",
+            "cue": "lost",
+            "do": {
+              "boy": "laugh"
+            },
+            "focus": "boy",
+            "mood": {
+              "boy": "happy"
+            }
+          },
+          {
+            "cam": "medium",
+            "cue": "nineteen",
+            "focus": "king",
+            "mood": {
+              "king": "sad"
+            }
+          },
+          {
+            "cam": "insert",
+            "cue": "dead",
+            "focus": "sarcophagus"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Today his gold mask is world famous. So is the pharaoh's curse. But that curse is a myth.",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              0,
+              -0.6
+            ],
+            "id": "mask",
+            "look": "pharaoh",
+            "outfit": {
+              "hair": "#2a62a8",
+              "legs": "#f0bf3e",
+              "skin": "#f0bf3e",
+              "top": "#f0bf3e"
+            }
+          },
+          {
+            "act": "look",
+            "at": [
+              -1.0,
+              0.2
+            ],
+            "face": "mask",
+            "id": "visitor",
+            "look": "woman"
+          },
+          {
+            "act": "look",
+            "at": [
+              1.0,
+              0.2
+            ],
+            "face": "mask",
+            "id": "guide",
+            "look": "traveller"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 40
+        },
+        "era": "modern",
+        "props": [
+          {
+            "at": [
+              -2.4,
+              -1.4
+            ],
+            "kind": "candles"
+          },
+          {
+            "at": [
+              2.4,
+              -1.4
+            ],
+            "kind": "candles"
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "extreme",
+            "focus": "mask"
+          },
+          {
+            "cam": "close",
+            "cue": "curse",
+            "do": {
+              "visitor": "scared"
+            },
+            "focus": "visitor",
+            "mood": {
+              "visitor": "scared"
+            }
+          },
+          {
+            "cam": "medium",
+            "cue": "But",
+            "do": {
+              "guide": "talk"
+            },
+            "focus": "guide",
+            "mood": {
+              "guide": "smug"
+            }
+          }
+        ],
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Carter himself lived until 1939. So picture that small hole, and the candle in your hand. What would you hope to see?",
+      "visual": {
+        "cast": [
+          {
+            "act": "wave",
+            "at": [
+              -0.95,
+              -0.5
+            ],
+            "id": "carter",
+            "look": "man",
+            "mood": "happy",
+            "outfit": {
+              "hair": "#b9b4ab",
+              "hat": "pith",
+              "hatColor": "#dcc793",
+              "legs": "#8f7242",
+              "top": "#c2a066",
+              "trim": "#7d5e33"
+            }
+          },
+          {
+            "act": "look",
+            "at": [
+              1.1,
+              -0.2
+            ],
+            "hold": "candle",
+            "id": "guide",
+            "look": "traveller"
+          }
+        ],
+        "props": [
+          {
+            "at": [
+              0.3,
+              -2.6
+            ],
+            "id": "door",
+            "kind": "crate",
+            "size": 2.6
+          },
+          {
+            "at": [
+              0.3,
+              -1.52
+            ],
+            "id": "hole",
+            "kind": "lantern",
+            "size": 0.8,
+            "y": 1.2
+          }
+        ],
+        "set": "cave",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "carter"
+          },
+          {
+            "cam": "insert",
+            "cue": "small",
+            "focus": "hole"
+          },
+          {
+            "cam": "push",
+            "cue": "candle",
+            "focus": "guide"
+          },
+          {
+            "cam": "close",
+            "cue": "What",
+            "do": {
+              "guide": "talk"
+            },
+            "focus": "guide",
+            "mood": {
+              "guide": "happy"
+            }
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "In November 1922, Howard Carter looked into Tutankhamun's tomb by candlelight.\nHis reply, as he later wrote it: \"Yes, wonderful things.\" The famous curse? A myth.\nWhat would you hope to see through that hole?",
+    "hashtags": [
+      "#tutankhamun",
+      "#howardcarter",
+      "#ancientegypt",
+      "#hiddenhistory",
+      "#historyfacts"
+    ],
+    "hook": "One small hole, one candle, and a king's tomb in the dark. What did Howard Carter see?",
+    "ytDescription": "In November 1922, the British archaeologist Howard Carter, funded by Lord Carnarvon, found the tomb of Tutankhamun in the Valley of the Kings and looked in by candlelight. Here is the story behind \"Yes, wonderful things\", and why the curse of the pharaoh is a myth. Watch more Hidden History next.",
+    "ytTags": [
+      "tutankhamun",
+      "tutankhamun tomb",
+      "howard carter",
+      "lord carnarvon",
+      "valley of the kings",
+      "wonderful things",
+      "curse of the pharaoh",
+      "ancient egypt",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "Tutankhamun's Tomb: What Howard Carter Saw Through One Small Hole"
+  },
+  "style": "cinematic",
+  "theme": "ember",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
