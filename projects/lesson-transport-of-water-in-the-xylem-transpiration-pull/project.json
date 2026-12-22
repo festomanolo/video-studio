@@ -232,3 +232,21 @@
      { "id": "me", "type": "mascot", "x": 3.4, "y": -3.7 }
     ]
    }
+  },
+  {
+   "say": "The leaf loses water. Water holds on to water. So the whole column rises, from root to leaf.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "",
+    "vars": { "s": 0 },
+    "do": [
+     { "cue": "loses", "card": "leaf loses [blue:water]", "pulse": ["vap"] },
+     { "cue": "holds", "card": "leaf loses [blue:water] → [blue:water] holds [blue:water]", "pulse": ["link"] },
+     { "cue": "whole", "set": { "s": 3 }, "until": "leaf#2", "ease": "linear" },
+     { "cue": "rises", "card": "[deepteal:transpiration pull]: the column rises", "set": { "me.mood": "happy" } },
+     { "cue": "root", "pulse": ["me"], "sfx": "sparkle" }
+    ],
+    "objects": [
+     { "id": "ground", "type": "rect", "x": 0, "y": -4.6, "w": 10, "h": 1.8, "fill": "#B98555", "color": "brown", "r": 0 },
+     { "id": "roots", "type": "line", "repeat": 3, "x1": 0, "y1": -4.3, "x2": "-1.8+1.8*i", "y2": "-5.3+0.3*(i==1)", "color": "#8A5A33", "width": 10 },
