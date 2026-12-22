@@ -373,6 +373,13 @@ pub fn mark_replace(root: &Path, id: &str) -> Result<usize> {
             }
         }
     }
+    if let Some(m) = s.as_object_mut() {
+        m.remove("media");
+    }
+    write_state(&v, &s);
+    Ok(n)
+}
+
 pub fn enqueue(root: &Path, id: &str, force: bool) -> Result<()> {
     let cfg = config(root);
     if cfg["enabled"] != true && !force {
