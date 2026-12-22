@@ -40,3 +40,45 @@
         "type": "fact"
       }
     },
+    {
+      "say": "Sea otters have a sweet answer. Sometimes they hold paws while they rest, so they don't drift apart.",
+      "visual": {
+        "imageQuery": "sea otters",
+        "label": "SEA OTTERS",
+        "text": "They hold paws 🦦",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Flamingos have a secret too. That famous pink comes from pigments in their food.",
+      "visual": {
+        "imageQuery": "flamingo",
+        "label": "FLAMINGOS",
+        "text": "Pink from their food",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "And a whole group of them? You can call it a flamboyance. Yes, really.",
+      "visual": {
+        "imageQuery": "flamingos flock",
+        "label": "A GROUP OF FLAMINGOS",
+        "text": "A flamboyance 🦩",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "But this last one sounds the most made up. The father gives birth.",
+      "visual": {
+        "bgQuery": "seagrass underwater",
+        "label": "WAIT, WHAT?",
+        "text": "Dad gives birth",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Meet the seahorse. The male carries the babies, right up until they're born.",
+      "visual": {
+        "imageQuery": "seahorse",
+        "label": "SEAHORSE DADS",
+        "text": "He carries the babies",
