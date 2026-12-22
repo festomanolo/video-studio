@@ -51,21 +51,10 @@
     {
       "say": "Press your face into soft sand, and your nose leaves the deepest mark.",
       "visual": {
-        "bgQuery": "beach sand",
-        "items": [
-          {
-            "cue": "Press",
-            "icon": "🏖️",
-            "text": "Press into soft sand"
-          },
-          {
-            "cue": "nose",
-            "icon": "👃",
-            "text": "Your nose goes deepest"
-          }
-        ],
-        "title": "Like A Face In Sand",
-        "type": "bullets"
+        "type": "footage",
+        "videoQuery": "hand pressing sand",
+        "imageQuery": "imprint in sand",
+        "label": "Like a face in sand"
       }
     },
     {
