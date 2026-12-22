@@ -2289,6 +2289,7 @@
       "hook": "This stove can boil water without any flame or red-hot ring.",
       "id": "c0116",
       "planned": true,
+      "retryAfter": 1798081200.0,
       "slot": "07:30",
       "status": "planned",
       "topic": "How an induction cooker heats the pan, not the plate",
