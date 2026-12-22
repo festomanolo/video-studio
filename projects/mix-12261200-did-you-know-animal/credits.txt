@@ -1,0 +1,7 @@
+music "Light_Playful_sounds3.wav" by bainmack (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/bainmack/sounds/639248
+image "Makai's Ocean Thermal Energy Conversion" by Vitafougue (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://commons.wikimedia.org/w/index.php?curid=85033746
+image "Wombat Hotel 2011" by Mattinbgn (CC BY 3.0, https://creativecommons.org/licenses/by/3.0) https://commons.wikimedia.org/wiki/File:Wombat_Hotel_2011.JPG
+image "Sea-otter-morro-bay 13" by Mike Baird from Morro Bay, USA (bairdphotos.com) (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Sea-otter-morro-bay_13.jpg
+image "Reflection of the Flamingo Hotel in front of the Bellagio" by Julian Lupyan (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Reflection_of_the_Flamingo_Hotel_in_front_of_the_Bellagio.jpg
+image "Flock of Flamingos (Unsplash)" by Shoot N' Design shootndesign (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Flock_of_Flamingos_(Unsplash).jpg
+image "Sculpture of a seahorse in Katowicki Park Leśny (Katowice, Poland)" by Leszek Dobrowolski (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Sculpture_of_a_seahorse_in_Katowicki_Park_Le%C5%9Bny_(Katowice,_Poland).jpg
