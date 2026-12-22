@@ -442,7 +442,7 @@
     "do": [
      {
       "cue": "Three",
-      "card": "2^[deepamber:5] ÷ 2^[deepteal:2] = 2^3",
+      "card": "2[deepamber:^5] ÷ 2[deepteal:^2] = 2^3",
       "pulse": [
        "valQ"
       ]
