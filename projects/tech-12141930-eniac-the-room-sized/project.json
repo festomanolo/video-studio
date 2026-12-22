@@ -31,10 +31,10 @@
     {
       "say": "Inside were about eighteen thousand glass tubes, working like tiny light switches.",
       "visual": {
-        "type": "footage",
-        "videoQuery": "vacuum tube glowing",
+        "type": "fact",
         "imageQuery": "ENIAC changing a tube",
-        "label": "18,000 glass tubes"
+        "label": "18,000 GLASS TUBES",
+        "text": "About 18,000 Glass Tubes"
       }
     },
     {
