@@ -461,3 +461,45 @@
   {
    "say": "Now a surprise. Two to the power three, over two to the power three. Every two cancels!",
    "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "hide": [
+       "valQ"
+      ],
+      "card": "",
+      "set": {
+       "m": 3,
+       "k": 3,
+       "c": 0,
+       "me.mood": "calm"
+      },
+      "over": 0.7
+     },
+     {
+      "cue": "over",
+      "card": "2^[deepamber:3] ÷ 2^[deepteal:3]"
+     },
+     {
+      "cue": "Every",
+      "set": {
+       "c": 3
+      },
+      "until": "cancels",
+      "ease": "linear"
+     },
+     {
+      "cue": "cancels",
+      "set": {
+       "me.mood": "wow"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "Is the answer zero? No. Eight over eight is one. So two to the power zero is one.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
