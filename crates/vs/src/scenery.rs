@@ -12,7 +12,7 @@ use std::collections::HashSet;
 use std::path::Path;
 
 /// Scenes that already fill the frame with their own pictures.
-const OWN_PICTURES: [&str; 9] = ["toon", "mockup", "walkthrough", "duo", "wall", "scene3d", "quiz", "wyr", "story"];
+const OWN_PICTURES: [&str; 10] = ["footage", "toon", "mockup", "walkthrough", "duo", "wall", "scene3d", "quiz", "wyr", "story"];
 const DARK: [&str; 11] = ["midnight", "neon", "sunset", "ocean", "forest", "ember", "aurora", "royal", "night", "charcoal", "blueprint"];
 const SAFE: [&str; 8] = ["circuit board", "city night", "smartphone", "laptop desk", "night sky", "library books", "headphones", "city skyline"];
 
