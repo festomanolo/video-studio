@@ -346,12 +346,13 @@ fn resolve_images(v: &mut Value, ov: Option<&openverse::Client>, aspect: &str, p
             if let Some(Value::String(q)) = map.get("imageQuery").cloned() {
                 if !map.contains_key("image") {
                     *n += 1;
-                    match ov.image(&q, aspect, &paths.public_dir, &format!("img-{n}")) {
-                        Ok((p, c)) => {
-                            credits.push(c);
-                            map.insert("image".into(), Value::String(rel(paths, &p)));
-                        }
-                        Err(e) => log(format!("image {q:?} skipped: {e}")),
+                    let stem = format!("img-{n}");
+                    let found = crate::realmedia::commons_photo(&paths.cache, &q, &paths.public_dir, &stem, &Default::default())
+                        .map(|(p, c, _, _)| (p, c))
+                        .or_else(|| ov.and_then(|ov| ov.image(&q, aspect, &paths.public_dir, &stem).map_err(|e| log(format!("image {q:?} skipped: {e}"))).ok()));
+                    if let Some((p, c)) = found {
+                        credits.push(c);
+                        map.insert("image".into(), Value::String(rel(paths, &p)));
                     }
                 }
             }
