@@ -59,10 +59,10 @@
     {
       "say": "Your phone does billions of calculations a second, and fits your pocket.",
       "visual": {
-        "type": "footage",
-        "videoQuery": "smartphone in hand",
+        "type": "fact",
         "imageQuery": "smartphone",
-        "label": "Billions a second, in your pocket"
+        "label": "BILLIONS A SECOND, IN YOUR POCKET",
+        "text": "Billions Of Calculations, In Your Pocket"
       }
     },
     {
