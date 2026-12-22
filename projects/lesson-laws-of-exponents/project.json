@@ -335,3 +335,45 @@
        "amb",
        "tea",
        "valP"
+      ]
+     },
+     {
+      "cue": "add",
+      "card": "a^[deepamber:m] × a^[deepteal:n] = a^{m+n}",
+      "set": {
+       "me.mood": "happy"
+      },
+      "sfx": "chime"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now divide. Two to the power five, over two to the power two.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "hide": [
+       "valP"
+      ],
+      "card": "",
+      "set": {
+       "g": 1,
+       "me.mood": "calm"
+      },
+      "over": 0.8
+     },
+     {
+      "cue": "divide",
+      "set": {
+       "d": 1
+      },
+      "over": 0.9,
+      "sfx": "swoosh-soft"
+     },
+     {
+      "cue": "divide",
+      "at": 0.9,
+      "set": {
+       "m": 5
