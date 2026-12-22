@@ -40,3 +40,45 @@
    "8/8 == 1",
    "2^0 == 1"
   ],
+  "quiz": [
+   {
+    "q": "Write 3² × 3⁴ as one power.",
+    "options": [
+     "3⁶",
+     "3⁸",
+     "9⁶"
+    ],
+    "answer": 0,
+    "why": "Same base, so keep the 3 and add the exponents: 2 + 4 = 6."
+   },
+   {
+    "q": "What is 5⁷ ÷ 5³?",
+    "options": [
+     "5¹⁰",
+     "5⁴",
+     "1⁴"
+    ],
+    "answer": 1,
+    "why": "Same base, so keep the 5 and subtract the exponents: 7 − 3 = 4."
+   },
+   {
+    "q": "What is 7⁰?",
+    "options": [
+     "0",
+     "1",
+     "7"
+    ],
+    "answer": 1,
+    "why": "7⁰ = 7² ÷ 7² = 49 ÷ 49 = 1. Every seven cancels, and one is left."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Two times two times two. Is there a shorter way to write this?",
+   "visual": {
+    "type": "lesson",
+    "room": "class",
+    "card": "2",
+    "vars": {
+     "m": 1,
