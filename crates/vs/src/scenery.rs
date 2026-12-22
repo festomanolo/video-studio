@@ -74,7 +74,7 @@ pub fn resolve(scenes: &mut [Scene], key: &str, ov: &Client, aspect: &str, root:
                 used.insert(id.clone());
                 ledger[&slot] = json!({ "id": id, "file": cached, "credit": credit, "query": q });
                 Some((dest, credit))
-            }),
+            })),
         };
         match (picked, s.visual.as_object_mut()) {
             (Some((dest, credit)), Some(map)) => {
