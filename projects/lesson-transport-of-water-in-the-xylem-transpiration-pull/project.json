@@ -196,3 +196,21 @@
      { "cue": "broken", "card": "[coral:air bubble] breaks the chain", "set": { "me.mood": "sad" } }
     ],
     "objects": [
+     { "id": "low", "type": "dot", "repeat": 6, "r": 0.2, "color": "blue", "stroke": "ink", "z": 3,
+       "x": "0.04*sin(t*90+i*70)", "y": "-4.8+0.55*i" },
+     { "id": "bub", "type": "circle", "x": 0, "y": -1.3, "r": 0.3, "fill": "white", "color": "grey", "width": 4, "z": 3, "cue": "bubble" },
+     { "id": "high", "type": "dot", "repeat": 6, "r": 0.2, "color": "blue", "stroke": "ink", "z": 3,
+       "x": "0.04*sin(t*90+i*70)", "y": "-0.55+0.55*i+q",
+       "opacity": "clamp((2.5-(-0.55+0.55*i+q))*2.5,0,1)" }
+    ]
+   }
+  },
+  {
+   "say": "A mango tree drinks this way. Roots push a little, but leaves do most of the pulling.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "A big tree",
+    "vars": { "g": 0.3, "u": 0 },
+    "do": [
+     { "cue": "mango", "set": { "g": 1 }, "until": "tree", "ease": "out" },
