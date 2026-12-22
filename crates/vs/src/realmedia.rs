@@ -25,6 +25,8 @@ fn agent() -> ureq::Agent {
 
 /// GET with patience: Wikimedia and Pexels answer 429/503 when asked too fast, so wait and retry.
 fn fetch(agent: &ureq::Agent, url: &str, auth: Option<&str>, cap: u64) -> Result<Vec<u8>> {
+    let mut wait = 4;
+    for attempt in 0..5 {
     let mut req = agent.get(url);
     if let Some(a) = auth {
         req = req.set("Authorization", a);
