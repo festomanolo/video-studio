@@ -23,8 +23,7 @@
     {
       "say": "Most remotes have a small front light that human eyes cannot see: infrared.",
       "visual": {
-        "type": "footage",
-        "videoQuery": "tv remote control",
+        "type": "fact",
         "imageQuery": "television remote control",
         "label": "Infrared: light you can't see"
       }
