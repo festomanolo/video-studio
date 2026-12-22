@@ -44,6 +44,7 @@ const SceneView: React.FC<{ scene: Scene }> = ({ scene }) => {
     case 'compare': return <X.CompareScene v={v} />;
     case 'stat': return <X.StatScene v={v} />;
     case 'image': return <X.ImageScene v={v} />;
+    case 'footage': return <X.FootageScene v={v} />;
     case 'device': return <X.DeviceScene v={v} />;
     case 'mockup': return <MockupScene v={v} />;
     case 'walkthrough': return <WalkthroughScene v={v} />;
