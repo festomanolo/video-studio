@@ -818,7 +818,10 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
                 let o = if replacing {
                     let mut p = prior.clone();
                     p["error"] = json!(format!("{e:#}"));
-                let o = json!({ "id": tid, "platform": platform, "status": "error", "error": format!("{e:#}") });
+                    p
+                } else {
+                    json!({ "id": tid, "platform": platform, "status": "error", "error": format!("{e:#}") })
+                };
                 if !dry {
                     state["targets"][&tid] = o.clone();
                 }
