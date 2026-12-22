@@ -2266,8 +2266,7 @@
       "retryAfter": 1798081200.0,
       "slot": "07:30",
       "status": "planned",
-      "topic": "How an e-reader screen looks like paper",
-      "retryAfter": 1798081200.0
+      "topic": "How an e-reader screen looks like paper"
     },
     {
       "channel": "tech",
