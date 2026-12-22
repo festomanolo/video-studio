@@ -170,3 +170,46 @@
             "mood": "happy"
           }
         ],
+        "crowd": {
+          "act": "cheer",
+          "count": 80,
+          "mood": "happy"
+        },
+        "label": "Saint Peter's Church, Rome",
+        "props": [
+          {
+            "at": [
+              1.8,
+              -1.2
+            ],
+            "kind": "candles"
+          }
+        ],
+        "set": "church",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "Pope",
+            "focus": "pope"
+          },
+          {
+            "cam": "orbit",
+            "cue": "crowned"
+          }
+        ],
+        "type": "toon"
+      }
+    },
+    {
+      "say": "You'd expect him to be thrilled. But his own biographer, Einhard, tells a stranger story.",
+      "visual": {
+        "cast": [
+          {
+            "act": "cheer",
+            "at": [
+              -0.65,
+              0
+            ],
