@@ -34,3 +34,21 @@
     "q": "Two cut stems stand in red ink in the sun. One has its leaves, the other has all its leaves removed. Which one carries the red ink up faster?",
     "options": ["The stem without leaves", "Both the same", "The stem with leaves"],
     "answer": 2,
+    "why": "Leaves lose water through their stomata. That loss makes the pull, so the stem with leaves lifts the ink faster."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Water enters a tree at the roots and climbs to the leaves. No pump! So what lifts it?",
+   "visual": {
+    "type": "lesson",
+    "room": "field",
+    "card": "Up from the roots",
+    "vars": { "s": 0 },
+    "do": [
+     { "cue": "climbs", "set": { "s": 2 }, "until": "leaves", "ease": "linear" },
+     { "cue": "pump", "set": { "me.mood": "think" } },
+     { "cue": "lifts", "card": "What lifts the water?", "set": { "me.mood": "wow" }, "pulse": ["water"] }
+    ],
+    "objects": [
