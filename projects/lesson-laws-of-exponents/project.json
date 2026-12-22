@@ -292,3 +292,46 @@
       "cue": "power",
       "card": "2^[deepamber:3] × 2^[deepteal:2]"
      },
+     {
+      "cue": "join",
+      "set": {
+       "k": 2,
+       "me.mood": "wow"
+      },
+      "over": 0.9
+     }
+    ],
+    "objects": [
+     {
+      "id": "valP",
+      "type": "label",
+      "x": 0,
+      "y": -2.8,
+      "text": "{{2^round(m)}} × {{2^round(k)}} = {{2^(round(m)+round(k))}}",
+      "cue": "join",
+      "color": "softamber",
+      "size": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "say": "Three plus two makes five. So to multiply, add the exponents.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "Three",
+      "set": {
+       "p": 4
+      },
+      "until": "five",
+      "ease": "linear"
+     },
+     {
+      "cue": "five",
+      "card": "2^[deepamber:3] × 2^[deepteal:2] = 2^5",
+      "pulse": [
+       "amb",
+       "tea",
+       "valP"
