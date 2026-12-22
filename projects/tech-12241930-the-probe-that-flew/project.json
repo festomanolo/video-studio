@@ -58,11 +58,9 @@
     {
       "say": "The probe has its own lid: a carbon heat shield, about eleven centimetres thick.",
       "visual": {
-        "bgQuery": "carbon fiber",
-        "label": "centimetres thick",
-        "sub": "A heat shield made of carbon material",
-        "type": "stat",
-        "value": "11"
+        "type": "footage",
+        "imageQuery": "Parker Solar Probe heat shield",
+        "label": "An 11 cm carbon shield"
       }
     },
     {
