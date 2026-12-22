@@ -57,27 +57,10 @@
     {
       "say": "Your phone does billions of calculations a second, and fits your pocket.",
       "visual": {
-        "bgQuery": "smartphone in pocket",
-        "nodes": [
-          {
-            "cue": "phone",
-            "id": "phone",
-            "label": "Your Phone"
-          },
-          {
-            "cue": "billions",
-            "id": "speed",
-            "label": "Billions Every Second",
-            "sub": "calculations"
-          },
-          {
-            "cue": "pocket",
-            "id": "size",
-            "label": "Fits In A Pocket"
-          }
-        ],
-        "title": "Now Look At Your Phone",
-        "type": "diagram"
+        "type": "footage",
+        "videoQuery": "smartphone in hand",
+        "imageQuery": "smartphone",
+        "label": "Billions a second, in your pocket"
       }
     },
     {
