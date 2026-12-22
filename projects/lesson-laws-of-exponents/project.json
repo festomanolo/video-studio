@@ -1,0 +1,42 @@
+{
+ "id": "lesson-laws-of-exponents",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": {
+  "style": "none"
+ },
+ "voice": {
+  "engine": "kokoro",
+  "speaker": "af_heart",
+  "sentenceGap": 0.35
+ },
+ "publish": {
+  "skip": true
+ },
+ "caption": "Count the twos: multiplying powers adds the exponents, dividing subtracts them, and 2⁰ is 1.",
+ "lesson": {
+  "title": "Laws of exponents: count the twos",
+  "subject": "Mathematics",
+  "level": "Form 2",
+  "topic": "Exponents",
+  "summary": "Count the twos in a row of tiles to see why multiplying powers adds the exponents, dividing subtracts them, and 2⁰ is 1.",
+  "cover": 20,
+  "facts": [
+   "2*2*2 == 8",
+   "2^3 == 8",
+   "2^2 == 4",
+   "3+2 == 5",
+   "2^3*2^2 == 2^5",
+   "8*4 == 32",
+   "2^5 == 32",
+   "2/2 == 1",
+   "5-2 == 3",
+   "2^5/2^2 == 2^3",
+   "32/4 == 8",
+   "2^3/2^3 == 2^0",
+   "8/8 == 1",
+   "2^0 == 1"
+  ],
