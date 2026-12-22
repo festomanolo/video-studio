@@ -10,7 +10,7 @@ use serde_json::{json, Value};
 use std::path::Path;
 
 /// Environment first, then `<repo>/.env` (gitignored), so the launchd-run GUI sees the key too.
-fn setting(name: &str) -> Option<String> {
+pub(crate) fn setting(name: &str) -> Option<String> {
     if let Ok(v) = std::env::var(name) {
         if !v.trim().is_empty() {
             return Some(v.trim().to_string());
