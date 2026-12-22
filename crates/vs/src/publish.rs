@@ -699,6 +699,9 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
             report.push(state["targets"][&tid].clone());
             continue;
         }
+        // `vs publish --replace`: post the new render in the old one's slot, then remove the old post
+        let prior = state["targets"][&tid].clone();
+        let replacing = prior["status"] == "replace";
         let res = (|| -> Result<Value> {
             let integ = if channels.is_empty() { json!({ "id": "(unchecked)", "name": t["profile"] }) } else { resolve(t, &channels)? };
             let iid = integ["id"].as_str().unwrap_or("").to_string();
