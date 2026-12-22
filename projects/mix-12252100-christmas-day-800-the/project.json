@@ -472,3 +472,46 @@
             "mood": {
               "king": "sad"
             }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "He kept tablets under his pillow. Picture it: an emperor with bedtime homework. And still, he had little success.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.6,
+              0.2
+            ],
+            "hold": "book",
+            "id": "king",
+            "look": "king",
+            "outfit": {
+              "beard": "#d8d4cb",
+              "hair": "#d8d4cb"
+            }
+          }
+        ],
+        "props": [
+          {
+            "at": [
+              0.8,
+              -1.1
+            ],
+            "kind": "bed"
+          },
+          {
+            "at": [
+              0.8,
+              -1.9
+            ],
+            "id": "tablets",
+            "kind": "books",
+            "size": 0.7,
+            "y": 0.71
+          },
