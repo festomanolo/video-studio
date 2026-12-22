@@ -99,16 +99,8 @@
       "visual": {
         "type": "footage",
         "videoQuery": "smartphone camera close up",
-            "text": "Press any button"
-          },
-          {
-            "cue": "Many",
-            "icon": "✨",
-            "text": "Many cameras see it, some filter it out"
-          }
-        ],
-        "title": "Catch It Yourself",
-        "type": "bullets"
+        "imageQuery": "smartphone camera",
+        "label": "Catch it yourself"
       }
     },
     {
