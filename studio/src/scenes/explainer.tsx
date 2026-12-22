@@ -470,6 +470,18 @@ export const ImageScene: React.FC<{ v: V<'image'> }> = ({ v }) => {
   );
 };
 
+/** Real footage (or a real photo) of the thing being talked about, filling the frame. Slow push-in, a label
+ * chip that springs in near the top, and a dark floor so the captions stay readable. */
+export const FootageScene: React.FC<{ v: V<'footage'> }> = ({ v }) => {
+  const { frame, fps, dur } = useScene();
+  const { theme, layout } = useStudio();
+  const zoom = 1.04 + 0.07 * Math.min(1, frame / Math.max(1, dur));
+  const fill: React.CSSProperties = { position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${zoom})` };
+  const clip = v.videoDur ? Math.max(1, Math.floor(v.videoDur * fps) - 2) : 0;
+  const video = v.video && <OffthreadVideo muted src={staticFile(v.video)} style={fill} />;
+  const p = spr(frame, 4, fps, SPR.soft);
+  return (
+    <AbsoluteFill style={{ background: '#000', overflow: 'hidden' }}>
 /** A phone mockup (dimensions follow the S24 Ultra in /Volumes/MacX/projects/mockup/core/devices.json). */
 export const DeviceScene: React.FC<{ v: V<'device'> }> = ({ v }) => {
   const { frame, fps } = useScene();
