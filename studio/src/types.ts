@@ -28,6 +28,8 @@ export type Visual =
   | { type: 'compare'; title?: string; left: { title: string; items: string[] }; right: { title: string; items: string[] } }
   | { type: 'stat'; value: string; label: string; sub?: string }
   | { type: 'image'; image?: string; imageQuery?: string; caption?: string }
+  /** Real footage of the thing being talked about (Pexels via `videoQuery`), or a real photo when none was found. */
+  | { type: 'footage'; video?: string; videoDur?: number; videoQuery?: string; image?: string; imageQuery?: string; label?: string; caption?: string }
   | { type: 'quote'; text: string; author?: string }
   | { type: 'device'; screen?: string; image?: string; imageQuery?: string; caption?: string }
   | { type: 'outro'; title: string; cta?: string; handle?: string }
