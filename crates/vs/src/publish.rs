@@ -354,6 +354,12 @@ fn write_state(v: &Video, s: &Value) {
 
 /// Called when a production job finishes a final render. Idempotent: a video that is already queued,
 /// published or skipped is left alone; `force` re-queues it.
+/// Mark a video's scheduled main posts for replacement by the current render: the next publish uploads
+/// the new file, schedules it at the same time and then deletes the old post. Cards and language versions
+/// stay as they are. Returns how many targets were marked.
+pub fn mark_replace(root: &Path, id: &str) -> Result<usize> {
+    let v = load(root, id)?;
+    let cfg = config(root);
 pub fn enqueue(root: &Path, id: &str, force: bool) -> Result<()> {
     let cfg = config(root);
     if cfg["enabled"] != true && !force {
