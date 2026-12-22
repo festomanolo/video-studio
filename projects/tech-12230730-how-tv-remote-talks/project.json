@@ -41,17 +41,8 @@
     {
       "say": "Press a button, and the light flashes very fast, in a code for that button.",
       "visual": {
-        "bgQuery": "remote control buttons",
-        "nodes": [
-          {
-            "cue": "Press",
-            "id": "press",
-            "label": "You Press",
-            "sub": "any button"
-          },
-          {
-            "cue": "flashes",
-            "id": "flash",
+        "type": "footage",
+        "videoQuery": "pressing remote control button",
             "label": "Light Flashes",
             "sub": "on and off, very fast"
           },
