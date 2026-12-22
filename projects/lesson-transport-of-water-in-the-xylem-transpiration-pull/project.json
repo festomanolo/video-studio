@@ -160,3 +160,21 @@
    "visual": {
     "type": "lesson",
     "card": "Hot and dry: [deepteal:strong pull]",
+    "do": [
+     { "hide": ["ad", "ad2"] },
+     { "cue": "lots", "set": { "s": 10.5 }, "until": "fast", "ease": "linear", "pulse": ["sun"] },
+     { "cue": "fast", "set": { "rider.mood": "wow" } }
+    ]
+   }
+  },
+  {
+   "say": "At night, the stomata close. Little water leaves. The climb is slow.",
+   "visual": {
+    "type": "lesson",
+    "card": "Night: [deepteal:weak pull]",
+    "do": [
+     { "cue": "night", "hide": ["sun"], "set": { "rider.mood": "calm" } },
+     { "cue": "close", "pulse": ["st", "leaf"] },
+     { "cue": "Little", "set": { "s": 10.8 }, "until": "slow", "ease": "linear" }
+    ],
+    "objects": [
