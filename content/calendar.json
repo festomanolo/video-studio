@@ -2528,6 +2528,8 @@
       "output": "projects/mix-12252100-christmas-day-800-the/out/mix-12252100-christmas-day-800-the.mp4",
       "planned": true,
       "project": "mix-12252100-christmas-day-800-the",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "Christmas Day 800: the day Charlemagne was crowned emperor"
