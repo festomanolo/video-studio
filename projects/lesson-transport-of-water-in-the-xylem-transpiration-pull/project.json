@@ -124,3 +124,21 @@
      { "cue": "enters", "card": "1 out, 1 in: 13 − 1 + 1 = [blue:13]", "pulse": ["water"] }
     ],
     "objects": [
+     { "id": "mine", "type": "dot", "r": 0.22, "color": "coral", "stroke": "ink", "z": 4, "cue": "Ride",
+       "x": "0.04*sin(t*90+11*70)", "y": "-4.8+0.55*mod(11+s,13)" },
+     { "id": "rider", "type": "mascot", "x": 1.5, "y": "-5.0+0.55*mod(11+s,13)", "size": 0.75, "cue": "Ride" }
+    ]
+   }
+  },
+  {
+   "say": "The leaf pulls, the chain follows. This is transpiration pull.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "pulls", "set": { "s": 7 }, "until": "follows", "ease": "linear" },
+     { "cue": "transpiration", "card": "[deepteal:transpiration pull]", "sfx": "chime", "pulse": ["leaf", "vl"] }
+    ]
+   }
+  },
+  {
+   "say": "Water also sticks to the xylem walls. That is adhesion.",
