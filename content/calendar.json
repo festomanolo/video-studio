@@ -2263,6 +2263,7 @@
       "hook": "Your e-reader page is made of tiny moving specks of ink.",
       "id": "c0114",
       "planned": true,
+      "retryAfter": 1798081200.0,
       "slot": "07:30",
       "status": "planned",
       "topic": "How an e-reader screen looks like paper",
