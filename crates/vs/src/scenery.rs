@@ -63,7 +63,13 @@ pub fn resolve(scenes: &mut [Scene], key: &str, ov: &Client, aspect: &str, root:
                 let credit = serde_json::from_value::<Credit>(ledger[&slot]["credit"].clone()).ok();
                 std::fs::copy(&file, &dest).ok().and(credit).map(|c| (dest, c))
             }
-            None => queries(&s.visual, &slot).iter().find_map(|q| {
+            // The scene's own subject, as a real photo from Wikimedia Commons, before any stock search.
+            None => s.visual["bgQuery"].as_str().and_then(|q| {
+                let (dest, credit, id, cached) = crate::realmedia::commons_photo(root.join(".cache").as_path(), q, public_dir, &stem, &used)?;
+                used.insert(id.clone());
+                ledger[&slot] = json!({ "id": id, "file": cached, "credit": credit, "query": q });
+                Some((dest, credit))
+            }).or_else(|| queries(&s.visual, &slot).iter().find_map(|q| {
                 let (dest, credit, id, cached) = ov.photo(q, aspect, public_dir, &stem, &used, seed(&slot))?;
                 used.insert(id.clone());
                 ledger[&slot] = json!({ "id": id, "file": cached, "credit": credit, "query": q });
