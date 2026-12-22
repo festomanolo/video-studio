@@ -22,8 +22,7 @@
     {
       "say": "With Face ID, it's about thirty thousand, in light you can't see.",
       "visual": {
-        "type": "footage",
-        "videoQuery": "face unlock smartphone",
+        "type": "fact",
         "imageQuery": "face recognition smartphone",
         "label": "30,000 invisible dots"
       }
