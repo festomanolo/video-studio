@@ -2513,6 +2513,8 @@
     {
       "channel": "mix",
       "date": "2026-12-25",
+      "engine": "studio",
+      "error": null,
       "facts": "Charlemagne was king of the Franks and ruled much of western Europe. On 25 December 800, in Saint Peter's Church in Rome, Pope Leo III crowned him emperor. His biographer Einhard wrote that Charlemagne said he would not have entered the church had he known what the pope planned; historians debate whether he was really surprised. Einhard also wrote that Charlemagne tried late in life to learn to write, keeping tablets under his pillow, with little success. Charlemagne died in 814.",
       "format": "mini documentary",
       "hook": "On Christmas Day in the year 800, a king knelt and rose an emperor.",
