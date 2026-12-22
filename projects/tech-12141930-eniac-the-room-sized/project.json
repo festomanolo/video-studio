@@ -40,7 +40,7 @@
     {
       "say": "The whole machine weighed about thirty tons. So what could it do?",
       "visual": {
-        "type": "footage",
+        "type": "fact",
         "imageQuery": "Two women operating ENIAC",
         "label": "About 30 tons"
       }
