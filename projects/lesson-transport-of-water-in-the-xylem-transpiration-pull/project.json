@@ -1,0 +1,18 @@
+{
+ "id": "lesson-transport-of-water-in-the-xylem-transpiration-pull",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "publish": { "skip": true },
+ "caption": "A tree has no pump, yet water climbs to every leaf. Watch the leaf pull a chain of water up the xylem.",
+ "lesson": {
+  "title": "Transpiration pull: the leaf pulls a chain of water",
+  "subject": "Biology",
+  "level": "Form 5",
+  "topic": "Transport of water in the xylem",
+  "summary": "Water leaves the leaf as vapour, and because water molecules hold on to each other, the whole column in the xylem is pulled up from the roots.",
+  "cover": 27,
