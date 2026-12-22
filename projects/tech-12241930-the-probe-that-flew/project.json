@@ -22,26 +22,9 @@
     {
       "say": "NASA's Parker Solar Probe launched in twenty eighteen. So how did it survive the heat?",
       "visual": {
-        "bgQuery": "rocket launch",
-        "items": [
-          {
-            "cue": "NASA",
-            "icon": "🛰️",
-            "text": "A NASA spacecraft"
-          },
-          {
-            "cue": "launched",
-            "icon": "🚀",
-            "text": "Launched in 2018"
-          },
-          {
-            "cue": "how",
-            "icon": "🔥",
-            "text": "How did it survive?"
-          }
-        ],
-        "title": "Parker Solar Probe",
-        "type": "bullets"
+        "type": "footage",
+        "imageQuery": "Parker Solar Probe launch Delta IV Heavy",
+        "label": "Launched 2018"
       }
     },
     {
