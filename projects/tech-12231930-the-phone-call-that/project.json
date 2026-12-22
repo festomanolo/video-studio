@@ -23,7 +23,7 @@
     {
       "say": "In nineteen fifty-five, a Sears newspaper ad invited children to call Santa.",
       "visual": {
-        "type": "footage",
+        "type": "fact",
         "imageQuery": "1955 Sears Santa Claus advertisement",
         "label": "Sears ad, 1955"
       }
