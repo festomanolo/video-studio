@@ -29,7 +29,9 @@ fn fetch(agent: &ureq::Agent, url: &str, auth: Option<&str>, cap: u64) -> Result
     for attempt in 0..5 {
         let mut req = agent.get(url);
         if let Some(a) = auth {
-    let mut req = agent.get(url);
+            req = req.set("Authorization", a);
+        }
+        match req.call() {
     if let Some(a) = auth {
         req = req.set("Authorization", a);
     }
