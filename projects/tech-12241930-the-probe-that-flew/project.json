@@ -30,11 +30,10 @@
     {
       "say": "It passed about six point one million kilometres from the surface. Nothing human-made had come closer.",
       "visual": {
-        "bgQuery": "solar flare",
-        "label": "million kilometres from the Sun's surface",
-        "sub": "Closer than anything humans had built",
-        "type": "stat",
-        "value": "6.1"
+        "type": "footage",
+        "videoQuery": "sun surface",
+        "imageQuery": "sun solar flare",
+        "label": "6.1 million km from the Sun"
       }
     },
     {
