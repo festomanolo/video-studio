@@ -50,8 +50,7 @@
     {
       "say": "Now picture hot oil spitting from a pan. You grab the lid and hide behind it.",
       "visual": {
-        "type": "footage",
-        "videoQuery": "frying pan oil splatter",
+        "type": "fact",
         "imageQuery": "frying pan oil",
         "label": "Hide behind the lid"
       }
