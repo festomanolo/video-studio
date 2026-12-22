@@ -127,3 +127,46 @@
             "cue": "already",
             "focus": "map"
           },
+          {
+            "cam": "close",
+            "cue": "What",
+            "do": {
+              "king": "think"
+            },
+            "focus": "king",
+            "mood": {
+              "king": "calm"
+            }
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "A bigger title. In Saint Peter's Church in Rome, Pope Leo the Third crowned him emperor.",
+      "visual": {
+        "cast": [
+          {
+            "act": "kneel",
+            "at": [
+              -0.5,
+              0
+            ],
+            "face": "pope",
+            "id": "king",
+            "look": "king",
+            "mood": "calm"
+          },
+          {
+            "act": "give",
+            "at": [
+              0.55,
+              -0.1
+            ],
+            "face": "king",
+            "id": "pope",
+            "look": "pope",
+            "mood": "happy"
+          }
+        ],
