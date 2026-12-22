@@ -52,7 +52,8 @@
       "visual": {
         "type": "fact",
         "imageQuery": "frying pan oil",
-        "label": "Hide behind the lid"
+        "label": "HIDE BEHIND THE LID",
+        "text": "Hide Behind The Lid"
       }
     },
     {
