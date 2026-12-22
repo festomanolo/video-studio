@@ -2533,6 +2533,8 @@
     {
       "channel": "mix",
       "date": "2026-12-26",
+      "engine": "studio",
+      "error": null,
       "facts": "Wombats, animals from Australia, produce cube-shaped droppings. Sea otters sometimes hold paws while resting so they do not drift apart. Flamingos get their pink colour from pigments in the food they eat. A group of flamingos can be called a flamboyance. Male seahorses carry the babies and give birth. Keep to these facts only; no numbers.",
       "format": "did you know facts",
       "hook": "There is an animal whose droppings come out shaped like cubes.",
