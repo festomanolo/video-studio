@@ -494,6 +494,18 @@ export const FootageScene: React.FC<{ v: V<'footage'> }> = ({ v }) => {
             }}
           >
             {v.label}
+          </div>
+        </div>
+      )}
+      {v.caption && (
+        <div style={{ position: 'absolute', top: layout.u * 22, left: layout.u * 6, right: layout.u * 6, textAlign: 'center', fontFamily: SANS, fontSize: layout.u * 2.8, color: 'rgba(255,255,255,0.9)', textShadow: '0 2px 12px #000', opacity: p }}>
+          {v.caption}
+        </div>
+      )}
+    </AbsoluteFill>
+  );
+};
+
 /** A phone mockup (dimensions follow the S24 Ultra in /Volumes/MacX/projects/mockup/core/devices.json). */
 export const DeviceScene: React.FC<{ v: V<'device'> }> = ({ v }) => {
   const { frame, fps } = useScene();
