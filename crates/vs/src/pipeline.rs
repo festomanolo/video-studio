@@ -262,7 +262,7 @@ pub fn build(target: &str, engine: Engine, jobs: usize, offline: bool) -> Result
         resolve_footage(&mut scenes, &key, aspect, &paths, &mut credits);
         let mut n = 0;
         for s in scenes.iter_mut() {
-            resolve_images(&mut s.visual, ov, aspect, &paths, &mut credits, &mut n);
+            resolve_images(&mut s.visual, ov.as_ref(), aspect, &paths, &mut credits, &mut n);
         }
     }
     // A photograph behind each scene, and a theme that differs from the last video's.
