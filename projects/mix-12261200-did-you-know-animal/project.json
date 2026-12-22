@@ -82,3 +82,45 @@
         "imageQuery": "seahorse",
         "label": "SEAHORSE DADS",
         "text": "He carries the babies",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Cube droppings, held paws, and dads giving birth. Which one would you have called fake?",
+      "visual": {
+        "bgQuery": "wombat grass",
+        "cta": "Tell us in the comments 👇",
+        "title": "WHICH ONE SOUNDS FAKE?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Wombats leave cubes. Sea otters sometimes hold paws while they rest.\nAnd in one of these animals, the dad gives birth.\nWhich one would you have called fake?",
+    "hashtags": [
+      "#animalfacts",
+      "#didyouknow",
+      "#wombat",
+      "#seahorse",
+      "#flamingo"
+    ],
+    "hook": "One animal's droppings come out shaped like cubes. And that may not be the strangest fact here.",
+    "ytDescription": "Wombats produce cube-shaped droppings, sea otters sometimes hold paws while resting, and male seahorses give birth. Watch our fruit facts next, where a banana is a berry and a strawberry is not.",
+    "ytTags": [
+      "animal facts",
+      "did you know",
+      "wombat cube poop",
+      "sea otters holding paws",
+      "why flamingos are pink",
+      "flamboyance of flamingos",
+      "male seahorse gives birth"
+    ],
+    "ytTitle": "Which Animal Has Cube-Shaped Droppings? Animal Facts That Sound Made Up"
+  },
+  "style": "bold",
+  "theme": "aurora",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
