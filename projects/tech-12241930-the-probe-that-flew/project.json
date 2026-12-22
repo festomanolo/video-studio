@@ -31,10 +31,10 @@
     {
       "say": "It passed about six point one million kilometres from the surface. Nothing human-made had come closer.",
       "visual": {
-        "type": "footage",
-        "videoQuery": "sun surface",
+        "type": "fact",
         "imageQuery": "sun solar flare",
-        "label": "6.1 million km from the Sun"
+        "label": "6.1 MILLION KM FROM THE SUN",
+        "text": "6.1 Million km From The Sun"
       }
     },
     {
