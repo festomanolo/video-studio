@@ -1,0 +1,42 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "ocean water surface",
+  "caption": "Cube-shaped droppings, held paws and dads that give birth. Which one would you have called fake? #animalfacts #didyouknow #wombat #seahorse #flamingo",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12261200-did-you-know-animal",
+  "mode": "trend",
+  "music": {
+    "query": "playful pizzicato",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "There is an animal whose droppings come out shaped like cubes.",
+      "visual": {
+        "bgQuery": "Australian bush",
+        "emoji": "🧊",
+        "text": "THIS ANIMAL POOPS CUBES",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "It's the wombat, from Australia. And it may not be the strangest animal here.",
+      "visual": {
+        "imageQuery": "wombat",
+        "label": "CUBE MAKER",
+        "text": "The wombat",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Now imagine taking a nap on the water. How do you stay close to your friend?",
+      "visual": {
+        "bgQuery": "calm sea",
+        "label": "NAP PROBLEM",
+        "text": "How do you not drift apart?",
+        "type": "fact"
+      }
+    },
