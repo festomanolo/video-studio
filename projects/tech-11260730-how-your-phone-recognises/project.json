@@ -22,11 +22,10 @@
     {
       "say": "With Face ID, it's about thirty thousand, in light you can't see.",
       "visual": {
-        "bgQuery": "light dots",
-        "label": "invisible dots, roughly",
-        "sub": "Made of infrared, light your eyes can't see",
-        "type": "stat",
-        "value": "30,000"
+        "type": "footage",
+        "videoQuery": "face unlock smartphone",
+        "imageQuery": "face recognition smartphone",
+        "label": "30,000 invisible dots"
       }
     },
     {
