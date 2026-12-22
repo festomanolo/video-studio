@@ -558,3 +558,46 @@
       "say": "Charlemagne died in 814. He became emperor in a day, but barely got the hang of writing. If someone surprised you with a crown, would you keep it?",
       "visual": {
         "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.4,
+              0.2
+            ],
+            "id": "guide",
+            "look": "traveller"
+          }
+        ],
+        "label": "Would you keep the crown?",
+        "props": [
+          {
+            "at": [
+              1.5,
+              -1.8
+            ],
+            "kind": "statue"
+          }
+        ],
+        "set": "castle",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "insert",
+            "cue": "became",
+            "focus": "statue"
+          },
+          {
+            "cam": "medium",
+            "cue": "If",
+            "do": {
+              "guide": "talk"
+            },
+            "focus": "guide"
+          },
+          {
+            "cam": "close",
+            "cue": "would",
+            "do": {
+              "guide": "point"
