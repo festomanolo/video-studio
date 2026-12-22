@@ -16,3 +16,21 @@
   "topic": "Transport of water in the xylem",
   "summary": "Water leaves the leaf as vapour, and because water molecules hold on to each other, the whole column in the xylem is pulled up from the roots.",
   "cover": 27,
+  "facts": ["13 - 1 + 1 == 13"],
+  "quiz": [
+   {
+    "q": "A potted plant is covered with a clear plastic bag, so the air around its leaves becomes very damp. What happens to the water moving up its xylem?",
+    "options": ["It moves faster", "It moves slower", "It stops moving down"],
+    "answer": 1,
+    "why": "Damp air means less water evaporates from the leaves. A smaller pull at the top means the column moves up more slowly."
+   },
+   {
+    "q": "Which property lets water molecules pull the ones behind them up the xylem?",
+    "options": ["Cohesion: water molecules hold on to each other", "Osmosis: water moves into root cells", "Gravity: water is pulled towards the ground"],
+    "answer": 0,
+    "why": "Cohesion keeps the molecules joined in one long column, so when one leaves the leaf, the next one is pulled up."
+   },
+   {
+    "q": "Two cut stems stand in red ink in the sun. One has its leaves, the other has all its leaves removed. Which one carries the red ink up faster?",
+    "options": ["The stem without leaves", "Both the same", "The stem with leaves"],
+    "answer": 2,
