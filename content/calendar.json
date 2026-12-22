@@ -2292,8 +2292,7 @@
       "retryAfter": 1798081200.0,
       "slot": "07:30",
       "status": "planned",
-      "topic": "How an induction cooker heats the pan, not the plate",
-      "retryAfter": 1798081200.0
+      "topic": "How an induction cooker heats the pan, not the plate"
     },
     {
       "channel": "tech",
