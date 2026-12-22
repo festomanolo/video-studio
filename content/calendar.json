@@ -2548,6 +2548,8 @@
       "output": "projects/mix-12261200-did-you-know-animal/out/mix-12261200-did-you-know-animal.mp4",
       "planned": true,
       "project": "mix-12261200-did-you-know-animal",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Did you know: animal facts that sound made up"
