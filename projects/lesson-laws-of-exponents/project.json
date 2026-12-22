@@ -225,7 +225,7 @@
      },
      {
       "cue": "power",
-      "card": "2^[deepamber:3]"
+      "card": "2[deepamber:^3]"
      },
      {
       "cue": "eight",
