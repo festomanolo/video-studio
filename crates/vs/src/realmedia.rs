@@ -123,3 +123,66 @@ pub fn commons_photo(cache_root: &Path, q: &str, dest_dir: &Path, stem: &str, us
 }
 
 fn commons_search(ag: &ureq::Agent, cache: &Path, q: &str) -> Result<Value> {
+    let cached = cache.join(format!("search-{}.json", &util::sha(&[q.as_bytes()])[..24]));
+    if let Ok(b) = std::fs::read(&cached) {
+        if let Ok(v) = serde_json::from_slice::<Value>(&b) {
+            return Ok(v);
+        }
+    }
+    let url = format!(
+        "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&gsrsearch={}&prop=imageinfo&iiprop=url|mime|size|extmetadata&iiextmetadatafilter=LicenseShortName|LicenseUrl|Artist&iiurlwidth=1600",
+        crate::openverse::urlencode(&format!("{q} filetype:bitmap"))
+    );
+    // Commons search sometimes answers "too busy": wait and retry a few times.
+    for attempt in 0..5 {
+        let v: Value = serde_json::from_slice(&fetch(ag, &url, None, 20 << 20)?)?;
+        if v["error"]["code"].as_str() == Some("cirrussearch-too-busy-error") {
+            std::thread::sleep(std::time::Duration::from_secs(3 + attempt * 3));
+            continue;
+        }
+        if let Some(e) = v["error"]["info"].as_str() {
+            bail!("{e}");
+        }
+        std::fs::write(&cached, serde_json::to_vec(&v)?)?;
+        return Ok(v);
+    }
+    bail!("Commons search stayed busy")
+}
+
+// ---------------------------------------------------------------- Pexels footage
+
+pub fn pexels_key() -> Option<String> {
+    crate::post::setting("PEXELS_API_KEY")
+}
+
+pub struct Footage {
+    pub file: PathBuf,
+    pub credit: Credit,
+    pub id: String,
+    pub secs: f64,
+}
+
+/// One clip for `q`, at least `min_secs` long when possible. aspect = tall | wide | square.
+pub fn pexels_video(cache_root: &Path, q: &str, aspect: &str, min_secs: f64, used: &HashSet<String>) -> Result<Footage> {
+    let key = pexels_key().context("PEXELS_API_KEY is not set")?;
+    let cache = cache_root.join("pexels");
+    std::fs::create_dir_all(&cache)?;
+    let ag = agent();
+    let orientation = match aspect {
+        "wide" => "landscape",
+        "square" => "square",
+        _ => "portrait",
+    };
+    let search = |orient: &str| -> Result<Value> {
+        let cached = cache.join(format!("search-{}.json", &util::sha(&[q.as_bytes(), orient.as_bytes()])[..24]));
+        if let Ok(v) = std::fs::read(&cached).map_err(anyhow::Error::from).and_then(|b| Ok(serde_json::from_slice::<Value>(&b)?)) {
+            return Ok(v);
+        }
+        let mut url = format!("https://api.pexels.com/videos/search?query={}&per_page=20", crate::openverse::urlencode(q));
+        if !orient.is_empty() {
+            url.push_str(&format!("&orientation={orient}"));
+        }
+        let v: Value = serde_json::from_slice(&fetch(&ag, &url, Some(&key), 20 << 20)?)?;
+        std::fs::write(&cached, serde_json::to_vec(&v)?)?;
+        Ok(v)
+    };
