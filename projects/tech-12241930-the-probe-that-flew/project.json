@@ -22,7 +22,7 @@
     {
       "say": "NASA's Parker Solar Probe launched in twenty eighteen. So how did it survive the heat?",
       "visual": {
-        "type": "footage",
+        "type": "fact",
         "imageQuery": "Parker Solar Probe launch Delta IV Heavy",
         "label": "Launched 2018"
       }
