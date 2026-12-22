@@ -299,3 +299,47 @@
           "act": "look",
           "count": 30,
           "mood": "scared"
+        },
+        "set": "church",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "never",
+            "do": {
+              "king": "angry"
+            },
+            "focus": "king"
+          },
+          {
+            "cam": "extreme",
+            "cue": "pope",
+            "focus": "pope",
+            "mood": {
+              "pope": "smug"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "So was he really surprised, or did he know all along? Historians debate it.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0.3
+            ],
+            "id": "guide",
+            "look": "traveller"
+          },
+          {
+            "act": "think",
+            "at": [
+              -1.1,
