@@ -60,3 +60,66 @@ fn allowed(license: &str) -> bool {
 
 /// The best unused Commons photo for `q`: (copy in dest_dir, credit, file id, cached original).
 pub fn commons_photo(cache_root: &Path, q: &str, dest_dir: &Path, stem: &str, used: &HashSet<String>) -> Option<(PathBuf, Credit, String, PathBuf)> {
+    let cache = cache_root.join("commons");
+    std::fs::create_dir_all(&cache).ok()?;
+    let ag = agent();
+    let body = match commons_search(&ag, &cache, q) {
+        Ok(b) => b,
+        Err(e) => {
+            log(format!("commons search {q:?} failed: {e}"));
+            return None;
+        }
+    };
+    let mut pages: Vec<&Value> = body["query"]["pages"].as_object()?.values().collect();
+    pages.sort_by_key(|p| p["index"].as_i64().unwrap_or(999));
+    for p in pages {
+        let title = p["title"].as_str().unwrap_or("");
+        let ii = &p["imageinfo"][0];
+        let meta = &ii["extmetadata"];
+        let license = meta["LicenseShortName"]["value"].as_str().unwrap_or("");
+        let mime = ii["mime"].as_str().unwrap_or("");
+        let (w, h) = (ii["width"].as_u64().unwrap_or(0), ii["height"].as_u64().unwrap_or(0));
+        let id = format!("commons:{title}");
+        let low = title.to_lowercase();
+        if used.contains(&id) || !allowed(license) || !matches!(mime, "image/jpeg" | "image/png" | "image/webp") || w.max(h) < 900 || UNSAFE.iter().any(|u| low.contains(u)) {
+            continue;
+        }
+        let Some(url) = ii["thumburl"].as_str().or(ii["url"].as_str()) else { continue };
+        let ext = url.rsplit('.').next().map(|e| e.to_lowercase()).filter(|e| matches!(e.as_str(), "jpg" | "jpeg" | "png" | "webp")).unwrap_or_else(|| "jpg".into());
+        let cached = cache.join(format!("{}.{ext}", &util::sha(&[title.as_bytes()])[..24]));
+        if !cached.exists() {
+            log(format!("downloading {title} ({license})"));
+            match fetch(&ag, url, None, 60 << 20) {
+                Ok(b) if b.len() > 4096 => {
+                    if std::fs::write(&cached, &b).is_err() {
+                        continue;
+                    }
+                }
+                Ok(_) => continue,
+                Err(e) => {
+                    log(format!("skipping {title}: {e}"));
+                    continue;
+                }
+            }
+        }
+        if std::fs::create_dir_all(dest_dir).is_err() {
+            return None;
+        }
+        let dest = dest_dir.join(format!("{stem}.{ext}"));
+        std::fs::copy(&cached, &dest).ok()?;
+        let artist = strip_html(meta["Artist"]["value"].as_str().unwrap_or(""));
+        let credit = Credit {
+            kind: "image".into(),
+            title: title.trim_start_matches("File:").rsplit_once('.').map(|(a, _)| a).unwrap_or(title).to_string(),
+            creator: Some(artist).filter(|a| !a.is_empty()),
+            license: license.to_string(),
+            license_url: meta["LicenseUrl"]["value"].as_str().map(String::from),
+            source_url: ii["descriptionurl"].as_str().map(String::from),
+            file: dest.file_name().unwrap().to_string_lossy().into(),
+        };
+        return Some((dest, credit, id, cached));
+    }
+    None
+}
+
+fn commons_search(ag: &ureq::Agent, cache: &Path, q: &str) -> Result<Value> {
