@@ -421,7 +421,7 @@ fn run() -> Result<()> {
                 }
             }
             // a replacement runs here and now; queueing it would also hand it to a running GUI's publisher
-            if !dry_run {
+            if !dry_run && !replace {
                 publish::enqueue(&root, &project, true)?;
             }
             let r = publish::publish_one(&root, &project, dry_run)?;
