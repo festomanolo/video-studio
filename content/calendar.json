@@ -2545,6 +2545,7 @@
       "hook": "There is an animal whose droppings come out shaped like cubes.",
       "id": "c0130",
       "job": "j1a29fd142dc",
+      "output": "projects/mix-12261200-did-you-know-animal/out/mix-12261200-did-you-know-animal.mp4",
       "planned": true,
       "project": "mix-12261200-did-you-know-animal",
       "slot": "12:00",
