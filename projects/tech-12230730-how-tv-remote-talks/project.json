@@ -32,10 +32,10 @@
     {
       "say": "Think of a friend signalling you with a flashlight.",
       "visual": {
-        "type": "footage",
-        "videoQuery": "flashlight in the dark",
+        "type": "fact",
         "imageQuery": "flashlight",
-        "label": "Like a flashlight signal"
+        "label": "LIKE A FLASHLIGHT SIGNAL",
+        "text": "Flashes That Carry A Message"
       }
     },
     {
