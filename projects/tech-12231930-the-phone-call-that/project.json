@@ -60,9 +60,10 @@
     {
       "say": "In nineteen fifty-eight, a new defense team called Norad formed, and kept it going.",
       "visual": {
-        "type": "footage",
+        "type": "fact",
         "imageQuery": "NORAD Cheyenne Mountain",
-        "label": "NORAD, 1958"
+        "label": "NORAD, 1958",
+        "text": "NORAD Kept It Going"
       }
     },
     {
