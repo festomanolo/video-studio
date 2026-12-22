@@ -70,3 +70,21 @@
    "say": "Inside the stem, thin tubes run from root to leaf. They are the xylem.",
    "visual": {
     "type": "lesson",
+    "do": [
+     { "cue": "Inside", "set": { "me.mood": "calm" } },
+     { "cue": "tube", "pulse": ["tube"] },
+     { "cue": "xylem", "card": "[blue:xylem]", "pulse": ["tube", "xl"], "sfx": "chime" }
+    ],
+    "objects": [
+     { "id": "xl", "type": "label", "x": -2.8, "y": -0.4, "text": "xylem", "color": "softblue", "size": 0.6, "cue": "xylem" },
+     { "id": "xp", "type": "line", "x1": -1.9, "y1": -0.4, "x2": -0.5, "y2": -0.4, "color": "blue", "width": 8, "head": "end", "cue": "xylem" }
+    ]
+   }
+  },
+  {
+   "say": "The sun warms the leaf. Water evaporates out through tiny holes, the stomata.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "cue": "sun", "sfx": "sparkle" },
