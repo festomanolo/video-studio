@@ -429,3 +429,46 @@
             "id": "einhard",
             "look": "scholar",
             "mood": "happy",
+            "outfit": {
+              "glasses": false
+            }
+          }
+        ],
+        "props": [
+          {
+            "at": [
+              1.9,
+              -1.8
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              1.9,
+              -1.8
+            ],
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "einhard"
+          },
+          {
+            "cam": "push",
+            "cue": "Late",
+            "focus": "king"
+          },
+          {
+            "cam": "extreme",
+            "cue": "learn",
+            "do": {
+              "king": "think"
+            },
+            "focus": "king",
+            "mood": {
+              "king": "sad"
+            }
