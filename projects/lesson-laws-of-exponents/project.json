@@ -587,3 +587,46 @@
      },
      {
       "cue": "layers",
+      "show": [
+       "valP"
+      ],
+      "card": "8 × 4 = 32 layers"
+     },
+     {
+      "cue": "five",
+      "card": "2^[deepamber:3] × 2^[deepteal:2] = 2^5 = 32",
+      "set": {
+       "me.mood": "wow"
+      },
+      "pulse": [
+       "valP"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Same base? To multiply, add. To divide, subtract.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "multiply",
+      "card": "× → add",
+      "set": {
+       "me.mood": "happy"
+      }
+     },
+     {
+      "cue": "subtract",
+      "card": "× → add     ÷ → subtract",
+      "pulse": [
+       "me"
+      ],
+      "sfx": "chime"
+     }
+    ]
+   }
+  }
+ ]
+}
