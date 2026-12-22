@@ -152,7 +152,7 @@ fn commons_search(ag: &ureq::Agent, cache: &Path, q: &str) -> Result<Value> {
     for attempt in 0..5 {
         let v: Value = serde_json::from_slice(&fetch(ag, &url, None, 20 << 20)?)?;
         if v["error"]["code"].as_str() == Some("cirrussearch-too-busy-error") {
-            std::thread::sleep(std::time::Duration::from_secs(3 + attempt * 3));
+            std::thread::sleep(std::time::Duration::from_secs(5 + attempt * 6));
             continue;
         }
         if let Some(e) = v["error"]["info"].as_str() {
