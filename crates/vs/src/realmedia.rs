@@ -45,7 +45,6 @@ fn fetch(agent: &ureq::Agent, url: &str, auth: Option<&str>, cap: u64) -> Result
             Err(e) => bail!("GET {url}: {e}"),
         }
     }
-    let mut buf = Vec::new();
     req.call().map_err(|e| anyhow::anyhow!("GET {url}: {e}"))?.into_reader().take(cap).read_to_end(&mut buf)?;
     Ok(buf)
 }
