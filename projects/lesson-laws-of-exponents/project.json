@@ -263,7 +263,7 @@
      },
      {
       "cue": "exponent",
-      "card": "2^[deepamber:3]    exponent [deepamber:3]"
+      "card": "2[deepamber:^3]    exponent [deepamber:3]"
      },
      {
       "cue": "counts",
