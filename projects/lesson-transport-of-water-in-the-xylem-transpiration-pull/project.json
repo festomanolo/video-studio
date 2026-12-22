@@ -142,3 +142,21 @@
   },
   {
    "say": "Water also sticks to the xylem walls. That is adhesion.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "sticks", "pulse": ["tube"] },
+     { "cue": "adhesion", "card": "[blue:water] sticks to the wall: adhesion", "pulse": ["ad", "ad2"] },
+     { "cue": "walls", "set": { "rider.mood": "calm" } }
+    ],
+    "objects": [
+     { "id": "ad", "type": "line", "repeat": 5, "x1": -0.14, "y1": "-3.6+1.2*i", "x2": -0.36, "y2": "-3.6+1.2*i", "color": "coral", "width": 5, "head": "end", "cue": "sticks" },
+     { "id": "ad2", "type": "line", "repeat": 5, "x1": 0.14, "y1": "-3.0+1.2*i", "x2": 0.36, "y2": "-3.0+1.2*i", "color": "coral", "width": 5, "head": "end", "cue": "sticks" }
+    ]
+   }
+  },
+  {
+   "say": "Hot, dry, windy day? Lots of water leaves, so it climbs fast!",
+   "visual": {
+    "type": "lesson",
+    "card": "Hot and dry: [deepteal:strong pull]",
