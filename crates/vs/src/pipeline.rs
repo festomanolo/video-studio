@@ -338,8 +338,9 @@ fn rel(paths: &Paths, f: &Path) -> String {
     format!("{}/{}", paths.public_rel, f.file_name().unwrap().to_string_lossy())
 }
 
-/// Any `"imageQuery": "..."` inside a visual becomes `"image": "p/<id>/img-N.jpg"`.
-fn resolve_images(v: &mut Value, ov: &openverse::Client, aspect: &str, paths: &Paths, credits: &mut Vec<Credit>, n: &mut usize) {
+/// Any `"imageQuery": "..."` inside a visual becomes `"image": "p/<id>/img-N.jpg"`: a real photo from
+/// Wikimedia Commons when one is free to use, otherwise Openverse.
+fn resolve_images(v: &mut Value, ov: Option<&openverse::Client>, aspect: &str, paths: &Paths, credits: &mut Vec<Credit>, n: &mut usize) {
     match v {
         Value::Object(map) => {
             if let Some(Value::String(q)) = map.get("imageQuery").cloned() {
