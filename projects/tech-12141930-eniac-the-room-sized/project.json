@@ -39,21 +39,9 @@
     {
       "say": "The whole machine weighed about thirty tons. So what could it do?",
       "visual": {
-        "bgQuery": "heavy machinery",
-        "items": [
-          {
-            "cue": "thirty",
-            "icon": "⚖️",
-            "text": "About 30 tons"
-          },
-          {
-            "cue": "what",
-            "icon": "❓",
-            "text": "So what could it do?"
-          }
-        ],
-        "title": "One Huge Machine",
-        "type": "bullets"
+        "type": "footage",
+        "imageQuery": "Two women operating ENIAC",
+        "label": "About 30 tons"
       }
     },
     {
