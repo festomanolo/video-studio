@@ -32,9 +32,10 @@
     {
       "say": "But one child reached the Continental Air Defense Command, a military base in Colorado.",
       "visual": {
-        "type": "footage",
+        "type": "fact",
         "imageQuery": "Continental Air Defense Command",
-        "label": "A military base in Colorado"
+        "label": "A MILITARY BASE IN COLORADO",
+        "text": "The Call Reached A Military Base"
       }
     },
     {
