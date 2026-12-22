@@ -2508,6 +2508,8 @@
       "output": "projects/mix-12251200-christmas-jokes-to-share/out/mix-12251200-christmas-jokes-to-share.mp4",
       "planned": true,
       "project": "mix-12251200-christmas-jokes-to-share",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Christmas jokes to share at the table"
