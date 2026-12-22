@@ -594,7 +594,7 @@
      },
      {
       "cue": "five",
-      "card": "2^[deepamber:3] × 2^[deepteal:2] = 2^5 = 32",
+      "card": "2[deepamber:^3] × 2[deepteal:^2] = 2^5 = 32",
       "set": {
        "me.mood": "wow"
       },
