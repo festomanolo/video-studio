@@ -43,18 +43,8 @@
       "visual": {
         "type": "footage",
         "videoQuery": "pressing remote control button",
-            "label": "Light Flashes",
-            "sub": "on and off, very fast"
-          },
-          {
-            "cue": "code",
-            "id": "code",
-            "label": "A Secret Code",
-            "sub": "for that button"
-          }
-        ],
-        "title": "One Press, One Code",
-        "type": "diagram"
+        "imageQuery": "remote control buttons",
+        "label": "One press, one code"
       }
     },
     {
