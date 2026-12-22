@@ -178,3 +178,21 @@
      { "cue": "Little", "set": { "s": 10.8 }, "until": "slow", "ease": "linear" }
     ],
     "objects": [
+     { "id": "nt", "type": "label", "x": -3.4, "y": 4.3, "text": "night", "color": "softpurple", "size": 0.6, "cue": "night" }
+    ]
+   }
+  },
+  {
+   "say": "An air bubble enters the tube. The leaf still pulls, but the water below stays still! The chain is broken.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "vars": { "q": 0 },
+    "do": [
+     { "hide": ["water", "mine", "rider", "nt", "link"], "show": ["me", "sun"], "set": { "me.mood": "calm" } },
+     { "cue": "bubble", "card": "[coral:air bubble]", "pulse": ["bub"] },
+     { "cue": "pulls", "set": { "q": 3, "s": 12.3 }, "until": "still", "ease": "linear" },
+     { "cue": "below", "set": { "me.mood": "think" }, "pulse": ["low"] },
+     { "cue": "broken", "card": "[coral:air bubble] breaks the chain", "set": { "me.mood": "sad" } }
+    ],
+    "objects": [
