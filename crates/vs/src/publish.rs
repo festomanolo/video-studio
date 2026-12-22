@@ -793,6 +793,11 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
             let r = post::schedule_one(&state[key].clone(), &content, &iid, &iso(when), if draft { "draft" } else if live { "now" } else { "schedule" }, &settings, cover.as_deref())?;
             out["status"] = json!("scheduled");
             out["result"] = r;
+            if replacing {
+                let mut gone = Vec::new();
+                for pid in prior["result"].as_array().into_iter().flatten().filter_map(|x| x["postId"].as_str()) {
+                    match post::delete_post(pid) {
+                        Ok(()) => gone.push(pid.to_string()),
             out["scheduledAt"] = json!(now());
             Ok(out)
         })();
