@@ -43,7 +43,8 @@
       "visual": {
         "type": "fact",
         "imageQuery": "remote control buttons",
-        "label": "One press, one code"
+        "label": "ONE PRESS, ONE CODE",
+        "text": "Every Button Has Its Own Code"
       }
     },
     {
