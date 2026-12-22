@@ -106,3 +106,21 @@
    "say": "Each leaving molecule pulls the next one up. Water holds on to water. That is cohesion.",
    "visual": {
     "type": "lesson",
+    "do": [
+     { "cue": "pulls", "set": { "s": 4.5 }, "until": "up", "ease": "linear" },
+     { "cue": "hold", "show": ["link"], "pulse": ["water"] },
+     { "cue": "cohesion", "card": "[blue:water] holds [blue:water]: cohesion", "pulse": ["link"] }
+    ]
+   }
+  },
+  {
+   "say": "Ride with one molecule. One leaves the top, so the column moves up one place. One enters the root. The tube stays full.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "cue": "Ride", "hide": ["me"], "set": { "rider.mood": "happy" } },
+     { "cue": "top", "set": { "s": 5.5 }, "over": 0.9, "card": "1 out at the top → column up 1" },
+     { "cue": "enters", "card": "1 out, 1 in: 13 − 1 + 1 = [blue:13]", "pulse": ["water"] }
+    ],
+    "objects": [
