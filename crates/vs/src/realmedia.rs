@@ -23,6 +23,7 @@ fn agent() -> ureq::Agent {
     ureq::AgentBuilder::new().user_agent(UA).timeout(std::time::Duration::from_secs(90)).build()
 }
 
+/// GET with patience: Wikimedia and Pexels answer 429/503 when asked too fast, so wait and retry.
 fn fetch(agent: &ureq::Agent, url: &str, auth: Option<&str>, cap: u64) -> Result<Vec<u8>> {
     let mut req = agent.get(url);
     if let Some(a) = auth {
