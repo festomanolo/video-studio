@@ -365,6 +365,59 @@ fn resolve_images(v: &mut Value, ov: Option<&openverse::Client>, aspect: &str, p
     }
 }
 
+/// `"videoQuery"` on a visual becomes `"video"` (+ `videoDur`, seconds): a Pexels clip copied into the
+/// public dir. Without a key or a match the scene falls back to a real photo (`imageQuery`).
+/// Picks are kept in `.cache/footage.json` per scene, so re-renders and language versions match.
+fn resolve_footage(scenes: &mut [TimedScene], key: &str, aspect: &str, paths: &Paths, credits: &mut Vec<Credit>) {
+    let ledger_path = paths.root.join(".cache/footage.json");
+    let mut ledger: Value = std::fs::read(&ledger_path).ok().and_then(|b| serde_json::from_slice(&b).ok()).unwrap_or_else(|| json!({}));
+    let mut used: std::collections::HashSet<String> = ledger.as_object().into_iter().flat_map(|m| m.values()).filter_map(|v| v["id"].as_str().map(String::from)).collect();
+    let mut changed = false;
+    for (i, s) in scenes.iter_mut().enumerate() {
+        let Some(q) = s.visual["videoQuery"].as_str().map(String::from) else { continue };
+        if s.visual.get("video").is_some() {
+            continue;
+        }
+        let slot = format!("{key}:{i}:{q}");
+        let kept = ledger[&slot]["file"].as_str().map(PathBuf::from).filter(|f| f.exists());
+        let got = match kept {
+            Some(f) => serde_json::from_value::<Credit>(ledger[&slot]["credit"].clone()).ok().map(|c| (f, c, ledger[&slot]["secs"].as_f64().unwrap_or(0.0))),
+            None => match crate::realmedia::pexels_video(&paths.cache, &q, aspect, (s.end - s.start) as f64, &used) {
+                Ok(fx) => {
+                    used.insert(fx.id.clone());
+                    ledger[&slot] = json!({ "id": fx.id, "file": fx.file, "credit": fx.credit, "secs": fx.secs, "query": q });
+                    changed = true;
+                    Some((fx.file, fx.credit, fx.secs))
+                }
+                Err(e) => {
+                    log(format!("scene {}: no footage for {q:?} ({e:#}), using a photo", i + 1));
+                    None
+                }
+            },
+        };
+        let Some(map) = s.visual.as_object_mut() else { continue };
+        match got {
+            Some((file, mut credit, secs)) => {
+                let name = format!("footage-{i}.mp4");
+                if std::fs::create_dir_all(&paths.public_dir).and_then(|_| std::fs::copy(&file, paths.public_dir.join(&name))).is_ok() {
+                    credit.file = name.clone();
+                    credits.push(credit);
+                    map.insert("video".into(), json!(format!("{}/{name}", paths.public_rel)));
+                    map.insert("videoDur".into(), json!(secs));
+                }
+            }
+            None => {
+                map.entry("imageQuery").or_insert_with(|| json!(q));
+            }
+        }
+    }
+    if changed {
+        if let Err(e) = std::fs::write(&ledger_path, serde_json::to_vec_pretty(&ledger).unwrap_or_default()) {
+            log(format!("footage ledger not saved: {e}"));
+        }
+    }
+}
+
 pub struct RenderOpts {
     pub concurrency: Option<usize>,
     pub draft: bool,
