@@ -39,6 +39,8 @@ fn fetch(agent: &ureq::Agent, url: &str, auth: Option<&str>, cap: u64) -> Result
             }
             Err(ureq::Error::Status(code, r)) if (code == 429 || code == 503) && attempt < 4 => {
                 let after = r.header("Retry-After").and_then(|v| v.parse::<u64>().ok()).unwrap_or(wait).min(60);
+                std::thread::sleep(std::time::Duration::from_secs(after));
+                wait *= 2;
         req = req.set("Authorization", a);
     }
     let mut buf = Vec::new();
