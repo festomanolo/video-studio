@@ -1,0 +1,126 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "christmas tree lights",
+  "caption": "Christmas jokes to share at the table, from the first present to the last nap. Which one gets the biggest groan at yours? #christmasjokes #christmasdinner #cleanjokes #familyjokes",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12251200-christmas-jokes-to-share",
+  "mode": "trend",
+  "music": {
+    "query": "playful sleigh bells",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "hold": 0.6,
+      "say": "Why was the Christmas tree bad at sewing? It kept dropping its needles.",
+      "visual": {
+        "bgQuery": "christmas tree",
+        "emoji": "🎄",
+        "fx": [
+          {
+            "name": "snow",
+            "opacity": 0.7
+          }
+        ],
+        "text": "Why was the Christmas tree bad at sewing?",
+        "type": "hook"
+      }
+    },
+    {
+      "hold": 0.9,
+      "say": "It's not the only one struggling. I ran out of wrapping paper halfway, so Grandpa's present is wearing a crop top.",
+      "visual": {
+        "imageQuery": "christmas wrapping paper",
+        "label": "WRAPPING",
+        "text": "I ran out of paper halfway ✂️",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.0,
+      "say": "My sister shook her present and said, ooh, is it a puzzle? It was a vase. So, yes. Now it's a puzzle.",
+      "visual": {
+        "imageQuery": "christmas present",
+        "label": "PRESENTS",
+        "text": "\"Ooh, is it a puzzle?\" 🎁",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.1,
+      "say": "Then, dinner. Everybody loved the carrot soup. Until somebody looked out the window, and the snowman had no nose.",
+      "visual": {
+        "imageQuery": "carrot soup",
+        "label": "DINNER",
+        "text": "Everybody loved the carrot soup 🥕",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 0.9,
+      "say": "Grandma told me to leave some room for dessert. So I moved over, and gave the pie its own chair.",
+      "visual": {
+        "imageQuery": "apple pie",
+        "label": "DESSERT",
+        "text": "\"Leave some room for dessert\" 🥧",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.0,
+      "say": "By evening, Grandpa and the tree looked exactly the same. Covered in tinsel, leaning to one side, and nobody dared to move them.",
+      "visual": {
+        "imageQuery": "christmas tinsel",
+        "label": "NAP TIME",
+        "text": "Grandpa vs. the tree 😴",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 0.8,
+      "say": "So, which one wins at your table? And if dinner ever goes quiet, just ask them this.",
+      "visual": {
+        "bgQuery": "christmas dinner table",
+        "cta": "Tell us in the comments 👇",
+        "fx": [
+          {
+            "name": "sparkles",
+            "opacity": 0.6
+          }
+        ],
+        "title": "Which joke wins your table?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Clean Christmas jokes, ready to read out between the soup and the dessert.\nSend this to the person who tells the jokes at your table.\nWhich one gets the biggest groan at yours?",
+    "hashtags": [
+      "#christmasjokes",
+      "#christmasdinner",
+      "#cleanjokes",
+      "#familyjokes",
+      "#dadjokes"
+    ],
+    "hook": "Somebody ate the carrot soup, then looked out the window at the snowman...",
+    "ytDescription": "Clean, family-friendly Christmas jokes about trees, presents, wrapping paper, dinner and one unlucky snowman. Save them for the table, then watch our winter jokes next.",
+    "ytTags": [
+      "christmas jokes",
+      "clean christmas jokes",
+      "family christmas jokes",
+      "christmas dinner jokes",
+      "snowman jokes",
+      "funny christmas shorts"
+    ],
+    "ytTitle": "Christmas Jokes to Share at the Table (Watch the Snowman)"
+  },
+  "style": "bold",
+  "theme": "forest",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
