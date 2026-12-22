@@ -41,8 +41,7 @@
     {
       "say": "Press a button, and the light flashes very fast, in a code for that button.",
       "visual": {
-        "type": "footage",
-        "videoQuery": "pressing remote control button",
+        "type": "fact",
         "imageQuery": "remote control buttons",
         "label": "One press, one code"
       }
