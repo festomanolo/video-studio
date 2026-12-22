@@ -229,7 +229,7 @@
      },
      {
       "cue": "eight",
-      "card": "2^[deepamber:3] = 8",
+      "card": "2[deepamber:^3] = 8",
       "set": {
        "me.mood": "happy"
       }
