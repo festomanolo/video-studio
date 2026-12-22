@@ -41,3 +41,46 @@
           }
         ],
         "crowd": {
+          "act": "look",
+          "count": 50
+        },
+        "label": "Christmas Day, 800",
+        "set": "church",
+        "shots": [
+          {
+            "cam": "medium"
+          },
+          {
+            "cam": "close",
+            "cue": "king",
+            "focus": "king"
+          },
+          {
+            "cam": "low",
+            "cue": "rose",
+            "do": {
+              "king": "idle"
+            },
+            "focus": "king",
+            "mood": {
+              "king": "smug"
+            }
+          }
+        ],
+        "type": "toon"
+      }
+    },
+    {
+      "say": "His name was Charlemagne, king of the Franks. He already ruled much of western Europe. What could anyone give a man like that?",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              -0.3,
+              0
+            ],
+            "id": "king",
+            "look": "king",
+            "mood": "smug",
+            "outfit": {
