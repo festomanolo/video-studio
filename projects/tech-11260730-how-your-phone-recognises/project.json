@@ -114,11 +114,10 @@
     {
       "say": "Worried? Relax. All that math stays right there, on your phone.",
       "visual": {
-        "bgQuery": "padlock",
-        "kicker": "WHERE DOES IT GO?",
-        "subtitle": "The math happens right there",
-        "title": "It Stays On Your Phone",
-        "type": "title"
+        "type": "footage",
+        "videoQuery": "person unlocking phone",
+        "imageQuery": "smartphone lock screen",
+        "label": "It stays on your phone"
       }
     },
     {
