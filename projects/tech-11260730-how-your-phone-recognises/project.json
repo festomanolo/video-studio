@@ -114,10 +114,10 @@
     {
       "say": "Worried? Relax. All that math stays right there, on your phone.",
       "visual": {
-        "type": "footage",
-        "videoQuery": "person unlocking phone",
+        "type": "fact",
         "imageQuery": "smartphone lock screen",
-        "label": "It stays on your phone"
+        "label": "IT STAYS ON YOUR PHONE",
+        "text": "It Never Leaves Your Phone"
       }
     },
     {
