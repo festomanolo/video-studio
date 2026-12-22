@@ -515,3 +515,46 @@
             "size": 0.7,
             "y": 0.71
           },
+          {
+            "at": [
+              -1.7,
+              -1.6
+            ],
+            "kind": "candles"
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "pillow",
+            "focus": "tablets"
+          },
+          {
+            "cam": "medium",
+            "cue": "emperor",
+            "focus": "king"
+          },
+          {
+            "cam": "close",
+            "cue": "still",
+            "do": {
+              "king": "angry"
+            },
+            "focus": "king",
+            "mood": {
+              "king": "sad"
+            }
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Charlemagne died in 814. He became emperor in a day, but barely got the hang of writing. If someone surprised you with a crown, would you keep it?",
+      "visual": {
+        "cast": [
