@@ -22,28 +22,9 @@
     {
       "say": "Meet Eniac, shown in February nineteen forty-six at the University of Pennsylvania.",
       "visual": {
-        "bgQuery": "university building",
-        "nodes": [
-          {
-            "cue": "Eniac",
-            "id": "name",
-            "label": "ENIAC",
-            "sub": "a giant computer"
-          },
-          {
-            "cue": "February",
-            "id": "when",
-            "label": "February 1946",
-            "sub": "unveiled"
-          },
-          {
-            "cue": "University",
-            "id": "where",
-            "label": "University Of Pennsylvania"
-          }
-        ],
-        "title": "Meet ENIAC",
-        "type": "diagram"
+        "type": "footage",
+        "imageQuery": "ENIAC Penn",
+        "label": "ENIAC, 1946"
       }
     },
     {
