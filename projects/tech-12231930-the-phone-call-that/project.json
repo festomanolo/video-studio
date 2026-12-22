@@ -31,27 +31,9 @@
     {
       "say": "But one child reached the Continental Air Defense Command, a military base in Colorado.",
       "visual": {
-        "bgQuery": "colorado mountains",
-        "nodes": [
-          {
-            "cue": "child",
-            "id": "child",
-            "label": "A Child Calls Santa"
-          },
-          {
-            "cue": "Continental",
-            "id": "base",
-            "label": "Continental Air Defense Command",
-            "sub": "a military base"
-          },
-          {
-            "cue": "Colorado",
-            "id": "place",
-            "label": "Colorado"
-          }
-        ],
-        "title": "Who Picked Up?",
-        "type": "diagram"
+        "type": "footage",
+        "imageQuery": "Continental Air Defense Command",
+        "label": "A military base in Colorado"
       }
     },
     {
