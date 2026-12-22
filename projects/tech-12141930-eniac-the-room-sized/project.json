@@ -30,11 +30,10 @@
     {
       "say": "Inside were about eighteen thousand glass tubes, working like tiny light switches.",
       "visual": {
-        "bgQuery": "vacuum tubes",
-        "label": "vacuum tubes, about",
-        "sub": "working like tiny light switches",
-        "type": "stat",
-        "value": "18,000"
+        "type": "footage",
+        "videoQuery": "vacuum tube glowing",
+        "imageQuery": "ENIAC changing a tube",
+        "label": "18,000 glass tubes"
       }
     },
     {
