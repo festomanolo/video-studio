@@ -414,6 +414,12 @@ fn run() -> Result<()> {
         }
         Cmd::Publish { project, dry_run, replace } => {
             let root = std::env::var("VS_ROOT").map(PathBuf::from).or_else(|_| std::env::current_dir())?;
+            if replace && !dry_run {
+                let n = publish::mark_replace(&root, &project)?;
+                if n == 0 {
+                    anyhow::bail!("{project} has no scheduled post to replace");
+                }
+            }
             if !dry_run {
                 publish::enqueue(&root, &project, true)?;
             }
