@@ -798,6 +798,11 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
                 for pid in prior["result"].as_array().into_iter().flatten().filter_map(|x| x["postId"].as_str()) {
                     match post::delete_post(pid) {
                         Ok(()) => gone.push(pid.to_string()),
+                        Err(e) => crate::util::log(format!("old post {pid} not deleted, remove it in AutoPost: {e:#}")),
+                    }
+                }
+                out["replaced"] = json!(gone);
+            }
             out["scheduledAt"] = json!(now());
             Ok(out)
         })();
