@@ -97,7 +97,7 @@ Taken from a storytelling reference the owner chose (Dec 2026). It shapes the sc
 - **Always moving:** something on screen changes every 1-2 s; a headline never sits unchanged for more than 3 s.
 - **Fill the frame:** large visual and large captions in the middle; avoid wide empty areas.
 - **End:** tease nothing new; ask for a save or a send, and let the last line lead back into the first so it loops.
-- **Real things on screen:** viewers must see the actual object or event, not only icons and cards: 2-4 `footage` scenes (see Explainer visuals) plus real photos.
+- **Real things on screen:** viewers must see the actual object or event, not only icons and cards: 3-4 real-photo `fact` scenes (see Explainer visuals). Video clips and music are optional.
 - **Pictures:** give every scene a `visual.bgQuery` of 1-3 words naming a concrete, photographable thing from that line ("barcode scanner", "old telephone"), never an idea ("progress"). The build puts that photo behind the scene (`"photos": false` turns it off) and rotates the dark theme per video.
 - Only true facts. Stakes and questions must come from the real story, never invented.
 
