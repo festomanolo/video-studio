@@ -88,3 +88,21 @@
     "card": "",
     "do": [
      { "cue": "sun", "sfx": "sparkle" },
+     { "cue": "evaporates", "set": { "s": 3.5 }, "until": "stomata", "ease": "linear", "card": "[blue:water] leaves the leaf" },
+     { "cue": "stomata", "pulse": ["leaf", "st"] }
+    ],
+    "objects": [
+     { "id": "sun", "type": "prop", "kind": "sun", "x": -3.6, "y": 4.3, "size": 1, "cue": "sun" },
+     { "id": "vap", "type": "dot", "repeat": 5, "r": 0.17, "color": "softblue", "stroke": "blue", "z": 6, "cue": "evaporates",
+       "x": "mix(1.1,4.4,mod(s*0.5+i/5,1))",
+       "y": "mix(3.3+0.4*mod(i,3),4.4+0.5*mod(i,2),mod(s*0.5+i/5,1))",
+       "opacity": "clamp(min(mod(s*0.5+i/5,1),1-mod(s*0.5+i/5,1))*6,0,1)" },
+     { "id": "vl", "type": "label", "x": 3.1, "y": 2.2, "text": "water vapour", "color": "softblue", "size": 0.45, "cue": "evaporates" },
+     { "id": "st", "type": "label", "x": -2.7, "y": 2.4, "text": "stomata", "color": "softgreen", "size": 0.5, "cue": "stomata" }
+    ]
+   }
+  },
+  {
+   "say": "Each leaving molecule pulls the next one up. Water holds on to water. That is cohesion.",
+   "visual": {
+    "type": "lesson",
