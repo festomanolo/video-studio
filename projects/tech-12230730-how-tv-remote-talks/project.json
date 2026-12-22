@@ -97,10 +97,10 @@
     {
       "say": "Want proof? Point it at your phone camera and press. Many cameras see the flash.",
       "visual": {
-        "type": "footage",
-        "videoQuery": "smartphone camera close up",
+        "type": "fact",
         "imageQuery": "smartphone camera",
-        "label": "Catch it yourself"
+        "label": "CATCH IT YOURSELF",
+        "text": "Your Phone Camera Can See It"
       }
     },
     {
