@@ -34,6 +34,8 @@ fn fetch(agent: &ureq::Agent, url: &str, auth: Option<&str>, cap: u64) -> Result
         match req.call() {
             Ok(r) => {
                 let mut buf = Vec::new();
+                r.into_reader().take(cap).read_to_end(&mut buf)?;
+                return Ok(buf);
     if let Some(a) = auth {
         req = req.set("Authorization", a);
     }
