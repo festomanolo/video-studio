@@ -449,7 +449,7 @@
      },
      {
       "cue": "subtract",
-      "card": "a^[deepamber:m] ÷ a^[deepteal:n] = a^{m−n}",
+      "card": "a[deepamber:^m] ÷ a[deepteal:^n] = a^{m−n}",
       "set": {
        "me.mood": "happy"
       },
