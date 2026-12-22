@@ -412,7 +412,7 @@ fn run() -> Result<()> {
                 println!("{shelf:<12} {id}  {}", d.display());
             }
         }
-        Cmd::Publish { project, dry_run } => {
+        Cmd::Publish { project, dry_run, replace } => {
             let root = std::env::var("VS_ROOT").map(PathBuf::from).or_else(|_| std::env::current_dir())?;
             if !dry_run {
                 publish::enqueue(&root, &project, true)?;
