@@ -2535,6 +2535,7 @@
       "topic": "Christmas Day 800: the day Charlemagne was crowned emperor"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-26",
       "engine": "studio",
