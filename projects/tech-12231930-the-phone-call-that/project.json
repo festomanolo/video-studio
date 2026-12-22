@@ -39,26 +39,10 @@
     {
       "say": "Colonel Harry Shoup was on duty. Would he hang up? No, he played along.",
       "visual": {
-        "bgQuery": "rotary phone",
-        "items": [
-          {
-            "cue": "Colonel",
-            "icon": "🎖️",
-            "text": "Colonel Harry Shoup, on duty"
-          },
-          {
-            "cue": "hang",
-            "icon": "☎️",
-            "text": "Hang up the phone?"
-          },
-          {
-            "cue": "played",
-            "icon": "🎅",
-            "text": "He played along"
-          }
-        ],
-        "title": "Would He Hang Up?",
-        "type": "bullets"
+        "type": "footage",
+        "videoQuery": "vintage rotary phone",
+        "imageQuery": "rotary telephone",
+        "label": "Colonel Shoup played along"
       }
     },
     {
