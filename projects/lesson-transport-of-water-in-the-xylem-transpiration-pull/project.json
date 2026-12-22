@@ -99,7 +99,7 @@
        "opacity": "clamp(min(mod(s*0.5+i/5,1),1-mod(s*0.5+i/5,1))*6,0,1)" },
      { "id": "vl", "type": "label", "x": 3.1, "y": 2.2, "text": "water vapour", "color": "softblue", "size": 0.45, "cue": "evaporates" },
      { "id": "st", "type": "label", "x": -2.7, "y": 2.4, "text": "stomata", "color": "softgreen", "size": 0.5, "cue": "stomata" },
-     { "id": "st", "type": "label", "x": -2.7, "y": 2.4, "text": "stomata", "color": "softgreen", "size": 0.5, "cue": "stomata" }
+     { "id": "stp", "type": "line", "x1": -1.6, "y1": 2.6, "x2": -0.9, "y2": 3.3, "color": "green", "width": 6, "head": "end", "cue": "stomata" }
     ]
    }
   },
