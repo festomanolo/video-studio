@@ -503,3 +503,45 @@
     "type": "lesson",
     "do": [
      {
+      "cue": "zero",
+      "card": "2^[deepamber:3] ÷ 2^[deepteal:3] = 2^0",
+      "set": {
+       "me.mood": "think"
+      }
+     },
+     {
+      "cue": "Eight",
+      "show": [
+       "valQ"
+      ]
+     },
+     {
+      "cue": "one",
+      "card": "8 ÷ 8 = 1"
+     },
+     {
+      "cue": "one#2",
+      "card": "2^0 = [coral:1]",
+      "set": {
+       "me.mood": "happy"
+      },
+      "pulse": [
+       "left1",
+       "me"
+      ],
+      "sfx": "chime"
+     }
+    ],
+    "objects": [
+     {
+      "id": "left1",
+      "type": "label",
+      "x": 0.9,
+      "y": 0.5,
+      "text": "= 1",
+      "cue": "one",
+      "color": "softcoral",
+      "size": 1.2
+     }
+    ]
+   }
