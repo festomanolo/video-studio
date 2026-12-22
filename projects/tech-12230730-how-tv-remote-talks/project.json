@@ -97,16 +97,8 @@
     {
       "say": "Want proof? Point it at your phone camera and press. Many cameras see the flash.",
       "visual": {
-        "bgQuery": "smartphone camera",
-        "items": [
-          {
-            "cue": "Point",
-            "icon": "📱",
-            "text": "Point the remote at your phone camera"
-          },
-          {
-            "cue": "press",
-            "icon": "👆",
+        "type": "footage",
+        "videoQuery": "smartphone camera close up",
             "text": "Press any button"
           },
           {
