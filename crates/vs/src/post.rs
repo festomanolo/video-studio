@@ -86,6 +86,10 @@ pub fn upload(file: &Path) -> Result<Value> {
     Ok(r.into_json()?)
 }
 
+/// Delete a scheduled post (AutoPost removes its whole group).
+pub fn delete_post(post_id: &str) -> Result<()> {
+    match agent().delete(&format!("{}/public/v1/posts/{post_id}", base())).set("Authorization", &key()?).call() {
+        Ok(_) => Ok(()),
 /// One post to one channel at `date_iso` (type "schedule"), with already-uploaded `media` ({id, path}).
 /// Returns AutoPost's answer (`[{postId, integration}]`).
 pub fn schedule_one(media: &Value, content: &str, integration_id: &str, date_iso: &str, kind: &str, settings: &Value, cover: Option<&str>) -> Result<Value> {
