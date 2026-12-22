@@ -41,7 +41,9 @@ fn fetch(agent: &ureq::Agent, url: &str, auth: Option<&str>, cap: u64) -> Result
                 let after = r.header("Retry-After").and_then(|v| v.parse::<u64>().ok()).unwrap_or(wait).min(60);
                 std::thread::sleep(std::time::Duration::from_secs(after));
                 wait *= 2;
-        req = req.set("Authorization", a);
+            }
+            Err(e) => bail!("GET {url}: {e}"),
+        }
     }
     let mut buf = Vec::new();
     req.call().map_err(|e| anyhow::anyhow!("GET {url}: {e}"))?.into_reader().take(cap).read_to_end(&mut buf)?;
