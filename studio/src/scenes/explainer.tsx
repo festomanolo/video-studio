@@ -482,6 +482,18 @@ export const FootageScene: React.FC<{ v: V<'footage'> }> = ({ v }) => {
   const p = spr(frame, 4, fps, SPR.soft);
   return (
     <AbsoluteFill style={{ background: '#000', overflow: 'hidden' }}>
+      {video ? (clip && clip < dur ? <Loop durationInFrames={clip}>{video}</Loop> : video) : v.image && <Img src={staticFile(v.image)} style={fill} />}
+      <AbsoluteFill style={{ background: 'linear-gradient(to top, rgba(0,0,0,0.62), rgba(0,0,0,0) 45%), linear-gradient(to bottom, rgba(0,0,0,0.45), rgba(0,0,0,0) 22%)' }} />
+      {v.label && (
+        <div style={{ position: 'absolute', top: layout.u * 14, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
+          <div
+            style={{
+              fontFamily: SANS, fontWeight: 800, fontSize: layout.u * 3.4, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#fff',
+              background: theme.accent, padding: `${layout.u * 1.1}px ${layout.u * 2.6}px`, borderRadius: layout.u * 1.4,
+              boxShadow: '0 18px 50px -18px rgba(0,0,0,0.8)', transform: `translateY(${mix(-40, 0, p)}px) scale(${mix(0.85, 1, p)})`, opacity: p,
+            }}
+          >
+            {v.label}
 /** A phone mockup (dimensions follow the S24 Ultra in /Volumes/MacX/projects/mockup/core/devices.json). */
 export const DeviceScene: React.FC<{ v: V<'device'> }> = ({ v }) => {
   const { frame, fps } = useScene();
