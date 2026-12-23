@@ -197,3 +197,23 @@
     ]
    }
   },
+  {
+   "say": "The quick way: multiply top and bottom by root three. The bottom becomes three. No root left there! That is rationalising the denominator.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "eq", "type": "label", "cue": "quick", "x": 0, "y": -4.4, "text": "{6/√3}", "color": "amber", "size": 0.68 }
+    ],
+    "do": [
+     { "cue": "multiply", "set": { "eq.text": "{6/√3} × {√3/√3}" }, "pulse": ["eq"] },
+     { "cue": "root", "card": "[coral:√3] × [coral:√3] = 3" },
+     { "cue": "becomes", "set": { "eq.text": "{6/√3} × {√3/√3} = {6√3/3}" }, "pulse": ["eq"] },
+     { "cue": "No", "set": { "eq.text": "{6/√3} × {√3/√3} = {6√3/3} = 2√3" }, "pulse": ["len"] },
+     { "cue": "rationalising", "card": "[deepteal:rationalising the denominator]", "pulse": ["me"], "sfx": "chime" }
+    ]
+   }
+  },
+  {
+   "say": "One over root two? This mat has area one. A full square has area two. So the length is half: root two over two.",
+   "visual": {
+    "type": "lesson",
