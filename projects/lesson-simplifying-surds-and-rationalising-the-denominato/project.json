@@ -57,3 +57,23 @@
    },
    {
     "q": "Rationalise the denominator of 10/√5.",
+    "options": ["2√5", "2", "10√5"],
+    "answer": 0,
+    "why": "Multiply top and bottom by √5: 10√5 over 5. Then 10 ÷ 5 = 2, so it is 2√5."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "This square mat has area nine, so each side is three. Make it twelve. How long is a side?",
+   "visual": {
+    "type": "lesson",
+    "room": "class",
+    "card": "How long is the side?",
+    "vars": { "a": 9, "n": 1, "g": 0, "w": 0, "v": 2 },
+    "objects": [
+     { "id": "tiles", "type": "rect", "repeat": "n*n", "x": "0.6-min(1.9*sqrt(a),6.58)/2+(mod(i,n)+0.5)*min(1.9*sqrt(a),6.58)/n", "y": "-4.3+(floor(i/n)+0.5)*min(1.9*sqrt(a),6.58)/n", "w": "min(1.9*sqrt(a),6.58)/n-g", "h": "min(1.9*sqrt(a),6.58)/n-g", "fill": "softamber", "color": "deepamber", "width": 7 },
+     { "id": "gv", "type": "line", "repeat": 3, "x1": "0.6-min(1.9*sqrt(a),6.58)/2+1.9*(i+1)", "x2": "0.6-min(1.9*sqrt(a),6.58)/2+1.9*(i+1)", "y1": -4.3, "y2": "-4.3+min(1.9*sqrt(a),6.58)", "color": "deepamber", "width": 3 },
+     { "id": "gh", "type": "line", "repeat": 3, "x1": "0.6-min(1.9*sqrt(a),6.58)/2", "x2": "0.6+min(1.9*sqrt(a),6.58)/2", "y1": "-4.3+1.9*(i+1)", "y2": "-4.3+1.9*(i+1)", "color": "deepamber", "width": 3 },
+     { "id": "ar", "type": "label", "repeat": "n*n", "x": "0.6-min(1.9*sqrt(a),6.58)/2+(mod(i,n)+0.5)*min(1.9*sqrt(a),6.58)/n", "y": "-4.3+(floor(i/n)+0.5)*min(1.9*sqrt(a),6.58)/n", "text": "{{round(a)/n^2}} m^2", "color": "amber", "size": "1.1/n^0.5" },
+     { "id": "side", "type": "label", "cue": "three", "x": "0.6-min(1.9*sqrt(a),6.58)/2-0.85", "y": "-4.3+min(1.9*sqrt(a),6.58)/2", "text": "3 m", "color": "softcoral", "size": 0.7 },
