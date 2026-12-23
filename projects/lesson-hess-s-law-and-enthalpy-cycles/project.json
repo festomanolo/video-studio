@@ -83,3 +83,17 @@
   {
    "say": "Climb back. Now take two steps. First, to carbon monoxide: down one hundred and ten point five.",
    "visual": {
+    "type": "lesson",
+    "card": "[purple:step 1], then [deepteal:step 2]",
+    "objects": [
+     { "id": "v1", "type": "label", "x": 0.9, "y": 2.6, "text": "[purple:−110.5 kJ]", "style": "plain", "color": "ink", "size": 0.46, "cue": "hundred" }
+    ],
+    "do": [
+     { "cue": "Climb", "set": { "p": -3.6, "e": 0 }, "until": "Now" },
+     { "cue": "First", "set": { "p": 3.4, "e": -110.5 }, "until": "down", "pulse": ["s1"] }
+    ]
+   }
+  },
+  {
+   "say": "Then on to carbon dioxide. Down another two hundred and eighty three.",
+   "visual": {
