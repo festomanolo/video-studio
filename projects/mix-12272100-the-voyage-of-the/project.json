@@ -556,3 +556,53 @@
             "cam": "low",
             "cue": "came",
             "focus": "darwin"
+          },
+          {
+            "cam": "close",
+            "cue": "thinking",
+            "do": {
+              "darwin": "think"
+            },
+            "focus": "darwin",
+            "mood": {
+              "darwin": "calm"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "In 1859 he published On the Origin of Species. The question was right there in the title: where do species come from?",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.5,
+              0
+            ],
+            "hold": "book",
+            "id": "darwin",
+            "look": "man",
+            "mood": "calm",
+            "outfit": {
+              "hair": "#8a8078",
+              "legs": "#4a4650",
+              "top": "#33323c",
+              "trim": "#e9dfc8"
+            }
+          }
+        ],
+        "era": "modern",
+        "label": "1859",
+        "props": [
+          {
+            "at": [
+              0.95,
+              -0.6
+            ],
+            "kind": "table"
+          },
+          {
