@@ -220,3 +220,23 @@
     "card": "x^2 + x − 6 = 0",
     "objects": [
      { "id": "b2post", "type": "line", "cue": "plus", "x1": -3.3, "y1": -1, "x2": -3.3, "y2": 3.05, "color": "blue", "width": 4, "dash": true },
+     { "id": "b2dot", "type": "dot", "cue": "plus", "x": -3.3, "y": 3.05, "r": 0.16, "color": "blue", "stroke": "ink" },
+     { "id": "b2arr", "type": "line", "cue": "plus", "x1": -3.3, "y1": 3.05, "x2": "a*1.1", "y2": 3.05, "color": "blue", "width": 15, "head": "end" },
+     { "id": "b2lab", "type": "label", "cue": "plus", "x": 0, "y": 3.75, "text": "x + 3 = {{a+3}}", "color": "softblue", "size": 0.6, "opacity": "abs(a-round(a))<0.001" },
+     { "id": "b2labd", "type": "label", "cue": "plus", "x": 0, "y": 3.75, "text": "x + 3 = {{round(a,1)+3|1}}", "color": "softblue", "size": 0.6, "opacity": "abs(a-round(a))>=0.001" },
+     { "id": "w", "type": "label", "cue": "get", "x": 0, "y": -2.9, "text": "x^2 + x − 6 = {{round(a,1)^2+round(a,1)-6}}", "color": "amber", "size": 0.65, "opacity": "abs(a-round(a))<0.001" },
+     { "id": "wd", "type": "label", "cue": "get", "x": 0, "y": -2.9, "text": "x^2 + x − 6 = {{round(a,1)^2+round(a,1)-6|2}}", "color": "amber", "size": 0.65, "opacity": "abs(a-round(a))>=0.001" },
+     { "id": "q", "type": "label", "cue": "get", "x": 0, "y": -4.1, "text": "[softcoral:({{a-2}})] × [softblue:({{a+3}})] = {{(a-2)*(a+3)}}", "color": "amber", "size": 0.65, "opacity": "abs(a-round(a))<0.001" },
+     { "id": "qd", "type": "label", "cue": "get", "x": 0, "y": -4.1, "text": "[softcoral:({{round(a,1)-2|1}})] × [softblue:({{round(a,1)+3|1}})] = {{(round(a,1)-2)*(round(a,1)+3)|2}}", "color": "amber", "size": 0.65, "opacity": "abs(a-round(a))>=0.001" }
+    ],
+    "do": [
+     { "hide": ["v", "vd", "p", "pd", "ring2", "ring3", "bpost", "bdot", "barr", "blab", "blabd"], "set": { "me.mood": "calm" } },
+     { "cue": "x", "pulse": ["clab"] },
+     { "cue": "plus", "card": "[coral:(x − 2)][blue:(x + 3)] = 0" },
+     { "cue": "Is", "set": { "me.mood": "think" }, "pulse": ["me"] },
+     { "cue": "No", "set": { "me.mood": "wow" } },
+     { "cue": "six", "pulse": ["q", "w"] }
+    ]
+   }
+  },
+  {
