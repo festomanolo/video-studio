@@ -217,3 +217,23 @@
    "say": "One over root two? This mat has area one. A full square has area two. So the length is half: root two over two.",
    "visual": {
     "type": "lesson",
+    "clear": true,
+    "card": "{1/[coral:√2]} = ?",
+    "vars": { "q": 2.7 },
+    "objects": [
+     { "id": "full", "type": "rect", "cue": "full", "x": 0, "y": 0.4, "w": "sqrt(2)*q", "h": "sqrt(2)*q", "fill": "white", "color": "grey", "width": 6 },
+     { "id": "mat", "type": "rect", "x": "-sqrt(2)*q/4", "y": 0.4, "w": "sqrt(2)*q/2", "h": "sqrt(2)*q", "fill": "softamber", "color": "deepamber", "width": 7 },
+     { "id": "h", "type": "label", "cue": "root", "x": -2.8, "y": 0.4, "text": "√2", "color": "softcoral", "size": 0.8 },
+     { "id": "a1", "type": "label", "cue": "one#2", "x": "-sqrt(2)*q/4", "y": 0.4, "text": "1 m^2", "color": "amber", "size": 0.6 },
+     { "id": "a2", "type": "label", "cue": "area#2", "x": "sqrt(2)*q/4", "y": 0.4, "text": "1 m^2", "color": "line", "size": 0.6 },
+     { "id": "top", "type": "line", "cue": "full", "x1": "-sqrt(2)*q/2", "x2": "sqrt(2)*q/2", "y1": 2.75, "y2": 2.75, "color": "coral", "width": 6, "head": "both" },
+     { "id": "topl", "type": "label", "cue": "full", "x": 0, "y": 3.4, "text": "√2", "color": "softcoral", "size": 0.8 },
+     { "id": "arr", "type": "line", "x1": "-sqrt(2)*q/2", "x2": 0, "y1": -1.95, "y2": -1.95, "width": 6, "head": "both" },
+     { "id": "len", "type": "label", "x": "-sqrt(2)*q/4", "y": -3, "text": "{1/√2}", "color": "softteal", "size": 1 },
+     { "id": "me", "type": "mascot", "x": 3.6, "y": -1.5, "mood": "think" }
+    ],
+    "do": [
+     { "cue": "two#2", "card": "[coral:√2] × [coral:√2] = 2", "pulse": ["a1", "a2"] },
+     { "cue": "half", "set": { "me.mood": "wow" }, "pulse": ["mat", "arr"] },
+     { "cue": "root#2", "set": { "len.text": "{√2/2}", "me.mood": "happy" }, "card": "{1/[coral:√2]} = {[coral:√2]/2}", "pulse": ["len", "me"] }
+    ]
