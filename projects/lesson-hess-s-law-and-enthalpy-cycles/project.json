@@ -204,6 +204,7 @@
     ],
     "do": [
      { "cue": "plenty", "set": { "me.mood": "happy" }, "pulse": ["a1", "f1"] },
+     { "cue": "different", "card": "different end → different total ΔH" },
      { "cue": "Same", "card": "same start, same end → same total ΔH" },
      { "cue": "Hess's", "pulse": ["me"], "sfx": "chime" }
     ]
