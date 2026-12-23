@@ -123,3 +123,19 @@
      { "cue": "power", "set": { "me.mood": "calm" }, "pulse": ["num"] },
      { "cue": "logarithm", "card": "[deepteal:logarithm] = the power", "pulse": ["me"] },
      { "cue": "counts", "pulse": ["num", "times"] },
+     { "cue": "Log", "card": "log[blue:_{10}] [deepamber:1000]" },
+     { "cue": "base", "pulse": ["times"] },
+     { "cue": "three", "card": "log[blue:_{10}] [deepamber:1000] = [deepteal:3]", "set": { "me.mood": "happy" }, "pulse": ["num", "me"] }
+    ]
+   }
+  },
+  {
+   "say": "Go back. Now climb to one hundred. Two steps. So its log is two.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "cue": "back", "set": { "n": 0, "me.mood": "calm" }, "over": 0.8 },
+     { "cue": "climb", "set": { "n": 2 }, "until": "hundred" },
+     { "cue": "hundred", "card": "log[blue:_{10}] [deepamber:100]" },
+     { "cue": "Two", "pulse": ["times"] },
