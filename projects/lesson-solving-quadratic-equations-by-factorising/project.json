@@ -119,3 +119,23 @@
      { "cue": "five", "card": "x^2 [purple:− 5]x [green:+ 6] = 0" }
     ]
    }
+  },
+  {
+   "say": "Minus one and minus six? No, they add to minus seven. Minus two and minus three? Yes! Minus five.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "r1m", "type": "label", "cue": "one", "x": -2.5, "y": 3.2, "text": "(−1) × (−6) = 6", "style": "plain", "color": "ink", "size": 0.42 },
+     { "id": "r1a", "type": "label", "cue": "add", "x": 2.5, "y": 3.2, "text": "(−1) + (−6) = −7", "style": "plain", "color": "ink", "size": 0.42 },
+     { "id": "r2m", "type": "label", "cue": "two", "x": -2.5, "y": 2.1, "text": "(−2) × (−3) = 6", "style": "plain", "color": "ink", "size": 0.42 },
+     { "id": "r2a", "type": "label", "cue": "Yes", "x": 2.5, "y": 2.1, "text": "(−2) + (−3) = −5", "style": "plain", "color": "ink", "size": 0.42 }
+    ],
+    "do": [
+     { "cue": "seven", "at": 0.4, "set": { "r1a.color": "coral", "r1m.opacity": 0.35, "r1a.opacity": 0.35, "me.mood": "think" } },
+     { "cue": "five", "set": { "r2m.color": "green", "r2a.color": "green", "me.mood": "happy" }, "pulse": ["r2m", "r2a", "me"], "sfx": "chime" }
+    ]
+   }
+  },
+  {
+   "say": "Write two brackets: x minus two, times x minus three.",
+   "visual": {
