@@ -235,7 +235,7 @@
      { "cue": "in", "card": "[deepteal:current in] = [deepteal:current out]", "pulse": ["a1"] },
      { "cue": "out", "pulse": ["a2", "a3"] },
      { "cue": "Volts", "card": "[deepamber:volts up] = [coral:volts down]", "pulse": ["e"] },
-     { "cue": "down", "pulse": ["v1", "v2", "v3", "me"] }
+     { "cue": "down", "pulse": ["v1", "v2", "me"] }
     ],
     "objects": [
      { "id": "wire", "type": "poly", "x": 0, "y": 0, "open": true, "enter": "fade", "width": 9, "color": "grey", "points": [[1.2, -2.2], [1.2, -4.2], [-2.8, -4.2], [-2.8, 4.2], [1.2, 4.2], [1.2, 1]] },
