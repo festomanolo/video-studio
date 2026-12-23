@@ -58,3 +58,23 @@
    },
    {
     "q": "You want to solve x² − 2x = 8 by factorising. What do you do first?",
+    "options": ["Write x(x − 2) = 8, so x = 8", "Divide both sides by x", "Write x² − 2x − 8 = 0"],
+    "answer": 2,
+    "why": "One side must be zero first. Then (x − 4)(x + 2) = 0, so x = 4 or x = −2."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "What number is x? Square it, take away five x, add six, and get zero.",
+   "visual": {
+    "type": "lesson",
+    "room": "class",
+    "card": "What number is x?",
+    "vars": { "a": 0 },
+    "objects": [
+     { "id": "nl", "type": "line", "x1": -4.85, "y1": -1, "x2": 4.85, "y2": -1, "width": 7, "head": "both" },
+     { "id": "tick", "type": "line", "repeat": 9, "x1": "(i-4)*1.1", "x2": "(i-4)*1.1", "y1": -1.18, "y2": -0.82, "width": 5 },
+     { "id": "nums", "type": "label", "repeat": 9, "x": "(i-4)*1.1", "y": -1.65, "text": "{{i-4}}", "style": "plain", "color": "ink", "size": 0.5 },
+     { "id": "xm", "type": "label", "x": "a*1.1", "y": 0.65, "text": "x", "color": "amber", "size": 0.6 },
+     { "id": "me", "type": "mascot", "x": "a*1.1", "y": -1, "size": 0.9, "mood": "think" }
