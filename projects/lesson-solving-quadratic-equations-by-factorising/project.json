@@ -256,7 +256,7 @@
    }
   },
   {
-   "say": "A garden is one metre longer than it is wide. Its area is six. Make one side zero: the same equation!",
+   "say": "A garden is one metre longer than it is wide. Its area is six square metres. Make one side zero: the same equation!",
    "visual": {
     "type": "lesson",
     "clear": true,
