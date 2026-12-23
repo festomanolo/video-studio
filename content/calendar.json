@@ -2593,6 +2593,8 @@
     {
       "channel": "mix",
       "date": "2026-12-27",
+      "engine": "studio",
+      "error": null,
       "facts": "On 27 December 1831 the ship HMS Beagle left Plymouth, England, with Charles Darwin aboard, aged 22. The voyage was planned to take about two years but lasted almost five; Darwin returned in October 1836. He was often seasick. He collected rocks, fossils, plants and animals, and visited the Galápagos Islands in 1835. A popular story says he understood evolution on the spot by looking at finches; say plainly that this is a myth, and the ideas took shape later. He published 'On the Origin of Species' in 1859.",
       "format": "mini documentary",
       "hook": "A young man who got seasick sailed away and came home with a world-changing question.",
