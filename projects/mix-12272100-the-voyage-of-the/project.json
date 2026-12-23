@@ -251,3 +251,54 @@
             "id": "darwin",
             "look": "man",
             "mood": "happy",
+            "outfit": {
+              "hair": "#5a3a22",
+              "legs": "#8b7b5e",
+              "top": "#6b4a30",
+              "trim": "#e9dfc8"
+            }
+          }
+        ],
+        "props": [
+          {
+            "at": [
+              0.75,
+              0.1
+            ],
+            "id": "rock",
+            "kind": "rock"
+          },
+          {
+            "at": [
+              0.2,
+              1.0
+            ],
+            "face": -20,
+            "id": "rat",
+            "kind": "rat"
+          },
+          {
+            "at": [
+              -1.9,
+              -0.8
+            ],
+            "kind": "crate"
+          },
+          {
+            "at": [
+              2.4,
+              -2.2
+            ],
+            "kind": "tree"
+          }
+        ],
+        "set": "forest",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "Rocks",
+            "focus": "rock"
+          },
