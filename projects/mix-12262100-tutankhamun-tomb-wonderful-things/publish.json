@@ -11,3 +11,17 @@
   },
   "nextAttempt": 0,
   "publishedAt": 1797979671.167281,
+  "queuedAt": 1797979600.982307,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "One small hole, one candle, and a king's tomb in the dark. What did Howard Carter see?\n\nIn November 1922, Howard Carter looked into Tutankhamun's tomb by candlelight. His reply, as he later wrote it: \"Yes, wonderful things.\" The famous curse? A myth. What would you hope to see through that hole?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#tutankhamun #howardcarter #ancientegypt #hiddenhistory #historyfacts",
+      "channel": "florah_vista",
+      "date": "2026-12-28T04:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
