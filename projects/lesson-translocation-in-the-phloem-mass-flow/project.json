@@ -212,3 +212,22 @@
     ]
    }
   },
+  {
+   "say": "Take sugar out faster, and pressure here drops to two. The difference is ten. Faster flow!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "faster", "pulse": ["rc"], "set": { "rider.mood": "think" } },
+     { "cue": "drops", "set": { "b": 2 }, "until": "two", "card": "[coral:12] − [coral:{{b}}] = {{12-round(b)}}" },
+     { "cue": "ten", "card": "[coral:12] − [coral:2] = 10", "pulse": ["bn"] },
+     { "cue": "faster#2", "set": { "s": "s+4" }, "over": 20, "ease": "linear", "sfx": "swoosh-air" },
+     { "cue": "flow", "set": { "rider.mood": "happy" } }
+    ]
+   }
+  },
+  {
+   "say": "Only downwards? No! When a potato sprouts, the tuber is the source. Pressure is high below, so sugar flows up to new shoots.",
+   "visual": {
+    "type": "lesson",
+    "card": "Only down?",
+    "do": [
