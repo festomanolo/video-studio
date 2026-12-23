@@ -81,7 +81,7 @@
     ],
     "objects": [
      { "id": "a1", "type": "label", "x": -0.8, "y": 3.4, "text": "3 A", "color": "softteal", "size": 0.5, "cue": "Three" },
-     { "id": "a2", "type": "label", "x": -1.72, "y": 0.3, "text": "2 A", "color": "softteal", "size": 0.5, "cue": "Two" },
+     { "id": "a2", "type": "label", "x": 0.42, "y": 0.3, "text": "2 A", "color": "softteal", "size": 0.5, "cue": "Two" },
      { "id": "a3", "type": "label", "x": 4.25, "y": 0.3, "text": "1 A", "color": "softteal", "size": 0.5, "cue": "one" }
     ]
    }
