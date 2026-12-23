@@ -117,3 +117,23 @@
    "say": "Walk the edge: root three, and root three again. Root twelve is two root three!",
    "visual": {
     "type": "lesson",
+    "objects": [
+     { "id": "edge", "type": "line", "cue": "Walk", "x1": "0.6-min(1.9*sqrt(a),6.58)/2", "x2": "0.6-min(1.9*sqrt(a),6.58)/2+w*min(1.9*sqrt(a),6.58)", "y1": "-4.3+min(1.9*sqrt(a),6.58)", "y2": "-4.3+min(1.9*sqrt(a),6.58)", "color": "coral", "width": 14 },
+     { "id": "seg", "type": "label", "repeat": "n", "x": "0.6-min(1.9*sqrt(a),6.58)/2+(i+0.5)*min(1.9*sqrt(a),6.58)/n", "y": "-4.3+min(1.9*sqrt(a),6.58)+0.6", "text": "√{{round(a)/n^2}}", "color": "softcoral", "size": "0.8/n^0.35", "opacity": "ramp(w*n,i+0.8,0.15)*(n==2)" }
+    ],
+    "do": [
+     { "cue": "Walk", "card": "[coral:√12] = ?" },
+     { "cue": "root", "set": { "w": 0.5 }, "until": "three", "ease": "linear" },
+     { "cue": "root#2", "set": { "w": 1 }, "until": "three#2", "ease": "linear" },
+     { "cue": "two", "card": "[coral:√12] = [deepteal:2][coral:√3]", "set": { "me.mood": "happy" }, "pulse": ["seg", "me"], "sfx": "sparkle" }
+    ]
+   }
+  },
+  {
+   "say": "Twelve is four times three, and root four is two.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "four", "card": "√12 = [deepteal:√4] × [coral:√3]", "pulse": ["ar"] },
+     { "cue": "two", "card": "√12 = [deepteal:2][coral:√3]", "pulse": ["seg"] }
+    ]
