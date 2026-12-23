@@ -140,3 +140,17 @@
     "do": [
      { "cue": "cannot", "set": { "v1.text": "[purple:? kJ]", "me.mood": "think" }, "pulse": ["v1", "s1"] },
      { "cue": "cannot", "set": { "p": -3.6, "e": 0 }, "over": 1.2 },
+     { "cue": "dioxide", "pulse": ["nC", "pC"] }
+    ]
+   }
+  },
+  {
+   "say": "So go the long way. Down the straight route. Then backwards up step two. Backwards flips the sign!",
+   "visual": {
+    "type": "lesson",
+    "card": "go round the cycle",
+    "objects": [
+     { "id": "back", "type": "line", "x1": 2.2, "y1": -3.2, "x2": 2.2, "y2": -0.25, "head": "end", "width": 10, "color": "deepamber", "dash": true, "cue": "backwards" }
+    ],
+    "do": [
+     { "cue": "Down", "set": { "p": 1.2, "e": -393.5, "me.mood": "calm" }, "until": "route", "pulse": ["direct", "vd"] },
