@@ -454,3 +454,54 @@
             "at": [
               0,
               -1.0
+            ],
+            "kind": "fire"
+          },
+          {
+            "at": [
+              2.1,
+              -1.0
+            ],
+            "kind": "crate"
+          }
+        ],
+        "set": "camp",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "But",
+            "focus": "guide",
+            "mood": {
+              "guide": "smug"
+            }
+          },
+          {
+            "cam": "medium",
+            "cue": "instant",
+            "do": {
+              "darwin": "laugh"
+            }
+          },
+          {
+            "cam": "push",
+            "cue": "ideas",
+            "do": {
+              "darwin": "think",
+              "guide": "look"
+            },
+            "focus": "darwin",
+            "mood": {
+              "darwin": "calm"
+            }
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "In October 1836, Darwin came home. The voyage was over. The thinking wasn't.",
+      "visual": {
