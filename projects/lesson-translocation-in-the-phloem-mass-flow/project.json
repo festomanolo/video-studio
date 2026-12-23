@@ -153,3 +153,23 @@
      { "cue": "pushed", "set": { "s": 4.8 }, "over": 30, "ease": "linear", "sfx": "swoosh-soft" },
      { "cue": "down", "set": { "me.mood": "happy" } }
     ],
+    "objects": [
+     { "id": "bg", "type": "ruler", "x": -4.2, "y": -5.2, "w": 0.6, "min": 0, "max": 12, "step": 2, "unit": 0.2, "value": "b", "fill": "coral", "cue": "root" },
+     { "id": "bn", "type": "label", "x": -4.2, "y": -2.3, "text": "{{b}}", "color": "softcoral", "size": 0.65, "cue": "four" }
+    ]
+   }
+  },
+  {
+   "say": "Ride along! Water and sugar move together. This is mass flow.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "cue": "Ride", "hide": ["me"] },
+     { "cue": "along", "set": { "r": 1 }, "over": 3.5, "ease": "linear" },
+     { "cue": "together", "card": "[blue:water] + [deepamber:sugar] together" },
+     { "cue": "mass", "card": "[deepteal:mass flow]", "sfx": "chime", "pulse": ["ph"] }
+    ],
+    "objects": [
+     { "id": "mine", "type": "dot", "x": -0.8, "y": "mix(2.6,-2.0,r)", "r": 0.27, "color": "deepamber", "stroke": "ink", "z": 4, "cue": "Ride" },
+     { "id": "rider", "type": "mascot", "x": 0.78, "y": "mix(2.1,-2.5,r)", "size": 0.8, "mood": "happy", "cue": "Ride" }
