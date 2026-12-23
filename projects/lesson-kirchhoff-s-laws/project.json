@@ -139,3 +139,21 @@
    }
   },
   {
+   "say": "The first resistor: down six. The next one: down four. Back at the start, and the gauge says zero.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "first", "set": { "s": 15.4 }, "until": "six" },
+     { "cue": "six", "card": "[deepamber:10] − [coral:6]" },
+     { "cue": "next", "set": { "s": 20.6 }, "until": "four" },
+     { "cue": "four", "card": "[deepamber:10] − [coral:6] − [coral:4]" },
+     { "cue": "Back", "set": { "s": 28.4 }, "until": "gauge" },
+     { "cue": "zero", "card": "[deepamber:10] − [coral:6] − [coral:4] = 0", "pulse": ["read"] }
+    ],
+    "objects": [
+     { "id": "v1", "type": "label", "x": 2.4, "y": 2.6, "text": "6 V", "color": "softcoral", "size": 0.5, "cue": "six" },
+     { "id": "v2", "type": "label", "x": -1.72, "y": -0.7, "text": "4 V", "color": "softcoral", "size": 0.5, "cue": "four" }
+    ]
+   }
+  },
+  {
