@@ -231,3 +231,23 @@
     "type": "lesson",
     "card": "Only down?",
     "do": [
+     { "cue": "down", "set": { "rider.mood": "think" } },
+     { "cue": "No", "card": "No!", "set": { "rider.mood": "wow" } },
+     { "cue": "sprouts", "card": "a sprouting potato", "set": { "s": "s", "d": -1 }, "over": 0 },
+     { "cue": "sprouts", "set": { "p": 4, "b": 12 }, "until": "source" },
+     { "cue": "tuber", "set": { "rootl.text": "tuber" }, "pulse": ["rootl"] },
+     { "cue": "source", "set": { "snk.text": "source", "src.text": "sink" }, "pulse": ["snk", "src"] },
+     { "cue": "high", "card": "[coral:12] below, [coral:4] above", "pulse": ["bn"] },
+     { "cue": "sugar", "set": { "s": "s-3.2" }, "over": 20, "ease": "linear", "sfx": "swoosh-soft" },
+     { "cue": "sugar", "show": ["mine"], "set": { "r": 0, "rider.mood": "happy" }, "over": 3.5, "ease": "linear" },
+     { "cue": "up", "card": "[deepamber:sugar] flows up!" }
+    ],
+    "objects": [
+     { "id": "tub", "type": "rect", "x": 0, "y": -4.1, "w": 9.8, "h": 2.5, "r": 1.1, "fill": "#E3BE83", "color": "brown", "z": -1, "cue": "potato" },
+     { "id": "mine", "type": "dot", "x": -0.8, "y": "mix(2.6,-2.0,r)", "r": 0.27, "color": "deepamber", "stroke": "ink", "z": 4, "hidden": true }
+    ]
+   }
+  },
+  {
+   "say": "A sweet mango got its sugar this way, pushed from the leaves.",
+   "visual": {
