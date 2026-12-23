@@ -121,3 +121,21 @@
    "visual": {
     "type": "lesson",
     "card": "",
+    "do": [
+     { "hide": ["ringQ"] },
+     { "cue": "ride", "set": { "s": 3 }, "until": "volts" },
+     { "cue": "battery", "set": { "s": 11 }, "until": "ten", "ease": "linear" },
+     { "cue": "lifts", "set": { "me.mood": "happy" } },
+     { "cue": "ten", "card": "[deepamber:10]", "pulse": ["e"] }
+    ],
+    "objects": [
+     { "id": "gauge", "type": "ruler", "x": -4.35, "y": -3, "min": 0, "max": 10, "step": 2, "unit": 0.6, "w": 0.6, "value": "10*ramp(s,3.25,1.9)-6*ramp(s,13.2,1.6)-4*ramp(s,18.2,1.6)", "fill": "amber" },
+     { "id": "read", "type": "label", "x": -4.33, "y": 3.55, "text": "{{10*ramp(s,3.25,1.9)-6*ramp(s,13.2,1.6)-4*ramp(s,18.2,1.6)}} V", "color": "amber", "size": 0.44 },
+     { "id": "e", "type": "label", "x": -1.68, "y": 1.6, "text": "10 V", "color": "amber", "size": 0.44, "cue": "ten" },
+     { "id": "me", "type": "mascot", "size": 0.75,
+       "x": "-2.8+4*ramp(s,8.4,4)+1.8*d*(ramp(s,15.6,1.8)-ramp(s,20.6,1.8))-4*ramp(s,24.4,4)",
+       "y": "-0.45-4.2+8.4*ramp(s,0,8.4)-3.2*ramp(s,12.4,3.2)-3.2*ramp(s,17.4,3.2)-2*ramp(s,22.4,2)" }
+    ]
+   }
+  },
+  {
