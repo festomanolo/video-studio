@@ -33,3 +33,21 @@
    {
     "q": "A current of 2 A flows round one loop through a 3 Ω and a 1 Ω resistor. The battery has no internal resistance. What is its e.m.f.?",
     "options": ["8 V", "4 V", "6 V"],
+    "answer": 0,
+    "why": "Add the IR drops round the loop: 2 × 3 + 2 × 1 = 8 V."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Charge leaves the battery and runs along the wire. Here, the wire splits in two. So where does the current go?",
+   "visual": {
+    "type": "lesson",
+    "room": "lab",
+    "card": "Which way?",
+    "vars": { "s": 0, "d": -1 },
+    "do": [
+     { "cue": "battery", "pulse": ["bat"] },
+     { "cue": "splits", "set": { "me.mood": "wow" } },
+     { "cue": "where", "set": { "me.mood": "think" }, "pulse": ["me"] }
+    ],
