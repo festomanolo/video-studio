@@ -99,3 +99,54 @@
             "mood": "happy",
             "outfit": {
               "hair": "#5a3a22",
+              "legs": "#8b7b5e",
+              "top": "#6b4a30",
+              "trim": "#e9dfc8"
+            }
+          },
+          {
+            "act": "point",
+            "at": [
+              -0.65,
+              -0.1
+            ],
+            "face": "darwin",
+            "id": "sailor",
+            "look": "sailor"
+          }
+        ],
+        "crowd": {
+          "act": "wave",
+          "count": 28,
+          "mood": "happy"
+        },
+        "era": "modern",
+        "label": "Plymouth, England, 1831",
+        "props": [
+          {
+            "at": [
+              -1.9,
+              -0.9
+            ],
+            "kind": "crate"
+          },
+          {
+            "at": [
+              1.8,
+              -1.0
+            ],
+            "kind": "barrel"
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "establish",
+            "cue": "Beagle"
+          },
+          {
+            "cam": "medium",
+            "cue": "Aboard",
