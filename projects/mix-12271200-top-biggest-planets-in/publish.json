@@ -44,5 +44,37 @@
       "kind": "schedule",
       "local": "18:00 local, weekday",
       "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmy0ph4hy0001tl9r7ndh4ajm"
+        }
+      ],
+      "scheduledAt": 1798064999.359273,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "biggest planets",
+            "value": "biggest planets"
+          },
+          {
+            "label": "top 5 planets",
+            "value": "top 5 planets"
+          },
+          {
+            "label": "solar system",
+            "value": "solar system"
+          },
+          {
+            "label": "planet size comparison",
+            "value": "planet size comparison"
+          },
+          {
+            "label": "jupiter",
+            "value": "jupiter"
+          },
+          {
+            "label": "saturn",
   "status": "pending"
 }
