@@ -15,7 +15,7 @@
   "level": "Form 2",
   "topic": "Logarithms",
   "summary": "Climb stairs where every step multiplies by ten, and see that a logarithm is only the number of steps you climbed.",
-  "cover": 27,
+  "cover": 25.5,
   "facts": [
    "10*10*10 == 1000",
    "10^3 == 1000",
