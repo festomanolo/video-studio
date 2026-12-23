@@ -157,3 +157,20 @@
    }
   },
   {
+   "say": "Now take the other path. This resistor is bigger, four ohms. Will it drop more? No! Less current goes through, so it drops four volts again.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "set": { "s": 0, "d": 1 }, "over": 0 },
+     { "at": 0.1, "set": { "s": 12.4 }, "until": "path" },
+     { "cue": "bigger", "pulse": ["r3", "r3t"] },
+     { "cue": "Will", "set": { "s": 17.6, "me.mood": "think" }, "until": "more" },
+     { "cue": "Less", "card": "[deepteal:1 A] × 4 Ω", "pulse": ["a3"] },
+     { "cue": "drops", "set": { "s": 20.6, "me.mood": "happy" }, "until": "four#2" },
+     { "cue": "four#2", "card": "[deepteal:1 A] × 4 Ω = [coral:4 V]" }
+    ],
+    "objects": [
+     { "id": "v3", "type": "label", "x": 4.25, "y": -0.7, "text": "4 V", "color": "softcoral", "size": 0.5, "cue": "four#2" }
+    ]
+   }
