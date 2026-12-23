@@ -31,3 +31,20 @@
         "type": "list"
       }
     },
+    {
+      "say": "Neptune. About forty-nine thousand kilometres. You could line up several Earths across it.",
+      "visual": {
+        "imageQuery": "Neptune Full",
+        "rank": 4,
+        "title": "Neptune · about 49,000 km",
+        "type": "list"
+      }
+    },
+    {
+      "say": "Number three wins by a whisker. Uranus is about fifty-one thousand kilometres, just wider than Neptune.",
+      "visual": {
+        "imageQuery": "Uranus Voyager 2",
+        "rank": 3,
+        "title": "Uranus · about 51,000 km",
+        "type": "list"
+      }
