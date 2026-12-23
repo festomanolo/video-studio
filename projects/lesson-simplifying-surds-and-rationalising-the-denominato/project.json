@@ -137,3 +137,23 @@
      { "cue": "four", "card": "√12 = [deepteal:√4] × [coral:√3]", "pulse": ["ar"] },
      { "cue": "two", "card": "√12 = [deepteal:2][coral:√3]", "pulse": ["seg"] }
     ]
+   }
+  },
+  {
+   "say": "Seventy two? Four squares gives two root eighteen. But eighteen still cuts! Take the biggest square number, thirty six. Six root two.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "card": "[coral:√72] = ?", "set": { "g": 0, "n": 1, "me.mood": "think" }, "over": 0 },
+     { "set": { "w": 0 }, "over": 0.7 },
+     { "set": { "a": 72 }, "until": "two" },
+     { "cue": "Four", "set": { "n": 2 }, "over": 0, "sfx": "swoosh-air" },
+     { "cue": "Four", "at": 0.05, "set": { "g": 0.16 }, "over": 0.5 },
+     { "cue": "two#2", "card": "[coral:√72] = [deepteal:2][coral:√18]" },
+     { "cue": "But", "set": { "me.mood": "wow" }, "pulse": ["ar", "ls"] },
+     { "cue": "biggest", "card": "72 = [deepteal:36] × 2" },
+     { "cue": "thirty", "set": { "n": 6, "ar.text": "{{round(a)/n^2}}" }, "over": 0, "sfx": "swoosh-air" },
+     { "cue": "thirty", "at": 0.05, "set": { "g": 0.1 }, "over": 0.4 },
+     { "cue": "Six#2", "set": { "w": 1, "me.mood": "happy" }, "until": "two#3", "ease": "linear", "card": "[coral:√72] = [deepteal:6][coral:√2]" }
+    ]
+   }
