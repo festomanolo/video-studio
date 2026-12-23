@@ -256,7 +256,7 @@
      { "id": "a4", "type": "label", "x": -0.8, "y": -3.4, "text": "3 A", "color": "softteal", "size": 0.5 },
      { "id": "e", "type": "label", "x": -1.68, "y": 1.6, "text": "10 V", "color": "amber", "size": 0.44 },
      { "id": "v1", "type": "label", "x": 2.4, "y": 2.6, "text": "6 V", "color": "softcoral", "size": 0.5 },
-     { "id": "v2", "type": "label", "x": -1.72, "y": -0.7, "text": "4 V", "color": "softcoral", "size": 0.5 },
+     { "id": "v2", "type": "label", "x": 0.42, "y": -0.7, "text": "4 V", "color": "softcoral", "size": 0.5 },
      { "id": "v3", "type": "label", "x": 4.25, "y": -0.7, "text": "4 V", "color": "softcoral", "size": 0.5 },
      { "id": "me", "type": "mascot", "x": 1.2, "y": -1.45, "size": 0.95, "mood": "happy" }
     ]
