@@ -214,7 +214,7 @@
    }
   },
   {
-   "say": "One over root two? This mat has area one. A full square has area two. So the length is half: root two over two.",
+   "say": "One over root two? This mat has area one. A full square has area two. So the length is half its side: root two over two.",
    "visual": {
     "type": "lesson",
     "clear": true,
