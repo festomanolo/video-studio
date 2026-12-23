@@ -78,3 +78,24 @@
      { "id": "nums", "type": "label", "repeat": 9, "x": "(i-4)*1.1", "y": -1.65, "text": "{{i-4}}", "style": "plain", "color": "ink", "size": 0.5 },
      { "id": "xm", "type": "label", "x": "a*1.1", "y": 0.65, "text": "x", "color": "amber", "size": 0.6 },
      { "id": "me", "type": "mascot", "x": "a*1.1", "y": -1, "size": 0.9, "mood": "think" }
+    ],
+    "do": [
+     { "cue": "x", "pulse": ["xm"] },
+     { "cue": "Square", "card": "x^2" },
+     { "cue": "take", "card": "x^2 − 5x" },
+     { "cue": "add", "card": "x^2 − 5x + 6" },
+     { "cue": "zero", "card": "x^2 − 5x + 6 = 0" }
+    ]
+   }
+  },
+  {
+   "say": "Try zero. We get six. Try one. We get two. Guessing is slow.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "v", "type": "label", "cue": "six", "x": 0, "y": -2.9, "text": "x^2 − 5x + 6 = {{round(a,1)^2-5*round(a,1)+6}}", "color": "amber", "size": 0.65, "opacity": "abs(a-round(a))<0.001" },
+     { "id": "vd", "type": "label", "cue": "six", "x": 0, "y": -2.9, "text": "x^2 − 5x + 6 = {{round(a,1)^2-5*round(a,1)+6|2}}", "color": "amber", "size": 0.65, "opacity": "abs(a-round(a))>=0.001" }
+    ],
+    "do": [
+     { "cue": "zero", "pulse": ["me"] },
+     { "cue": "one", "set": { "a": 1 }, "over": 0.7 },
