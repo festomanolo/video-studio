@@ -157,3 +157,23 @@
      { "cue": "Six#2", "set": { "w": 1, "me.mood": "happy" }, "until": "two#3", "ease": "linear", "card": "[coral:√72] = [deepteal:6][coral:√2]" }
     ]
    }
+  },
+  {
+   "say": "Now a long mat: area six, and this side root three. Its length is six over root three.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "length = ?",
+    "vars": { "k": 0, "c": 0 },
+    "objects": [
+     { "id": "mat", "type": "rect", "x": 0.4, "y": 0.4, "w": "2*sqrt(3)*v", "h": "sqrt(3)*v", "fill": "softamber", "color": "deepamber", "width": 7 },
+     { "id": "area", "type": "label", "cue": "area", "x": 0.4, "y": 0.4, "text": "6 m^2", "color": "amber", "size": 1 },
+     { "id": "h", "type": "label", "cue": "root", "x": -3.95, "y": 0.4, "text": "√3", "color": "softcoral", "size": 0.8 },
+     { "id": "arr", "type": "line", "cue": "length", "x1": "0.4-sqrt(3)*v", "x2": "0.4+sqrt(3)*v", "y1": -1.75, "y2": -1.75, "width": 6, "head": "both" },
+     { "id": "len", "type": "label", "cue": "six#2", "x": 0.4, "y": -2.7, "text": "{6/√3}", "color": "softteal", "size": 0.95 },
+     { "id": "me", "type": "mascot", "x": "0.4-sqrt(3)*v+k*2*sqrt(3)*v", "y": "0.4+sqrt(3)*v/2", "size": 0.85 }
+    ],
+    "do": [
+     { "cue": "length", "set": { "me.mood": "think" } },
+     { "cue": "six#2", "card": "length = {6/[coral:√3]}" }
+    ]
