@@ -92,3 +92,19 @@
    }
   },
   {
+   "say": "Count the steps. One, two, three. So ten to the power three is one thousand.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "count", "pulse": ["times"] },
+     { "cue": "One", "set": { "s": 1 }, "over": 0.2, "sfx": "tick" },
+     { "cue": "two", "set": { "s": 2 }, "over": 0.2, "sfx": "tick" },
+     { "cue": "three", "set": { "s": 3 }, "over": 0.2, "sfx": "tick" },
+     { "cue": "power", "card": "[blue:10][deepteal:^3]" },
+     { "cue": "thousand", "card": "[blue:10][deepteal:^3] = [deepamber:1000]", "pulse": ["num"] }
+    ]
+   }
+  },
+  {
+   "say": "Turn the question around. Ten to what power gives one thousand?",
+   "visual": {
