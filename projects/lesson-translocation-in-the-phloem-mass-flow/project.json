@@ -134,3 +134,22 @@
     "do": [
      { "cue": "pressure", "card": "[coral:pressure]: {{p}}" },
      { "cue": "climbs", "set": { "p": 12 }, "until": "twelve" },
+     { "cue": "twelve", "set": { "me.mood": "wow" }, "pulse": ["pn"] }
+    ],
+    "objects": [
+     { "id": "pg", "type": "ruler", "x": -4.2, "y": 1.9, "w": 0.6, "min": 0, "max": 12, "step": 2, "unit": 0.2, "value": "p", "fill": "coral", "cue": "pressure" },
+     { "id": "pn", "type": "label", "x": -4.2, "y": 4.85, "text": "{{p}}", "color": "softcoral", "size": 0.65, "cue": "pressure" }
+    ]
+   }
+  },
+  {
+   "say": "In the root, it is only four. The difference is eight, so the sap is pushed down!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "difference", "card": "[coral:12] − [coral:4]" },
+     { "cue": "eight", "card": "[coral:12] − [coral:4] = 8", "pulse": ["pn", "bn"] },
+     { "cue": "pushed", "set": { "h": 1 }, "over": 1.6, "ease": "out" },
+     { "cue": "pushed", "set": { "s": 4.8 }, "over": 30, "ease": "linear", "sfx": "swoosh-soft" },
+     { "cue": "down", "set": { "me.mood": "happy" } }
+    ],
