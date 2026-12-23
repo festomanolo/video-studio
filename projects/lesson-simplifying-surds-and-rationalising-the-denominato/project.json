@@ -97,3 +97,23 @@
      { "cue": "whole", "card": "3 × 3 = 9,   4 × 4 = 16" },
      { "cue": "root", "hide": ["side"], "card": "side = [coral:√12]" },
      { "cue": "surd", "card": "[coral:√12] is a surd", "pulse": ["ls"], "set": { "me.mood": "calm" } }
+    ]
+   }
+  },
+  {
+   "say": "Cut it into four equal squares. Each has area three, so each small side is root three.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "hide": ["gv", "gh"] },
+     { "cue": "four", "set": { "n": 2 }, "over": 0, "sfx": "swoosh-air", "card": "12 = [deepteal:4] × 3" },
+     { "cue": "four", "at": 0.05, "set": { "g": 0.16 }, "over": 0.5 },
+     { "cue": "three", "pulse": ["ar"] },
+     { "cue": "root", "pulse": ["ls"] }
+    ]
+   }
+  },
+  {
+   "say": "Walk the edge: root three, and root three again. Root twelve is two root three!",
+   "visual": {
+    "type": "lesson",
