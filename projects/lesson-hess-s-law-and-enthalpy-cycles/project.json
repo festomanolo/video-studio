@@ -97,3 +97,17 @@
   {
    "say": "Then on to carbon dioxide. Down another two hundred and eighty three.",
    "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "v2", "type": "label", "x": 3.6, "y": -1.6, "text": "[deepteal:−283.0 kJ]", "style": "plain", "color": "ink", "size": 0.46, "cue": "two" }
+    ],
+    "do": [
+     { "cue": "Then", "pulse": ["s2"] },
+     { "cue": "Down", "set": { "p": 1.2, "e": -393.5 }, "until": "three" }
+    ]
+   }
+  },
+  {
+   "say": "Add the two steps. The total is exactly the same!",
+   "visual": {
+    "type": "lesson",
