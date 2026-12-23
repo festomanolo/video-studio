@@ -2608,6 +2608,8 @@
       "output": "projects/mix-12272100-the-voyage-of-the/out/mix-12272100-the-voyage-of-the.mp4",
       "planned": true,
       "project": "mix-12272100-the-voyage-of-the",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "The voyage of the Beagle: the trip that changed Charles Darwin"
