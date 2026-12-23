@@ -48,3 +48,20 @@
         "title": "Uranus · about 51,000 km",
         "type": "list"
       }
+    },
+    {
+      "say": "Now put all three side by side: Earth, Neptune and Uranus. Could they stretch as far as number two?",
+      "visual": {
+        "bgQuery": "starry sky",
+        "label": "SIDE BY SIDE",
+        "text": "Earth + Neptune + Uranus: wider than number two?",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Not quite. Number two is Saturn, about one hundred and sixteen thousand kilometres across.",
+      "visual": {
+        "imageQuery": "Saturn during Equinox",
+        "rank": 2,
+        "title": "Saturn · about 116,000 km",
+        "type": "list"
