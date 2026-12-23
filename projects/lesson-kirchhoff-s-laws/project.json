@@ -174,3 +174,21 @@
      { "id": "v3", "type": "label", "x": 4.25, "y": -0.7, "text": "4 V", "color": "softcoral", "size": 0.5, "cue": "four#2" }
     ]
    }
+  },
+  {
+   "say": "That is the second law. Around any closed loop, volts up equal volts down.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "set": { "s": 28.4 }, "until": "law" },
+     { "cue": "second", "card": "second law" },
+     { "cue": "up", "card": "[deepamber:10]", "pulse": ["e"] },
+     { "cue": "equal", "card": "[deepamber:10] = [coral:6 + 4]", "pulse": ["v1", "v3"] },
+     { "cue": "down", "at": 0.25, "card": "sum of [deepamber:E] = sum of [coral:IR]" }
+    ]
+   }
+  },
+  {
+   "say": "At home, everything you plug into one extension adds its current. Kettle, iron, television: one cable carries it all, so it can overheat.",
+   "visual": {
+    "type": "lesson",
