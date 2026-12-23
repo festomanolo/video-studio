@@ -12,3 +12,17 @@
  "lesson": {
   "title": "Hess's law: two routes, one total",
   "subject": "Chemistry",
+  "level": "Form 5",
+  "topic": "Hess's law and enthalpy cycles",
+  "summary": "Walk two routes from carbon to carbon dioxide, then use the cycle to find a heat change you cannot measure.",
+  "cover": 30,
+  "facts": [
+   "-110.5 + -283 == -393.5",
+   "-393.5 + 283 == -110.5",
+   "-50 + -30 == -80",
+   "-200 - -120 == -80"
+  ],
+  "quiz": [
+   { "q": "P → Q has ΔH = −50 kJ. Q → R has ΔH = −30 kJ. What is ΔH for P → R?", "options": ["−20 kJ", "−80 kJ", "+80 kJ"], "answer": 1, "why": "Add the steps of the route: −50 + (−30) = −80 kJ." },
+   { "q": "X → Y has ΔH = +40 kJ. What is ΔH for Y → X?", "options": ["+40 kJ", "0 kJ", "−40 kJ"], "answer": 2, "why": "Going backwards keeps the size and flips the sign." },
+   { "q": "A → C has ΔH = −200 kJ. B → C has ΔH = −120 kJ. What is ΔH for A → B?", "options": ["−80 kJ", "−320 kJ", "+80 kJ"], "answer": 0, "why": "Go A → C, then backwards C → B: −200 + 120 = −80 kJ." }
