@@ -353,3 +353,53 @@
             }
           },
           {
+            "act": "idle",
+            "at": [
+              0.75,
+              -0.2
+            ],
+            "face": "darwin",
+            "id": "sailor",
+            "look": "sailor"
+          }
+        ],
+        "label": "Galápagos Islands, 1835",
+        "props": [
+          {
+            "at": [
+              2.1,
+              -1.4
+            ],
+            "kind": "rock",
+            "size": 1.4
+          },
+          {
+            "at": [
+              -2.2,
+              -1.8
+            ],
+            "kind": "rock",
+            "size": 1.8
+          },
+          {
+            "at": [
+              0.6,
+              -3.2
+            ],
+            "kind": "rock",
+            "size": 1.5
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "popular",
+            "focus": "darwin"
+          },
+          {
+            "cam": "extreme",
+            "cue": "understood",
