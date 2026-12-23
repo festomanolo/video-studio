@@ -403,3 +403,54 @@
           {
             "cam": "extreme",
             "cue": "understood",
+            "do": {
+              "darwin": "cheer",
+              "sailor": "scared"
+            },
+            "focus": "darwin",
+            "mood": {
+              "darwin": "happy"
+            }
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lovely scene. But it's a myth. There was no instant answer. His ideas took shape later.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.8,
+              0
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.8,
+              0
+            ],
+            "face": "guide",
+            "hold": "book",
+            "id": "darwin",
+            "look": "man",
+            "outfit": {
+              "hair": "#5a3a22",
+              "legs": "#8b7b5e",
+              "top": "#6b4a30",
+              "trim": "#e9dfc8"
+            }
+          }
+        ],
+        "props": [
+          {
+            "at": [
+              0,
+              -1.0
