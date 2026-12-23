@@ -104,3 +104,20 @@
    }
   },
   {
+   "say": "That is Kirchhoff's first law. At any junction, current in equals current out.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "first", "card": "first law" },
+     { "cue": "junction", "pulse": ["ringQ"] },
+     { "cue": "in", "card": "[deepteal:current in]", "pulse": ["a2", "a3"] },
+     { "cue": "equals", "card": "[deepteal:current in] = [deepteal:current out]" },
+     { "cue": "out", "pulse": ["a4"] }
+    ]
+   }
+  },
+  {
+   "say": "Now ride one loop, and watch the volts. The battery lifts you up ten.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
