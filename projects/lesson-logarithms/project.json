@@ -60,3 +60,19 @@
    "say": "Each step here multiplies by ten. How many steps from one to one thousand?",
    "visual": {
     "type": "lesson",
+    "room": "class",
+    "card": "1 → 1000",
+    "vars": { "n": 0, "b": 10, "s": 0, "g": 0, "q": 0 },
+    "do": [
+     { "cue": "multiplies", "pulse": ["val"] },
+     { "cue": "many", "card": "How many steps?", "set": { "me.mood": "think" } },
+     { "cue": "thousand", "pulse": ["val", "me"] }
+    ],
+    "objects": [
+     { "id": "stairs", "type": "rect", "repeat": 4, "x": "-3.2+i*2+q*0.09*sin(t*1400)", "y": -5.2, "w": 2, "h": "2.2+i*1.6", "align": "bottom", "fill": "softteal", "color": "ink", "width": 5 },
+     { "id": "val", "type": "label", "repeat": 4, "x": "-3.2+i*2+q*0.09*sin(t*1400)", "y": "-3.6+i*1.6", "text": "{{b^i}}", "color": "amber", "size": 0.62 },
+     { "id": "num", "type": "label", "repeat": 4, "x": "-3.2+i*2+q*0.09*sin(t*1400)", "y": -4.65, "text": "{{i}}", "style": "chip", "color": "deepteal", "size": 0.55, "opacity": "if(i==0,g,clamp(s-i+1,0,1))" },
+     { "id": "times", "type": "label", "repeat": 3, "x": "-2.7+i*2", "y": "i*1.6", "text": "×{{b}}", "color": "softblue", "size": 0.55, "opacity": "clamp(n-i,0,1)" },
+     { "id": "me", "type": "mascot", "x": "-3.2+n*2+q*0.09*sin(t*1400)", "y": "-3+1.6*(floor(n)+smooth(mod(n,1)))+0.9*sin(180*mod(n,1))", "size": 0.95 }
+    ]
+   }
