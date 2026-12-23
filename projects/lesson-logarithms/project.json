@@ -76,3 +76,19 @@
      { "id": "me", "type": "mascot", "x": "-3.2+n*2+q*0.09*sin(t*1400)", "y": "-3+1.6*(floor(n)+smooth(mod(n,1)))+0.9*sin(180*mod(n,1))", "size": 0.95 }
     ]
    }
+  },
+  {
+   "say": "Start at one. Times ten. Times ten. Times ten. One thousand!",
+   "visual": {
+    "type": "lesson",
+    "card": "1",
+    "do": [
+     { "cue": "one", "pulse": ["me"] },
+     { "cue": "Times", "set": { "n": 1, "me.mood": "calm" }, "over": 0.6, "card": "1 × 10" },
+     { "cue": "Times#2", "set": { "n": 2 }, "over": 0.6, "card": "1 × 10 × 10" },
+     { "cue": "Times#3", "set": { "n": 3 }, "over": 0.6, "card": "1 × 10 × 10 × 10" },
+     { "cue": "thousand", "card": "1 × 10 × 10 × 10 = [deepamber:1000]", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+    ]
+   }
+  },
+  {
