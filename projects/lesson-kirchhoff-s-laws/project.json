@@ -152,7 +152,7 @@
     ],
     "objects": [
      { "id": "v1", "type": "label", "x": 2.4, "y": 2.6, "text": "6 V", "color": "softcoral", "size": 0.5, "cue": "six" },
-     { "id": "v2", "type": "label", "x": -1.72, "y": -0.7, "text": "4 V", "color": "softcoral", "size": 0.5, "cue": "four" }
+     { "id": "v2", "type": "label", "x": 0.42, "y": -0.7, "text": "4 V", "color": "softcoral", "size": 0.5, "cue": "four" }
     ]
    }
   },
