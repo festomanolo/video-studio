@@ -505,3 +505,54 @@
     {
       "say": "In October 1836, Darwin came home. The voyage was over. The thinking wasn't.",
       "visual": {
+        "cast": [
+          {
+            "act": "wave",
+            "at": [
+              0.2,
+              0.1
+            ],
+            "hold": "bag",
+            "id": "darwin",
+            "look": "man",
+            "mood": "happy",
+            "outfit": {
+              "hair": "#5a3a22",
+              "legs": "#8b7b5e",
+              "top": "#6b4a30",
+              "trim": "#e9dfc8"
+            }
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 24,
+          "mood": "happy"
+        },
+        "era": "modern",
+        "label": "October 1836",
+        "props": [
+          {
+            "at": [
+              -1.3,
+              -0.7
+            ],
+            "kind": "crate"
+          },
+          {
+            "at": [
+              1.5,
+              -0.8
+            ],
+            "kind": "chest"
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "low",
+            "cue": "came",
+            "focus": "darwin"
