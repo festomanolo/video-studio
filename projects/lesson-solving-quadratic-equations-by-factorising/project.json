@@ -214,7 +214,7 @@
    }
   },
   {
-   "say": "A new one: x minus two, times x plus three. Is x three again? No! We get six.",
+   "say": "A new one: x minus two, times x plus three. Does three work again? No! We get six.",
    "visual": {
     "type": "lesson",
     "card": "x^2 + x − 6 = 0",
