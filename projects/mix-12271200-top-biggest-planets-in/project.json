@@ -14,3 +14,20 @@
   },
   "scenes": [
     {
+      "say": "Earth only just makes the top five. Can you name the other four?",
+      "visual": {
+        "bgQuery": "Milky Way",
+        "emoji": "🌍",
+        "text": "Earth only just makes the top 5",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Number five is home. Earth is about twelve thousand seven hundred kilometres across. Feels huge, until you meet number four.",
+      "visual": {
+        "imageQuery": "The Earth seen from Apollo 17",
+        "rank": 5,
+        "title": "Earth · about 12,700 km",
+        "type": "list"
+      }
+    },
