@@ -168,3 +168,17 @@
     "do": [
      { "cue": "minus", "set": { "v1.text": "[purple:−110.5 kJ]", "me.mood": "happy" }, "card": "−393.5 + 283.0 = −110.5", "pulse": ["v1", "chip"] },
      { "cue": "found", "pulse": ["me", "s1"], "sfx": "sparkle" }
+    ]
+   }
+  },
+  {
+   "say": "Think of a charcoal stove. With too little air, it makes carbon monoxide, a poison you cannot smell. Never burn charcoal in a closed room.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "a charcoal stove",
+    "objects": [
+     { "id": "st1", "type": "poly", "points": [[-4.1, -0.6], [-0.9, -0.6], [-1.5, -2.8], [-3.5, -2.8]], "fill": "brown" },
+     { "id": "st2", "type": "poly", "points": [[0.9, -0.6], [4.1, -0.6], [3.5, -2.8], [1.5, -2.8]], "fill": "brown" },
+     { "id": "f1", "type": "prop", "kind": "flame", "x": -2.5, "y": 0.35, "size": 1.5 },
+     { "id": "f2", "type": "prop", "kind": "flame", "x": 2.5, "y": -0.05, "size": 0.8 },
