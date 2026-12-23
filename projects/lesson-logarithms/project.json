@@ -171,3 +171,18 @@
      { "cue": "eight", "set": { "n": 3 }, "over": 0.35 },
      { "cue": "Log", "card": "log[blue:_2] [deepamber:8]" },
      { "cue": "three", "card": "log[blue:_2] [deepamber:8] = [deepteal:3]", "set": { "me.mood": "happy" }, "pulse": ["num", "me"] }
+    ]
+   }
+  },
+  {
+   "say": "Back to tens. What is ten times one hundred? Climb one step, then two more. One thousand!",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "set": { "b": 10 }, "over": 0, "pulse": ["val"] },
+     { "set": { "n": 0, "me.mood": "calm" }, "over": 1 },
+     { "cue": "ten", "card": "[deepamber:10] × [deepamber:100]" },
+     { "cue": "Climb", "set": { "n": 1 }, "until": "step" },
+     { "cue": "then", "set": { "n": 3 }, "until": "more" },
+     { "cue": "thousand", "card": "[deepamber:10] × [deepamber:100] = [deepamber:1000]", "set": { "me.mood": "wow" }, "pulse": ["me"] }
