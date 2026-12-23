@@ -95,3 +95,22 @@
      { "id": "ccl", "type": "label", "x": -3.2, "y": 1.9, "text": "companion cell", "color": "softgreen", "size": 0.38, "cue": "companion" },
      { "id": "load", "type": "dot", "repeat": 3, "r": 0.18, "color": "amber", "stroke": "ink", "z": 3, "enter": "fade", "cue": "load",
        "x": "mix(-3.2,-1.2,if(d>0,mod(t*0.45+i/3,1),1-mod(t*0.45+i/3,1)))", "y": 3.6,
+       "opacity": "clamp(min(mod(t*0.45+i/3,1),1-mod(t*0.45+i/3,1))*6,0,1)" },
+     { "id": "sap", "type": "dot", "repeat": 14, "r": 0.2, "color": "amber", "stroke": "ink", "z": 2, "enter": "fade", "cue": "load",
+       "x": "-0.8+0.5*sin(i*137)+0.04*sin(t*100+i*50)",
+       "y": "4.6-9.3*h*mod((i+0.5)/14+s,1)",
+       "opacity": "ramp(n,i,1)*clamp(min(mod((i+0.5)/14+s,1),1-mod((i+0.5)/14+s,1))*28,0,1)" }
+    ]
+   }
+  },
+  {
+   "say": "The sap is now very sugary. So water enters from the xylem, by osmosis.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "hide": ["ccl"] },
+     { "cue": "sugary", "pulse": ["sap"] },
+     { "cue": "water", "card": "[blue:water] follows the [deepamber:sucrose]" },
+     { "cue": "osmosis", "card": "[blue:water] moves in: osmosis" }
+    ],
+    "objects": [
