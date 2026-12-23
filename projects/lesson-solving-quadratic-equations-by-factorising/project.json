@@ -233,7 +233,7 @@
      { "hide": ["v", "vd", "p", "pd", "ring2", "ring3", "bpost", "bdot", "barr", "blab", "blabd"], "set": { "me.mood": "calm" } },
      { "cue": "x", "pulse": ["clab"] },
      { "cue": "plus", "card": "[coral:(x − 2)][blue:(x + 3)] = 0" },
-     { "cue": "Is", "set": { "me.mood": "think" }, "pulse": ["me"] },
+     { "cue": "Does", "set": { "me.mood": "think" }, "pulse": ["me"] },
      { "cue": "No", "set": { "me.mood": "wow" } },
      { "cue": "six", "pulse": ["q", "w"] }
     ]
