@@ -280,3 +280,24 @@
   {
    "say": "The width cannot be minus three. It is two metres wide, and three metres long.",
    "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "cannot", "card": "x = 2,  not −3", "set": { "me.mood": "think" }, "pulse": ["wid"] },
+     { "cue": "two", "hide": ["area"], "show": ["sq"], "set": { "wid.text": "2 m", "me.mood": "happy" }, "pulse": ["wid"] },
+     { "cue": "three#2", "set": { "len.text": "3 m" }, "card": "[coral:2] × [blue:3] = 6", "pulse": ["len", "sq"] }
+    ]
+   }
+  },
+  {
+   "say": "Make one side zero. Factorise. Then make each bracket zero.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "zero", "card": "x^2 + x − 6 = 0" },
+     { "cue": "Factorise", "card": "[coral:(x − 2)][blue:(x + 3)] = 0" },
+     { "cue": "zero#2", "card": "x = 2  or  x = −3", "pulse": ["me"], "sfx": "chime" }
+    ]
+   }
+  }
+ ]
+}
