@@ -37,3 +37,23 @@
    "round(sqrt(3),2) == 1.73",
    "2*1.73 == 3.46",
    "round(2*sqrt(3),2) == 3.46",
+   "sqrt(45) == 3*sqrt(5)",
+   "sqrt(48) == 4*sqrt(3)",
+   "sqrt(48) == 2*sqrt(12)",
+   "10/sqrt(5) == 2*sqrt(5)"
+  ],
+  "quiz": [
+   {
+    "q": "Simplify √45.",
+    "options": ["9√5", "3√5", "5√3"],
+    "answer": 1,
+    "why": "45 = 9 × 5, and √9 = 3. So √45 = 3√5."
+   },
+   {
+    "q": "A student writes √48 = 2√12. Is it finished?",
+    "options": ["Yes, it is finished", "No, it becomes 16√3", "No, it becomes 4√3"],
+    "answer": 2,
+    "why": "12 still has the square number 4 inside. The biggest square number in 48 is 16, so √48 = √16 × √3 = 4√3."
+   },
+   {
+    "q": "Rationalise the denominator of 10/√5.",
