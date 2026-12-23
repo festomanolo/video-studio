@@ -1,0 +1,15 @@
+{
+ "id": "lesson-logarithms",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "publish": { "skip": true },
+ "caption": "Climb stairs where every step multiplies by ten: the logarithm is only the number of steps.",
+ "lesson": {
+  "title": "Logarithms: count the steps",
+  "subject": "Mathematics",
+  "level": "Form 2",
