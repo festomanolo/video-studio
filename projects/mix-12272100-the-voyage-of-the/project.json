@@ -302,3 +302,54 @@
             "cue": "Rocks",
             "focus": "rock"
           },
+          {
+            "cam": "medium",
+            "cue": "plants",
+            "do": {
+              "darwin": "look"
+            },
+            "focus": "darwin"
+          },
+          {
+            "cam": "insert",
+            "cue": "animals",
+            "focus": "rat"
+          },
+          {
+            "cam": "close",
+            "cue": "puzzle",
+            "do": {
+              "darwin": "think"
+            },
+            "focus": "darwin",
+            "mood": {
+              "darwin": "calm"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "In 1835 he visited the Galápagos Islands. The popular story? He saw some finches and understood evolution on the spot.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.5,
+              0
+            ],
+            "hold": "telescope",
+            "id": "darwin",
+            "look": "man",
+            "mood": "calm",
+            "outfit": {
+              "hair": "#5a3a22",
+              "legs": "#8b7b5e",
+              "top": "#6b4a30",
+              "trim": "#e9dfc8"
+            }
+          },
+          {
