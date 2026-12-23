@@ -177,3 +177,23 @@
      { "cue": "length", "set": { "me.mood": "think" } },
      { "cue": "six#2", "card": "length = {6/[coral:√3]}" }
     ]
+   }
+  },
+  {
+   "say": "Cut it into squares of area three. Exactly two! The length is two root three.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "half", "type": "rect", "cue": "squares", "repeat": 2, "x": "0.4+(i-0.5)*sqrt(3)*v", "y": 0.4, "w": "sqrt(3)*v-c", "h": "sqrt(3)*v-c", "fill": "softamber", "color": "deepamber", "width": 7 },
+     { "id": "a3", "type": "label", "cue": "area", "repeat": 2, "x": "0.4+(i-0.5)*sqrt(3)*v", "y": 0.4, "text": "3 m^2", "color": "amber", "size": 0.85, "z": 5 },
+     { "id": "edge", "type": "line", "cue": "The", "x1": "0.4-sqrt(3)*v", "x2": "0.4-sqrt(3)*v+k*2*sqrt(3)*v", "y1": "0.4+sqrt(3)*v/2", "y2": "0.4+sqrt(3)*v/2", "color": "coral", "width": 14 },
+     { "id": "seg", "type": "label", "repeat": 2, "x": "0.4+(i-0.5)*sqrt(3)*v", "y": "1+sqrt(3)*v/2", "text": "√3", "color": "softcoral", "size": 0.65, "opacity": "ramp(k*2,i+0.8,0.15)" }
+    ],
+    "do": [
+     { "cue": "squares", "hide": ["mat", "area"], "set": { "c": 0.16 }, "over": 0.5, "sfx": "swoosh-air" },
+     { "cue": "two", "pulse": ["half", "a3"], "set": { "me.mood": "wow" } },
+     { "cue": "The", "set": { "k": 1 }, "until": "two#2", "ease": "linear" },
+     { "cue": "two#2", "card": "{6/[coral:√3]} = [deepteal:2][coral:√3]", "set": { "len.text": "2√3", "me.mood": "happy" }, "pulse": ["len", "seg"] }
+    ]
+   }
+  },
