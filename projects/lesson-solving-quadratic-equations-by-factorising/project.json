@@ -179,3 +179,24 @@
      { "cue": "multiply", "show": ["v", "vd"] },
      { "cue": "must", "set": { "me.mood": "think" } },
      { "cue": "one", "pulse": ["clab", "blab"] }
+    ]
+   }
+  },
+  {
+   "say": "Walk to two. The red arrow is gone! Zero times minus one is zero.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "ring2", "type": "circle", "cue": "gone", "x": 2.2, "y": -1.65, "r": 0.42, "fill": "softamber", "color": "deepamber", "width": 7, "z": -1 }
+    ],
+    "do": [
+     { "cue": "walk", "set": { "a": 2 }, "until": "two" },
+     { "cue": "gone", "set": { "me.mood": "wow" }, "pulse": ["cdot", "clab"] },
+     { "cue": "Zero", "pulse": ["p"] },
+     { "cue": "zero#2", "card": "x = 2", "pulse": ["v"] }
+    ]
+   }
+  },
+  {
+   "say": "Walk to three. The blue arrow is gone! So x is two, or x is three.",
+   "visual": {
