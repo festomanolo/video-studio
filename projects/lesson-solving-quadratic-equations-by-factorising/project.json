@@ -200,3 +200,23 @@
   {
    "say": "Walk to three. The blue arrow is gone! So x is two, or x is three.",
    "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "ring3", "type": "circle", "cue": "gone", "x": 3.3, "y": -1.65, "r": 0.42, "fill": "softamber", "color": "deepamber", "width": 7, "z": -1 }
+    ],
+    "do": [
+     { "cue": "Walk", "set": { "a": 3 }, "until": "three" },
+     { "cue": "gone", "pulse": ["bdot", "blab"] },
+     { "cue": "So", "set": { "me.mood": "happy" }, "pulse": ["p", "v"] },
+     { "cue": "two", "card": "x = 2", "pulse": ["ring2"] },
+     { "cue": "three#2", "card": "x = 2  or  x = 3", "pulse": ["ring3", "me"], "sfx": "sparkle" }
+    ]
+   }
+  },
+  {
+   "say": "A new one: x minus two, times x plus three. Is x three again? No! We get six.",
+   "visual": {
+    "type": "lesson",
+    "card": "x^2 + x − 6 = 0",
+    "objects": [
+     { "id": "b2post", "type": "line", "cue": "plus", "x1": -3.3, "y1": -1, "x2": -3.3, "y2": 3.05, "color": "blue", "width": 4, "dash": true },
