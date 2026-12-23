@@ -56,3 +56,22 @@
      { "id": "soil", "type": "rect", "x": 0, "y": -4.1, "w": 10, "h": 2.6, "fill": "#B98555", "color": "brown", "r": 0, "z": -2 },
      { "id": "tube", "type": "rect", "x": -0.8, "y": -5.1, "w": 1.7, "h": 10.1, "align": "bottom", "r": 0.3, "fill": "white", "color": "deepteal", "width": 7 },
      { "id": "plates", "type": "line", "repeat": 3, "x1": -1.6, "y1": "2.3-2.4*i", "x2": 0, "y2": "2.3-2.4*i", "color": "deepteal", "width": 6, "dash": true, "z": 1 },
+     { "id": "leaf", "type": "prop", "kind": "leaf", "x": 3.9, "y": 4.4, "size": 0.85 },
+     { "id": "pile", "type": "dot", "repeat": 6, "r": 0.2, "color": "amber", "stroke": "ink", "x": "-4.3+0.45*i", "y": "3.7+0.4*mod(i,2)+0.06*sin(t*120+i*70)", "cue": "sugar" },
+     { "id": "rootl", "type": "label", "x": 3.7, "y": -3.6, "text": "root", "color": "softamber", "size": 0.55 },
+     { "id": "me", "type": "mascot", "x": 3.7, "y": -2.8 }
+    ]
+   }
+  },
+  {
+   "say": "It travels in living tubes, the phloem. Small holes join cell to cell.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "tubes", "pulse": ["tube"], "set": { "me.mood": "calm" } },
+     { "cue": "phloem", "card": "[deepteal:phloem]", "sfx": "chime" },
+     { "cue": "holes", "pulse": ["plates", "sp"] }
+    ],
+    "objects": [
+     { "id": "ph", "type": "label", "x": -3.5, "y": 0.9, "text": "phloem", "color": "softteal", "size": 0.55, "cue": "phloem" },
+     { "id": "php", "type": "line", "x1": -2.4, "y1": 0.9, "x2": -1.75, "y2": 0.9, "color": "deepteal", "width": 7, "head": "end", "cue": "phloem" },
