@@ -196,3 +196,18 @@
    "say": "With plenty of air, you get much more heat. Same start, same end, same total. That is Hess's law.",
    "visual": {
     "type": "lesson",
+    "card": "heat from 1 mole of carbon",
+    "objects": [
+     { "id": "co2", "type": "label", "x": -2.5, "y": 3.2, "text": "makes CO_2", "color": "softteal", "size": 0.5, "cue": "plenty" },
+     { "id": "h1", "type": "label", "x": -2.5, "y": -1.7, "text": "393.5 kJ", "color": "softteal", "size": 0.55, "cue": "heat" },
+     { "id": "h2", "type": "label", "x": 2.5, "y": -1.7, "text": "110.5 kJ", "color": "softcoral", "size": 0.55, "cue": "heat" }
+    ],
+    "do": [
+     { "cue": "plenty", "set": { "me.mood": "happy" }, "pulse": ["a1", "f1"] },
+     { "cue": "Same", "card": "same start, same end → same total ΔH" },
+     { "cue": "Hess's", "pulse": ["me"], "sfx": "chime" }
+    ]
+   }
+  }
+ ]
+}
