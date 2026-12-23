@@ -708,3 +708,54 @@
           },
           {
             "cam": "close",
+            "cue": "brought",
+            "focus": "darwin",
+            "mood": {
+              "darwin": "happy"
+            }
+          },
+          {
+            "cam": "push",
+            "cue": "Which",
+            "do": {
+              "guide": "talk"
+            },
+            "focus": "guide"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Charles Darwin left Plymouth on HMS Beagle in 1831, aged 22.\nThe famous story about the finches is a myth: his ideas took shape later.\nWhat question would you chase for years?",
+    "hashtags": [
+      "#charlesdarwin",
+      "#hmsbeagle",
+      "#galapagos",
+      "#hiddenhistory",
+      "#historyfacts"
+    ],
+    "hook": "He was often seasick, and he stayed on the voyage for almost five years. What did Darwin bring home?",
+    "ytDescription": "In December 1831, Charles Darwin left Plymouth aboard HMS Beagle, aged 22. Here is how a trip planned for about two years lasted almost five, and why the famous story about the Galápagos finches is a myth. Watch more Hidden History next.",
+    "ytTags": [
+      "charles darwin",
+      "hms beagle",
+      "voyage of the beagle",
+      "galapagos islands",
+      "darwin finches myth",
+      "on the origin of species",
+      "evolution history",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "The Seasick Young Man Who Changed Science: Darwin and HMS Beagle"
+  },
+  "style": "cinematic",
+  "theme": "ocean",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
