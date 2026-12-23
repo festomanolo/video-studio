@@ -2568,6 +2568,8 @@
       "output": "projects/mix-12262100-tutankhamun-tomb-wonderful-things/out/mix-12262100-tutankhamun-tomb-wonderful-things.mp4",
       "planned": true,
       "project": "mix-12262100-tutankhamun-tomb-wonderful-things",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "Tutankhamun's tomb: 'wonderful things'"
