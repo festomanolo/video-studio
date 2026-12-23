@@ -108,3 +108,18 @@
   {
    "say": "Turn the question around. Ten to what power gives one thousand?",
    "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "question", "set": { "me.mood": "think" } },
+     { "cue": "what", "card": "[blue:10][deepteal:^{?}] = [deepamber:1000]", "pulse": ["num", "me"] }
+    ]
+   }
+  },
+  {
+   "say": "That power has a name: the logarithm. It counts the steps. Log base ten of one thousand is three.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "power", "set": { "me.mood": "calm" }, "pulse": ["num"] },
+     { "cue": "logarithm", "card": "[deepteal:logarithm] = the power", "pulse": ["me"] },
+     { "cue": "counts", "pulse": ["num", "times"] },
