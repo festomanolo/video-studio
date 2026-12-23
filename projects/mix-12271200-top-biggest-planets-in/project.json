@@ -99,3 +99,20 @@
     "ytDescription": "The five biggest planets in our solar system by diameter, counted down from Earth to number one. Watch our solar system quiz next and see how many you get right.",
     "ytTags": [
       "biggest planets",
+      "top 5 planets",
+      "solar system",
+      "planet size comparison",
+      "jupiter",
+      "saturn",
+      "uranus and neptune",
+      "space facts"
+    ],
+    "ytTitle": "Top 5 Biggest Planets: Earth Only Just Makes the List"
+  },
+  "style": "bold",
+  "theme": "royal",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
