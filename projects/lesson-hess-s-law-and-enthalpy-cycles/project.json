@@ -54,3 +54,18 @@
   {
    "say": "Height here shows enthalpy, the energy stored in chemicals. Going down means heat comes out.",
    "visual": {
+    "type": "lesson",
+    "card": "height = enthalpy, H",
+    "objects": [
+     { "id": "chip", "type": "label", "x": 1.7, "y": 4.5, "text": "ΔH = {{e|1}} kJ", "style": "chip", "size": 0.5, "cue": "enthalpy" },
+     { "id": "down", "type": "label", "x": 0, "y": -4.95, "text": "down = heat comes out", "color": "softamber", "size": 0.46, "cue": "down" }
+    ],
+    "do": [
+     { "cue": "enthalpy", "pulse": ["pA", "pB", "pC"] },
+     { "cue": "down", "set": { "me.mood": "calm" }, "pulse": ["me"] }
+    ]
+   }
+  },
+  {
+   "say": "Go straight down. One mole of carbon gives out three hundred and ninety three point five kilojoules.",
+   "visual": {
