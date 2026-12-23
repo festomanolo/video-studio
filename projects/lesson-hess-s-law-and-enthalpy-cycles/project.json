@@ -69,3 +69,17 @@
   {
    "say": "Go straight down. One mole of carbon gives out three hundred and ninety three point five kilojoules.",
    "visual": {
+    "type": "lesson",
+    "card": "[coral:straight route]",
+    "objects": [
+     { "id": "vd", "type": "label", "x": -3.65, "y": -0.7, "text": "[coral:−393.5 kJ]", "style": "plain", "color": "ink", "size": 0.46, "cue": "three" }
+    ],
+    "do": [
+     { "hide": ["down"] },
+     { "cue": "straight", "set": { "p": -1.2, "e": -393.5 }, "until": "carbon" }
+    ]
+   }
+  },
+  {
+   "say": "Climb back. Now take two steps. First, to carbon monoxide: down one hundred and ten point five.",
+   "visual": {
