@@ -135,7 +135,7 @@
     "type": "lesson",
     "card": "",
     "do": [
-     { "cue": "back", "set": { "n": 0, "me.mood": "calm" }, "over": 0.8 },
+     { "cue": "Go", "set": { "n": 0, "me.mood": "calm" }, "over": 0.6 },
      { "cue": "climb", "set": { "n": 2 }, "until": "hundred" },
      { "cue": "hundred", "card": "log[blue:_{10}] [deepamber:100]" },
      { "cue": "Two", "pulse": ["times"] },
