@@ -1,0 +1,19 @@
+{
+ "id": "lesson-simplifying-surds-and-rationalising-the-denominato",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "publish": { "skip": true },
+ "caption": "Cut a mat into equal squares and see why √12 is 2√3, and why 6/√3 is 2√3 too.",
+ "lesson": {
+  "title": "Surds: cut the mat into squares",
+  "subject": "Mathematics",
+  "level": "Form 2",
+  "topic": "Simplifying surds and rationalising the denominator",
+  "summary": "Cut a mat into equal squares and see why √12 is 2√3, and why 6/√3 is 2√3 too.",
+  "cover": 24,
+  "facts": [
