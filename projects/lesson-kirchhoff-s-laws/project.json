@@ -163,6 +163,7 @@
     "card": "",
     "do": [
      { "set": { "s": 0, "d": 1 }, "over": 0 },
+     { "at": 0.1, "set": { "s": 15.6 }, "until": "path" },
      { "at": 0.1, "set": { "s": 12.4 }, "until": "path" },
      { "cue": "bigger", "pulse": ["r3", "r3t"] },
      { "cue": "Will", "set": { "s": 17.6, "me.mood": "think" }, "until": "more" },
