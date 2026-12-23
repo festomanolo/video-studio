@@ -192,3 +192,21 @@
    "say": "At home, everything you plug into one extension adds its current. Kettle, iron, television: one cable carries it all, so it can overheat.",
    "visual": {
     "type": "lesson",
+    "clear": true,
+    "card": "",
+    "vars": { "k": 0 },
+    "do": [
+     { "cue": "extension", "pulse": ["ext"] },
+     { "cue": "adds", "pulse": ["cable"] },
+     { "cue": "Kettle", "set": { "k": 8 }, "over": 0 },
+     { "cue": "iron", "set": { "k": 12 }, "over": 0 },
+     { "cue": "television", "set": { "k": 13 }, "over": 0, "card": "[deepteal:8 + 4 + 1 = 13 A]" },
+     { "cue": "cable", "pulse": ["cable", "tot"] },
+     { "cue": "overheat", "set": { "cable.color": "coral", "tot.color": "softcoral", "me.mood": "wow" }, "pulse": ["tot"] }
+    ],
+    "objects": [
+     { "id": "cable", "type": "line", "x1": 0, "y1": -1.8, "x2": 0, "y2": -5.2, "width": "8+k*1.8", "color": "teal" },
+     { "id": "ext", "type": "rect", "x": 0, "y": -1.3, "w": 8, "h": 1.3, "r": 0.3, "fill": "white" },
+     { "id": "sock", "type": "rect", "repeat": 3, "x": "(i-1)*2.7", "y": -1.3, "w": 0.8, "h": 0.7, "r": 0.12, "fill": "grey" },
+     { "id": "c1", "type": "line", "x1": -2.7, "y1": 1.8, "x2": -2.7, "y2": -1.2, "width": 17, "color": "teal", "cue": "Kettle" },
+     { "id": "kh", "type": "arc", "x": -2.7, "y": 3.1, "r": 0.5, "from": 0, "to": 180, "width": 9, "cue": "Kettle" },
