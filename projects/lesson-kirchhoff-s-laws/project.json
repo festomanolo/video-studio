@@ -86,3 +86,21 @@
     ]
    }
   },
+  {
+   "say": "Lower down, the two paths meet. Is some current used up? No! Three amps again.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "hide": ["ringP"] },
+     { "cue": "used", "set": { "me.mood": "think" } },
+     { "cue": "No", "set": { "me.mood": "happy" }, "pulse": ["me"] },
+     { "cue": "Three", "card": "[deepteal:2 + 1 = 3]" }
+    ],
+    "objects": [
+     { "id": "ringQ", "type": "circle", "x": 1.2, "y": -2.2, "r": 0.5, "color": "coral", "width": 8, "z": 3, "cue": "meet" },
+     { "id": "a4", "type": "label", "x": -0.8, "y": -3.4, "text": "3 A", "color": "softteal", "size": 0.5, "cue": "Three" }
+    ]
+   }
+  },
+  {
