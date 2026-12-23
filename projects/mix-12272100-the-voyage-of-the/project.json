@@ -606,3 +606,54 @@
             "kind": "table"
           },
           {
+            "at": [
+              0.75,
+              -0.5
+            ],
+            "id": "books",
+            "kind": "books",
+            "y": 0.85
+          },
+          {
+            "at": [
+              1.5,
+              -0.7
+            ],
+            "kind": "candles",
+            "size": 0.5,
+            "y": 0.85
+          },
+          {
+            "at": [
+              -1.8,
+              -1.4
+            ],
+            "kind": "globe"
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "Origin",
+            "focus": "books"
+          },
+          {
+            "cam": "push",
+            "cue": "question",
+            "focus": "darwin"
+          },
+          {
+            "cam": "extreme",
+            "cue": "where",
+            "do": {
+              "darwin": "talk"
+            },
+            "focus": "darwin"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
