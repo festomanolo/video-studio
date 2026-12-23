@@ -260,3 +260,23 @@
    "visual": {
     "type": "lesson",
     "clear": true,
+    "card": "",
+    "objects": [
+     { "id": "bed", "type": "rect", "x": 0, "y": 0.6, "w": 2.8, "h": 4.2, "r": 0.05, "fill": "softgreen", "color": "green", "width": 8 },
+     { "id": "sq", "type": "rect", "hidden": true, "repeat": 6, "x": "(mod(i,2)-0.5)*1.4", "y": "0.6+(floor(i/2)-1)*1.4", "w": 1.4, "h": 1.4, "r": 0, "fill": "softgreen", "color": "green", "width": 5 },
+     { "id": "len", "type": "label", "cue": "longer", "x": -2.9, "y": 0.6, "text": "x + 1", "color": "softblue", "size": 0.75 },
+     { "id": "wid", "type": "label", "cue": "wide", "x": 0, "y": -2.2, "text": "x", "color": "softcoral", "size": 0.85 },
+     { "id": "area", "type": "label", "cue": "area", "x": 0, "y": 0.6, "text": "6 m^2", "color": "amber", "size": 0.85, "z": 5 },
+     { "id": "tree", "type": "prop", "kind": "tree", "x": 3.5, "y": 2.6, "size": 1.4 },
+     { "id": "me", "type": "mascot", "x": 3.2, "y": -3.6 }
+    ],
+    "do": [
+     { "cue": "six", "card": "[coral:x][blue:(x + 1)] = 6", "pulse": ["area"] },
+     { "cue": "zero", "card": "x^2 + x − 6 = 0" },
+     { "cue": "same", "set": { "me.mood": "wow" }, "pulse": ["me"] }
+    ]
+   }
+  },
+  {
+   "say": "The width cannot be minus three. It is two metres wide, and three metres long.",
+   "visual": {
