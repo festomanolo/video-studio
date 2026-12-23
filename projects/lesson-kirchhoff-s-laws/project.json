@@ -15,3 +15,21 @@
   "subject": "Physics",
   "level": "Form 5",
   "topic": "Kirchhoff's laws",
+  "summary": "Follow the charge around one circuit: current is shared at a junction, and the volts gained in a loop are all given back.",
+  "facts": ["2+1 == 3", "3*2 == 6", "2*2 == 4", "1*4 == 4", "10-6-4 == 0", "10 == 6+4", "8+4+1 == 13", "5-2 == 3", "12-7 == 5", "2*3+2*1 == 8"],
+  "quiz": [
+   {
+    "q": "5 A flows into a junction. 2 A leaves along one wire. How much leaves along the only other wire?",
+    "options": ["2 A", "3 A", "7 A"],
+    "answer": 1,
+    "why": "Current in equals current out: 5 = 2 + 3."
+   },
+   {
+    "q": "A 12 V battery drives two resistors in one loop. One resistor drops 7 V. What does the other drop?",
+    "options": ["12 V", "7 V", "5 V"],
+    "answer": 2,
+    "why": "Volts up equal volts down: 12 = 7 + 5."
+   },
+   {
+    "q": "A current of 2 A flows round one loop through a 3 Ω and a 1 Ω resistor. The battery has no internal resistance. What is its e.m.f.?",
+    "options": ["8 V", "4 V", "6 V"],
