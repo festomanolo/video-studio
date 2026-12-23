@@ -1,0 +1,20 @@
+{
+ "id": "lesson-solving-quadratic-equations-by-factorising",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "publish": { "skip": true },
+ "caption": "Walk along a number line until one bracket becomes zero, and see why a quadratic equation can have two answers.",
+ "lesson": {
+  "title": "Quadratic equations: make a bracket zero",
+  "subject": "Mathematics",
+  "level": "Form 2",
+  "topic": "Quadratic equations",
+  "summary": "Walk along a number line until one bracket becomes zero, and see why a quadratic equation can have two answers.",
+  "cover": 42,
+  "facts": [
+   "0^2-5*0+6 == 6",
