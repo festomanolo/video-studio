@@ -139,3 +139,19 @@
      { "cue": "climb", "set": { "n": 2 }, "until": "hundred" },
      { "cue": "hundred", "card": "log[blue:_{10}] [deepamber:100]" },
      { "cue": "Two", "pulse": ["times"] },
+     { "cue": "two#2", "card": "log[blue:_{10}] [deepamber:100] = [deepteal:2]", "set": { "me.mood": "happy" }, "pulse": ["num", "me"] }
+    ]
+   }
+  },
+  {
+   "say": "What is the log of one? Not one! You are at the start. Zero steps, so the log is zero.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "set": { "n": 0, "me.mood": "think" }, "over": 1 },
+     { "cue": "log", "card": "log[blue:_{10}] [deepamber:1] = ?" },
+     { "cue": "Not","set": { "me.mood": "wow" }, "pulse": ["me"] },
+     { "cue": "Zero", "set": { "g": 1 }, "over": 0.2, "pulse": ["num"] },
+     { "cue": "zero#2", "card": "log[blue:_{10}] [deepamber:1] = [deepteal:0]", "set": { "me.mood": "happy" }, "pulse": ["num", "me"] }
+    ]
