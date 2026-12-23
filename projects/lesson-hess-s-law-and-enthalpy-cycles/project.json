@@ -26,3 +26,17 @@
    { "q": "P → Q has ΔH = −50 kJ. Q → R has ΔH = −30 kJ. What is ΔH for P → R?", "options": ["−20 kJ", "−80 kJ", "+80 kJ"], "answer": 1, "why": "Add the steps of the route: −50 + (−30) = −80 kJ." },
    { "q": "X → Y has ΔH = +40 kJ. What is ΔH for Y → X?", "options": ["+40 kJ", "0 kJ", "−40 kJ"], "answer": 2, "why": "Going backwards keeps the size and flips the sign." },
    { "q": "A → C has ΔH = −200 kJ. B → C has ΔH = −120 kJ. What is ΔH for A → B?", "options": ["−80 kJ", "−320 kJ", "+80 kJ"], "answer": 0, "why": "Go A → C, then backwards C → B: −200 + 120 = −80 kJ." }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Carbon burns to carbon dioxide. It can go straight there, or in two steps. Which way gives more heat?",
+   "visual": {
+    "type": "lesson",
+    "room": "lab",
+    "card": "Which way gives more heat?",
+    "vars": { "p": -3.6, "e": 0 },
+    "objects": [
+     { "id": "pA", "type": "rect", "x": -3.2, "y": 2.48, "w": 3, "h": 0.24, "r": 0.1, "fill": "amber", "width": 4 },
+     { "id": "pC", "type": "rect", "x": 0, "y": -3.52, "w": 7, "h": 0.24, "r": 0.1, "fill": "teal", "width": 4 },
+     { "id": "nA", "type": "label", "x": -3.3, "y": 2.0, "text": "C + O_2", "style": "plain", "color": "ink", "size": 0.5 },
