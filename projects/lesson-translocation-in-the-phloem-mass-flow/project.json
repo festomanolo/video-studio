@@ -36,3 +36,23 @@
     "answer": 2,
     "why": "The difference drives the flow. For fruit A it is 15 − 6 = 9 units, but for fruit B it is only 15 − 9 = 6 units."
    }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "A leaf makes sugar in the light. A root lives in the dark. How does sugar reach it?",
+   "visual": {
+    "type": "lesson",
+    "room": "field",
+    "card": "From leaf to root",
+    "vars": { "s": 0, "n": 0, "h": 0.3, "p": 4, "b": 4, "d": 1, "r": 0 },
+    "do": [
+     { "cue": "light", "pulse": ["leaf", "pile"] },
+     { "cue": "dark", "pulse": ["rootl"], "set": { "me.mood": "sad" } },
+     { "cue": "How", "card": "How does sugar get down?", "set": { "me.mood": "think" }, "pulse": ["tube"] }
+    ],
+    "objects": [
+     { "id": "top", "type": "rect", "x": 0, "y": 4.0, "w": 10, "h": 2.8, "fill": "#D3EED6", "color": "green", "r": 0.3, "z": -2 },
+     { "id": "soil", "type": "rect", "x": 0, "y": -4.1, "w": 10, "h": 2.6, "fill": "#B98555", "color": "brown", "r": 0, "z": -2 },
+     { "id": "tube", "type": "rect", "x": -0.8, "y": -5.1, "w": 1.7, "h": 10.1, "align": "bottom", "r": 0.3, "fill": "white", "color": "deepteal", "width": 7 },
+     { "id": "plates", "type": "line", "repeat": 3, "x1": -1.6, "y1": "2.3-2.4*i", "x2": 0, "y2": "2.3-2.4*i", "color": "deepteal", "width": 6, "dash": true, "z": 1 },
