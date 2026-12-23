@@ -65,3 +65,20 @@
         "rank": 2,
         "title": "Saturn · about 116,000 km",
         "type": "list"
+      }
+    },
+    {
+      "say": "So what could beat that? Jupiter, at about one hundred and forty thousand kilometres. Even Saturn and Earth together wouldn't reach across it.",
+      "visual": {
+        "imageQuery": "Jupiter Great Red Spot Hubble",
+        "rank": 1,
+        "title": "Jupiter · about 140,000 km",
+        "type": "list"
+      }
+    },
+    {
+      "say": "Suddenly, home looks tiny. So, how many of the other four did you name?",
+      "visual": {
+        "bgQuery": "Earth from space",
+        "cta": "Tell us in the comments 👇",
+        "title": "How many did you name?",
