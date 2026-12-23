@@ -657,3 +657,54 @@
         ],
         "time": "night",
         "type": "toon"
+      }
+    },
+    {
+      "say": "So the seasick young man didn't bring home an answer. He brought home a question. Which one would you chase for years?",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.6,
+              0.2
+            ],
+            "hold": "telescope",
+            "id": "darwin",
+            "look": "man",
+            "mood": "calm",
+            "outfit": {
+              "hair": "#5a3a22",
+              "legs": "#8b7b5e",
+              "top": "#6b4a30",
+              "trim": "#e9dfc8"
+            }
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.65,
+              0.2
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "props": [
+          {
+            "at": [
+              2.3,
+              -0.2
+            ],
+            "kind": "barrel"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "close",
