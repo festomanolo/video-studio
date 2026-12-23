@@ -1,0 +1,50 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "Charles Darwin was 22, often seasick, and away for almost five years. The famous finch moment? A myth. His ideas took shape later. What question would you chase for years? #charlesdarwin #hmsbeagle #galapagos #hiddenhistory #historyfacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12272100-the-voyage-of-the",
+  "mode": "trend",
+  "music": {
+    "query": "calm ocean ambient",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "A young man who got seasick sailed away and came home with a world-changing question.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.5,
+              0.3
+            ],
+            "id": "darwin",
+            "look": "man",
+            "mood": "sad",
+            "outfit": {
+              "hair": "#5a3a22",
+              "legs": "#8b7b5e",
+              "skin": "#c3cf98",
+              "top": "#6b4a30",
+              "trim": "#e9dfc8"
+            }
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.0
+            ],
+            "face": "darwin",
+            "id": "sailor",
+            "look": "sailor"
+          }
+        ],
+        "era": "modern",
+        "label": "HMS Beagle",
+        "props": [
