@@ -139,3 +139,23 @@
   {
    "say": "Write two brackets: x minus two, times x minus three.",
    "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "x", "card": "[coral:(x − 2)]", "pulse": ["r2m"] },
+     { "cue": "times", "card": "[coral:(x − 2)][blue:(x − 3)] = 0", "pulse": ["r2m"] }
+    ]
+   }
+  },
+  {
+   "say": "The red arrow, from two to x, is x minus two. The blue arrow, from three to x, is x minus three.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "cpost", "type": "line", "cue": "red", "x1": 2.2, "y1": -1, "x2": 2.2, "y2": 1.35, "color": "coral", "width": 4, "dash": true },
+     { "id": "cdot", "type": "dot", "cue": "red", "x": 2.2, "y": 1.35, "r": 0.16, "color": "coral", "stroke": "ink" },
+     { "id": "carr", "type": "line", "cue": "red", "x1": 2.2, "y1": 1.35, "x2": "a*1.1", "y2": 1.35, "color": "coral", "width": 15, "head": "end" },
+     { "id": "clab", "type": "label", "cue": "is", "x": 0, "y": 2.05, "text": "x − 2 = {{a-2}}", "color": "softcoral", "size": 0.6, "opacity": "abs(a-round(a))<0.001" },
+     { "id": "clabd", "type": "label", "cue": "is", "x": 0, "y": 2.05, "text": "x − 2 = {{round(a,1)-2|1}}", "color": "softcoral", "size": 0.6, "opacity": "abs(a-round(a))>=0.001" },
+     { "id": "bpost", "type": "line", "cue": "blue", "x1": 3.3, "y1": -1, "x2": 3.3, "y2": 3.05, "color": "blue", "width": 4, "dash": true },
+     { "id": "bdot", "type": "dot", "cue": "blue", "x": 3.3, "y": 3.05, "r": 0.16, "color": "blue", "stroke": "ink" },
+     { "id": "barr", "type": "line", "cue": "blue", "x1": 3.3, "y1": 3.05, "x2": "a*1.1", "y2": 3.05, "color": "blue", "width": 15, "head": "end" },
