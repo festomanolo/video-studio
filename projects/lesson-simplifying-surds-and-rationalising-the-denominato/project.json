@@ -237,3 +237,23 @@
      { "cue": "half", "set": { "me.mood": "wow" }, "pulse": ["mat", "arr"] },
      { "cue": "root#2", "set": { "len.text": "{√2/2}", "me.mood": "happy" }, "card": "{1/[coral:√2]} = {[coral:√2]/2}", "pulse": ["len", "me"] }
     ]
+   }
+  },
+  {
+   "say": "A tailor needs ribbon for the long mat. Dividing by one point seven three is hard. Doubling it is easy: about three point four six metres.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "",
+    "vars": { "r": 0 },
+    "objects": [
+     { "id": "half", "type": "rect", "repeat": 2, "x": "0.4+(i-0.5)*sqrt(3)*v", "y": 0.4, "w": "sqrt(3)*v-c", "h": "sqrt(3)*v-c", "fill": "softamber", "color": "deepamber", "width": 7 },
+     { "id": "a3", "type": "label", "repeat": 2, "x": "0.4+(i-0.5)*sqrt(3)*v", "y": 0.4, "text": "3 m^2", "color": "amber", "size": 0.85 },
+     { "id": "h", "type": "label", "x": -3.95, "y": 0.4, "text": "√3", "color": "softcoral", "size": 0.8 },
+     { "id": "rib", "type": "line", "x1": "0.4-sqrt(3)*v", "x2": "0.4-sqrt(3)*v+r*sqrt(3)*v", "y1": "0.4+sqrt(3)*v/2", "y2": "0.4+sqrt(3)*v/2", "color": "coral", "width": 20 },
+     { "id": "approx", "type": "label", "cue": "one", "x": 0.4, "y": -4.2, "text": "√3 ≈ 1.73", "color": "softcoral", "size": 0.65 },
+     { "id": "m", "type": "label", "cue": "Doubling", "x": 0.4, "y": -2.5, "text": "{{r*1.73|2}} m", "color": "softteal", "size": 1 },
+     { "id": "me", "type": "mascot", "x": "0.4-sqrt(3)*v+r*sqrt(3)*v", "y": "0.4+sqrt(3)*v/2", "size": 0.85 }
+    ],
+    "do": [
+     { "cue": "ribbon", "pulse": ["me"] },
