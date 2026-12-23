@@ -257,3 +257,23 @@
     ],
     "do": [
      { "cue": "ribbon", "pulse": ["me"] },
+     { "cue": "Dividing", "card": "6 ÷ 1.73 = ?", "set": { "me.mood": "think" } },
+     { "cue": "hard", "pulse": ["h"] },
+     { "cue": "Doubling", "card": "2 × 1.73 = [deepamber:3.46]", "set": { "r": 2, "me.mood": "happy" }, "until": "six", "ease": "linear" },
+     { "cue": "metres", "pulse": ["m", "me"] }
+    ]
+   }
+  },
+  {
+   "say": "Find the square number inside. And leave no root at the bottom.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "square", "card": "√12 = [deepteal:√4] × [coral:√3] = [deepteal:2][coral:√3]", "pulse": ["a3"] },
+     { "cue": "no", "card": "{6/[coral:√3]} = [deepteal:2][coral:√3]", "pulse": ["half"] },
+     { "cue": "bottom", "pulse": ["me"], "sfx": "chime" }
+    ]
+   }
+  }
+ ]
+}
