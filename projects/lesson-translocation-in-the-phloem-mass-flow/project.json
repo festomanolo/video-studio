@@ -17,3 +17,22 @@
   "summary": "Loading sugar into the phloem draws water in and raises the pressure, and that pressure pushes the sap from source to sink.",
   "cover": 47,
   "facts": ["12 - 4 == 8", "12 - 2 == 10", "10 > 8", "15 - 6 == 9", "15 - 9 == 6", "9 > 6"],
+  "quiz": [
+   {
+    "q": "A ring of bark, with its phloem, is cut away from a tree trunk. The xylem is not harmed. After some weeks, where does sugar collect?",
+    "options": ["Just below the ring", "Just above the ring", "Inside the xylem"],
+    "answer": 1,
+    "why": "Sugar comes down from the leaves in the phloem. The phloem is cut at the ring, so sugar collects just above it."
+   },
+   {
+    "q": "A poison stops respiration in the companion cells of a leaf. What happens to mass flow from that leaf?",
+    "options": ["It slows down, because less sucrose is loaded", "It speeds up, because the tube is empty", "Nothing changes, because loading needs no energy"],
+    "answer": 0,
+    "why": "Loading sucrose needs energy (ATP) from respiration. Less sucrose means less water enters, so the pressure at the source falls."
+   },
+   {
+    "q": "The phloem pressure is 15 units in a leaf, 6 units in fruit A and 9 units in fruit B. If the paths to both fruits are alike, which gets the faster flow?",
+    "options": ["Fruit B", "Both the same", "Fruit A"],
+    "answer": 2,
+    "why": "The difference drives the flow. For fruit A it is 15 − 6 = 9 units, but for fruit B it is only 15 − 9 = 6 units."
+   }
