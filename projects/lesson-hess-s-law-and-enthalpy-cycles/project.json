@@ -182,3 +182,17 @@
      { "id": "st2", "type": "poly", "points": [[0.9, -0.6], [4.1, -0.6], [3.5, -2.8], [1.5, -2.8]], "fill": "brown" },
      { "id": "f1", "type": "prop", "kind": "flame", "x": -2.5, "y": 0.35, "size": 1.5 },
      { "id": "f2", "type": "prop", "kind": "flame", "x": 2.5, "y": -0.05, "size": 0.8 },
+     { "id": "a1", "type": "label", "x": -2.5, "y": 4.4, "text": "plenty of air", "color": "softteal", "size": 0.46 },
+     { "id": "a2", "type": "label", "x": 2.5, "y": 4.4, "text": "too little air", "color": "softcoral", "size": 0.46, "cue": "little" },
+     { "id": "gas", "type": "prop", "kind": "cloud", "x": 2.5, "y": 1.8, "size": 1.5, "cue": "monoxide" },
+     { "id": "co", "type": "label", "x": 2.5, "y": 3.2, "text": "CO: poison!", "color": "softcoral", "size": 0.5, "cue": "poison" },
+     { "id": "room", "type": "label", "x": 0, "y": -3.7, "text": "never in a closed room", "color": "amber", "size": 0.5, "cue": "Never" },
+     { "id": "me", "type": "mascot", "x": 0, "y": -5.45, "size": 0.85, "mood": "think" }
+    ],
+    "do": [ { "cue": "poison", "set": { "me.mood": "wow" }, "pulse": ["gas"] } ]
+   }
+  },
+  {
+   "say": "With plenty of air, you get much more heat. Same start, same end, same total. That is Hess's law.",
+   "visual": {
+    "type": "lesson",
