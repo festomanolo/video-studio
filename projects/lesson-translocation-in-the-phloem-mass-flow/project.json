@@ -75,3 +75,23 @@
     "objects": [
      { "id": "ph", "type": "label", "x": -3.5, "y": 0.9, "text": "phloem", "color": "softteal", "size": 0.55, "cue": "phloem" },
      { "id": "php", "type": "line", "x1": -2.4, "y1": 0.9, "x2": -1.75, "y2": 0.9, "color": "deepteal", "width": 7, "head": "end", "cue": "phloem" },
+     { "id": "sp", "type": "label", "x": 2.2, "y": -0.1, "text": "sieve plate", "color": "softteal", "size": 0.45, "cue": "holes" }
+    ]
+   }
+  },
+  {
+   "say": "First, companion cells load sugar into the tube, as sucrose. This uses energy.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "hide": ["sp"] },
+     { "cue": "load", "hide": ["pile"], "set": { "n": 14 }, "until": "energy", "ease": "linear" },
+     { "cue": "sucrose", "card": "load [deepamber:sucrose]" },
+     { "cue": "energy", "card": "load [deepamber:sucrose]: uses energy (ATP)", "pulse": ["cc"] }
+    ],
+    "objects": [
+     { "id": "cc", "type": "rect", "x": -2.3, "y": 3.6, "w": 1.1, "h": 1.7, "r": 0.25, "fill": "#A9DBAF", "color": "green", "cue": "companion" },
+     { "id": "ccl", "type": "label", "x": -3.2, "y": 1.9, "text": "companion cell", "color": "softgreen", "size": 0.38, "cue": "companion" },
+     { "id": "load", "type": "dot", "repeat": 3, "r": 0.18, "color": "amber", "stroke": "ink", "z": 3, "enter": "fade", "cue": "load",
+       "x": "mix(-3.2,-1.2,if(d>0,mod(t*0.45+i/3,1),1-mod(t*0.45+i/3,1)))", "y": 3.6,
