@@ -240,3 +240,23 @@
    }
   },
   {
+   "say": "x plus three is zero at minus three. Walk all the way there. Zero! And two still works.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "ringm", "type": "circle", "cue": "Zero#2", "x": -3.3, "y": -1.65, "r": 0.42, "fill": "softamber", "color": "deepamber", "width": 7, "z": -1 },
+     { "id": "ring2", "type": "circle", "cue": "two", "x": 2.2, "y": -1.65, "r": 0.42, "fill": "softamber", "color": "deepamber", "width": 7, "z": -1 }
+    ],
+    "do": [
+     { "cue": "plus", "pulse": ["b2lab", "b2dot"] },
+     { "cue": "Walk", "set": { "a": -3 }, "until": "there" },
+     { "cue": "Zero#2", "set": { "me.mood": "happy" }, "pulse": ["q", "w"], "card": "x = −3" },
+     { "cue": "two", "card": "x = 2  or  x = −3" }
+    ]
+   }
+  },
+  {
+   "say": "A garden is one metre longer than it is wide. Its area is six. Make one side zero: the same equation!",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
