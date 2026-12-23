@@ -147,6 +147,7 @@
    "visual": {
     "type": "lesson",
     "do": [
+     { "cue": "four", "card": "[coral:12] above, [coral:4] below" },
      { "cue": "difference", "card": "[coral:12] − [coral:4]" },
      { "cue": "eight", "card": "[coral:12] − [coral:4] = 8", "pulse": ["pn", "bn"] },
      { "cue": "pushed", "set": { "h": 1 }, "over": 1.6, "ease": "out" },
