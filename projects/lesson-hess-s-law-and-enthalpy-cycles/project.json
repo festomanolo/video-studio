@@ -1,0 +1,14 @@
+{
+ "id": "lesson-hess-s-law-and-enthalpy-cycles",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "publish": { "skip": true },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "caption": "Two routes from carbon to carbon dioxide, one total: see Hess's law on an enthalpy cycle.",
+ "lesson": {
+  "title": "Hess's law: two routes, one total",
+  "subject": "Chemistry",
