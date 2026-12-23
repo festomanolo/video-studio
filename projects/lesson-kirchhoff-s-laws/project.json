@@ -65,7 +65,7 @@
      { "id": "r3", "type": "rect", "x": 3, "y": -0.6, "w": 1.05, "h": 1.6, "r": 0.12, "fill": "white", "z": 2 },
      { "id": "r3t", "type": "label", "x": 3, "y": -0.6, "text": "4 Ω", "color": "ink", "size": 0.38, "style": "plain", "z": 3 },
      { "id": "ringP", "type": "circle", "x": 1.2, "y": 1, "r": 0.5, "color": "coral", "width": 8, "z": 3, "cue": "splits" },
-     { "id": "me", "type": "mascot", "x": 1.2, "y": -1.45, "size": 0.95 }
+     { "id": "me", "type": "mascot", "x": 1.75, "y": -1.45, "size": 0.95 }
     ]
    }
   },
