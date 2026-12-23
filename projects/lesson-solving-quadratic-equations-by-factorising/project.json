@@ -38,3 +38,23 @@
    "2*(2+1) == 6",
    "3*4 == 12",
    "3+4 == 7",
+   "(4-4)*(4+1) == 0",
+   "(-1-4)*(-1+1) == 0",
+   "4^2-2*4 == 8",
+   "(-2)^2-2*(-2) == 8"
+  ],
+  "quiz": [
+   {
+    "q": "To factorise x² + 7x + 12, which two numbers do you need?",
+    "options": ["2 and 6", "3 and 4", "5 and 2"],
+    "answer": 1,
+    "why": "3 × 4 = 12 and 3 + 4 = 7, so it is (x + 3)(x + 4)."
+   },
+   {
+    "q": "Solve (x − 4)(x + 1) = 0.",
+    "options": ["x = 4 or x = −1", "x = −4 or x = 1", "x = 4 or x = 1"],
+    "answer": 0,
+    "why": "x − 4 is zero when x = 4, and x + 1 is zero when x = −1."
+   },
+   {
+    "q": "You want to solve x² − 2x = 8 by factorising. What do you do first?",
