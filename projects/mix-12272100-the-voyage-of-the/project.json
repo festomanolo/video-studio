@@ -150,3 +150,53 @@
           {
             "cam": "medium",
             "cue": "Aboard",
+            "do": {
+              "darwin": "wave"
+            },
+            "focus": "darwin"
+          },
+          {
+            "cam": "close",
+            "cue": "just",
+            "focus": "darwin"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "The plan was about two years. It took almost five. And Darwin was often seasick.",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              -0.55,
+              0.3
+            ],
+            "id": "darwin",
+            "look": "man",
+            "mood": "sad",
+            "outfit": {
+              "hair": "#5a3a22",
+              "legs": "#8b7b5e",
+              "skin": "#c3cf98",
+              "top": "#6b4a30",
+              "trim": "#e9dfc8"
+            }
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "hold": "lantern",
+            "id": "sailor",
+            "look": "sailor",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "props": [
