@@ -159,3 +159,23 @@
      { "id": "bpost", "type": "line", "cue": "blue", "x1": 3.3, "y1": -1, "x2": 3.3, "y2": 3.05, "color": "blue", "width": 4, "dash": true },
      { "id": "bdot", "type": "dot", "cue": "blue", "x": 3.3, "y": 3.05, "r": 0.16, "color": "blue", "stroke": "ink" },
      { "id": "barr", "type": "line", "cue": "blue", "x1": 3.3, "y1": 3.05, "x2": "a*1.1", "y2": 3.05, "color": "blue", "width": 15, "head": "end" },
+     { "id": "blab", "type": "label", "cue": "is#2", "x": 0, "y": 3.75, "text": "x − 3 = {{a-3}}", "color": "softblue", "size": 0.6, "opacity": "abs(a-round(a))<0.001" },
+     { "id": "blabd", "type": "label", "cue": "is#2", "x": 0, "y": 3.75, "text": "x − 3 = {{round(a,1)-3|1}}", "color": "softblue", "size": 0.6, "opacity": "abs(a-round(a))>=0.001" }
+    ],
+    "do": [
+     { "hide": ["hm", "ha", "r1m", "r1a", "r2m", "r2a"], "set": { "me.mood": "calm" } }
+    ]
+   }
+  },
+  {
+   "say": "To multiply to zero, one of them must be zero.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "p", "type": "label", "cue": "multiply", "x": 0, "y": -4.1, "text": "[softcoral:({{a-2}})] × [softblue:({{a-3}})] = {{(a-2)*(a-3)}}", "color": "amber", "size": 0.65, "opacity": "abs(a-round(a))<0.001" },
+     { "id": "pd", "type": "label", "cue": "multiply", "x": 0, "y": -4.1, "text": "[softcoral:({{round(a,1)-2|1}})] × [softblue:({{round(a,1)-3|1}})] = {{(round(a,1)-2)*(round(a,1)-3)|2}}", "color": "amber", "size": 0.65, "opacity": "abs(a-round(a))>=0.001" }
+    ],
+    "do": [
+     { "cue": "multiply", "show": ["v", "vd"] },
+     { "cue": "must", "set": { "me.mood": "think" } },
+     { "cue": "one", "pulse": ["clab", "blab"] }
