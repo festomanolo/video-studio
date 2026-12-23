@@ -125,3 +125,18 @@
     "type": "lesson",
     "card": "Hess's law",
     "do": [
+     { "cue": "start", "pulse": ["pA", "nA"] },
+     { "cue": "end", "pulse": ["pC", "nC"] },
+     { "cue": "total", "card": "same start and end → same total ΔH" },
+     { "cue": "Then", "pulse": ["direct", "s1", "s2"] }
+    ]
+   }
+  },
+  {
+   "say": "Now the clever part. We cannot measure step one alone, because some carbon dioxide always forms too.",
+   "visual": {
+    "type": "lesson",
+    "card": "Can we find step 1?",
+    "do": [
+     { "cue": "cannot", "set": { "v1.text": "[purple:? kJ]", "me.mood": "think" }, "pulse": ["v1", "s1"] },
+     { "cue": "cannot", "set": { "p": -3.6, "e": 0 }, "over": 1.2 },
