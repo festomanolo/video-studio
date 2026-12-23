@@ -99,3 +99,23 @@
     "do": [
      { "cue": "zero", "pulse": ["me"] },
      { "cue": "one", "set": { "a": 1 }, "over": 0.7 },
+     { "cue": "two", "pulse": ["v"] },
+     { "cue": "Guessing", "set": { "me.mood": "sad" } }
+    ]
+   }
+  },
+  {
+   "say": "There is a better way. Find two numbers that multiply to six, and add to minus five.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "hm", "type": "label", "cue": "multiply", "x": -2.5, "y": 4.3, "text": "multiply to 6", "color": "softgreen", "size": 0.55 },
+     { "id": "ha", "type": "label", "cue": "add", "x": 2.5, "y": 4.3, "text": "add to −5", "color": "softpurple", "size": 0.55 }
+    ],
+    "do": [
+     { "hide": ["v", "vd"] },
+     { "cue": "better", "set": { "me.mood": "calm" }, "pulse": ["me"] },
+     { "cue": "six", "card": "x^2 − 5x [green:+ 6] = 0" },
+     { "cue": "five", "card": "x^2 [purple:− 5]x [green:+ 6] = 0" }
+    ]
+   }
