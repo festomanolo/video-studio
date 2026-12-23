@@ -114,3 +114,23 @@
      { "cue": "osmosis", "card": "[blue:water] moves in: osmosis" }
     ],
     "objects": [
+     { "id": "xy", "type": "rect", "x": 1.9, "y": -5.1, "w": 0.8, "h": 10.1, "align": "bottom", "r": 0.2, "fill": "white", "color": "blue", "width": 6, "cue": "water" },
+     { "id": "up", "type": "dot", "repeat": 10, "r": 0.16, "color": "blue", "z": 2, "enter": "fade", "cue": "water",
+       "x": "1.9+0.1*sin(i*137)", "y": "-4.8+9.5*mod(i/10+t*0.12,1)",
+       "opacity": "clamp(min(mod(i/10+t*0.12,1),1-mod(i/10+t*0.12,1))*20,0,1)" },
+     { "id": "win", "type": "prop", "kind": "drop", "repeat": 3, "size": 0.42, "z": 3, "enter": "fade", "cue": "enters",
+       "x": "mix(1.7,-0.3,if(d>0,mod(t*0.45+i/3,1),1-mod(t*0.45+i/3,1)))", "y": 4.1,
+       "opacity": "clamp(min(mod(t*0.45+i/3,1),1-mod(t*0.45+i/3,1))*6,0,1)" },
+     { "id": "xl", "type": "label", "x": 3.8, "y": 0.9, "text": "xylem", "color": "softblue", "size": 0.55, "cue": "xylem" },
+     { "id": "xlp", "type": "line", "x1": 2.95, "y1": 0.9, "x2": 2.4, "y2": 0.9, "color": "blue", "width": 7, "head": "end", "cue": "xylem" }
+    ]
+   }
+  },
+  {
+   "say": "More water, more pressure! Say it climbs from four units to twelve.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "cue": "pressure", "card": "[coral:pressure]: {{p}}" },
+     { "cue": "climbs", "set": { "p": 12 }, "until": "twelve" },
