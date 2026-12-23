@@ -200,3 +200,54 @@
         ],
         "era": "modern",
         "props": [
+          {
+            "at": [
+              2.3,
+              -0.2
+            ],
+            "kind": "barrel"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "medium"
+          },
+          {
+            "cam": "establish",
+            "cue": "almost"
+          },
+          {
+            "cam": "close",
+            "cue": "Darwin",
+            "do": {
+              "darwin": "scared",
+              "sailor": "look"
+            },
+            "focus": "darwin",
+            "mood": {
+              "darwin": "sad"
+            },
+            "shake": true
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "rain"
+      }
+    },
+    {
+      "say": "Still, he kept collecting. Rocks, fossils, plants, animals. Pieces of a puzzle he hadn't solved yet.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "right",
+            "hold": "hammer",
+            "id": "darwin",
+            "look": "man",
+            "mood": "happy",
