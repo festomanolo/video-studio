@@ -2611,7 +2611,7 @@
       "resume": null,
       "retryAfter": null,
       "slot": "21:00",
-      "status": "making",
+      "status": "ready",
       "topic": "The voyage of the Beagle: the trip that changed Charles Darwin"
     }
   ],
