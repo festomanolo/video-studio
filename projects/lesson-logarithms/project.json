@@ -155,3 +155,19 @@
      { "cue": "Zero", "set": { "g": 1 }, "over": 0.2, "pulse": ["num"] },
      { "cue": "zero#2", "card": "log[blue:_{10}] [deepamber:1] = [deepteal:0]", "set": { "me.mood": "happy" }, "pulse": ["num", "me"] }
     ]
+   }
+  },
+  {
+   "say": "Now change the base. Each step multiplies by two. One, two, four, eight. Log base two of eight is three.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "cue": "change", "set": { "b": 2, "me.mood": "calm" }, "over": 0, "sfx": "switch", "pulse": ["val"] },
+     { "cue": "multiplies", "card": "base [blue:2]" },
+     { "cue": "One", "pulse": ["me"] },
+     { "cue": "two#2", "set": { "n": 1 }, "over": 0.35 },
+     { "cue": "four", "set": { "n": 2 }, "over": 0.35 },
+     { "cue": "eight", "set": { "n": 3 }, "over": 0.35 },
+     { "cue": "Log", "card": "log[blue:_2] [deepamber:8]" },
+     { "cue": "three", "card": "log[blue:_2] [deepamber:8] = [deepteal:3]", "set": { "me.mood": "happy" }, "pulse": ["num", "me"] }
