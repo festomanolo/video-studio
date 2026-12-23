@@ -1,0 +1,17 @@
+{
+ "id": "lesson-kirchhoff-s-laws",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "publish": { "skip": true },
+ "caption": "Follow the charge around one circuit: current is shared at a junction, and the volts gained in a loop are all given back.",
+ "lesson": {
+  "title": "Kirchhoff's laws: nothing gets lost",
+  "cover": 45,
+  "subject": "Physics",
+  "level": "Form 5",
+  "topic": "Kirchhoff's laws",
