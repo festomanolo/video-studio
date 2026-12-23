@@ -2577,6 +2577,8 @@
     {
       "channel": "mix",
       "date": "2026-12-27",
+      "engine": "studio",
+      "error": null,
       "facts": "Planets by diameter, largest first: 1. Jupiter, about 140,000 kilometres. 2. Saturn, about 116,000 kilometres. 3. Uranus, about 51,000 kilometres. 4. Neptune, about 49,000 kilometres. 5. Earth, about 12,700 kilometres. Count down from 5 to 1.",
       "format": "top 5 list",
       "hook": "Earth only just makes the top five. Can you name the other four?",
