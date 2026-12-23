@@ -218,3 +218,19 @@
      { "cue": "ten", "card": "1 step up → [blue:× 10]", "pulse": ["times"] },
      { "cue": "far", "at": 0.3, "set": { "q": 0 }, "over": 0.4 }
     ]
+   }
+  },
+  {
+   "say": "Remember: a logarithm is a power. It counts the steps.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "set": { "n": 0, "q": 0, "me.mood": "happy" }, "over": 0.9 },
+     { "cue": "logarithm", "card": "[deepteal:logarithm] = the power" },
+     { "cue": "counts", "set": { "n": 3 }, "until": "steps", "ease": "linear" },
+     { "cue": "steps", "card": "log[blue:_{10}] [deepamber:1000] = [deepteal:3]", "pulse": ["num", "me"] }
+    ]
+   }
+  }
+ ]
+}
