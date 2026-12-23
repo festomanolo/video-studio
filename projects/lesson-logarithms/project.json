@@ -202,3 +202,19 @@
      { "cue": "two", "pulse": ["lb"] },
      { "cue": "three", "card": "[deepteal:1] + [deepteal:2] = [deepteal:3]", "set": { "me.mood": "happy" }, "pulse": ["num"] },
      { "cue": "add", "card": "log(a × b) = log a + log b", "sfx": "chime", "pulse": ["la", "lb"] }
+    ]
+   }
+  },
+  {
+   "say": "Earthquakes are measured with logs. One step up, and the ground moves ten times as far.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "hide": ["la", "lb"], "set": { "n": 2, "me.mood": "calm" } },
+     { "cue": "measured", "set": { "q": 0.1 }, "over": 0.3 },
+     { "cue": "step", "card": "1 step up", "set": { "n": 3 }, "over": 0.6 },
+     { "cue": "ground", "set": { "q": 1, "me.mood": "wow" }, "over": 0.3 },
+     { "cue": "ten", "card": "1 step up → [blue:× 10]", "pulse": ["times"] },
+     { "cue": "far", "at": 0.3, "set": { "q": 0 }, "over": 0.4 }
+    ]
