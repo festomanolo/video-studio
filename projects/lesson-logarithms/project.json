@@ -186,3 +186,19 @@
      { "cue": "Climb", "set": { "n": 1 }, "until": "step" },
      { "cue": "then", "set": { "n": 3 }, "until": "more" },
      { "cue": "thousand", "card": "[deepamber:10] × [deepamber:100] = [deepamber:1000]", "set": { "me.mood": "wow" }, "pulse": ["me"] }
+    ],
+    "objects": [
+     { "id": "la", "type": "label", "x": -2.3, "y": 4.6, "text": "log_{10} [amber:10] = [softteal:1]", "cue": "step", "size": 0.52 },
+     { "id": "lb", "type": "label", "x": -2.3, "y": 3.6, "text": "log_{10} [amber:100] = [softteal:2]", "cue": "more", "size": 0.52 }
+    ]
+   }
+  },
+  {
+   "say": "One plus two is three. To multiply numbers, add their logs.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "One", "pulse": ["la"] },
+     { "cue": "two", "pulse": ["lb"] },
+     { "cue": "three", "card": "[deepteal:1] + [deepteal:2] = [deepteal:3]", "set": { "me.mood": "happy" }, "pulse": ["num"] },
+     { "cue": "add", "card": "log(a × b) = log a + log b", "sfx": "chime", "pulse": ["la", "lb"] }
