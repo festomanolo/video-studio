@@ -154,3 +154,17 @@
     ],
     "do": [
      { "cue": "Down", "set": { "p": 1.2, "e": -393.5, "me.mood": "calm" }, "until": "route", "pulse": ["direct", "vd"] },
+     { "cue": "backwards", "hide": ["s2"] },
+     { "cue": "backwards", "set": { "p": 3.4, "e": -110.5 }, "until": "sign" },
+     { "cue": "flips", "set": { "v2.text": "[deepamber:+283.0 kJ]" }, "card": "backwards: − becomes +", "pulse": ["v2"] }
+    ]
+   }
+  },
+  {
+   "say": "You land on carbon monoxide, at minus one hundred and ten point five. We found it without measuring it!",
+   "visual": {
+    "type": "lesson",
+    "card": "−393.5 + 283.0 = ?",
+    "do": [
+     { "cue": "minus", "set": { "v1.text": "[purple:−110.5 kJ]", "me.mood": "happy" }, "card": "−393.5 + 283.0 = −110.5", "pulse": ["v1", "chip"] },
+     { "cue": "found", "pulse": ["me", "s1"], "sfx": "sparkle" }
