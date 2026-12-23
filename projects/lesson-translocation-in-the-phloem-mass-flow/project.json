@@ -270,3 +270,23 @@
        "opacity": "clamp(min(mod(t*0.25+i/5,1),1-mod(t*0.25+i/5,1))*10,0,1)" },
      { "id": "src2", "type": "label", "x": -1.1, "y": 2.7, "text": "source", "style": "chip", "size": 0.5, "cue": "leaves" },
      { "id": "snk2", "type": "label", "x": 2.8, "y": -1.7, "text": "sink", "style": "chip", "size": 0.5, "cue": "mango" },
+     { "id": "me", "type": "mascot", "x": -3.4, "y": -3.7 }
+    ]
+   }
+  },
+  {
+   "say": "Sugar goes in. Water follows. Pressure pushes, from source to sink.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "cue": "Sugar", "card": "[deepamber:sugar] in" },
+     { "cue": "Water", "card": "[deepamber:sugar] in → [blue:water] in" },
+     { "cue": "Pressure", "card": "[deepamber:sugar] in → [blue:water] in → [coral:pressure]" },
+     { "cue": "source", "pulse": ["src2"] },
+     { "cue": "sink", "pulse": ["snk2", "me"], "sfx": "sparkle" }
+    ]
+   }
+  }
+ ]
+}
