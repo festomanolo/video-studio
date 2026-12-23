@@ -111,3 +111,17 @@
    "say": "Add the two steps. The total is exactly the same!",
    "visual": {
     "type": "lesson",
+    "card": "−110.5 + (−283.0) = ?",
+    "do": [
+     { "cue": "Add", "pulse": ["v1", "v2"] },
+     { "cue": "total", "card": "−110.5 + (−283.0) = −393.5" },
+     { "cue": "same", "set": { "me.mood": "happy" }, "pulse": ["vd", "me"], "sfx": "chime" }
+    ]
+   }
+  },
+  {
+   "say": "This is Hess's law. Same start and same end? Then the total enthalpy change is the same.",
+   "visual": {
+    "type": "lesson",
+    "card": "Hess's law",
+    "do": [
