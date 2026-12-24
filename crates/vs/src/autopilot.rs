@@ -207,9 +207,15 @@ fn engine_of(it: &Value, ch: &Value) -> String {
     it["engine"].as_str().or(ch["engine"].as_str()).unwrap_or("studio").to_string()
 }
 
-/// "clone" (the owner's voice) or "kokoro:<speaker>"; item beats channel.
+/// "clone" (the owner's voice), "kokoro:<speaker>" or "chatterbox:<sample>" (Swahili narrator); item beats channel.
+/// A channel with a `voices` list takes turns through it: the next voice each day, and in each later slot of a day.
 fn voice_of(it: &Value, ch: &Value) -> String {
-    it["voice"].as_str().or(ch["voice"].as_str()).filter(|v| !v.is_empty()).unwrap_or("clone").to_string()
+    let turn = || {
+        let v = ch["voices"].as_array().filter(|v| !v.is_empty())?;
+        let slot = ch["slots"].as_array().and_then(|s| s.iter().position(|s| *s == it["slot"])).unwrap_or(0) as i64;
+        v[(it["date"].as_str().and_then(parse_day)? + slot).rem_euclid(v.len() as i64) as usize].as_str()
+    };
+    it["voice"].as_str().or_else(turn).or(ch["voice"].as_str()).filter(|v| !v.is_empty()).unwrap_or("clone").to_string()
 }
 
 /// short | medium | long | xl (studio) or the engine's own length choice; item beats channel.
@@ -308,6 +314,7 @@ fn launch(st: &S, cal: &mut Value, idx: usize, s: &Value, deadline: Option<f64>)
     }
     b["options"]["length"] = json!(length_of(&it, &ch));
     b["voice"] = json!(voice_of(&it, &ch));
+    b["publishAccount"] = ch["publishAccount"].clone();
     if let Some(d) = deadline {
         b["deadline"] = json!(d);
     }
@@ -844,6 +851,20 @@ pub fn api_post(st: &S, parts: &[&str], b: &Value) -> Result<Value> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn channel_voices_take_turns_by_day() {
+        let ch = json!({ "voice": "chatterbox:street", "voices": ["chatterbox:street-george", "chatterbox:street"] });
+        let on = |d: &str| voice_of(&json!({ "date": d }), &ch);
+        assert_ne!(on("2026-12-28"), on("2026-12-29"));
+        assert_eq!(on("2026-12-28"), on("2026-12-30"));
+        let two = json!({ "voices": ["a", "b"], "slots": ["12:30", "20:30"] });
+        let at = |s: &str| voice_of(&json!({ "date": "2026-12-28", "slot": s }), &two);
+        assert_ne!(at("12:30"), at("20:30"));
+        assert_eq!(voice_of(&json!({ "date": "2026-12-28", "voice": "clone" }), &ch), "clone");
+        assert_eq!(voice_of(&json!({}), &ch), "chatterbox:street");
+        assert_eq!(voice_of(&json!({ "date": "2026-12-28" }), &json!({ "voice": "kokoro:af_heart" })), "kokoro:af_heart");
+    }
+
     #[test]
     fn civil_dates_round_trip() {
         assert_eq!(ymd(days(2026, 11, 24)), "2026-11-24");
