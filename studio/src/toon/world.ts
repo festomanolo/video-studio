@@ -2,7 +2,7 @@
 import { Brush, pick, rnd, type P3, type Pat } from './brush';
 import { flame } from './actors';
 
-export type SetName = 'gate' | 'castle' | 'street' | 'room' | 'hall' | 'church' | 'field' | 'forest' | 'city' | 'sea' | 'harbor' | 'desert' | 'temple' | 'ice' | 'cave' | 'camp' | 'tavern' | 'lab';
+export type SetName = 'gate' | 'castle' | 'street' | 'room' | 'hall' | 'church' | 'field' | 'forest' | 'city' | 'sea' | 'harbor' | 'desert' | 'temple' | 'ice' | 'cave' | 'camp' | 'tavern' | 'lab' | 'kijiji' | 'savanna' | 'pwani' | 'magofu' | 'zimbabwe';
 export type SetInfo = {
   era: string;
   /** Where a crowd stands: centre x half-width, z near, z far; `aisle` keeps the middle free. */
@@ -62,6 +62,36 @@ const walls = (b: Brush, w: number, h: number, d: number, c: string, pat: Pat, f
   b.put('box', [0, -0.25, z], [w, 0.5, d], floor, { pat: fp, line: 0 });
   b.put('box', [0, h / 2, z - d / 2], [w, h, 0.3], c, { pat }).put('box', [-w / 2, h / 2, z], [0.3, h, d], c, { pat }).put('box', [w / 2, h / 2, z], [0.3, h, d], c, { pat });
   b.put('box', [0, h / 2, z + d / 2], [w, h, 0.3], c, { pat, line: 0 });
+};
+
+// ---- African buildings and trees (kijiji, savanna, pwani, magofu, zimbabwe)
+const acacia = (b: Brush, x: number, z: number, s: number) => {
+  b.put('cyl', [x, 1.2 * s, z], [0.24 * s, 2.6 * s, 0.24 * s], '#6b4a2c', { rot: [0, 0, 0.1] });
+  for (const [dx, y, w] of [[0, 2.7, 3.6], [0.8, 3.05, 2.3], [-0.9, 2.95, 2.1]]) b.put('ball', [x + dx * s, y * s, z], [w * s, 0.6 * s, w * 0.8 * s], '#7f9440');
+};
+const baobab = (b: Brush, x: number, z: number, s: number) => {
+  b.put('cyl', [x, 2.2 * s, z], [2.3 * s, 4.4 * s, 2.3 * s], '#a5866a').put('ball', [x, 4.4 * s, z], [2.4 * s, 1.3 * s, 2.4 * s], '#a5866a', { line: 0.4 });
+  for (let i = 0; i < 7; i++) { const a = (i / 7) * 6.283; b.put('cyl', [x + Math.cos(a) * 1.35 * s, 5.4 * s, z + Math.sin(a) * 1.2 * s], [0.3 * s, 2.4 * s, 0.3 * s], '#a5866a', { rot: [Math.sin(a) * 0.8, 0, -Math.cos(a) * 0.8] }).put('ball', [x + Math.cos(a) * 2.4 * s, 6.4 * s, z + Math.sin(a) * 2.1 * s], [1.5 * s, 0.7 * s, 1.4 * s], '#6f9440'); }
+};
+const palm = (b: Brush, x: number, z: number, s: number) => {
+  b.put('cyl', [x, 1.9 * s, z], [0.26 * s, 3.8 * s, 0.26 * s], '#8a6a44', { rot: [0, 0, 0.08] });
+  for (let i = 0; i < 8; i++) { const a = (i / 8) * 6.283; b.put('ball', [x - 0.15 * s + Math.cos(a) * 0.95 * s, 3.65 * s, z + Math.sin(a) * 0.95 * s], [1.9 * s, 0.13 * s, 0.46 * s], '#4f9440', { rot: [0, -a, -0.4] }); }
+};
+/** Round mud hut with a thatched cone, door towards +z. */
+const hut = (b: Brush) => {
+  b.put('cyl', [0, 1.05, 0], [3, 2.1, 3], '#b9774a').put('cyl', [0, 0.45, 0], [3.04, 0.3, 3.04], '#e6cf9a', { line: 0.4 });
+  b.put('arch', [0, 0, 1.44], [0.95, 1.75, 0.2], '#3a2519').put('cone', [0, 3, 0], [4.3, 2.2, 4.3], '#d0a54f').put('cone', [0, 3.55, 0], [2.7, 1.45, 2.7], '#c0923f', { line: 0.5 });
+};
+/** Flat-roofed Swahili coral house with a carved door, front towards +z. */
+const coral = (b: Brush, w: number, h: number, d: number, seed: number, lit: boolean) => {
+  b.put('box', [0, h / 2, 0], [w, h, d], pick(['#f3ead6', '#eadcc0', '#f0e2cc'], seed)); crenels(b, -w / 2, w / 2, h, d / 2 - 0.15, 0.3, '#f3ead6');
+  b.put('box', [0, 1.3, d / 2], [1.7, 2.6, 0.12], '#8a5a2f').put('box', [0, 1.15, d / 2 + 0.06], [1.3, 2.3, 0.1], '#5b3416', { pat: 'plank' }).put('box', [0, 1.15, d / 2 + 0.12], [0.08, 2.3, 0.05], '#e0b03c', { line: 0.3 });
+  for (const k of [-1, 1]) { b.put('arch', [k * w * 0.27, h * 0.62, d / 2], [0.7, 1.15, 0.14], lit ? '#ffd873' : '#2f6f73', { glow: lit ? 0.8 : 0 }); for (let i = 0; i < 3; i++) b.put('ball', [k * 0.4, 0.75 + i * 0.6, d / 2 + 0.13], [0.09, 0.09, 0.06], '#e0b03c', { line: 0 }); }
+};
+/** Lateen-sailed dhow, bow towards +x. */
+const dhow = (b: Brush, t: number) => {
+  b.put('hull', [0, 0.35, 0], [6, 1.3, 1.8], '#8a5a33', { pat: 'plank' }).put('cyl', [0.3, 2.6, 0], [0.14, 4.6, 0.14], '#5b3a22', { rot: [0, 0, -0.1] });
+  b.put('cyl', [0.1, 3.7, 0.1], [0.09, 5.8, 0.09], '#5b3a22', { rot: [0, 0, 0.75] }).put('blade', [0.5, 1.2, 0.12], [3.1, 4, 0.14 + Math.sin(t * 1.4) * 0.03], '#f4ead2', { rot: [0, 0, 0.32] });
 };
 
 export const buildSet = (b: Brush, name: SetName, seed: number, night: boolean): SetInfo => {
@@ -171,6 +201,45 @@ export const buildSet = (b: Brush, name: SetName, seed: number, night: boolean):
       for (const x of [-9, 9.4]) tree(b, x, -8, 1.3, x);
       return { ...std, era: 'ancient', crowd: { hx: 6, z0: -2.2, z1: -8 }, view: [[7, 5.4, 11], [0, 3, -12]] };
     }
+    // ---- Africa: homestead, open plain, Swahili coast town, coral ruins, dry-stone city
+    case 'kijiji': case 'savanna': {
+      ground(b, name === 'kijiji' ? '#cf9a5f' : '#d9b660', 'sand'); hills(b, '#a9a55a');
+      b.put('cone', [-16, 7, -74], [58, 19, 30], '#7f8fa3', { line: 0.7 }).put('cone', [-16, 13.9, -73.6], [17, 5.6, 9], '#f1f4f5', { line: 0 });
+      for (let i = 0; i < 16; i++) { const x = (rnd(seed + i) - 0.5) * 64, z = -16 - rnd(seed + i + 50) * 26; acacia(b, x, z, 0.8 + rnd(i + 3) * 0.7); }
+      for (let i = 0; i < 60; i++) b.put('cone', [(rnd(i + 11) - 0.5) * 24, 0.12, 3 - rnd(i + 71) * 22], [0.1, 0.32, 0.1], '#c79a3f', { line: 0.5 });
+      if (name === 'savanna') { baobab(b, 6.4, -10, 1.15); return { ...std, era: 'africa', crowd: { hx: 7, z0: -2.4, z1: -11 }, view: [[7, 5, 13], [0, 2, -10]] }; }
+      for (const [x, z, s] of [[-5.6, -5.5, 1], [5.4, -6.4, 1.1], [-2.7, -12, 1.15], [3.4, -13, 1], [-9.5, -11, 1.1], [9.8, -12, 1.05]]) { b.push().move(x, 0, z).turn(0, -x * 0.1, 0).size(s); hut(b); b.pop(); }
+      baobab(b, -13, -19, 1.2);
+      for (let i = 0; i < 30; i++) { const a = -1.5 + (i / 29) * 3; b.put('cyl', [Math.sin(a) * 15, 0.7, -5 - Math.cos(a) * 14], [0.2, 1.5 + rnd(i) * 0.4, 0.2], '#7a5230'); }
+      return { ...std, era: 'africa', box: [3.4, 99, 99], crowd: { hx: 3.4, z0: -2.4, z1: -10 }, view: [[4.5, 6, 13], [0, 1.5, -8]] };
+    }
+    case 'pwani': {
+      ground(b, '#e3cf9f', 'sand');
+      b.put('box', [15, 0.03, -10], [24, 0.1, 90], '#35a3b8', { pat: 'water', line: 0 });
+      for (let i = 0; i < 6; i++) { const h = 4.6 + rnd(seed + i) * 2; b.push().move(-6.2, 0, 4 - i * 4.6).turn(0, Math.PI / 2, 0); coral(b, 4.3, h, 3.8, seed + i, night); b.pop(); }
+      for (const [x, z] of [[3.6, -5], [4.2, -12], [3.4, -19]]) palm(b, x, z, 1.25);
+      for (const [x, z] of [[9, -9], [14, -22]]) { b.push().move(x, 0.1, z).turn(0, 0.5, 0); dhow(b, 0); b.pop(); }
+      return { ...std, era: 'africa', box: [3, 99, 99], crowd: { hx: 2.4, z0: -2.4, z1: -13 }, view: [[1.5, 6, 13], [1.5, 1.8, -9]] };
+    }
+    case 'magofu': {
+      ground(b, '#b9b274', 'sand'); hills(b, '#7d9a55');
+      const c = '#b9ab8d';
+      b.put('box', [0, 2.9, -15], [15, 5.8, 0.8], c, { pat: 'brick' });
+      for (let i = 0; i < 5; i++) b.put('arch', [-5.6 + i * 2.8, 0, -14.5], [1.7, 3.9, 0.3], '#4a4136');
+      for (let i = 0; i < 9; i++) b.put('box', [-7 + i * 1.75, 5.9, -15], [1.2, 0.4 + rnd(seed + i) * 1.3, 0.8], c, { pat: 'brick' });
+      for (let i = 0; i < 4; i++) for (const x of [-4.6, 4.6]) pillar(b, x, -3.5 - i * 3, 1.8 + rnd(seed + i + x) * 2.6, 0.38, '#cbbd9c');
+      for (let i = 0; i < 16; i++) b.put('box', [(rnd(i + 21) - 0.5) * 17, 0.2, -4 - rnd(i + 31) * 9], [0.7, 0.45, 0.6], c, { rot: [0, rnd(i) * 3, 0.15] });
+      for (const [x, z] of [[-8.5, -9], [8.8, -11]]) palm(b, x, z, 1.3); baobab(b, 11, -20, 1);
+      return { ...std, era: 'africa', box: [4, 99, 99], crowd: { hx: 3.7, z0: -2.4, z1: -11 }, view: [[6, 5.4, 12], [0, 2.4, -13]] };
+    }
+    case 'zimbabwe': {
+      ground(b, '#c2a868', 'sand'); hills(b, '#8a9a5b');
+      for (let i = 0; i < 17; i++) { const a = -1.3 + (i / 16) * 2.6; if (Math.abs(i - 8) < 1) continue; b.put('box', [Math.sin(a) * 11, 2.6, -4 - Math.cos(a) * 11], [1.95, 5.2, 1.3], i % 2 ? '#a79c86' : '#b0a58e', { rot: [0, -a, 0], pat: 'brick' }); }
+      b.put('cone', [4.2, 5.4, -10.5], [4, 10.8, 4], '#b3a890', { pat: 'brick' });
+      for (const [x, z] of [[-13, -20], [13, -21], [1, -26]]) acacia(b, x, z, 1.4);
+      for (let i = 0; i < 6; i++) b.put('ball', [-9 + i * 3.4, 0.4, -20], [3.5, 3 + rnd(i) * 3, 3], '#9b927f');
+      return { ...std, era: 'africa', box: [6, 99, 99], crowd: { hx: 4.4, z0: -2.4, z1: -8.5 }, view: [[6.5, 6.5, 12], [0, 2.4, -10]] };
+    }
     case 'cave': {
       ground(b, '#7a6a5a', 'cobble');
       for (let i = 0; i < 34; i++) { const a = -1.75 + (i / 33) * 3.5, r = 9 + rnd(seed + i) * 2; b.put('ball', [Math.sin(a) * r, 1 + rnd(i) * 4, 1 - Math.cos(a) * r], [5, 7, 4.5], pick(['#6b5a4b', '#5d4e42', '#786655'], i)); }
@@ -190,11 +259,11 @@ export const ship = (b: Brush, t: number) => {
   b.put('cyl', [4.9, 1.1, 0], [0.13, 2.4, 0.13], '#5b3a22', { rot: [0, 0, -1.1] });
 };
 
-export const PROPS = ['table', 'chair', 'throne', 'barrel', 'crate', 'bed', 'chest', 'candles', 'fire', 'tree', 'pine', 'rock', 'cart', 'ship', 'tent', 'cross', 'bell', 'statue', 'well', 'books', 'gold', 'cannon', 'house', 'tower', 'hay', 'gears', 'globe', 'sarcophagus', 'banner', 'map', 'telescope', 'pot', 'rat', 'column', 'skull', 'cake', 'computer', 'rocket', 'planet', 'coffin', 'loom', 'letter', 'lantern'] as const;
+export const PROPS = ['table', 'chair', 'throne', 'barrel', 'crate', 'bed', 'chest', 'candles', 'fire', 'tree', 'pine', 'rock', 'cart', 'ship', 'tent', 'cross', 'bell', 'statue', 'well', 'books', 'gold', 'cannon', 'house', 'tower', 'hay', 'gears', 'globe', 'sarcophagus', 'banner', 'map', 'telescope', 'pot', 'rat', 'column', 'skull', 'cake', 'computer', 'rocket', 'planet', 'coffin', 'loom', 'letter', 'lantern', 'hut', 'baobab', 'palm', 'acacia', 'dhow', 'drum', 'ivory'] as const;
 export type PropName = (typeof PROPS)[number];
 
 /** Approximate height of a prop, for framing. */
-export const PROP_H: Partial<Record<PropName, number>> = { table: 0.9, chair: 1.1, throne: 2, tree: 3.4, pine: 4, ship: 7, tent: 2.4, bell: 2.6, statue: 3, well: 2.2, house: 6, tower: 8, rocket: 5, planet: 3, map: 1.8, banner: 3, column: 4, rat: 0.35, letter: 1, skull: 0.5, books: 0.6, gold: 0.7, cannon: 1, gears: 1.6, globe: 1.3, telescope: 1.6, candles: 1.4, lantern: 0.6, cross: 2 };
+export const PROP_H: Partial<Record<PropName, number>> = { hut: 4, baobab: 6.5, palm: 5, acacia: 3.4, dhow: 5.4, drum: 1.1, ivory: 1.2, table: 0.9, chair: 1.1, throne: 2, tree: 3.4, pine: 4, ship: 7, tent: 2.4, bell: 2.6, statue: 3, well: 2.2, house: 6, tower: 8, rocket: 5, planet: 3, map: 1.8, banner: 3, column: 4, rat: 0.35, letter: 1, skull: 0.5, books: 0.6, gold: 0.7, cannon: 1, gears: 1.6, globe: 1.3, telescope: 1.6, candles: 1.4, lantern: 0.6, cross: 2 };
 
 /** Draws a prop with its base on the ground; returns a light position if it burns. */
 export const prop = (b: Brush, kind: PropName, x: number, y: number, z: number, face: number, t: number, s: number): P3 | null => {
@@ -232,6 +301,13 @@ export const prop = (b: Brush, kind: PropName, x: number, y: number, z: number, 
     case 'map': b.put('box', [0, 0.95, 0], [2.4, 1.6, 0.05], '#ecd9a8').put('ball', [-0.5, 1.1, 0.03], [0.8, 0.6, 0.03], '#b7c07a', { line: 0.6 }).put('ball', [0.5, 0.8, 0.03], [0.9, 0.55, 0.03], '#b7c07a', { line: 0.6 }); for (let i = 0; i < 8; i++) b.put('box', [-0.6 + i * 0.16, 1.05 - Math.sin(i * 0.45) * 0.2, 0.05], [0.1, 0.035, 0.02], '#b8232f', { rot: [0, 0, -0.3], line: 0 }); for (const k of [-1, 1]) b.put('cyl', [k * 1.22, 0.95, 0], [0.13, 1.8, 0.13], WOOD); break;
     case 'telescope': for (const a of [0, 2.1, 4.2]) b.put('cyl', [Math.sin(a) * 0.3, 0.55, Math.cos(a) * 0.3], [0.07, 1.2, 0.07], DARK, { rot: [-Math.cos(a) * 0.5, 0, Math.sin(a) * 0.5] }); b.put('cyl', [0, 1.35, 0], [0.24, 1.5, 0.24], '#b98a35', { rot: [0, 0, -1] }).put('cyl', [0.6, 1.74, 0], [0.32, 0.4, 0.32], '#8a5d2a', { rot: [0, 0, -1] }); break;
     case 'pot': b.put('ball', [0, 0.35, 0], [0.66, 0.7, 0.66], '#b8683c').put('cyl', [0, 0.7, 0], [0.4, 0.16, 0.4], '#b8683c').put('cyl', [0, 0.42, 0], [0.69, 0.07, 0.69], '#efe5cf', { line: 0 }); break;
+    case 'hut': hut(b); break;
+    case 'baobab': baobab(b, 0, 0, 1); break;
+    case 'palm': palm(b, 0, 0, 1.2); break;
+    case 'acacia': acacia(b, 0, 0, 1); break;
+    case 'dhow': b.move(0, Math.sin(t * 1.3) * 0.07, 0).turn(Math.sin(t * 1.1) * 0.04, 0, 0); dhow(b, t); break;
+    case 'drum': b.put('cyl', [0, 0.5, 0], [0.66, 1, 0.66], '#8a4a2a').put('cyl', [0, 1.01, 0], [0.72, 0.08, 0.72], '#f0e2c4').put('cyl', [0, 0.12, 0], [0.7, 0.1, 0.7], '#e0b03c', { line: 0.4 }); for (let i = 0; i < 6; i++) { const q = i * 1.047; b.put('box', [Math.sin(q) * 0.34, 0.55, Math.cos(q) * 0.34], [0.05, 0.8, 0.04], '#f0e2c4', { rot: [0, q, (i % 2 ? 1 : -1) * 0.2], line: 0 }); } break;
+    case 'ivory': for (const [k, q] of [[-0.3, 0.5], [0.05, 0.3], [0.4, 0.6]]) for (let i = 0; i < 5; i++) b.put('ball', [k + Math.sin(i * 0.3) * q, 0.14 + i * 0.24, k * 0.3], [0.24 - i * 0.035, 0.36, 0.24 - i * 0.035], '#f4ead2', { rot: [0, 0, -i * 0.12], line: 0.5 }); break;
     case 'rat': { const g = Math.sin(t * 14) * 0.02; b.put('ball', [0, 0.17 + g, 0], [0.26, 0.26, 0.46], '#6b625a').put('ball', [0, 0.19 + g, 0.27], [0.18, 0.17, 0.24], '#6b625a').put('ball', [0, 0.18 + g, 0.4], [0.05, 0.05, 0.05], '#e09a9a'); for (const k of [-1, 1]) b.put('ball', [k * 0.09, 0.3 + g, 0.21], [0.11, 0.12, 0.04], '#c98f8a').put('ball', [k * 0.06, 0.23 + g, 0.35], [0.035, 0.04, 0.03], '#17110d', { line: 0 }); for (let i = 0; i < 6; i++) b.put('ball', [Math.sin(t * 6 + i) * 0.03 * i, 0.1, -0.24 - i * 0.075], [0.05, 0.05, 0.1], '#c98f8a', { line: 0.5 }); break; }
     case 'column': pillar(b, 0, 0, 3.8, 0.36, '#f4ecd6'); break;
     case 'skull': b.put('ball', [0, 0.32, 0], [0.5, 0.48, 0.54], '#f1ead8').put('box', [0, 0.1, 0.09], [0.28, 0.17, 0.3], '#f1ead8'); for (const k of [-1, 1]) b.put('ball', [k * 0.11, 0.29, 0.23], [0.15, 0.16, 0.1], '#241a14', { line: 0 }); b.put('cone', [0, 0.19, 0.27], [0.08, 0.09, 0.05], '#241a14', { line: 0 }); break;
