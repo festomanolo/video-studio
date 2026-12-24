@@ -4,7 +4,7 @@
  * from the frame number, so the parallel render tabs agree. Pieces: src/toon/{brush,actors,world}.ts.
  */
 import React, { useEffect, useLayoutEffect, useMemo } from 'react';
-import { AbsoluteFill, useVideoConfig } from 'remotion';
+import { AbsoluteFill, Img, staticFile, useVideoConfig } from 'remotion';
 import { ThreeCanvas } from '@remotion/three';
 import { useThree } from '@react-three/fiber';
 import * as THREE from 'three';
@@ -27,8 +27,8 @@ const SKY: Record<string, { top: string; low: string; sun: string; sunI: number;
   grey: { top: '#8d989e', low: '#cfd2c8', sun: '#e9ecec', sunI: 1.8, amb: '#b7c2c9', ambI: 2.48, dir: [3, 10, 6] },
   indoor: { top: '#3a2a20', low: '#5a4030', sun: '#ffdba8', sunI: 2, amb: '#c9b6a6', ambI: 2.09, dir: [3.4, 6, 7] },
 };
-const SET_ALIAS: Record<string, SetName> = { palace: 'hall', throne: 'hall', cathedral: 'church', village: 'street', town: 'street', market: 'street', battlefield: 'field', camp: 'camp', house: 'room', bedroom: 'room', inn: 'tavern', ocean: 'sea', ship: 'sea', port: 'harbor', egypt: 'desert', pyramid: 'desert', rome: 'temple', greece: 'temple', snow: 'ice', arctic: 'ice', mine: 'cave', tomb: 'cave', workshop: 'lab', skyline: 'city' };
-const SETS: SetName[] = ['gate', 'castle', 'street', 'room', 'hall', 'church', 'field', 'forest', 'city', 'sea', 'harbor', 'desert', 'temple', 'ice', 'cave', 'camp', 'tavern', 'lab'];
+const SET_ALIAS: Record<string, SetName> = { stonetown: 'pwani', ruins: 'magofu', homestead: 'kijiji', palace: 'hall', throne: 'hall', cathedral: 'church', village: 'street', town: 'street', market: 'street', battlefield: 'field', camp: 'camp', house: 'room', bedroom: 'room', inn: 'tavern', ocean: 'sea', ship: 'sea', port: 'harbor', egypt: 'desert', pyramid: 'desert', rome: 'temple', greece: 'temple', snow: 'ice', arctic: 'ice', mine: 'cave', tomb: 'cave', workshop: 'lab', skyline: 'city' };
+const SETS: SetName[] = ['gate', 'castle', 'street', 'room', 'hall', 'church', 'field', 'forest', 'city', 'sea', 'harbor', 'desert', 'temple', 'ice', 'cave', 'camp', 'tavern', 'lab', 'kijiji', 'savanna', 'pwani', 'magofu', 'zimbabwe'];
 const setOf = (s?: string): SetName => (SETS.includes(s as SetName) ? (s as SetName) : SET_ALIAS[s ?? ''] ?? 'field');
 
 const ease = (x: number) => { const k = Math.min(1, Math.max(0, x)); return k * k * (3 - 2 * k); };
@@ -215,6 +215,24 @@ const Stage: React.FC<{ v: V; t: number; dur: number; shot: ToonShot; k: number;
   return null;
 };
 
+/** A framed real photograph that swings in on its cue word, over the (dimmed) cartoon, and leaves again. */
+const Photo: React.FC<{ p: NonNullable<V['photo']> }> = ({ p }) => {
+  const { layout } = useStudio();
+  const { frame, fps, dur, cueFrame } = useScene();
+  const start = Math.max(0, cueFrame(p.cue, dur * 0.35) - 3), end = Math.min(dur, start + (p.secs ?? 3.2) * fps);
+  if (!p.image || frame < start || frame > end) return null;
+  const u = layout.u, k = (frame - start) / Math.max(1, end - start);
+  const inn = ease((frame - start) / 9), out = end >= dur - 2 ? 1 : ease((end - frame) / 7), on = inn * out;
+  return (
+    <AbsoluteFill style={{ background: `rgba(24,14,8,${0.5 * on})`, alignItems: 'center' }}>
+      <div style={{ position: 'absolute', top: layout.h * (layout.vertical ? 0.17 : 0.09), opacity: on, transform: `translateY(${(1 - inn) * u * 40}px) rotate(${-2 - (1 - inn) * 9}deg) scale(${1 + 0.03 * k})`, background: '#f7efdc', padding: u * 2, paddingBottom: u * 1.6, boxShadow: `0 ${u * 2}px ${u * 6}px rgba(0,0,0,0.5)`, border: `${u * 0.5}px solid #2a211b` }}>
+        <Img src={staticFile(p.image)} style={{ display: 'block', maxWidth: layout.w * (layout.vertical ? 0.78 : 0.6), maxHeight: layout.h * (layout.vertical ? 0.4 : 0.58), minHeight: layout.h * 0.2, objectFit: 'contain' }} />
+        {p.caption && <div style={{ width: 0, minWidth: '100%', marginTop: u * 1.4, textAlign: 'center', fontFamily: '"Fraunces Variable", Georgia, serif', fontStyle: 'italic', fontWeight: 700, fontSize: u * 4, lineHeight: 1.15, color: '#2a211b' }}>{p.caption}</div>}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 export const ToonScene: React.FC<{ v: V }> = ({ v }) => {
   const { width, height } = useVideoConfig();
   const { timeline, layout } = useStudio();
@@ -239,6 +257,7 @@ export const ToonScene: React.FC<{ v: V }> = ({ v }) => {
         <Stage v={v} t={frame / fps} dur={dur / fps} shot={shots[n]} k={k} st={n} mouth={mouth} seed={seed} aspect={width / height} index={scene.index} acts={acts} moods={moods} />
       </ThreeCanvas>
       <AbsoluteFill style={{ background: 'radial-gradient(75% 75% at 50% 46%, transparent 55%, rgba(38,20,8,0.22) 100%)' }} />
+      {v.photo && <Photo p={v.photo} />}
       {v.label && (
         <div style={{ position: 'absolute', left: u * 6, top: layout.vertical ? layout.h * 0.09 : u * 7, fontFamily: '"Fraunces Variable", Georgia, serif', fontStyle: 'italic', fontWeight: 700, fontSize: u * 6.4, color: '#fff6df', opacity: lab, transform: `translateY(${(1 - lab) * u * 2}px)`, textShadow: `0 ${u * 0.3}px 0 #1a110b, 0 0 ${u * 2.4}px rgba(20,10,4,0.75)`, maxWidth: layout.w * 0.8, lineHeight: 1.05 }}>
           {v.label}
