@@ -55,7 +55,7 @@
      { "cue": "x#2", "card": "[deepteal:{x/3}] = [deepamber:2]", "set": { "thirdT.text": "{x/3}" }, "pulse": ["thirdT"] },
      { "cue": "two", "pulse": ["kg", "kgT"] }
     ] } },
-  { "say": "Three thirds make a whole, so take three. Oh! Now the scale tips.",
+  { "say": "Three thirds make a whole, so take three. Oh! The scale tips.",
    "visual": { "type": "lesson",
     "do": [
      { "cue": "take", "set": { "k": 3 }, "until": "three#2", "ease": "linear", "card": "[coral:3 ×] [deepteal:{x/3}]" },
