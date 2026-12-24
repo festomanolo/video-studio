@@ -131,7 +131,7 @@ enum Cmd {
         #[arg(long)]
         draft: bool,
     },
-    /// Search Openverse: vs search audio "lofi beat" / vs search images "server room"
+    /// Search Openverse: vs search audio "lofi beat" / vs search images "server room" / vs search commons "Mkwawa" (exact files for a toon `photo`)
     Search { kind: String, query: String },
     /// Trending topics for idea generation: Google Trends, Hacker News, top posts of subreddits
     Trends {
@@ -353,6 +353,12 @@ fn run() -> Result<()> {
         }
         Cmd::Search { kind, query } => {
             let root = util::root()?;
+            if kind == "commons" {
+                for l in realmedia::commons_list(&root.join(".cache"), &query)? {
+                    println!("{l}");
+                }
+                return Ok(());
+            }
             let kind = if kind.starts_with("im") { "images" } else { "audio" };
             for i in openverse::Client::new(&root.join(".cache"))?.search(kind, &query, "")? {
                 println!(
