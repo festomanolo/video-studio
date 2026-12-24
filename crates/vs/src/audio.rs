@@ -77,7 +77,8 @@ pub fn mouth_envelope(s: &[f32], fps: u32, frames: u32) -> Vec<u8> {
 /// Distributes the words of `text` over the voiced parts of `s` (scene-local seconds).
 /// Words are weighted by length (+ a bonus after punctuation), mapped onto the timeline of
 /// voiced 10 ms windows only, so no word lands inside a pause.
-pub fn align_words(text: &str, s: &[f32]) -> Vec<(String, f32, f32)> {
+/// Swahili numbers weigh as much as the words they are read as.
+pub fn align_words(text: &str, s: &[f32], lang: Option<&str>) -> Vec<(String, f32, f32)> {
     let words: Vec<&str> = text.split_whitespace().collect();
     if words.is_empty() {
         return vec![];
@@ -108,7 +109,7 @@ pub fn align_words(text: &str, s: &[f32]) -> Vec<(String, f32, f32)> {
     let weights: Vec<f32> = words
         .iter()
         .map(|w| {
-            let letters = w.chars().filter(|c| c.is_alphanumeric()).count().max(1) as f32;
+            let letters = crate::tts::speakable(w, lang).chars().filter(|c| c.is_alphanumeric()).count().max(1) as f32;
             letters + 1.5
         })
         .collect();
