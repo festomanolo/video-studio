@@ -165,7 +165,11 @@
      { "id": "gtT", "type": "label", "cue": "two", "repeat": 2, "x": -1.32, "y": "-0.875+2.85*i", "text": "x", "color": "teal", "size": 1 },
      { "id": "n3", "type": "label", "cue": "three", "x": -3.37, "y": 4.1, "text": "3x", "color": "teal", "size": 0.8 },
      { "id": "n2", "type": "label", "cue": "two", "x": -1.32, "y": 4.1, "text": "2x", "color": "teal", "size": 0.8 },
-     { "id": "n30", "type": "label", "cue": "thirty", "x": 2.55, "y": 4.1, "text": "30", "color": "amber", "size": 0.8 }
+     { "id": "n30", "type": "label", "cue": "thirty", "x": 2.55, "y": 4.1, "text": "30", "color": "amber", "size": 0.8 },
+     { "id": "sh", "type": "rect", "cue": "each", "repeat": 3, "x": 1.73, "y": "-1.35+1.9*i", "w": 2.46, "h": 1.9, "r": 0.15, "color": "deepteal", "width": 13 },
+     { "id": "st", "type": "rect", "cue": "each", "repeat": 2, "x": 3.78, "y": "-0.875+2.85*i", "w": 1.64, "h": 2.85, "r": 0.15, "color": "deepteal", "width": 13 },
+     { "id": "shT", "type": "label", "cue": "six#3", "repeat": 3, "x": 1.73, "y": "-1.35+1.9*i", "text": "6", "color": "amber", "size": 1 },
+     { "id": "stT", "type": "label", "cue": "six#3", "repeat": 2, "x": 3.78, "y": "-0.875+2.85*i", "text": "6", "color": "amber", "size": 1 }
     ],
     "do": [
      { "cue": "Six", "pulse": ["half", "halfT"] },
