@@ -244,3 +244,86 @@
                 "sub": "imetengenezwa maabara"
               }
             ],
+            "title": "Tafsiri Faili"
+          }
+        },
+        {
+          "say": "Je, inafanya kazi? Mwaka elfu mbili na kumi na saba, wanasayansi walihifadhi filamu fupi hivi, kisha wakaisoma tena.",
+          "visual": {
+            "items": [
+              {
+                "cue": "wanasayansi",
+                "icon": "🔬",
+                "text": "Yaniv Erlich na Dina Zielinski"
+              },
+              {
+                "cue": "filamu",
+                "icon": "🎬",
+                "text": "Filamu fupi ndani ya DNA"
+              },
+              {
+                "cue": "wakaisoma",
+                "icon": "✅",
+                "text": "Kisha ikasomwa tena"
+              }
+            ],
+            "title": "2017: Ilifanya Kazi"
+          }
+        },
+        {
+          "say": "Walisema gramu moja inaweza kubeba takriban gigabaiti milioni mia mbili na kumi na tano.",
+          "visual": {
+            "label": "milioni za gigabaiti kwa gramu moja ya DNA",
+            "sub": "Ni makadirio yaliyotolewa na wanasayansi hao",
+            "value": "215"
+          }
+        },
+        {
+          "say": "Bado huwezi kuinunua kwa ajili ya picha zako, kwa sababu ni ya polepole na ya gharama kubwa.",
+          "visual": {
+            "items": [
+              {
+                "cue": "kuinunua",
+                "icon": "🛒",
+                "text": "Bado huwezi kuinunua"
+              },
+              {
+                "cue": "polepole",
+                "icon": "🐢",
+                "text": "Bado ni ya polepole"
+              },
+              {
+                "cue": "gharama",
+                "icon": "💰",
+                "text": "Bado ni ya gharama kubwa"
+              }
+            ],
+            "title": "Kwa Nini Si Leo?"
+          }
+        },
+        {
+          "say": "Njia ya kale zaidi ya asili ya kutunza taarifa huenda ikasaidia tatizo letu jipya zaidi. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Njia Ya Kale, Tatizo Jipya"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Wanasayansi waligeuza filamu fupi kuwa herufi za DNA, zikatengenezwa maabara, kisha wakaisoma tena.\nBado ni ya polepole na ya gharama kubwa, lakini inafanya kazi.\nWewe ungependa kutunza picha gani ndani ya DNA?",
+        "hashtags": [
+          "#DNA",
+          "#teknolojia",
+          "#sayansi",
+          "#maajabu",
+          "#jifunze"
+        ],
+        "hook": "Huenda siku moja picha zako zikatunzwa ndani ya kitu kinachobeba maelekezo ya uhai."
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
