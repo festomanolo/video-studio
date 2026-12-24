@@ -48,7 +48,7 @@
      { "cue": "two", "pulse": ["kg", "kgT"] },
      { "cue": "heavy", "set": { "me.mood": "think" }, "pulse": ["me"] }
     ] } },
-  { "say": "Call the whole bag x. So x over three equals two.",
+  { "say": "Call it x. So x over three is two.",
    "visual": { "type": "lesson",
     "do": [
      { "cue": "x", "card": "whole bag = [deepteal:x]" },
