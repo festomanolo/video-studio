@@ -219,24 +219,19 @@ fn load(root: &Path, id: &str) -> Result<Video> {
 }
 
 /// "owner" when the owner's own avatar presents in the cloned voice, else "faceless".
-/// `project.json` may force it with `"publish": {"account": "owner" | "faceless"}`.
-pub fn account_of(v: &Value, film: bool) -> &'static str {
-    match v["publish"]["account"].as_str() {
-        Some("owner") => return "owner",
-        Some("faceless") => return "faceless",
-        _ => {}
+/// `project.json` may force it with `"publish": {"account": "<key of accounts in content/publish.json>"}`; the autopilot
+/// writes that for channels with a `publishAccount`. An unknown key is kept, so publishing fails instead of going elsewhere.
+pub fn account_of(v: &Value, film: bool) -> String {
+    if let Some(a) = v["publish"]["account"].as_str() {
+        return a.into();
     }
     if film {
-        return "faceless";
+        return "faceless".into();
     }
     let style = v["avatar"]["style"].as_str().unwrap_or("");
     let avatar = style != "none" && (v["mode"].as_str().unwrap_or("explainer") == "explainer" || (v["avatar"].is_object() && !style.is_empty()));
     let clone = v["voice"]["engine"].as_str().is_none_or(|e| e != "kokoro");
-    if avatar && clone {
-        "owner"
-    } else {
-        "faceless"
-    }
+    if avatar && clone { "owner" } else { "faceless" }.into()
 }
 
 fn calendar_item(root: &Path, id: &str) -> Option<Value> {
@@ -265,6 +260,12 @@ fn peaks(cfg: &Value, platform: &str, weekend: bool) -> Vec<(f64, f64, f64)> {
 /// How good it is to post at this local hour: the strongest nearby peak.
 fn weight(hour: f64, pk: &[(f64, f64, f64)]) -> f64 {
     pk.iter().map(|(h, w, sd)| w * (-0.5 * ((hour - h) / sd).powi(2)).exp()).fold(0.0, f64::max)
+}
+
+/// An account with `keepSlots` posts at the calendar's own date and time (a series stays in order, never more a
+/// day than planned). None: not such an account, no calendar item, or the time has already passed.
+fn planned_slot(account: &Value, earliest: f64, preferred: Option<f64>) -> Option<f64> {
+    preferred.filter(|p| account["keepSlots"] == true && *p >= earliest)
 }
 
 /// The best free moment in [earliest, earliest + horizon] for `platform`, on a 15-minute grid.
@@ -410,7 +411,7 @@ pub fn enqueue(root: &Path, id: &str, force: bool) -> Result<()> {
 // ---------------------------------------------------------------- publishing
 
 /// Everything one video needs, composed once; platforms pick from it.
-fn compose_for(root: &Path, v: &Video, cfg: &Value, account: &'static str) -> social::Composed {
+fn compose_for(root: &Path, v: &Video, cfg: &Value, account: &str) -> social::Composed {
     let acc = &cfg["accounts"][account];
     let item = calendar_item(root, &v.id);
     let credits = std::fs::read_to_string(v.dir.join("credits.txt")).unwrap_or_default();
@@ -437,6 +438,7 @@ fn compose_for(root: &Path, v: &Video, cfg: &Value, account: &'static str) -> so
     let input = social::Input {
         id: &v.id,
         account,
+        lang: acc["language"].as_str().unwrap_or("en"),
         handle: &handle,
         promise: &promise,
         topic: topic.as_deref(),
@@ -641,6 +643,7 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
     let cfg = config(root);
     let v = load(root, id)?;
     let account = account_of(&v.project, v.film);
+    let account = account.as_str();
     let acc = &cfg["accounts"][account];
     let targets = acc["targets"].as_array().cloned().unwrap_or_default();
     anyhow::ensure!(!targets.is_empty(), "no targets for account {account} in {CONFIG}");
@@ -731,7 +734,10 @@ pub fn publish_one(root: &Path, id: &str, dry: bool) -> Result<Value> {
                 }
                 None => match prior["date"].as_str().and_then(parse_iso).filter(|_| replacing) {
                     Some(d) => d,
-                    None => best_slot(&cfg, &platform, t0 + lead, &occupied, preferred),
+                    None => match planned_slot(&cfg["accounts"][account], t0 + lead, preferred) {
+                        Some(d) => d,
+                        None => best_slot(&cfg, &platform, t0 + lead, &occupied, preferred),
+                    },
                 },
             };
             let composed = match var {
@@ -917,11 +923,13 @@ pub fn sweep(root: &Path) {
                 let err = s["error"].as_str().map(String::from).filter(|_| ready);
                 let msg = err.unwrap_or_else(|| match &outcome { Err(e) => format!("{e:#}"), Ok(_) => String::new() });
                 let outage = msg.contains("AutoPost") && (msg.contains("Connection") || msg.contains("refused") || msg.contains("dns") || msg.contains("timed out"));
-                let attempts = s["attempts"].as_u64().unwrap_or(0) + u64::from(ready && !outage);
+                // an account that is not connected yet keeps its finished videos waiting (30 days) instead of burning attempts
+                let unconnected = msg.contains("is not connected");
+                let attempts = s["attempts"].as_u64().unwrap_or(0) + u64::from(ready && !outage && !unconnected);
                 s["attempts"] = json!(attempts);
                 s["error"] = json!(msg);
                 let age_h = (now() - s["queuedAt"].as_f64().unwrap_or(now())) / 3600.0;
-                if attempts >= cfg["maxAttempts"].as_u64().unwrap_or(12) || age_h > 72.0 {
+                if attempts >= cfg["maxAttempts"].as_u64().unwrap_or(12) || age_h > if unconnected { 720.0 } else { 72.0 } {
                     s["status"] = json!("failed");
                 } else {
                     s["status"] = json!("retry");
@@ -996,8 +1004,12 @@ pub fn api_post(root: &Path, parts: &[&str], b: &Value) -> Result<Value> {
 // ---------------------------------------------------------------- library folders
 
 /// Library folder for an account: `output/festomanolo` (own avatar + cloned voice) or `output/general`.
-fn shelf_of(account: &str) -> &'static str {
-    if account == "owner" { "festomanolo" } else { "general" }
+fn shelf_of(account: &str) -> &str {
+    match account {
+        "owner" => "festomanolo",
+        "faceless" => "general",
+        a => a,
+    }
 }
 
 fn link_or_copy(from: &Path, to: &Path) {
@@ -1022,12 +1034,17 @@ pub fn shelve(root: &Path, id: &str) -> Option<PathBuf> {
         return None;
     }
     let account = account_of(&v.project, v.film);
-    let dest = root.join("output").join(shelf_of(account)).join(id);
+    if !safe_id(&account) {
+        return None;
+    }
+    let dest = root.join("output").join(shelf_of(&account)).join(id);
     std::fs::create_dir_all(&dest).ok()?;
     // a video that changed account leaves the other shelf
-    let other = root.join("output").join(shelf_of(if account == "owner" { "faceless" } else { "owner" })).join(id);
-    if other.is_dir() {
-        let _ = std::fs::remove_dir_all(&other);
+    for a in ["owner", "faceless"].iter().filter(|a| **a != account) {
+        let other = root.join("output").join(shelf_of(a)).join(id);
+        if other.is_dir() {
+            let _ = std::fs::remove_dir_all(&other);
+        }
     }
     let out = v.dir.join("out");
     for name in [format!("{id}.mp4"), format!("{id}.srt"), format!("{id}-card.jpg"), format!("{id}-cover.jpg"), format!("{id}-thumb.jpg")] {
@@ -1045,7 +1062,7 @@ pub fn shelve(root: &Path, id: &str) -> Option<PathBuf> {
     Some(dest)
 }
 
-pub fn shelve_all(root: &Path) -> Vec<(String, &'static str, PathBuf)> {
+pub fn shelve_all(root: &Path) -> Vec<(String, String, PathBuf)> {
     let mut ids = Vec::new();
     for sub in ["projects", "films"] {
         if let Ok(rd) = std::fs::read_dir(root.join(sub)) {
@@ -1057,7 +1074,7 @@ pub fn shelve_all(root: &Path) -> Vec<(String, &'static str, PathBuf)> {
     ids.into_iter()
         .filter_map(|id| {
             let d = shelve(root, &id)?;
-            let shelf = if d.to_string_lossy().contains("/festomanolo/") { "festomanolo" } else { "general" };
+            let shelf = d.parent().and_then(|p| p.file_name()).map(|n| n.to_string_lossy().to_string()).unwrap_or_default();
             Some((id, shelf, d))
         })
         .collect()
@@ -1156,6 +1173,15 @@ mod tests {
     }
 
     #[test]
+    fn keep_slots_posts_at_the_planned_time() {
+        let keep = json!({ "keepSlots": true });
+        assert_eq!(planned_slot(&keep, 100.0, Some(900.0)), Some(900.0));
+        assert_eq!(planned_slot(&keep, 1000.0, Some(900.0)), None);
+        assert_eq!(planned_slot(&json!({}), 100.0, Some(900.0)), None);
+        assert_eq!(planned_slot(&keep, 100.0, None), None);
+    }
+
+    #[test]
     fn calendar_slot_breaks_ties() {
         let c = cfg();
         let from = parse_iso("2026-11-27T20:00:00Z").unwrap();
@@ -1176,6 +1202,8 @@ mod tests {
         assert_eq!(account_of(&json!({ "mode": "trend" }), false), "faceless");
         assert_eq!(account_of(&json!({}), true), "faceless");
         assert_eq!(account_of(&json!({ "mode": "trend", "publish": { "account": "owner" } }), false), "owner");
+        // a channel's own account is never mapped to another one, not even when it is missing from the config
+        assert_eq!(account_of(&json!({ "mode": "trend", "publish": { "account": "street" } }), false), "street");
     }
 
     #[test]
