@@ -5,7 +5,7 @@
  "avatar": { "style": "none" },
  "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
  "publish": { "skip": true },
- "caption": "Keep the scale level, multiply every part, and the fractions in an equation are gone.",
+ "caption": "Keep the scale level, multiply every part by the right number, and the fractions in an equation are gone.",
  "lesson": {
   "title": "Equations with fractions: multiply every part",
   "cover": 56,
