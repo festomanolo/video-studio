@@ -146,7 +146,7 @@ pub fn build(target: &str, engine: Engine, jobs: usize, offline: bool) -> Result
                     narration.resize(at + b.len(), 0.0);
                 }
                 narration[at..at + b.len()].iter_mut().zip(b).for_each(|(d, s)| *d += s);
-                for (w, a, e) in audio::align_words(spec.say.as_deref().unwrap_or(""), b) {
+                for (w, a, e) in audio::align_words(spec.say.as_deref().unwrap_or(""), b, project.voice.lang.as_deref()) {
                     words.push(Word { text: w, start: ss + a, end: ss + e, scene: i });
                 }
                 (Some(ss), Some(se), se + TAIL)
@@ -238,7 +238,10 @@ pub fn build(target: &str, engine: Engine, jobs: usize, offline: bool) -> Result
             } else {
                 None
             };
-            file.map(|f| MusicTrack { src: rel(&paths, &f), volume: m.volume })
+            file.map(|f| {
+                let level = m.under.and_then(|u| util::loudness(&f).map(|l| bed_volume(l, u)));
+                MusicTrack { src: rel(&paths, &f), volume: level.unwrap_or(m.volume) }
+            })
         }
         None => None,
     };
@@ -338,6 +341,12 @@ fn rel(paths: &Paths, f: &Path) -> String {
     format!("{}/{}", paths.public_rel, f.file_name().unwrap().to_string_lossy())
 }
 
+/// Volume that puts a track of `lufs` loudness `under` dB below the -14 LUFS narration. Video.tsx plays the bed
+/// at 0.6 of its volume while the narrator speaks.
+fn bed_volume(lufs: f32, under: f32) -> f32 {
+    (10f32.powf((-14.0 - under.clamp(8.0, 40.0) - lufs) / 20.0) / 0.6).clamp(0.01, 1.0)
+}
+
 /// Any `"imageQuery": "..."` inside a visual becomes `"image": "p/<id>/img-N.jpg"`: a real photo from
 /// Wikimedia Commons when one is free to use, otherwise Openverse.
 fn resolve_images(v: &mut Value, ov: Option<&openverse::Client>, aspect: &str, paths: &Paths, credits: &mut Vec<Credit>, n: &mut usize) {
@@ -354,6 +363,18 @@ fn resolve_images(v: &mut Value, ov: Option<&openverse::Client>, aspect: &str, p
                         credits.push(c);
                         map.insert("image".into(), Value::String(rel(paths, &p)));
                     }
+                }
+            }
+            // A toon scene's `photo` names one exact Commons file: a wrong picture is worse than none, so no fallback.
+            if let Some(Value::String(f)) = map.get("commons").cloned() {
+                *n += 1;
+                let found = f.starts_with("File:").then(|| crate::realmedia::commons_photo(&paths.cache, &f, &paths.public_dir, &format!("img-{n}"), &Default::default())).flatten();
+                match found {
+                    Some((p, c, _, _)) => {
+                        credits.push(c);
+                        map.insert("image".into(), Value::String(rel(paths, &p)));
+                    }
+                    None => log(format!("photo {f:?} skipped: not a free Commons file of 600 px or more")),
                 }
             }
             for (_, child) in map.iter_mut() {
@@ -611,6 +632,13 @@ fn write_srt(paths: &Paths, out: &Path) -> Result<bool> {
 #[cfg(test)]
 mod tests {
     use super::subtitle_text;
+
+    #[test]
+    fn music_bed_sits_under_the_voice() {
+        assert!((super::bed_volume(-14.0, 16.0) - 0.264).abs() < 0.002);
+        assert!(super::bed_volume(-30.0, 16.0) > super::bed_volume(-14.0, 16.0));
+        assert_eq!(super::bed_volume(-60.0, 16.0), 1.0);
+    }
 
     #[test]
     fn spelled_letters_become_acronyms() {
