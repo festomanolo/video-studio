@@ -203,7 +203,7 @@
      { "cue": "five", "card": "[deepteal:{x/2}] + [deepteal:{x/3}] = [deepamber:500]" },
      { "cue": "six", "card": "[deepteal:x] = [deepamber:600]", "set": { "me.mood": "happy" }, "pulse": ["me"] }
     ] } },
-  { "say": "Fractions in the way? Multiply every part, and they are gone.",
+  { "say": "Fractions in the way? Multiply every part by the right number, and they are gone.",
    "visual": { "type": "lesson",
     "do": [
      { "cue": "Fractions", "card": "[deepteal:{x/2}] + [deepteal:{x/3}] = [deepamber:500]", "pulse": ["lunchT", "busT"] },
