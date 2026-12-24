@@ -117,7 +117,11 @@
      { "id": "sum", "type": "label", "cue": "four", "x": 1.9, "y": 1.2, "text": "4", "color": "amber", "size": 0.9 }
     ],
     "do": [
-     { "cue": "Take", "pulse": ["one", "oneT", "off", "offT"] },
+     { "cue": "one", "hide": ["miss"], "pulse": ["one", "oneT"] },
+     { "cue": "double", "set": { "c": 2, "tip": 0 }, "over": 0.6, "card": "[deepteal:x] + [deepamber:2] = [deepamber:6]" },
+     { "cue": "Every", "pulse": ["half", "halfT", "one", "oneT", "keep", "keepT", "off", "offT"] },
+     { "cue": "Level", "set": { "me.mood": "happy" }, "pulse": ["me"], "sfx": "chime" },
+     { "cue": "take", "pulse": ["one", "oneT", "off", "offT"] },
      { "cue": "both", "hide": ["one", "oneT", "off", "offT"], "sfx": "swoosh-soft" },
      { "cue": "x", "hide": ["half", "halfT"], "card": "[deepteal:x] = [deepamber:4]" }
     ] } },
