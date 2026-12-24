@@ -157,7 +157,7 @@ impl Default for VoiceSettings {
 #[derive(Debug, Clone, Deserialize, Serialize)]
 #[serde(rename_all = "camelCase")]
 pub struct MusicSpec {
-    /// Openverse audio search, e.g. "lofi chill beat".
+    /// Openverse audio search, e.g. "lofi chill beat", or one exact track: "id:<openverse id>".
     #[serde(default)]
     pub query: Option<String>,
     /// Or a local file (absolute, or relative to the project folder).
@@ -165,6 +165,10 @@ pub struct MusicSpec {
     pub file: Option<String>,
     #[serde(default = "default_music_volume")]
     pub volume: f32,
+    /// Loudness-matched bed: this many dB below the narrator while they speak, whatever the track's own level
+    /// (replaces `volume`; 16 = clearly there, 22 = faint).
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub under: Option<f32>,
 }
 
 fn default_music_volume() -> f32 {
