@@ -148,3 +148,78 @@
     ],
     "do": [
      { "cue": "Half", "card": "[deepteal:{x/2}]", "pulse": ["half", "halfT"] },
+     { "cue": "third", "card": "[deepteal:{x/2}] + [deepteal:{x/3}]", "pulse": ["third", "thirdT"] },
+     { "cue": "five", "card": "[deepteal:{x/2}] + [deepteal:{x/3}] = [deepamber:5]", "pulse": ["ones", "onesT"] },
+     { "cue": "Which", "set": { "me.mood": "think" }, "pulse": ["me"] }
+    ] } },
+  { "say": "Two and three both go into six. So multiply every part by six.",
+   "visual": { "type": "lesson",
+    "do": [
+     { "cue": "Two", "pulse": ["halfT"] },
+     { "cue": "three", "pulse": ["thirdT"] },
+     { "cue": "six", "card": "[coral:× 6]", "set": { "me.mood": "happy" } },
+     { "cue": "multiply", "set": { "k": 6 }, "until": "six#2", "ease": "linear", "card": "[coral:{{round(k)}} ×] ([deepteal:{x/2}] + [deepteal:{x/3}]) = [coral:{{round(k)}} ×] [deepamber:5]" }
+    ] } },
+  { "say": "Six halves make three x. Six thirds make two x. That is five x, and it equals thirty.",
+   "visual": { "type": "lesson",
+    "objects": [
+     { "id": "gh", "type": "rect", "cue": "three", "repeat": 3, "x": -3.37, "y": "-1.35+1.9*i", "w": 2.46, "h": 1.9, "r": 0.15, "fill": "softteal", "width": 9 },
+     { "id": "ghT", "type": "label", "cue": "three", "repeat": 3, "x": -3.37, "y": "-1.35+1.9*i", "text": "x", "color": "teal", "size": 1 },
+     { "id": "gt", "type": "rect", "cue": "two", "repeat": 2, "x": -1.32, "y": "-0.875+2.85*i", "w": 1.64, "h": 2.85, "r": 0.15, "fill": "softteal", "width": 9 },
+     { "id": "gtT", "type": "label", "cue": "two", "repeat": 2, "x": -1.32, "y": "-0.875+2.85*i", "text": "x", "color": "teal", "size": 1 },
+     { "id": "n3", "type": "label", "cue": "three", "x": -3.37, "y": 4.1, "text": "3x", "color": "teal", "size": 0.8 },
+     { "id": "n2", "type": "label", "cue": "two", "x": -1.32, "y": 4.1, "text": "2x", "color": "teal", "size": 0.8 },
+     { "id": "n30", "type": "label", "cue": "thirty", "x": 2.55, "y": 4.1, "text": "30", "color": "amber", "size": 0.8 }
+    ],
+    "do": [
+     { "cue": "Six", "pulse": ["half", "halfT"] },
+     { "cue": "three", "hide": ["half", "halfT"], "card": "[deepteal:3x]" },
+     { "cue": "Six#2", "pulse": ["third", "thirdT"] },
+     { "cue": "two", "hide": ["third", "thirdT"], "card": "[deepteal:3x] + [deepteal:2x]" },
+     { "cue": "five", "card": "[deepteal:5x]", "pulse": ["ghT", "gtT"] },
+     { "cue": "thirty", "card": "[deepteal:5x] = [deepamber:30]" }
+    ] } },
+  { "say": "Share thirty between five. Each x is six!",
+   "visual": { "type": "lesson",
+    "objects": [
+     { "id": "sh", "type": "rect", "cue": "five", "repeat": 3, "x": 1.73, "y": "-1.35+1.9*i", "w": 2.46, "h": 1.9, "r": 0.15, "color": "deepteal", "width": 13 },
+     { "id": "st", "type": "rect", "cue": "five", "repeat": 2, "x": 3.78, "y": "-0.875+2.85*i", "w": 1.64, "h": 2.85, "r": 0.15, "color": "deepteal", "width": 13 },
+     { "id": "shT", "type": "label", "cue": "six", "repeat": 3, "x": 1.73, "y": "-1.35+1.9*i", "text": "6", "color": "amber", "size": 1 },
+     { "id": "stT", "type": "label", "cue": "six", "repeat": 2, "x": 3.78, "y": "-0.875+2.85*i", "text": "6", "color": "amber", "size": 1 }
+    ],
+    "do": [
+     { "cue": "Share", "card": "[deepteal:x] = [deepamber:30] ÷ 5", "pulse": ["n30"] },
+     { "cue": "Each", "pulse": ["ghT", "gtT"] },
+     { "cue": "six", "hide": ["onesT"], "card": "[deepteal:x] = [deepamber:6]", "pulse": ["me"], "sfx": "chime" }
+    ] } },
+  { "say": "Say half your money buys lunch, and a third pays the bus. That is five hundred shillings. So you had six hundred!",
+   "visual": { "type": "lesson", "clear": true, "card": "my money = [deepteal:x]",
+    "objects": [
+     { "id": "bar", "type": "rect", "x": 0, "y": 0.6, "w": 9, "h": 1.6, "r": 0, "fill": "softteal" },
+     { "id": "lunch", "type": "rect", "cue": "half", "x": -2.25, "y": 0.6, "w": 4.5, "h": 1.6, "r": 0, "fill": "softcoral" },
+     { "id": "lunchT", "type": "label", "cue": "lunch", "x": -2.25, "y": 2, "text": "lunch {x/2}", "color": "softcoral", "size": 0.65 },
+     { "id": "mango", "type": "prop", "kind": "mango", "cue": "lunch", "x": -2.25, "y": 3.5, "size": 1.1 },
+     { "id": "bus", "type": "rect", "cue": "third", "x": 1.5, "y": 0.6, "w": 3, "h": 1.6, "r": 0, "fill": "softblue" },
+     { "id": "busT", "type": "label", "cue": "bus", "x": 1.5, "y": 2, "text": "bus {x/3}", "color": "softblue", "size": 0.65 },
+     { "id": "cuts", "type": "rect", "cue": "shillings", "repeat": 5, "x": "-3.75+1.5*i", "y": 0.6, "w": 1.5, "h": 1.6, "r": 0, "width": 4 },
+     { "id": "cutsT", "type": "label", "cue": "shillings", "repeat": 5, "x": "-3.75+1.5*i", "y": 0.6, "text": "100", "color": "amber", "size": 0.5 },
+     { "id": "a5", "type": "line", "cue": "five", "x1": -4.5, "y1": -0.7, "x2": 3, "y2": -0.7, "head": "both", "width": 8 },
+     { "id": "a5T", "type": "label", "cue": "five", "x": -0.75, "y": -1.35, "text": "500", "color": "amber", "size": 0.75 },
+     { "id": "lastT", "type": "label", "cue": "six", "x": 3.75, "y": 0.6, "text": "100", "color": "amber", "size": 0.5 },
+     { "id": "a6", "type": "line", "cue": "six", "x1": -4.5, "y1": -2.4, "x2": 4.5, "y2": -2.4, "head": "both", "width": 8, "color": "deepteal" },
+     { "id": "a6T", "type": "label", "cue": "six", "x": 0, "y": -3.2, "text": "x = 600", "color": "teal", "size": 0.95 },
+     { "id": "me", "type": "mascot", "x": 3.75, "y": 1.45, "size": 0.95 }
+    ],
+    "do": [
+     { "cue": "five", "card": "[deepteal:{x/2}] + [deepteal:{x/3}] = [deepamber:500]" },
+     { "cue": "six", "card": "[deepteal:x] = [deepamber:600]", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+    ] } },
+  { "say": "Fractions in the way? Multiply every part, and they are gone.",
+   "visual": { "type": "lesson",
+    "do": [
+     { "cue": "Fractions", "card": "[deepteal:{x/2}] + [deepteal:{x/3}] = [deepamber:500]", "pulse": ["lunchT", "busT"] },
+     { "cue": "Multiply", "card": "multiply [coral:every] part" },
+     { "cue": "gone", "card": "[deepteal:3x] + [deepteal:2x] = [deepamber:3000]", "pulse": ["me", "a6T"] }
+    ] } }
+ ]
+}
