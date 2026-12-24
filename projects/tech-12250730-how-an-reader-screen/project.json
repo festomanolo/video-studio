@@ -79,3 +79,85 @@
         "type": "bullets"
       }
     },
+    {
+      "say": "Because they're opposites, a small electric push lifts one colour and sinks the other.",
+      "visual": {
+        "bgQuery": "e-ink display",
+        "nodes": [
+          {
+            "cue": "electric",
+            "id": "push",
+            "label": "Small Electric Push"
+          },
+          {
+            "cue": "lifts",
+            "id": "up",
+            "label": "One Colour Rises",
+            "sub": "this is what you see"
+          },
+          {
+            "cue": "sinks",
+            "id": "down",
+            "label": "The Other Sinks",
+            "sub": "hidden below"
+          }
+        ],
+        "title": "One Push, Two Directions",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Together they form letters, lit by your room's light, just like paper.",
+      "visual": {
+        "bgQuery": "open book",
+        "nodes": [
+          {
+            "cue": "letters",
+            "id": "letters",
+            "label": "Specks Form Letters"
+          },
+          {
+            "cue": "light",
+            "id": "light",
+            "label": "Room Light Bounces Off"
+          },
+          {
+            "cue": "paper",
+            "id": "paper",
+            "label": "It Looks Like Paper"
+          }
+        ],
+        "title": "Why It Looks Like Paper",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "And power? It's mainly used when the page changes, so many e-readers last weeks.",
+      "visual": {
+        "bgQuery": "e-book reader",
+        "label": "on one charge, for many e-readers",
+        "sub": "Power is used mainly when the page changes",
+        "type": "stat",
+        "value": "Weeks"
+      }
+    },
+    {
+      "say": "Every page you turn, a tiny crowd moves for you. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "person reading",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "A Tiny Crowd Moves For You",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Tiny capsules hold black and white specks, and a small electric push decides which colour you see.\nRoom light does the rest, just like on paper.\nDo you prefer reading on paper or on a screen?",
+    "card": {
+      "bottom": "A small electric push lifts one colour and sinks the other to form letters.",
+      "top": "Your e-reader page is made of tiny moving specks of ink"
+    },
+    "hashtags": [
+      "#ereader",
+      "#eink",
+      "#howitworks",
