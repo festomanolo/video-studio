@@ -26,6 +26,7 @@ fn agent() -> ureq::Agent {
 /// GET with patience: Wikimedia and Pexels answer 429/503 when asked too fast, so wait and retry.
 fn fetch(agent: &ureq::Agent, url: &str, auth: Option<&str>, cap: u64) -> Result<Vec<u8>> {
     let mut wait = 4;
+    let mut waited = false;
     for attempt in 0..5 {
         let mut req = agent.get(url);
         if let Some(a) = auth {
@@ -38,7 +39,12 @@ fn fetch(agent: &ureq::Agent, url: &str, auth: Option<&str>, cap: u64) -> Result
                 return Ok(buf);
             }
             Err(ureq::Error::Status(code, r)) if (code == 429 || code == 503) && attempt < 4 => {
-                let after = r.header("Retry-After").and_then(|v| v.parse::<u64>().ok()).unwrap_or(wait).min(60);
+                let after = r.header("Retry-After").and_then(|v| v.parse::<u64>().ok()).unwrap_or(wait);
+                // Wikimedia asks for up to 10 minutes when a file is throttled: wait that out once per file.
+                if after > 60 && std::mem::replace(&mut waited, true) {
+                    bail!("GET {url}: still rate limited");
+                }
+                let after = after.min(620);
                 std::thread::sleep(std::time::Duration::from_secs(after));
                 wait *= 2;
             }
@@ -68,12 +74,12 @@ fn allowed(license: &str) -> bool {
     if l.contains("sa") && l.contains("by") || l.contains("nc") || l.contains("nd") || l.contains("gfdl") {
         return false;
     }
-    l.contains("public domain") || l.starts_with("pd") || l.contains("cc0") || l.starts_with("cc by") || l.starts_with("cc-by")
+    l.contains("public domain") || l.starts_with("ogl") || l.starts_with("pd") || l.contains("cc0") || l.starts_with("cc by") || l.starts_with("cc-by")
 }
 
 // ---------------------------------------------------------------- Wikimedia Commons photos
 
-/// The best unused Commons photo for `q`: (copy in dest_dir, credit, file id, cached original).
+/// The best unused Commons photo for `q` (or that very file when `q` is "File:<name>"): (copy in dest_dir, credit, file id, cached original).
 pub fn commons_photo(cache_root: &Path, q: &str, dest_dir: &Path, stem: &str, used: &HashSet<String>) -> Option<(PathBuf, Credit, String, PathBuf)> {
     let cache = cache_root.join("commons");
     std::fs::create_dir_all(&cache).ok()?;
@@ -85,6 +91,7 @@ pub fn commons_photo(cache_root: &Path, q: &str, dest_dir: &Path, stem: &str, us
             return None;
         }
     };
+    let exact = q.starts_with("File:");
     let mut pages: Vec<&Value> = body["query"]["pages"].as_object()?.values().collect();
     pages.sort_by_key(|p| p["index"].as_i64().unwrap_or(999));
     for p in pages {
@@ -96,7 +103,7 @@ pub fn commons_photo(cache_root: &Path, q: &str, dest_dir: &Path, stem: &str, us
         let (w, h) = (ii["width"].as_u64().unwrap_or(0), ii["height"].as_u64().unwrap_or(0));
         let id = format!("commons:{title}");
         let low = title.to_lowercase();
-        if used.contains(&id) || !allowed(license) || !matches!(mime, "image/jpeg" | "image/png" | "image/webp") || w.max(h) < 900 || UNSAFE.iter().any(|u| low.contains(u)) {
+        if used.contains(&id) || !allowed(license) || !matches!(mime, "image/jpeg" | "image/png" | "image/webp") || w.max(h) < if exact { 600 } else { 900 } || (!exact && UNSAFE.iter().any(|u| low.contains(u))) {
             continue;
         }
         let Some(url) = ii["thumburl"].as_str().or(ii["url"].as_str()) else { continue };
@@ -137,6 +144,24 @@ pub fn commons_photo(cache_root: &Path, q: &str, dest_dir: &Path, stem: &str, us
     None
 }
 
+/// `vs search commons "<q>"`: the files a `photo` may name, one per line: title, size, licence, date, description.
+pub fn commons_list(cache_root: &Path, q: &str) -> Result<Vec<String>> {
+    let cache = cache_root.join("commons");
+    std::fs::create_dir_all(&cache)?;
+    let body = commons_search(&agent(), &cache, q)?;
+    let mut pages: Vec<&Value> = body["query"]["pages"].as_object().map(|m| m.values().collect()).unwrap_or_default();
+    pages.sort_by_key(|p| p["index"].as_i64().unwrap_or(999));
+    Ok(pages
+        .into_iter()
+        .filter_map(|p| {
+            let ii = &p["imageinfo"][0];
+            let meta = |k: &str| strip_html(ii["extmetadata"][k]["value"].as_str().unwrap_or("")).chars().take(160).collect::<String>();
+            let (w, h) = (ii["width"].as_u64()?, ii["height"].as_u64()?);
+            (allowed(&meta("LicenseShortName")) && w.max(h) >= 600).then(|| format!("{} | {w}x{h} | {} | {} | {}", p["title"].as_str().unwrap_or(""), meta("LicenseShortName"), meta("DateTimeOriginal"), meta("ImageDescription")))
+        })
+        .collect())
+}
+
 fn commons_search(ag: &ureq::Agent, cache: &Path, q: &str) -> Result<Value> {
     let cached = cache.join(format!("search-{}.json", &util::sha(&[q.as_bytes()])[..24]));
     if let Ok(b) = std::fs::read(&cached) {
@@ -144,10 +169,12 @@ fn commons_search(ag: &ureq::Agent, cache: &Path, q: &str) -> Result<Value> {
             return Ok(v);
         }
     }
-    let url = format!(
-        "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&gsrsearch={}&prop=imageinfo&iiprop=url|mime|size|extmetadata&iiextmetadatafilter=LicenseShortName|LicenseUrl|Artist&iiurlwidth=1600",
-        crate::openverse::urlencode(&format!("{q} filetype:bitmap"))
-    );
+    let pick = if q.starts_with("File:") {
+        format!("titles={}", crate::openverse::urlencode(q))
+    } else {
+        format!("generator=search&gsrnamespace=6&gsrlimit=25&gsrsearch={}", crate::openverse::urlencode(&format!("{q} filetype:bitmap")))
+    };
+    let url = format!("https://commons.wikimedia.org/w/api.php?action=query&format=json&{pick}&prop=imageinfo&iiprop=url|mime|size|extmetadata&iiextmetadatafilter=LicenseShortName|LicenseUrl|Artist|ImageDescription|DateTimeOriginal&iiurlwidth=1280");
     // Commons search sometimes answers "too busy": wait and retry a few times.
     for attempt in 0..5 {
         let v: Value = serde_json::from_slice(&fetch(ag, &url, None, 20 << 20)?)?;
