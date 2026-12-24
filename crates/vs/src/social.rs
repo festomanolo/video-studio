@@ -15,6 +15,8 @@ pub struct Input<'a> {
     pub id: &'a str,
     /// "owner" (own face + cloned voice) or "faceless".
     pub account: &'a str,
+    /// Language of the lines written here (question, nudge, follow): "en" or "sw".
+    pub lang: &'a str,
     /// Instagram handle without @, for the follow line.
     pub handle: &'a str,
     /// What following promises, e.g. "the magic hiding in your everyday tech".
@@ -69,13 +71,18 @@ pub fn compose(i: &Input) -> Composed {
 
     // ---- engagement lines
     let kind = kind_of(i);
+    let sw = i.lang == "sw";
     let has_cta = {
         let b = format!("{hook} {body}").to_lowercase();
-        b.contains('?') || b.contains("comment") || b.contains("below") || b.contains("tag a") || b.contains("tag the")
+        b.contains('?') || b.contains("comment") || b.contains("below") || b.contains("tag a") || b.contains("tag the") || b.contains("maoni")
     };
-    let question = if has_cta { None } else { Some(pick(&questions(i.account, kind), i.id)) };
-    let nudge = "💾 Save this for later  ·  📤 Send it to someone who'd love it".to_string();
-    let follow = format!("➕ Follow @{} for {}", i.handle.trim_start_matches('@'), i.promise);
+    let question = if has_cta { None } else { Some(pick(&if sw { questions_sw(kind) } else { questions(i.account, kind) }, i.id)) };
+    let handle = i.handle.trim_start_matches('@');
+    let (nudge, follow) = if sw {
+        ("💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii".to_string(), format!("➕ Nifollow @{handle} upate {}", i.promise))
+    } else {
+        ("💾 Save this for later  ·  📤 Send it to someone who'd love it".to_string(), format!("➕ Follow @{handle} for {}", i.promise))
+    };
 
     // ---- hashtags
     let tags = hashtags(i, kind);
@@ -109,7 +116,8 @@ pub fn compose(i: &Input) -> Composed {
         }
         parts.join("\n\n")
     });
-    let mut yt_desc = format!("{yt_desc_body}\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n{tag_line}{shorts}");
+    let subscribe = if sw { "🔔 Subscribe upate zaidi, na niambie kwenye maoni nisimulie nini tena." } else { "🔔 Subscribe for more, and tell me in the comments what to cover next." };
+    let mut yt_desc = format!("{yt_desc_body}\n\n{subscribe}\n\n{tag_line}{shorts}");
     if !i.credits.trim().is_empty() {
         yt_desc.push_str(&format!("\n\nCredits:\n{}", i.credits.trim()));
     }
@@ -147,7 +155,7 @@ fn kind_of(i: &Input) -> &'static str {
         "quiz"
     } else if t.contains("joke") || t.contains("pun") {
         "jokes"
-    } else if t.contains("documentary") || t.contains("flood") || t.contains("history") {
+    } else if t.contains("documentary") || t.contains("flood") || t.contains("history") || t.contains("historia") {
         "history"
     } else if t.contains("top ") || t.contains("top-") || t.contains("toplist") {
         "list"
@@ -171,6 +179,15 @@ fn questions(account: &str, kind: &str) -> Vec<String> {
         (_, "story") => &["💬 What would you have done? Tell me below 👇", "💬 How do you think it ends? Comment below 👇"],
         ("owner", _) => &["💡 Which part surprised you most? Tell me below 👇", "💡 Did you know this already? Comment below 👇", "💡 What everyday tech should I explain next? 👇"],
         _ => &["💬 What do you think? Tell me in the comments 👇", "💬 Agree or disagree? Comment below 👇"],
+    };
+    v.iter().map(|s| s.to_string()).collect()
+}
+
+fn questions_sw(kind: &str) -> Vec<String> {
+    let v: &[&str] = match kind {
+        "quiz" => &["🧠 Andika jibu lako kwenye maoni kabla halijafichuliwa 👇", "🧠 Umepata ngapi? Niambie kwenye maoni 👇"],
+        "history" => &["📜 Uliwahi kusimuliwa hii? Niambie kwenye maoni 👇", "📜 Nisimulie historia gani tena? Andika hapa chini 👇"],
+        _ => &["💬 Wewe unaamini nini? Niambie kwenye maoni 👇", "💬 Ulikuwa unajua hili? Andika hapa chini 👇"],
     };
     v.iter().map(|s| s.to_string()).collect()
 }
@@ -309,6 +326,9 @@ fn hashtags(i: &Input, kind: &str) -> Vec<String> {
     // 2. brand tag (owner account), 3. keyword + format banks, 4. broad reach
     let hay = format!(" {} {} {} {} ", i.id.replace('-', " "), i.title.unwrap_or(""), i.topic.unwrap_or(""), i.says.join(" ")).to_lowercase();
     let mut cands: Vec<&str> = Vec::new();
+    if i.lang == "sw" {
+        cands.extend(["#historia", "#tanzania", "#simulizi", "#bongo", "#afrika"]);
+    }
     let kt = kind_tags(kind);
     cands.extend(kt.iter().take(2)); // the format's own tags first: they are what that audience searches
     for (keys, tags) in BANK {
@@ -348,6 +368,7 @@ mod tests {
         Input {
             id: "tech-11281930-the-first-computer-bug",
             account: "owner",
+            lang: "en",
             handle: "_festomanolo",
             promise: "the magic hiding in your everyday tech",
             topic: Some("The first computer bug"),
@@ -400,6 +421,20 @@ mod tests {
         let long = "word ".repeat(60);
         let t = trim_to(&long, 125);
         assert!(t.chars().count() <= 125 && t.ends_with('…'));
+    }
+
+    #[test]
+    fn swahili_account_gets_swahili_lines() {
+        let mut i = base(None);
+        (i.account, i.lang, i.handle, i.promise) = ("street", "sw", "street_test", "historia usiyoijua");
+        (i.id, i.title, i.topic, i.caption) = ("street-01012030-fuvu", None, None, None);
+        i.hook = Some("Fuvu la mtu mmoja liliandikwa kwenye mkataba wa dunia");
+        i.says = vec!["Fuvu la mtu mmoja.".into(), "Alikuwa Mtanzania.".into()];
+        i.brand_tags = vec![];
+        let c = compose(&i);
+        assert!(c.instagram.contains("Nifollow @street_test upate historia usiyoijua"), "{}", c.instagram);
+        assert!(!c.instagram.contains("Follow @") && !c.instagram.contains("Save this") && !c.instagram.contains("Tell me"));
+        assert!(c.hashtags.iter().any(|t| t == "#historia") && c.hashtags.len() <= 5);
     }
 
     #[test]
