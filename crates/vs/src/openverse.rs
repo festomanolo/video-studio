@@ -42,7 +42,7 @@ pub struct Client {
 
 impl Client {
     pub fn new(cache_root: &Path) -> Result<Self> {
-        let agent = ureq::AgentBuilder::new().user_agent(UA).timeout(std::time::Duration::from_secs(60)).build();
+        let agent = ureq::AgentBuilder::new().user_agent(UA).timeout(std::time::Duration::from_secs(300)).build();
         let cache = cache_root.join("openverse");
         std::fs::create_dir_all(&cache)?;
         let token = match (std::env::var("OPENVERSE_CLIENT_ID"), std::env::var("OPENVERSE_CLIENT_SECRET")) {
@@ -109,6 +109,27 @@ impl Client {
 
     /// First track that is long enough for the video and downloads cleanly.
     pub fn music(&self, q: &str, min_secs: f32, dest_dir: &Path) -> Result<(PathBuf, Credit)> {
+        // "id:<openverse id>" pins one track (a search can return anything).
+        if let Some(id) = q.strip_prefix("id:") {
+            anyhow::ensure!(id.chars().all(|c| c.is_ascii_hexdigit() || c == '-'), "bad Openverse id {id:?}");
+            let cached = self.cache.join(format!("audio-{id}.json"));
+            let body = match std::fs::read(&cached) {
+                Ok(b) => b,
+                Err(_) => {
+                    let v: Value = self.get(&format!("{API}/audio/{id}/"))?.into_json()?;
+                    let b = serde_json::to_vec(&v)?;
+                    std::fs::write(&cached, &b)?;
+                    b
+                }
+            };
+            let item: Item = serde_json::from_slice(&body)?;
+            anyhow::ensure!(matches!(item.license.as_str(), "cc0" | "pdm" | "by"), "{id}: licence {} is not free for this use", item.license);
+            let p = self.download(&item, dest_dir, "music").or_else(|e| {
+                log(format!("music: {e}, trying once more"));
+                self.download(&item, dest_dir, "music")
+            })?;
+            return Ok((p.clone(), credit("music", &item, &p)));
+        }
         let items = self.search("audio", q, "category=music").unwrap_or_default();
         let mut items: Vec<Item> = items.into_iter().filter(|i| i.duration.unwrap_or(0) as f32 / 1000.0 >= min_secs.min(120.0)).collect();
         if items.is_empty() {
