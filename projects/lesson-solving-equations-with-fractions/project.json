@@ -181,13 +181,6 @@
      { "cue": "each", "card": "[deepteal:x] = [deepamber:30] ÷ 5", "pulse": ["ghT", "gtT"] },
      { "cue": "six#3", "hide": ["onesT"], "card": "[deepteal:x] = [deepamber:6]", "pulse": ["me"], "sfx": "chime" }
     ] } },
-  { "say": "Share thirty between five. Each x is six!",
-   "visual": { "type": "lesson",
-    "objects": [
-     { "id": "sh", "type": "rect", "cue": "five", "repeat": 3, "x": 1.73, "y": "-1.35+1.9*i", "w": 2.46, "h": 1.9, "r": 0.15, "color": "deepteal", "width": 13 },
-     { "id": "st", "type": "rect", "cue": "five", "repeat": 2, "x": 3.78, "y": "-0.875+2.85*i", "w": 1.64, "h": 2.85, "r": 0.15, "color": "deepteal", "width": 13 },
-     { "id": "shT", "type": "label", "cue": "six", "repeat": 3, "x": 1.73, "y": "-1.35+1.9*i", "text": "6", "color": "amber", "size": 1 },
-     { "id": "stT", "type": "label", "cue": "six", "repeat": 2, "x": 3.78, "y": "-0.875+2.85*i", "text": "6", "color": "amber", "size": 1 }
     ],
     "do": [
      { "cue": "Share", "card": "[deepteal:x] = [deepamber:30] ÷ 5", "pulse": ["n30"] },
