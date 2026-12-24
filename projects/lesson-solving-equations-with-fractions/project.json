@@ -1,0 +1,75 @@
+{
+ "id": "lesson-solving-equations-with-fractions",
+ "mode": "trend", "format": "vertical", "fps": 30, "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "publish": { "skip": true },
+ "caption": "Keep the scale level, multiply every part, and the fractions in an equation are gone.",
+ "lesson": {
+  "title": "Equations with fractions: multiply every part",
+  "cover": 53,
+  "subject": "Mathematics",
+  "level": "Form 1",
+  "topic": "Solving equations with fractions",
+  "summary": "Multiply every part of both sides by the same number, and the fractions in an equation are gone.",
+  "facts": [
+   "6/3 == 2", "3*2 == 6",
+   "4/2+1 == 3", "2*3 == 6", "4+2 == 6", "4+1 < 6", "6-2 == 4",
+   "6/2+6/3 == 5", "mod(6,2) == 0", "mod(6,3) == 0", "6/2 == 3", "6*5 == 30", "3*6+2*6 == 30", "30/5 == 6",
+   "600/2 == 300", "600/3 == 200", "300+200 == 500", "6*500 == 3000", "3*600+2*600 == 3000",
+   "12/4 == 3", "9/3+2 == 5", "9+3*2 == 3*5", "10/2+10/5 == 7", "5*10+2*10 == 70"
+  ],
+  "quiz": [
+   { "q": "Solve  x/4 = 3", "options": ["x = 7", "x = 12", "x = 3/4"], "answer": 1, "why": "Multiply both sides by 4. Four quarters make a whole x, and 4 × 3 = 12." },
+   { "q": "Multiply every part of  x/3 + 2 = 5  by 3. What do you get?", "options": ["x + 2 = 15", "x + 6 = 5", "x + 6 = 15"], "answer": 2, "why": "Every part is multiplied by 3: x/3 becomes x, 2 becomes 6 and 5 becomes 15. So x = 9." },
+   { "q": "What is the smallest whole number that removes both fractions in  x/2 + x/5 = 7 ?", "options": ["10", "7", "5"], "answer": 0, "why": "2 and 5 both go into 10. You get 5x + 2x = 70, so 7x = 70 and x = 10." }
+  ]
+ },
+ "scenes": [
+  { "say": "One third of a bag of sugar balances two kilos. How heavy is the whole bag?",
+   "visual": { "type": "lesson", "room": "class", "card": "whole bag = ?",
+    "vars": { "k": 1, "m": 1, "c": 1, "tip": 0 },
+    "objects": [
+     { "id": "post", "type": "poly", "points": [[-0.25, -5], [0.25, -5], [0.1, -2.75], [-0.1, -2.75]], "fill": "brown" },
+     { "id": "foot", "type": "rect", "x": 0, "y": -5.1, "w": 2.4, "h": 0.35, "fill": "brown" },
+     { "id": "beam", "type": "line", "x1": -2.55, "y1": "-2.8-tip", "x2": 2.55, "y2": "-2.8+tip", "width": 14, "color": "brown" },
+     { "id": "pivot", "type": "dot", "x": 0, "y": -2.8, "r": 0.2, "color": "amber", "stroke": "ink" },
+     { "id": "panL", "type": "rect", "x": -2.55, "y": "-2.45-tip", "w": 4.4, "h": 0.3, "r": 0.12, "fill": "brown" },
+     { "id": "panR", "type": "rect", "x": 2.55, "y": "-2.45+tip", "w": 4.4, "h": 0.3, "r": 0.12, "fill": "brown" },
+     { "id": "third", "type": "rect", "repeat": "round(k)", "x": -2.55, "y": "-1.6-tip+1.4*i", "w": 2.8, "h": 1.4, "fill": "softteal" },
+     { "id": "thirdT", "type": "label", "repeat": "round(k)", "x": -2.55, "y": "-1.6-tip+1.4*i", "text": "{1/3} bag", "style": "plain", "size": 0.62 },
+     { "id": "kg", "type": "rect", "repeat": "2*round(m)", "x": "1.85+1.4*mod(i,2)", "y": "-1.6+tip+1.4*floor(i/2)", "w": 1.4, "h": 1.4, "fill": "softamber" },
+     { "id": "kgT", "type": "label", "repeat": "2*round(m)", "x": "1.85+1.4*mod(i,2)", "y": "-1.6+tip+1.4*floor(i/2)", "text": "1 kg", "style": "plain", "size": 0.45 },
+     { "id": "me", "type": "mascot", "x": -3.9, "y": -5.3, "size": 0.95 }
+    ],
+    "do": [
+     { "cue": "third", "pulse": ["third", "thirdT"] },
+     { "cue": "two", "pulse": ["kg", "kgT"] },
+     { "cue": "heavy", "set": { "me.mood": "think" }, "pulse": ["me"] }
+    ] } },
+  { "say": "Call the whole bag x. So x over three equals two.",
+   "visual": { "type": "lesson",
+    "do": [
+     { "cue": "x", "card": "whole bag = [deepteal:x]" },
+     { "cue": "x#2", "card": "[deepteal:{x/3}] = [deepamber:2]", "set": { "thirdT.text": "{x/3}" }, "pulse": ["thirdT"] },
+     { "cue": "two", "pulse": ["kg", "kgT"] }
+    ] } },
+  { "say": "Three thirds make a whole, so take three. Oh! Now the scale tips.",
+   "visual": { "type": "lesson",
+    "do": [
+     { "cue": "take", "set": { "k": 3 }, "until": "three#2", "ease": "linear", "card": "[coral:3 ×] [deepteal:{x/3}]" },
+     { "cue": "Oh", "set": { "tip": 0.55, "me.mood": "wow" }, "ease": "bounce", "sfx": "swoosh-deep" },
+     { "cue": "tips", "pulse": ["me"] }
+    ] } },
+  { "say": "Do the same on the right. Three times two is six. Level again! The whole bag is six kilos.",
+   "visual": { "type": "lesson",
+    "objects": [
+     { "id": "whole", "type": "rect", "cue": "whole", "x": -2.55, "y": -0.2, "w": 2.8, "h": 4.2, "r": 0.2, "fill": "softteal", "width": 9 },
+     { "id": "wholeT", "type": "label", "cue": "whole", "x": -2.55, "y": -0.2, "text": "x", "color": "teal", "size": 1.6 },
+     { "id": "sum", "type": "label", "cue": "six", "x": 2.55, "y": 2.6, "text": "6 kg", "color": "amber", "size": 0.8 }
+    ],
+    "do": [
+     { "cue": "same", "set": { "me.x": 3.9 }, "over": 1.2 },
+     { "cue": "Three", "set": { "m": 3, "tip": 0 }, "until": "two", "card": "[coral:3 ×] [deepteal:{x/3}] = [coral:3 ×] [deepamber:2]" },
+     { "cue": "Level", "set": { "me.mood": "happy" }, "sfx": "chime" },
