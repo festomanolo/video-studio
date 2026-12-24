@@ -2275,6 +2275,8 @@
     {
       "channel": "tech",
       "date": "2026-12-25",
+      "engine": "studio",
+      "error": null,
       "facts": "DNA is the molecule that carries instructions in living things, written with four chemical letters: A, C, G and T. Computers store files as zeros and ones, and these can be translated into DNA letters and made in a lab. In 2017, scientists Yaniv Erlich and Dina Zielinski stored files, including a computer operating system and a short film, in DNA and read them back. They reported a density of about 215 petabytes, or 215 million gigabytes, per gram. It is still slow and expensive, so it is not something you can buy for your photos. Inspiring idea: nature's oldest storage may help our newest problem.",
       "format": "future",
       "hook": "One day your photos could be stored inside DNA.",
