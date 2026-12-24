@@ -1,0 +1,82 @@
+{
+  "caption": "One day your photos could be stored inside DNA. #dnastorage #futuretech #sciencefacts #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12251930-storing-files-inside-dna",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient wonder electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "One day your photos could be stored inside DNA.",
+      "visual": {
+        "bgQuery": "DNA model",
+        "kicker": "THE FUTURE OF STORAGE",
+        "subtitle": "It sounds impossible. It isn't.",
+        "title": "Your Photos Inside DNA",
+        "type": "title"
+      }
+    },
+    {
+      "say": "DNA is the instruction book inside living things, written in four chemical letters.",
+      "visual": {
+        "bgQuery": "green leaf",
+        "items": [
+          {
+            "cue": "instruction",
+            "icon": "📖",
+            "text": "It carries instructions"
+          },
+          {
+            "cue": "living",
+            "icon": "🌱",
+            "text": "Found in living things"
+          },
+          {
+            "cue": "four",
+            "icon": "🧬",
+            "text": "Four letters: A, C, G, T"
+          }
+        ],
+        "title": "Life's Instruction Book",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Computers write your photos too, but using only zeros and ones.",
+      "visual": {
+        "kicker": "INSIDE A COMPUTER",
+        "preset": "cubes",
+        "subtitle": "That's how every file is kept",
+        "title": "Only Zeros And Ones",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Like translating a book, files become DNA letters, then a lab makes them.",
+      "visual": {
+        "bgQuery": "laboratory pipette",
+        "nodes": [
+          {
+            "cue": "files",
+            "id": "file",
+            "label": "Your File",
+            "sub": "zeros and ones"
+          },
+          {
+            "cue": "letters",
+            "id": "letters",
+            "label": "DNA Letters",
+            "sub": "A, C, G and T"
+          },
+          {
+            "cue": "lab",
+            "id": "lab",
+            "label": "Real DNA",
+            "sub": "made in a lab"
+          }
+        ],
+        "title": "Translate The File",
+        "type": "diagram"
