@@ -34,6 +34,21 @@
           "profile": "_festomanolo"
         }
       ]
+    },
+    "street": {
+      "label": "City Street (Kiswahili)",
+      "handle": "the.citystreet",
+      "language": "sw",
+      "promise": "historia na siri za Afrika usizozijua",
+      "brandTags": [],
+      "targets": [
+        {
+          "id": "instagram-street",
+          "platform": "instagram",
+          "profile": "the.citystreet"
+        }
+      ],
+      "keepSlots": true
     }
   },
   "bestTimes": {
