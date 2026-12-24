@@ -1,0 +1,542 @@
+{
+  "id": "street-sample-fuvu-la-mkwawa",
+  "mode": "trend",
+  "format": "vertical",
+  "fps": 30,
+  "theme": "ember",
+  "style": "cinematic",
+  "avatar": {
+    "style": "none"
+  },
+  "photos": false,
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street-george"
+  },
+  "music": {
+    "query": "id:599edeaf-0e13-4d0b-aa5d-f2dd0293c2d9",
+    "under": 16
+  },
+  "publish": {
+    "account": "street",
+    "skip": true
+  },
+  "social": {
+    "hook": "Fuvu la Mtanzania huyu liliandikwa kwenye mkataba wa dunia 😳",
+    "caption": "Mtwa Mkwawa aliwashinda Wajerumani pale Lugalo. Miaka mingi baadaye, fuvu lake likatajwa kwenye mkataba wa Versailles. Je, unaamini lililopo Kalenga ni lake kweli?",
+    "hashtags": [
+      "#Mkwawa",
+      "#historia",
+      "#Iringa",
+      "#Tanzania",
+      "#simulizi"
+    ]
+  },
+  "scenes": [
+    {
+      "say": "Kwa nini mkataba wa dunia ulidai fuvu la Mtanzania huyu?",
+      "visual": {
+        "type": "toon",
+        "set": "hall",
+        "era": "modern",
+        "label": "Mkataba wa Versailles, 1919",
+        "cast": [
+          {
+            "id": "g",
+            "look": "gentleman",
+            "at": [
+              -0.8,
+              0
+            ],
+            "face": "m",
+            "act": "read",
+            "hold": "scroll"
+          },
+          {
+            "id": "m",
+            "look": "officer",
+            "at": [
+              0.8,
+              0
+            ],
+            "face": "g",
+            "act": "scared"
+          }
+        ],
+        "props": [
+          {
+            "kind": "table",
+            "at": [
+              0.35,
+              -0.9
+            ]
+          },
+          {
+            "kind": "skull",
+            "at": [
+              0.35,
+              -0.9
+            ],
+            "y": 0.85
+          }
+        ],
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "skull",
+            "shake": true
+          },
+          {
+            "cue": "mkataba",
+            "cam": "close",
+            "focus": "g"
+          },
+          {
+            "cue": "fuvu",
+            "cam": "insert",
+            "focus": "skull"
+          },
+          {
+            "cue": "Mtanzania",
+            "cam": "extreme",
+            "focus": "g"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Jina lake: Mtwa Mkwawa, kiongozi wa Wahehe wa Iringa.",
+      "visual": {
+        "type": "toon",
+        "set": "kijiji",
+        "time": "dawn",
+        "label": "Kalenga, Iringa",
+        "cast": [
+          {
+            "id": "mk",
+            "look": "chief",
+            "at": [
+              0,
+              0
+            ],
+            "act": "idle",
+            "hold": "spear",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "count": 26,
+          "act": "cheer",
+          "look": "warrior",
+          "hold": "spear",
+          "holdShare": 0.6
+        },
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "mk"
+          },
+          {
+            "cue": "kiongozi",
+            "cam": "crane"
+          }
+        ],
+        "photo": {
+          "commons": "File:Iringa - Kalenga 1894.png",
+          "cue": "Iringa",
+          "caption": "Ramani ya Kalenga, 1894"
+        }
+      }
+    },
+    {
+      "say": "Mwaka 1891, jeshi la Wajerumani lilikuja kumtiisha. Lakini pale Lugalo, Wahehe walikuwa wanawasubiri.",
+      "visual": {
+        "type": "toon",
+        "set": "savanna",
+        "label": "Lugalo, 17 Agosti 1891",
+        "cast": [
+          {
+            "id": "o",
+            "look": "officer",
+            "at": [
+              -0.7,
+              0.3
+            ],
+            "to": [
+              0.3,
+              0.3
+            ],
+            "act": "walk",
+            "face": "right"
+          },
+          {
+            "id": "w",
+            "look": "warrior",
+            "at": [
+              1.1,
+              1.0
+            ],
+            "act": "look",
+            "hold": "spear",
+            "face": "o"
+          }
+        ],
+        "crowd": {
+          "count": 30,
+          "look": "askari",
+          "act": "walk",
+          "face": "right"
+        },
+        "shots": [
+          {
+            "cam": "track",
+            "focus": "o"
+          },
+          {
+            "cue": "Lugalo",
+            "cam": "close",
+            "focus": "w",
+            "do": {
+              "o": "scared"
+            }
+          },
+          {
+            "cue": "wanawasubiri",
+            "cam": "wide"
+          }
+        ],
+        "photo": {
+          "commons": "File:Lugalo German Monument.jpg",
+          "cue": "Lugalo",
+          "caption": "Picha: mnara wa vita vya Lugalo"
+        }
+      }
+    },
+    {
+      "say": "Jeshi lile lilishindwa vibaya. Ilikuwa aibu kubwa kwa Wajerumani.",
+      "visual": {
+        "type": "toon",
+        "set": "savanna",
+        "time": "dusk",
+        "cast": [
+          {
+            "id": "mk",
+            "look": "chief",
+            "at": [
+              0,
+              0
+            ],
+            "act": "cheer",
+            "hold": "spear"
+          }
+        ],
+        "crowd": {
+          "count": 50,
+          "look": "warrior",
+          "act": "cheer",
+          "hold": "spear",
+          "holdShare": 0.5
+        },
+        "props": [
+          {
+            "kind": "drum",
+            "at": [
+              1.1,
+              0.3
+            ]
+          }
+        ],
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "mk",
+            "shake": true
+          },
+          {
+            "cue": "aibu",
+            "cam": "top"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Wajerumani walirudi na mizinga. Mwaka 1894, ngome yake ya Kalenga ikaanguka.",
+      "visual": {
+        "type": "toon",
+        "set": "kijiji",
+        "time": "night",
+        "weather": "embers",
+        "label": "Kalenga, 1894",
+        "cast": [
+          {
+            "id": "o",
+            "look": "officer",
+            "at": [
+              -0.7,
+              0
+            ],
+            "act": "point",
+            "face": "right"
+          }
+        ],
+        "props": [
+          {
+            "kind": "cannon",
+            "at": [
+              0.7,
+              0.2
+            ]
+          },
+          {
+            "kind": "fire",
+            "at": [
+              -1.6,
+              -3
+            ]
+          }
+        ],
+        "crowd": {
+          "count": 22,
+          "act": "run",
+          "mood": "scared"
+        },
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "cannon",
+            "shake": true
+          },
+          {
+            "cue": "ngome",
+            "cam": "establish"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Mkwawa hakukubali. Kwa karibu miaka minne aliishi porini, na watu wake hawakumsaliti kirahisi.",
+      "visual": {
+        "type": "toon",
+        "set": "cave",
+        "time": "night",
+        "cast": [
+          {
+            "id": "mk",
+            "look": "chief",
+            "at": [
+              -0.6,
+              0
+            ],
+            "act": "think",
+            "face": "e"
+          },
+          {
+            "id": "e",
+            "look": "elder",
+            "at": [
+              0.7,
+              0
+            ],
+            "act": "give",
+            "hold": "bag",
+            "face": "mk"
+          }
+        ],
+        "props": [
+          {
+            "kind": "fire",
+            "at": [
+              0,
+              -1.1
+            ]
+          }
+        ],
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "mk"
+          },
+          {
+            "cue": "watu",
+            "cam": "medium"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Mwaka 1898, alipozingirwa, alichagua kufa kuliko kukamatwa. Kisha fuvu lake likapelekwa Ujerumani.",
+      "visual": {
+        "type": "toon",
+        "set": "savanna",
+        "time": "dusk",
+        "weather": "ash",
+        "cast": [
+          {
+            "id": "o",
+            "look": "officer",
+            "at": [
+              0,
+              0
+            ],
+            "act": "look",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "chest",
+            "at": [
+              0.9,
+              0.4
+            ]
+          }
+        ],
+        "shots": [
+          {
+            "cam": "pull",
+            "focus": "o"
+          },
+          {
+            "cue": "fuvu",
+            "cam": "insert",
+            "focus": "chest"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Mwaka 1954 fuvu lilirudishwa. Leo liko kwenye makumbusho, Kalenga.",
+      "visual": {
+        "type": "toon",
+        "set": "kijiji",
+        "era": "africa",
+        "label": "Kalenga, 1954",
+        "cast": [
+          {
+            "id": "e",
+            "look": "elder",
+            "at": [
+              -0.8,
+              0
+            ],
+            "act": "pray",
+            "face": "skull"
+          },
+          {
+            "id": "ma",
+            "look": "mama",
+            "at": [
+              0.9,
+              0
+            ],
+            "act": "pray"
+          }
+        ],
+        "props": [
+          {
+            "kind": "table",
+            "at": [
+              0,
+              0.4
+            ]
+          },
+          {
+            "kind": "skull",
+            "at": [
+              0,
+              0.4
+            ],
+            "y": 0.85
+          }
+        ],
+        "crowd": {
+          "count": 34,
+          "act": "look",
+          "mood": "sad"
+        },
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cue": "Leo",
+            "cam": "insert",
+            "focus": "skull"
+          }
+        ],
+        "photo": {
+          "commons": "File:The National Archives UK - CO 1069-159-91.jpg",
+          "cue": "lilirudishwa",
+          "caption": "Chifu Adam Sapi, mjukuu wa Mkwawa, Juni 1954"
+        }
+      }
+    },
+    {
+      "say": "Lakini kuna siri moja. Baadhi ya watu wanauliza: je, hilo kweli ni fuvu la Mkwawa?",
+      "visual": {
+        "type": "toon",
+        "set": "kijiji",
+        "time": "night",
+        "cast": [
+          {
+            "id": "s",
+            "look": "msimulizi",
+            "at": [
+              0,
+              0
+            ],
+            "act": "talk",
+            "hold": "lantern"
+          }
+        ],
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "s"
+          },
+          {
+            "cue": "je",
+            "cam": "extreme",
+            "focus": "s"
+          }
+        ],
+        "photo": {
+          "commons": "File:The National Archives UK - CO 1069-159-73.jpg",
+          "cue": "hilo",
+          "caption": "Makumbusho ya Kalenga"
+        }
+      }
+    },
+    {
+      "say": "Wewe unaamini nini? Andika hapa chini, kisha nifollow upate historia usiyoijua.",
+      "visual": {
+        "type": "toon",
+        "set": "pwani",
+        "time": "dusk",
+        "cast": [
+          {
+            "id": "s",
+            "look": "msimulizi",
+            "at": [
+              0,
+              0
+            ],
+            "act": "wave",
+            "mood": "happy"
+          }
+        ],
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cue": "nifollow",
+            "cam": "wide"
+          }
+        ]
+      }
+    }
+  ]
+}
