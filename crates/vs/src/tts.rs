@@ -137,7 +137,7 @@ impl Voice {
         // Flatten scenes -> sentence chunks so all of them share one job pool.
         let per_scene: Vec<Vec<String>> = lines
             .iter()
-            .map(|l| l.as_deref().map(split_chunks).unwrap_or_default())
+            .map(|l| l.as_deref().map(|t| split_chunks(&speakable(t, s.lang.as_deref()))).unwrap_or_default())
             .collect();
         let mut todo: Vec<(String, PathBuf)> = Vec::new();
         for chunk in per_scene.iter().flatten() {
@@ -345,6 +345,76 @@ impl Voice {
 }
 
 /// Splits text into sentence groups of at most ~250 characters; the model is stable on short input.
+/// Text as the voice should read it. Swahili voices garble digits, so numbers become words ("1891" ->
+/// "elfu moja mia nane tisini na moja"); captions keep the digits.
+pub fn speakable(text: &str, lang: Option<&str>) -> String {
+    if lang != Some("sw") || !text.contains(|c: char| c.is_ascii_digit()) {
+        return text.to_string();
+    }
+    let c: Vec<char> = text.chars().collect();
+    let digit = |i: usize| c.get(i).is_some_and(|x| x.is_ascii_digit());
+    let (mut out, mut i) = (String::new(), 0);
+    while i < c.len() {
+        if !digit(i) {
+            // a range: "1909-1913" -> "... hadi ..."
+            if matches!(c[i], '-' | '\u{2013}') && i > 0 && digit(i - 1) && digit(i + 1) {
+                out.push_str(" hadi ");
+            } else {
+                out.push(c[i]);
+            }
+            i += 1;
+            continue;
+        }
+        let mut n = String::new();
+        // "2,000" is one number; the comma in "1891, jeshi" is not part of it
+        while digit(i) || (c.get(i) == Some(&',') && (1..4).all(|k| digit(i + k)) && !digit(i + 4)) {
+            if c[i] != ',' {
+                n.push(c[i]);
+            }
+            i += 1;
+        }
+        let mut words = n.parse().map(sw_number).unwrap_or(n);
+        if c.get(i) == Some(&'.') && digit(i + 1) {
+            words.push_str(" nukta");
+            i += 1;
+            while digit(i) {
+                words.push_str(&format!(" {}", sw_number(c[i].to_digit(10).unwrap_or(0) as u64)));
+                i += 1;
+            }
+        }
+        if c.get(i) == Some(&'%') {
+            words = format!("asilimia {words}");
+            i += 1;
+        }
+        out.push_str(&words);
+    }
+    out
+}
+
+fn sw_number(n: u64) -> String {
+    const ONES: [&str; 10] = ["sifuri", "moja", "mbili", "tatu", "nne", "tano", "sita", "saba", "nane", "tisa"];
+    const TENS: [&str; 10] = ["", "kumi", "ishirini", "thelathini", "arobaini", "hamsini", "sitini", "sabini", "themanini", "tisini"];
+    if n < 10 {
+        return ONES[n as usize].into();
+    }
+    let mut parts: Vec<String> = Vec::new();
+    let mut r = n;
+    for (size, name) in [(1_000_000_000, "bilioni"), (1_000_000, "milioni"), (100_000, "laki"), (1000, "elfu"), (100, "mia")] {
+        if r >= size {
+            parts.push(format!("{name} {}", sw_number(r / size)));
+            r %= size;
+        }
+    }
+    if r >= 10 {
+        parts.push(TENS[(r / 10) as usize].into());
+        r %= 10;
+    }
+    if r > 0 {
+        parts.push(format!("na {}", ONES[r as usize]));
+    }
+    parts.join(" ")
+}
+
 pub fn split_chunks(text: &str) -> Vec<String> {
     let text = text.split_whitespace().collect::<Vec<_>>().join(" ");
     let mut sentences = Vec::new();
@@ -380,5 +450,20 @@ fn preview(t: &str) -> String {
         format!("{p}…")
     } else {
         p
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn swahili_numbers_are_spoken_as_words() {
+        let sw = |t| speakable(t, Some("sw"));
+        assert_eq!(sw("Mwaka 1891, jeshi"), "Mwaka elfu moja mia nane tisini na moja, jeshi");
+        assert_eq!(sw("Mwaka 1954."), "Mwaka elfu moja mia tisa hamsini na nne.");
+        assert_eq!(sw("Mwaka 1905 na 2026"), "Mwaka elfu moja mia tisa na tano na elfu mbili ishirini na sita");
+        assert_eq!(sw("hekta 2,000 na watu 75,000"), "hekta elfu mbili na watu elfu sabini na tano");
+        assert_eq!(sw("1909-1913, mita 13.27, 40%"), "elfu moja mia tisa na tisa hadi elfu moja mia tisa kumi na tatu, mita kumi na tatu nukta mbili saba, asilimia arobaini");
+        assert_eq!(speakable("In 1891", None), "In 1891");
     }
 }
