@@ -1,0 +1,81 @@
+{
+  "caption": "Your e-reader page is made of tiny moving specks of ink. #ereader #eink #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12250730-how-an-reader-screen",
+  "mode": "explainer",
+  "music": {
+    "query": "calm warm piano",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Your e-reader page is made of tiny moving specks of ink.",
+      "visual": {
+        "bgQuery": "Kindle e-reader",
+        "kicker": "HOW IT WORKS",
+        "subtitle": "Inside an e-reader screen",
+        "title": "Your Page Is Moving Ink",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Picture a stadium crowd spelling a word with black and white cards.",
+      "visual": {
+        "bgQuery": "stadium crowd",
+        "items": [
+          {
+            "cue": "crowd",
+            "icon": "🏟️",
+            "text": "Everyone is one small dot"
+          },
+          {
+            "cue": "spelling",
+            "icon": "🔤",
+            "text": "Together they spell a word"
+          },
+          {
+            "cue": "black",
+            "icon": "🔲",
+            "text": "Each card: black or white"
+          }
+        ],
+        "title": "Like A Stadium Crowd",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Your screen has a crowd too: huge numbers of tiny capsules, filled with fluid.",
+      "visual": {
+        "kicker": "INSIDE THE SCREEN",
+        "preset": "cubes",
+        "subtitle": "Tiny, and filled with fluid",
+        "title": "A Crowd Of Capsules",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Inside each float black and white specks, with opposite electric charges.",
+      "visual": {
+        "bgQuery": "ink in water",
+        "items": [
+          {
+            "cue": "black",
+            "icon": "⚫",
+            "text": "Black specks"
+          },
+          {
+            "cue": "white",
+            "icon": "⚪",
+            "text": "White specks"
+          },
+          {
+            "cue": "opposite",
+            "icon": "⚡",
+            "text": "Opposite electric charges"
+          }
+        ],
+        "title": "Inside Each Capsule",
+        "type": "bullets"
+      }
+    },
