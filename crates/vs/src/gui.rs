@@ -658,7 +658,7 @@ fn build_prompt(project: &str, prompt: &str, b: &Value) -> String {
     if let Some(l) = b["options"]["length"].as_str().and_then(length_rule) {
         p.push_str(&format!("- Length: {l}\n"));
     }
-    if kokoro_of(b).is_some() {
+    if kokoro_of(b).is_some() || swahili_voice_of(b).is_some() {
         p.push_str("- Voice: a natural narrator voice is applied after you finish; leave `voice` out of project.json.\n");
     }
     if !uploads.is_empty() {
@@ -728,6 +728,10 @@ fn script_phase(st: &S, job: &str, project: &str, prompt: &str, b: &Value) -> bo
     match std::fs::read_to_string(&pj).ok().and_then(|s| serde_json::from_str::<Value>(&s).ok()) {
         Some(mut pv) => {
             apply_look(st, job, &pj, &mut pv, &b["look"]);
+            if let Err(e) = apply_account(&pj, &mut pv, b) {
+                st.push(job, "error", format!("could not set the publishing account: {e:#}"));
+                return false;
+            }
             apply_voice(st, job, &pj, &mut pv, b);
             if let Some(folder) = b["product"]["folder"].as_str().filter(|f| !f.is_empty()) {
                 after_product_script(st, job, project, folder, &pj, &mut pv);
@@ -1243,6 +1247,23 @@ pub(crate) fn kokoro_of(b: &Value) -> Option<String> {
     (!sw && !v.is_empty() && v.chars().all(|c| c.is_ascii_alphanumeric() || "_:.,".contains(c))).then(|| v.to_string())
 }
 
+/// Swahili narrator from a job body: `"voice": "chatterbox:<sample>"` -> Chatterbox speaking Swahili with voice/<sample>.wav.
+fn swahili_voice_of(b: &Value) -> Option<String> {
+    let v = b["voice"].as_str()?.strip_prefix("chatterbox:")?.trim();
+    safe_id(v).then(|| v.to_string())
+}
+
+/// A channel with its own `publishAccount` posts only there; written by us, never left to the writer agent.
+fn apply_account(pj: &Path, pv: &mut Value, b: &Value) -> Result<()> {
+    let Some(a) = b["publishAccount"].as_str().filter(|a| !a.is_empty()) else { return Ok(()) };
+    if !pv["publish"].is_object() {
+        pv["publish"] = json!({});
+    }
+    pv["publish"]["account"] = json!(a);
+    std::fs::write(pj, format!("{}\n", serde_json::to_string_pretty(pv)?))?;
+    Ok(())
+}
+
 /// The voice picked in the GUI / channel wins over whatever the writer put in project.json.
 fn apply_voice(st: &S, job: &str, pj: &Path, pv: &mut Value, b: &Value) {
     if b["voice"].is_null() {
@@ -1250,6 +1271,9 @@ fn apply_voice(st: &S, job: &str, pj: &Path, pv: &mut Value, b: &Value) {
     }
     if !pv["voice"].is_object() {
         pv["voice"] = json!({});
+    }
+    if let Some(sample) = swahili_voice_of(b) {
+        pv["voice"] = json!({ "engine": "chatterbox", "lang": "sw", "sample": sample });
     }
     let v = &mut pv["voice"];
     match kokoro_of(b) {
@@ -1265,7 +1289,7 @@ fn apply_voice(st: &S, job: &str, pj: &Path, pv: &mut Value, b: &Value) {
         }
     }
     match serde_json::to_string_pretty(pv) {
-        Ok(t) if std::fs::write(pj, format!("{t}\n")).is_ok() => st.push(job, "info", format!("voice: {}", kokoro_of(b).map(|s| format!("natural voice {s}")).unwrap_or_else(|| "your cloned voice".into()))),
+        Ok(t) if std::fs::write(pj, format!("{t}\n")).is_ok() => st.push(job, "info", format!("voice: {}", kokoro_of(b).map(|s| format!("natural voice {s}")).or_else(|| swahili_voice_of(b).map(|s| format!("Swahili narrator {s}"))).unwrap_or_else(|| "your cloned voice".into()))),
         _ => st.push(job, "error", "could not set the voice in project.json"),
     }
 }
