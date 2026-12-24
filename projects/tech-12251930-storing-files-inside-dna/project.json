@@ -80,3 +80,85 @@
         ],
         "title": "Translate The File",
         "type": "diagram"
+      }
+    },
+    {
+      "say": "Does it work? In 2017, scientists stored a short film this way, then read it back.",
+      "visual": {
+        "bgQuery": "film reel",
+        "items": [
+          {
+            "cue": "scientists",
+            "icon": "🔬",
+            "text": "Yaniv Erlich and Dina Zielinski"
+          },
+          {
+            "cue": "film",
+            "icon": "🎬",
+            "text": "A short film, stored in DNA"
+          },
+          {
+            "cue": "read",
+            "icon": "✅",
+            "text": "Then read back again"
+          }
+        ],
+        "title": "2017: It Worked",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "They reported that one gram could hold about 215 million gigabytes.",
+      "visual": {
+        "bgQuery": "test tube",
+        "label": "million gigabytes per gram of DNA",
+        "sub": "About this much, as the scientists reported",
+        "type": "stat",
+        "value": "215"
+      }
+    },
+    {
+      "say": "You can't buy it for your photos yet, because it's still slow and expensive.",
+      "visual": {
+        "bgQuery": "photo album",
+        "items": [
+          {
+            "cue": "buy",
+            "icon": "🛒",
+            "text": "Not something you can buy"
+          },
+          {
+            "cue": "slow",
+            "icon": "🐢",
+            "text": "Still slow"
+          },
+          {
+            "cue": "expensive",
+            "icon": "💰",
+            "text": "Still expensive"
+          }
+        ],
+        "title": "Why Not Today?",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Nature's oldest storage may help our newest problem. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "DNA double helix",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Nature's Oldest Storage, Our Newest Problem",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Scientists turned a short film into DNA letters, had them made in a lab, and read the film back.\nIt's still slow and expensive, but it works.\nWhich photo would you want to keep in DNA?",
+    "card": {
+      "bottom": "In 2017, scientists stored a short film in DNA and read it back.",
+      "top": "One day your photos could be stored inside DNA"
+    },
+    "hashtags": [
+      "#dnastorage",
+      "#futuretech",
+      "#sciencefacts",
