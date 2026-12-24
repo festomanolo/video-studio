@@ -73,3 +73,78 @@
      { "cue": "same", "set": { "me.x": 3.9 }, "over": 1.2 },
      { "cue": "Three", "set": { "m": 3, "tip": 0 }, "until": "two", "card": "[coral:3 ×] [deepteal:{x/3}] = [coral:3 ×] [deepamber:2]" },
      { "cue": "Level", "set": { "me.mood": "happy" }, "sfx": "chime" },
+     { "cue": "whole", "hide": ["third", "thirdT"], "card": "[deepteal:x] = [deepamber:6]" },
+     { "cue": "six#2", "pulse": ["sum", "wholeT"] }
+    ] } },
+  { "say": "Now a harder one. Half of x, plus one, equals three.",
+   "visual": { "type": "lesson", "clear": true, "card": "", "vars": { "k": 1, "m": 1, "c": 1, "tip": 0 },
+    "objects": [
+     { "id": "post", "type": "poly", "points": [[-0.25, -5], [0.25, -5], [0.1, -2.75], [-0.1, -2.75]], "fill": "brown", "enter": "pop" },
+     { "id": "foot", "type": "rect", "x": 0, "y": -5.1, "w": 2.4, "h": 0.35, "fill": "brown" },
+     { "id": "beam", "type": "line", "x1": -2.55, "y1": "-2.8-tip", "x2": 2.55, "y2": "-2.8+tip", "width": 14, "color": "brown" },
+     { "id": "pivot", "type": "dot", "x": 0, "y": -2.8, "r": 0.2, "color": "amber", "stroke": "ink" },
+     { "id": "panL", "type": "rect", "x": -2.55, "y": "-2.45-tip", "w": 4.4, "h": 0.3, "r": 0.12, "fill": "brown" },
+     { "id": "panR", "type": "rect", "x": 2.55, "y": "-2.45+tip", "w": 4.4, "h": 0.3, "r": 0.12, "fill": "brown" },
+     { "id": "half", "type": "rect", "repeat": "round(k)", "x": -3.2, "y": "-1.6-tip+1.4*i", "w": 2.6, "h": 1.4, "fill": "softteal" },
+     { "id": "halfT", "type": "label", "repeat": "round(k)", "x": -3.2, "y": "-1.6-tip+1.4*i", "text": "{x/2}", "style": "plain", "size": 0.62 },
+     { "id": "one", "type": "rect", "repeat": "round(c)", "x": -1.25, "y": "-1.6-tip+1.4*i", "w": 1.3, "h": 1.4, "fill": "softamber" },
+     { "id": "oneT", "type": "label", "repeat": "round(c)", "x": -1.25, "y": "-1.6-tip+1.4*i", "text": "1", "style": "plain", "size": 0.6 },
+     { "id": "keep", "type": "rect", "repeat": "2*round(m)", "x": "1.25+1.3*mod(i,2)", "y": "-1.6+tip+1.4*floor(i/2)", "w": 1.3, "h": 1.4, "fill": "softamber" },
+     { "id": "keepT", "type": "label", "repeat": "2*round(m)", "x": "1.25+1.3*mod(i,2)", "y": "-1.6+tip+1.4*floor(i/2)", "text": "1", "style": "plain", "size": 0.6 },
+     { "id": "off", "type": "rect", "repeat": "round(m)", "x": 3.85, "y": "-1.6+tip+1.4*i", "w": 1.3, "h": 1.4, "fill": "softamber" },
+     { "id": "offT", "type": "label", "repeat": "round(m)", "x": 3.85, "y": "-1.6+tip+1.4*i", "text": "1", "style": "plain", "size": 0.6 },
+     { "id": "me", "type": "mascot", "x": 3.9, "y": -5.3, "size": 0.95 }
+    ],
+    "do": [
+     { "cue": "Half", "card": "[deepteal:{x/2}]", "pulse": ["half", "halfT"] },
+     { "cue": "one#2", "card": "[deepteal:{x/2}] + [deepamber:1]", "pulse": ["one", "oneT"] },
+     { "cue": "three", "card": "[deepteal:{x/2}] + [deepamber:1] = [deepamber:3]", "pulse": ["keep", "keepT", "off", "offT"] }
+    ] } },
+  { "say": "Multiply by two. But if we double only the half, it tips!",
+   "visual": { "type": "lesson",
+    "objects": [ { "id": "miss", "type": "label", "cue": "tips", "x": -1.25, "y": 0.6, "text": "?", "color": "coral", "size": 1 } ],
+    "do": [
+     { "cue": "Multiply", "card": "[coral:× 2]", "set": { "me.x": -3.9 }, "over": 1.6 },
+     { "cue": "double", "set": { "k": 2, "m": 2 }, "over": 0.5 },
+     { "cue": "half", "pulse": ["half", "halfT"], "set": { "tip": -0.4, "me.mood": "wow" }, "ease": "bounce", "card": "[deepteal:x] + [deepamber:1] is less than [deepamber:6]" },
+     { "cue": "tips", "pulse": ["me"] }
+    ] } },
+  { "say": "The one must double too. Every part gets multiplied. Now it is level.",
+   "visual": { "type": "lesson",
+    "do": [
+     { "cue": "one", "hide": ["miss"], "pulse": ["one", "oneT"] },
+     { "cue": "double", "set": { "c": 2, "tip": 0 }, "over": 0.6, "card": "[deepteal:x] + [deepamber:2] = [deepamber:6]" },
+     { "cue": "Every", "pulse": ["half", "halfT", "one", "oneT", "keep", "keepT", "off", "offT"] },
+     { "cue": "level", "set": { "me.mood": "happy" }, "pulse": ["me"], "sfx": "chime" }
+    ] } },
+  { "say": "Take two from both sides. So x is four.",
+   "visual": { "type": "lesson",
+    "objects": [
+     { "id": "whole", "type": "rect", "cue": "x", "x": -3.2, "y": -0.9, "w": 2.6, "h": 2.8, "r": 0.2, "fill": "softteal", "width": 9 },
+     { "id": "wholeT", "type": "label", "cue": "x", "x": -3.2, "y": -0.9, "text": "x", "color": "teal", "size": 1.4 },
+     { "id": "sum", "type": "label", "cue": "four", "x": 1.9, "y": 1.2, "text": "4", "color": "amber", "size": 0.9 }
+    ],
+    "do": [
+     { "cue": "Take", "pulse": ["one", "oneT", "off", "offT"] },
+     { "cue": "both", "hide": ["one", "oneT", "off", "offT"], "sfx": "swoosh-soft" },
+     { "cue": "x", "hide": ["half", "halfT"], "card": "[deepteal:x] = [deepamber:4]" }
+    ] } },
+  { "say": "Last one. Half of x, plus a third of x, equals five. Which number removes both fractions?",
+   "visual": { "type": "lesson", "clear": true, "card": "", "vars": { "k": 1, "m": 1, "c": 1, "tip": 0 },
+    "objects": [
+     { "id": "post", "type": "poly", "points": [[-0.25, -5], [0.25, -5], [0.1, -2.75], [-0.1, -2.75]], "fill": "brown", "enter": "pop" },
+     { "id": "foot", "type": "rect", "x": 0, "y": -5.1, "w": 2.4, "h": 0.35, "fill": "brown" },
+     { "id": "beam", "type": "line", "x1": -2.55, "y1": -2.8, "x2": 2.55, "y2": -2.8, "width": 14, "color": "brown" },
+     { "id": "pivot", "type": "dot", "x": 0, "y": -2.8, "r": 0.2, "color": "amber", "stroke": "ink" },
+     { "id": "panL", "type": "rect", "x": -2.55, "y": -2.45, "w": 4.4, "h": 0.3, "r": 0.12, "fill": "brown" },
+     { "id": "panR", "type": "rect", "x": 2.55, "y": -2.45, "w": 4.4, "h": 0.3, "r": 0.12, "fill": "brown" },
+     { "id": "half", "type": "rect", "repeat": "round(k)", "x": -3.37, "y": "-1.825+0.95*i", "w": 2.46, "h": 0.95, "fill": "softteal" },
+     { "id": "halfT", "type": "label", "repeat": "round(k)", "x": -3.37, "y": "-1.825+0.95*i", "text": "{x/2}", "style": "plain", "size": 0.48 },
+     { "id": "third", "type": "rect", "repeat": "round(k)", "x": -1.32, "y": "-1.825+0.95*i", "w": 1.64, "h": 0.95, "fill": "softteal" },
+     { "id": "thirdT", "type": "label", "repeat": "round(k)", "x": -1.32, "y": "-1.825+0.95*i", "text": "{x/3}", "style": "plain", "size": 0.48 },
+     { "id": "ones", "type": "rect", "repeat": "5*round(k)", "x": "0.91+0.82*mod(i,5)", "y": "-1.825+0.95*floor(i/5)", "w": 0.82, "h": 0.95, "fill": "softamber", "width": 4 },
+     { "id": "onesT", "type": "label", "repeat": "5*round(k)", "x": "0.91+0.82*mod(i,5)", "y": "-1.825+0.95*floor(i/5)", "text": "1", "style": "plain", "size": 0.42 },
+     { "id": "me", "type": "mascot", "x": -3.9, "y": -5.3, "size": 0.95 }
+    ],
+    "do": [
+     { "cue": "Half", "card": "[deepteal:{x/2}]", "pulse": ["half", "halfT"] },
