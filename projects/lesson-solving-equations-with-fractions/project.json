@@ -97,7 +97,7 @@
     ],
     "do": [
      { "cue": "Half", "card": "[deepteal:{x/2}]", "pulse": ["half", "halfT"] },
-     { "cue": "one#2", "card": "[deepteal:{x/2}] + [deepamber:1]", "pulse": ["one", "oneT"] },
+     { "cue": "one", "card": "[deepteal:{x/2}] + [deepamber:1]", "pulse": ["one", "oneT"] },
      { "cue": "three", "card": "[deepteal:{x/2}] + [deepamber:1] = [deepamber:3]", "pulse": ["keep", "keepT", "off", "offT"] }
     ] } },
   { "say": "Multiply by two. But if we double only the half, it tips!",
