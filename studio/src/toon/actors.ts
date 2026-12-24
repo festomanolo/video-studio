@@ -3,12 +3,12 @@ import { Brush, pick, rnd } from './brush';
 
 export type Act = 'idle' | 'walk' | 'run' | 'talk' | 'cheer' | 'point' | 'scared' | 'angry' | 'think' | 'pray' | 'work' | 'fight' | 'give' | 'read' | 'wave' | 'kneel' | 'sit' | 'lie' | 'look' | 'laugh' | 'dance';
 export type Mood = 'calm' | 'happy' | 'sad' | 'angry' | 'scared' | 'smug';
-export type Hold = 'torch' | 'sword' | 'spear' | 'book' | 'scroll' | 'coin' | 'cup' | 'candle' | 'cross' | 'lantern' | 'telescope' | 'hammer' | 'bag' | 'flag' | 'shield' | 'key' | 'staff' | 'axe';
+export type Hold = 'torch' | 'sword' | 'spear' | 'book' | 'scroll' | 'coin' | 'cup' | 'candle' | 'cross' | 'lantern' | 'telescope' | 'hammer' | 'bag' | 'flag' | 'shield' | 'key' | 'staff' | 'axe' | 'ngao';
 
 export type Outfit = {
   skin?: string; hair?: string; hairStyle?: 'short' | 'long' | 'bun' | 'bald' | 'curly' | 'tonsure';
   beard?: string; top?: string; trim?: string; legs?: string; robe?: boolean; cape?: string; tabard?: string;
-  hat?: 'none' | 'crown' | 'hood' | 'cap' | 'straw' | 'kettle' | 'helm' | 'mitre' | 'laurel' | 'nemes' | 'horned' | 'tricorn' | 'tophat' | 'veil' | 'plume' | 'turban' | 'fur' | 'pith';
+  hat?: 'none' | 'crown' | 'hood' | 'cap' | 'straw' | 'kettle' | 'helm' | 'mitre' | 'laurel' | 'nemes' | 'horned' | 'tricorn' | 'tophat' | 'veil' | 'plume' | 'turban' | 'fur' | 'pith' | 'kofia' | 'band' | 'wrap';
   hatColor?: string; glasses?: boolean; beak?: boolean; scarf?: string; apron?: string; mail?: boolean; size?: number;
 };
 
@@ -45,16 +45,30 @@ export const LOOKS: Record<string, Outfit> = {
   scientist: { top: '#f0f0ec', trim: '#6d7a88', legs: '#3d4652', hair: '#d6d3cc', hairStyle: 'curly', glasses: true },
   gentleman: { top: '#3a3a46', trim: '#b5894a', legs: '#54505c', hat: 'tophat', hatColor: '#23222a', beard: '#4a2f1d' },
   sultan: { top: '#1f7a6a', trim: '#f0c24b', robe: true, skin: '#b97a4e', hat: 'turban', hatColor: '#f4efe2', beard: '#241a14' },
+  // East and southern Africa (City Street): `era: 'africa'` fills crowds with these
+  msimulizi: { skin: '#6f4326', hair: '#17110e', top: '#1f7f86', trim: '#f0b541', legs: '#2c2f3a', scarf: '#e4572e', hat: 'kofia', hatColor: '#f4efe2' },
+  chief: { skin: '#5f3820', hair: '#17110e', top: '#a3302a', trim: '#f0bf3e', robe: true, cape: '#c98f3a', hat: 'band', hatColor: '#7a2320', beard: '#2a211c', size: 1.08 },
+  chiefess: { skin: '#6f4326', hair: '#17110e', top: '#7a2f7c', trim: '#f0bf3e', robe: true, hat: 'wrap', hatColor: '#f0b541' },
+  warrior: { skin: '#5f3820', hair: '#17110e', top: '#8f4a2a', trim: '#e6cf9a', legs: '#5f3820', hat: 'band', hatColor: '#3a2519' },
+  elder: { skin: '#6a4027', hair: '#d8d4cb', top: '#7d5a36', trim: '#e6cf9a', robe: true, beard: '#d8d4cb' },
+  mama: { skin: '#6f4326', hair: '#17110e', top: '#d9662b', trim: '#1f7f86', robe: true, hat: 'wrap', hatColor: '#1f7f86' },
+  mkulima: { skin: '#6a4027', hair: '#17110e', top: '#a8893f', trim: '#5d4526', legs: '#5a4632' },
+  mtoto: { skin: '#734628', hair: '#17110e', top: '#e0a12e', trim: '#8f5a17', legs: '#3a5fa0', size: 0.72 },
+  trader: { skin: '#7b4a2d', hair: '#17110e', top: '#f4efe2', trim: '#d9c08a', robe: true, hat: 'kofia', hatColor: '#e6cf9a', beard: '#231a15' },
+  askari: { skin: '#5f3820', hair: '#17110e', top: '#c2a066', trim: '#5b3a22', legs: '#a88a52', hat: 'kofia', hatColor: '#a3302a' },
+  officer: { top: '#d9cfae', trim: '#5b3a22', legs: '#cbbf98', hat: 'pith', hatColor: '#ece3c8', beard: '#8a5a2c' },
   worker: { top: '#5c7690', trim: '#3d4e61', legs: '#4a4038', hat: 'cap', hatColor: '#5a5148', beard: '#3b2416' },
 };
 const CROWD_TOPS = ['#8a6a3c', '#4a7a4c', '#b0563a', '#3a6ea5', '#6b3f78', '#a8893f', '#7d4a34', '#5f6f7a', '#a03a3a', '#d3b888'];
 const SKINS = ['#f3c39c', '#e8ae84', '#d99a6c', '#c68458', '#a8683f', '#7b4a2d'];
+const AFRICA_SKINS = ['#7b4a2d', '#6f4326', '#5f3820', '#8a5433', '#4f2e1b'];
 const HAIR = ['#3b2416', '#1f1712', '#7a4a25', '#b1622b', '#c9a15a', '#b9b4ab'];
 /** Who fills a crowd in each era (a `crowd.look` may also name one look for everybody). */
 const ERAS: Record<string, string[]> = {
   medieval: ['peasant', 'woman', 'man', 'merchant', 'monk', 'child', 'man', 'woman'],
   ancient: ['greek', 'senator', 'man', 'woman', 'child'],
   egypt: ['egyptian', 'egyptian', 'woman', 'child'],
+  africa: ['mkulima', 'mama', 'elder', 'mkulima', 'mama', 'mtoto', 'trader'],
   modern: ['gentleman', 'worker', 'woman', 'man', 'child', 'worker'],
 };
 
@@ -62,9 +76,11 @@ export const outfitOf = (look: string | undefined, over?: Outfit): Outfit => ({ 
 export const extra = (era: string, look: string | undefined, seed: number): Outfit => {
   const named = look && LOOKS[look];
   const o = outfitOf(named ? look : pick(ERAS[era] ?? ERAS.medieval, seed));
-  const uniform = named && !['peasant', 'woman', 'man', 'child', 'worker', 'greek'].includes(look!);
-  const skins = era === 'egypt' ? SKINS.slice(3) : SKINS;
-  return { ...o, skin: pick(skins, seed + 1), hair: pick(HAIR, seed + 2), ...(o.beard || (!o.robe && rnd(seed + 5) > 0.6) ? { beard: pick(HAIR, seed + 2) } : {}), ...(uniform ? {} : { top: pick(CROWD_TOPS, seed + 3), ...(o.hat === 'straw' && rnd(seed + 4) > 0.5 ? { hat: pick(['none', 'hood', 'cap'] as const, seed + 6), hatColor: pick(CROWD_TOPS, seed + 7) } : {}) }), size: (o.size ?? 1) * (0.93 + rnd(seed + 8) * 0.14) };
+  const uniform = named && !['peasant', 'woman', 'man', 'child', 'worker', 'greek', 'mkulima', 'mama', 'mtoto', 'elder'].includes(look!);
+  const africa = era === 'africa' && look !== 'officer';
+  const skins = africa ? AFRICA_SKINS : era === 'egypt' ? SKINS.slice(3) : SKINS;
+  const hairs = africa ? HAIR.slice(1, 2) : HAIR;
+  return { ...o, skin: pick(skins, seed + 1), hair: africa && o.hair !== '#17110e' ? o.hair : pick(hairs, seed + 2), ...(o.beard || (!o.robe && rnd(seed + 5) > 0.6) ? { beard: africa && o.beard ? o.beard : pick(hairs, seed + 2) } : {}), ...(uniform ? {} : { top: pick(CROWD_TOPS, seed + 3), ...(o.hat === 'straw' && rnd(seed + 4) > 0.5 ? { hat: pick(['none', 'hood', 'cap'] as const, seed + 6), hatColor: pick(CROWD_TOPS, seed + 7) } : {}) }), size: (o.size ?? 1) * (0.93 + rnd(seed + 8) * 0.14) };
 };
 
 export type Pose = { act: Act; mood?: Mood; hold?: Hold; mouth?: number; seed?: number; detail?: boolean };
@@ -77,6 +93,8 @@ export const drawHeld = (b: Brush, h: Hold, t: number) => {
     case 'sword': b.put('box', [0, 0.08, 0], [0.24, 0.04, 0.05], '#c79a3a').put('blade', [0, 0.1, 0], [0.07, 0.8, 0.02], '#dfe5ea').put('cyl', [0, -0.02, 0], [0.04, 0.18, 0.04], '#5b3a22'); break;
     case 'spear': b.put('cyl', [0, 0.25, 0], [0.035, 2, 0.035], '#7a5230').put('blade', [0, 1.24, 0], [0.11, 0.3, 0.03], '#dfe5ea'); break;
     case 'staff': b.put('cyl', [0, 0.1, 0], [0.045, 1.6, 0.045], '#7a5230').put('ring', [0, 0.98, 0], [0.18, 0.18, 0.18], '#e0b03c'); break;
+    // tall hide shield of eastern and southern Africa
+    case 'ngao': b.put('ball', [0, 0.05, 0.06], [0.6, 1.15, 0.08], '#d9b98a').put('ball', [0.1, 0.22, 0.085], [0.24, 0.34, 0.05], '#5b3a22', { line: 0 }).put('ball', [-0.1, -0.16, 0.085], [0.2, 0.3, 0.05], '#5b3a22', { line: 0 }).put('cyl', [0, 0.05, 0.11], [0.035, 1.2, 0.035], '#7a5230'); break;
     case 'axe': b.put('cyl', [0, 0.15, 0], [0.045, 0.8, 0.045], '#7a5230').put('box', [0.1, 0.48, 0], [0.22, 0.22, 0.03], '#c9d0d6'); break;
     case 'hammer': b.put('cyl', [0, 0.12, 0], [0.04, 0.4, 0.04], '#7a5230').put('box', [0, 0.34, 0], [0.22, 0.11, 0.11], '#6f7680'); break;
     case 'book': b.put('box', [0, 0.05, 0.05], [0.3, 0.36, 0.08], '#8b2f2f', { rot: [-0.5, 0, 0] }).put('box', [0.01, 0.055, 0.052], [0.28, 0.33, 0.065], '#f2e8cd', { rot: [-0.5, 0, 0], line: 0 }); break;
@@ -120,6 +138,9 @@ const hat = (b: Brush, o: Outfit) => {
     case 'plume': b.put('dome', [0, 0.06, 0], [0.64, 0.6, 0.62], c).put('box', [0, 0.42, -0.04], [0.09, 0.22, 0.56], '#c0262d').put('box', [-0.29, -0.08, 0.1], [0.05, 0.28, 0.2], c).put('box', [0.29, -0.08, 0.1], [0.05, 0.28, 0.2], c); break;
     case 'turban': b.put('ball', [0, 0.24, 0], [0.72, 0.42, 0.68], c).put('ring', [0, 0.2, 0], [0.66, 0.66, 0.9], c, { rot: [Math.PI / 2 - 0.25, 0, 0] }).put('ball', [0, 0.28, 0.32], [0.09, 0.11, 0.05], '#c0262d'); break;
     case 'fur': b.put('ball', [0, 0.05, -0.05], [0.74, 0.76, 0.62], c).put('ring', [0, 0.0, 0.16], [0.6, 0.64, 0.9], '#efe5d2'); break;
+    case 'kofia': b.put('cyl', [0, 0.27, -0.01], [0.56, 0.24, 0.55], c).put('cyl', [0, 0.19, -0.01], [0.575, 0.05, 0.565], o.trim ?? gold, { line: 0.4 }); break;
+    case 'band': b.put('cyl', [0, 0.17, 0], [0.635, 0.1, 0.615], c); for (let i = 0; i < 14; i++) { const a = (i / 14) * Math.PI * 2; b.put('ball', [Math.sin(a) * 0.32, 0.17, Math.cos(a) * 0.31], [0.055, 0.055, 0.04], i % 2 ? '#f4efe2' : o.trim ?? gold, { line: 0.3 }); } break;
+    case 'wrap': b.put('ball', [0, 0.22, -0.05], [0.7, 0.46, 0.68], c).put('ring', [0, 0.16, 0], [0.64, 0.64, 0.8], o.trim ?? gold, { rot: [Math.PI / 2 - 0.2, 0, 0], line: 0.5 }).put('ball', [0.16, 0.44, 0.02], [0.3, 0.26, 0.26], c); break;
     case 'pith': b.put('cyl', [0, 0.16, 0], [0.84, 0.05, 0.92], c).put('dome', [0, 0.16, 0], [0.6, 0.56, 0.62], c).put('cyl', [0, 0.2, 0], [0.62, 0.06, 0.64], '#7d5e33', { line: 0.4 }); break;
   }
 };
