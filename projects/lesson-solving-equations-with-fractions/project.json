@@ -76,7 +76,7 @@
      { "cue": "whole", "hide": ["third", "thirdT"], "card": "[deepteal:x] = [deepamber:6]" },
      { "cue": "six#2", "pulse": ["sum", "wholeT"] }
     ] } },
-  { "say": "Now a harder one. Half of x, plus one, equals three.",
+  { "say": "Next: half of x, plus one, equals three.",
    "visual": { "type": "lesson", "clear": true, "card": "", "vars": { "k": 1, "m": 1, "c": 1, "tip": 0 },
     "objects": [
      { "id": "post", "type": "poly", "points": [[-0.25, -5], [0.25, -5], [0.1, -2.75], [-0.1, -2.75]], "fill": "brown", "enter": "pop" },
