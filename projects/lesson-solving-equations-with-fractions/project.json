@@ -100,7 +100,7 @@
      { "cue": "one", "card": "[deepteal:{x/2}] + [deepamber:1]", "pulse": ["one", "oneT"] },
      { "cue": "three", "card": "[deepteal:{x/2}] + [deepamber:1] = [deepamber:3]", "pulse": ["keep", "keepT", "off", "offT"] }
     ] } },
-  { "say": "Multiply by two. But if we double only the half, it tips!",
+  { "say": "Multiply by two. But if, on the left, we double only the half, it tips!",
    "visual": { "type": "lesson",
     "objects": [ { "id": "miss", "type": "label", "cue": "tips", "x": -1.25, "y": 0.6, "text": "?", "color": "coral", "size": 1 } ],
     "do": [
