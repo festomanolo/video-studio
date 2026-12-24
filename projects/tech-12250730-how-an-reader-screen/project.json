@@ -161,3 +161,85 @@
       "#ereader",
       "#eink",
       "#howitworks",
+      "#everydaytech",
+      "#booklovers"
+    ],
+    "hook": "The words on your e-reader aren't glowing. They're made of something that moves.",
+    "ytDescription": "An e-reader screen is a huge crowd of tiny capsules, where black and white specks rise and sink to form letters that reflect room light like paper. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "how e-readers work",
+      "e ink explained",
+      "electronic paper",
+      "e-reader screen",
+      "how it works",
+      "tech for beginners"
+    ],
+    "ytTitle": "Your E-Reader Page Is Made of Moving Ink (Here's How)"
+  },
+  "style": "editorial",
+  "theme": "mono",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Ukurasa wa e-reader yako umeundwa na chembe ndogo za wino zinazosogea.",
+          "visual": {
+            "kicker": "INAVYOFANYA KAZI",
+            "subtitle": "Ndani ya kifaa cha kusomea vitabu",
+            "title": "Ukurasa Wa Wino Unaosogea"
+          }
+        },
+        {
+          "say": "Fikiria mashabiki uwanjani wakiunda neno kwa kadi nyeusi na nyeupe.",
+          "visual": {
+            "items": [
+              {
+                "cue": "mashabiki",
+                "icon": "🏟️",
+                "text": "Kila mtu ni nukta moja ndogo"
+              },
+              {
+                "cue": "wakiunda",
+                "icon": "🔤",
+                "text": "Kwa pamoja wanaunda neno"
+              },
+              {
+                "cue": "nyeusi",
+                "icon": "🔲",
+                "text": "Kila kadi: nyeusi au nyeupe"
+              }
+            ],
+            "title": "Kama Mashabiki Uwanjani"
+          }
+        },
+        {
+          "say": "Skrini yako pia ina umati wake: vifuko vidogo sana, vingi mno, vyenye kimiminika ndani.",
+          "visual": {
+            "kicker": "NDANI YA SKRINI",
+            "subtitle": "Vidogo sana, vyenye kimiminika",
+            "title": "Umati Wa Vifuko"
+          }
+        },
+        {
+          "say": "Ndani ya kila kifuko kuna chembe nyeusi na nyeupe, zenye chaji za umeme zinazopingana.",
+          "visual": {
+            "items": [
+              {
+                "cue": "nyeusi",
+                "icon": "⚫",
+                "text": "Chembe nyeusi"
+              },
+              {
+                "cue": "nyeupe",
+                "icon": "⚪",
+                "text": "Chembe nyeupe"
+              },
+              {
+                "cue": "chaji",
+                "icon": "⚡",
+                "text": "Chaji za umeme zinazopingana"
+              }
+            ],
+            "title": "Ndani Ya Kila Kifuko"
+          }
+        },
