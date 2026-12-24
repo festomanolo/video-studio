@@ -243,3 +243,85 @@
             "title": "Ndani Ya Kila Kifuko"
           }
         },
+        {
+          "say": "Kwa sababu zinapingana, umeme kidogo unapandisha rangi moja juu na kushusha nyingine chini.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "umeme",
+                "id": "push",
+                "label": "Umeme Kidogo"
+              },
+              {
+                "cue": "unapandisha",
+                "id": "up",
+                "label": "Rangi Moja Inapanda",
+                "sub": "hii ndiyo unayoiona"
+              },
+              {
+                "cue": "kushusha",
+                "id": "down",
+                "label": "Nyingine Inashuka",
+                "sub": "inajificha chini"
+              }
+            ],
+            "title": "Moja Juu, Nyingine Chini"
+          }
+        },
+        {
+          "say": "Kwa pamoja zinaunda herufi, na unaziona kwa mwanga wa chumbani, kama karatasi.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "herufi",
+                "id": "letters",
+                "label": "Chembe Zinaunda Herufi"
+              },
+              {
+                "cue": "mwanga",
+                "id": "light",
+                "label": "Mwanga Wa Chumbani Unaakisiwa"
+              },
+              {
+                "cue": "karatasi",
+                "id": "paper",
+                "label": "Inaonekana Kama Karatasi"
+              }
+            ],
+            "title": "Kwa Nini Inafanana Na Karatasi"
+          }
+        },
+        {
+          "say": "Na betri? Inatumika hasa ukurasa unapobadilika, ndiyo maana e-reader nyingi hudumu kwa wiki kadhaa.",
+          "visual": {
+            "label": "kadhaa kwa chaji moja, kwa e-reader nyingi",
+            "sub": "Umeme hutumika hasa ukurasa unapobadilika",
+            "value": "Wiki"
+          }
+        },
+        {
+          "say": "Kila ukifungua ukurasa, umati wa chembe unasogea kwa ajili yako. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Umati Unasogea Kwa Ajili Yako"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Vifuko vidogo sana vina chembe nyeusi na nyeupe, na umeme kidogo unaamua utaona rangi gani.\nMwanga wa chumbani unamalizia kazi, kama kwenye karatasi.\nJe, wewe unapenda kusoma kwenye karatasi au kwenye skrini?",
+        "hashtags": [
+          "#ereader",
+          "#vitabu",
+          "#teknolojia",
+          "#maajabu",
+          "#jifunze"
+        ],
+        "hook": "Maneno kwenye e-reader yako hayawaki kama taa. Yameundwa na kitu kinachosogea."
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
