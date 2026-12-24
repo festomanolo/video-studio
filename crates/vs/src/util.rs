@@ -48,6 +48,14 @@ pub fn ffmpeg() -> Result<PathBuf> {
     bail!("ffmpeg not found: set FFMPEG or install it")
 }
 
+/// Integrated loudness of an audio file in LUFS.
+pub fn loudness(file: &Path) -> Option<f32> {
+    let out = Command::new(ffmpeg().ok()?).args(["-hide_banner", "-nostats", "-i"]).arg(file).args(["-vn", "-af", "ebur128", "-f", "null", "-"]).output().ok()?;
+    let log = String::from_utf8_lossy(&out.stderr).to_string();
+    let line = log.lines().rev().find(|l| l.trim_start().starts_with("I:") && l.contains("LUFS"))?;
+    line.split_whitespace().nth(1)?.parse().ok().filter(|l: &f32| *l > -69.0)
+}
+
 pub fn run_ffmpeg(args: &[&str]) -> Result<()> {
     let ff = ffmpeg()?;
     let out = Command::new(&ff)
