@@ -62,7 +62,7 @@
      { "cue": "Oh", "set": { "tip": 0.55, "me.mood": "wow" }, "ease": "bounce", "sfx": "swoosh-deep" },
      { "cue": "tips", "pulse": ["me"] }
     ] } },
-  { "say": "Do the same on the right. Three times two is six. Level again! The whole bag is six kilos.",
+  { "say": "Do the same on the right. Three times two is six. Level! The whole bag is six kilos.",
    "visual": { "type": "lesson",
     "objects": [
      { "id": "whole", "type": "rect", "cue": "whole", "x": -2.55, "y": -0.2, "w": 2.8, "h": 4.2, "r": 0.2, "fill": "softteal", "width": 9 },
