@@ -156,7 +156,7 @@
      { "cue": "six", "card": "[coral:× 6]", "set": { "me.mood": "happy" } },
      { "cue": "multiply", "set": { "k": 6 }, "until": "six#2", "ease": "linear", "card": "[coral:{{round(k)}} ×] ([deepteal:{x/2}] + [deepteal:{x/3}]) = [coral:{{round(k)}} ×] [deepamber:5]" }
     ] } },
-  { "say": "Six halves make three x. Six thirds make two x. That is five x, and it equals thirty.",
+  { "say": "Six halves make three x. Six thirds make two x. Five x is thirty. So each x is six!",
    "visual": { "type": "lesson",
     "objects": [
      { "id": "gh", "type": "rect", "cue": "three", "repeat": 3, "x": -3.37, "y": "-1.35+1.9*i", "w": 2.46, "h": 1.9, "r": 0.15, "fill": "softteal", "width": 9 },
