@@ -58,6 +58,42 @@
       ],
       "voice": "kokoro:af_heart",
       "weekly": "12:00 = a light format (jokes, would you rather, quiz). 21:00 = the 'Hidden History' documentary series, one 60-90 s episode a night (engine studio, vertical, calm narrator): surprising history people don't know, myth versus fact. Current arc: Knights Templar in three parts, the early Church (Nicaea), then great events. Use only the facts the planner gives."
+    },
+    {
+      "account": "City Street Instagram (Kiswahili history and mysteries)",
+      "agent": "claude",
+      "avatar": false,
+      "brief": "CHANNEL: City Street, hadithi za kweli za historia na siri zake, KISWAHILI ONLY. Two episodes a day: 20:30 is about Tanzania or Africa, 12:30 is world history and mysteries (Templars and the like) told for Tanzanians. Every spoken line, label, caption and hashtag choice is in natural Tanzanian Kiswahili sanifu with a street storyteller's warmth: short sentences, spoken rhythm, no word-for-word English. Say years and numbers the way people say them. For \"follow\" write \"nifollow\" (never \"nifuatilie\"). FORMAT: CARTOON EPISODES: every scene is a `toon` visual (mode trend, photos false, 2-3 camera shots per scene) directed as the 'Cartoon episodes' section of the make-video SKILL says. For African stories use the African sets, looks and props (kijiji, savanna, pwani, magofu, zimbabwe; msimulizi, chief, chiefess, warrior, elder, mama, trader, askari, officer). African characters must always use African looks. Reference: projects/street-sample-fuvu-la-mkwawa. 55-75 s, 9-11 scenes, at most 16 words per line. STRUCTURE: 1) STOP THE SCROLL: line 1 is at most 9 words and says the strangest true thing as a shock, an accusation or an impossible question aimed at the viewer ('Kwa nini mkataba wa dunia ulidai fuvu la Mtanzania huyu?'). Never open with a year, a greeting, a place name or 'Je wajua'. Its picture is the strangest object or face of the story, extreme close-up (cam insert or extreme), with nothing in front of it (never close or extreme on someone holding ngao, or with a person between them and the camera), already moving at frame 0, with a cut within 1.5 s. Line 2 raises the stakes and does not answer line 1; the answer comes only near the end. A new surprise at least every 8 s. REAL PICTURES inside the cartoon: 3-5 scenes per video carry `photo`: { \"commons\": \"File:<exact name>\", \"cue\": \"<word in say>\", \"caption\": \"<who or what, year, in Kiswahili>\" }: a framed real picture that swings in over the cartoon for about 3 s, then the cartoon goes on. Show the real people, places and objects of the story, each when it is named, never in scene 1. Find files with `target/release/vs search commons \"<name>\"` (try several short English or German names; run searches one at a time, 5 s apart) and use only files whose title or description says it is that very person, place or object; copy the name exactly. Say what it is in the caption: 'Picha' for a photograph, 'Mchoro' for a drawing or painting, with the year when known; if a picture only shows something of the same kind or time, the caption says so. No real picture of a person exists or is certain: show their place or object instead, never someone else. No pictures of dead bodies or human remains. MUSIC: every video has a bed that fits its story: \"music\": { \"query\": \"id:<track id>\", \"under\": 16 } with one of these: African story with energy, battle or pride (hand drums) id:599edeaf-0e13-4d0b-aa5d-f2dd0293c2d9; loss, war or respect (sad strings) id:7a03d5d7-7a2d-4ffb-a7de-78f7747468bd; mystery or theory (suspense strings) id:b22c3e69-5781-4abd-b2de-4a529b2e6aa2; medieval, knights, dark plots (dark strings) id:14b001a3-41fc-441a-8cfd-849aa7e9ad5b; sea and ships id:2dd00900-c00e-49fb-9be4-f15102770c43; ancient ruins, discovery id:0fe24229-118d-4e24-8c46-97f2c0841756; wonder, nature, science id:f4a47abd-629a-4216-bca5-1d3d1b637802. Do not use the same track in both videos of one day. Never use a plain music search. 2) flashback: 'Turudi nyuma, mwaka...' how it began. 3) the turn. 4) re-hook about halfway ('Lakini hapa ndipo...'). 5) the detail almost nobody knows. 6) msimulizi closes with one either/or question people will argue about in the comments, then 'nifollow'. TRUTH: use ONLY the facts given. Legends are introduced with 'Wazee wanasimulia...'. Theories and conspiracy theories are introduced with 'Kuna nadharia...' and the video always says what the evidence shows. Never present a theory as fact. No claims about living people, current politics, elections, or any tribe or religion being better or worse; no witchcraft accusations. Deaths are told with respect, bloodless. Fill project.json `social` {hook, caption, hashtags, ytTitle, ytDescription, ytTags} in Kiswahili: hook under 110 chars with a curiosity gap, caption 1-3 short lines then one question, 4-5 specific hashtags (#historia #Tanzania plus the place or person).",
+      "color": "#f0b541",
+      "engine": "studio",
+      "format": "vertical",
+      "formats": [
+        "machifu",
+        "hidden gem",
+        "ilianzaje",
+        "nadharia",
+        "hadithi za wazee",
+        "maajabu ya Afrika",
+        "shujaa aliyesahaulika",
+        "siri za dunia"
+      ],
+      "id": "street",
+      "language": "Kiswahili",
+      "length": "short",
+      "mode": "trend",
+      "name": "City Street (Kiswahili)",
+      "options": {},
+      "publishAccount": "street",
+      "slots": [
+        "12:30",
+        "20:30"
+      ],
+      "voice": "chatterbox:street",
+      "voices": [
+        "chatterbox:street-george",
+        "chatterbox:street"
+      ],
+      "weekly": "Two videos every day. 12:30 = 'siri za dunia': a Kiswahili remake of one 21:00 mini documentary of channel `mix` in content/calendar.json that channel `street` has not told yet (same facts, copied exactly; put its project id in `notes` as 'Source: projects/<id>/project.json'); this is the one case where repeating a topic of another channel is wanted. When none are left, plan new world history mysteries of the same kind. 20:30 = a story of Tanzania or Africa. Rotate: Monday a chief or kingdom (machifu), Tuesday a hidden gem of Tanzania (place people can visit), Wednesday 'Ilianzaje?' (how a name, city, food, object or custom began), Thursday a mystery or theory (nadharia) with what the evidence says, Friday a legend of the elders, Saturday a wonder of wider Africa, Sunday a forgotten hero or event. At least 4 of these 7 are about Tanzania. Write `topic` in plain ASCII Kiswahili, and `hook` in Kiswahili. Check every name, date and number on the web in at least two independent sources before putting it in `facts`; when sources disagree give the range or leave it out, and say in `notes` what is debated. No current politics, no living people."
     }
   ]
 }
