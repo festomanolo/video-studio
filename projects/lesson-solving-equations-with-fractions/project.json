@@ -109,15 +109,7 @@
      { "cue": "half", "pulse": ["half", "halfT"], "set": { "tip": -0.4, "me.mood": "wow" }, "ease": "bounce", "card": "[deepteal:x] + [deepamber:1] is less than [deepamber:6]" },
      { "cue": "tips", "pulse": ["me"] }
     ] } },
-  { "say": "The one must double too. Every part gets multiplied. Now it is level.",
-   "visual": { "type": "lesson",
-    "do": [
-     { "cue": "one", "hide": ["miss"], "pulse": ["one", "oneT"] },
-     { "cue": "double", "set": { "c": 2, "tip": 0 }, "over": 0.6, "card": "[deepteal:x] + [deepamber:2] = [deepamber:6]" },
-     { "cue": "Every", "pulse": ["half", "halfT", "one", "oneT", "keep", "keepT", "off", "offT"] },
-     { "cue": "level", "set": { "me.mood": "happy" }, "pulse": ["me"], "sfx": "chime" }
-    ] } },
-  { "say": "Take two from both sides. So x is four.",
+  { "say": "The one must double too. Every part! Level. Now take two from both sides. So x is four.",
    "visual": { "type": "lesson",
     "objects": [
      { "id": "whole", "type": "rect", "cue": "x", "x": -3.2, "y": -0.9, "w": 2.6, "h": 2.8, "r": 0.2, "fill": "softteal", "width": 9 },
