@@ -208,7 +208,7 @@
     "do": [
      { "cue": "Fractions", "card": "[deepteal:{x/2}] + [deepteal:{x/3}] = [deepamber:500]", "pulse": ["lunchT", "busT"] },
      { "cue": "Multiply", "card": "multiply [coral:every] part" },
-     { "cue": "gone", "card": "[deepteal:3x] + [deepteal:2x] = [deepamber:3000]", "pulse": ["me", "a6T"] }
+     { "cue": "gone", "pulse": ["me", "a6T"] }
     ] } }
  ]
 }
