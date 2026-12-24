@@ -181,13 +181,7 @@
      { "cue": "each", "card": "[deepteal:x] = [deepamber:30] ÷ 5", "pulse": ["ghT", "gtT"] },
      { "cue": "six#3", "hide": ["onesT"], "card": "[deepteal:x] = [deepamber:6]", "pulse": ["me"], "sfx": "chime" }
     ] } },
-    ],
-    "do": [
-     { "cue": "Share", "card": "[deepteal:x] = [deepamber:30] ÷ 5", "pulse": ["n30"] },
-     { "cue": "Each", "pulse": ["ghT", "gtT"] },
-     { "cue": "six", "hide": ["onesT"], "card": "[deepteal:x] = [deepamber:6]", "pulse": ["me"], "sfx": "chime" }
-    ] } },
-  { "say": "Say half your money buys lunch, and a third pays the bus. That is five hundred shillings. So you had six hundred!",
+  { "say": "Half your money buys lunch. A third pays the bus. That is five hundred shillings. So you had six hundred!",
    "visual": { "type": "lesson", "clear": true, "card": "my money = [deepteal:x]",
     "objects": [
      { "id": "bar", "type": "rect", "x": 0, "y": 0.6, "w": 9, "h": 1.6, "r": 0, "fill": "softteal" },
