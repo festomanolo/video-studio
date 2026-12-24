@@ -162,3 +162,85 @@
       "#dnastorage",
       "#futuretech",
       "#sciencefacts",
+      "#datastorage",
+      "#everydaytech"
+    ],
+    "hook": "Your photos may one day be kept in the same stuff that carries the instructions for life.",
+    "ytDescription": "Files are zeros and ones, and those can be translated into the four letters of DNA, made in a lab and read back, as scientists showed in 2017. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "dna data storage",
+      "storing files in dna",
+      "future of storage",
+      "dna explained simply",
+      "future technology",
+      "tech for beginners"
+    ],
+    "ytTitle": "Your Photos Could One Day Be Stored Inside DNA"
+  },
+  "style": "tech",
+  "theme": "neon",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Siku moja picha zako zinaweza kuhifadhiwa ndani ya DNA.",
+          "visual": {
+            "kicker": "TEKNOLOJIA YA KESHO",
+            "subtitle": "Inaonekana haiwezekani. Inawezekana.",
+            "title": "Picha Zako Ndani Ya DNA"
+          }
+        },
+        {
+          "say": "DNA ni kitabu cha maelekezo ndani ya viumbe hai, kilichoandikwa kwa herufi nne za kemikali.",
+          "visual": {
+            "items": [
+              {
+                "cue": "maelekezo",
+                "icon": "📖",
+                "text": "Inabeba maelekezo"
+              },
+              {
+                "cue": "viumbe",
+                "icon": "🌱",
+                "text": "Ipo ndani ya viumbe hai"
+              },
+              {
+                "cue": "herufi",
+                "icon": "🧬",
+                "text": "Herufi nne: A, C, G, T"
+              }
+            ],
+            "title": "Kitabu Cha Maelekezo Ya Uhai"
+          }
+        },
+        {
+          "say": "Kompyuta nayo huandika picha zako, lakini kwa kutumia sifuri na moja tu.",
+          "visual": {
+            "kicker": "NDANI YA KOMPYUTA",
+            "subtitle": "Hivyo ndivyo kila faili hutunzwa",
+            "title": "Sifuri Na Moja Tu"
+          }
+        },
+        {
+          "say": "Kama kutafsiri kitabu, faili linageuzwa kuwa herufi za DNA, kisha zinatengenezwa maabara.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "faili",
+                "id": "file",
+                "label": "Faili Lako",
+                "sub": "sifuri na moja"
+              },
+              {
+                "cue": "herufi",
+                "id": "letters",
+                "label": "Herufi Za DNA",
+                "sub": "A, C, G na T"
+              },
+              {
+                "cue": "zinatengenezwa",
+                "id": "lab",
+                "label": "DNA Halisi",
+                "sub": "imetengenezwa maabara"
+              }
+            ],
