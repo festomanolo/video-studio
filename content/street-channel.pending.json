@@ -1,0 +1,196 @@
+{
+  "_doc": "City Street, prepared 2026-12-24, not active yet. To activate: set the real Instagram handle in account.handle + targets.profile, restart com.videostudio.gui (the running copy predates publishAccount and would post these to florah_vista), then add account to publish.json, channel to channels.json and items through /api/calendar/items.",
+  "account": {
+    "label": "City Street (Kiswahili)",
+    "handle": "the.citystreet",
+    "language": "sw",
+    "promise": "historia na siri za Afrika usizozijua",
+    "brandTags": [],
+    "targets": [
+      {
+        "id": "instagram-street",
+        "platform": "instagram",
+        "profile": "the.citystreet"
+      }
+    ],
+    "keepSlots": true
+  },
+  "channel": {
+    "id": "street",
+    "name": "City Street (Kiswahili)",
+    "account": "City Street Instagram (Kiswahili history and mysteries)",
+    "publishAccount": "street",
+    "agent": "claude",
+    "avatar": false,
+    "language": "Kiswahili",
+    "voice": "chatterbox:street",
+    "color": "#f0b541",
+    "engine": "studio",
+    "mode": "trend",
+    "format": "vertical",
+    "length": "short",
+    "options": {},
+    "slots": [
+      "12:30",
+      "20:30"
+    ],
+    "formats": [
+      "machifu",
+      "hidden gem",
+      "ilianzaje",
+      "nadharia",
+      "hadithi za wazee",
+      "maajabu ya Afrika",
+      "shujaa aliyesahaulika",
+      "siri za dunia"
+    ],
+    "brief": "CHANNEL: City Street, hadithi za kweli za historia na siri zake, KISWAHILI ONLY. Two episodes a day: 20:30 is about Tanzania or Africa, 12:30 is world history and mysteries (Templars and the like) told for Tanzanians. Every spoken line, label, caption and hashtag choice is in natural Tanzanian Kiswahili sanifu with a street storyteller's warmth: short sentences, spoken rhythm, no word-for-word English. Say years and numbers the way people say them. For \"follow\" write \"nifollow\" (never \"nifuatilie\"). FORMAT: CARTOON EPISODES: every scene is a `toon` visual (mode trend, photos false, 2-3 camera shots per scene) directed as the 'Cartoon episodes' section of the make-video SKILL says. For African stories use the African sets, looks and props (kijiji, savanna, pwani, magofu, zimbabwe; msimulizi, chief, chiefess, warrior, elder, mama, trader, askari, officer). African characters must always use African looks. Reference: projects/street-sample-fuvu-la-mkwawa. 55-75 s, 9-11 scenes, at most 16 words per line. STRUCTURE: 1) STOP THE SCROLL: line 1 is at most 9 words and says the strangest true thing as a shock, an accusation or an impossible question aimed at the viewer ('Kwa nini mkataba wa dunia ulidai fuvu la Mtanzania huyu?'). Never open with a year, a greeting, a place name or 'Je wajua'. Its picture is the strangest object or face of the story, extreme close-up (cam insert or extreme), with nothing in front of it (never close or extreme on someone holding ngao, or with a person between them and the camera), already moving at frame 0, with a cut within 1.5 s. Line 2 raises the stakes and does not answer line 1; the answer comes only near the end. A new surprise at least every 8 s. REAL PICTURES inside the cartoon: 3-5 scenes per video carry `photo`: { \"commons\": \"File:<exact name>\", \"cue\": \"<word in say>\", \"caption\": \"<who or what, year, in Kiswahili>\" }: a framed real picture that swings in over the cartoon for about 3 s, then the cartoon goes on. Show the real people, places and objects of the story, each when it is named, never in scene 1. Find files with `target/release/vs search commons \"<name>\"` (try several short English or German names; run searches one at a time, 5 s apart) and use only files whose title or description says it is that very person, place or object; copy the name exactly. Say what it is in the caption: 'Picha' for a photograph, 'Mchoro' for a drawing or painting, with the year when known; if a picture only shows something of the same kind or time, the caption says so. No real picture of a person exists or is certain: show their place or object instead, never someone else. No pictures of dead bodies or human remains. MUSIC: every video has a bed that fits its story: \"music\": { \"query\": \"id:<track id>\", \"under\": 16 } with one of these: African story with energy, battle or pride (hand drums) id:599edeaf-0e13-4d0b-aa5d-f2dd0293c2d9; loss, war or respect (sad strings) id:7a03d5d7-7a2d-4ffb-a7de-78f7747468bd; mystery or theory (suspense strings) id:b22c3e69-5781-4abd-b2de-4a529b2e6aa2; medieval, knights, dark plots (dark strings) id:14b001a3-41fc-441a-8cfd-849aa7e9ad5b; sea and ships id:2dd00900-c00e-49fb-9be4-f15102770c43; ancient ruins, discovery id:0fe24229-118d-4e24-8c46-97f2c0841756; wonder, nature, science id:f4a47abd-629a-4216-bca5-1d3d1b637802. Do not use the same track in both videos of one day. Never use a plain music search. 2) flashback: 'Turudi nyuma, mwaka...' how it began. 3) the turn. 4) re-hook about halfway ('Lakini hapa ndipo...'). 5) the detail almost nobody knows. 6) msimulizi closes with one either/or question people will argue about in the comments, then 'nifollow'. TRUTH: use ONLY the facts given. Legends are introduced with 'Wazee wanasimulia...'. Theories and conspiracy theories are introduced with 'Kuna nadharia...' and the video always says what the evidence shows. Never present a theory as fact. No claims about living people, current politics, elections, or any tribe or religion being better or worse; no witchcraft accusations. Deaths are told with respect, bloodless. Fill project.json `social` {hook, caption, hashtags, ytTitle, ytDescription, ytTags} in Kiswahili: hook under 110 chars with a curiosity gap, caption 1-3 short lines then one question, 4-5 specific hashtags (#historia #Tanzania plus the place or person).",
+    "weekly": "Two videos every day. 12:30 = 'siri za dunia': a Kiswahili remake of one 21:00 mini documentary of channel `mix` in content/calendar.json that channel `street` has not told yet (same facts, copied exactly; put its project id in `notes` as 'Source: projects/<id>/project.json'); this is the one case where repeating a topic of another channel is wanted. When none are left, plan new world history mysteries of the same kind. 20:30 = a story of Tanzania or Africa. Rotate: Monday a chief or kingdom (machifu), Tuesday a hidden gem of Tanzania (place people can visit), Wednesday 'Ilianzaje?' (how a name, city, food, object or custom began), Thursday a mystery or theory (nadharia) with what the evidence says, Friday a legend of the elders, Saturday a wonder of wider Africa, Sunday a forgotten hero or event. At least 4 of these 7 are about Tanzania. Write `topic` in plain ASCII Kiswahili, and `hook` in Kiswahili. Check every name, date and number on the web in at least two independent sources before putting it in `facts`; when sources disagree give the range or leave it out, and say in `notes` what is debated. No current politics, no living people.",
+    "voices": [
+      "chatterbox:street-george",
+      "chatterbox:street"
+    ]
+  },
+  "items": [
+    {
+      "channel": "street",
+      "date": "2026-12-28",
+      "slot": "12:30",
+      "format": "siri za dunia",
+      "topic": "Knights Templar sehemu ya 1",
+      "hook": "Kwa nini mashujaa wawili walipanda farasi mmoja?",
+      "facts": "Hidden History: Knights Templar (part 1 of 3). Facts: founded around 1119 in Jerusalem by Hugh de Payns and a small band of knights (traditionally nine) to protect Christian pilgrims; King Baldwin II gave them quarters on the Temple Mount, which is why they were called the Poor Knights of the Temple of Solomon; their seal showed two knights riding one horse, a sign of poverty and brotherhood; the Church recognised the order at the Council of Troyes in 1129 with support from Bernard of Clairvaux; a papal bull in 1139 made them answer only to the Pope.",
+      "notes": "Sehemu ya 1 kati ya 3: say so on the label of the first scene and end with a teaser for part 2 (their money). Source: projects/mix-11302100-knights-templar-part-nine/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length)."
+    },
+    {
+      "channel": "street",
+      "date": "2026-12-28",
+      "slot": "20:30",
+      "format": "machifu",
+      "topic": "Fuvu la Mtwa Mkwawa",
+      "hook": "Fuvu la Mtanzania mmoja liliandikwa ndani ya mkataba uliomaliza Vita Kuu ya Kwanza.",
+      "facts": "Mkwawa led the Hehe of Iringa, based at Kalenga. On 17 August 1891 his warriors defeated a German force at Lugalo. The Germans took his fort at Kalenga on 30 October 1894. He kept resisting until 19 June 1898, when, surrounded, he chose death over capture. His skull was taken to Germany. The Treaty of Versailles (1919) named the skull and demanded its return. It was found in a museum in Bremen and returned in 1954; it is in the museum at Kalenga.",
+      "notes": "Debated: some people doubt the returned skull is really his. Say so. Pictures (checked): File:Iringa - Kalenga 1894.png (map of his capital); File:Lugalo German Monument.jpg (monument at the Lugalo battlefield); File:The National Archives UK - CO 1069-159-91.jpg (his grandson, Chief Adam Sapi, on 9 June 1954, the day the skull was returned); File:The National Archives UK - CO 1069-159-73.jpg (the museum at Kalenga). No picture of the skull itself; no certain photograph of Mkwawa exists. Finished example of this very story: projects/street-sample-fuvu-la-mkwawa/project.json (reuse its scenes, photos and music)."
+    },
+    {
+      "channel": "street",
+      "date": "2026-12-29",
+      "slot": "12:30",
+      "format": "siri za dunia",
+      "topic": "Knights Templar sehemu ya 2 benki ya watawa",
+      "hook": "Watawa hawa walimkopesha hadi mfalme wa Ufaransa.",
+      "facts": "Hidden History: Knights Templar (part 2 of 3). Facts: the order received land and gifts across Europe; a pilgrim could leave money at a Templar house at home and take it out in the Holy Land using a written document, a kind of early traveller's cheque (historians debate how far this went); the Templars kept royal treasure in their strongholds, including in Paris and London; they were monks who took vows of poverty yet became very wealthy as an organisation; kings and nobles borrowed from them, including the French crown.",
+      "notes": "Sehemu ya 2 kati ya 3: say so on the label of the first scene and end with a teaser for part 3 (the arrests). Source: projects/mix-12012100-knights-templar-part-the/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length)."
+    },
+    {
+      "channel": "street",
+      "date": "2026-12-29",
+      "slot": "20:30",
+      "format": "hidden gem",
+      "topic": "Engaruka mji wa mawe uliotoweka",
+      "hook": "Kuna mji wa mawe Tanzania ambao watu wake waliondoka, na hakuna anayejua kwa nini.",
+      "facts": "Engaruka is in northern Tanzania, in the Rift Valley. Stone terraces and irrigation channels cover about 2,000 hectares, the largest abandoned irrigated and terraced landscape in East Africa. Its fields date from the 15th to the 18th century. Farmers used the channels to catch fertile soil carried by water. Then it was abandoned.",
+      "notes": "Debated: why it was abandoned is unclear. Research found no evidence that outsiders built it; say it was built by Africans, and do not name one certain people."
+    },
+    {
+      "channel": "street",
+      "date": "2026-12-30",
+      "slot": "12:30",
+      "format": "siri za dunia",
+      "topic": "Knights Templar sehemu ya 3 Ijumaa tarehe 13",
+      "hook": "Asubuhi moja, mfalme aliwakamata Templar kote Ufaransa.",
+      "facts": "Hidden History: Knights Templar (part 3 of 3). Facts: on 13 October 1307 King Philip IV of France had Templars arrested across France in one coordinated move; Philip owed the order large debts; Templars were accused of heresy and many confessions came under torture; Pope Clement V dissolved the order in 1312; the last Grand Master Jacques de Molay was burned at the stake in Paris in 1314; historians still debate the \"Friday the 13th\" superstition link, which is a popular story rather than proven. Tone: calm documentary narrator, close with what survives of the Templars today (buildings, legends).",
+      "notes": "Sehemu ya 3 kati ya 3: say so on the label of the first scene. Torture and the burning are told, never shown. Source: projects/mix-12022100-knights-templar-part-friday/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length)."
+    },
+    {
+      "channel": "street",
+      "date": "2026-12-30",
+      "slot": "20:30",
+      "format": "ilianzaje",
+      "topic": "Vita vya Maji Maji vilianzaje",
+      "hook": "Vita vikubwa kuliko vyote vya Tanganyika vilianza na maji.",
+      "facts": "The Maji Maji war against German rule began in July 1905 in the Matumbi area and lasted until 1907. Kinjikitile Ngwale, a spiritual leader, gave people maji, a water medicine believed to protect them from bullets. He was hanged on 4 August 1905, only weeks after the war began, but it spread across the south. The German estimate was 75,000 deaths; later scholars estimate over 250,000. Tanzanians remember it as an early stirring of national unity.",
+      "notes": "Tell the belief with respect. Say 'inakadiriwa' for deaths. Pictures to check first: File:Gustav Adolf von Götzen.jpg (the governor), File:Boma Mahenge German East Africa 1907-14.jpg."
+    },
+    {
+      "channel": "street",
+      "date": "2026-12-31",
+      "slot": "12:30",
+      "format": "siri za dunia",
+      "topic": "Mary Celeste meli iliyokutwa bila mtu",
+      "hook": "Watu kumi walipotea baharini. Meli yao ilikutwa salama.",
+      "facts": "The Mary Celeste was a merchant ship (a brigantine). It left New York in November 1872 heading for Genoa, Italy, with 10 people: Captain Benjamin Briggs, his wife, their two-year-old daughter, and seven crew. On 4 December 1872 the ship Dei Gratia found it drifting in the Atlantic, with no one aboard; the lifeboat was gone. The ship was seaworthy and the cargo, barrels of industrial alcohol, was mostly intact. What happened to the people is unknown; they were never found. Say: many experts think they left in fear that fumes from the alcohol might explode. Myth: the story of a hot breakfast still on the table was invented in later fiction.",
+      "notes": "Pictures: File:Mary Celeste as Amazon in 1861.jpg; File:Mary Celeste engraving.jpg Source: projects/mix-12152100-the-mary-celeste-the/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length)."
+    },
+    {
+      "channel": "street",
+      "date": "2026-12-31",
+      "slot": "20:30",
+      "format": "nadharia",
+      "topic": "Sarafu za Kilwa zilizokutwa Australia",
+      "hook": "Sarafu za Kilwa zilikutwa Australia. Zilifikaje huko?",
+      "facts": "Kilwa, an island off southern Tanzania, was a rich trading city that struck its own coins. In 1944 Maurie Isenberg, an Australian radar operator, found a few old coins on a beach in the Wessel Islands of northern Australia; some were later identified as Kilwa coins, hundreds of years old. Dutch coins were found with them. A 2013 expedition found no more. Portugal seized Kilwa in 1505.",
+      "notes": "Theories: Kilwa or Arab traders sailed there, or Portuguese or later sailors carried the coins. None is proven; say so. Do not give an exact number of coins. Pictures to check first: File:Great House (34201573126).jpg, File:Makutani Palace ruins, Kilwa Kisiwani, built by the Omanis in the 18th century (1) (28456780874).jpg, File:Small domed mosque, Kilwa Kisiwani (2) (28455075953).jpg."
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-01",
+      "slot": "12:30",
+      "format": "siri za dunia",
+      "topic": "Ugonjwa wa kucheza wa mwaka 1518",
+      "hook": "Kwa nini mji huu uliwaambia wagonjwa waendelee kucheza?",
+      "facts": "Hidden History: the Dancing Plague of 1518. Facts: in July 1518 in Strasbourg (then part of the Holy Roman Empire, today in France), a woman known as Frau Troffea began dancing in the street; over the following weeks many other people joined her; city leaders at first believed more dancing would cure it, so they set up a stage and hired musicians; later they banned public music and dancing and sent dancers to a shrine to pray for healing; city records, sermons and doctors' notes from the time describe the event. Tone: calm documentary narrator, myth-versus-fact structure.",
+      "notes": "The cause is still debated: say 'historians debate the cause; many experts think it was a kind of mass stress reaction in a time of famine and disease'. The number of dancers and claims that people danced to death are uncertain: say 'some accounts claim', and give no numbers. Source: projects/mix-12102100-the-dancing-plague-of/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length)."
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-01",
+      "slot": "20:30",
+      "format": "shujaa aliyesahaulika",
+      "topic": "Meli ya kivita iliyojificha Rufiji",
+      "hook": "Meli kubwa ya kivita ya Ujerumani iliwahi kujificha ndani ya mto Rufiji.",
+      "facts": "The German cruiser Konigsberg hid in the Rufiji delta from October 1914, in the First World War, while its damaged machinery was carried overland to Dar es Salaam for repair. British ships searched for it and blocked the way out. Two shallow-water warships, Severn and Mersey, came from Malta. The ship was scuttled by its crew on 11 July 1915. They saved all ten of its main guns and used them on land. The wreck later sank into the river bed.",
+      "notes": "Remember the African porters and local people caught up in a war that was not theirs; give no number. Pictures: search the cruiser Königsberg and the Rufiji delta."
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-02",
+      "slot": "12:30",
+      "format": "siri za dunia",
+      "topic": "Antikythera kompyuta ya miaka elfu mbili",
+      "hook": "Kompyuta ya miaka elfu mbili ilikutwa chini ya bahari.",
+      "facts": "Sponge divers found an ancient shipwreck off the Greek island of Antikythera in 1900. Among the objects recovered was a corroded lump of bronze, and in 1902 it was noticed to contain gear wheels. It is a hand-powered device from ancient Greece, about 2,000 years old; experts debate the exact date. At least 30 bronze gears survive. It modelled the movements of the Sun and Moon, predicted eclipses and tracked the cycle of athletic games including the Olympics. It is often called the first known analogue computer. It is kept in the National Archaeological Museum in Athens.",
+      "notes": "Pictures: File:NAMA Machine d'Anticythère 1.jpg; File:The Antikythera Mechanism (3471987204).jpg Source: projects/mix-12232100-the-antikythera-mechanism-000/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length)."
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-02",
+      "slot": "20:30",
+      "format": "maajabu ya Afrika",
+      "topic": "Great Zimbabwe na uongo wa wakoloni",
+      "hook": "Walisema Waafrika hawawezi kujenga hii. Walikuwa wanadanganya.",
+      "facts": "Great Zimbabwe is a stone city in southern Africa with high walls built without mortar. In 1891 Theodore Bent claimed outsiders such as Phoenicians built it. Others linked it to the Queen of Sheba. Richard Hall's digging destroyed much of the evidence. In 1906 David Randall-MacIver and in 1929 Gertrude Caton-Thompson concluded that local Africans built it. The country Zimbabwe takes its name from it.",
+      "notes": "The outsider story is a debunked myth: say so plainly."
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-03",
+      "slot": "12:30",
+      "format": "siri za dunia",
+      "topic": "Tunguska mlipuko uliolaza miti milioni 80",
+      "hook": "Miti milioni themanini ililala chini. Shimo halikuonekana.",
+      "facts": "Hidden History: the Tunguska Event. Facts: happened on the morning of 30 June 1908 near the Podkamennaya Tunguska River in Siberia, Russia; the blast flattened about 80 million trees over roughly 2,150 square kilometres; no impact crater was found; the first scientific expedition, led by Leonid Kulik, reached the site in 1927; scientists think a space rock exploded in the air several kilometres above the ground (an airburst) instead of hitting the surface; the area was so remote that no deaths were confirmed. Tone: calm documentary narrator, closing question about what would happen if it struck a city today.",
+      "notes": "Whether the object was an asteroid or a comet is still debated: say 'many experts think it was a small asteroid or comet'. Do not give a blast size in megatons. Source: projects/mix-12072100-the-tunguska-blast-80/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length)."
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-03",
+      "slot": "20:30",
+      "format": "hidden gem",
+      "topic": "Mjusi mkubwa wa Tendaguru",
+      "hook": "Mnyama mkubwa kuliko nyumba ya ghorofa tatu alitoka Lindi. Leo yuko Berlin.",
+      "facts": "At Tendaguru hill in Lindi region, a German expedition dug up dinosaur bones from 1909 to 1913. More than 200 tonnes of bones were carried by African porters to the port and shipped to Berlin. The skeleton of Giraffatitan stands in Berlin's natural history museum, more than 13 metres high, and has been on show since 1937. It lived about 150 million years ago.",
+      "notes": "Closing question: should it come home, or stay in Berlin? Keep it respectful, take no side. Pictures to check first: File:Tendaguru Tendaguru1.jpg (Boheti bin Amrani), File:Tendaguru Tendaguru3.jpg, File:Janensch.jpg."
+    }
+  ]
+}
