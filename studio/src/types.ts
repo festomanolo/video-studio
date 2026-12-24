@@ -40,13 +40,15 @@ export type Visual =
       type: 'toon';
       set?: string;
       time?: 'day' | 'dawn' | 'dusk' | 'night' | 'grey';
-      era?: 'medieval' | 'ancient' | 'egypt' | 'modern';
+      era?: 'medieval' | 'ancient' | 'egypt' | 'africa' | 'modern';
       weather?: 'snow' | 'rain' | 'ash' | 'embers' | 'confetti';
       label?: string;
       cast?: import('./scenes/toon').ToonActor[];
       crowd?: { count?: number; look?: string; act?: import('./toon/actors').Act; mood?: import('./toon/actors').Mood; face?: 'camera' | 'away' | 'left' | 'right'; hold?: import('./toon/actors').Hold; holdShare?: number };
       props?: import('./scenes/toon').ToonProp[];
       shots?: import('./scenes/toon').ToonShot[];
+      /** A real picture held up over the cartoon; `vs build` fills `image` from the Commons file. */
+      photo?: { commons: string; cue?: string; caption?: string; secs?: number; image?: string };
     }
   // Visual lesson (src/lesson): one continuous animated board; every scene of the project must be a lesson scene.
   | import('./lesson/core').LessonVisual
