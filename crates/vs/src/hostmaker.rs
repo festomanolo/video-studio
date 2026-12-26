@@ -166,8 +166,51 @@ fn make_clip(st: &S, job: &str, c: &Value, prompt: &str, dest: &Path) -> Result<
     anyhow::bail!("Gemini's clip never arrived in Downloads ({last})")
 }
 
-/// Adds the missing host clips to an owner project. Never fails the job.
-pub(super) fn run(st: &S, job: &str, project: &str) {
+/// Gemini itself is the problem (full, slow or out of quota), so the same request can work later.
+fn busy(e: &str) -> bool {
+    let e = e.to_lowercase();
+    ["capacity", "high traffic", "try again later", "limit", "cut off"].iter().any(|s| e.contains(s))
+}
+
+/// Shared by all videos: `asked` = when Gemini last said it was full, `since` = {project: first refusal}.
+fn wait_file(root: &Path) -> PathBuf {
+    root.join(".cache/hostclips-wait.json")
+}
+
+fn waits(root: &Path) -> Value {
+    std::fs::read(wait_file(root)).ok().and_then(|b| serde_json::from_slice(&b).ok()).filter(Value::is_object).unwrap_or_else(|| json!({}))
+}
+
+/// Seconds until this project may ask Gemini again; None = ask now.
+fn hold(w: &Value, c: &Value, t: f64) -> Option<f64> {
+    let next = w["asked"].as_f64()? + c["retryMinutes"].as_f64().unwrap_or(60.0) * 60.0;
+    (next > t).then_some(next - t)
+}
+
+/// True once the project has waited its `waitHours`.
+fn waited_enough(w: &Value, c: &Value, project: &str, t: f64) -> bool {
+    w["since"][project].as_f64().is_some_and(|s| t - s >= c["waitHours"].as_f64().unwrap_or(6.0) * 3600.0)
+}
+
+/// Only the calendar starts a paused job again, so only its videos can wait.
+fn in_calendar(root: &Path, project: &str) -> bool {
+    let cal = std::fs::read(root.join("content/calendar.json")).ok().and_then(|b| serde_json::from_slice::<Value>(&b).ok()).unwrap_or(Value::Null);
+    cal["items"].as_array().is_some_and(|a| a.iter().any(|i| i["project"] == project && i["status"] == "making"))
+}
+
+fn save_waits(root: &Path, w: &Value) {
+    let _ = std::fs::write(wait_file(root), w.to_string());
+}
+
+/// When the project should be tried again, if it is waiting for Gemini.
+pub(super) fn retry_at(root: &Path, project: &str) -> Option<f64> {
+    let w = waits(root);
+    w["since"][project].as_f64()?;
+    Some(now() + hold(&w, &cfg(root), now()).unwrap_or(0.0))
+}
+
+/// Adds the missing host clips to an owner project. Never fails the job; returns true if the video should wait for Gemini.
+pub(super) fn run(st: &S, job: &str, project: &str) -> bool {
     let c = cfg(&st.root);
     let pj = st.root.join("projects").join(project).join("project.json");
     let load = || std::fs::read(&pj).ok().and_then(|b| serde_json::from_slice::<Value>(&b).ok());
