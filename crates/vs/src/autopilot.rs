@@ -366,6 +366,7 @@ fn reconcile(st: &S, cal: &mut Value, s: &Value) -> bool {
                 it["resume"] = Value::Null;
                 it["retryAfter"] = Value::Null;
                 it["authFails"] = Value::Null;
+                it["makeTries"] = Value::Null;
                 changed = true;
             }
             "paused" => {
@@ -395,6 +396,15 @@ fn reconcile(st: &S, cal: &mut Value, s: &Value) -> bool {
                 it["retryAfter"] = json!(now() + 600.0);
                 it["error"] = json!("the writer agent was offline or logged out; retrying in 10 min (if it keeps failing, check the connection and sign the agent in again)");
                 it["authFails"] = json!(it["authFails"].as_u64().unwrap_or(0) + 1);
+                changed = true;
+            }
+            // The script is fine but voice or render broke (ffmpeg killed, disk full...): try production again, twice.
+            "failed" if it["makeTries"].as_u64().unwrap_or(0) < 2 && it["project"].as_str().is_some_and(|p| safe_id(p) && st.root.join("projects").join(p).join("project.json").exists()) => {
+                it["status"] = json!("planned");
+                it["resume"] = json!(true);
+                it["makeTries"] = json!(it["makeTries"].as_u64().unwrap_or(0) + 1);
+                it["retryAfter"] = json!(now() + 900.0);
+                it["error"] = json!("production failed; trying again in 15 min");
                 changed = true;
             }
             "failed" | "cancelled" => {
