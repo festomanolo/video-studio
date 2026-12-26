@@ -1,0 +1,9 @@
+music "Happy Loop #1" by danlucaz (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/danlucaz/sounds/499400
+image "COVID-19 vaccine vial (2024)" by Whispyhistory (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:COVID-19_vaccine_vial_(2024).jpg
+image "Barbara McClintock (1902-1992) shown in her laboratory in 1947" by Smithsonian Institution/Science Service; Restored by Adam Cuerden (Public domain) https://commons.wikimedia.org/wiki/File:Barbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947.jpg
+image "Pacific Northwestern National Laboratory scientist" by U.S. Department of Energy (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/3322308/free-photo-image-laboratory-pipette-331-building
+image "Uni High Urbana illinois" by Ragib Hasan (Ragib) (CC BY 2.5, https://creativecommons.org/licenses/by/2.5) https://commons.wikimedia.org/wiki/File:Uni_High_Urbana_illinois.jpg
+image "Burglar Alarm (17504866645)" by Paul Sableman (Public domain) https://commons.wikimedia.org/wiki/File:Burglar_Alarm_(17504866645).jpg
+image "Test tubes at science fair" by Colette Gemmell (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Test_tubes_at_science_fair.jpg
+image "PSM V70 D094 Nobel prize medals" by Unknown authorUnknown author (Public domain) https://commons.wikimedia.org/wiki/File:PSM_V70_D094_Nobel_prize_medals.jpg
+image "Both, Jan - A Mountain Path - Google Art Project" by Both, Jan (c.1615 - 1652) – Artist Details on Google Art Project (Public domain) https://commons.wikimedia.org/wiki/File:Both,_Jan_-_A_Mountain_Path_-_Google_Art_Project.jpg
