@@ -37,6 +37,18 @@ fn speech_span(s: &[f32]) -> Option<(f32, f32)> {
     Some((runs.first()?.0 as f32 * 0.01, (runs.last()?.1 + 1) as f32 * 0.01))
 }
 
+/// Fails unless the file is a playable video with at least a second of speech.
+pub fn check(src: &Path) -> Result<()> {
+    let raw = std::env::temp_dir().join(format!("vs-hostcheck-{}.wav", std::process::id()));
+    let r = util::run_ffmpeg(&["-i", src.to_str().context("bad path")?, "-map", "0:v:0", "-frames:v", "1", "-f", "null", "-", "-map", "0:a:0", "-ac", "1", "-ar", "48000", "-c:a", "pcm_s16le", raw.to_str().unwrap()])
+        .and_then(|_| audio::read_mono(&raw));
+    let _ = std::fs::remove_file(&raw);
+    match speech_span(&r?) {
+        Some((a, b)) if b - a >= 1.0 => Ok(()),
+        _ => bail!("the clip has no speech"),
+    }
+}
+
 /// Loads a scene's clip and returns the line in the owner's voice (cached by clip + voice sample).
 pub fn load(visual: &serde_json::Value, root: &Path, project_dir: &Path, cache: &Path, voice_wav: &Path) -> Result<Option<HostClip>> {
     let Some(f) = visual.get("hostClip").and_then(|v| v.as_str()) else { return Ok(None) };

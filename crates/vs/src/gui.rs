@@ -28,6 +28,8 @@ const CALENDAR_JS: &str = include_str!("../gui/calendar.js");
 
 #[path = "autopilot.rs"]
 mod autopilot;
+#[path = "hostmaker.rs"]
+mod hostmaker;
 
 #[derive(Clone, serde::Serialize, serde::Deserialize)]
 struct Event {
@@ -1485,6 +1487,12 @@ fn stream_lines(r: impl Read, mut f: impl FnMut(String)) {
 
 /// Phase 2: `vs make|render <id> [--draft]`, serialized behind `produce`.
 fn produce(st: &S, job: &str, project: &str, action: &str, draft: bool) {
+    if action == "make" && !draft {
+        hostmaker::run(st, job, project);
+        if st.status(job) == "cancelled" {
+            return;
+        }
+    }
     if st.produce.try_lock().is_err() {
         st.set(job, |j| j.status = "waiting".into());
         st.push(job, "info", "waiting for the current render to finish");
