@@ -1,0 +1,240 @@
+{
+  "backgroundQuery": "fairy lights night",
+  "caption": "Five questions from this week's tech magic. How many did you get? #techquiz #computermouse #falcon9 #inductioncooker #dnastorage",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12270730-quiz-recap-this-week",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat playful quiz",
+    "volume": 0.08
+  },
+  "publish": {
+    "account": "owner"
+  },
+  "scenes": [
+    {
+      "say": "Five questions from this week's tech magic. Can you get them all?",
+      "visual": {
+        "bgQuery": "television remote control",
+        "kicker": "WEEKLY QUIZ",
+        "subtitle": "This week's tech magic",
+        "title": "Can you get all five?",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Which company landed the big bottom part of a Falcon nine rocket in December twenty fifteen?",
+      "visual": {
+        "answer": 2,
+        "bgQuery": "Falcon 9 landing",
+        "countdown": 3,
+        "options": [
+          "Nokia",
+          "Toyota",
+          "SpaceX",
+          "Sony"
+        ],
+        "question": "December 2015: who landed the bottom part of a Falcon 9 rocket?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "What was the shell of the very first computer mouse made of?",
+      "visual": {
+        "answer": 0,
+        "bgQuery": "first computer mouse",
+        "countdown": 3,
+        "options": [
+          "Wood",
+          "Glass",
+          "Gold",
+          "Stone"
+        ],
+        "question": "What was the first computer mouse's shell made of?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "A typical TV remote is like a torch you can't see. What light does it use?",
+      "visual": {
+        "answer": 3,
+        "bgQuery": "television remote control",
+        "countdown": 3,
+        "options": [
+          "Ultraviolet",
+          "X-ray",
+          "Candlelight",
+          "Infrared"
+        ],
+        "question": "What kind of light does a typical TV remote use?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Making dinner on an induction cooker? Tell me what it heats directly.",
+      "visual": {
+        "answer": 1,
+        "bgQuery": "induction cooker",
+        "countdown": 3,
+        "options": [
+          "The air",
+          "The pan",
+          "A gas flame",
+          "The kitchen wall"
+        ],
+        "question": "What does an induction cooker heat directly?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Last one. In twenty seventeen, Erlich and Zielinski stored computer files inside which molecule?",
+      "visual": {
+        "answer": 2,
+        "bgQuery": "DNA model",
+        "countdown": 3,
+        "options": [
+          "Water",
+          "Salt",
+          "DNA",
+          "Oxygen"
+        ],
+        "question": "2017: which molecule did Erlich and Zielinski store computer files in?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Every question opens a door. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "open door light",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Every question opens a door",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "A rocket, a mouse, a TV remote, a cooker and some very unusual file storage.\nFive quick questions, and no tech knowledge needed.\nWhat did you score out of five?",
+    "card": {
+      "bottom": "Take five quick questions on the magic in your everyday tech.",
+      "top": "What was the first computer mouse made of?"
+    },
+    "hashtags": [
+      "#techquiz",
+      "#computermouse",
+      "#falcon9",
+      "#inductioncooker",
+      "#dnastorage"
+    ],
+    "hook": "The first computer mouse had a shell you might not expect. Do you know what it was made of?",
+    "ytDescription": "Five quick questions about rockets, the first computer mouse, TV remotes, induction cookers and a surprising place to store computer files. Watch this week's videos next to see the story behind each answer.",
+    "ytTags": [
+      "tech quiz",
+      "everyday tech",
+      "first computer mouse",
+      "Falcon 9 landing",
+      "how a TV remote works",
+      "induction cooker",
+      "DNA data storage"
+    ],
+    "ytTitle": "What Was the First Computer Mouse Made Of? 5 Quick Tech Questions"
+  },
+  "style": "glow",
+  "theme": "blueprint",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Maswali matano ya maajabu ya teknolojia ya wiki hii. Utayapata yote?",
+          "visual": {
+            "kicker": "CHEMSHA BONGO YA WIKI",
+            "subtitle": "Maajabu ya teknolojia ya wiki hii",
+            "title": "Utayapata yote matano?"
+          }
+        },
+        {
+          "say": "Desemba elfu mbili kumi na tano, sehemu ya chini ya roketi ya Falcon nine ilitua. Ilikuwa ya kampuni gani?",
+          "visual": {
+            "options": [
+              "Nokia",
+              "Toyota",
+              "SpaceX",
+              "Sony"
+            ],
+            "question": "Desemba 2015: sehemu ya chini ya roketi ya Falcon 9 iliyotua ilikuwa ya kampuni gani?"
+          }
+        },
+        {
+          "say": "Mouse ya kwanza kabisa ya kompyuta, kava lake la nje lilitengenezwa kwa kitu gani?",
+          "visual": {
+            "options": [
+              "Mbao",
+              "Kioo",
+              "Dhahabu",
+              "Jiwe"
+            ],
+            "question": "Kava la mouse ya kwanza ya kompyuta lilitengenezwa kwa kitu gani?"
+          }
+        },
+        {
+          "say": "Rimoti ya kawaida ya TV ni kama tochi yenye mwanga usioonekana. Inatumia mwanga gani?",
+          "visual": {
+            "options": [
+              "Ultraviolet",
+              "X-ray",
+              "Mwanga wa mshumaa",
+              "Infrared"
+            ],
+            "question": "Rimoti ya kawaida ya TV hutumia mwanga gani?"
+          }
+        },
+        {
+          "say": "Unapika kwenye jiko la induction? Niambie, jiko hilo linapasha moto kitu gani moja kwa moja?",
+          "visual": {
+            "options": [
+              "Hewa",
+              "Sufuria",
+              "Moto wa gesi",
+              "Ukuta wa jikoni"
+            ],
+            "question": "Jiko la induction hupasha moto kitu gani moja kwa moja?"
+          }
+        },
+        {
+          "say": "La mwisho. Mwaka elfu mbili kumi na saba, Erlich na Zielinski walihifadhi mafaili ya kompyuta ndani ya molekuli gani?",
+          "visual": {
+            "options": [
+              "Maji",
+              "Chumvi",
+              "DNA",
+              "Oksijeni"
+            ],
+            "question": "2017: Erlich na Zielinski walihifadhi mafaili ya kompyuta kwenye molekuli gani?"
+          }
+        },
+        {
+          "say": "Kila swali hufungua mlango. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Kila swali hufungua mlango"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Roketi, mouse, rimoti ya TV, jiko na njia ya ajabu ya kuhifadhi mafaili.\nMaswali matano mafupi, huhitaji kuwa mtaalamu wa teknolojia.\nUmepata mangapi kati ya matano?",
+        "hashtags": [
+          "#chemshabongo",
+          "#teknolojia",
+          "#kompyuta",
+          "#rimoti",
+          "#maarifa"
+        ],
+        "hook": "Mouse ya kwanza ya kompyuta ilikuwa na kava la kushangaza. Unajua lilitengenezwa kwa kitu gani?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
