@@ -1,4 +1,5 @@
 {
+  "account": "owner",
   "attempts": 0,
   "error": "AutoPost: http://127.0.0.1:3000/public/v1/integrations: Connection Failed: Connect error: Connection refused (os error 61)",
   "nextAttempt": 1798276767.950426,
