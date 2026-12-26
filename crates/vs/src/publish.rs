@@ -923,13 +923,13 @@ pub fn sweep(root: &Path) {
                 let err = s["error"].as_str().map(String::from).filter(|_| ready);
                 let msg = err.unwrap_or_else(|| match &outcome { Err(e) => format!("{e:#}"), Ok(_) => String::new() });
                 let outage = msg.contains("AutoPost") && (msg.contains("Connection") || msg.contains("refused") || msg.contains("dns") || msg.contains("timed out"));
-                // an account that is not connected yet keeps its finished videos waiting (30 days) instead of burning attempts
+                // an account that is not connected yet, or AutoPost being down, keeps finished videos waiting (30 days)
                 let unconnected = msg.contains("is not connected");
                 let attempts = s["attempts"].as_u64().unwrap_or(0) + u64::from(ready && !outage && !unconnected);
                 s["attempts"] = json!(attempts);
                 s["error"] = json!(msg);
                 let age_h = (now() - s["queuedAt"].as_f64().unwrap_or(now())) / 3600.0;
-                if attempts >= cfg["maxAttempts"].as_u64().unwrap_or(12) || age_h > if unconnected { 720.0 } else { 72.0 } {
+                if attempts >= cfg["maxAttempts"].as_u64().unwrap_or(12) || age_h > if unconnected || outage { 720.0 } else { 72.0 } {
                     s["status"] = json!("failed");
                 } else {
                     s["status"] = json!("retry");
