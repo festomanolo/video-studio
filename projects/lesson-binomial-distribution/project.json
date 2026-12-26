@@ -1,0 +1,288 @@
+{
+ "id": "lesson-binomial-distribution",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "publish": { "skip": true },
+ "caption": "A ball bouncing through pegs shows why some results are more likely: count the paths, then multiply by the chance of one path.",
+ "lesson": {
+  "title": "Binomial distribution: count the paths",
+  "cover": 36,
+  "subject": "Mathematics",
+  "level": "Form 6",
+  "topic": "Binomial distribution",
+  "summary": "A ball bouncing through pegs shows why some results are more likely: count the paths, then multiply by the chance of one path.",
+  "facts": [
+   "(1/2)^4 == 1/16",
+   "2^4 == 16",
+   "1+4+6+4+1 == 16",
+   "4*(1/2)^3*(1/2) == 4/16",
+   "6/16 == 0.375",
+   "6/16 < 1/2",
+   "6/16 > 4/16",
+   "0.7+0.3 == 1",
+   "4*0.7^3*0.3 == 0.4116",
+   "0.7^4+4*0.7^3*0.3+6*0.7^2*0.3^2+4*0.7*0.3^3+0.3^4 == 1",
+   "3*(1/2)^2*(1/2) == 3/8",
+   "2*0.8*0.2 == 0.32"
+  ],
+  "quiz": [
+   {
+    "q": "You toss a fair coin 3 times. What is the chance of exactly 2 heads?",
+    "options": ["1/2", "2/3", "3/8"],
+    "answer": 2,
+    "why": "Three paths have 2 heads (HHT, HTH, THH), and each path has chance 1/8. So 3 × 1/8 = 3/8."
+   },
+   {
+    "q": "A player scores each penalty with chance 0.8. The player takes 2, and one does not affect the other. What is the chance of scoring exactly one?",
+    "options": ["0.16", "0.32", "0.8"],
+    "answer": 1,
+    "why": "Score then miss, or miss then score: 2 paths, each 0.8 × 0.2 = 0.16. So 2 × 0.16 = 0.32."
+   },
+   {
+    "q": "Which one follows a binomial distribution?",
+    "options": ["The number of sixes in 10 rolls of a die", "The number of rolls until you get the first six"],
+    "answer": 0,
+    "why": "Ten rolls is a fixed number of tries. Rolling until the first six has no fixed number of tries."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Drop a ball on these pegs. At each peg it goes left or right, with equal chance. Where will it land?",
+   "visual": {
+    "type": "lesson",
+    "room": "class",
+    "card": "Where will it land?",
+    "vars": { "s": 0, "p": 0.5, "g": 0 },
+    "do": [
+     { "cue": "equal", "set": { "left.text": "left 0.5", "right.text": "right 0.5" }, "pulse": ["left", "right"] },
+     { "cue": "land", "pulse": ["slots"] }
+    ],
+    "objects": [
+     { "id": "walls", "type": "line", "repeat": 6, "x1": "(i-2.5)*1.8", "x2": "(i-2.5)*1.8", "y1": -4.2, "y2": -3.4, "color": "grey", "width": 6 },
+     { "id": "floor", "type": "line", "x1": -4.5, "y1": -4.2, "x2": 4.5, "y2": -4.2, "color": "ink", "width": 7 },
+     { "id": "slots", "type": "label", "repeat": 5, "x": "(i-2)*1.8", "y": -4.8, "text": "{{i}}", "color": "softcoral", "size": 0.7 },
+     { "id": "peg0", "type": "circle", "enter": "pop", "x": "1.7*sin((p-0.5)*40)", "y": "2.4+1.7*cos((p-0.5)*40)", "r": 0.13, "fill": "grey", "width": 4 },
+     { "id": "peg1", "type": "circle", "enter": "pop", "repeat": 2, "x": "(i-0.5)*1.8*cos((p-0.5)*40)+0.55*sin((p-0.5)*40)", "y": "2.4-(i-0.5)*1.8*sin((p-0.5)*40)+0.55*cos((p-0.5)*40)", "r": 0.13, "fill": "grey", "width": 4 },
+     { "id": "peg2", "type": "circle", "enter": "pop", "repeat": 3, "x": "(i-1)*1.8*cos((p-0.5)*40)-0.6*sin((p-0.5)*40)", "y": "2.4-(i-1)*1.8*sin((p-0.5)*40)-0.6*cos((p-0.5)*40)", "r": 0.13, "fill": "grey", "width": 4 },
+     { "id": "peg3", "type": "circle", "enter": "pop", "repeat": 4, "x": "(i-1.5)*1.8*cos((p-0.5)*40)-1.75*sin((p-0.5)*40)", "y": "2.4-(i-1.5)*1.8*sin((p-0.5)*40)-1.75*cos((p-0.5)*40)", "r": 0.13, "fill": "grey", "width": 4 },
+     { "id": "aL", "type": "line", "x1": -0.4, "y1": 3.95, "x2": -0.85, "y2": 3.3, "color": "teal", "width": 9, "head": "end", "cue": "left" },
+     { "id": "aR", "type": "line", "x1": 0.45, "y1": 3.95, "x2": 0.9, "y2": 3.3, "color": "coral", "width": 9, "head": "end", "cue": "right" },
+     { "id": "left", "type": "label", "x": -1.85, "y": 4.1, "text": "left", "color": "softteal", "size": 0.5, "cue": "left" },
+     { "id": "right", "type": "label", "x": 1.95, "y": 4.1, "text": "right", "color": "softcoral", "size": 0.5, "cue": "right" },
+     { "id": "shelf", "type": "rect", "x": -3.9, "y": 2.25, "w": 1.5, "h": 0.25, "fill": "brown" },
+     { "id": "ball", "type": "circle", "enter": "pop", "x": "0.9*(ramp(s,0)-ramp(s,1)+ramp(s,2)+ramp(s,3))", "y": "if(s<4,4.47-1.15*s+0.35*sin(180*mod(s,1))+if(s<0.001,0.3*abs(sin(t*200)),0),mix(-0.13,-3.99,(s-4)^2))", "r": 0.2, "width": 4, "fill": "amber" },
+     { "id": "me", "type": "mascot", "x": -3.9, "y": 2.4, "size": 0.8, "mood": "think" }
+    ]
+   }
+  },
+  {
+   "say": "This one goes right. Left. Right. Right. Three rights, so it lands in slot three.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "cue": "right", "set": { "s": 1 }, "over": 0.45, "card": "[coral:R]" },
+     { "cue": "Left", "set": { "s": 2 }, "over": 0.45, "card": "[coral:R] [deepteal:L]" },
+     { "cue": "Right#2", "set": { "s": 3 }, "over": 0.45, "card": "[coral:R] [deepteal:L] [coral:R]" },
+     { "cue": "Right#3", "set": { "s": 4 }, "over": 0.45, "card": "[coral:R] [deepteal:L] [coral:R] [coral:R]" },
+     { "cue": "lands", "set": { "s": 5, "me.mood": "happy" }, "over": 0.5, "ease": "linear" },
+     { "cue": "three#2", "card": "[coral:3 rights] = slot 3", "pulse": ["ball", "me"] }
+    ],
+    "objects": []
+   }
+  },
+  {
+   "say": "Slot four has only one path: right, every time. Half, times half, times half, times half. One sixteenth.",
+   "visual": {
+    "type": "lesson",
+    "vars": { "g": 0 },
+    "do": [
+     { "cue": "four", "card": "slot 4 ?", "set": { "me.mood": "think" } },
+     { "cue": "one", "card": "slot 4: [deepamber:1 path]" },
+     { "cue": "right", "pulse": ["p4"] },
+     { "cue": "half", "set": { "g": 1 }, "over": 0.45, "card": "{1/2}" },
+     { "cue": "half#2", "set": { "g": 2 }, "over": 0.45, "card": "{1/2} × {1/2}" },
+     { "cue": "half#3", "set": { "g": 3 }, "over": 0.45, "card": "{1/2} × {1/2} × {1/2}" },
+     { "cue": "half#4", "set": { "g": 4 }, "over": 0.45, "card": "{1/2} × {1/2} × {1/2} × {1/2}" },
+     { "cue": "One#2", "set": { "g": 5 }, "over": 0.5, "ease": "linear", "card": "{1/2} × {1/2} × {1/2} × {1/2} = {1/16}" }
+    ],
+    "objects": [
+     { "id": "p4", "type": "poly", "open": true, "points": [[0, 4.47], [0.9, 3.32], [1.8, 2.17], [2.7, 1.02], [3.6, -0.13]], "color": "coral", "width": 9, "cue": "path" },
+     { "id": "b2", "type": "circle", "enter": "pop", "x": "0.9*min(g,4)", "y": "if(g<4,4.47-1.15*g+0.35*sin(180*mod(g,1)),mix(-0.13,-3.99,(g-4)^2))", "r": 0.2, "width": 4, "fill": "amber" }
+    ]
+   }
+  },
+  {
+   "say": "Slot three is easier. The one left can come at any row. Four paths. Four sixteenths.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "hide": ["p4"] },
+     { "cue": "three", "card": "slot 3 ?" },
+     { "cue": "paths", "card": "slot 3: [deepamber:4 paths]", "pulse": ["q0", "q1", "q2", "q3"] },
+     { "cue": "sixteenths", "card": "slot 3 = {[deepamber:4]/16}", "set": { "me.mood": "happy" } }
+    ],
+    "objects": [
+     { "id": "q0", "type": "poly", "open": true, "x": -0.135, "y": 0, "points": [[0, 4.47], [-0.9, 3.32], [0, 2.17], [0.9, 1.02], [1.8, -0.13]], "color": "coral", "width": 9, "cue": "any" },
+     { "id": "q1", "type": "poly", "open": true, "x": -0.045, "y": 0, "points": [[0, 4.47], [0.9, 3.32], [0, 2.17], [0.9, 1.02], [1.8, -0.13]], "color": "blue", "width": 9, "cue": "any", "at": 0.4 },
+     { "id": "q2", "type": "poly", "open": true, "x": 0.045, "y": 0, "points": [[0, 4.47], [0.9, 3.32], [1.8, 2.17], [0.9, 1.02], [1.8, -0.13]], "color": "purple", "width": 9, "cue": "any", "at": 0.8 },
+     { "id": "q3", "type": "poly", "open": true, "x": 0.135, "y": 0, "points": [[0, 4.47], [0.9, 3.32], [1.8, 2.17], [2.7, 1.02], [1.8, -0.13]], "color": "green", "width": 9, "cue": "any", "at": 1.2 }
+    ]
+   }
+  },
+  {
+   "say": "Now send one ball down every path, all sixteen of them. One, four, six, four, one.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "vars": { "g": 0 },
+    "do": [
+     { "hide": ["q0", "q1", "q2", "q3", "ball", "b2"] },
+     { "cue": "sixteen", "card": "16 paths" },
+     { "cue": "Send", "set": { "g": 14 }, "until": "them", "ease": "linear" },
+     { "cue": "One#2", "card": "[deepamber:1]" },
+     { "cue": "four", "card": "[deepamber:1 + 4]" },
+     { "cue": "six", "card": "[deepamber:1 + 4 + 6]" },
+     { "cue": "four#2", "card": "[deepamber:1 + 4 + 6 + 4]" },
+     { "cue": "one#3", "card": "[deepamber:1 + 4 + 6 + 4 + 1] = 16" }
+    ],
+    "objects": [
+     {
+      "id": "balls", "type": "circle", "enter": "pop", "repeat": 16, "r": 0.2, "width": 4, "fill": "amber",
+      "opacity": "g>0.6*i",
+      "x": "0.9*((2*mod(i,2)-1)*ramp(g-0.6*i,0)+(2*mod(floor(i/2),2)-1)*ramp(g-0.6*i,1)+(2*mod(floor(i/4),2)-1)*ramp(g-0.6*i,2)+(2*floor(i/8)-1)*ramp(g-0.6*i,3))",
+      "y": "if(g-0.6*i<4,4.47-1.15*max(0,g-0.6*i)+0.35*sin(180*mod(max(0,g-0.6*i),1)),mix(-0.13,-3.99+0.42*mod(floor(10212033415230/10^(15-i)),10),clamp(g-0.6*i-4,0,1)^2))"
+     },
+     { "id": "c0", "type": "label", "x": -3.6, "y": -3.38, "text": "1", "cue": "One#2", "color": "amber", "size": 0.65 },
+     { "id": "c1", "type": "label", "x": -1.8, "y": -2.12, "text": "4", "cue": "four", "color": "amber", "size": 0.65 },
+     { "id": "c2", "type": "label", "x": 0, "y": -1.28, "text": "6", "cue": "six", "color": "amber", "size": 0.65 },
+     { "id": "c3", "type": "label", "x": 1.8, "y": -2.12, "text": "4", "cue": "four#2", "color": "amber", "size": 0.65 },
+     { "id": "c4", "type": "label", "x": 3.6, "y": -3.38, "text": "1", "cue": "one#3", "color": "amber", "size": 0.65 }
+    ]
+   }
+  },
+  {
+   "say": "Each path has the same chance. So slot two gets six out of sixteen. The most, but less than half!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "chance", "card": "each path: {1/16}" },
+     { "cue": "six", "card": "slot 2 = {[deepamber:6]/16}", "pulse": ["c2"] },
+     { "cue": "less", "card": "slot 2 = {[deepamber:6]/16} = 0.375", "set": { "me.mood": "wow" }, "pulse": ["me"] }
+    ],
+    "objects": []
+   }
+  },
+  {
+   "say": "Now tilt the board. Right gets a bigger chance: p. Left gets the rest: q.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "hide": ["balls", "c0", "c1", "c2", "c3", "c4"] },
+     { "cue": "tilt", "set": { "p": 0.7 }, "until": "bigger", "sfx": "swoosh-soft" },
+     { "cue": "tilt", "set": { "left.text": "{{1-round(p,2)|2}}", "right.text": "{{p|2}}" } },
+     { "cue": "p", "set": { "right.text": "p = 0.7" }, "card": "[coral:p = 0.7]", "pulse": ["right"] },
+     { "cue": "q", "set": { "left.text": "q = 0.3" }, "card": "[coral:p = 0.7]   [deepteal:q = 0.3]", "pulse": ["left"] }
+    ],
+    "objects": [
+     { "id": "b0", "type": "rect", "align": "bottom", "x": -3.6, "y": -4.2, "w": 1.2, "h": "6.72*(1-p)^4", "fill": "amber", "enter": "fade" },
+     { "id": "b1", "type": "rect", "align": "bottom", "x": -1.8, "y": -4.2, "w": 1.2, "h": "6.72*4*p*(1-p)^3", "fill": "amber", "enter": "fade" },
+     { "id": "b2r", "type": "rect", "align": "bottom", "x": 0, "y": -4.2, "w": 1.2, "h": "6.72*6*p^2*(1-p)^2", "fill": "amber", "enter": "fade" },
+     { "id": "b3", "type": "rect", "align": "bottom", "x": 1.8, "y": -4.2, "w": 1.2, "h": "6.72*4*p^3*(1-p)", "fill": "amber", "enter": "fade" },
+     { "id": "b4", "type": "rect", "align": "bottom", "x": 3.6, "y": -4.2, "w": 1.2, "h": "6.72*p^4", "fill": "amber", "enter": "fade" },
+     { "id": "v0", "type": "label", "style": "plain", "size": 0.46, "x": -3.6, "y": "-3.85+6.72*(1-p)^4", "text": "{{(1-p)^4|3}}" },
+     { "id": "v1", "type": "label", "style": "plain", "size": 0.46, "x": -1.8, "y": "-3.85+6.72*4*p*(1-p)^3", "text": "{{4*p*(1-p)^3|3}}" },
+     { "id": "v2", "type": "label", "style": "plain", "size": 0.46, "x": 0, "y": "-3.85+6.72*6*p^2*(1-p)^2", "text": "{{6*p^2*(1-p)^2|3}}" },
+     { "id": "v3", "type": "label", "style": "plain", "size": 0.46, "x": 1.8, "y": "-3.85+6.72*4*p^3*(1-p)", "text": "{{4*p^3*(1-p)|3}}" },
+     { "id": "v4", "type": "label", "style": "plain", "size": 0.46, "x": 3.6, "y": "-3.85+6.72*p^4", "text": "{{p^4|3}}" }
+    ]
+   }
+  },
+  {
+   "say": "Three rights, one left? One path is p, times p, times p, times q. There are four paths. About zero point four one.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Three", "card": "3 rights, 1 left ?", "set": { "me.mood": "think" }, "pulse": ["b3"] },
+     { "cue": "p", "card": "[coral:p]" },
+     { "cue": "p#2", "card": "[coral:p × p]" },
+     { "cue": "p#3", "card": "[coral:p × p × p]" },
+     { "cue": "q", "card": "[coral:p^3] × [deepteal:q]" },
+     { "cue": "four", "card": "[deepamber:4] × [coral:p^3] × [deepteal:q]" },
+     { "cue": "About", "card": "[deepamber:4] × [coral:0.7^3] × [deepteal:0.3] = 0.4116", "set": { "me.mood": "happy" }, "pulse": ["b3", "v3"] }
+    ],
+    "objects": []
+   }
+  },
+  {
+   "say": "This is the binomial distribution. The number of paths, times p for each right, times q for each left.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "binomial", "card": "binomial distribution" },
+     { "cue": "number", "card": "P(X = r) = [deepamber:^{n}C_r]", "pulse": ["peg0", "peg1", "peg2", "peg3"] },
+     { "cue": "p", "card": "P(X = r) = [deepamber:^{n}C_r] [coral:p^r]", "pulse": ["right"] },
+     { "cue": "q", "card": "P(X = r) = [deepamber:^{n}C_r] [coral:p^r] [deepteal:q^{n−r}]", "pulse": ["left"] }
+    ],
+    "objects": [
+     { "id": "ln", "type": "label", "x": 3.7, "y": 2.6, "text": "n tries", "style": "plain", "size": 0.44, "cue": "binomial" },
+     { "id": "lr", "type": "label", "x": 3.7, "y": 2.0, "text": "r rights", "style": "plain", "color": "coral", "size": 0.44, "cue": "binomial", "at": 0.4 }
+    ]
+   }
+  },
+  {
+   "say": "It needs a fixed number of tries, two results, the same chance, and no try affects another.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "hide": ["peg0", "peg1", "peg2", "peg3", "aL", "aR", "left", "right", "ln", "lr"] }
+    ],
+    "objects": [
+     { "id": "r0", "type": "label", "align": "left", "x": -2.5, "y": 4.6, "text": "fixed number of tries", "style": "plain", "size": 0.48, "cue": "fixed" },
+     { "id": "r1", "type": "label", "align": "left", "x": -2.5, "y": 3.75, "text": "two results each time", "style": "plain", "size": 0.48, "cue": "two" },
+     { "id": "r2", "type": "label", "align": "left", "x": -2.5, "y": 2.9, "text": "same chance [coral:p]", "style": "plain", "size": 0.48, "cue": "same" },
+     { "id": "r3", "type": "label", "align": "left", "x": -2.5, "y": 2.05, "text": "tries are independent", "style": "plain", "size": 0.48, "cue": "affects" }
+    ]
+   }
+  },
+  {
+   "say": "A farmer plants four seeds. Each grows on its own, with chance zero point seven. Exactly three grow? It is the same bar!",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "hide": ["r0", "r1", "r2", "r3"] },
+     { "cue": "four", "card": "[deepamber:4 seeds]" },
+     { "cue": "chance", "card": "[deepamber:4 seeds], [coral:p = 0.7]" },
+     { "cue": "three", "card": "P(X = 3)" },
+     { "cue": "same", "card": "P(X = 3) = 0.4116", "set": { "me.mood": "wow" }, "pulse": ["b3", "v3"] }
+    ],
+    "objects": [
+     { "id": "soil", "type": "rect", "x": 1.1, "y": 1.1, "w": 7.2, "h": 0.7, "fill": "brown" },
+     { "id": "seeds", "type": "dot", "repeat": 4, "x": "-1.6+1.8*i", "y": 1.2, "r": 0.16, "color": "softamber", "stroke": "ink", "cue": "seeds" },
+     { "id": "grow", "type": "prop", "kind": "plant", "repeat": 3, "x": "-1.6+1.8*i+if(i>1,1.8,0)", "y": 2.35, "size": 1.15, "cue": "three" },
+     { "id": "each", "type": "label", "x": 1.1, "y": 4.2, "text": "each: p = 0.7", "color": "softcoral", "size": 0.55, "cue": "chance" }
+    ]
+   }
+  },
+  {
+   "say": "Count the paths. Find the chance of one path. Multiply!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Count", "card": "[deepamber:^{n}C_r]", "pulse": ["seeds"] },
+     { "cue": "chance", "card": "[coral:p^r] [deepteal:q^{n−r}]", "pulse": ["grow"] },
+     { "cue": "Multiply", "card": "P(X = r) = [deepamber:^{n}C_r] [coral:p^r] [deepteal:q^{n−r}]", "set": { "me.mood": "happy" }, "pulse": ["me", "b3"] }
+    ],
+    "objects": []
+   }
+  }
+ ]
+}
