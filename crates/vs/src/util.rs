@@ -64,7 +64,7 @@ pub fn run_ffmpeg(args: &[&str]) -> Result<()> {
         .output()
         .with_context(|| format!("running {}", ff.display()))?;
     if !out.status.success() {
-        bail!("ffmpeg failed: {}", String::from_utf8_lossy(&out.stderr));
+        bail!("ffmpeg failed ({}): {}", out.status, String::from_utf8_lossy(&out.stderr));
     }
     Ok(())
 }
