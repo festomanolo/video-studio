@@ -1488,7 +1488,7 @@ fn stream_lines(r: impl Read, mut f: impl FnMut(String)) {
 /// Phase 2: `vs make|render <id> [--draft]`, serialized behind `produce`.
 fn produce(st: &S, job: &str, project: &str, action: &str, draft: bool) {
     if action == "make" && !draft {
-        hostmaker::run(st, job, project);
+        let wait = hostmaker::run(st, job, project);
         if st.status(job) == "cancelled" {
             return;
         }
