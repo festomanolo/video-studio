@@ -1,0 +1,162 @@
+{
+  "caption": "She was demoted. Her idea won a Nobel Prize. #katalinkariko #mrna #womeninscience #nobelprize #keepgoing",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12261930-mindset-katalin-karik-kept-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "hopeful piano inspiring",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Alishushwa cheo. Baadaye wazo lake likashinda Tuzo ya Nobel.",
+      "visual": {
+        "bgQuery": "laboratory microscope",
+        "kicker": "ALISHUSHWA CHEO",
+        "subtitle": "Nini kilitokea katikati?",
+        "title": "Wazo Lake Likashinda Nobel",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Katalin Karikó alitafiti maelekezo, kama ya mapishi, yanayoonyesha seli jinsi ya kutengeneza protini: messenger R N A.",
+      "visual": {
+        "bgQuery": "laboratory pipette",
+        "nodes": [
+          {
+            "cue": "maelekezo",
+            "id": "note",
+            "label": "Maelekezo Kama Ya Mapishi",
+            "sub": "yanaitwa messenger RNA"
+          },
+          {
+            "cue": "seli",
+            "id": "cell",
+            "label": "Seli Inayasoma"
+          },
+          {
+            "cue": "protini",
+            "id": "protein",
+            "label": "Inatengeneza Protini"
+          }
+        ],
+        "title": "Wazo La Katalin Karikó",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kupata pesa za utafiti kulikuwa kugumu, na mwaka elfu moja mia tisa tisini na tano, akashushwa cheo.",
+      "visual": {
+        "bgQuery": "university laboratory",
+        "label": "Alishushwa cheo",
+        "sub": "Chuo Kikuu cha Pennsylvania",
+        "type": "stat",
+        "value": "1995"
+      }
+    },
+    {
+      "say": "Hakuacha. Lakini mwili ungeweza kuyaona maelekezo hayo kama mwizi aliyeingia ndani.",
+      "visual": {
+        "bgQuery": "burglar alarm",
+        "items": [
+          {
+            "cue": "Hakuacha",
+            "icon": "💪",
+            "text": "Hakuacha"
+          },
+          {
+            "cue": "kuyaona",
+            "icon": "🚨",
+            "text": "Mwili uliona mvamizi"
+          },
+          {
+            "cue": "mwizi",
+            "icon": "⚠️",
+            "text": "Kengele hiyo ingeweza kudhuru"
+          }
+        ],
+        "title": "Tatizo Lililofuata",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Mwaka elfu mbili na tano, yeye na Drew Weissman walibadilisha kipande kimoja tu. Kengele ya hatari ikanyamaza.",
+      "visual": {
+        "bgQuery": "test tubes",
+        "nodes": [
+          {
+            "cue": "Drew",
+            "id": "pair",
+            "label": "Karikó + Weissman"
+          },
+          {
+            "cue": "kipande",
+            "id": "swap",
+            "label": "Kipande Kimoja Kilibadilishwa",
+            "sub": "ndani ya messenger RNA"
+          },
+          {
+            "cue": "Kengele",
+            "id": "quiet",
+            "label": "Kengele Inanyamaza",
+            "sub": "kinga ya mwili haileti madhara"
+          }
+        ],
+        "title": "Suluhisho, 2005",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kazi hiyo ilisaidia kufanikisha chanjo za COVID za messenger R N A.",
+      "visual": {
+        "imageQuery": "COVID-19 vaccine vial",
+        "kicker": "MATOKEO YAKE",
+        "preset": "hero",
+        "subtitle": "Kazi yake ilisaidia kuzifanikisha",
+        "title": "Chanjo Za COVID-19",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Na mwaka elfu mbili ishirini na tatu, wote wawili walipokea Tuzo ya Nobel ya tiba.",
+      "visual": {
+        "bgQuery": "Nobel Prize medal",
+        "label": "Tuzo ya Nobel",
+        "sub": "Fiziolojia au Tiba, pamoja na Drew Weissman",
+        "type": "stat",
+        "value": "2023"
+      }
+    },
+    {
+      "say": "Ukisonga polepole, bado unasonga mbele. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "mountain path",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Polepole Pia Ni Kusonga Mbele",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Katalin Karikó alipata shida kupata pesa za utafiti wake wa messenger RNA, lakini hakuacha.\nKazi hiyo ilisaidia kufanikisha chanjo za mRNA za COVID-19.\nWewe unaendelea na jambo gani, hata kama linaenda polepole?",
+    "hashtags": [
+      "#katalinkariko",
+      "#sayansi",
+      "#wanawakekatikasayansi",
+      "#tuzoyanobel",
+      "#usikatetamaa"
+    ],
+    "hook": "Alishushwa cheo akifuatilia wazo moja. Baadaye wazo hilo likashinda Tuzo ya Nobel."
+  },
+  "style": "editorial",
+  "theme": "mint",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
