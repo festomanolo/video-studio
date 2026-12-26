@@ -373,7 +373,11 @@ fn reconcile(st: &S, cal: &mut Value, s: &Value) -> bool {
                 // long cloned voice: finished lines are cached, the next window carries on
                 it["status"] = json!("planned");
                 it["resume"] = json!(true);
-                it["nights"] = json!(it["nights"].as_u64().unwrap_or(0) + 1);
+                // or Gemini is full: other videos go first and this one asks again later
+                match it["project"].as_str().and_then(|p| hostmaker::retry_at(&st.root, p)) {
+                    Some(t) => it["retryAfter"] = json!(t),
+                    None => it["nights"] = json!(it["nights"].as_u64().unwrap_or(0) + 1),
+                }
                 it["error"] = Value::Null;
                 changed = true;
             }
