@@ -1,0 +1,284 @@
+{
+ "id": "lesson-light-and-dark-reactions-of-photosynthesis",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "publish": { "skip": true },
+ "caption": "Do the dark reactions need the dark? Ride a carrier across the chloroplast and find out.",
+ "lesson": {
+  "title": "Light and dark reactions: carriers that link two stages",
+  "subject": "Biology",
+  "level": "Form 5",
+  "topic": "Light and dark reactions of photosynthesis",
+  "summary": "The light reactions fill two carriers, ATP and NADPH, and the dark reactions use them to turn carbon dioxide into sugar.",
+  "cover": 49,
+  "facts": ["5 + 1 == 6", "2 * 3 == 6"],
+  "quiz": [
+   {
+    "q": "A scientist keeps the liquid from chloroplasts (stroma) in the dark, but adds carbon dioxide, ATP and NADPH. What happens?",
+    "options": ["Nothing, because there is no light", "Some sugar is made", "Oxygen is given off"],
+    "answer": 1,
+    "why": "The dark reactions do not use light directly. They need ATP and NADPH, so they can run until these are used up."
+   },
+   {
+    "q": "A plant is given water that contains a special heavy kind of oxygen atom. Where does the heavy oxygen appear first?",
+    "options": ["In the oxygen gas given off", "In the sugar", "In the ATP"],
+    "answer": 0,
+    "why": "The light reactions split water, and the oxygen gas comes from that water, not from carbon dioxide."
+   },
+   {
+    "q": "A plant is in bright light, and all the carbon dioxide is suddenly removed. What happens to the amount of RuBP at first?",
+    "options": ["It falls", "It stays exactly the same", "It rises"],
+    "answer": 2,
+    "why": "RuBP is still being rebuilt for a short time, but there is no carbon dioxide for it to catch, so it builds up."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "A leaf makes sugar in two stages: light reactions, then dark reactions. Do the dark ones need the dark?",
+   "visual": {
+    "type": "lesson",
+    "room": "lab",
+    "card": "Two stages",
+    "vars": { "c": 0, "k": 0, "q": 0, "z": 0, "m": 0, "s": 0, "l": 1, "zoom": 1, "camx": 0, "camy": 0 },
+    "do": [
+     { "set": { "c": 100 }, "over": 667, "ease": "linear" },
+     { "cue": "Do", "card": "Do dark reactions need the dark?", "set": { "me.mood": "think" } },
+     { "cue": "dark#3", "pulse": ["dl"] }
+    ],
+    "objects": [
+     { "id": "body", "type": "rect", "x": 0, "y": -0.5, "w": 9.6, "h": 7, "r": 2, "fill": "#E6F5DF", "color": "green", "width": 8 },
+     { "id": "sun", "type": "prop", "kind": "sun", "x": -3.9, "y": 4.5, "size": 1 },
+     { "id": "rays", "type": "line", "repeat": 3, "x1": "-4.1+0.4*i", "y1": 3.45, "x2": "-3.9+0.5*i", "y2": 0.95, "color": "amber", "width": 9, "head": "end", "opacity": "l" },
+     { "id": "stack", "type": "rect", "repeat": 5, "x": -3.1, "y": "-1.8+0.6*i", "w": 2.5, "h": 0.5, "r": 0.25, "fill": "green", "color": "ink", "width": 4 },
+     { "id": "wheel", "type": "circle", "x": 3, "y": -0.6, "r": 1.25, "fill": "white", "color": "deepteal", "width": 9 },
+     { "id": "turn", "type": "line", "repeat": 3, "enter": "pop",
+       "x1": "3+1.25*cos(120*i-360*(c+min(q,0.5)))", "y1": "-0.6+1.25*sin(120*i-360*(c+min(q,0.5)))",
+       "x2": "3+1.25*cos(120*i-28-360*(c+min(q,0.5)))", "y2": "-0.6+1.25*sin(120*i-28-360*(c+min(q,0.5)))",
+       "color": "deepteal", "width": 13, "head": "end" },
+     { "id": "emp", "type": "dot", "repeat": 6, "r": 0.24, "color": "white", "stroke": "ink", "z": 3,
+       "x": "-1.45*cos(360*if(z>0,min(mod(k+i/6,1)+q,0.69+0.06*floor(6*mod(k+i/6,1))),mod(c+i/6,1)))",
+       "y": "-0.6+1.35*sin(360*if(z>0,min(mod(k+i/6,1)+q,0.69+0.06*floor(6*mod(k+i/6,1))),mod(c+i/6,1)))" },
+     { "id": "atp", "type": "dot", "repeat": 3, "r": 0.24, "color": "amber", "stroke": "ink", "z": 4,
+       "x": "-1.45*cos(360*if(z>0,min(mod(k+i/3,1)+q,0.69+0.06*floor(6*mod(k+i/3,1))),mod(c+i/3,1)))",
+       "y": "-0.6+1.35*sin(360*if(z>0,min(mod(k+i/3,1)+q,0.69+0.06*floor(6*mod(k+i/3,1))),mod(c+i/3,1)))",
+       "opacity": "clamp(20*min(if(z>0,mod(k+i/3,1)+q,mod(c+i/3,1)),0.5-if(z>0,mod(k+i/3,1)+q,mod(c+i/3,1))),0,1)" },
+     { "id": "nad", "type": "dot", "repeat": 3, "r": 0.24, "color": "coral", "stroke": "ink", "z": 4,
+       "x": "-1.45*cos(360*if(z>0,min(mod(k+i/3+1/6,1)+q,0.69+0.06*floor(6*mod(k+i/3+1/6,1))),mod(c+i/3+1/6,1)))",
+       "y": "-0.6+1.35*sin(360*if(z>0,min(mod(k+i/3+1/6,1)+q,0.69+0.06*floor(6*mod(k+i/3+1/6,1))),mod(c+i/3+1/6,1)))",
+       "opacity": "clamp(20*min(if(z>0,mod(k+i/3+1/6,1)+q,mod(c+i/3+1/6,1)),0.5-if(z>0,mod(k+i/3+1/6,1)+q,mod(c+i/3+1/6,1))),0,1)" },
+     { "id": "ll", "type": "label", "x": -3.2, "y": -2.7, "text": "light\nreactions", "color": "softamber", "size": 0.42, "cue": "light", "z": 6 },
+     { "id": "dl", "type": "label", "x": 3.2, "y": -2.7, "text": "dark\nreactions", "color": "softteal", "size": 0.42, "cue": "dark", "z": 6 },
+     { "id": "me", "type": "mascot", "x": 0, "y": -5.4 }
+    ]
+   }
+  },
+  {
+   "say": "Look inside a chloroplast. Light lands on these green discs, called thylakoids.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "cue": "Look", "set": { "me.mood": "calm" } },
+     { "cue": "chloroplast", "card": "Inside a chloroplast" },
+     { "cue": "Light", "pulse": ["rays"], "sfx": "sparkle" },
+     { "cue": "discs", "pulse": ["stack"] },
+     { "cue": "thylakoids", "card": "[deepamber:light] → thylakoids" }
+    ],
+    "objects": [
+     { "id": "cl", "type": "label", "x": 0, "y": 2.4, "text": "chloroplast", "color": "softgreen", "size": 0.42, "cue": "chloroplast", "z": 6 },
+     { "id": "tl", "type": "label", "x": -3.1, "y": -0.6, "text": "thylakoids", "color": "softgreen", "size": 0.4, "cue": "thylakoids", "z": 6 }
+    ]
+   }
+  },
+  {
+   "say": "Light energy splits water here. The oxygen goes out, into the air.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "hide": ["cl"] },
+     { "cue": "splits", "card": "[deepamber:light] splits [blue:H_2O]", "pulse": ["stack"], "hide": ["tl"] },
+     { "cue": "oxygen", "card": "[deepamber:light] splits [blue:H_2O] → [deepteal:O_2] out" },
+     { "cue": "air", "pulse": ["ol"] }
+    ],
+    "objects": [
+     { "id": "water", "type": "prop", "kind": "drop", "repeat": 3, "size": 0.45, "enter": "fade", "z": 3,
+       "x": "mix(-1.6,-2,mod(c*2+i/3,1))", "y": "mix(-5.1,-2.1,mod(c*2+i/3,1))",
+       "opacity": "clamp(8*min(mod(c*2+i/3,1),1-mod(c*2+i/3,1)),0,1)" },
+     { "id": "wl", "type": "label", "x": -2.9, "y": -4.75, "text": "H_2O", "color": "softblue", "size": 0.55 },
+     { "id": "ox", "type": "dot", "repeat": 3, "r": 0.2, "color": "teal", "stroke": "ink", "cue": "oxygen", "enter": "fade", "z": 3,
+       "x": "mix(-2.2,-1.5,mod(c*2+i/3,1))", "y": "mix(0.9,5,mod(c*2+i/3,1))",
+       "opacity": "clamp(8*min(mod(c*2+i/3,1),1-mod(c*2+i/3,1)),0,1)" },
+     { "id": "ol", "type": "label", "x": -0.5, "y": 4.4, "text": "O_2", "color": "softteal", "size": 0.55, "cue": "oxygen" }
+    ]
+   }
+  },
+  {
+   "say": "Light also fills two carriers. ATP carries energy. NADPH carries hydrogen. These are the light reactions.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "carriers", "card": "Two carriers", "pulse": ["atp", "nad"] },
+     { "cue": "ATP", "card": "[deepamber:ATP]: energy", "pulse": ["atp"] },
+     { "cue": "NADPH", "card": "[coral:NADPH]: hydrogen", "pulse": ["nad"] },
+     { "cue": "These", "card": "[deepamber:Light reactions]", "pulse": ["ll", "stack"] }
+    ],
+    "objects": [
+     { "id": "al", "type": "label", "x": 0, "y": -0.3, "text": "ATP", "color": "amber", "size": 0.42, "cue": "ATP", "z": 6 },
+     { "id": "nl", "type": "label", "x": 0, "y": -0.85, "text": "NADPH", "color": "softcoral", "size": 0.42, "cue": "NADPH", "z": 6 }
+    ]
+   }
+  },
+  {
+   "say": "Ride one across! It leaves the disc and reaches the stroma, the liquid around the discs.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "cue": "Ride", "hide": ["me"] },
+     { "cue": "Ride", "set": { "m": "floor(c*6)/6" }, "over": 0 },
+     { "cue": "Ride", "set": { "c": "floor(c*6)/6+0.5" }, "until": "stroma", "ease": "linear" },
+     { "cue": "stroma", "card": "Into the stroma" },
+     { "cue": "liquid", "set": { "c": "c+100" }, "over": 667, "ease": "linear", "pulse": ["str"] },
+     { "cue": "discs", "hide": ["rider"], "show": ["me"] }
+    ],
+    "objects": [
+     { "id": "rider", "type": "mascot", "size": 0.75, "mood": "happy", "cue": "Ride",
+       "x": "-1.45*cos(360*clamp(c-m,0,0.5))", "y": "-0.4+1.35*sin(360*clamp(c-m,0,0.5))" },
+     { "id": "str", "type": "label", "x": 0, "y": -3.4, "text": "stroma", "color": "softgreen", "size": 0.45, "cue": "stroma", "z": 6 }
+    ]
+   }
+  },
+  {
+   "say": "Here turns the Calvin cycle. RuBP has five carbons. It catches one carbon dioxide. That makes six, and splits into two threes.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "hide": ["me"] },
+     { "set": { "zoom": 1.6, "camx": 1.85, "camy": -0.6 }, "over": 1.2 },
+     { "cue": "Calvin", "card": "[deepteal:The Calvin cycle]", "pulse": ["wheel"] },
+     { "cue": "five", "card": "[deepteal:RuBP]: 5C", "pulse": ["car"] },
+     { "cue": "catches", "set": { "c6.x": 3.42, "c6.y": -0.8 }, "until": "dioxide" },
+     { "cue": "one", "card": "5C + 1C" },
+     { "cue": "six", "card": "5C + 1C = 6C", "hide": ["rl"], "pulse": ["car", "c6"] },
+     { "cue": "splits", "set": { "s": 1, "c6.y": -1.07 }, "until": "two" },
+     { "cue": "two", "card": "5C + 1C = 6C → 2 × 3C" }
+    ],
+    "objects": [
+     { "id": "car", "type": "dot", "repeat": 5, "r": 0.17, "color": "grey", "stroke": "ink", "cue": "RuBP", "z": 5,
+       "x": "3+0.42*(mod(i,3)-1)", "y": "-0.6+if(i<3,1,-1)*(0.2+0.27*s)" },
+     { "id": "rl", "type": "label", "x": 3, "y": -1.32, "text": "RuBP", "color": "softteal", "size": 0.32, "cue": "RuBP", "z": 6 },
+     { "id": "c6", "type": "dot", "x": 3.9, "y": 1.4, "r": 0.17, "color": "grey", "stroke": "ink", "cue": "catches", "z": 5 },
+     { "id": "gas", "type": "dot", "repeat": 3, "r": 0.17, "color": "grey", "stroke": "ink", "cue": "carbon", "enter": "fade", "z": 3,
+       "x": "mix(4.5,3.7,mod(2*(c+min(q,0.5))+i/3,1))", "y": "mix(5,0.75,mod(2*(c+min(q,0.5))+i/3,1))",
+       "opacity": "clamp(8*min(mod(2*(c+min(q,0.5))+i/3,1),1-mod(2*(c+min(q,0.5))+i/3,1)),0,1)" },
+     { "id": "gl", "type": "label", "x": 2.6, "y": 1.7, "text": "CO_2", "color": "line", "size": 0.5, "cue": "carbon", "z": 6 }
+    ]
+   }
+  },
+  {
+   "say": "The full carriers give up their load. The threes become sugar. Most of it rebuilds RuBP, and some leaves.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "carriers", "card": "3C + [deepamber:ATP] + [coral:NADPH]", "pulse": ["atp", "nad", "al", "nl"] },
+     { "cue": "sugar", "card": "3C + [deepamber:ATP] + [coral:NADPH] → [purple:sugar]", "hide": ["car", "c6"] },
+     { "cue": "rebuilds", "set": { "s": 0 }, "over": 0.6 },
+     { "cue": "RuBP", "hide": ["made"], "show": ["car", "rl"], "card": "Most rebuilds [deepteal:RuBP]" },
+     { "cue": "some", "card": "Some leaves as [purple:sugar]" }
+    ],
+    "objects": [
+     { "id": "made", "type": "dot", "repeat": 6, "r": 0.17, "color": "purple", "stroke": "ink", "cue": "sugar", "z": 5,
+       "x": "3+0.42*(mod(i,3)-1)", "y": "-0.6+if(i<3,1,-1)*(0.2+0.27*s)" },
+     { "id": "sug", "type": "dot", "repeat": 3, "r": 0.2, "color": "purple", "stroke": "ink", "cue": "some", "enter": "fade", "z": 3,
+       "x": "mix(2.1,1.6,mod(2*(c+min(q,0.5))+i/3,1))", "y": "mix(-1.7,-5.1,mod(2*(c+min(q,0.5))+i/3,1))",
+       "opacity": "clamp(8*min(mod(2*(c+min(q,0.5))+i/3,1),1-mod(2*(c+min(q,0.5))+i/3,1)),0,1)" },
+     { "id": "sl", "type": "label", "x": 2.95, "y": -3.55, "text": "sugar", "color": "softpurple", "size": 0.45, "cue": "some", "z": 6 }
+    ]
+   }
+  },
+  {
+   "say": "Empty carriers go back for more. These are the dark reactions.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "show": ["me"] },
+     { "set": { "zoom": 1, "camx": 0, "camy": 0 }, "over": 1 },
+     { "cue": "Empty", "card": "Empty: ADP and NADP^+", "pulse": ["emp"] },
+     { "cue": "These", "card": "[deepteal:Dark reactions]", "pulse": ["dl", "wheel"] }
+    ],
+    "objects": [
+     { "id": "ad", "type": "label", "x": -0.7, "y": -2.6, "text": "ADP", "color": "white", "size": 0.4, "cue": "Empty", "z": 6 },
+     { "id": "np", "type": "label", "x": 0.45, "y": -2.6, "text": "NADP^+", "color": "white", "size": 0.4, "cue": "Empty", "z": 6 }
+    ]
+   }
+  },
+  {
+   "say": "A cloud comes. Less light, so carriers fill slowly, and less sugar is made.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "cloud", "set": { "cloud.x": -3.6 }, "over": 1 },
+     { "cue": "Less", "set": { "l": 0.35 }, "card": "Less [deepamber:light]" },
+     { "cue": "Less", "set": { "c": "c+100" }, "over": 2200, "ease": "linear" },
+     { "cue": "slowly", "pulse": ["atp", "nad"] },
+     { "cue": "sugar", "card": "Less [deepamber:light] → less [purple:sugar]", "pulse": ["sl"] }
+    ],
+    "objects": [
+     { "id": "cloud", "type": "prop", "kind": "cloud", "x": 1.5, "y": 4.2, "size": 1.35, "color": "line", "cue": "cloud", "z": 7 }
+    ]
+   }
+  },
+  {
+   "say": "Now night. No light, no full carriers. The wheel stops! Dark reactions do not need the dark. They need what light made.",
+   "visual": {
+    "type": "lesson",
+    "card": "Night",
+    "do": [
+     { "cue": "night", "hide": ["sun", "rays", "cloud", "water", "wl", "ox", "ol"], "set": { "me.mood": "think" } },
+     { "cue": "night", "set": { "k": "c", "c": "c", "z": 1 }, "over": 0 },
+     { "cue": "night", "at": 0.05, "set": { "q": 0.7 }, "until": "wheel", "ease": "linear" },
+     { "cue": "full", "card": "No [deepamber:ATP], no [coral:NADPH]", "hide": ["al", "nl"] },
+     { "cue": "stops", "card": "The wheel stops", "hide": ["sug", "sl", "gas", "gl"], "pulse": ["wheel"], "set": { "me.mood": "wow" }, "sfx": "impact" },
+     { "cue": "Dark", "card": "Need the dark? [coral:No]", "pulse": ["dl"] },
+     { "cue": "They", "card": "They need [deepamber:ATP] and [coral:NADPH]", "pulse": ["emp"] },
+     { "cue": "light#2", "pulse": ["ll"], "set": { "me.mood": "happy" } }
+    ],
+    "objects": [
+     { "id": "sky", "type": "rect", "x": 0, "y": 0, "w": 10, "h": 11, "r": 0, "fill": "#5C6A94", "color": "#5C6A94", "enter": "fade", "cue": "night", "z": -1 },
+     { "id": "moon", "type": "circle", "x": -3.8, "y": 4.3, "r": 0.6, "fill": "softamber", "color": "ink", "cue": "night" }
+    ]
+   }
+  },
+  {
+   "say": "So beans planted in deep shade grow weak. Light fills the carriers, and the carriers build the sugar.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "Sun or shade?",
+    "vars": { "g": 0.35 },
+    "do": [
+     { "cue": "beans", "set": { "g": 1 }, "until": "weak", "ease": "out" },
+     { "cue": "weak", "pulse": ["weak"] },
+     { "cue": "Light", "card": "[deepamber:light] → full carriers", "pulse": ["rays"], "sfx": "sparkle" },
+     { "cue": "build", "card": "[deepamber:light] → full carriers → [purple:sugar]", "pulse": ["strong"] },
+     { "cue": "sugar", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+    ],
+    "objects": [
+     { "id": "ground", "type": "rect", "x": 0, "y": -4.6, "w": 10, "h": 1.8, "fill": "#B98555", "color": "brown", "r": 0 },
+     { "id": "sun", "type": "prop", "kind": "sun", "x": 3.4, "y": 4.3, "size": 1 },
+     { "id": "rays", "type": "line", "repeat": 3, "x1": "2.7+0.6*i", "y1": 3.1, "x2": "2.5+0.6*i", "y2": 0.7, "color": "amber", "width": 9, "head": "end" },
+     { "id": "tree", "type": "prop", "kind": "tree", "x": -2.1, "y": -1.1, "size": 3 },
+     { "id": "weak", "type": "prop", "kind": "plant", "x": -3.7, "y": "-3.7+0.78*(0.55+0.2*g)", "size": "0.55+0.2*g" },
+     { "id": "strong", "type": "prop", "kind": "plant", "x": 3.1, "y": "-3.7+0.78*2.2*g", "size": "2.2*g" },
+     { "id": "me", "type": "mascot", "x": 0.6, "y": -3.7 }
+    ]
+   }
+  }
+ ]
+}
