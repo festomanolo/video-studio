@@ -222,6 +222,18 @@ pub(super) fn run(st: &S, job: &str, project: &str) -> bool {
     static CHROME: Mutex<()> = Mutex::new(()); // one chat, one clip at a time
     let _g = CHROME.lock().unwrap_or_else(|e| e.into_inner());
     st.set(job, |j| j.status = "script".into());
+    let can_wait = in_calendar(&st.root, project);
+    let w = waits(&st.root);
+    if can_wait && hold(&w, &c, now()).is_some() && !waited_enough(&w, &c, project, now()) {
+        // another video was just refused: do not spend a browser run to hear it again
+        let mut w = w;
+        if w["since"][project].is_null() {
+            w["since"][project] = json!(now());
+        }
+        save_waits(&st.root, &w);
+        st.push(job, "info", "Gemini was full a short while ago: this video waits for its clip");
+        return true;
+    }
     let topic = title_of(&p);
     let mut problem = None;
     for (i, name, line) in want {
