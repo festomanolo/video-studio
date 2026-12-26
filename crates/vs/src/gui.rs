@@ -1542,6 +1542,14 @@ fn produce(st: &S, job: &str, project: &str, action: &str, draft: bool) {
         st.set(job, |j| j.ended = Some(now()));
         return;
     }
+    if code == Some(75) {
+        st.push(job, "info", "voice paused at the end of the window: finished lines are cached, the rest continues next time");
+        st.set(job, |j| {
+            j.status = "paused".into();
+            j.ended = Some(now());
+        });
+        return;
+    }
     if ok {
         let name = if draft { format!("{project}-draft") } else { project.to_string() };
         let mut args = vec!["sheet".to_string(), project.to_string()];
