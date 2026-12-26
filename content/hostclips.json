@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "chromeProfile": "festomanolo",
+  "chat": "https://gemini.google.com/app/4407a2a34772b40e",
+  "timeoutMinutes": 15,
+  "maxBudgetUsd": 4,
+  "maxWords": 24
+}
