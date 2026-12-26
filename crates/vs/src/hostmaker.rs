@@ -214,7 +214,7 @@ pub(super) fn run(st: &S, job: &str, project: &str) -> bool {
     let c = cfg(&st.root);
     let pj = st.root.join("projects").join(project).join("project.json");
     let load = || std::fs::read(&pj).ok().and_then(|b| serde_json::from_slice::<Value>(&b).ok());
-    let Some(p) = load() else { return };
+    let Some(p) = load() else { return false };
     let want = wanted(&p, c["maxWords"].as_u64().unwrap_or(24) as usize);
     if c["enabled"] != true || want.is_empty() {
         return;
