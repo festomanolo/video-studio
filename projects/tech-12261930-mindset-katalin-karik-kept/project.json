@@ -1,0 +1,298 @@
+{
+  "caption": "She was demoted. Her idea won a Nobel Prize. #katalinkariko #mrna #womeninscience #nobelprize #keepgoing",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12261930-mindset-katalin-karik-kept",
+  "mode": "explainer",
+  "music": {
+    "query": "hopeful piano inspiring",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "She was demoted. Her idea won a Nobel Prize.",
+      "visual": {
+        "bgQuery": "laboratory microscope",
+        "kicker": "SHE WAS DEMOTED",
+        "subtitle": "What happened in between?",
+        "title": "Her Idea Won A Nobel",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Katalin Karikó worked on recipe notes that tell cells how to make proteins: messenger R N A.",
+      "visual": {
+        "bgQuery": "laboratory pipette",
+        "nodes": [
+          {
+            "cue": "recipe",
+            "id": "note",
+            "label": "A Recipe Note",
+            "sub": "its name: messenger RNA"
+          },
+          {
+            "cue": "cells",
+            "id": "cell",
+            "label": "Your Cell Reads It"
+          },
+          {
+            "cue": "proteins",
+            "id": "protein",
+            "label": "It Makes A Protein"
+          }
+        ],
+        "title": "Katalin Karikó's Idea",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Money for it was hard to get, and in nineteen ninety-five, she was demoted.",
+      "visual": {
+        "bgQuery": "university laboratory",
+        "label": "Demoted",
+        "sub": "University of Pennsylvania",
+        "type": "stat",
+        "value": "1995"
+      }
+    },
+    {
+      "say": "She kept going, but the body could treat her recipe notes like a burglar.",
+      "visual": {
+        "bgQuery": "burglar alarm",
+        "items": [
+          {
+            "cue": "kept",
+            "icon": "💪",
+            "text": "She kept going"
+          },
+          {
+            "cue": "treat",
+            "icon": "🚨",
+            "text": "The body saw an intruder"
+          },
+          {
+            "cue": "burglar",
+            "icon": "⚠️",
+            "text": "The alarm could do harm"
+          }
+        ],
+        "title": "The Next Problem",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "In two thousand five, she and Drew Weissman changed one building block. The alarm went quiet.",
+      "visual": {
+        "bgQuery": "test tubes",
+        "nodes": [
+          {
+            "cue": "Drew",
+            "id": "pair",
+            "label": "Karikó + Weissman"
+          },
+          {
+            "cue": "building",
+            "id": "swap",
+            "label": "One Block Changed",
+            "sub": "in the messenger RNA"
+          },
+          {
+            "cue": "alarm",
+            "id": "quiet",
+            "label": "The Alarm Stays Quiet",
+            "sub": "no harmful immune reaction"
+          }
+        ],
+        "title": "The Fix, 2005",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "That work helped make the messenger R N A COVID vaccines possible.",
+      "visual": {
+        "imageQuery": "COVID-19 vaccine vial",
+        "kicker": "WHAT IT LED TO",
+        "preset": "hero",
+        "subtitle": "Her work helped make them possible",
+        "title": "COVID-19 Vaccines",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "And in twenty twenty-three, the two of them received the Nobel Prize in medicine.",
+      "visual": {
+        "bgQuery": "Nobel Prize medal",
+        "label": "Nobel Prize",
+        "sub": "Physiology or Medicine, with Drew Weissman",
+        "type": "stat",
+        "value": "2023"
+      }
+    },
+    {
+      "say": "Your slow progress is still progress. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "mountain path",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Slow Progress Is Still Progress",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Katalin Karikó struggled to get funding for her work on messenger RNA, but she kept going.\nThat work helped make the mRNA COVID-19 vaccines possible.\nWhat are you still working on, even though it's going slowly?",
+    "card": {
+      "bottom": "Katalin Karikó kept going, and her work won a Nobel Prize.",
+      "top": "She was demoted while chasing an idea"
+    },
+    "hashtags": [
+      "#katalinkariko",
+      "#mrna",
+      "#womeninscience",
+      "#nobelprize",
+      "#keepgoing"
+    ],
+    "hook": "She was demoted while chasing an idea. Years later, that idea won a Nobel Prize.",
+    "ytDescription": "Katalin Karikó struggled for funding and was demoted in 1995, yet her work with Drew Weissman helped make the mRNA COVID-19 vaccines possible. Watch next: more stories of people who kept going, and the magic hiding in your everyday tech.",
+    "ytTags": [
+      "Katalin Karikó",
+      "Drew Weissman",
+      "mRNA explained simply",
+      "Nobel Prize in Medicine 2023",
+      "women in science",
+      "never give up story"
+    ],
+    "ytTitle": "She Was Demoted. Then Her Idea Won a Nobel Prize"
+  },
+  "style": "editorial",
+  "theme": "mint",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Alishushwa cheo. Baadaye wazo lake likashinda Tuzo ya Nobel.",
+          "visual": {
+            "kicker": "ALISHUSHWA CHEO",
+            "subtitle": "Nini kilitokea katikati?",
+            "title": "Wazo Lake Likashinda Nobel"
+          }
+        },
+        {
+          "say": "Katalin Karikó alitafiti maelekezo, kama ya mapishi, yanayoonyesha seli jinsi ya kutengeneza protini: messenger R N A.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "maelekezo",
+                "id": "note",
+                "label": "Maelekezo Kama Ya Mapishi",
+                "sub": "yanaitwa messenger RNA"
+              },
+              {
+                "cue": "seli",
+                "id": "cell",
+                "label": "Seli Inayasoma"
+              },
+              {
+                "cue": "protini",
+                "id": "protein",
+                "label": "Inatengeneza Protini"
+              }
+            ],
+            "title": "Wazo La Katalin Karikó"
+          }
+        },
+        {
+          "say": "Kupata pesa za utafiti kulikuwa kugumu, na mwaka elfu moja mia tisa tisini na tano, akashushwa cheo.",
+          "visual": {
+            "label": "Alishushwa cheo",
+            "sub": "Chuo Kikuu cha Pennsylvania"
+          }
+        },
+        {
+          "say": "Hakuacha. Lakini mwili ungeweza kuyaona maelekezo hayo kama mwizi aliyeingia ndani.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Hakuacha",
+                "icon": "💪",
+                "text": "Hakuacha"
+              },
+              {
+                "cue": "kuyaona",
+                "icon": "🚨",
+                "text": "Mwili uliona mvamizi"
+              },
+              {
+                "cue": "mwizi",
+                "icon": "⚠️",
+                "text": "Kengele hiyo ingeweza kudhuru"
+              }
+            ],
+            "title": "Tatizo Lililofuata"
+          }
+        },
+        {
+          "say": "Mwaka elfu mbili na tano, yeye na Drew Weissman walibadilisha kipande kimoja tu. Kengele ya hatari ikanyamaza.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Drew",
+                "id": "pair",
+                "label": "Karikó + Weissman"
+              },
+              {
+                "cue": "kipande",
+                "id": "swap",
+                "label": "Kipande Kimoja Kilibadilishwa",
+                "sub": "ndani ya messenger RNA"
+              },
+              {
+                "cue": "Kengele",
+                "id": "quiet",
+                "label": "Kengele Inanyamaza",
+                "sub": "kinga ya mwili haileti madhara"
+              }
+            ],
+            "title": "Suluhisho, 2005"
+          }
+        },
+        {
+          "say": "Kazi hiyo ilisaidia kufanikisha chanjo za COVID za messenger R N A.",
+          "visual": {
+            "kicker": "MATOKEO YAKE",
+            "subtitle": "Kazi yake ilisaidia kuzifanikisha",
+            "title": "Chanjo Za COVID-19"
+          }
+        },
+        {
+          "say": "Na mwaka elfu mbili ishirini na tatu, wote wawili walipokea Tuzo ya Nobel ya tiba.",
+          "visual": {
+            "label": "Tuzo ya Nobel",
+            "sub": "Fiziolojia au Tiba, pamoja na Drew Weissman"
+          }
+        },
+        {
+          "say": "Ukisonga polepole, bado unasonga mbele. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Polepole Pia Ni Kusonga Mbele"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Katalin Karikó alipata shida kupata pesa za utafiti wake wa messenger RNA, lakini hakuacha.\nKazi hiyo ilisaidia kufanikisha chanjo za mRNA za COVID-19.\nWewe unaendelea na jambo gani, hata kama linaenda polepole?",
+        "hashtags": [
+          "#katalinkariko",
+          "#sayansi",
+          "#wanawakekatikasayansi",
+          "#tuzoyanobel",
+          "#usikatetamaa"
+        ],
+        "hook": "Alishushwa cheo akifuatilia wazo moja. Baadaye wazo hilo likashinda Tuzo ya Nobel."
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
