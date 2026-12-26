@@ -1,0 +1,137 @@
+{
+  "backgroundQuery": "fairy lights night",
+  "caption": "Five questions from this week's tech magic. How many did you get? #techquiz #computermouse #falcon9 #inductioncooker #dnastorage",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12270730-quiz-recap-this-week-sw",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat playful quiz",
+    "volume": 0.08
+  },
+  "publish": {
+    "account": "owner"
+  },
+  "scenes": [
+    {
+      "say": "Maswali matano ya maajabu ya teknolojia ya wiki hii. Utayapata yote?",
+      "visual": {
+        "bgQuery": "television remote control",
+        "kicker": "CHEMSHA BONGO YA WIKI",
+        "subtitle": "Maajabu ya teknolojia ya wiki hii",
+        "title": "Utayapata yote matano?",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Desemba elfu mbili kumi na tano, sehemu ya chini ya roketi ya Falcon nine ilitua. Ilikuwa ya kampuni gani?",
+      "visual": {
+        "answer": 2,
+        "bgQuery": "Falcon 9 landing",
+        "countdown": 3,
+        "options": [
+          "Nokia",
+          "Toyota",
+          "SpaceX",
+          "Sony"
+        ],
+        "question": "Desemba 2015: sehemu ya chini ya roketi ya Falcon 9 iliyotua ilikuwa ya kampuni gani?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Mouse ya kwanza kabisa ya kompyuta, kava lake la nje lilitengenezwa kwa kitu gani?",
+      "visual": {
+        "answer": 0,
+        "bgQuery": "first computer mouse",
+        "countdown": 3,
+        "options": [
+          "Mbao",
+          "Kioo",
+          "Dhahabu",
+          "Jiwe"
+        ],
+        "question": "Kava la mouse ya kwanza ya kompyuta lilitengenezwa kwa kitu gani?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Rimoti ya kawaida ya TV ni kama tochi yenye mwanga usioonekana. Inatumia mwanga gani?",
+      "visual": {
+        "answer": 3,
+        "bgQuery": "television remote control",
+        "countdown": 3,
+        "options": [
+          "Ultraviolet",
+          "X-ray",
+          "Mwanga wa mshumaa",
+          "Infrared"
+        ],
+        "question": "Rimoti ya kawaida ya TV hutumia mwanga gani?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Unapika kwenye jiko la induction? Niambie, jiko hilo linapasha moto kitu gani moja kwa moja?",
+      "visual": {
+        "answer": 1,
+        "bgQuery": "induction cooker",
+        "countdown": 3,
+        "options": [
+          "Hewa",
+          "Sufuria",
+          "Moto wa gesi",
+          "Ukuta wa jikoni"
+        ],
+        "question": "Jiko la induction hupasha moto kitu gani moja kwa moja?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "La mwisho. Mwaka elfu mbili kumi na saba, Erlich na Zielinski walihifadhi mafaili ya kompyuta ndani ya molekuli gani?",
+      "visual": {
+        "answer": 2,
+        "bgQuery": "DNA model",
+        "countdown": 3,
+        "options": [
+          "Maji",
+          "Chumvi",
+          "DNA",
+          "Oksijeni"
+        ],
+        "question": "2017: Erlich na Zielinski walihifadhi mafaili ya kompyuta kwenye molekuli gani?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Kila swali hufungua mlango. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "open door light",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Kila swali hufungua mlango",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Roketi, mouse, rimoti ya TV, jiko na njia ya ajabu ya kuhifadhi mafaili.\nMaswali matano mafupi, huhitaji kuwa mtaalamu wa teknolojia.\nUmepata mangapi kati ya matano?",
+    "hashtags": [
+      "#chemshabongo",
+      "#teknolojia",
+      "#kompyuta",
+      "#rimoti",
+      "#maarifa"
+    ],
+    "hook": "Mouse ya kwanza ya kompyuta ilikuwa na kava la kushangaza. Unajua lilitengenezwa kwa kitu gani?"
+  },
+  "style": "glow",
+  "theme": "blueprint",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.13,
+    "timesteps": 10
+  }
+}
