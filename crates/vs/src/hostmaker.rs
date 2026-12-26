@@ -303,6 +303,7 @@ pub(super) fn run(st: &S, job: &str, project: &str) -> bool {
         st.push(job, "info", format!("Gemini host clip not made, the video continues without you on screen: {e}"));
         let _ = Command::new("osascript").args(["-e", "on run argv", "-e", "display notification (item 1 of argv) with title \"Video Studio: no host clip\"", "-e", "end run"]).arg(&e).status();
     }
+    false
 }
 
 #[cfg(test)]
