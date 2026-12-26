@@ -13,5 +13,28 @@
   "nextAttempt": 1798276767.950426,
   "publishedAt": 1798277850.649632,
   "queuedAt": 1798247164.657021,
-  "status": "retry"
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "The first digital camera needed 23 seconds to save one photo. Can you guess where it went?\n\nOn a cassette tape. And you needed a television to see the picture. Steve Sasson built it at Kodak in 1975, and it weighed about 3.6 kilograms. What was the first camera you ever used?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#digitalcamera #stevesasson #kodak #techhistory #EverydayTechMagic\n\nCredits:\nmusic \"Warm Sunset by MusicLFiles\" by MusicLFiles (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://commons.wikimedia.org/w/index.php?curid=123925186\nimage \"Old Philips television set, pic2\" by Alf van Beem (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Old_Philips_television_set,_pic2.JPG\nimage \"Appareil photo vintage Lumirex spector sur fond rouge\" by Pierre André Leclercq (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Appareil_photo_vintage_Lumirex_spector_sur_fond_rouge.jpg\nimage \"There's a new policeman on the beat - DPLA - 1a310185be7ae8169ecbaa25f5e79e0b\" by Gillam, Bernhard, 1856-1896 (Public domain) https://commons.wikimedia.org/wiki/File:There%27s_a_new_policeman_on_the_beat_-_DPLA_-_1a310185be7ae8169ecbaa25f5e79e0b.jpg\nimage \"white cassette tape suspended air\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/3305562/free-photo-image-tape-cassette\nimage \"Centaur mosaic - Google Art Project - CropFrame - Plus1ev\" by Unknown Details on Google Art Project (Public domain) https://commons.wikimedia.org/wiki/File:Centaur_mosaic_-_Google_Art_Project_-_CropFrame_-_Plus1ev.jpg\nimage \"Smartphone cameras on refuge (7029496999)\" by U.S. Fish and Wildlife Service Headquarters (Public domain) https://commons.wikimedia.org/wiki/File:Smartphone_cameras_on_refuge_(7029496999).jpg\nimage \"Ansel Adams and camera\" by J. Malcolm Greany (Public domain) https://commons.wikimedia.org/wiki/File:Ansel_Adams_and_camera.jpg\nimage \"SZ 深圳 Shenzhen 龍華 Longhua 深圳美術館 Shenzhen Art Museum lady",
+      "channel": "_festomanolo",
+      "date": "2026-12-27T16:45:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:45 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmy4879t100009kkp7lix9cfl"
+        }
+      ],
+      "scheduledAt": 1798277850.648887,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
 }
