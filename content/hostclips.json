@@ -5,5 +5,7 @@
   "timeoutMinutes": 25,
   "maxBudgetUsd": 4,
   "maxWords": 24,
-  "deviceId": "073a1549-0d05-4648-bc9b-ac74d8a6dd85"
+  "deviceId": "073a1549-0d05-4648-bc9b-ac74d8a6dd85",
+  "waitHours": 6,
+  "retryMinutes": 60
 }
