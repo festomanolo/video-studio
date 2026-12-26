@@ -1535,7 +1535,8 @@ fn produce(st: &S, job: &str, project: &str, action: &str, draft: bool) {
     pump_stderr(st, job, &mut child);
     let out = child.stdout.take().unwrap();
     stream_lines(out, |l| st.push(job, "log", l));
-    let ok = child.wait().map(|s| s.success()).unwrap_or(false);
+    let code = child.wait().ok().and_then(|s| s.code());
+    let ok = code == Some(0);
     st.set(job, |j| j.pid = None);
     if st.status(job) == "cancelled" {
         st.set(job, |j| j.ended = Some(now()));
