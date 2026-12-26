@@ -267,7 +267,7 @@ pub(super) fn run(st: &S, job: &str, project: &str) -> bool {
         };
         match made {
             Ok(()) => {
-                let Some(mut p) = load() else { return };
+                let Some(mut p) = load() else { return false };
                 p["scenes"][i]["visual"]["hostClip"] = json!(rel);
                 if let Err(e) = serde_json::to_string_pretty(&p).map_err(anyhow::Error::from).and_then(|s| Ok(std::fs::write(&pj, s + "\n")?)) {
                     problem = Some(format!("{e:#}"));
