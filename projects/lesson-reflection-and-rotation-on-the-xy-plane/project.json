@@ -1,0 +1,285 @@
+{
+ "id": "lesson-reflection-and-rotation-on-the-xy-plane",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "publish": { "skip": true },
+ "caption": "Walk a corner through a mirror, then ride it round a circle, and see how its two numbers change.",
+ "lesson": {
+  "title": "Reflection and rotation: flip or turn",
+  "cover": 52,
+  "subject": "Mathematics",
+  "level": "Form 2",
+  "topic": "Reflection and rotation on the xy-plane",
+  "summary": "Walk a corner through a mirror, then ride it round a circle, and see how its two numbers change.",
+  "facts": [
+   "2-0 == 0-(0-2)",
+   "3-0 == 0-(0-3)",
+   "(3+2)/2 == (2+3)/2",
+   "round(3*cos(90)-2*sin(90),6) == 0-2",
+   "round(3*sin(90)+2*cos(90),6) == 3",
+   "round(3*cos(180)-2*sin(180),6) == 0-3",
+   "round(3*sin(180)+2*cos(180),6) == 0-2",
+   "3^2+2^2 == (0-2)^2+3^2",
+   "90+90 == 180",
+   "round(5*cos(90)-1*sin(90),6) == 0-1",
+   "round(5*sin(90)+1*cos(90),6) == 5",
+   "round(2*cos(180)-6*sin(180),6) == 0-2",
+   "round(2*sin(180)+6*cos(180),6) == 0-6"
+  ],
+  "quiz": [
+   {
+    "q": "The point (4, 5) is reflected in the x axis. Where does it land?",
+    "options": ["(−4, 5)", "(4, −5)", "(5, 4)"],
+    "answer": 1,
+    "why": "The mirror is the x axis, so across stays 4. The point was 5 above, so it lands 5 below: (4, −5)."
+   },
+   {
+    "q": "The point (5, 1) turns 90° anticlockwise about the origin (0, 0). Where does it land?",
+    "options": ["(1, 5)", "(−5, −1)", "(−1, 5)"],
+    "answer": 2,
+    "why": "The numbers change places, then the new first number changes sign: (−1, 5). The point (1, 5) is the reflection in y = x."
+   },
+   {
+    "q": "A point moves from (2, 6) to (−2, −6). Which single move does this?",
+    "options": ["A half turn about the origin", "A reflection in the y axis", "A reflection in the line y = x"],
+    "answer": 0,
+    "why": "Both numbers changed sign, and that is what a half turn (180°) about the origin does."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "This triangle has a corner called P. If you put a mirror here, where will P land?",
+   "visual": {
+    "type": "lesson",
+    "room": "class",
+    "card": "Where will P land?",
+    "vars": { "p": 0, "u": 1, "v": 1, "w": 1, "r": 0, "q": 0 },
+    "do": [
+     { "cue": "corner", "pulse": ["dp"] },
+     { "cue": "where", "set": { "me.mood": "think" }, "pulse": ["me"] }
+    ],
+    "objects": [
+     { "id": "gv", "type": "line", "repeat": 9, "x1": "i-4", "x2": "i-4", "y1": -4.4, "y2": 4.4, "color": "line", "width": 3 },
+     { "id": "gh", "type": "line", "repeat": 9, "x1": -4.4, "x2": 4.4, "y1": "i-4", "y2": "i-4", "color": "line", "width": 3 },
+     { "id": "ax", "type": "line", "x1": -4.6, "y1": 0, "x2": 4.6, "y2": 0, "head": "both" },
+     { "id": "ay", "type": "line", "x1": 0, "y1": -4.6, "x2": 0, "y2": 4.6, "head": "both" },
+     { "id": "lx", "type": "label", "x": 4.8, "y": -0.4, "text": "x", "style": "plain", "color": "ink" },
+     { "id": "ly", "type": "label", "x": 0.4, "y": 4.75, "text": "y", "style": "plain", "color": "ink" },
+     { "id": "tx", "type": "label", "repeat": 9, "x": "i-4", "y": -0.3, "text": "{{i-4}}", "scale": "if(i==4,0,1)", "style": "plain", "color": "grey", "size": 0.32 },
+     { "id": "ty", "type": "label", "repeat": 9, "x": -0.3, "y": "i-4", "text": "{{i-4}}", "scale": "if(i==4,0,1)", "style": "plain", "color": "grey", "size": 0.32 },
+     { "id": "t0", "type": "poly", "points": [[3, 2], [1, 1], [3, 1]], "fill": "softteal", "color": "deepteal", "width": 6 },
+     { "id": "mir", "type": "line", "cue": "mirror", "x1": "-4.5*cos(q)", "y1": "-4.5*sin(q)", "x2": "4.5*cos(q)", "y2": "4.5*sin(q)", "color": "amber", "width": 14 },
+     { "id": "dp", "type": "dot", "x": 3, "y": 2, "r": 0.13, "color": "deepteal", "stroke": "ink" },
+     { "id": "lp", "type": "label", "cue": "P", "x": 3.12, "y": 1.6, "text": "P", "align": "left", "color": "softteal", "size": 0.4 },
+     {
+      "id": "me", "type": "mascot", "size": 0.8,
+      "x": "(clamp(p,0,3)*v-(1-w)/2)*cos(r)-(clamp(p-3,0,2)*u+(1-w)/2)*sin(r)",
+      "y": "(clamp(p,0,3)*v-(1-w)/2)*sin(r)+(clamp(p-3,0,2)*u+(1-w)/2)*cos(r)",
+      "rot": "r+180*smooth((0.15-u)/0.3)-90*smooth((0.15-w)/0.3)"
+     }
+    ]
+   }
+  },
+  {
+   "say": "First, find P. Three steps across, and two steps up. So P is at three, two.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "hide": ["mir"], "set": { "me.mood": "calm" } },
+     { "cue": "Three", "set": { "p": 3 }, "until": "across", "ease": "linear" },
+     { "cue": "two", "set": { "p": 5 }, "until": "up", "ease": "linear" },
+     { "cue": "three#2", "card": "P = [deepteal:(3, 2)]", "set": { "lp.text": "P(3, 2)", "me.mood": "happy" }, "pulse": ["lp"] }
+    ]
+   }
+  },
+  {
+   "say": "Put the mirror on the x axis. P is two steps above. So the image is two steps below.",
+   "visual": {
+    "type": "lesson",
+    "card": "Mirror on the x axis",
+    "do": [
+     { "cue": "mirror", "show": ["mir"], "set": { "me.mood": "calm" } },
+     { "cue": "two", "set": { "u": 0 }, "until": "above" },
+     { "cue": "So", "set": { "u": -1 }, "until": "below" }
+    ],
+    "objects": [
+     { "id": "t1", "type": "poly", "cue": "two", "points": [[3, "2*u"], [1, "1*u"], [3, "1*u"]], "fill": "softcoral", "color": "coral", "width": 6 },
+     { "id": "m1", "type": "line", "cue": "two", "x1": 3, "y1": 2, "x2": 3, "y2": "2*u", "color": "deepamber", "dash": true, "width": 7, "enter": "fade", "z": 4 },
+     { "id": "n1", "type": "label", "cue": "above", "x": 3.4, "y": 0.7, "text": "2", "color": "amber", "size": 0.5 },
+     { "id": "n2", "type": "label", "cue": "below", "x": 3.4, "y": -0.7, "text": "2", "color": "amber", "size": 0.5 }
+    ]
+   }
+  },
+  {
+   "say": "So three, two becomes three, minus two. Only up changes its sign.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Three", "card": "[deepteal:(3, 2)]" },
+     { "cue": "minus", "card": "[deepteal:(3, 2)] → [coral:(3, −2)]" },
+     { "cue": "Only", "pulse": ["i1"] },
+     { "cue": "Up", "card": "[deepteal:(x, y)] → [coral:(x, −y)]", "set": { "me.mood": "happy" }, "pulse": ["me"], "sfx": "chime" }
+    ],
+    "objects": [
+     { "id": "d1", "type": "dot", "cue": "becomes", "x": 3, "y": -2, "r": 0.13, "color": "coral", "stroke": "ink" },
+     { "id": "i1", "type": "label", "cue": "minus", "x": 3.12, "y": -1.6, "text": "(3, −2)", "align": "left", "color": "softcoral", "size": 0.4 }
+    ]
+   }
+  },
+  {
+   "say": "Now use the y axis. P is three steps away. So the image is three steps past it. Now x changes sign.",
+   "visual": {
+    "type": "lesson",
+    "card": "Mirror on the y axis",
+    "do": [
+     { "hide": ["t1", "m1", "n1", "n2", "d1", "i1"], "set": { "u": 1, "me.mood": "calm" }, "over": 0.7 },
+     { "cue": "use", "set": { "q": 90 }, "until": "axis" },
+     { "cue": "three", "set": { "v": 0 }, "until": "away" },
+     { "cue": "So", "set": { "v": -1 }, "until": "past" },
+     { "cue": "Now#2", "card": "[deepteal:(3, 2)] → [coral:(−3, 2)]" },
+     { "cue": "changes", "card": "[deepteal:(x, y)] → [coral:(−x, y)]", "set": { "me.mood": "happy" }, "pulse": ["i2"], "sfx": "chime" }
+    ],
+    "objects": [
+     { "id": "t2", "type": "poly", "cue": "three", "points": [["3*v", 2], ["1*v", 1], ["3*v", 1]], "fill": "softcoral", "color": "coral", "width": 6 },
+     { "id": "m2", "type": "line", "cue": "three", "x1": 3, "y1": 2, "x2": "3*v", "y2": 2, "color": "deepamber", "dash": true, "width": 7, "enter": "fade", "z": 4 },
+     { "id": "n3", "type": "label", "cue": "away", "x": 1.5, "y": 2.45, "text": "3", "color": "amber", "size": 0.5 },
+     { "id": "n4", "type": "label", "cue": "past", "x": -1.5, "y": 2.45, "text": "3", "color": "amber", "size": 0.5 },
+     { "id": "d2", "type": "dot", "cue": "past", "at": 0.4, "x": -3, "y": 2, "r": 0.13, "color": "coral", "stroke": "ink" },
+     { "id": "i2", "type": "label", "cue": "Now#2", "x": -3.12, "y": 1.6, "text": "(−3, 2)", "align": "right", "color": "softcoral", "size": 0.4 }
+    ]
+   }
+  },
+  {
+   "say": "Now tilt the mirror, to the line y equals x. Three, two becomes two, three. The numbers change places!",
+   "visual": {
+    "type": "lesson",
+    "card": "Mirror on the line y = x",
+    "do": [
+     { "hide": ["t2", "m2", "n3", "n4", "d2", "i2"], "set": { "v": 1, "me.size": 0.5, "me.mood": "calm" }, "over": 0.7 },
+     { "cue": "tilt", "set": { "q": 45 }, "until": "line" },
+     { "cue": "Three", "set": { "w": -1 }, "until": "becomes" },
+     { "cue": "Three", "card": "[deepteal:(3, 2)]" },
+     { "cue": "two#2", "card": "[deepteal:(3, 2)] → [coral:(2, 3)]" },
+     { "cue": "change", "card": "[deepteal:(x, y)] → [coral:(y, x)]", "set": { "me.mood": "wow" }, "pulse": ["i3", "lp"], "sfx": "chime" }
+    ],
+    "objects": [
+     { "id": "t3", "type": "poly", "cue": "Three", "points": [["2.5+0.5*w", "2.5-0.5*w"], [1, 1], ["2+w", "2-w"]], "fill": "softcoral", "color": "coral", "width": 6 },
+     { "id": "m3", "type": "line", "cue": "Three", "x1": 3, "y1": 2, "x2": "2.5+0.5*w", "y2": "2.5-0.5*w", "color": "deepamber", "dash": true, "width": 7, "enter": "fade", "z": 4 },
+     { "id": "lm", "type": "label", "cue": "equals", "x": 3.95, "y": 3.65, "text": "y = x", "color": "amber", "size": 0.5 },
+     { "id": "d3", "type": "dot", "cue": "becomes", "x": 2, "y": 3, "r": 0.13, "color": "coral", "stroke": "ink" },
+     { "id": "i3", "type": "label", "cue": "two#2", "x": 1.95, "y": 3.5, "text": "(2, 3)", "align": "right", "color": "softcoral", "size": 0.4 }
+    ]
+   }
+  },
+  {
+   "say": "Those were reflections, or flips. A rotation is a turn, around a fixed point.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "cue": "flips", "card": "[coral:reflection] = flip", "pulse": ["t3"] },
+     { "cue": "rotation", "card": "", "hide": ["t3", "m3", "lm", "d3", "i3", "mir"], "set": { "w": 1, "me.size": 0.8, "me.mood": "calm" }, "over": 0.7 },
+     { "cue": "turn", "card": "[blue:rotation] = turn" },
+     { "cue": "point", "pulse": ["o"] }
+    ],
+    "objects": [
+     { "id": "arm0", "type": "line", "cue": "turn", "x1": 0, "y1": 0, "x2": 3, "y2": 2, "color": "deepteal", "dash": true },
+     { "id": "o", "type": "dot", "cue": "fixed", "x": 0, "y": 0, "r": 0.17, "color": "blue", "stroke": "ink" },
+     { "id": "lo", "type": "label", "cue": "fixed", "x": 0.95, "y": -0.75, "text": "centre", "color": "softblue", "size": 0.45 }
+    ]
+   }
+  },
+  {
+   "say": "Turn ninety degrees, anticlockwise. Now P lands on minus two, three.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "cue": "Turn", "set": { "r": 90, "me.mood": "wow" }, "until": "anticlockwise" },
+     { "cue": "minus", "card": "[deepteal:(3, 2)] → [blue:(−2, 3)]", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+    ],
+    "objects": [
+     { "id": "t4", "type": "poly", "points": [["3*cos(r)-2*sin(r)", "3*sin(r)+2*cos(r)"], ["cos(r)-sin(r)", "sin(r)+cos(r)"], ["3*cos(r)-sin(r)", "3*sin(r)+cos(r)"]], "fill": "softblue", "color": "blue", "width": 6 },
+     { "id": "arm", "type": "line", "x1": 0, "y1": 0, "x2": "3*cos(r)-2*sin(r)", "y2": "3*sin(r)+2*cos(r)", "color": "blue", "width": 7 },
+     { "id": "path", "type": "arc", "x": 0, "y": 0, "r": "sqrt(13)", "from": "atan2(2,3)", "to": "atan2(2,3)+r", "color": "blue", "width": 8, "enter": "pop" },
+     { "id": "ang", "type": "arc", "x": 0, "y": 0, "r": 0.75, "from": "atan2(2,3)", "to": "atan2(2,3)+r", "color": "deepamber", "width": 8, "enter": "pop" },
+     { "id": "deg", "type": "label", "cue": "ninety", "x": "1.6*cos(atan2(2,3)+r/2)", "y": "1.6*sin(atan2(2,3)+r/2)", "text": "{{r}}°", "color": "amber", "size": 0.45 },
+     { "id": "i4", "type": "label", "cue": "minus", "x": -1.5, "y": 3.9, "text": "(−2, 3)", "color": "softblue", "size": 0.4 }
+    ]
+   }
+  },
+  {
+   "say": "The numbers change places again. But now the new first number changes sign.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "places", "pulse": ["lp", "i4"] },
+     { "cue": "But", "set": { "me.mood": "think" } },
+     { "cue": "first", "pulse": ["i4"] },
+     { "cue": "sign", "card": "[deepteal:(x, y)] → [blue:(−y, x)]", "set": { "me.mood": "happy" }, "pulse": ["me"], "sfx": "chime" }
+    ]
+   }
+  },
+  {
+   "say": "Turn ninety degrees more. That is a half turn. Both numbers change sign. Minus three, minus two.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "hide": ["i4"] },
+     { "cue": "Turn", "set": { "r": 180, "me.mood": "wow" }, "until": "half" },
+     { "cue": "both", "card": "[deepteal:(x, y)] → [blue:(−x, −y)]", "set": { "me.mood": "happy" }, "pulse": ["t4"], "sfx": "chime" },
+     { "cue": "Minus", "card": "[deepteal:(3, 2)] → [blue:(−3, −2)]" }
+    ],
+    "objects": [
+     { "id": "i5", "type": "label", "cue": "Minus", "x": -1.2, "y": -2.35, "text": "(−3, −2)", "color": "softblue", "size": 0.4 }
+    ]
+   }
+  },
+  {
+   "say": "Still water reflects a house. A bicycle wheel rotates.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "",
+    "do": [
+     { "cue": "rotates", "pulse": ["hub"] }
+    ],
+    "objects": [
+     { "id": "water", "type": "rect", "x": 0, "y": 1, "w": 9.2, "h": 2.4, "fill": "softblue", "enter": "fade" },
+     { "id": "hb", "type": "poly", "points": [[-1.6, 2.2], [0.6, 2.2], [0.6, 3.5], [-1.6, 3.5]], "fill": "softamber" },
+     { "id": "hr", "type": "poly", "points": [[-1.9, 3.5], [0.9, 3.5], [-0.5, 4.4]], "fill": "coral" },
+     { "id": "hd", "type": "poly", "points": [[-1.3, 2.2], [-0.7, 2.2], [-0.7, 3.05], [-1.3, 3.05]], "fill": "brown" },
+     { "id": "gb", "type": "poly", "cue": "reflects", "points": [[-1.6, 2.2], [0.6, 2.2], [0.6, 0.9], [-1.6, 0.9]], "fill": "softamber", "opacity": 0.55 },
+     { "id": "gr", "type": "poly", "cue": "reflects", "points": [[-1.9, 0.9], [0.9, 0.9], [-0.5, 0]], "fill": "coral", "opacity": 0.55 },
+     { "id": "gd", "type": "poly", "cue": "reflects", "points": [[-1.3, 2.2], [-0.7, 2.2], [-0.7, 1.35], [-1.3, 1.35]], "fill": "brown", "opacity": 0.55 },
+     { "id": "flip", "type": "label", "cue": "reflects", "x": 2.9, "y": 3.2, "text": "flip", "color": "softcoral", "size": 0.8 },
+     { "id": "wheel", "type": "circle", "x": -1.6, "y": -2.8, "r": 1.7, "width": 16 },
+     { "id": "sp", "type": "line", "repeat": 10, "x1": -1.6, "y1": -2.8, "x2": "-1.6+1.6*cos(36*i+t*50)", "y2": "-2.8+1.6*sin(36*i+t*50)", "color": "grey", "width": 4 },
+     { "id": "hub", "type": "dot", "x": -1.6, "y": -2.8, "r": 0.2, "color": "blue", "stroke": "ink" },
+     { "id": "mark", "type": "dot", "x": "-1.6+1.35*cos(t*50)", "y": "-2.8+1.35*sin(t*50)", "r": 0.17, "color": "amber", "stroke": "ink" },
+     { "id": "turn", "type": "label", "cue": "rotates", "x": 2.4, "y": -1.9, "text": "turn", "color": "softblue", "size": 0.8 },
+     { "id": "me", "type": "mascot", "x": 2.4, "y": -4.6, "mood": "happy" }
+    ]
+   }
+  },
+  {
+   "say": "Size and shape stay the same. Reflection flips. Rotation turns.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "size", "card": "Same size, same shape", "pulse": ["me"] },
+     { "cue": "Reflection", "card": "[coral:Reflection] flips", "pulse": ["flip"] },
+     { "cue": "Rotation", "card": "[blue:Rotation] turns", "pulse": ["turn", "me"], "sfx": "sparkle" }
+    ]
+   }
+  }
+ ]
+}
