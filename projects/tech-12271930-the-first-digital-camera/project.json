@@ -1,0 +1,254 @@
+{
+  "caption": "The first digital camera needed 23 seconds to save one photo. #digitalcamera #techhistory #photography #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12271930-the-first-digital-camera",
+  "mode": "explainer",
+  "music": {
+    "query": "warm nostalgic piano",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The first digital camera needed 23 seconds to save one photo.",
+      "visual": {
+        "bgQuery": "vintage camera",
+        "kicker": "THE FIRST DIGITAL CAMERA",
+        "subtitle": "Where did it save it?",
+        "title": "23 Seconds For One Photo",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Kodak engineer Steve Sasson built it in 1975. It weighed about 3.6 kilograms.",
+      "visual": {
+        "bgQuery": "Steven Sasson",
+        "label": "kilograms, more or less",
+        "sub": "Built by Steve Sasson at Kodak, 1975",
+        "type": "stat",
+        "value": "3.6"
+      }
+    },
+    {
+      "say": "Each photo went onto a cassette tape. To see it, you needed a television.",
+      "visual": {
+        "bgQuery": "cassette tape",
+        "nodes": [
+          {
+            "cue": "photo",
+            "id": "camera",
+            "label": "Take The Photo"
+          },
+          {
+            "cue": "cassette",
+            "id": "tape",
+            "label": "Cassette Tape",
+            "sub": "23 seconds to save"
+          },
+          {
+            "cue": "television",
+            "id": "tv",
+            "label": "Television",
+            "sub": "now you can see it"
+          }
+        ],
+        "title": "The Long Way To A Photo",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "And after all that waiting? A tiny picture, only in black and white.",
+      "visual": {
+        "imageQuery": "old television set",
+        "kicker": "AFTER ALL THAT WAITING",
+        "preset": "hero",
+        "subtitle": "Seen on a television",
+        "title": "Only Black And White",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "It had 10,000 pixels. Pixels are tiny dots, like tiles in a mosaic.",
+      "visual": {
+        "bgQuery": "mosaic tiles",
+        "label": "tiny dots in each picture",
+        "sub": "Like tiles in a mosaic",
+        "type": "stat",
+        "value": "10,000"
+      }
+    },
+    {
+      "say": "More tiles, more detail. Today, phone cameras have millions.",
+      "visual": {
+        "bgQuery": "smartphone camera",
+        "items": [
+          {
+            "cue": "detail",
+            "icon": "📼",
+            "text": "1975: 10,000 dots"
+          },
+          {
+            "cue": "phone",
+            "icon": "📱",
+            "text": "Your phone: millions"
+          }
+        ],
+        "title": "More Tiles, More Detail",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "So was that slow, heavy box a failure? No. It was a beginning.",
+      "visual": {
+        "bgQuery": "photographer",
+        "kicker": "SLOW. HEAVY. A FAILURE?",
+        "title": "No, It Was A Beginning",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Clumsy first tries can change the world. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "taking photo with smartphone",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Clumsy First Tries Can Change The World",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "On a cassette tape. And you needed a television to see the picture.\nSteve Sasson built it at Kodak in 1975, and it weighed about 3.6 kilograms.\nWhat was the first camera you ever used?",
+    "card": {
+      "bottom": "It was a slow, heavy box. Clumsy first tries can change the world.",
+      "top": "The first digital camera needed 23 seconds to save one photo"
+    },
+    "hashtags": [
+      "#digitalcamera",
+      "#stevesasson",
+      "#kodak",
+      "#techhistory",
+      "#photography"
+    ],
+    "hook": "The first digital camera needed 23 seconds to save one photo. Can you guess where it went?",
+    "ytDescription": "In 1975, Kodak engineer Steve Sasson built a heavy box that saved black and white photos on a cassette tape. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "first digital camera",
+      "Steve Sasson",
+      "Kodak 1975",
+      "history of photography",
+      "what is a pixel",
+      "history of tech"
+    ],
+    "ytTitle": "The First Digital Camera Took 23 Seconds to Save One Photo"
+  },
+  "style": "cinematic",
+  "theme": "charcoal",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Kamera ya kwanza ya kidijitali ilihitaji sekunde ishirini na tatu kuhifadhi picha moja.",
+          "visual": {
+            "kicker": "KAMERA YA KWANZA YA KIDIJITALI",
+            "subtitle": "Iliihifadhi wapi?",
+            "title": "Sekunde 23 Kwa Picha Moja"
+          }
+        },
+        {
+          "say": "Injinia Steve Sasson wa Kodak aliitengeneza mwaka sabini na tano. Ilikuwa na uzito wa karibu kilo tatu nukta sita.",
+          "visual": {
+            "label": "kilo, kwa makadirio",
+            "sub": "Steve Sasson, Kodak, 1975"
+          }
+        },
+        {
+          "say": "Kila picha ilihifadhiwa kwenye kanda ya kaseti. Ili uione, ulihitaji televisheni.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "picha",
+                "id": "camera",
+                "label": "Piga Picha"
+              },
+              {
+                "cue": "kaseti",
+                "id": "tape",
+                "label": "Kanda Ya Kaseti",
+                "sub": "sekunde 23 kuhifadhi"
+              },
+              {
+                "cue": "televisheni",
+                "id": "tv",
+                "label": "Televisheni",
+                "sub": "sasa unaiona"
+              }
+            ],
+            "title": "Safari Ndefu Ya Picha"
+          }
+        },
+        {
+          "say": "Na baada ya kusubiri kote huko? Picha ndogo, tena nyeusi na nyeupe tu.",
+          "visual": {
+            "kicker": "BAADA YA KUSUBIRI",
+            "subtitle": "Unaitazama kwenye televisheni",
+            "title": "Nyeusi Na Nyeupe Tu"
+          }
+        },
+        {
+          "say": "Ilikuwa na pikseli elfu kumi. Pikseli ni nukta ndogo sana, kama vigae vinavyounda picha ukutani.",
+          "visual": {
+            "label": "nukta ndogo kwenye kila picha",
+            "sub": "Kama vigae vinavyounda picha"
+          }
+        },
+        {
+          "say": "Vigae vikiwa vingi, picha inaonyesha mengi zaidi. Leo, kamera za simu zina mamilioni.",
+          "visual": {
+            "items": [
+              {
+                "cue": "mengi",
+                "icon": "📼",
+                "text": "1975: nukta 10,000"
+              },
+              {
+                "cue": "simu",
+                "icon": "📱",
+                "text": "Simu yako: mamilioni"
+              }
+            ],
+            "title": "Vigae Vingi, Picha Bora"
+          }
+        },
+        {
+          "say": "Je, boksi hilo zito na la polepole lilikuwa kazi bure? Hapana. Huo ulikuwa mwanzo.",
+          "visual": {
+            "kicker": "ZITO. POLEPOLE. KAZI BURE?",
+            "title": "Hapana, Ulikuwa Mwanzo"
+          }
+        },
+        {
+          "say": "Jaribio la kwanza, hata likiwa na kasoro, linaweza kubadilisha dunia. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Jaribio La Kwanza Linaweza Kubadilisha Dunia"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Kwenye kanda ya kaseti! Na ili uione picha, ulihitaji televisheni.\nSteve Sasson aliitengeneza Kodak mwaka 1975, ikiwa na uzito wa karibu kilo 3.6.\nWewe ulianza kupiga picha na kamera gani?",
+        "hashtags": [
+          "#kamera",
+          "#historiayateknolojia",
+          "#picha",
+          "#teknolojia",
+          "#kodak"
+        ],
+        "hook": "Kamera ya kwanza ya kidijitali ilihitaji sekunde 23 kuhifadhi picha moja. Unajua iliihifadhi wapi?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
