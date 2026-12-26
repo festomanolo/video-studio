@@ -1492,6 +1492,13 @@ fn produce(st: &S, job: &str, project: &str, action: &str, draft: bool) {
         if st.status(job) == "cancelled" {
             return;
         }
+        if wait {
+            st.set(job, |j| {
+                j.status = "paused".into();
+                j.ended = Some(now());
+            });
+            return;
+        }
     }
     if st.produce.try_lock().is_err() {
         st.set(job, |j| j.status = "waiting".into());
