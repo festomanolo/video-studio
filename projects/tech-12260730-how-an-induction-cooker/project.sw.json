@@ -1,0 +1,168 @@
+{
+  "caption": "This stove heats the pan, not the plate. #inductioncooker #howitworks #kitchentech #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12260730-how-an-induction-cooker-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "curious warm electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Jiko hili linaweza kuchemsha maji bila moto wala duara jekundu la joto.",
+      "visual": {
+        "bgQuery": "induction cooker",
+        "kicker": "HAKUNA MOTO UNAOWAKA",
+        "subtitle": "Joto linatoka wapi?",
+        "title": "Lakini Maji Yanachemka",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Je, chini ya kioo kuna nini? Kuna waya uliozungushwa duara.",
+      "visual": {
+        "imageQuery": "induction cooker",
+        "kicker": "CHINI YA KIOO",
+        "preset": "hero",
+        "subtitle": "Hakuna moto ndani",
+        "title": "Waya Uliozungushwa",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Umeme kwenye waya huo unabadili mwelekeo haraka sana, na kutengeneza nguvu ya sumaku inayobadilika.",
+      "visual": {
+        "bgQuery": "copper wire coil",
+        "nodes": [
+          {
+            "cue": "Umeme",
+            "id": "power",
+            "label": "Umeme Kwenye Waya"
+          },
+          {
+            "cue": "unabadili",
+            "id": "flip",
+            "label": "Unabadili Mwelekeo",
+            "sub": "huku na kule, haraka sana"
+          },
+          {
+            "cue": "sumaku",
+            "id": "field",
+            "label": "Nguvu Ya Sumaku",
+            "sub": "haionekani, inabadilika"
+          }
+        ],
+        "title": "Sehemu Usiyoiona",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Nguvu hiyo inafanya umeme uzunguke ndani ya chuma cha sufuria, na sufuria yenyewe inapata joto.",
+      "visual": {
+        "bgQuery": "cast iron pan",
+        "nodes": [
+          {
+            "cue": "Nguvu",
+            "id": "field",
+            "label": "Nguvu Ya Sumaku",
+            "sub": "inafika kwenye sufuria"
+          },
+          {
+            "cue": "uzunguke",
+            "id": "swirl",
+            "label": "Umeme Unazunguka",
+            "sub": "ndani ya chuma"
+          },
+          {
+            "cue": "yenyewe",
+            "id": "heat",
+            "label": "Sufuria Inapata Joto"
+          }
+        ],
+        "title": "Sufuria Inajipasha Joto",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Mbona kioo nacho kina joto? Linatoka hasa kwenye sufuria, kama kiti ulichotoka kukikalia.",
+      "visual": {
+        "bgQuery": "glass ceramic cooktop",
+        "items": [
+          {
+            "cue": "Linatoka",
+            "icon": "🍳",
+            "text": "Sufuria ya moto inakipasha"
+          },
+          {
+            "cue": "kiti",
+            "icon": "🪑",
+            "text": "Kama kiti ulichotoka kukikalia"
+          }
+        ],
+        "title": "Mbona Kioo Kina Joto?",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Ila kuna jambo: sufuria za kioo au za shaba tupu kwa kawaida hazifanyi kazi.",
+      "visual": {
+        "bgQuery": "copper pan",
+        "items": [
+          {
+            "cue": "kioo",
+            "icon": "🥛",
+            "text": "Kioo: kwa kawaida hapana"
+          },
+          {
+            "cue": "shaba",
+            "icon": "🟠",
+            "text": "Shaba tupu: kwa kawaida hapana"
+          }
+        ],
+        "title": "Si Kila Sufuria Inafaa",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Jaribu hivi: sumaku ikinata chini ya sufuria yako, kwa kawaida sufuria hiyo itafaa.",
+      "visual": {
+        "bgQuery": "horseshoe magnet",
+        "label": "Kwa kawaida sufuria itafaa",
+        "sub": "Kama za chuma na nyingi za steel",
+        "type": "stat",
+        "value": "Inanata?"
+      }
+    },
+    {
+      "say": "Nguvu usiyoiona inaweza kupika chakula chako. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "cooking pot",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Nguvu Usiyoiona Inapika",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Waya ulio chini ya kioo unatengeneza nguvu ya sumaku inayobadilika, na sufuria yenyewe inapata joto.\nKujua kama sufuria yako inafaa, weka sumaku chini yake. Ikinata, kwa kawaida itafanya kazi.\nJe, sufuria zako ngapi zinanata sumaku?",
+    "hashtags": [
+      "#jikolaumeme",
+      "#induction",
+      "#teknolojia",
+      "#sayansi",
+      "#maajabu"
+    ],
+    "hook": "Jiko hili linachemsha maji bila moto unaowaka. Sasa joto linatoka wapi?"
+  },
+  "style": "bold",
+  "theme": "royal",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
