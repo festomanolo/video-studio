@@ -1,0 +1,297 @@
+{
+ "id": "lesson-area-of-a-circle",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "publish": { "skip": true },
+ "caption": "Cut a chapati into thin slices, fit them into a rectangle, and see why the area of a circle is πr².",
+ "lesson": {
+  "title": "Area of a circle: open up the slices",
+  "cover": 34.5,
+  "subject": "Mathematics",
+  "level": "Form 1",
+  "topic": "Area of a circle",
+  "summary": "Cut a chapati into thin slices, fit them into a rectangle, and see why the area of a circle is πr².",
+  "facts": [
+   "2*pi*5/2 == pi*5",
+   "abs(pi-3.14) < 0.002",
+   "pi > 3 && pi < 3.2",
+   "abs(32*sin(180/32)-pi) < 0.01",
+   "10*10 == 100",
+   "3.14*100 == 314",
+   "7*7 == 49",
+   "22/7*49 == 154",
+   "2^2 == 4",
+   "pi*2^2 == 4*pi*1^2",
+   "3.14*3^2 == 28.26",
+   "28/2 == 14",
+   "14*14 == 196",
+   "22/7*196 == 616",
+   "3^2 == 9"
+  ],
+  "quiz": [
+   {
+    "q": "A circle has a radius of 3 cm. What is its area? Use π = 3.14.",
+    "options": ["18.84 cm²", "28.26 cm²", "9.42 cm²"],
+    "answer": 1,
+    "why": "Square the radius first: 3 × 3 = 9. Then 3.14 × 9 = 28.26 cm²."
+   },
+   {
+    "q": "A round table is 28 cm from edge to edge, through the middle. What is its area? Use π = 22/7.",
+    "options": ["616 cm²", "2464 cm²", "88 cm²"],
+    "answer": 0,
+    "why": "28 cm is the diameter, so the radius is 14 cm. 14 × 14 = 196, and 22/7 × 196 = 616 cm²."
+   },
+   {
+    "q": "You make the radius of a circle 3 times longer. What happens to its area?",
+    "options": ["It is 3 times bigger", "It is 6 times bigger", "It is 9 times bigger"],
+    "answer": 2,
+    "why": "The radius is squared: 3 × 3 = 9. So the area is 9 times bigger."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Here is a round chapati. How much space does it cover? That is its area.",
+   "visual": {
+    "type": "lesson",
+    "room": "class",
+    "card": "How much space does it cover?",
+    "vars": { "v": 0, "b": -4.3, "n": 8, "c": 1.83688, "m": 0, "w": 0 },
+    "objects": [
+     { "id": "whole", "type": "circle", "x": 0, "y": "v", "r": 2.4, "fill": "softamber", "color": "ink", "z": 5 },
+     { "id": "me", "type": "mascot", "x": "0-2.4*sin(w)", "y": "v+2.4*cos(w)", "rot": "w", "size": 0.9 }
+    ],
+    "do": [
+     { "cue": "How", "set": { "me.mood": "think" } },
+     { "cue": "space", "pulse": ["whole"] },
+     { "cue": "area", "card": "[deepamber:area] = space inside", "set": { "me.mood": "happy" }, "pulse": ["whole", "me"] }
+    ]
+   }
+  },
+  {
+   "say": "From the middle to the edge is the radius, R. All the way round is two pi R.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "objects": [
+     { "id": "mid", "type": "dot", "x": 0, "y": "v", "z": 8 },
+     { "id": "rad", "type": "line", "x1": 0, "y1": "v", "x2": 2.4, "y2": "v", "color": "coral", "width": 10, "z": 7, "cue": "middle" },
+     { "id": "lr", "type": "label", "x": 1.2, "y": "v+0.45", "text": "r", "color": "softcoral", "size": 0.7, "z": 8, "cue": "radius" },
+     { "id": "round", "type": "arc", "x": 0, "y": "v", "r": 2.4, "from": 90, "to": "90+w", "color": "deepteal", "width": 14, "z": 6, "enter": "pop", "cue": "All" },
+     { "id": "l2", "type": "label", "x": 3.4, "y": "v+2.1", "text": "2πr", "color": "softteal", "size": 0.75, "cue": "two" }
+    ],
+    "do": [
+     { "set": { "me.mood": "calm" } },
+     { "cue": "All", "set": { "w": 360 }, "until": "two" }
+    ]
+   }
+  },
+  {
+   "say": "Cut it into eight slices. Open them up, and fit them together.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "ghost", "type": "circle", "x": 0, "y": "v", "r": 2.4, "color": "grey", "width": 4, "z": 0 },
+     {
+      "id": "up", "type": "poly", "repeat": "n/2", "fill": "softamber", "color": "ink", "width": 3, "z": 3, "enter": "pop",
+      "x": "mix(0,(i+0.25-n/4)*c,smooth(1.6*m-1.2*i/n))",
+      "y": "mix(v,b,smooth(1.6*m-1.2*i/n))",
+      "rot": "mix(90-(i+0.5)*360/n,0,smooth(1.6*m-1.2*i/n))",
+      "points": [["0*n", "0*n"], ["-2.4*sin(180/n)", "2.4*cos(180/n)"], ["-2.4*sin(90/n)", "2.4*cos(90/n)"], ["0*n", "2.4"], ["2.4*sin(90/n)", "2.4*cos(90/n)"], ["2.4*sin(180/n)", "2.4*cos(180/n)"]]
+     },
+     {
+      "id": "dn", "type": "poly", "repeat": "n/2", "fill": "amber", "color": "ink", "width": 3, "z": 3, "enter": "pop",
+      "x": "mix(0,(i+0.75-n/4)*c,smooth(1.6*m-1.2*i/n))",
+      "y": "mix(v,b+2.4*cos(180/n),smooth(1.6*m-1.2*i/n))",
+      "rot": "mix((i+0.5)*360/n-90,0,smooth(1.6*m-1.2*i/n))",
+      "points": [["0*n", "0*n"], ["-2.4*sin(180/n)", "-2.4*cos(180/n)"], ["-2.4*sin(90/n)", "-2.4*cos(90/n)"], ["0*n", "-2.4"], ["2.4*sin(90/n)", "-2.4*cos(90/n)"], ["2.4*sin(180/n)", "-2.4*cos(180/n)"]]
+     },
+     {
+      "id": "eu", "type": "poly", "open": true, "repeat": "n/2", "color": "deepteal", "width": 11, "z": 4, "enter": "pop",
+      "x": "mix(0,(i+0.25-n/4)*c,smooth(1.6*m-1.2*i/n))",
+      "y": "mix(v,b,smooth(1.6*m-1.2*i/n))",
+      "rot": "mix(90-(i+0.5)*360/n,0,smooth(1.6*m-1.2*i/n))",
+      "points": [["-2.4*sin(180/n)", "2.4*cos(180/n)"], ["-2.4*sin(90/n)", "2.4*cos(90/n)"], ["0*n", "2.4"], ["2.4*sin(90/n)", "2.4*cos(90/n)"], ["2.4*sin(180/n)", "2.4*cos(180/n)"]]
+     },
+     {
+      "id": "ed", "type": "poly", "open": true, "repeat": "n/2", "color": "deepteal", "width": 11, "z": 4, "enter": "pop",
+      "x": "mix(0,(i+0.75-n/4)*c,smooth(1.6*m-1.2*i/n))",
+      "y": "mix(v,b+2.4*cos(180/n),smooth(1.6*m-1.2*i/n))",
+      "rot": "mix((i+0.5)*360/n-90,0,smooth(1.6*m-1.2*i/n))",
+      "points": [["-2.4*sin(180/n)", "-2.4*cos(180/n)"], ["-2.4*sin(90/n)", "-2.4*cos(90/n)"], ["0*n", "-2.4"], ["2.4*sin(90/n)", "-2.4*cos(90/n)"], ["2.4*sin(180/n)", "-2.4*cos(180/n)"]]
+     },
+     { "id": "ns", "type": "label", "x": 0, "y": "v-1.1", "text": "{{n}} slices", "color": "white", "size": 0.6, "cue": "together" }
+    ],
+    "do": [
+     { "hide": ["l2"], "set": { "v": 1.6 }, "over": 0.7 },
+     { "cue": "eight", "hide": ["whole", "round"], "sfx": "switch", "set": { "me.mood": "wow" } },
+     { "cue": "Open", "set": { "m": 1 }, "until": "together", "sfx": "swoosh-soft" }
+    ]
+   }
+  },
+  {
+   "say": "The edges are bumpy. So cut thinner. Sixteen slices. Thirty two! Now it is almost a rectangle.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "bumpy", "set": { "me.mood": "think" } },
+     { "cue": "Sixteen", "set": { "n": 16, "c": "4.8*sin(180/16)" }, "over": 0, "sfx": "switch", "pulse": ["ns"] },
+     { "cue": "Thirty", "set": { "n": 32, "c": "4.8*sin(180/32)" }, "over": 0, "sfx": "switch", "pulse": ["ns"] },
+     { "cue": "almost", "set": { "me.mood": "happy" }, "pulse": ["me"] },
+     { "cue": "rectangle", "card": "almost a rectangle" }
+    ]
+   }
+  },
+  {
+   "say": "How tall is it? One radius. R.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "objects": [
+     { "id": "tall", "type": "line", "x1": -4.25, "y1": "b", "x2": -4.25, "y2": "b+2.4", "color": "coral", "width": 8, "head": "both", "cue": "One" },
+     { "id": "lt", "type": "label", "x": -4.7, "y": "b+1.2", "text": "r", "color": "softcoral", "size": 0.7, "cue": "R" }
+    ],
+    "do": [
+     { "hide": ["ghost", "mid", "rad", "lr", "ns"], "set": { "me.rot": 0 }, "over": 0 },
+     { "set": { "b": -1.2, "me.x": -3.4, "me.y": 1.2, "me.mood": "calm" }, "over": 0.9 }
+    ]
+   }
+  },
+  {
+   "say": "How long is it? Half of the edge is on top. Half of two pi R is pi R.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "long", "type": "line", "x1": -3.77, "y1": -1.85, "x2": 3.77, "y2": -1.85, "color": "deepteal", "width": 8, "head": "both", "cue": "long" },
+     { "id": "ll", "type": "label", "x": 0, "y": -2.55, "text": "πr", "color": "softteal", "size": 0.85, "cue": "pi#2" }
+    ],
+    "do": [
+     { "cue": "Half", "set": { "me.x": 3.4 }, "until": "top", "ease": "linear" },
+     { "cue": "Half#2", "card": "half of [deepteal:2πr]" },
+     { "cue": "pi#2", "card": "half of [deepteal:2πr] = [deepteal:πr]" }
+    ]
+   }
+  },
+  {
+   "say": "Length times height. Pi R, times R. The area is pi R squared.",
+   "visual": {
+    "type": "lesson",
+    "card": "length × height",
+    "objects": [
+     { "id": "big", "type": "label", "x": 0, "y": 0, "text": "πr^2", "color": "amber", "size": 1.3, "cue": "squared", "z": 9 }
+    ],
+    "do": [
+     { "cue": "Length", "pulse": ["ll"] },
+     { "cue": "height", "pulse": ["lt"] },
+     { "cue": "Pi", "card": "[deepteal:πr] × [coral:r]" },
+     { "cue": "area", "card": "[deepamber:area] = [deepteal:π][coral:r^2]", "set": { "me.mood": "happy" } },
+     { "cue": "squared", "pulse": ["me"] }
+    ]
+   }
+  },
+  {
+   "say": "R squared is a square with sides of R. A circle covers just over three of them.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "vars": { "g": 1.8, "j": 0 },
+    "objects": [
+     { "id": "ch", "type": "circle", "x": 0, "y": 2.35, "r": "g", "fill": "softamber" },
+     { "id": "sq", "type": "rect", "x": "g/2", "y": "2.35-g/2", "w": "g", "h": "g", "fill": "softcoral", "color": "coral", "cue": "square", "enter": "fade" },
+     { "id": "row", "type": "rect", "repeat": 3, "x": "mix(g/2,g*(i-1.0708),smooth(j-i))", "y": "mix(2.35-g/2,-1.7,smooth(j-i))", "w": "g", "h": "g", "fill": "softcoral", "color": "coral", "cue": "covers", "enter": "fade", "z": 3 },
+     { "id": "bit", "type": "rect", "x": "1.4292*g", "y": -1.7, "w": "0.1416*g*smooth(j-3)", "h": "g", "align": "left", "r": 0, "fill": "softcoral", "color": "coral", "width": 4, "cue": "covers", "enter": "fade", "z": 3 },
+     { "id": "rad", "type": "line", "x1": 0, "y1": 2.35, "x2": "g", "y2": 2.35, "color": "coral", "width": 10, "z": 5 },
+     { "id": "lr", "type": "label", "x": "g/2", "y": 2.8, "text": "r", "color": "softcoral", "size": 0.6 },
+     { "id": "rs", "type": "label", "repeat": 3, "x": "g*(i-1.0708)", "y": -1.7, "text": "r^2", "color": "white", "size": 0.65, "cue": "them", "z": 9 },
+     { "id": "pi", "type": "label", "x": 0, "y": -3.5, "text": "π ≈ 3.14", "color": "softteal", "size": 0.7, "cue": "three" },
+     { "id": "me", "type": "mascot", "x": 0, "y": "2.35+g", "size": 0.8 }
+    ],
+    "do": [
+     { "cue": "covers", "set": { "j": 4 }, "until": "three", "ease": "linear" },
+     { "cue": "three", "set": { "me.mood": "happy" } }
+    ]
+   }
+  },
+  {
+   "say": "Say the radius is ten centimetres. Ten times ten is one hundred. Times three point one four is three hundred and fourteen.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "set": { "me.mood": "calm" } },
+     { "cue": "ten", "set": { "lr.text": "10 cm", "lr.size": 0.45 }, "pulse": ["lr"] },
+     { "cue": "Ten#2", "card": "[coral:10 × 10]" },
+     { "cue": "hundred", "card": "[coral:10 × 10 = 100]", "set": { "rs.text": "100" }, "pulse": ["rs"] },
+     { "cue": "Times#2", "card": "[deepteal:3.14] × [coral:100]", "pulse": ["pi"] },
+     { "cue": "fourteen", "card": "[deepteal:3.14] × [coral:100] = [deepamber:314 cm^2]", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+    ]
+   }
+  },
+  {
+   "say": "Now a radius of seven. Forty nine, times twenty two over seven, is one hundred and fifty four.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "set": { "g": 1.26, "me.mood": "calm", "rs.text": "r^2", "lr.text": "r" } },
+     { "cue": "seven", "set": { "lr.text": "7 cm" }, "pulse": ["lr"] },
+     { "cue": "Forty", "card": "[coral:7 × 7 = 49]", "set": { "rs.text": "49" }, "pulse": ["rs"] },
+     { "cue": "twenty", "card": "[deepteal:{22/7}] × [coral:49]", "set": { "pi.text": "π ≈ {22/7}" }, "pulse": ["pi"] },
+     { "cue": "four", "card": "[deepteal:{22/7}] × [coral:49] = [deepamber:154 cm^2]", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+    ]
+   }
+  },
+  {
+   "say": "Make the radius two times longer. Is the area two times bigger? No! Count the squares. Four times bigger.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "",
+    "vars": { "g": 0.95, "k": 0, "f": 0 },
+    "objects": [
+     { "id": "sm", "type": "circle", "x": -3.2, "y": 1.2, "r": 0.95, "fill": "softamber" },
+     { "id": "s1", "type": "rect", "x": -2.725, "y": 0.725, "w": 0.95, "h": 0.95, "fill": "softcoral", "color": "coral" },
+     { "id": "r1", "type": "line", "x1": -3.2, "y1": 1.2, "x2": -2.25, "y2": 1.2, "color": "coral", "width": 10 },
+     { "id": "a1", "type": "label", "x": -2.725, "y": 1.6, "text": "r", "color": "softcoral", "size": 0.55 },
+     { "id": "n1", "type": "label", "x": -2.725, "y": 0.7, "text": "1", "color": "white", "size": 0.55 },
+     { "id": "bg", "type": "circle", "x": 1.7, "y": 1.2, "r": "g", "fill": "softamber" },
+     { "id": "s2", "type": "rect", "x": "1.7+g/2", "y": "1.2-g/2", "w": "g", "h": "g", "fill": "softcoral", "color": "coral" },
+     { "id": "cell", "type": "rect", "repeat": "floor(k+0.001)", "x": "1.7+0.95*(mod(i,2)+0.5)", "y": "1.2-0.95*(floor(i/2)+0.5)", "w": 0.95, "h": 0.95, "fill": "softcoral", "color": "coral" },
+     { "id": "r2", "type": "line", "x1": 1.7, "y1": 1.2, "x2": "1.7+g", "y2": 1.2, "color": "coral", "width": 10 },
+     { "id": "a2", "type": "label", "x": "1.7+g/2", "y": 1.6, "text": "2r", "color": "softcoral", "size": 0.55, "cue": "longer" },
+     { "id": "nc", "type": "label", "repeat": "floor(k+0.001)", "x": "1.7+0.95*(mod(i,2)+0.5)", "y": "1.17-0.95*(floor(i/2)+0.5)", "text": "{{i+1}}", "color": "white", "size": 0.55, "z": 9 },
+     { "id": "me", "type": "mascot", "x": 1.7, "y": "1.2+g", "size": 0.9 }
+    ],
+    "do": [
+     { "cue": "Make", "set": { "g": 1.9 }, "until": "longer" },
+     { "cue": "longer", "card": "[coral:radius × 2]" },
+     { "cue": "Is", "set": { "me.mood": "think" } },
+     { "cue": "bigger", "card": "[coral:radius × 2], [deepamber:area × 2]?" },
+     { "cue": "No", "card": "[coral:radius × 2]", "set": { "me.mood": "wow" } },
+     { "cue": "Count", "set": { "k": 4 }, "until": "squares", "ease": "linear" },
+     { "cue": "four", "card": "[coral:radius × 2], [deepamber:area × 4]", "pulse": ["nc"], "sfx": "chime" }
+    ]
+   }
+  },
+  {
+   "say": "So a chapati twice as wide covers as much as four small ones. Remember: area is pi R squared.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "four", "type": "circle", "repeat": 4, "x": "mix(-3.2,2.2*i-3.3,smooth(f-i))", "y": "mix(1.2,-2.4,smooth(f-i))", "r": "0.95*smooth(4*(f-i))", "fill": "softamber", "cue": "covers", "enter": "pop" }
+    ],
+    "do": [
+     { "cue": "wide", "pulse": ["bg"] },
+     { "cue": "covers", "set": { "f": 4 }, "until": "four", "ease": "linear" },
+     { "cue": "Remember", "card": "", "set": { "me.mood": "happy" } },
+     { "cue": "pi", "card": "[deepamber:area] = [deepteal:π][coral:r^2]", "pulse": ["me"] }
+    ]
+   }
+  }
+ ]
+}

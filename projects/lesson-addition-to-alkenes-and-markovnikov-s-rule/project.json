@@ -1,0 +1,267 @@
+{
+ "id": "lesson-addition-to-alkenes-and-markovnikov-s-rule",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "publish": { "skip": true },
+ "caption": "See a double bond open, and find out which carbon takes the hydrogen, and why.",
+ "lesson": {
+  "title": "Addition to alkenes: which carbon gets the hydrogen?",
+  "cover": 52,
+  "subject": "Chemistry",
+  "level": "Form 5",
+  "topic": "Addition to alkenes and Markovnikov's rule",
+  "summary": "See a double bond open, and find out which carbon takes the hydrogen, and why.",
+  "facts": ["2 > 1", "2+1 == 3", "4+1 == 5", "6+1 == 7", "6+2 == 8"],
+  "quiz": [
+   {
+    "q": "But-1-ene, CH₃CH₂CH=CH₂, reacts with HCl. What is the main product?",
+    "options": ["1-chlorobutane", "2-chlorobutane", "1,2-dichlorobutane"],
+    "answer": 1,
+    "why": "The end carbon has more hydrogens, so it takes the H. The chlorine joins carbon 2."
+   },
+   {
+    "q": "But-2-ene, CH₃CH=CHCH₃, reacts with HBr. Why does it not matter which carbon takes the H?",
+    "options": ["The two halves of the molecule are the same", "HBr cannot add to but-2-ene", "Bromine always goes to the end carbon"],
+    "answer": 0,
+    "why": "Each double bond carbon holds one H and one CH₃, so both ways give 2-bromobutane."
+   },
+   {
+    "q": "2-methylpropene, (CH₃)₂C=CH₂, reacts with HBr and no peroxide. Where does the bromine go in the main product?",
+    "options": ["To the CH₂ carbon", "To a CH₃ carbon", "To the carbon holding two CH₃ groups"],
+    "answer": 2,
+    "why": "H joins the CH₂ carbon. The positive charge then sits on the carbon with three carbon neighbours, where it is most stable, and Br⁻ joins there."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "This is propene. It has a double bond. Here comes hydrogen bromide. Which carbon takes the hydrogen?",
+   "visual": {
+    "type": "lesson",
+    "room": "lab",
+    "card": "CH_3CH=CH_2",
+    "vars": { "kh": 0, "kb": 0, "wa": 0, "wb": 0, "la": 1.4, "s": 0 },
+    "objects": [
+     { "id": "bm", "type": "line", "x1": -2.6, "y1": 0.4, "x2": 0.2, "y2": 0.4, "width": 9, "enter": "fade" },
+     { "id": "bm1", "type": "line", "x1": -2.6, "y1": 0.4, "x2": -2.6, "y2": 1.75, "width": 9, "enter": "fade" },
+     { "id": "bm2", "type": "line", "x1": -2.6, "y1": 0.4, "x2": -2.6, "y2": -0.95, "width": 9, "enter": "fade" },
+     { "id": "bm3", "type": "line", "x1": -2.6, "y1": 0.4, "x2": -3.95, "y2": 0.4, "width": 9, "enter": "fade" },
+     { "id": "b1", "type": "line", "x1": 0.2, "y1": 0.4, "x2": 0.2, "y2": -0.95, "width": 9, "enter": "fade" },
+     { "id": "b2", "type": "line", "x1": 3, "y1": 0.4, "x2": 3, "y2": -0.95, "width": 9, "enter": "fade" },
+     { "id": "b3", "type": "line", "x1": 3, "y1": 0.4, "x2": 4.35, "y2": 0.4, "width": 9, "enter": "fade" },
+     { "id": "sig", "type": "line", "x1": 0.2, "y1": "0.4-0.17*cos(wb)", "x2": 3, "y2": "0.4-0.17*cos(wb)", "width": 9, "enter": "fade" },
+     { "id": "pa", "type": "line", "x1": 0.2, "y1": "0.4+0.17*cos(wa)", "x2": "0.2+la*cos(wa)", "y2": "0.4+0.17*cos(wa)+la*sin(wa)", "color": "purple", "width": 9, "enter": "fade" },
+     { "id": "pb", "type": "line", "x1": 3, "y1": "0.4+0.17*cos(wb)", "x2": "3-1.4*cos(wb)", "y2": "0.4+0.17*cos(wb)+1.4*sin(wb)", "color": "purple", "width": 9, "enter": "fade" },
+     { "id": "hb", "type": "line", "cue": "Here", "x1": "mix(1.05,mix(0.2,3,s),kb)", "y1": "mix(4.3,1.85,kb)", "x2": "mix(2.15,mix(3,0.2,s),kh)", "y2": "mix(4.3,1.8,kh)", "opacity": "1-clamp(8*max(kh,kb),0,1)", "width": 9, "enter": "fade" },
+     { "id": "c3", "type": "circle", "x": -2.6, "y": 0.4, "r": 0.55, "fill": "line", "width": 5, "z": 2 },
+     { "id": "c3t", "type": "label", "x": -2.6, "y": 0.4, "text": "C", "color": "ink", "style": "plain", "size": 0.58, "z": 3 },
+     { "id": "c2", "type": "circle", "x": 0.2, "y": 0.4, "r": 0.55, "fill": "line", "width": 5, "z": 2 },
+     { "id": "c2t", "type": "label", "x": 0.2, "y": 0.4, "text": "C", "color": "ink", "style": "plain", "size": 0.58, "z": 3 },
+     { "id": "c1", "type": "circle", "x": 3, "y": 0.4, "r": 0.55, "fill": "line", "width": 5, "z": 2 },
+     { "id": "c1t", "type": "label", "x": 3, "y": 0.4, "text": "C", "color": "ink", "style": "plain", "size": 0.58, "z": 3 },
+     { "id": "m1", "type": "circle", "x": -2.6, "y": 1.75, "r": 0.4, "fill": "white", "width": 5, "z": 2 },
+     { "id": "m1t", "type": "label", "x": -2.6, "y": 1.75, "text": "H", "color": "ink", "style": "plain", "size": 0.42, "z": 3 },
+     { "id": "m2", "type": "circle", "x": -2.6, "y": -0.95, "r": 0.4, "fill": "white", "width": 5, "z": 2 },
+     { "id": "m2t", "type": "label", "x": -2.6, "y": -0.95, "text": "H", "color": "ink", "style": "plain", "size": 0.42, "z": 3 },
+     { "id": "m3", "type": "circle", "x": -3.95, "y": 0.4, "r": 0.4, "fill": "white", "width": 5, "z": 2 },
+     { "id": "m3t", "type": "label", "x": -3.95, "y": 0.4, "text": "H", "color": "ink", "style": "plain", "size": 0.42, "z": 3 },
+     { "id": "h1", "type": "circle", "x": 0.2, "y": -0.95, "r": 0.4, "fill": "white", "width": 5, "z": 2 },
+     { "id": "h1t", "type": "label", "x": 0.2, "y": -0.95, "text": "H", "color": "ink", "style": "plain", "size": 0.42, "z": 3 },
+     { "id": "h2", "type": "circle", "x": 3, "y": -0.95, "r": 0.4, "fill": "white", "width": 5, "z": 2 },
+     { "id": "h2t", "type": "label", "x": 3, "y": -0.95, "text": "H", "color": "ink", "style": "plain", "size": 0.42, "z": 3 },
+     { "id": "h3", "type": "circle", "x": 4.35, "y": 0.4, "r": 0.4, "fill": "white", "width": 5, "z": 2 },
+     { "id": "h3t", "type": "label", "x": 4.35, "y": 0.4, "text": "H", "color": "ink", "style": "plain", "size": 0.42, "z": 3 },
+     { "id": "br", "type": "circle", "cue": "Here", "x": "mix(1.05,mix(0.2,3,s),kb)", "y": "mix(4.3,1.85,kb)", "r": 0.6, "fill": "amber", "width": 5, "z": 2 },
+     { "id": "brt", "type": "label", "cue": "Here", "x": "mix(1.05,mix(0.2,3,s),kb)", "y": "mix(4.3,1.85,kb)", "text": "Br", "color": "ink", "style": "plain", "size": 0.45, "z": 3 },
+     { "id": "h", "type": "circle", "cue": "Here", "x": "mix(2.15,mix(3,0.2,s),kh)", "y": "mix(4.3,1.8,kh)+1.2*sin(180*s)*kh", "r": 0.4, "fill": "teal", "width": 5, "z": 2 },
+     { "id": "ht", "type": "label", "cue": "Here", "x": "mix(2.15,mix(3,0.2,s),kh)", "y": "mix(4.3,1.8,kh)+1.2*sin(180*s)*kh", "text": "H", "color": "ink", "style": "plain", "size": 0.42, "z": 3 },
+     { "id": "me", "type": "mascot", "x": -3.8, "y": -5.3, "size": 0.95 }
+    ],
+    "do": [
+     { "cue": "double", "pulse": ["sig", "pa", "pb"] },
+     { "cue": "Here", "card": "CH_3CH=CH_2 + [deepteal:H][deepamber:Br]" },
+     { "cue": "Which", "set": { "me.mood": "think", "me.x": 0.2 }, "over": 0.9 },
+     { "cue": "take", "set": { "me.x": 3 }, "over": 0.9 }
+    ]
+   }
+  },
+  {
+   "say": "Start with ethene, an easier one. One bond opens, and each carbon takes one new atom.",
+   "visual": {
+    "type": "lesson",
+    "card": "CH_2=CH_2 + [deepteal:H][deepamber:Br]",
+    "objects": [
+     { "id": "be", "type": "line", "x1": 0.2, "y1": 0.4, "x2": -1.15, "y2": 0.4, "width": 9, "enter": "fade", "z": -1 },
+     { "id": "he", "type": "circle", "x": -1.15, "y": 0.4, "r": 0.4, "fill": "white", "width": 5, "z": 2 },
+     { "id": "het", "type": "label", "x": -1.15, "y": 0.4, "text": "H", "color": "ink", "style": "plain", "size": 0.42, "z": 3 }
+    ],
+    "do": [
+     { "hide": ["bm", "bm1", "bm2", "bm3", "c3", "c3t", "m1", "m1t", "m2", "m2t", "m3", "m3t"], "set": { "me.x": -3.8, "me.mood": "calm" } },
+     { "cue": "bond", "pulse": ["pa", "pb"] },
+     { "cue": "opens", "set": { "wa": 90, "wb": 90 }, "over": 0.8, "sfx": "swoosh-soft" },
+     { "cue": "takes", "set": { "kh": 1, "kb": 1 }, "over": 0.8 },
+     { "cue": "atom", "card": "CH_2=CH_2 + [deepteal:H][deepamber:Br] → CH_3CH_2[deepamber:Br]" }
+    ]
+   }
+  },
+  {
+   "say": "This is addition: two molecules become one. Swap the new atoms: still the same molecule.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "addition", "card": "addition: two molecules → one", "set": { "me.mood": "happy" }, "pulse": ["me"] },
+     { "cue": "Swap", "set": { "s": 1 }, "over": 1.2 },
+     { "cue": "same", "card": "CH_3CH_2[deepamber:Br] = [deepamber:Br]CH_2CH_3", "pulse": ["h", "ht", "br", "brt"] }
+    ]
+   }
+  },
+  {
+   "say": "Back to propene. Now the two carbons are different. The middle one holds one hydrogen. The end one holds two.",
+   "visual": {
+    "type": "lesson",
+    "card": "CH_3CH=CH_2 + [deepteal:H][deepamber:Br] → ?",
+    "objects": [
+     { "id": "n1", "type": "label", "cue": "one#2", "x": 0.2, "y": -2.05, "text": "1 H", "color": "white", "size": 0.5, "z": 4 },
+     { "id": "n2", "type": "label", "cue": "two#2", "x": 3, "y": -2.05, "text": "2 H", "color": "softteal", "size": 0.5, "z": 4 }
+    ],
+    "do": [
+     { "hide": ["be", "he", "het"], "show": ["bm", "bm1", "bm2", "bm3", "c3", "c3t", "m1", "m1t", "m2", "m2t", "m3", "m3t"], "set": { "kh": 0, "wa": 0, "wb": 0 }, "over": 0.4 },
+     { "at": 0.3, "set": { "kb": 0 }, "over": 0.4 },
+     { "at": 0.75,"set": { "s": 0 }, "over": 0 },
+     { "cue": "middle", "set": { "me.x": 0.2, "me.mood": "calm" }, "over": 0.7 },
+     { "cue": "one#2", "pulse": ["h1", "h1t"] },
+     { "cue": "end", "set": { "me.x": 3 }, "over": 0.6 },
+     { "cue": "two#2", "pulse": ["h2", "h2t", "h3", "h3t"] }
+    ]
+   }
+  },
+  {
+   "say": "The hydrogen joins first. It goes mostly to the end carbon, the one with more hydrogens.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "hydrogen", "pulse": ["h", "ht"] },
+     { "cue": "goes", "set": { "kh": 1, "wb": 90, "la": 0 }, "over": 1 },
+     { "cue": "goes", "set": { "brt.text": "Br^{−}" } },
+     { "cue": "more", "pulse": ["n2", "h", "ht"], "set": { "me.mood": "wow" } }
+    ]
+   }
+  },
+  {
+   "say": "Why? Now the middle carbon is positive. Its two carbon neighbours push electrons toward it, and make it more stable.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "plus", "type": "label", "cue": "positive", "x": 0.2, "y": 1.4, "text": "+", "color": "softcoral", "size": 0.75, "z": 4 },
+     { "id": "e1", "type": "line", "cue": "push", "x1": -1.9, "y1": 0.9, "x2": -0.55, "y2": 0.9, "color": "blue", "head": "end", "width": 10, "z": 3 },
+     { "id": "e2", "type": "line", "cue": "push", "x1": 2.3, "y1": 0.9, "x2": 0.95, "y2": 0.9, "color": "blue", "head": "end", "width": 10, "z": 3 },
+     { "id": "cat", "type": "label", "cue": "stable", "x": 0.2, "y": -2.4, "text": "secondary carbocation", "color": "softcoral", "size": 0.44, "z": 4 }
+    ],
+    "do": [
+     { "hide": ["n1", "n2"], "set": { "me.mood": "think" } },
+     { "cue": "middle", "set": { "me.x": 0.2 }, "over": 0.6 },
+     { "cue": "positive", "set": { "c2.fill": "coral" }, "pulse": ["c2"] },
+     { "cue": "neighbours", "pulse": ["c3", "c3t", "c1", "c1t"] },
+     { "cue": "stable", "pulse": ["c2", "c2t"], "set": { "me.mood": "happy" } }
+    ]
+   }
+  },
+  {
+   "say": "On the end carbon, the charge would have only one such neighbour. So bromide joins the middle, and makes two-bromopropane.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "name", "type": "label", "cue": "two-bromopropane", "x": 0.2, "y": -2.4, "text": "2-bromopropane", "color": "softamber", "size": 0.5, "z": 4 }
+    ],
+    "do": [
+     { "cue": "end", "pulse": ["c1", "c1t"] },
+     { "cue": "one", "pulse": ["c2", "c2t"] },
+     { "cue": "bromide", "hide": ["plus", "e1", "e2", "cat"], "pulse": ["br", "brt"] },
+     { "cue": "joins", "set": { "wa": 90 }, "over": 0 },
+     { "cue": "joins", "set": { "kb": 1, "la": 1.4 }, "over": 0.9 },
+     { "cue": "middle", "at": 0.3, "set": { "brt.text": "Br", "c2.fill": "line" } },
+     { "cue": "two-bromopropane", "card": "CH_3CH=CH_2 + [deepteal:H][deepamber:Br] → CH_3CH[deepamber:Br]CH_3", "set": { "me.mood": "happy" } }
+    ]
+   }
+  },
+  {
+   "say": "This is Markovnikov's rule. The hydrogen goes to the double bond carbon that already has more hydrogens.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Markovnikov's", "card": "Markovnikov’s rule", "pulse": ["me"] },
+     { "cue": "hydrogen", "card": "[deepteal:H] joins the C with more H", "pulse": ["h", "ht"], "set": { "me.x": 3 }, "over": 0.8 },
+     { "cue": "more", "pulse": ["h2", "h2t", "h3", "h3t"] }
+    ]
+   }
+  },
+  {
+   "say": "Try water, with an acid. Hydrogen goes to the end, O H to the middle. That is propan-two-ol, found in many hand sanitisers.",
+   "visual": {
+    "type": "lesson",
+    "card": "CH_3CH=CH_2 + [deepteal:H][blue:OH]",
+    "objects": [
+     { "id": "cond", "type": "label", "cue": "acid", "x": -3.2, "y": 4.3, "text": "acid", "color": "softgreen", "size": 0.5, "z": 4 },
+     { "id": "name2", "type": "label", "cue": "propan-two-ol", "x": -1.9, "y": -2.5, "text": "propan-2-ol", "color": "softblue", "size": 0.5, "z": 4 },
+     { "id": "cap", "type": "rect", "cue": "hand", "x": 2.8, "y": -3, "w": 0.6, "h": 0.5, "r": 0.1, "fill": "ink" },
+     { "id": "btl", "type": "rect", "cue": "hand", "x": 2.8, "y": -4.3, "w": 1.6, "h": 2.1, "r": 0.3, "fill": "softblue" },
+     { "id": "drp", "type": "prop", "kind": "drop", "cue": "hand", "x": 2.8, "y": -4.3, "size": 0.8, "z": 3 }
+    ],
+    "do": [
+     { "hide": ["name"], "set": { "kh": 0, "kb": 0, "wa": 0, "wb": 0, "me.x": -3.8 }, "over": 0.4 },
+     { "at": 0.4, "set": { "brt.text": "OH", "br.fill": "blue" } },
+     { "cue": "Hydrogen", "set": { "kh": 1, "wb": 90, "la": 0 }, "over": 0.9 },
+     { "cue": "O", "set": { "wa": 90 }, "over": 0 },
+     { "cue": "O", "set": { "kb": 1, "la": 1.4 }, "over": 0.8 },
+     { "cue": "propan-two-ol", "card": "CH_3CH=CH_2 + [deepteal:H][blue:OH] → CH_3CH([blue:OH])CH_3" },
+     { "cue": "hand", "set": { "me.x": 0.9 }, "over": 0.6 },
+     { "cue": "sanitisers", "pulse": ["btl", "drp"] }
+    ]
+   }
+  },
+  {
+   "say": "One surprise! With a peroxide, hydrogen bromide adds the other way round. Bromine goes to the end.",
+   "visual": {
+    "type": "lesson",
+    "card": "CH_3CH=CH_2 + [deepteal:H][deepamber:Br]",
+    "objects": [
+     { "id": "cond2", "type": "label", "cue": "peroxide", "x": -3.2, "y": 4.3, "text": "peroxide", "color": "softcoral", "size": 0.5, "z": 4 }
+    ],
+    "do": [
+     { "hide": ["name2", "cap", "btl", "drp", "cond"], "set": { "kh": 0, "kb": 0, "wa": 0, "wb": 0, "me.mood": "wow" }, "over": 0.4 },
+     { "at": 0.4, "set": { "brt.text": "Br", "br.fill": "amber" } },
+     { "at": 0.45, "set": { "s": 1 }, "over": 0 },
+     { "cue": "adds", "set": { "kb": 1, "wa": 90, "wb": 90 }, "over": 0.8 },
+     { "cue": "way", "set": { "kh": 1 }, "over": 0.8 },
+     { "cue": "Bromine", "pulse": ["br", "brt"], "set": { "me.x": 3 }, "over": 0.7 },
+     { "cue": "end", "card": "with peroxide: CH_3CH_2CH_2[deepamber:Br]" }
+    ]
+   }
+  },
+  {
+   "say": "Without peroxide, just count. The carbon with more hydrogens gets one more.",
+   "visual": {
+    "type": "lesson",
+    "card": "CH_3CH=CH_2 + [deepteal:H][deepamber:Br]",
+    "objects": [
+     { "id": "n1", "type": "label", "cue": "count", "x": 0.2, "y": -2.05, "text": "1 H", "color": "white", "size": 0.5, "z": 4 },
+     { "id": "n2", "type": "label", "cue": "count", "x": 3, "y": -2.05, "text": "2 H", "color": "softteal", "size": 0.5, "z": 4 }
+    ],
+    "do": [
+     { "hide": ["cond2"], "set": { "kh": 0, "wa": 0, "wb": 0, "me.mood": "happy" }, "over": 0.4 },
+     { "at": 0.3, "set": { "kb": 0 }, "over": 0.4 },
+     { "at": 0.75,"set": { "s": 0 }, "over": 0 },
+     { "cue": "more", "pulse": ["h2", "h2t", "h3", "h3t"] },
+     { "cue": "gets", "set": { "kh": 1, "kb": 1, "wa": 90, "wb": 90 }, "over": 0.7 },
+     { "cue": "gets", "at": 0.5, "set": { "n2.text": "3 H" } },
+     { "cue": "more#2", "card": "[deepteal:H] joins the C with more H", "pulse": ["me", "n2"], "sfx": "chime" }
+    ]
+   }
+  }
+ ]
+}
