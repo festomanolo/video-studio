@@ -1,8 +1,8 @@
 //! Makes the owner's Gemini host clips without anyone at the keyboard. Before a final `make` of an owner video, the
 //! first and last scenes each get a fresh clip: Chrome is opened on the owner's profile if it is not already, a headless
 //! `claude -p --chrome` drives gemini.google.com (always the same chat), and the downloaded MP4 is checked for speech
-//! before `hostClip` is written to project.json. A clip that cannot be made never stops the video: the scene renders
-//! without the host and the job log says why. Settings: `content/hostclips.json`.
+//! before `hostClip` is written to project.json. When Gemini is full, a calendar video waits (`waitHours`, asking
+//! again every `retryMinutes`); any other problem, or the end of the wait, renders the scene without the host and logs why. Settings: `content/hostclips.json`.
 use super::*;
 use crate::hostclip;
 use std::sync::atomic::{AtomicBool, Ordering};
