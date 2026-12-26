@@ -8,7 +8,7 @@ use crate::hostclip;
 use std::sync::atomic::{AtomicBool, Ordering};
 use std::time::Duration;
 
-const DEFAULTS: &str = r#"{ "enabled": true, "chromeProfile": "festomanolo", "chat": "https://gemini.google.com/app/4407a2a34772b40e", "timeoutMinutes": 15, "maxBudgetUsd": 4, "maxWords": 24, "deviceId": null }"#;
+const DEFAULTS: &str = r#"{ "enabled": true, "chromeProfile": "festomanolo", "chat": "https://gemini.google.com/app/4407a2a34772b40e", "timeoutMinutes": 25, "maxBudgetUsd": 4, "maxWords": 24, "deviceId": null, "waitHours": 6, "retryMinutes": 60 }"#;
 
 fn cfg(root: &Path) -> Value {
     let mut c: Value = serde_json::from_str(DEFAULTS).unwrap();
