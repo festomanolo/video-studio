@@ -217,7 +217,7 @@ pub(super) fn run(st: &S, job: &str, project: &str) -> bool {
     let Some(p) = load() else { return false };
     let want = wanted(&p, c["maxWords"].as_u64().unwrap_or(24) as usize);
     if c["enabled"] != true || want.is_empty() {
-        return;
+        return false;
     }
     static CHROME: Mutex<()> = Mutex::new(()); // one chat, one clip at a time
     let _g = CHROME.lock().unwrap_or_else(|e| e.into_inner());
