@@ -238,7 +238,7 @@ pub(super) fn run(st: &S, job: &str, project: &str) -> bool {
     let mut problem = None;
     for (i, name, line) in want {
         if st.status(job) == "cancelled" {
-            return;
+            return false;
         }
         let rel = format!("assets/avatar-video/gemini/{project}/{name}.mp4");
         let dest = st.root.join(&rel);
