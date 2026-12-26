@@ -1,0 +1,220 @@
+{
+ "id": "lesson-venn-diagrams",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "publish": { "skip": true },
+ "caption": "Twelve hands go up in a class of ten: slide two circles together and see why.",
+ "lesson": {
+  "title": "Venn diagrams: count nobody twice",
+  "cover": 46,
+  "subject": "Mathematics",
+  "level": "Form 2",
+  "topic": "Venn diagrams",
+  "summary": "Twelve hands go up in a class of ten: slide two circles together and see why.",
+  "facts": ["7+5 == 12", "4+3 == 7", "3+2 == 5", "4+3+2 == 9", "7+5-3 == 9", "10-9 == 1", "8+6-4 == 10", "12-5 == 7"],
+  "quiz": [
+   { "q": "8 people like tea, 6 like milk, and 4 of these like both. How many people like tea or milk or both?", "options": ["18", "14", "10"], "answer": 2, "why": "8 + 6 counts the 4 people in the middle twice. So 8 + 6 − 4 = 10." },
+   { "q": "12 students play volleyball. 5 of them also play chess. How many play volleyball but not chess?", "options": ["5", "7", "17"], "answer": 1, "why": "The 5 who play both are already inside the 12. So 12 − 5 = 7 play only volleyball." },
+   { "q": "Amina has no cat and no dog. Where does she go in a Venn diagram of cat owners and dog owners?", "options": ["Where the circles overlap", "Outside both circles, inside the box", "Outside the box"], "answer": 1, "why": "She is in neither circle, but she is still one of the people in the box." }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Who likes football? Seven hands go up. Who likes music? Five hands go up.",
+   "visual": {
+    "type": "lesson",
+    "room": "class",
+    "card": "Who likes what?",
+    "vars": { "c": 2.5 },
+    "objects": [
+     { "id": "fL", "type": "circle", "x": "0-c", "y": 1.2, "r": 2.4, "fill": "softamber", "width": 0, "opacity": 0.75 },
+     { "id": "fR", "type": "circle", "x": "c", "y": 1.2, "r": 2.4, "fill": "softblue", "width": 0, "opacity": 0.75 },
+     { "id": "oL", "type": "circle", "x": "0-c", "y": 1.2, "r": 2.4, "color": "deepamber", "width": 8, "z": 1 },
+     { "id": "oR", "type": "circle", "x": "c", "y": 1.2, "r": 2.4, "color": "blue", "width": 8, "z": 1 },
+     { "id": "nL", "type": "label", "x": -2.6, "y": 4.15, "text": "football", "color": "amber", "size": 0.5 },
+     { "id": "nR", "type": "label", "x": 2.6, "y": 4.15, "text": "music", "color": "softblue", "size": 0.5 },
+     { "id": "dL", "type": "dot", "cue": "Seven", "repeat": 4, "x": "0-c+if(i<2,-1.1,if(i<3,-1.6,-0.5))", "y": "1.2+if(i<1,1,if(i<2,-1,0))", "r": 0.26, "color": "amber", "stroke": "ink", "z": 2 },
+     { "id": "sL", "type": "dot", "cue": "Seven", "repeat": 3, "x": "1.4-c", "y": "2.2-i", "r": 0.26, "color": "amber", "stroke": "ink", "z": 2 },
+     { "id": "sR", "type": "dot", "cue": "Five", "repeat": 3, "x": "c-1.4", "y": "2.2-i", "r": 0.26, "color": "blue", "stroke": "ink", "z": 2 },
+     { "id": "dR", "type": "dot", "cue": "Five", "repeat": 2, "x": "c+1.1", "y": "1.9-1.4*i", "r": 0.26, "color": "blue", "stroke": "ink", "z": 2 },
+     { "id": "hL", "type": "label", "cue": "Seven", "x": -2.5, "y": -2.8, "text": "7 hands", "color": "amber", "size": 0.6 },
+     { "id": "hR", "type": "label", "cue": "Five", "x": 2.5, "y": -2.8, "text": "5 hands", "color": "softblue", "size": 0.6 },
+     { "id": "me", "type": "mascot", "x": 3.9, "y": -5.3, "size": 0.9, "z": 3 }
+    ]
+   }
+  },
+  {
+   "say": "Seven and five make twelve hands. But this class has only ten students! What happened?",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Seven", "card": "[deepamber:7] + [blue:5]", "pulse": ["hL"] },
+     { "cue": "five", "pulse": ["hR"] },
+     { "cue": "twelve", "card": "[deepamber:7] + [blue:5] = 12 hands" },
+     { "cue": "ten", "set": { "me.mood": "wow" }, "pulse": ["box", "me"] },
+     { "cue": "What", "set": { "me.mood": "think" } }
+    ],
+    "objects": [
+     { "id": "box", "type": "rect", "cue": "class", "x": 0, "y": 1.4, "w": 9.9, "h": 6.6, "r": 0.25, "width": 7, "enter": "fade" },
+     { "id": "nB", "type": "label", "cue": "ten", "x": 0, "y": 5.12, "text": "class: 10 students", "color": "white", "size": 0.5 }
+    ]
+   }
+  },
+  {
+   "say": "Some students put up a hand twice. They like both! So slide the circles together.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "twice", "pulse": ["sL", "sR"], "set": { "me.mood": "happy" } },
+     { "cue": "both", "pulse": ["sL", "sR"] },
+     { "cue": "slide", "card": "", "hide": ["hL", "hR"], "set": { "c": 1.4, "me.mood": "calm" }, "until": "together" }
+    ]
+   }
+  },
+  {
+   "say": "Now each dot is one student. These three students sit inside both circles.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "hide": ["sR"] },
+     { "cue": "dot", "pulse": ["dL", "sL", "dR"] },
+     { "cue": "three", "set": { "sL.color": "green" }, "pulse": ["sL"] }
+    ],
+    "objects": [
+     { "id": "lens", "type": "poly", "cue": "three", "fill": "softgreen", "color": "green", "width": 5, "points": [[0, 3.149], [0.344, 2.849], [0.622, 2.493], [0.83, 2.087], [0.957, 1.654], [1, 1.2], [0.957, 0.746], [0.83, 0.313], [0.622, -0.093], [0.344, -0.449], [0, -0.749], [-0.344, -0.449], [-0.622, -0.093], [-0.83, 0.313], [-0.957, 0.746], [-1, 1.2], [-0.957, 1.654], [-0.83, 2.087], [-0.622, 2.493], [-0.344, 2.849]] },
+     { "id": "point", "type": "line", "cue": "inside", "x1": 0, "y1": -2.6, "x2": 0, "y2": -0.95, "color": "green", "width": 10, "head": "end", "z": 2 },
+     { "id": "nI", "type": "label", "cue": "both", "x": 0, "y": -3, "text": "3 like both", "color": "softgreen", "size": 0.6 }
+    ]
+   }
+  },
+  {
+   "say": "This picture is a Venn diagram. The shared part is called the intersection. It has three students.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Venn", "card": "Venn diagram", "pulse": ["oL", "oR"] },
+     { "cue": "shared", "pulse": ["lens"], "set": { "nL.text": "F = football", "nR.text": "M = music" } },
+     { "cue": "intersection", "card": "[deepamber:F] ∩ [blue:M]", "set": { "nI.text": "intersection" }, "pulse": ["nI"] },
+     { "cue": "three", "card": "n([deepamber:F] ∩ [blue:M]) = [green:3]", "pulse": ["sL"] }
+    ],
+    "objects": [
+     { "id": "nn", "type": "label", "cue": "three", "x": -1.2, "y": -4.4, "text": "n( ) means \"how many\"", "style": "plain", "color": "ink", "size": 0.5 }
+    ]
+   }
+  },
+  {
+   "say": "Now write numbers. Four like only football. Three like both. Two like only music.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "hide": ["nI", "point", "nn"], "card": "" },
+     { "cue": "Four", "hide": ["dL"] },
+     { "cue": "Three", "hide": ["sL"] },
+     { "cue": "Two", "hide": ["dR"] }
+    ],
+    "objects": [
+     { "id": "n4", "type": "label", "cue": "Four", "at": 0.15, "x": -2.4, "y": 2.1, "text": "4", "color": "amber", "size": 1.1, "z": 2 },
+     { "id": "n3", "type": "label", "cue": "Three", "at": 0.15, "x": 0, "y": 2.1, "text": "3", "color": "softgreen", "size": 1.1, "z": 2 },
+     { "id": "n2", "type": "label", "cue": "Two", "at": 0.15, "x": 2.4, "y": 2.1, "text": "2", "color": "softblue", "size": 1.1, "z": 2 }
+    ]
+   }
+  },
+  {
+   "say": "Four, three and two make nine. Everyone in the circles, all together, is called the union.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Four", "card": "[deepamber:4]", "pulse": ["n4"] },
+     { "cue": "three", "card": "[deepamber:4] + [green:3]", "pulse": ["n3"] },
+     { "cue": "two", "card": "[deepamber:4] + [green:3] + [blue:2]", "pulse": ["n2"] },
+     { "cue": "nine", "card": "[deepamber:4] + [green:3] + [blue:2] = [deepteal:9]" },
+     { "cue": "Everyone", "set": { "fL.fill": "softteal", "fR.fill": "softteal", "lens.fill": "softteal" }, "pulse": ["oL", "oR"] },
+     { "cue": "union", "card": "n([deepamber:F] ∪ [blue:M]) = [deepteal:9]", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+    ],
+    "objects": [
+     { "id": "nU", "type": "label", "cue": "union", "x": 0, "y": -3, "text": "union: 9 students", "color": "softteal", "size": 0.6 }
+    ]
+   }
+  },
+  {
+   "say": "But the class has ten. So one student likes neither: outside the circles, but still inside the box.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "hide": ["nU"], "card": "", "set": { "me.mood": "think", "fL.fill": "softamber", "fR.fill": "softblue", "lens.fill": "softgreen" } },
+     { "cue": "ten", "card": "10 − [deepteal:9]", "pulse": ["nB"] },
+     { "cue": "one", "card": "10 − [deepteal:9] = [coral:1]" },
+     { "cue": "outside", "pulse": ["n1"] },
+     { "cue": "box", "pulse": ["box"], "set": { "me.mood": "calm" } }
+    ],
+    "objects": [
+     { "id": "n1", "type": "label", "cue": "one", "x": 4.4, "y": -1.2, "text": "1", "color": "coral", "size": 1, "z": 2 },
+     { "id": "nE", "type": "label", "cue": "box", "x": 0, "y": -3, "text": "box = universal set", "color": "white", "size": 0.6 }
+    ]
+   }
+  },
+  {
+   "say": "Here is a quick way. Add seven and five. Take away the three you counted twice. Nine!",
+   "visual": {
+    "type": "lesson",
+    "vars": { "g": 0 },
+    "do": [
+     { "hide": ["nE"], "card": "" },
+     { "cue": "seven", "card": "[deepamber:7]" },
+     { "cue": "five", "card": "[deepamber:7] + [blue:5]" },
+     { "cue": "take", "set": { "g": 3 }, "until": "three" },
+     { "cue": "three", "card": "[deepamber:7] + [blue:5] − [green:3]", "pulse": ["n3"] },
+     { "cue": "twice", "pulse": ["bA", "bB"] },
+     { "cue": "Nine", "card": "[deepamber:7] + [blue:5] − [green:3] = [deepteal:9]", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+    ],
+    "objects": [
+     { "id": "sA", "type": "rect", "cue": "seven", "repeat": 7, "x": "-3.85+0.7*i", "y": -2.65, "w": 0.6, "h": 0.6, "r": 0.1, "fill": "amber" },
+     { "id": "sB", "type": "rect", "cue": "five", "repeat": 5, "x": "1.05+0.7*(i-g)", "y": -3.4, "w": 0.6, "h": 0.6, "r": 0.1, "fill": "blue" },
+     { "id": "bA", "type": "rect", "cue": "three", "repeat": 3, "x": "-1.05+0.7*i", "y": -2.65, "w": 0.6, "h": 0.6, "r": 0.1, "fill": "green" },
+     { "id": "bB", "type": "rect", "cue": "three", "repeat": 3, "x": "1.05+0.7*(i-g)", "y": -3.4, "w": 0.6, "h": 0.6, "r": 0.1, "fill": "green" },
+     { "id": "wide", "type": "line", "cue": "Nine", "x1": -4.15, "y1": -4.05, "x2": 2.05, "y2": -4.05, "head": "both", "color": "deepteal", "width": 8 },
+     { "id": "n9", "type": "label", "cue": "Nine", "x": -1.05, "y": -4.7, "text": "9 students", "color": "softteal", "size": 0.6 }
+    ]
+   }
+  },
+  {
+   "say": "Now find your place. Only music? Stand here. Both? Step into the middle. Neither? Stay outside.",
+   "visual": {
+    "type": "lesson",
+    "card": "Where do you stand?",
+    "do": [
+     { "hide": ["sA", "sB", "bA", "bB", "wide", "n9"] },
+     { "cue": "Only", "card": "only [blue:music]", "set": { "me.x": 2.4, "me.y": 0, "me.size": 0.8, "me.mood": "calm" }, "until": "here" },
+     { "cue": "Both", "card": "[deepamber:football] and [blue:music]", "set": { "me.x": 0, "me.y": 0 }, "until": "middle" },
+     { "cue": "Neither", "card": "[coral:neither]", "set": { "me.x": 3.6, "me.y": -1.75, "me.size": 0.6 }, "until": "outside" }
+    ]
+   }
+  },
+  {
+   "say": "A shopkeeper can use this too. Who buys bread, milk, or both? Give everyone one place, and nobody is counted twice.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "hide": ["n4", "n3", "n2", "n1"], "set": { "me.x": 3.9, "me.y": -5.3, "me.size": 0.9 } },
+     { "cue": "bread", "set": { "nB.text": "all the customers", "nL.text": "bread" }, "pulse": ["nL", "oL"] },
+     { "cue": "milk", "set": { "nR.text": "milk" }, "pulse": ["nR", "oR"] },
+     { "cue": "both", "pulse": ["lens"] },
+     { "cue": "everyone", "card": "one person, one place" },
+     { "cue": "nobody", "set": { "me.mood": "happy" }, "pulse": ["me"], "sfx": "chime" }
+    ],
+    "objects": [
+     { "id": "wL", "type": "label", "cue": "bread", "x": -2.4, "y": 1.2, "text": "only\nbread", "color": "amber", "size": 0.5, "z": 2 },
+     { "id": "wR", "type": "label", "cue": "milk", "x": 2.4, "y": 1.2, "text": "only\nmilk", "color": "softblue", "size": 0.5, "z": 2 },
+     { "id": "wB", "type": "label", "cue": "both", "x": 0, "y": 1.2, "text": "both", "color": "softgreen", "size": 0.5, "z": 2 },
+     { "id": "end", "type": "label", "cue": "nobody", "x": -0.8, "y": -3.3, "text": "Nobody counted twice", "color": "softteal", "size": 0.6 }
+    ]
+   }
+  }
+ ]
+}
