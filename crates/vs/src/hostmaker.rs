@@ -281,6 +281,24 @@ pub(super) fn run(st: &S, job: &str, project: &str) -> bool {
             }
         }
     }
+    let mut w = waits(&st.root);
+    if let Some(e) = problem.as_ref().filter(|e| busy(e) && st.status(job) != "cancelled") {
+        w["asked"] = json!(now());
+        if can_wait && !waited_enough(&w, &c, project, now()) {
+            if w["since"][project].is_null() {
+                w["since"][project] = json!(now());
+            }
+            save_waits(&st.root, &w);
+            st.push(job, "info", format!("Gemini cannot make the clip yet, so this video waits and tries again later: {e}"));
+            return true;
+        }
+    } else if problem.is_none() {
+        w["asked"] = Value::Null;
+    }
+    if let Some(s) = w["since"].as_object_mut() {
+        s.remove(project);
+    }
+    save_waits(&st.root, &w);
     if let Some(e) = problem.filter(|_| st.status(job) != "cancelled") {
         st.push(job, "info", format!("Gemini host clip not made, the video continues without you on screen: {e}"));
         let _ = Command::new("osascript").args(["-e", "on run argv", "-e", "display notification (item 1 of argv) with title \"Video Studio: no host clip\"", "-e", "end run"]).arg(&e).status();
