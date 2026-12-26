@@ -327,6 +327,19 @@ mod tests {
     }
 
     #[test]
+    fn waits_for_a_full_gemini_but_not_forever() {
+        assert!(busy("Gemini is at full capacity generating videos, try again later"));
+        assert!(!busy("wrong Chrome profile") && !busy("extension not connected"));
+        let c: Value = serde_json::from_str(DEFAULTS).unwrap();
+        let w = json!({ "asked": 1000.0, "since": { "a": 1000.0 } });
+        assert_eq!(hold(&w, &c, 1600.0), Some(3000.0));
+        assert_eq!(hold(&w, &c, 4600.0), None);
+        assert_eq!(hold(&json!({}), &c, 1.0), None);
+        assert!(!waited_enough(&w, &c, "a", 20000.0) && waited_enough(&w, &c, "a", 22600.0));
+        assert!(!waited_enough(&w, &c, "b", 99999.0));
+    }
+
+    #[test]
     fn finds_the_profile_by_name() {
         let s = json!({ "profile": { "info_cache": { "Profile 5": { "name": "Tech" }, "Default": { "name": "Festomanolo" } } } });
         assert_eq!(profile_dir(&s, "festomanolo").as_deref(), Some("Default"));
