@@ -1,0 +1,312 @@
+{
+  "caption": "This stove heats the pan, not the plate. #inductioncooker #howitworks #kitchentech #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12260730-how-an-induction-cooker",
+  "mode": "explainer",
+  "music": {
+    "query": "curious warm electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "This stove can boil water without any flame or red-hot ring.",
+      "visual": {
+        "bgQuery": "induction cooker",
+        "kicker": "NO FLAME. NO RED RING.",
+        "subtitle": "So where is the heat?",
+        "title": "This Stove Still Boils Water",
+        "type": "title"
+      }
+    },
+    {
+      "say": "So what's hiding under the glass? A coil of wire.",
+      "visual": {
+        "imageQuery": "induction cooker",
+        "kicker": "UNDER THE GLASS",
+        "preset": "hero",
+        "subtitle": "No fire inside",
+        "title": "A Coil Of Wire",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Electricity in it switches direction very fast, making a changing magnetic field.",
+      "visual": {
+        "bgQuery": "copper wire coil",
+        "nodes": [
+          {
+            "cue": "Electricity",
+            "id": "power",
+            "label": "Electricity In The Coil"
+          },
+          {
+            "cue": "switches",
+            "id": "flip",
+            "label": "It Keeps Switching",
+            "sub": "back and forth, very fast"
+          },
+          {
+            "cue": "magnetic",
+            "id": "field",
+            "label": "A Magnetic Field",
+            "sub": "invisible, always changing"
+          }
+        ],
+        "title": "The Invisible Part",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "That field makes electricity swirl inside the metal pan, so the pan itself heats up.",
+      "visual": {
+        "bgQuery": "cast iron pan",
+        "nodes": [
+          {
+            "cue": "field",
+            "id": "field",
+            "label": "Magnetic Field",
+            "sub": "reaches the pan"
+          },
+          {
+            "cue": "swirl",
+            "id": "swirl",
+            "label": "Electricity Swirls",
+            "sub": "inside the metal"
+          },
+          {
+            "cue": "itself",
+            "id": "heat",
+            "label": "The Pan Gets Hot"
+          }
+        ],
+        "title": "The Pan Heats Itself",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Then why's the glass warm? Mostly from the pan, like a chair you've just left.",
+      "visual": {
+        "bgQuery": "glass ceramic cooktop",
+        "items": [
+          {
+            "cue": "Mostly",
+            "icon": "🍳",
+            "text": "The hot pan warms it"
+          },
+          {
+            "cue": "chair",
+            "icon": "🪑",
+            "text": "Like a chair you've just left"
+          }
+        ],
+        "title": "Why Is The Glass Warm?",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "There's a catch: glass or pure copper pans usually won't work.",
+      "visual": {
+        "bgQuery": "copper pan",
+        "items": [
+          {
+            "cue": "glass",
+            "icon": "🥛",
+            "text": "Glass: usually no"
+          },
+          {
+            "cue": "copper",
+            "icon": "🟠",
+            "text": "Pure copper: usually no"
+          }
+        ],
+        "title": "Not Every Pan Works",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Quick test: if a magnet sticks to the bottom, your pan will usually work.",
+      "visual": {
+        "bgQuery": "horseshoe magnet",
+        "label": "Your pan will usually work",
+        "sub": "Think iron and many steel pans",
+        "type": "stat",
+        "value": "It sticks?"
+      }
+    },
+    {
+      "say": "An invisible force can cook your dinner. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "cooking pot",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "An Invisible Force Cooks Dinner",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "A coil under the glass makes a changing magnetic field, and the pan itself heats up.\nTo check a pan, hold a magnet to the bottom. If it sticks, the pan will usually work.\nWhich of your pans passes the magnet test?",
+    "card": {
+      "bottom": "A changing magnetic field makes the pan itself heat up.",
+      "top": "This stove can boil water without any flame or red-hot ring"
+    },
+    "hashtags": [
+      "#inductioncooker",
+      "#inductioncooking",
+      "#howitworks",
+      "#kitchentech",
+      "#everydaytech"
+    ],
+    "hook": "This stove boils water with no flame and no red-hot ring. So where does the heat come from?",
+    "ytDescription": "An induction cooker heats the pan, not the plate: a changing magnetic field makes electricity swirl inside the metal. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "how an induction cooker works",
+      "induction cooking",
+      "induction stove",
+      "magnet test for pans",
+      "how it works",
+      "tech for beginners"
+    ],
+    "ytTitle": "This Stove Boils Water With No Flame. Where's the Heat?"
+  },
+  "style": "bold",
+  "theme": "royal",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Jiko hili linaweza kuchemsha maji bila moto wala duara jekundu la joto.",
+          "visual": {
+            "kicker": "HAKUNA MOTO UNAOWAKA",
+            "subtitle": "Joto linatoka wapi?",
+            "title": "Lakini Maji Yanachemka"
+          }
+        },
+        {
+          "say": "Je, chini ya kioo kuna nini? Kuna waya uliozungushwa duara.",
+          "visual": {
+            "kicker": "CHINI YA KIOO",
+            "subtitle": "Hakuna moto ndani",
+            "title": "Waya Uliozungushwa"
+          }
+        },
+        {
+          "say": "Umeme kwenye waya huo unabadili mwelekeo haraka sana, na kutengeneza nguvu ya sumaku inayobadilika.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Umeme",
+                "id": "power",
+                "label": "Umeme Kwenye Waya"
+              },
+              {
+                "cue": "unabadili",
+                "id": "flip",
+                "label": "Unabadili Mwelekeo",
+                "sub": "huku na kule, haraka sana"
+              },
+              {
+                "cue": "sumaku",
+                "id": "field",
+                "label": "Nguvu Ya Sumaku",
+                "sub": "haionekani, inabadilika"
+              }
+            ],
+            "title": "Sehemu Usiyoiona"
+          }
+        },
+        {
+          "say": "Nguvu hiyo inafanya umeme uzunguke ndani ya chuma cha sufuria, na sufuria yenyewe inapata joto.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Nguvu",
+                "id": "field",
+                "label": "Nguvu Ya Sumaku",
+                "sub": "inafika kwenye sufuria"
+              },
+              {
+                "cue": "uzunguke",
+                "id": "swirl",
+                "label": "Umeme Unazunguka",
+                "sub": "ndani ya chuma"
+              },
+              {
+                "cue": "yenyewe",
+                "id": "heat",
+                "label": "Sufuria Inapata Joto"
+              }
+            ],
+            "title": "Sufuria Inajipasha Joto"
+          }
+        },
+        {
+          "say": "Mbona kioo nacho kina joto? Linatoka hasa kwenye sufuria, kama kiti ulichotoka kukikalia.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Linatoka",
+                "icon": "🍳",
+                "text": "Sufuria ya moto inakipasha"
+              },
+              {
+                "cue": "kiti",
+                "icon": "🪑",
+                "text": "Kama kiti ulichotoka kukikalia"
+              }
+            ],
+            "title": "Mbona Kioo Kina Joto?"
+          }
+        },
+        {
+          "say": "Ila kuna jambo: sufuria za kioo au za shaba tupu kwa kawaida hazifanyi kazi.",
+          "visual": {
+            "items": [
+              {
+                "cue": "kioo",
+                "icon": "🥛",
+                "text": "Kioo: kwa kawaida hapana"
+              },
+              {
+                "cue": "shaba",
+                "icon": "🟠",
+                "text": "Shaba tupu: kwa kawaida hapana"
+              }
+            ],
+            "title": "Si Kila Sufuria Inafaa"
+          }
+        },
+        {
+          "say": "Jaribu hivi: sumaku ikinata chini ya sufuria yako, kwa kawaida sufuria hiyo itafaa.",
+          "visual": {
+            "label": "Kwa kawaida sufuria itafaa",
+            "sub": "Kama za chuma na nyingi za steel",
+            "value": "Inanata?"
+          }
+        },
+        {
+          "say": "Nguvu usiyoiona inaweza kupika chakula chako. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Nguvu Usiyoiona Inapika"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Waya ulio chini ya kioo unatengeneza nguvu ya sumaku inayobadilika, na sufuria yenyewe inapata joto.\nKujua kama sufuria yako inafaa, weka sumaku chini yake. Ikinata, kwa kawaida itafanya kazi.\nJe, sufuria zako ngapi zinanata sumaku?",
+        "hashtags": [
+          "#jikolaumeme",
+          "#induction",
+          "#teknolojia",
+          "#sayansi",
+          "#maajabu"
+        ],
+        "hook": "Jiko hili linachemsha maji bila moto unaowaka. Sasa joto linatoka wapi?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
