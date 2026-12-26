@@ -58,7 +58,7 @@
   { "say": "Three thirds make a whole, so take three. Oh! The scale tips.",
    "visual": { "type": "lesson",
     "do": [
-     { "cue": "take", "set": { "k": 3 }, "until": "three#2", "ease": "linear", "card": "[coral:3 ×] [deepteal:{x/3}]" },
+     { "cue": "take", "set": { "k": 3, "tip": 0.3 }, "until": "three#2", "ease": "linear", "card": "[coral:3 ×] [deepteal:{x/3}]" },
      { "cue": "Oh", "set": { "tip": 0.55, "me.mood": "wow" }, "ease": "bounce", "sfx": "swoosh-deep" },
      { "cue": "tips", "pulse": ["me"] }
     ] } },
@@ -186,10 +186,10 @@
     "objects": [
      { "id": "bar", "type": "rect", "x": 0, "y": 0.6, "w": 9, "h": 1.6, "r": 0, "fill": "softteal" },
      { "id": "lunch", "type": "rect", "cue": "half", "x": -2.25, "y": 0.6, "w": 4.5, "h": 1.6, "r": 0, "fill": "softcoral" },
-     { "id": "lunchT", "type": "label", "cue": "lunch", "x": -2.25, "y": 2, "text": "lunch {x/2}", "color": "softcoral", "size": 0.65 },
+     { "id": "lunchT", "type": "label", "cue": "lunch", "x": -2.25, "y": 2, "text": "lunch {x/2}", "style": "plain", "size": 0.65 },
      { "id": "mango", "type": "prop", "kind": "mango", "cue": "lunch", "x": -2.25, "y": 3.5, "size": 1.1 },
      { "id": "bus", "type": "rect", "cue": "third", "x": 1.5, "y": 0.6, "w": 3, "h": 1.6, "r": 0, "fill": "softblue" },
-     { "id": "busT", "type": "label", "cue": "bus", "x": 1.5, "y": 2, "text": "bus {x/3}", "color": "softblue", "size": 0.65 },
+     { "id": "busT", "type": "label", "cue": "bus", "x": 1.5, "y": 2, "text": "bus {x/3}", "style": "plain", "size": 0.65 },
      { "id": "cuts", "type": "rect", "cue": "shillings", "repeat": 5, "x": "-3.75+1.5*i", "y": 0.6, "w": 1.5, "h": 1.6, "r": 0, "width": 4 },
      { "id": "cutsT", "type": "label", "cue": "shillings", "repeat": 5, "x": "-3.75+1.5*i", "y": 0.6, "text": "100", "color": "amber", "size": 0.5 },
      { "id": "a5", "type": "line", "cue": "five", "x1": -4.5, "y1": -0.7, "x2": 3, "y2": -0.7, "head": "both", "width": 8 },

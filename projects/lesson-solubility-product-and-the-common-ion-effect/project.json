@@ -1,0 +1,259 @@
+{
+ "id": "lesson-solubility-product-and-the-common-ion-effect",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "publish": { "skip": true },
+ "caption": "Add a shared ion and less salt can stay dissolved. Count the ions and watch their product return to the same number.",
+ "lesson": {
+  "title": "Solubility product: why a shared ion pushes solid out",
+  "cover": 40,
+  "subject": "Chemistry",
+  "level": "Form 5",
+  "topic": "Solubility product and the common ion effect",
+  "summary": "Add a shared ion and less salt can stay dissolved. Count the ions and watch their product return to the same number.",
+  "facts": ["4*4 == 16", "4+6 == 10", "4*10 == 40", "4-2 == 2", "10-2 == 8", "2*8 == 16", "8+9-1 == 16", "2-1 == 1", "1*16 == 16", "7*7 == 49", "abs(1.8/0.1-18) < 0.000001"],
+  "quiz": [
+   {
+    "q": "In a saturated solution of silver bromide, AgBr, [Ag⁺] and [Br⁻] are both 7 × 10⁻⁷ mol/dm³. What is Ksp?",
+    "options": ["1.4 × 10⁻⁶", "4.9 × 10⁻¹³", "7 × 10⁻⁷"],
+    "answer": 1,
+    "why": "Multiply the two concentrations: 7 × 10⁻⁷ × 7 × 10⁻⁷ = 49 × 10⁻¹⁴ = 4.9 × 10⁻¹³ (mol²/dm⁶)."
+   },
+   {
+    "q": "In which liquid does the least barium sulphate, BaSO₄, dissolve?",
+    "options": ["Pure water", "Sodium chloride solution", "Sodium sulphate solution"],
+    "answer": 2,
+    "why": "Sodium sulphate already gives sulphate ions, the common ion, so less barium sulphate can dissolve."
+   },
+   {
+    "q": "Ksp of AgCl is 1.8 × 10⁻¹⁰. Solid AgCl sits in a solution where [Cl⁻] is 0.1 mol/dm³. What is [Ag⁺]?",
+    "options": ["1.8 × 10⁻⁹ mol/dm³", "1.8 × 10⁻¹¹ mol/dm³", "0.1 mol/dm³"],
+    "answer": 0,
+    "why": "[Ag⁺] = Ksp ÷ [Cl⁻] = 1.8 × 10⁻¹⁰ ÷ 0.1 = 1.8 × 10⁻⁹ mol/dm³."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Silver chloride hardly dissolves in water. Can table salt make it dissolve even less?",
+   "visual": {
+    "type": "lesson",
+    "room": "lab",
+    "card": "Silver chloride in water",
+    "vars": { "p": 4, "c": 0, "q": 0 },
+    "do": [
+     { "cue": "chloride", "pulse": ["ba", "bc"] },
+     { "cue": "hardly", "card": "It hardly dissolves" },
+     { "cue": "salt", "set": { "me.mood": "think" } },
+     { "cue": "less", "card": "Can salt make it dissolve less?", "pulse": ["me"] }
+    ],
+    "objects": [
+     { "id": "water", "type": "rect", "x": -1.2, "y": -4.6, "w": 6.8, "h": 6.9, "align": "bottom", "r": 0, "fill": "softblue", "color": "blue", "width": 3 },
+     { "id": "tank", "type": "poly", "x": 0, "y": 0, "points": [[-4.6, 3], [-4.6, -4.6], [2.2, -4.6], [2.2, 3]], "open": true, "width": 9 },
+     { "id": "ba", "type": "dot", "repeat": 10, "r": 0.28, "color": "softpurple", "stroke": "ink", "x": "-3.8+0.58*(2*mod(i,5)+floor(i/5))", "y": "-4.3+0.58*floor(i/5)" },
+     { "id": "bas", "type": "label", "repeat": 10, "text": "+", "style": "plain", "color": "ink", "size": 0.42, "x": "-3.8+0.58*(2*mod(i,5)+floor(i/5))", "y": "-4.3+0.58*floor(i/5)" },
+     { "id": "bc", "type": "dot", "repeat": 10, "r": 0.28, "color": "softgreen", "stroke": "ink", "x": "-3.8+0.58*(2*mod(i,5)+1-floor(i/5))", "y": "-4.3+0.58*floor(i/5)" },
+     { "id": "bcs", "type": "label", "repeat": 10, "text": "−", "style": "plain", "color": "ink", "size": 0.42, "x": "-3.8+0.58*(2*mod(i,5)+1-floor(i/5))", "y": "-4.3+0.58*floor(i/5)" },
+     { "id": "ea", "type": "dot", "r": 0.28, "color": "softpurple", "stroke": "ink", "x": "mix(-3.8,0.75+0.06*sin(t*95),smooth(q))", "y": "mix(-3.14,1.8+0.06*sin(t*120),smooth(q))" },
+     { "id": "eas", "type": "label", "text": "+", "style": "plain", "color": "ink", "size": 0.42, "x": "mix(-3.8,0.75+0.06*sin(t*95),smooth(q))", "y": "mix(-3.14,1.8+0.06*sin(t*120),smooth(q))" },
+     { "id": "ec", "type": "dot", "r": 0.28, "color": "softgreen", "stroke": "ink", "x": "mix(1.42,-2.16+0.06*sin(t*95),smooth(q))", "y": "mix(-3.14,-1.4+0.06*sin(t*120),smooth(q))" },
+     { "id": "ecs", "type": "label", "text": "−", "style": "plain", "color": "ink", "size": 0.42, "x": "mix(1.42,-2.16+0.06*sin(t*95),smooth(q))", "y": "mix(-3.14,-1.4+0.06*sin(t*120),smooth(q))" },
+     { "id": "ag", "type": "dot", "repeat": 4, "r": 0.28, "color": "softpurple", "stroke": "ink",
+       "x": "mix(-4.1+0.97*mod(11*i,7)+0.06*sin(t*95+i*77),-2.64+1.16*i,smooth(max(clamp(p-i,0,1),q*(i==3))))",
+       "y": "mix(-2.2+0.8*floor(mod(11*i,42)/7)+0.06*sin(t*120+i*131),-3.14,smooth(max(clamp(p-i,0,1),q*(i==3))))" },
+     { "id": "ags", "type": "label", "repeat": 4, "text": "+", "style": "plain", "color": "ink", "size": 0.42,
+       "x": "mix(-4.1+0.97*mod(11*i,7)+0.06*sin(t*95+i*77),-2.64+1.16*i,smooth(max(clamp(p-i,0,1),q*(i==3))))",
+       "y": "mix(-2.2+0.8*floor(mod(11*i,42)/7)+0.06*sin(t*120+i*131),-3.14,smooth(max(clamp(p-i,0,1),q*(i==3))))" },
+     { "id": "cl", "type": "dot", "repeat": 19, "r": 0.28, "color": "softgreen", "stroke": "ink", "opacity": "clamp(3*(c+4-i),0,1)",
+       "x": "mix(-0.6,mix(-4.1+0.97*mod(11*(i+4),7)+0.06*sin(t*95+i*77),-3.22+1.16*min(i,3),smooth(max(clamp(p-i,0,1),q*(i==3)))),smooth(clamp(c+4-i,0,1)))",
+       "y": "mix(3.3,mix(-2.2+0.8*floor(mod(11*(i+4),42)/7)+0.06*sin(t*120+i*131),-3.14,smooth(max(clamp(p-i,0,1),q*(i==3)))),smooth(clamp(c+4-i,0,1)))" },
+     { "id": "cls", "type": "label", "repeat": 19, "text": "−", "style": "plain", "color": "ink", "size": 0.42, "opacity": "clamp(3*(c+4-i),0,1)",
+       "x": "mix(-0.6,mix(-4.1+0.97*mod(11*(i+4),7)+0.06*sin(t*95+i*77),-3.22+1.16*min(i,3),smooth(max(clamp(p-i,0,1),q*(i==3)))),smooth(clamp(c+4-i,0,1)))",
+       "y": "mix(3.3,mix(-2.2+0.8*floor(mod(11*(i+4),42)/7)+0.06*sin(t*120+i*131),-3.14,smooth(max(clamp(p-i,0,1),q*(i==3)))),smooth(clamp(c+4-i,0,1)))" },
+     { "id": "raft", "type": "rect", "x": -3.5, "y": 2.4, "w": 1.6, "h": 0.2, "fill": "#B98555", "width": 4 },
+     { "id": "me", "type": "mascot", "x": -3.5, "y": 2.5, "size": 0.9 },
+     { "id": "solid", "type": "label", "x": -1.2, "y": -5.08, "text": "silver chloride, AgCl", "color": "white", "size": 0.5 },
+     { "id": "salt", "type": "label", "x": 0.7, "y": 3.6, "text": "table salt?", "color": "amber", "size": 0.55, "cue": "salt" }
+    ]
+   }
+  },
+  {
+   "say": "Watch. A few pairs break away. Silver ions are plus, chloride ions are minus.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "hide": ["salt"], "card": "A few pairs break away", "set": { "me.mood": "calm" } },
+     { "cue": "few", "set": { "p": 0 }, "until": "away", "ease": "linear" },
+     { "cue": "Silver", "pulse": ["ag", "ags", "nag"] },
+     { "cue": "Chloride", "pulse": ["cl", "cls", "ncl"] }
+    ],
+    "objects": [
+     { "id": "nag", "type": "label", "x": -3.5, "y": 4.7, "text": "Ag^{+} {{4-p}}", "color": "softpurple", "size": 0.55, "cue": "Silver" },
+     { "id": "ncl", "type": "label", "x": -1.1, "y": 4.7, "text": "Cl^{−} {{4+c-p}}", "color": "softgreen", "size": 0.55, "cue": "Chloride" }
+    ]
+   }
+  },
+  {
+   "say": "Soon the numbers hold still. But as one pair leaves, another joins. That is equilibrium.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "numbers", "pulse": ["nag", "ncl"] },
+     { "cue": "But", "card": "The ions never stop" },
+     { "cue": "leaves", "set": { "q": 1 }, "until": "joins" },
+     { "cue": "equilibrium", "card": "[deepteal:equilibrium]", "sfx": "chime" }
+    ]
+   }
+  },
+  {
+   "say": "Count our small model. Four silver, four chloride. Four times four is sixteen.",
+   "visual": {
+    "type": "lesson",
+    "card": "Count the ions",
+    "do": [
+     { "cue": "Four", "card": "[purple:4] silver", "pulse": ["nag"] },
+     { "cue": "four#2", "card": "[purple:4] silver, [green:4] chloride", "pulse": ["ncl"] },
+     { "cue": "times", "card": "[purple:4] × [green:4]" },
+     { "cue": "sixteen", "card": "[purple:4] × [green:4] = [coral:16]", "pulse": ["num"] }
+    ],
+    "objects": [
+     { "id": "bar", "type": "rect", "x": 3.6, "y": -4.6, "w": 1, "h": "0.15*(4-p)*(4+c-p)", "align": "bottom", "r": 0.08, "fill": "coral", "cue": "times" },
+     { "id": "num", "type": "label", "x": 3.6, "y": "-4.2+0.15*(4-p)*(4+c-p)", "text": "{{round(4-p)*round(4+c-p)}}", "color": "softcoral", "size": 0.65, "cue": "sixteen" },
+     { "id": "bt", "type": "label", "x": 3.6, "y": -5.08, "text": "Ag^{+} × Cl^{−}", "color": "softcoral", "size": 0.45, "cue": "times" }
+    ]
+   }
+  },
+  {
+   "say": "At equilibrium with the solid, at one temperature, this product stays fixed. It is the solubility product.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "solid", "pulse": ["ba", "bc"] },
+     { "cue": "product", "pulse": ["bar", "num"] },
+     { "cue": "fixed", "card": "Fixed at equilibrium" },
+     { "cue": "solubility", "card": "K_{sp} = [[purple:Ag^{+}]] × [[green:Cl^{−}]]" }
+    ],
+    "objects": [
+     { "id": "lim", "type": "line", "x1": 2.6, "y1": -2.2, "x2": 4.9, "y2": -2.2, "color": "ink", "width": 7, "dash": true, "cue": "fixed" },
+     { "id": "lk", "type": "label", "x": 4.6, "y": -2.6, "text": "K_{sp}", "color": "white", "size": 0.42, "cue": "solubility" }
+    ]
+   }
+  },
+  {
+   "say": "Now add table salt, sodium chloride. Six more chlorides! Four times ten is forty. Too much!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "add", "card": "Add [deepamber:Na^{+}] and [green:Cl^{−}]" },
+     { "cue": "sodium", "set": { "c": 6 }, "until": "chlorides", "ease": "linear" },
+     { "cue": "Four", "card": "[purple:4] × [green:10] = [coral:40]", "pulse": ["num"] },
+     { "cue": "much", "set": { "me.mood": "wow" }, "pulse": ["bar", "me"] }
+    ],
+    "objects": [
+     { "id": "na", "type": "dot", "repeat": 15, "r": 0.18, "color": "amber", "stroke": "ink", "enter": "fade", "opacity": "clamp(3*(c-i),0,1)",
+       "x": "mix(-0.2,-4.1+0.97*mod(11*(i+23),7)+0.06*sin(t*95+i*77),smooth(clamp(c-i,0,1)))",
+       "y": "mix(3.3,-2.2+0.8*floor(mod(11*(i+23),42)/7)+0.06*sin(t*120+i*131),smooth(clamp(c-i,0,1)))" },
+     { "id": "nas", "type": "label", "repeat": 15, "text": "+", "style": "plain", "color": "ink", "size": 0.3, "opacity": "clamp(3*(c-i),0,1)",
+       "x": "mix(-0.2,-4.1+0.97*mod(11*(i+23),7)+0.06*sin(t*95+i*77),smooth(clamp(c-i,0,1)))",
+       "y": "mix(3.3,-2.2+0.8*floor(mod(11*(i+23),42)/7)+0.06*sin(t*120+i*131),smooth(clamp(c-i,0,1)))" },
+     { "id": "salt", "type": "label", "x": 1.4, "y": 3.6, "text": "NaCl", "color": "amber", "size": 0.55, "cue": "table" },
+     { "id": "nna", "type": "label", "x": 1.4, "y": 4.7, "text": "Na^{+} {{c}}", "color": "amber", "size": 0.55, "cue": "sodium" }
+    ]
+   }
+  },
+  {
+   "say": "So pairs join and fall as solid. Two silver, eight chloride. Sixteen again!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "hide": ["salt"] },
+     { "cue": "join", "set": { "p": 2 }, "until": "solid", "ease": "linear", "card": "[purple:{{4-p}}] × [green:{{4+c-p}}] = [coral:{{round(4-p)*round(4+c-p)}}]" },
+     { "cue": "two", "pulse": ["nag"] },
+     { "cue": "eight", "pulse": ["ncl"] },
+     { "cue": "Sixteen", "set": { "me.mood": "happy" }, "pulse": ["num", "bar", "me"], "sfx": "chime" }
+    ]
+   }
+  },
+  {
+   "say": "Both salts share chloride, the common ion. Adding it makes less silver chloride dissolve. This is the common ion effect.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "share", "card": "Ag[green:Cl]  and  Na[green:Cl]", "pulse": ["cl", "cls"] },
+     { "cue": "common", "card": "[green:Cl^{−}] is the common ion", "pulse": ["ncl"] },
+     { "cue": "less", "pulse": ["nag"] },
+     { "cue": "common#2", "card": "[deepteal:common ion effect]" }
+    ]
+   }
+  },
+  {
+   "say": "Add nine more. Does all the silver go? No! One times sixteen is still sixteen.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Add", "card": "9 more [green:Cl^{−}]" },
+     { "cue": "nine", "set": { "c": 15 }, "until": "all", "ease": "linear" },
+     { "cue": "Does", "card": "Does all the [purple:Ag^{+}] go?", "set": { "me.mood": "think" } },
+     { "cue": "go", "set": { "p": 3 }, "over": 0.7 },
+     { "cue": "One", "card": "[purple:1] × [green:16] = [coral:16]", "pulse": ["nag", "ea"] },
+     { "cue": "sixteen", "pulse": ["ncl"] },
+     { "cue": "sixteen#2", "set": { "me.mood": "happy" }, "pulse": ["num", "bar"] }
+    ]
+   }
+  },
+  {
+   "say": "The real number is tiny, but the rule is the same.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "tiny", "card": "real K_{sp} = 1.8 × 10^{−10}", "pulse": ["lk", "lim"] },
+     { "cue": "rule", "card": "K_{sp} = [[purple:Ag^{+}]] × [[green:Cl^{−}]]", "pulse": ["num", "bar"] }
+    ]
+   }
+  },
+  {
+   "say": "Soap makers add salt to soapy water. Extra sodium ions push the soap out as a solid.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "Making soap",
+    "vars": { "s": 0, "m": 0 },
+    "do": [
+     { "cue": "add", "set": { "m": 1 }, "until": "water", "ease": "linear" },
+     { "cue": "sodium", "card": "more [deepamber:Na^{+}]", "pulse": ["na"] },
+     { "cue": "push", "set": { "s": 1 }, "until": "solid" },
+     { "cue": "solid", "set": { "me.mood": "happy" }, "card": "Solid soap!", "pulse": ["me"] }
+    ],
+    "objects": [
+     { "id": "broth", "type": "rect", "x": 0, "y": -4, "w": 6, "h": 5.5, "align": "bottom", "r": 0, "fill": "softteal", "color": "teal", "width": 3 },
+     { "id": "pot", "type": "poly", "x": 0, "y": 0, "points": [[-3, 2.3], [-3, -4], [3, -4], [3, 2.3]], "open": true, "width": 12, "enter": "pop" },
+     { "id": "soap", "type": "dot", "repeat": 36, "r": 0.22, "color": "#FFF3C9", "stroke": "ink", "enter": "fade",
+       "x": "mix(-2.5+mod(i,6)+0.1*sin(t*80+i*77),-2.64+0.48*mod(i,12),smooth(s))",
+       "y": "mix(-3.6+0.85*floor(i/6)+0.08*sin(t*100+i*131),1.2-0.44*floor(i/12),smooth(s))" },
+     { "id": "na", "type": "dot", "repeat": 20, "r": 0.13, "color": "amber", "stroke": "ink", "cue": "add", "enter": "fade", "opacity": "clamp(8*ramp(m,i/40,0.5),0,1)",
+       "x": "mix(-1+0.1*i,-2+mod(i,5)+0.08*sin(t*90+i*50),ramp(m,i/40,0.5))",
+       "y": "mix(4.6,-3.2+0.85*floor(i/5)+0.08*sin(t*110+i*90),ramp(m,i/40,0.5))" },
+     { "id": "sl", "type": "label", "x": 0, "y": -4.7, "text": "soapy water", "color": "softteal", "size": 0.55, "cue": "soapy" },
+     { "id": "nl", "type": "label", "x": 2.6, "y": 4.2, "text": "salt", "color": "amber", "size": 0.65, "cue": "salt" },
+     { "id": "so", "type": "label", "x": 0, "y": 2.1, "text": "soap", "color": "#FFF3C9", "size": 0.65, "cue": "solid" },
+     { "id": "me", "type": "mascot", "x": -4.1, "y": -5.2, "size": 0.95 }
+    ]
+   }
+  },
+  {
+   "say": "Add a shared ion, and less solid can dissolve.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "shared", "card": "Shared ion added", "pulse": ["na", "nl"] },
+     { "cue": "less", "card": "Shared ion → less dissolves", "pulse": ["soap", "so", "me"] }
+    ]
+   }
+  }
+ ]
+}
