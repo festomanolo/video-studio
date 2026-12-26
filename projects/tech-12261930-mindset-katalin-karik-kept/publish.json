@@ -1,7 +1,15 @@
 {
   "account": "owner",
   "attempts": 0,
-  "error": "AutoPost: http://127.0.0.1:3000/public/v1/integrations: Connection Failed: Connect error: Connection refused (os error 61)",
+  "coverMedia": {
+    "id": "c5cb4c6a-6860-47e1-9380-deca9df50d11",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/CB6rg9aXmq.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "912c70d3-01f6-4eb7-a477-73acb9dd0f34",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/7Zgg8W7obk.mp4"
+  },
   "nextAttempt": 1798276858.048202,
   "queuedAt": 1798240937.492577,
   "status": "retry"
