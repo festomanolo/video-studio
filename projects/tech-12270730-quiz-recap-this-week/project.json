@@ -17,6 +17,7 @@
       "say": "Five questions from this week's tech magic. Can you get them all?",
       "visual": {
         "bgQuery": "television remote control",
+        "hostClip": "assets/avatar-video/gemini/tech-12270730-quiz-recap-this-week/hook.mp4",
         "kicker": "WEEKLY QUIZ",
         "subtitle": "This week's tech magic",
         "title": "Can you get all five?",
