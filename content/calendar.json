@@ -2278,6 +2278,7 @@
       "tries": 0
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-25",
       "engine": "studio",
@@ -2286,7 +2287,10 @@
       "format": "future",
       "hook": "One day your photos could be stored inside DNA.",
       "id": "c0115",
-      "job": "j1a2b736cdbd",
+      "interrupts": 1,
+      "job": "j1a2b7cb056e",
+      "makeTries": null,
+      "output": "projects/tech-12251930-storing-files-inside-dna/out/tech-12251930-storing-files-inside-dna.mp4",
       "planned": true,
       "project": "tech-12251930-storing-files-inside-dna",
       "resume": true,
