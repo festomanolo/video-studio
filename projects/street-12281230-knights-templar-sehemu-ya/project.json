@@ -1,0 +1,674 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-12281230-knights-templar-sehemu-ya",
+  "mode": "trend",
+  "music": {
+    "query": "id:14b001a3-41fc-441a-8cfd-849aa7e9ad5b",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Kwa nini mashujaa wawili walipanda farasi mmoja?",
+      "visual": {
+        "cast": [
+          {
+            "at": [
+              -0.45,
+              0
+            ],
+            "face": "camera",
+            "id": "a",
+            "look": "templar",
+            "mood": "scared"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.55,
+              0
+            ],
+            "face": "a",
+            "id": "b",
+            "look": "templar"
+          }
+        ],
+        "label": "Sehemu ya 1 kati ya 3",
+        "set": "castle",
+        "shots": [
+          {
+            "cam": "extreme",
+            "focus": "a",
+            "shake": true
+          },
+          {
+            "cam": "medium",
+            "cue": "wawili"
+          },
+          {
+            "cam": "close",
+            "cue": "farasi",
+            "focus": "b"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Usicheke. Picha hiyo ilikuwa alama rasmi ya jeshi maarufu la Templar.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "camera",
+            "id": "s",
+            "look": "msimulizi"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.6,
+              0
+            ],
+            "face": "camera",
+            "hold": "shield",
+            "id": "t",
+            "look": "templar"
+          }
+        ],
+        "photo": {
+          "caption": "Mchoro wa karne ya 13: wawili juu ya farasi mmoja",
+          "commons": "File:Templari Paris.jpg",
+          "cue": "Picha"
+        },
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "alama",
+            "focus": "s"
+          },
+          {
+            "cam": "low",
+            "cue": "jeshi",
+            "focus": "t"
+          }
+        ],
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, takriban mwaka elfu moja mia moja kumi na tisa, Yerusalemu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.9,
+              0.6
+            ],
+            "face": "right",
+            "id": "h",
+            "look": "peasant",
+            "mood": "scared",
+            "to": [
+              0,
+              0.6
+            ]
+          },
+          {
+            "act": "walk",
+            "at": [
+              -0.5,
+              -0.2
+            ],
+            "face": "right",
+            "id": "w",
+            "look": "woman",
+            "mood": "scared",
+            "to": [
+              0.6,
+              -0.2
+            ]
+          }
+        ],
+        "crowd": {
+          "act": "walk",
+          "count": 24
+        },
+        "label": "Yerusalemu, takriban 1119",
+        "set": "gate",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "track",
+            "cue": "mwaka",
+            "focus": "h"
+          },
+          {
+            "cam": "close",
+            "cue": "Yerusalemu",
+            "focus": "w"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Hugh de Payns akakusanya mashujaa wachache kuwalinda mahujaji Wakristo. Wazee wanasimulia walikuwa tisa.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "face": "camera",
+            "hold": "sword",
+            "id": "hu",
+            "look": "knight"
+          },
+          {
+            "act": "idle",
+            "at": [
+              -0.9,
+              0
+            ],
+            "face": "hu",
+            "hold": "spear",
+            "id": "k",
+            "look": "knight"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.9,
+              0
+            ],
+            "face": "hu",
+            "id": "m",
+            "look": "woman"
+          }
+        ],
+        "crowd": {
+          "act": "idle",
+          "count": 9,
+          "hold": "spear",
+          "holdShare": 1,
+          "look": "knight"
+        },
+        "photo": {
+          "caption": "Mchoro wa 1841: Hugh de Payns, alivyofikiriwa",
+          "commons": "File:Hugues de Payens (Versailles).jpg",
+          "cue": "Hugh"
+        },
+        "set": "desert",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "hu"
+          },
+          {
+            "cam": "wide",
+            "cue": "mashujaa"
+          },
+          {
+            "cam": "push",
+            "cue": "tisa",
+            "focus": "hu"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mfalme Baldwin wa Pili akawapa makazi juu ya Mlima wa Hekalu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "give",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "hu",
+            "hold": "scroll",
+            "id": "bk",
+            "look": "king"
+          },
+          {
+            "act": "kneel",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "bk",
+            "id": "hu",
+            "look": "knight"
+          }
+        ],
+        "photo": {
+          "caption": "Mchoro wa karne ya 13: Baldwin II akiwapa makazi",
+          "commons": "File:Baldwin II ceeding the Temple of Salomon to Hugues de Payens and Gaudefroy de Saint-Homer.jpg",
+          "cue": "Baldwin"
+        },
+        "props": [
+          {
+            "at": [
+              -1,
+              -1.2
+            ],
+            "kind": "throne"
+          },
+          {
+            "at": [
+              1.2,
+              -1.4
+            ],
+            "kind": "banner"
+          },
+          {
+            "at": [
+              1,
+              -0.8
+            ],
+            "kind": "candles"
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "medium"
+          },
+          {
+            "cam": "close",
+            "cue": "akawapa",
+            "focus": "bk"
+          },
+          {
+            "cam": "over",
+            "cue": "Mlima",
+            "focus": "hu"
+          }
+        ],
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo utamu unapoanza. Wakaitwa Mashujaa Maskini wa Hekalu la Sulemani.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.5,
+              0
+            ],
+            "face": "camera",
+            "id": "hu",
+            "look": "knight",
+            "mood": "sad"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.6,
+              0
+            ],
+            "face": "hu",
+            "id": "k",
+            "look": "knight",
+            "mood": "sad"
+          }
+        ],
+        "label": "Mashujaa Maskini",
+        "photo": {
+          "caption": "Picha: eneo la Mlima wa Hekalu, 1931",
+          "commons": "File:Aerial view of the Temple Mount and City of David.JPG",
+          "cue": "Hekalu"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              0.5
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              0.5
+            ],
+            "id": "coin",
+            "kind": "gold",
+            "size": 0.25,
+            "y": 0.85
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "coin",
+            "shake": true
+          },
+          {
+            "cam": "close",
+            "cue": "Maskini",
+            "focus": "hu"
+          },
+          {
+            "cam": "pull",
+            "cue": "Hekalu"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Na yule farasi mmoja? Ni ishara ya umaskini na udugu wao.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.45,
+              0
+            ],
+            "face": "b",
+            "id": "a",
+            "look": "knight",
+            "mood": "happy"
+          },
+          {
+            "act": "give",
+            "at": [
+              0.45,
+              0
+            ],
+            "face": "a",
+            "hold": "cup",
+            "id": "b",
+            "look": "knight",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "at": [
+              0,
+              -1
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "desert",
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "a"
+          },
+          {
+            "cam": "medium",
+            "cue": "umaskini"
+          },
+          {
+            "cam": "orbit",
+            "cue": "udugu"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Kisha kule Troyes, Bernard wa Clairvaux akawaunga mkono. Kanisa likawatambua rasmi.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.8,
+              0
+            ],
+            "face": "camera",
+            "id": "bn",
+            "look": "monk"
+          },
+          {
+            "act": "read",
+            "at": [
+              0.1,
+              0
+            ],
+            "face": "camera",
+            "hold": "scroll",
+            "id": "bi",
+            "look": "bishop"
+          },
+          {
+            "act": "kneel",
+            "at": [
+              0.95,
+              0
+            ],
+            "face": "bi",
+            "id": "t",
+            "look": "templar"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 20,
+          "look": "monk"
+        },
+        "label": "Baraza la Troyes, 1129",
+        "photo": {
+          "caption": "Mchoro wa 1506: Mtakatifu Bernard na mashujaa",
+          "commons": "File:Der Hl. Bernhard von Clairvaux bekehrt die Ritter - Oberrheinisch - Augustiner M Freiburg.png",
+          "cue": "Bernard"
+        },
+        "set": "church",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "Bernard",
+            "focus": "bn"
+          },
+          {
+            "cam": "low",
+            "cue": "Kanisa",
+            "focus": "bi"
+          }
+        ],
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wachache wanajua: mwaka elfu moja mia moja thelathini na tisa, wakawajibika kwa Papa pekee.",
+      "visual": {
+        "cast": [
+          {
+            "act": "give",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "camera",
+            "hold": "scroll",
+            "id": "po",
+            "look": "pope"
+          },
+          {
+            "act": "kneel",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "po",
+            "id": "t",
+            "look": "templar"
+          }
+        ],
+        "label": "Tamko la Papa, 1139",
+        "props": [
+          {
+            "at": [
+              0.1,
+              0.5
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.1,
+              0.5
+            ],
+            "id": "barua",
+            "kind": "letter",
+            "y": 0.85
+          },
+          {
+            "at": [
+              -1.1,
+              -0.8
+            ],
+            "kind": "candles"
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "barua",
+            "shake": true
+          },
+          {
+            "cam": "medium",
+            "cue": "mwaka"
+          },
+          {
+            "cam": "extreme",
+            "cue": "Papa",
+            "focus": "po"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Sehemu ya pili: pesa zao. Unadhani walizipata kwa zawadi au biashara? Andika, nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "face": "camera",
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "smug"
+          }
+        ],
+        "era": "medieval",
+        "label": "Sehemu ya 2: pesa zao",
+        "props": [
+          {
+            "at": [
+              0.8,
+              0.5
+            ],
+            "kind": "chest"
+          },
+          {
+            "at": [
+              -0.8,
+              0.3
+            ],
+            "kind": "gold",
+            "size": 0.6
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "s"
+          },
+          {
+            "cam": "insert",
+            "cue": "pesa",
+            "focus": "chest"
+          },
+          {
+            "cam": "medium",
+            "cue": "nifollow",
+            "do": {
+              "s": "wave"
+            },
+            "focus": "s"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kabla ya habari za pesa zao, mashujaa wa Templar waliitwa maskini.\nSehemu ya 1 kati ya 3.\nUnadhani pesa zao zilitoka kwenye zawadi au biashara?",
+    "hashtags": [
+      "#historia",
+      "#Tanzania",
+      "#Templar",
+      "#Yerusalemu",
+      "#sirizadunia"
+    ],
+    "hook": "Mashujaa wawili, farasi mmoja. Kwa nini? Jibu lina somo la udugu 🐎",
+    "ytDescription": "Sehemu ya 1 kati ya 3: jinsi mashujaa wa Templar walivyoanza Yerusalemu, alama ya farasi mmoja, na kwa nini waliwajibika kwa Papa pekee. Sehemu ya 2: pesa zao.",
+    "ytTags": [
+      "historia",
+      "Templar",
+      "siri za dunia",
+      "Yerusalemu",
+      "Kiswahili",
+      "Tanzania"
+    ],
+    "ytTitle": "Siri za Templar 1: Kwa nini wawili walipanda farasi mmoja?"
+  },
+  "style": "cinematic",
+  "theme": "royal",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street"
+  }
+}
