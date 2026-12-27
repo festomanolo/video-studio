@@ -3100,6 +3100,7 @@
       "topic": "The Vasa: the warship that sank on its first trip"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-29",
       "engine": "studio",
