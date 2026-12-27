@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "dead0fbb-d633-42f7-a970-25dfd824b9bd",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/W95JMkb2o8.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798355989.25619,
+  "queuedAt": 1798355896.396396,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Mashujaa wawili, farasi mmoja. Kwa nini? Jibu lina somo la udugu 🐎\n\nKabla ya habari za pesa zao, mashujaa wa Templar waliitwa maskini. Sehemu ya 1 kati ya 3. Unadhani pesa zao zilitoka kwenye zawadi au biashara?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#historia #Tanzania #Templar #Yerusalemu #sirizadunia\n\nCredits:\nmusic \"Dark Strings Music 01\" by Magmi.Soundtracks (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/Magmi.Soundtracks/sounds/448216\nimage \"Templari Paris\" by Matthew Paris (Public domain) https://commons.wikimedia.org/wiki/File:Templari_Paris.jpg\nimage \"Hugues de Payens (Versailles)\" by Henri Lehmann (Public domain) https://commons.wikimedia.org/wiki/File:Hugues_de_Payens_(Versailles).jpg\nimage \"Baldwin II ceeding the Temple of Salomon to Hugues de Payens and Gaudefroy de Saint-Homer\" by Guillaume de Tyr (Public domain) https://commons.wikimedia.org/wiki/File:Baldwin_II_ceeding_the_Temple_of_Salomon_to_Hugues_de_Payens_and_Gaudefroy_de_Saint-Homer.jpg\nimage \"Aerial view of the Temple Mount and City of David\" by Matson Collection (Public domain) https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Temple_Mount_and_City_of_David.JPG\nimage \"Der Hl. Bernhard von Clairvaux bekehrt die Ritter - Oberrheinisch - Augustiner M Freiburg\" by Oberrheinisch (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Der_Hl._Bernhard_von_Clairvaux_bekehrt_die_Ritter_-_Oberrheinisch_-_Augustiner_M_Freiburg.png",
+      "channel": "the.citystreet",
+      "date": "2026-12-28T09:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmy5iq20300029kc4jrgzbbko"
+        }
+      ],
+      "scheduledAt": 1798355989.256115,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
