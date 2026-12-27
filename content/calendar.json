@@ -2927,7 +2927,10 @@
       "format": "future",
       "hook": "A spaceship can sail using nothing but sunlight.",
       "id": "c0151",
+      "job": "j1a2b82888fb",
+      "manual": true,
       "planned": true,
+      "project": "tech-12291930-solar-sails-spaceships-pushed",
       "slot": "19:30",
       "status": "planned",
       "topic": "Solar sails: spaceships pushed by sunlight"
