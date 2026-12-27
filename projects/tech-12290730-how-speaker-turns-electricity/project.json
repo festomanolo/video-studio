@@ -13,6 +13,7 @@
       "say": "Every song from your speaker is just something shaking.",
       "visual": {
         "bgQuery": "loudspeaker",
+        "hostClip": "assets/avatar-video/gemini/tech-12290730-how-speaker-turns-electricity/hook.mp4",
         "kicker": "INSIDE YOUR SPEAKER",
         "subtitle": "But what shakes it?",
         "title": "Music Is Just Shaking",
