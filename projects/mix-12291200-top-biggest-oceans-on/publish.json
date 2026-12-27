@@ -67,5 +67,14 @@
             "value": "five oceans"
           },
           {
+            "label": "pacific ocean",
+            "value": "pacific ocean"
+          },
+          {
+            "label": "arctic ocean",
+            "value": "arctic ocean"
+          },
+          {
+            "label": "southern ocean",
   "status": "pending"
 }
