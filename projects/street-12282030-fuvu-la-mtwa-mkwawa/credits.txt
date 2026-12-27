@@ -1,0 +1,5 @@
+music "Ceramic_Djembe_Jamming_Small_Room.wav" by RutgerMuller (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/RutgerMuller/sounds/365260
+image "Iringa - Kalenga 1894" by Tom von Prince (1866–1914) (Public domain) https://commons.wikimedia.org/wiki/File:Iringa_-_Kalenga_1894.png
+image "Lugalo German Monument" by Caligula (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Lugalo_German_Monument.jpg
+image "The National Archives UK - CO 1069-159-91" by The National Archives UK - Flickr account (OGL v1.0, http://NationalArchives.gov.uk/doc/open-government-licence/version/1/) https://commons.wikimedia.org/wiki/File:The_National_Archives_UK_-_CO_1069-159-91.jpg
+image "The National Archives UK - CO 1069-159-73" by The National Archives UK - Flickr account (OGL v1.0, http://NationalArchives.gov.uk/doc/open-government-licence/version/1/) https://commons.wikimedia.org/wiki/File:The_National_Archives_UK_-_CO_1069-159-73.jpg
