@@ -1,0 +1,682 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-12291230-knights-templar-sehemu-ya",
+  "mode": "trend",
+  "music": {
+    "query": "id:14b001a3-41fc-441a-8cfd-849aa7e9ad5b",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Watawa hawa walimkopesha hadi mfalme wa Ufaransa.",
+      "visual": {
+        "cast": [
+          {
+            "act": "give",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "k",
+            "hold": "bag",
+            "id": "t",
+            "look": "templar",
+            "mood": "smug"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "t",
+            "id": "k",
+            "look": "king",
+            "mood": "scared"
+          }
+        ],
+        "label": "Sehemu ya 2 kati ya 3",
+        "props": [
+          {
+            "at": [
+              0,
+              0.5
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              0.5
+            ],
+            "id": "dhahabu",
+            "kind": "gold",
+            "size": 0.45,
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "dhahabu",
+            "shake": true
+          },
+          {
+            "cam": "extreme",
+            "cue": "walimkopesha",
+            "focus": "t"
+          },
+          {
+            "cam": "close",
+            "cue": "mfalme",
+            "focus": "k"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini waliapa kuishi maskini! Sasa pesa za kuwakopesha wakubwa zilitoka wapi?",
+      "visual": {
+        "cast": [
+          {
+            "act": "kneel",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "camera",
+            "id": "t",
+            "look": "templar",
+            "mood": "sad"
+          },
+          {
+            "act": "talk",
+            "at": [
+              0.75,
+              0.2
+            ],
+            "face": "camera",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "scared"
+          }
+        ],
+        "photo": {
+          "caption": "Mchoro wa karne ya 13: alama ya Templar",
+          "commons": "File:Templari Paris.jpg",
+          "cue": "maskini"
+        },
+        "props": [
+          {
+            "at": [
+              -1.2,
+              -0.9
+            ],
+            "kind": "candles"
+          },
+          {
+            "at": [
+              0,
+              -1.6
+            ],
+            "kind": "cross"
+          }
+        ],
+        "set": "church",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "t"
+          },
+          {
+            "cam": "close",
+            "cue": "Sasa",
+            "focus": "s"
+          },
+          {
+            "cam": "pull",
+            "cue": "zilitoka"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma. Watu Ulaya nzima waliwapa ardhi na zawadi. Utajiri ukaanza kukua.",
+      "visual": {
+        "cast": [
+          {
+            "act": "give",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "t",
+            "hold": "scroll",
+            "id": "n",
+            "look": "merchant",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "n",
+            "id": "t",
+            "look": "templar",
+            "mood": "happy"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 24
+        },
+        "era": "medieval",
+        "label": "Ulaya",
+        "photo": {
+          "caption": "Mchoro wa 1894: muhuri wa Templar",
+          "commons": "File:Seal of Templars.jpg",
+          "cue": "Utajiri",
+          "secs": 2.6
+        },
+        "props": [
+          {
+            "at": [
+              1.9,
+              -1.4
+            ],
+            "kind": "cart"
+          },
+          {
+            "at": [
+              0,
+              0.7
+            ],
+            "id": "sanduku",
+            "kind": "chest"
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "close",
+            "cue": "ardhi",
+            "focus": "n"
+          },
+          {
+            "cam": "insert",
+            "cue": "zawadi",
+            "focus": "sanduku"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Hapa kuna ujanja. Msafiri angeweza kuacha pesa kwenye nyumba ya Templar, nyumbani kwao.",
+      "visual": {
+        "cast": [
+          {
+            "act": "give",
+            "at": [
+              -0.65,
+              0
+            ],
+            "face": "t",
+            "hold": "bag",
+            "id": "m",
+            "look": "traveller"
+          },
+          {
+            "act": "work",
+            "at": [
+              0.65,
+              0
+            ],
+            "face": "m",
+            "id": "t",
+            "look": "templar"
+          }
+        ],
+        "era": "medieval",
+        "props": [
+          {
+            "at": [
+              0,
+              0.5
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              0.5
+            ],
+            "id": "sarafu",
+            "kind": "gold",
+            "size": 0.3,
+            "y": 0.85
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "medium"
+          },
+          {
+            "cam": "insert",
+            "cue": "kuacha",
+            "focus": "sarafu"
+          },
+          {
+            "cam": "wide",
+            "cue": "nyumba"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo utamu ulipo. Kule Nchi Takatifu, karatasi ilimpatia pesa!",
+      "visual": {
+        "cast": [
+          {
+            "act": "give",
+            "at": [
+              -0.65,
+              0
+            ],
+            "face": "t",
+            "hold": "scroll",
+            "id": "m",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "read",
+            "at": [
+              0.65,
+              0
+            ],
+            "face": "m",
+            "id": "t",
+            "look": "templar"
+          }
+        ],
+        "label": "Nchi Takatifu",
+        "photo": {
+          "caption": "Mchoro wa karne ya 13: vita Nchi Takatifu",
+          "commons": "File:La Forbie.jpg",
+          "cue": "Nchi",
+          "secs": 2.0
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              0.5
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              0.5
+            ],
+            "id": "hati",
+            "kind": "letter",
+            "y": 0.85
+          }
+        ],
+        "set": "desert",
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "m"
+          },
+          {
+            "cam": "wide",
+            "cue": "Kule"
+          },
+          {
+            "cam": "insert",
+            "cue": "karatasi",
+            "focus": "hati",
+            "shake": true
+          },
+          {
+            "cam": "close",
+            "cue": "ilimpatia",
+            "focus": "t"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Ni kama hundi ya zamani ya wasafiri. Lakini wanahistoria wanabishana ilienea kiasi gani.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.65,
+              0
+            ],
+            "face": "b",
+            "hold": "scroll",
+            "id": "a",
+            "look": "scholar"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.65,
+              0
+            ],
+            "face": "a",
+            "id": "b",
+            "look": "scholar"
+          }
+        ],
+        "props": [
+          {
+            "at": [
+              0,
+              0.5
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              0.5
+            ],
+            "id": "vitabu",
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "vitabu"
+          },
+          {
+            "cam": "medium",
+            "cue": "wasafiri"
+          },
+          {
+            "cam": "close",
+            "cue": "wanahistoria",
+            "do": {
+              "a": "talk"
+            },
+            "focus": "a"
+          },
+          {
+            "cam": "close",
+            "cue": "ilienea",
+            "do": {
+              "b": "angry"
+            },
+            "focus": "b"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wachache wanajua: hata hazina za wafalme zililindwa ndani ya ngome zao, Paris na London.",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "camera",
+            "hold": "key",
+            "id": "t",
+            "look": "templar"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.8,
+              -0.2
+            ],
+            "face": "camera",
+            "hold": "spear",
+            "id": "g",
+            "look": "guard"
+          }
+        ],
+        "label": "Paris na London",
+        "photo": {
+          "caption": "Picha: muhuri wa Mtemplar, 1234",
+          "commons": "File:Templersiegel.JPG",
+          "cue": "zao",
+          "secs": 2.6
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              0.7
+            ],
+            "id": "hazina",
+            "kind": "chest"
+          },
+          {
+            "at": [
+              1.5,
+              0.3
+            ],
+            "kind": "gold",
+            "size": 0.6
+          }
+        ],
+        "set": "castle",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "insert",
+            "cue": "hazina",
+            "focus": "hazina"
+          },
+          {
+            "cam": "low",
+            "cue": "ngome",
+            "focus": "t"
+          },
+          {
+            "cam": "crane",
+            "cue": "Paris"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Na wafalme na wakuu walikopa kwao. Hata ufalme wa Ufaransa ulichukua mkopo!",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.65,
+              0
+            ],
+            "face": "t",
+            "id": "k",
+            "look": "king"
+          },
+          {
+            "act": "give",
+            "at": [
+              0.65,
+              0
+            ],
+            "face": "k",
+            "hold": "bag",
+            "id": "t",
+            "look": "templar",
+            "mood": "calm"
+          }
+        ],
+        "props": [
+          {
+            "at": [
+              -1.1,
+              -1.3
+            ],
+            "kind": "throne"
+          },
+          {
+            "at": [
+              1.2,
+              -1.4
+            ],
+            "kind": "banner"
+          },
+          {
+            "at": [
+              0,
+              0.7
+            ],
+            "id": "dhahabu",
+            "kind": "gold",
+            "size": 0.5
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "over",
+            "cue": "walikopa",
+            "focus": "t"
+          },
+          {
+            "cam": "extreme",
+            "cue": "Ufaransa",
+            "focus": "k",
+            "mood": {
+              "k": "smug"
+            }
+          },
+          {
+            "cam": "insert",
+            "cue": "mkopo",
+            "focus": "dhahabu",
+            "shake": true
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Kumkopesha mfalme: ni nguvu au hatari? Andika, nifollow. Sehemu ya tatu: wanakamatwa!",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "face": "camera",
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "smug"
+          }
+        ],
+        "label": "Sehemu ya 3: kukamatwa",
+        "set": "tavern",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "s"
+          },
+          {
+            "cam": "medium",
+            "cue": "nifollow",
+            "do": {
+              "s": "wave"
+            },
+            "focus": "s"
+          },
+          {
+            "cam": "extreme",
+            "cue": "wanakamatwa",
+            "focus": "s",
+            "mood": {
+              "s": "scared"
+            }
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Templar: watawa maskini, taasisi tajiri.\nSehemu ya 2 kati ya 3.\nUnadhani kumkopesha mfalme ni nguvu au hatari?",
+    "hashtags": [
+      "#historia",
+      "#Tanzania",
+      "#Templar",
+      "#Ufaransa",
+      "#sirizadunia"
+    ],
+    "hook": "Waliapa kuwa maskini, lakini wafalme walienda kwao kukopa. Iliwezekanaje? 💰",
+    "ytDescription": "Sehemu ya 2 kati ya 3: benki ya watawa wa Templar, hazina za wafalme na mikopo kwa ufalme wa Ufaransa. Sehemu ya 3: kukamatwa kwao.",
+    "ytTags": [
+      "historia",
+      "Templar",
+      "benki ya watawa",
+      "siri za dunia",
+      "Kiswahili",
+      "Tanzania"
+    ],
+    "ytTitle": "Siri za Templar 2: Watawa maskini waliowakopesha wafalme"
+  },
+  "style": "cinematic",
+  "theme": "royal",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street-george"
+  }
+}
