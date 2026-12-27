@@ -2869,6 +2869,8 @@
       "hook": "The first webcam had one job: watch the coffee.",
       "id": "c0149",
       "job": "j1a2b6a76bde",
+      "makeTries": null,
+      "output": "projects/tech-12281930-the-first-webcam-watched/out/tech-12281930-the-first-webcam-watched.mp4",
       "planned": true,
       "project": "tech-12281930-the-first-webcam-watched",
       "slot": "19:30",
