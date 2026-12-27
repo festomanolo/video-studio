@@ -1,0 +1,583 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "Sweden's new warship sank on its first voyage, after a test of its balance had to be stopped. Have you ever stayed quiet when you should have spoken up? #vasa #vasamuseum #swedishhistory #shipwreck #hiddenhistory",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12282100-the-vasa-the-warship",
+  "mode": "trend",
+  "music": {
+    "query": "calm ocean ambient",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "Sweden's mighty new warship sailed about 1,300 metres, then sank.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "id": "sailor",
+            "look": "sailor",
+            "mood": "scared"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "sailor",
+            "id": "mate",
+            "look": "sailor",
+            "mood": "scared"
+          }
+        ],
+        "era": "medieval",
+        "label": "The Vasa",
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "sailor",
+            "shake": true
+          },
+          {
+            "cam": "establish",
+            "cue": "sailed"
+          },
+          {
+            "cam": "extreme",
+            "cue": "sank",
+            "focus": "mate",
+            "shake": true
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "This was the Vasa, built for King Gustav the Second Adolf.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "face": "right",
+            "id": "king",
+            "look": "king",
+            "mood": "smug"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "king",
+            "id": "guide",
+            "look": "traveller"
+          }
+        ],
+        "era": "medieval",
+        "label": "A Swedish warship",
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "Vasa",
+            "focus": "guide"
+          },
+          {
+            "cam": "low",
+            "cue": "King",
+            "do": {
+              "king": "cheer"
+            },
+            "focus": "king",
+            "mood": {
+              "king": "happy"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "On the tenth of August, 1628, it set off on its first voyage, in Stockholm.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              0.3,
+              0.1
+            ],
+            "id": "captain",
+            "look": "captain",
+            "mood": "happy"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 30,
+          "mood": "happy"
+        },
+        "era": "medieval",
+        "label": "Stockholm, 10 August 1628",
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "set",
+            "do": {
+              "captain": "wave"
+            },
+            "focus": "captain"
+          },
+          {
+            "cam": "establish",
+            "cue": "first"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Then gusts of wind tipped it over. Water poured in through the open gun ports, and down it went.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.7,
+              0.1
+            ],
+            "id": "sailor",
+            "look": "sailor",
+            "mood": "scared"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.8,
+              0.3
+            ],
+            "face": "sailor",
+            "id": "captain",
+            "look": "captain",
+            "mood": "scared"
+          }
+        ],
+        "era": "medieval",
+        "props": [
+          {
+            "at": [
+              0.1,
+              -0.7
+            ],
+            "id": "cannon",
+            "kind": "cannon"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "establish",
+            "shake": true
+          },
+          {
+            "cam": "close",
+            "cue": "tipped",
+            "focus": "sailor",
+            "shake": true
+          },
+          {
+            "cam": "insert",
+            "cue": "gun",
+            "focus": "cannon"
+          },
+          {
+            "cam": "top",
+            "cue": "down",
+            "do": {
+              "captain": "scared"
+            },
+            "shake": true
+          }
+        ],
+        "time": "grey",
+        "type": "toon",
+        "weather": "rain"
+      }
+    },
+    {
+      "say": "The problem? It was unstable: too heavy high up. About thirty people are thought to have died.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "sad"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "guide",
+            "id": "woman",
+            "look": "woman",
+            "mood": "sad"
+          }
+        ],
+        "era": "medieval",
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "guide"
+          },
+          {
+            "cam": "close",
+            "cue": "heavy",
+            "do": {
+              "guide": "point"
+            },
+            "focus": "guide"
+          },
+          {
+            "cam": "push",
+            "cue": "thirty",
+            "do": {
+              "guide": "idle"
+            },
+            "focus": "woman"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Here's the little-known part. Before the voyage, thirty men ran from side to side across the deck, to test its stability.",
+      "visual": {
+        "cast": [
+          {
+            "act": "run",
+            "at": [
+              -1.0,
+              0.1
+            ],
+            "id": "a",
+            "look": "sailor",
+            "to": [
+              0.3,
+              0.1
+            ]
+          },
+          {
+            "act": "run",
+            "at": [
+              -0.3,
+              0.6
+            ],
+            "id": "b",
+            "look": "sailor",
+            "to": [
+              1.0,
+              0.6
+            ]
+          },
+          {
+            "act": "look",
+            "at": [
+              0.9,
+              -0.7
+            ],
+            "id": "captain",
+            "look": "captain",
+            "mood": "calm"
+          }
+        ],
+        "era": "medieval",
+        "label": "Before the voyage",
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "captain"
+          },
+          {
+            "cam": "wide",
+            "cue": "thirty"
+          },
+          {
+            "cam": "top",
+            "cue": "across"
+          },
+          {
+            "cam": "extreme",
+            "cue": "test",
+            "focus": "captain",
+            "mood": {
+              "captain": "scared"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "The ship rolled so badly that the test was stopped. And still, it sailed.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.5,
+              0.1
+            ],
+            "id": "captain",
+            "look": "captain",
+            "mood": "scared"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "captain",
+            "id": "sailor",
+            "look": "sailor",
+            "mood": "scared"
+          }
+        ],
+        "era": "medieval",
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "establish",
+            "shake": true
+          },
+          {
+            "cam": "close",
+            "cue": "test",
+            "do": {
+              "captain": "point"
+            },
+            "focus": "captain"
+          },
+          {
+            "cam": "extreme",
+            "cue": "still",
+            "do": {
+              "captain": "idle",
+              "sailor": "look"
+            },
+            "focus": "sailor"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "An inquiry followed, but nobody was punished. In 1961 the ship was raised, remarkably well preserved.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "hold": "scroll",
+            "id": "judge",
+            "look": "scholar"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "judge",
+            "id": "captain",
+            "look": "captain",
+            "mood": "scared"
+          }
+        ],
+        "era": "medieval",
+        "label": "The inquiry",
+        "props": [
+          {
+            "at": [
+              0,
+              -4.5
+            ],
+            "id": "ship",
+            "kind": "ship",
+            "size": 0.55
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "nobody",
+            "focus": "captain",
+            "mood": {
+              "captain": "calm"
+            }
+          },
+          {
+            "cam": "medium",
+            "cue": "1961",
+            "do": {
+              "judge": "point"
+            },
+            "focus": "judge"
+          },
+          {
+            "cam": "insert",
+            "cue": "preserved",
+            "focus": "ship"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Now it's in Stockholm's Vasa Museum. So how often do people stay silent when the boss wants something done?",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.65,
+              0.4
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.2
+            ],
+            "face": "guide",
+            "id": "visitor",
+            "look": "woman"
+          }
+        ],
+        "era": "modern",
+        "label": "Vasa Museum, Stockholm",
+        "props": [
+          {
+            "at": [
+              0,
+              -4.0
+            ],
+            "id": "ship",
+            "kind": "ship",
+            "size": 0.65
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "insert",
+            "cue": "Vasa",
+            "focus": "ship"
+          },
+          {
+            "cam": "medium",
+            "cue": "how",
+            "do": {
+              "guide": "talk"
+            },
+            "focus": "guide",
+            "mood": {
+              "guide": "calm"
+            }
+          },
+          {
+            "cam": "push",
+            "cue": "silent",
+            "do": {
+              "visitor": "think"
+            },
+            "focus": "visitor"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Sweden's mighty Vasa made it about 1,300 metres before sinking.\nThe test meant to check its balance had already been stopped.\nHave you ever stayed quiet because the boss wanted something done?",
+    "hashtags": [
+      "#vasa",
+      "#vasamuseum",
+      "#swedishhistory",
+      "#shipwreck",
+      "#hiddenhistory"
+    ],
+    "hook": "This warship's balance test had to be stopped before its first voyage. It sailed anyway.",
+    "ytDescription": "In 1628 the Swedish warship Vasa sank about 1,300 metres into its first voyage, after a stability test had been stopped. Follow for more Hidden History.",
+    "ytTags": [
+      "vasa ship",
+      "vasa museum",
+      "swedish history",
+      "shipwreck",
+      "gustav ii adolf",
+      "stockholm 1628",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "The Warship That Sank on Its First Voyage: The Vasa, 1628"
+  },
+  "style": "cinematic",
+  "theme": "blueprint",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
