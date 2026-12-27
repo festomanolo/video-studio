@@ -1,0 +1,117 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "ocean waves",
+  "caption": "Five oceans, counted down to the biggest. Did you know the smallest? #oceans #geography #pacificocean #arcticocean #earthfacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12291200-top-biggest-oceans-on",
+  "mode": "trend",
+  "music": {
+    "query": "ocean ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Earth has five oceans. Can you name the smallest?",
+      "visual": {
+        "bgQuery": "ocean waves",
+        "emoji": "🌊",
+        "text": "Can you name the SMALLEST ocean?",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "It's the Arctic, number five. It sits around the North Pole, and much of it is covered by sea ice.",
+      "visual": {
+        "imageQuery": "Arctic Ocean sea ice",
+        "rank": 5,
+        "title": "Arctic Ocean",
+        "type": "list"
+      }
+    },
+    {
+      "say": "Now go to the other end of the planet. Number four, the Southern Ocean, surrounds Antarctica.",
+      "visual": {
+        "imageQuery": "Southern Ocean Antarctica iceberg",
+        "rank": 4,
+        "title": "Southern Ocean",
+        "type": "list"
+      }
+    },
+    {
+      "say": "Number three touches Africa, Asia and Australia. That's the Indian Ocean.",
+      "visual": {
+        "imageQuery": "Indian Ocean coast",
+        "rank": 3,
+        "title": "Indian Ocean",
+        "type": "list"
+      }
+    },
+    {
+      "say": "On one side, the Americas. On the other, Europe and Africa. Between them lies number two, the Atlantic.",
+      "visual": {
+        "imageQuery": "Atlantic Ocean waves",
+        "rank": 2,
+        "title": "Atlantic Ocean",
+        "type": "list"
+      }
+    },
+    {
+      "say": "One ocean left. So how big can it be? Picture all the land on Earth, pushed together.",
+      "visual": {
+        "bgQuery": "Earth from space",
+        "label": "ONE LEFT",
+        "text": "Bigger than ALL the land?",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "The Pacific is bigger than that. Every piece of land combined still can't match it.",
+      "visual": {
+        "imageQuery": "Pacific Ocean from space",
+        "rank": 1,
+        "title": "Pacific Ocean",
+        "type": "list"
+      }
+    },
+    {
+      "say": "So, did you know the smallest was the Arctic? Tell us in the comments.",
+      "visual": {
+        "bgQuery": "Arctic sea ice",
+        "cta": "Tell us in the comments 👇",
+        "title": "Did you know the smallest?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "We count down until one ocean beats all the land on Earth.\nDid you name the smallest before the reveal?",
+    "hashtags": [
+      "#oceans",
+      "#geography",
+      "#pacificocean",
+      "#arcticocean",
+      "#earthfacts"
+    ],
+    "hook": "Earth has five oceans. Can you name the smallest one?",
+    "ytDescription": "Earth's five oceans, counted down from the smallest to the giant at number one. Watch another top five next and test what you know.",
+    "ytTags": [
+      "biggest oceans",
+      "top 5 oceans",
+      "five oceans",
+      "pacific ocean",
+      "arctic ocean",
+      "southern ocean",
+      "geography facts"
+    ],
+    "ytTitle": "Top 5 Biggest Oceans: Can You Name the Smallest?"
+  },
+  "style": "bold",
+  "theme": "ocean",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
