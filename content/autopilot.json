@@ -1,6 +1,7 @@
 {
   "agent": "claude",
   "enabled": true,
+  "end": "09:00",
   "minutes": {
     "cinematic-natural": [
       138.2,
