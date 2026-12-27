@@ -43,7 +43,7 @@
       "id": "youtube-faceless",
       "integration": "cmwwrrd0q0001tlcjj5nbljew",
       "kind": "schedule",
-      "local": "20:30 local, weekday",
+      "local": "18:00 local, weekday",
       "platform": "youtube",
       "result": [
         {
