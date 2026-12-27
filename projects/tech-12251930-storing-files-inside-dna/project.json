@@ -13,6 +13,7 @@
       "say": "One day your photos could be stored inside DNA.",
       "visual": {
         "bgQuery": "DNA model",
+        "hostClip": "assets/avatar-video/gemini/tech-12251930-storing-files-inside-dna/hook.mp4",
         "kicker": "THE FUTURE OF STORAGE",
         "subtitle": "It sounds impossible. It isn't.",
         "title": "Your Photos Inside DNA",
