@@ -2293,10 +2293,10 @@
       "output": "projects/tech-12251930-storing-files-inside-dna/out/tech-12251930-storing-files-inside-dna.mp4",
       "planned": true,
       "project": "tech-12251930-storing-files-inside-dna",
-      "resume": true,
-      "retryAfter": 1798322400.0,
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
-      "status": "making",
+      "status": "ready",
       "topic": "Storing files inside DNA",
       "tries": 0
     },
