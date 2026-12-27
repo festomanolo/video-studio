@@ -2854,10 +2854,13 @@
     {
       "channel": "tech",
       "date": "2026-12-28",
+      "engine": "studio",
+      "error": null,
       "facts": "At the University of Cambridge computer laboratory, researchers pointed a camera at a shared coffee pot in 1991, so they could check from their desks whether there was coffee and avoid a wasted walk. At first it worked only on the local network. In 1993 it was put on the World Wide Web and people around the world watched it. It was switched off in 2001. It is known as the Trojan Room coffee pot and is widely called the first webcam. Inspiring idea: solving a tiny everyday problem can start something huge.",
       "format": "history of tech",
       "hook": "The first webcam had one job: watch the coffee.",
       "id": "c0149",
+      "job": "j1a2b6a76bde",
       "planned": true,
       "slot": "19:30",
       "status": "planned",
