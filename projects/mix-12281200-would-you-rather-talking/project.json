@@ -1,0 +1,107 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "pets in garden",
+  "caption": "Talking animals sound great, until they start talking. Dog or cat? #wouldyourather #talkinganimals #dogsandcats #thisorthat",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12281200-would-you-rather-talking",
+  "mode": "trend",
+  "music": {
+    "query": "playful upbeat ukulele instrumental",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Would you rather your dog could talk, or your cat?",
+      "visual": {
+        "bgQuery": "dog and cat",
+        "emoji": "🐶",
+        "text": "TALKING DOG OR CAT?",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Careful. Once an animal starts talking, you can't switch it off.",
+      "visual": {
+        "bgQuery": "puppy face",
+        "label": "TALKING ANIMALS EDITION",
+        "text": "Every voice has a catch",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Your dog says it loves you, then describes every smell on the walk. Your cat finally answers, mostly to criticise your outfit.",
+      "visual": {
+        "a": "Dog that reports every smell",
+        "b": "Cat that judges your outfit",
+        "bgQuery": "cat staring",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Need someone to talk to? A parrot gives brilliant advice, but repeats your secrets at dinner. A goldfish keeps them all, then asks you to sing.",
+      "visual": {
+        "a": "Wise parrot that repeats secrets",
+        "b": "Loyal goldfish that wants songs",
+        "bgQuery": "parrot",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Or maybe you just need help. A squirrel finds your lost keys, but charges a snack. A crow remembers what you forgot, and shouts it across the street.",
+      "visual": {
+        "a": "Squirrel finds keys for snacks",
+        "b": "Crow shouts your reminders",
+        "bgQuery": "squirrel eating",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "Time to head home. A horse gives you free rides but never stops chatting. A tortoise tells the greatest story ever, one word at a time.",
+      "visual": {
+        "a": "Free rides, nonstop chatter",
+        "b": "Great story, very slow teller",
+        "bgQuery": "tortoise",
+        "type": "wyr"
+      }
+    },
+    {
+      "say": "So who gets a voice? Comment your picks. But choose carefully between the dog and the cat. They both heard that.",
+      "visual": {
+        "bgQuery": "dog and cat",
+        "cta": "Comment your four picks 👇",
+        "title": "WHO GETS A VOICE?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "One reports every smell. The other has opinions about your outfit.\nWhich one gets a voice in your house: the dog or the cat?",
+    "hashtags": [
+      "#wouldyourather",
+      "#talkinganimals",
+      "#dogsandcats",
+      "#petquestions",
+      "#thisorthat"
+    ],
+    "hook": "Your dog or your cat can talk. Pick carefully, because there's a catch.",
+    "ytDescription": "Would you rather your dog could talk, or your cat? Comment your four picks, then watch our other would you rather videos next.",
+    "ytTags": [
+      "would you rather",
+      "talking animals",
+      "dog or cat",
+      "this or that",
+      "fun questions"
+    ],
+    "ytTitle": "Would You Rather: Talking Animals (Every Pick Has a Catch)"
+  },
+  "style": "bold",
+  "template": "wyr",
+  "theme": "aurora",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
