@@ -2845,8 +2845,10 @@
       "id": "c0148",
       "job": "j1a2b6477c94",
       "planned": true,
+      "project": "tech-12280730-how-solar-panel-turns",
+      "retryAfter": 1798352789.587603,
       "slot": "07:30",
-      "status": "planned",
+      "status": "making",
       "topic": "How a solar panel turns sunshine into electricity"
     },
     {
