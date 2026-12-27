@@ -12,5 +12,105 @@
   "nextAttempt": 0,
   "publishedAt": 1798370235.069178,
   "queuedAt": 1798370149.159732,
-  "status": "pending"
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "This warship's balance test had to be stopped before its first voyage. It sailed anyway.\n\nSweden's mighty Vasa made it about 1,300 metres before sinking. The test meant to check its balance had already been stopped. Have you ever stayed quiet because the boss wanted something done?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#vasa #vasamuseum #swedishhistory #shipwreck #hiddenhistory\n\nCredits:\nmusic \"Calm Ocean Breeze Simulation\" by ALLANZ10D (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/ALLANZ10D/sounds/235428",
+      "channel": "florah_vista",
+      "date": "2026-12-29T16:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmy5r7dkd00069kc4ikv91d00"
+        }
+      ],
+      "scheduledAt": 1798370234.662432,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "In 1628 the Swedish warship Vasa sank about 1,300 metres into its first voyage, after a stability test had been stopped. Follow for more Hidden History.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#vasa #vasamuseum #swedishhistory #shipwreck #hiddenhistory #Shorts\n\nCredits:\nmusic \"Calm Ocean Breeze Simulation\" by ALLANZ10D (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/ALLANZ10D/sounds/235428",
+      "channel": "@the-templars",
+      "date": "2026-12-28T17:45:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "20:45 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmy5r7e4200079kc4wc4gndm3"
+        }
+      ],
+      "scheduledAt": 1798370235.069104,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "vasa ship",
+            "value": "vasa ship"
+          },
+          {
+            "label": "vasa museum",
+            "value": "vasa museum"
+          },
+          {
+            "label": "swedish history",
+            "value": "swedish history"
+          },
+          {
+            "label": "shipwreck",
+            "value": "shipwreck"
+          },
+          {
+            "label": "gustav ii adolf",
+            "value": "gustav ii adolf"
+          },
+          {
+            "label": "stockholm 1628",
+            "value": "stockholm 1628"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "vasa",
+            "value": "vasa"
+          },
+          {
+            "label": "vasamuseum",
+            "value": "vasamuseum"
+          },
+          {
+            "label": "swedishhistory",
+            "value": "swedishhistory"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "The Warship That Sank on Its First Voyage: The Vasa, 1628 #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
 }
