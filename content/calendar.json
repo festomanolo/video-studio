@@ -2680,6 +2680,8 @@
     {
       "channel": "street",
       "date": "2026-12-28",
+      "engine": "studio",
+      "error": null,
       "facts": "Mkwawa led the Hehe of Iringa, based at Kalenga. On 17 August 1891 his warriors defeated a German force at Lugalo. The Germans took his fort at Kalenga on 30 October 1894. He kept resisting until 19 June 1898, when, surrounded, he chose death over capture. His skull was taken to Germany. The Treaty of Versailles (1919) named the skull and demanded its return. It was found in a museum in Bremen and returned in 1954; it is in the museum at Kalenga.",
       "format": "machifu",
       "hook": "Fuvu la Mtanzania mmoja liliandikwa ndani ya mkataba uliomaliza Vita Kuu ya Kwanza.",
