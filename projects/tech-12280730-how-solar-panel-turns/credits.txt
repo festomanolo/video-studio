@@ -5,3 +5,4 @@ image "Night Sky from Hawai‘i and Chile (iotw2225c)" by NOIRLab/NSF/AURA/ P. H
 image "Several marbles" by Conrad 7 (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Several_marbles.jpg
 image "Central inverter cutout" by SayCheeeeeese (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Central_inverter_cutout.jpg
 image "Wheat Stack under a Cloudy Sky - Vincent Van Gogh" by GoldenArtists (Public domain) https://commons.wikimedia.org/wiki/File:Wheat_Stack_under_a_Cloudy_Sky_-_Vincent_Van_Gogh.jpg
+image "ISS. Sunrise Through the Solar Arrays" by NASA (Public domain) https://commons.wikimedia.org/wiki/File:ISS._Sunrise_Through_the_Solar_Arrays.jpg
