@@ -1,0 +1,319 @@
+{
+  "caption": "A spaceship can sail using nothing but sunlight. #solarsail #space #futuretech #sciencefacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12291930-solar-sails-spaceships-pushed",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient space wonder",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "A spaceship can sail using nothing but sunlight.",
+      "visual": {
+        "bgQuery": "solar sail",
+        "kicker": "THE FUTURE OF TRAVEL",
+        "subtitle": "A spaceship pushed by light",
+        "title": "Sailing On Sunlight",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Here's the secret: light carries a very tiny push.",
+      "visual": {
+        "kicker": "THE SECRET",
+        "preset": "orbit",
+        "subtitle": "Very gently",
+        "title": "Light Can Push",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Picture a boat's sail, thin and shiny, catching light instead of wind.",
+      "visual": {
+        "bgQuery": "sailboat",
+        "nodes": [
+          {
+            "cue": "Picture",
+            "id": "sun",
+            "label": "Sunlight",
+            "sub": "instead of wind"
+          },
+          {
+            "cue": "thin",
+            "id": "sail",
+            "label": "Shiny Sail",
+            "sub": "very thin"
+          },
+          {
+            "cue": "catching",
+            "id": "ship",
+            "label": "A Push",
+            "sub": "for the spaceship"
+          }
+        ],
+        "title": "A Solar Sail",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "And for that push, it needs no fuel at all.",
+      "visual": {
+        "bgQuery": "sunrise from space",
+        "items": [
+          {
+            "cue": "push",
+            "icon": "☀️",
+            "text": "Light does the pushing"
+          },
+          {
+            "cue": "fuel",
+            "icon": "⛽",
+            "text": "No fuel needed for it"
+          }
+        ],
+        "title": "No Fuel For This Push",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "The push is weak, but it keeps going, so speed slowly builds.",
+      "visual": {
+        "bgQuery": "starry sky",
+        "nodes": [
+          {
+            "cue": "weak",
+            "id": "weak",
+            "label": "Weak Push"
+          },
+          {
+            "cue": "keeps",
+            "id": "on",
+            "label": "Keeps Going"
+          },
+          {
+            "cue": "speed",
+            "id": "speed",
+            "label": "Speed Builds",
+            "sub": "slowly"
+          }
+        ],
+        "title": "Slow And Steady",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Does it work? In 2010, Japan launched Ikaros, which first showed it between planets.",
+      "visual": {
+        "bgQuery": "IKAROS solar sail",
+        "items": [
+          {
+            "cue": "Japan",
+            "icon": "🚀",
+            "text": "Japan's IKAROS"
+          },
+          {
+            "cue": "launched",
+            "icon": "📅",
+            "text": "Launched in 2010"
+          },
+          {
+            "cue": "first",
+            "icon": "🪐",
+            "text": "First solar sailing between planets"
+          }
+        ],
+        "title": "Does It Work?",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "In 2019, The Planetary Society's LightSail 2 used sunlight to change its path around Earth.",
+      "visual": {
+        "bgQuery": "Earth from orbit",
+        "label": "square metres of sail",
+        "sub": "LightSail 2 changed its orbit with sunlight",
+        "type": "stat",
+        "value": "32"
+      }
+    },
+    {
+      "say": "Small pushes that never stop can take you far. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "Milky Way",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Small Pushes Go Far",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "A thin, shiny sheet catches the tiny push of sunlight.\nThe push is weak, but it keeps going, so speed slowly builds.\nWhere would you sail first?",
+    "card": {
+      "bottom": "Small pushes that never stop can take you very far.",
+      "top": "A spaceship that sails on nothing but sunlight"
+    },
+    "hashtags": [
+      "#solarsail",
+      "#spaceexploration",
+      "#futuretech",
+      "#spacescience",
+      "#sciencefacts"
+    ],
+    "hook": "This spaceship has a sail, but it isn't waiting for any wind.",
+    "ytDescription": "How a very thin, shiny sail lets a spacecraft use the tiny push of light, with no fuel for that push. Follow for the magic hiding in your everyday tech.",
+    "ytTags": [
+      "solar sail",
+      "IKAROS",
+      "LightSail 2",
+      "space technology",
+      "how solar sails work"
+    ],
+    "ytTitle": "This Spaceship Sails Using Nothing But Sunlight"
+  },
+  "style": "glow",
+  "theme": "night",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Chombo cha angani kinaweza kusafiri kwa mwanga wa jua tu.",
+          "visual": {
+            "kicker": "SAFARI ZA KESHO",
+            "subtitle": "Chombo cha angani kinachosukumwa na mwanga",
+            "title": "Kusafiri Kwa Mwanga Wa Jua"
+          }
+        },
+        {
+          "say": "Siri ni hii: mwanga una msukumo mdogo sana.",
+          "visual": {
+            "kicker": "SIRI YENYEWE",
+            "subtitle": "Kwa upole sana",
+            "title": "Mwanga Unasukuma"
+          }
+        },
+        {
+          "say": "Fikiria tanga la mashua, jembamba na linalong'aa, linalonasa mwanga badala ya upepo.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Fikiria",
+                "id": "sun",
+                "label": "Mwanga Wa Jua",
+                "sub": "badala ya upepo"
+              },
+              {
+                "cue": "jembamba",
+                "id": "sail",
+                "label": "Tanga Linalong'aa",
+                "sub": "jembamba sana"
+              },
+              {
+                "cue": "linalonasa",
+                "id": "ship",
+                "label": "Msukumo",
+                "sub": "kwa chombo"
+              }
+            ],
+            "title": "Tanga La Jua"
+          }
+        },
+        {
+          "say": "Na ili kupata msukumo huo, chombo hakihitaji mafuta hata kidogo.",
+          "visual": {
+            "items": [
+              {
+                "cue": "msukumo",
+                "icon": "☀️",
+                "text": "Mwanga ndio unaosukuma"
+              },
+              {
+                "cue": "mafuta",
+                "icon": "⛽",
+                "text": "Hakuna mafuta yanayohitajika"
+              }
+            ],
+            "title": "Msukumo Bila Mafuta"
+          }
+        },
+        {
+          "say": "Msukumo ni hafifu, lakini hauachi, kwa hiyo kasi inaongezeka taratibu.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "hafifu",
+                "id": "weak",
+                "label": "Msukumo Hafifu"
+              },
+              {
+                "cue": "hauachi",
+                "id": "on",
+                "label": "Hauachi"
+              },
+              {
+                "cue": "kasi",
+                "id": "speed",
+                "label": "Kasi Inaongezeka",
+                "sub": "taratibu"
+              }
+            ],
+            "title": "Polepole Bila Kuacha"
+          }
+        },
+        {
+          "say": "Je, inafanya kazi? Mwaka elfu mbili na kumi, Japani ilirusha Ikaros, chombo cha kwanza kuonyesha hili kati ya sayari.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Japani",
+                "icon": "🚀",
+                "text": "IKAROS ya Japani"
+              },
+              {
+                "cue": "ilirusha",
+                "icon": "📅",
+                "text": "Ilirushwa mwaka 2010"
+              },
+              {
+                "cue": "kwanza",
+                "icon": "🪐",
+                "text": "Cha kwanza kusafiri hivi kati ya sayari"
+              }
+            ],
+            "title": "Je, Inafanya Kazi?"
+          }
+        },
+        {
+          "say": "Mwaka elfu mbili na kumi na tisa, LightSail mbili ya The Planetary Society ilitumia mwanga wa jua kubadili njia yake kuzunguka Dunia.",
+          "visual": {
+            "label": "mita za mraba za tanga",
+            "sub": "LightSail 2 ilibadili njia yake kwa mwanga wa jua"
+          }
+        },
+        {
+          "say": "Misukumo midogo isiyokoma inaweza kukufikisha mbali. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Kidogo Kidogo, Mbali"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Tanga jembamba linalong'aa linanasa msukumo mdogo wa mwanga wa jua.\nMsukumo ni hafifu, lakini hauachi, kwa hiyo kasi inaongezeka taratibu.\nUngekuwa na tanga hili, ungeenda wapi kwanza?",
+        "hashtags": [
+          "#anga",
+          "#teknolojia",
+          "#sayansi",
+          "#maajabu",
+          "#jifunze"
+        ],
+        "hook": "Chombo hiki cha angani kina tanga, lakini hakisubiri upepo wowote."
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
