@@ -1,0 +1,299 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-12282030-fuvu-la-mtwa-mkwawa",
+  "mode": "trend",
+  "music": {
+    "query": "id:599edeaf-0e13-4d0b-aa5d-f2dd0293c2d9",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Mkataba wa kumaliza Vita Kuu ulidai fuvu la Mtanzania!",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -1.1,
+              -0.7
+            ],
+            "face": "m",
+            "hold": "scroll",
+            "id": "g",
+            "look": "gentleman"
+          },
+          {
+            "act": "scared",
+            "at": [
+              1.1,
+              -0.7
+            ],
+            "face": "g",
+            "id": "m",
+            "look": "officer"
+          }
+        ],
+        "era": "modern",
+        "label": "Versailles, 1919",
+        "props": [
+          {
+            "at": [
+              0,
+              0.1
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              0.1
+            ],
+            "kind": "skull",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "skull",
+            "shake": true
+          },
+          {
+            "cam": "close",
+            "cue": "kumaliza",
+            "focus": "g"
+          },
+          {
+            "cam": "insert",
+            "cue": "fuvu",
+            "focus": "skull",
+            "shake": true
+          }
+        ],
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mkataba mkubwa namna ile unataja kichwa cha mtu mmoja? Alifanya nini?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.8,
+              0
+            ],
+            "face": "m",
+            "hold": "scroll",
+            "id": "g",
+            "look": "gentleman"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.8,
+              0
+            ],
+            "face": "g",
+            "id": "m",
+            "look": "officer"
+          }
+        ],
+        "era": "modern",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "id": "barua",
+            "kind": "letter",
+            "y": 0.85
+          },
+          {
+            "at": [
+              1.7,
+              -1.4
+            ],
+            "kind": "globe"
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "kichwa",
+            "focus": "barua"
+          },
+          {
+            "cam": "close",
+            "cue": "Alifanya",
+            "focus": "m",
+            "mood": {
+              "m": "scared"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, mwaka 1891. Mtwa Mkwawa anaongoza Wahehe wa Iringa, makao Kalenga.",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "spear",
+            "id": "mk",
+            "look": "chief",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 28,
+          "hold": "spear",
+          "holdShare": 0.6,
+          "look": "warrior"
+        },
+        "label": "Kalenga, Iringa",
+        "photo": {
+          "caption": "Mchoro: ramani ya Kalenga, 1894",
+          "commons": "File:Iringa - Kalenga 1894.png",
+          "cue": "Iringa"
+        },
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "low",
+            "cue": "Mtwa",
+            "focus": "mk"
+          },
+          {
+            "cam": "wide",
+            "cue": "makao"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Agosti hiyo, pale Lugalo, mashujaa wake wakalishinda jeshi la Wajerumani!",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.7,
+              0.3
+            ],
+            "face": "right",
+            "id": "o",
+            "look": "officer",
+            "to": [
+              0.2,
+              0.3
+            ]
+          },
+          {
+            "act": "fight",
+            "at": [
+              1.1,
+              1.0
+            ],
+            "face": "o",
+            "hold": "spear",
+            "id": "w",
+            "look": "warrior"
+          }
+        ],
+        "crowd": {
+          "act": "run",
+          "count": 34,
+          "face": "left",
+          "hold": "spear",
+          "holdShare": 0.5,
+          "look": "warrior"
+        },
+        "label": "Lugalo, 17 Agosti 1891",
+        "photo": {
+          "caption": "Picha: mnara wa Wajerumani, Lugalo",
+          "commons": "File:Lugalo German Monument.jpg",
+          "cue": "Lugalo"
+        },
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "track",
+            "focus": "o"
+          },
+          {
+            "cam": "close",
+            "cue": "mashujaa",
+            "do": {
+              "o": "scared"
+            },
+            "focus": "w",
+            "shake": true
+          },
+          {
+            "cam": "top",
+            "cue": "jeshi"
+          }
+        ],
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mwaka 1894 wakaiteka ngome ya Kalenga. Lakini hapa ndipo penyewe: Mkwawa hakusalimu amri!",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -1.1,
+              -0.4
+            ],
+            "face": "right",
+            "id": "o",
+            "look": "officer"
+          },
+          {
+            "act": "angry",
+            "at": [
+              -0.1,
+              1.0
+            ],
+            "face": 0,
+            "hold": "spear",
+            "id": "mk",
+            "look": "chief"
+          }
