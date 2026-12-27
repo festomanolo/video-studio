@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "f7acc617-049d-444d-9659-55e955c5eb83",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/fXfBAWS7hG.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "ea43c4e4-a4c6-4ce4-807f-2cf8b14bfe45",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/9RVWkq83zn.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798362494.608502,
+  "queuedAt": 1798362431.058018,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "A flat sheet with no moving parts can power your home. So what is happening inside it?\n\nLight knocks electrons loose, a built-in push sends them one way, and that flow is electricity. What would you power first with sunshine?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#solarpanel #solarenergy #howitworks #cleanenergy #EverydayTechMagic\n\nCredits:\nimage \"Close-up of a polycrystalline solar PV panel\" by Guilhem Vellut (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Close-up_of_a_polycrystalline_solar_PV_panel.jpg\nimage \"Rooftop Solar Panels 3KW\" by Dr. Chinchu C. (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Rooftop_Solar_Panels_3KW.jpg\nimage \"Hexagon solar cells\" by Wikideas1 (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Hexagon_solar_cells.webp\nimage \"Night Sky from Hawai‘i and Chile (iotw2225c)\" by NOIRLab/NSF/AURA/ P. Horálek (Institute of Physics in Opava), T. Slovinský (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Night_Sky_from_Hawai%E2%80%98i_and_Chile_(iotw2225c).jpg\nimage \"Several marbles\" by Conrad 7 (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Several_marbles.jpg\nimage \"Central inverter cutout\" by SayCheeeeeese (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Central_inverter_cutout.jpg\nimage \"Wheat Stack under a Cloudy Sky - Vincent Van Gogh\" by GoldenArtists (Public domain) https://commons.wikimedia.org/wiki/File:Wheat_Stack_under_a_Cloudy_Sky_-_Vincent_Van_Gogh.jpg\nimage \"ISS. Sunrise Through the Solar Arrays\" by NASA (Public domain) https://commons.wikimedia.org/wiki/File:ISS._Sunrise_Through_the_Solar_Arrays.jpg",
+      "channel": "_festomanolo",
+      "date": "2026-12-29T16:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmy5mlh8c00039kc4eqtzqiqi"
+        }
+      ],
+      "scheduledAt": 1798362494.608463,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
