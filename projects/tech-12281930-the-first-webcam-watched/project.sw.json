@@ -1,0 +1,144 @@
+{
+  "caption": "The first webcam had one job: watch the coffee. #webcam #techhistory #coffee #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12281930-the-first-webcam-watched-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "light acoustic morning",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Webcam ya kwanza ilikuwa na kazi moja: kuangalia kahawa.",
+      "visual": {
+        "bgQuery": "coffee pot",
+        "kicker": "WEBCAM YA KWANZA",
+        "title": "Kazi Yake: Kuangalia Kahawa",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Mwaka tisini na moja, watafiti wa kompyuta Chuo Kikuu cha Cambridge walishiriki birika moja la kahawa.",
+      "visual": {
+        "bgQuery": "Cambridge University",
+        "label": "birika moja la kahawa kwa wote",
+        "sub": "Maabara ya kompyuta, Chuo Kikuu cha Cambridge",
+        "type": "stat",
+        "value": "1991"
+      }
+    },
+    {
+      "say": "Fikiria unatembea kwenda kuchukua kikombe, unakuta birika ni tupu.",
+      "visual": {
+        "bgQuery": "empty coffee cup",
+        "items": [
+          {
+            "cue": "unatembea",
+            "icon": "🚶",
+            "text": "Unaacha meza yako"
+          },
+          {
+            "cue": "kikombe",
+            "icon": "☕",
+            "text": "Unataka kikombe"
+          },
+          {
+            "cue": "tupu",
+            "icon": "😩",
+            "text": "Birika ni tupu"
+          }
+        ],
+        "title": "Safari Ya Bure",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Basi wakaelekeza kamera kwenye birika, wakawa wanaangalia wakiwa mezani kwao.",
+      "visual": {
+        "bgQuery": "office desk computer",
+        "nodes": [
+          {
+            "cue": "wakaelekeza",
+            "id": "pot",
+            "label": "Birika La Kahawa",
+            "sub": "lina kitu au tupu?"
+          },
+          {
+            "cue": "kamera",
+            "id": "cam",
+            "label": "Kamera",
+            "sub": "inaliangalia"
+          },
+          {
+            "cue": "mezani",
+            "id": "desk",
+            "label": "Meza Yako",
+            "sub": "angalia kwanza"
+          }
+        ],
+        "title": "Angalia Kwanza, Ndipo Utembee",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Ilikuwa kama dirisha dogo la kuchungulia chumba cha kahawa. Kisha likapanuka.",
+      "visual": {
+        "bgQuery": "small window",
+        "kicker": "MWANZONI, KOMPYUTA ZA KARIBU TU",
+        "subtitle": "Nani mwingine angetaka kuchungulia?",
+        "title": "Dirisha Dogo",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Mwaka tisini na tatu kamera hiyo iliwekwa kwenye intaneti. Watu duniani kote wakaitazama.",
+      "visual": {
+        "kicker": "1993: WORLD WIDE WEB",
+        "preset": "globe",
+        "subtitle": "Birika la kahawa, linaonekana kutoka mbali",
+        "title": "Dunia Ikatazama",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Kamera ya birika hilo maarufu la Trojan Room ilizimwa mwaka elfu mbili na moja.",
+      "visual": {
+        "bgQuery": "coffee maker",
+        "label": "kamera inazimwa",
+        "sub": "Birika la Trojan Room: wengi huiita webcam ya kwanza",
+        "type": "stat",
+        "value": "2001"
+      }
+    },
+    {
+      "say": "Tatizo dogo linaweza kuanzisha jambo kubwa. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "video call laptop",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Tatizo Dogo Huanzisha Makubwa",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Ili asitembee bure na kukuta birika tupu.\nBaadaye ikawekwa mtandaoni, na watu duniani kote wakaitazama.\nWewe ungeelekeza kamera kwenye tatizo gani dogo la kila siku?",
+    "hashtags": [
+      "#webcam",
+      "#historiayateknolojia",
+      "#teknolojia",
+      "#kahawa",
+      "#intaneti"
+    ],
+    "hook": "Webcam ya kwanza ilikuwa na kazi moja: kuangalia kahawa. Kwa nini mtu ahitaji hivyo?"
+  },
+  "style": "editorial",
+  "theme": "wall",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "timesteps": 10
+  }
+}
