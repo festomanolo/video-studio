@@ -1,0 +1,330 @@
+{
+  "caption": "Your favorite song starts with something shaking. #speaker #howitworks #soundscience #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12290730-how-speaker-turns-electricity",
+  "mode": "explainer",
+  "music": {
+    "query": "warm upbeat funk instrumental",
+    "volume": 0.07
+  },
+  "scenes": [
+    {
+      "say": "Every song from your speaker is just something shaking.",
+      "visual": {
+        "bgQuery": "loudspeaker",
+        "kicker": "INSIDE YOUR SPEAKER",
+        "subtitle": "But what shakes it?",
+        "title": "Music Is Just Shaking",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Inside a typical speaker, a coil of wire on a cone meets a magnet.",
+      "visual": {
+        "bgQuery": "loudspeaker cone",
+        "edges": [
+          [
+            "coil",
+            "cone"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "coil",
+            "id": "coil",
+            "label": "Wire Coil",
+            "sub": "fixed to the cone"
+          },
+          {
+            "cue": "cone",
+            "id": "cone",
+            "label": "Cone",
+            "sub": "the part that moves"
+          },
+          {
+            "cue": "magnet",
+            "id": "magnet",
+            "label": "Magnet",
+            "sub": "right beside the coil"
+          }
+        ],
+        "title": "Three Key Parts",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Your song flows into that coil as electricity, changing many times a second.",
+      "visual": {
+        "imageQuery": "loudspeaker voice coil",
+        "kicker": "THE SIGNAL",
+        "preset": "hero",
+        "subtitle": "Changing many times a second",
+        "title": "An Electric Song",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "So the magnet pushes and pulls, and the cone moves back and forth.",
+      "visual": {
+        "bgQuery": "speaker magnet",
+        "items": [
+          {
+            "cue": "pushes",
+            "icon": "➡️",
+            "text": "Magnet pushes the coil"
+          },
+          {
+            "cue": "pulls",
+            "icon": "⬅️",
+            "text": "Magnet pulls the coil"
+          },
+          {
+            "cue": "cone",
+            "icon": "🔊",
+            "text": "Cone moves back and forth"
+          }
+        ],
+        "title": "Now It Moves",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Like a hand fan, the cone pushes air, and you hear those waves.",
+      "visual": {
+        "bgQuery": "hand fan",
+        "nodes": [
+          {
+            "cue": "cone",
+            "id": "cone",
+            "label": "Cone",
+            "sub": "works like a hand fan"
+          },
+          {
+            "cue": "air",
+            "id": "air",
+            "label": "Air Waves",
+            "sub": "pushed outward"
+          },
+          {
+            "cue": "hear",
+            "id": "ear",
+            "label": "Your Ears",
+            "sub": "hear it as sound"
+          }
+        ],
+        "title": "Like A Hand Fan",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Shake faster and the note goes higher. Move further and it gets louder.",
+      "visual": {
+        "bgQuery": "sound equalizer",
+        "items": [
+          {
+            "cue": "faster",
+            "icon": "🎵",
+            "text": "Faster shaking: higher note"
+          },
+          {
+            "cue": "further",
+            "icon": "📢",
+            "text": "Bigger movement: louder sound"
+          }
+        ],
+        "title": "Two Simple Rules",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "The A note often used for tuning is 440 shakes every second!",
+      "visual": {
+        "bgQuery": "tuning fork",
+        "label": "shakes every second",
+        "sub": "The A note used for tuning",
+        "type": "stat",
+        "value": "440"
+      }
+    },
+    {
+      "say": "Tiny shakes can carry your favorite song. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "listening to music",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Shaking Becomes Music",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "A changing electric signal and a magnet move a coil and cone, and the cone pushes air into sound.\nWhat song would you play first on a great speaker?",
+    "card": {
+      "bottom": "A magnet moves a coil and cone, and the cone pushes air into sound.",
+      "top": "Every song from your speaker is just something shaking"
+    },
+    "hashtags": [
+      "#speaker",
+      "#howitworks",
+      "#soundscience",
+      "#everydaytech",
+      "#techexplained"
+    ],
+    "hook": "Every song from your speaker is just something shaking. So what is doing the shaking?",
+    "ytDescription": "An electric signal in a coil of wire lets a magnet push and pull a speaker cone, and the moving cone makes the sound you hear. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "how speakers work",
+      "how does a speaker make sound",
+      "sound explained",
+      "magnet and coil",
+      "tech for beginners"
+    ],
+    "ytTitle": "Your Music Is Just Shaking: How Does a Speaker Work?"
+  },
+  "style": "bold",
+  "theme": "sunset",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Kila wimbo kutoka kwenye spika yako ni kitu kinachotikisika tu.",
+          "visual": {
+            "kicker": "NDANI YA SPIKA YAKO",
+            "subtitle": "Ni nini kinaitikisa?",
+            "title": "Muziki Ni Mitikisiko Tu"
+          }
+        },
+        {
+          "say": "Ndani ya spika ya kawaida, koili ya waya kwenye koni hukaa karibu na sumaku.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "koili",
+                "id": "coil",
+                "label": "Koili Ya Waya",
+                "sub": "imeshikizwa kwenye koni"
+              },
+              {
+                "cue": "koni",
+                "id": "cone",
+                "label": "Koni",
+                "sub": "sehemu inayosogea"
+              },
+              {
+                "cue": "sumaku",
+                "id": "magnet",
+                "label": "Sumaku",
+                "sub": "pembeni ya koili"
+              }
+            ],
+            "title": "Sehemu Tatu Muhimu"
+          }
+        },
+        {
+          "say": "Wimbo wako unaingia kwenye koili kama umeme, unaobadilika mara nyingi kila sekunde.",
+          "visual": {
+            "kicker": "ISHARA YA UMEME",
+            "subtitle": "Unabadilika mara nyingi kwa sekunde",
+            "title": "Wimbo Wa Umeme"
+          }
+        },
+        {
+          "say": "Kwa hiyo sumaku inaisukuma na kuivuta koili, na koni inaenda mbele na nyuma.",
+          "visual": {
+            "items": [
+              {
+                "cue": "inaisukuma",
+                "icon": "➡️",
+                "text": "Sumaku inasukuma koili"
+              },
+              {
+                "cue": "kuivuta",
+                "icon": "⬅️",
+                "text": "Sumaku inavuta koili"
+              },
+              {
+                "cue": "koni",
+                "icon": "🔊",
+                "text": "Koni inaenda mbele na nyuma"
+              }
+            ],
+            "title": "Sasa Inasogea"
+          }
+        },
+        {
+          "say": "Kama feni ya mkono, koni inasukuma hewa, na mawimbi hayo ndiyo sauti unayosikia.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "koni",
+                "id": "cone",
+                "label": "Koni",
+                "sub": "kama feni ya mkono"
+              },
+              {
+                "cue": "hewa",
+                "id": "air",
+                "label": "Mawimbi Ya Hewa",
+                "sub": "yanasukumwa nje"
+              },
+              {
+                "cue": "sauti",
+                "id": "ear",
+                "label": "Masikio Yako",
+                "sub": "yanasikia sauti"
+              }
+            ],
+            "title": "Kama Feni Ya Mkono"
+          }
+        },
+        {
+          "say": "Ikitikisika haraka zaidi, noti inakuwa ya juu. Ikisogea mbali zaidi, sauti inakuwa kubwa.",
+          "visual": {
+            "items": [
+              {
+                "cue": "haraka",
+                "icon": "🎵",
+                "text": "Kutikisika haraka: noti ya juu"
+              },
+              {
+                "cue": "Ikisogea",
+                "icon": "📢",
+                "text": "Kusogea mbali: sauti kubwa"
+              }
+            ],
+            "title": "Kanuni Mbili Rahisi"
+          }
+        },
+        {
+          "say": "Noti ya A, inayotumika sana kurekebisha sauti za ala, hutikisika mara mia nne arobaini kila sekunde!",
+          "visual": {
+            "label": "mitikisiko kila sekunde",
+            "sub": "Noti ya A ya kurekebisha ala"
+          }
+        },
+        {
+          "say": "Mitikisiko midogo inabeba wimbo unaoupenda. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Mitikisiko Inakuwa Muziki"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Umeme unaobadilika na sumaku vinasogeza koili na koni, na koni inasukuma hewa kuwa sauti.\nNi wimbo gani ungeupiga kwanza kwenye spika nzuri?",
+        "hashtags": [
+          "#spika",
+          "#muziki",
+          "#sayansi",
+          "#teknolojia",
+          "#maajabu"
+        ],
+        "hook": "Kila wimbo kwenye spika yako ni kitu kinachotikisika tu. Ni nini kinakitikisa?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
