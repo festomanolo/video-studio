@@ -2852,7 +2852,8 @@
       "output": "projects/tech-12280730-how-solar-panel-turns/out/tech-12280730-how-solar-panel-turns.mp4",
       "planned": true,
       "project": "tech-12280730-how-solar-panel-turns",
-      "retryAfter": 1798352789.587603,
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How a solar panel turns sunshine into electricity"
