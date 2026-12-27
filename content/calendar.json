@@ -2834,6 +2834,7 @@
       "topic": "Mjusi mkubwa wa Tendaguru"
     },
     {
+      "authFails": 1,
       "channel": "tech",
       "date": "2026-12-28",
       "facts": "A solar panel is made of many solar cells, usually made of silicon. Light arrives in tiny packets of energy called photons. When they hit the cell they knock electrons loose. An electric field built into the cell pushes the electrons one way, and that flow is electricity. The panel makes direct current (DC); a box called an inverter turns it into the alternating current (AC) most homes use. Bell Labs showed the first practical silicon solar cell in 1954. Panels make less power under clouds and none at night.",
