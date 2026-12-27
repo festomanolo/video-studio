@@ -94,5 +94,14 @@
             "label": "pacificocean",
             "value": "pacificocean"
           },
+          {
+            "label": "arcticocean",
+            "value": "arcticocean"
+          },
+          {
+            "label": "earthfacts",
+            "value": "earthfacts"
+          },
+          {
   "status": "pending"
 }
