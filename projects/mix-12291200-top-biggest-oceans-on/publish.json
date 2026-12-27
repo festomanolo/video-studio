@@ -85,5 +85,14 @@
           {
             "label": "oceans",
             "value": "oceans"
+          },
+          {
+            "label": "geography",
+            "value": "geography"
+          },
+          {
+            "label": "pacificocean",
+            "value": "pacificocean"
+          },
   "status": "pending"
 }
