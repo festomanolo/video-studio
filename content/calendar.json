@@ -3108,7 +3108,10 @@
       "format": "top 5 list",
       "hook": "Earth has five oceans. Can you name the smallest?",
       "id": "c0164",
+      "job": "j1a2b8285da3",
+      "manual": true,
       "planned": true,
+      "project": "mix-12291200-top-biggest-oceans-on",
       "slot": "12:00",
       "status": "planned",
       "topic": "Top 5 biggest oceans on Earth"
