@@ -2915,12 +2915,14 @@
       "planned": true,
       "project": "tech-12290730-how-speaker-turns-electricity",
       "slot": "07:30",
-      "status": "planned",
+      "status": "making",
       "topic": "How a speaker turns electricity into music"
     },
     {
       "channel": "tech",
       "date": "2026-12-29",
+      "engine": "studio",
+      "error": null,
       "facts": "Light carries a very tiny push. A solar sail is a very thin, shiny sheet that catches that push, so it needs no fuel for it. The push is weak but keeps going, so speed slowly builds up. Japan's IKAROS, launched in 2010, was the first spacecraft to show solar sailing between the planets. In 2019 The Planetary Society's LightSail 2 used sunlight to change its orbit around Earth; its sail was 32 square metres. Inspiring idea: small pushes that never stop can take you far.",
       "format": "future",
       "hook": "A spaceship can sail using nothing but sunlight.",
