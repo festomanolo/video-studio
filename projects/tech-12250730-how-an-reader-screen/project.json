@@ -13,6 +13,7 @@
       "say": "Your e-reader page is made of tiny moving specks of ink.",
       "visual": {
         "bgQuery": "Kindle e-reader",
+        "hostClip": "assets/avatar-video/gemini/tech-12250730-how-an-reader-screen/hook.mp4",
         "kicker": "HOW IT WORKS",
         "subtitle": "Inside an e-reader screen",
         "title": "Your Page Is Moving Ink",
