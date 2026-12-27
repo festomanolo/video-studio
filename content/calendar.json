@@ -3125,9 +3125,12 @@
       "format": "mini documentary",
       "hook": "In 1925, a town's only hope was running on four legs.",
       "id": "c0165",
+      "job": "j1a2b8286b21",
+      "manual": true,
       "planned": true,
+      "project": "mix-12292100-the-1925-serum-run",
       "slot": "21:00",
-      "status": "planned",
+      "status": "making",
       "topic": "The 1925 serum run: sled dogs that raced to save a town"
     },
     {
