@@ -2864,7 +2864,7 @@
       "planned": true,
       "project": "tech-12281930-the-first-webcam-watched",
       "slot": "19:30",
-      "status": "planned",
+      "status": "making",
       "topic": "The first webcam watched a coffee pot"
     },
     {
@@ -3014,6 +3014,7 @@
       "topic": "Hubble: the space telescope that needed glasses"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-28",
       "facts": "Four fun, kind would-you-rather questions about talking animals, each with a harmless catch. No facts needed; invent nothing that claims to be real.",
