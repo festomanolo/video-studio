@@ -1,0 +1,176 @@
+{
+  "caption": "One day your photos could be stored inside DNA. #dnastorage #futuretech #sciencefacts #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12251930-storing-files-inside-dna-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient wonder electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Siku moja picha zako zinaweza kuhifadhiwa ndani ya DNA.",
+      "visual": {
+        "bgQuery": "DNA model",
+        "kicker": "TEKNOLOJIA YA KESHO",
+        "subtitle": "Inaonekana haiwezekani. Inawezekana.",
+        "title": "Picha Zako Ndani Ya DNA",
+        "type": "title"
+      }
+    },
+    {
+      "say": "DNA ni kitabu cha maelekezo ndani ya viumbe hai, kilichoandikwa kwa herufi nne za kemikali.",
+      "visual": {
+        "bgQuery": "green leaf",
+        "items": [
+          {
+            "cue": "maelekezo",
+            "icon": "📖",
+            "text": "Inabeba maelekezo"
+          },
+          {
+            "cue": "viumbe",
+            "icon": "🌱",
+            "text": "Ipo ndani ya viumbe hai"
+          },
+          {
+            "cue": "herufi",
+            "icon": "🧬",
+            "text": "Herufi nne: A, C, G, T"
+          }
+        ],
+        "title": "Kitabu Cha Maelekezo Ya Uhai",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kompyuta nayo huandika picha zako, lakini kwa kutumia sifuri na moja tu.",
+      "visual": {
+        "kicker": "NDANI YA KOMPYUTA",
+        "preset": "cubes",
+        "subtitle": "Hivyo ndivyo kila faili hutunzwa",
+        "title": "Sifuri Na Moja Tu",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Kama kutafsiri kitabu, faili linageuzwa kuwa herufi za DNA, kisha zinatengenezwa maabara.",
+      "visual": {
+        "bgQuery": "laboratory pipette",
+        "nodes": [
+          {
+            "cue": "faili",
+            "id": "file",
+            "label": "Faili Lako",
+            "sub": "sifuri na moja"
+          },
+          {
+            "cue": "herufi",
+            "id": "letters",
+            "label": "Herufi Za DNA",
+            "sub": "A, C, G na T"
+          },
+          {
+            "cue": "zinatengenezwa",
+            "id": "lab",
+            "label": "DNA Halisi",
+            "sub": "imetengenezwa maabara"
+          }
+        ],
+        "title": "Tafsiri Faili",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Je, inafanya kazi? Mwaka elfu mbili na kumi na saba, wanasayansi walihifadhi filamu fupi hivi, kisha wakaisoma tena.",
+      "visual": {
+        "bgQuery": "film reel",
+        "items": [
+          {
+            "cue": "wanasayansi",
+            "icon": "🔬",
+            "text": "Yaniv Erlich na Dina Zielinski"
+          },
+          {
+            "cue": "filamu",
+            "icon": "🎬",
+            "text": "Filamu fupi ndani ya DNA"
+          },
+          {
+            "cue": "wakaisoma",
+            "icon": "✅",
+            "text": "Kisha ikasomwa tena"
+          }
+        ],
+        "title": "2017: Ilifanya Kazi",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Walisema gramu moja inaweza kubeba takriban gigabaiti milioni mia mbili na kumi na tano.",
+      "visual": {
+        "bgQuery": "test tube",
+        "label": "milioni za gigabaiti kwa gramu moja ya DNA",
+        "sub": "Ni makadirio yaliyotolewa na wanasayansi hao",
+        "type": "stat",
+        "value": "215"
+      }
+    },
+    {
+      "say": "Bado huwezi kuinunua kwa ajili ya picha zako, kwa sababu ni ya polepole na ya gharama kubwa.",
+      "visual": {
+        "bgQuery": "photo album",
+        "items": [
+          {
+            "cue": "kuinunua",
+            "icon": "🛒",
+            "text": "Bado huwezi kuinunua"
+          },
+          {
+            "cue": "polepole",
+            "icon": "🐢",
+            "text": "Bado ni ya polepole"
+          },
+          {
+            "cue": "gharama",
+            "icon": "💰",
+            "text": "Bado ni ya gharama kubwa"
+          }
+        ],
+        "title": "Kwa Nini Si Leo?",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Njia ya kale zaidi ya asili ya kutunza taarifa huenda ikasaidia tatizo letu jipya zaidi. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "DNA double helix",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Njia Ya Kale, Tatizo Jipya",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Wanasayansi waligeuza filamu fupi kuwa herufi za DNA, zikatengenezwa maabara, kisha wakaisoma tena.\nBado ni ya polepole na ya gharama kubwa, lakini inafanya kazi.\nWewe ungependa kutunza picha gani ndani ya DNA?",
+    "hashtags": [
+      "#DNA",
+      "#teknolojia",
+      "#sayansi",
+      "#maajabu",
+      "#jifunze"
+    ],
+    "hook": "Huenda siku moja picha zako zikatunzwa ndani ya kitu kinachobeba maelekezo ya uhai."
+  },
+  "style": "tech",
+  "theme": "neon",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
