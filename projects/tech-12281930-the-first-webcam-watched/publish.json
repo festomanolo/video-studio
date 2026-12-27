@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "fe44b186-cd65-4be7-9126-df6409caf0cf",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/LilJ0GDbdT.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "8cd1cac5-3d6d-4b37-a32b-140edaef34c6",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/9O0J619ynL.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798367228.594558,
+  "queuedAt": 1798367127.453517,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "The first webcam had one job: watch the coffee. Why would anyone need that?\n\nTo save a wasted walk to an empty pot. Then it went on the web, and people around the world watched. What tiny daily problem would you point a camera at?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#webcam #trojanroomcoffeepot #techhistory #worldwideweb #EverydayTechMagic\n\nCredits:\nimage \"Coffee Pot No 8473 MET DP133103\" by Tiffany &amp; Co. (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Coffee_Pot_No_8473_MET_DP133103.jpg\nimage \"Cambridge University Rifle Ground 1886\" by Ordnance Survey (Public domain) https://commons.wikimedia.org/wiki/File:Cambridge_University_Rifle_Ground_1886.jpg\nimage \"Drinking coffee on empty street (Unsplash)\" by Stephan Vance stephanvancephoto (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Drinking_coffee_on_empty_street_(Unsplash).jpg\nimage \"Pretty Woman\" by Bruce Mars (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/pretty-woman-RZ34ACF5IO\nimage \"Small stained glass window from Sainte-Chapelle (Stoning). Paris\" by Ввласенко (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Small_stained_glass_window_from_Sainte-Chapelle_(Stoning)._Paris.jpg\nimage \"Coffee Maker\" by Nathan Dumlao (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/coffee-maker-E613O10GBW\nimage \"Woman smiling and using laptop during video call in cozy wooden room\" by Shixart1985 (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Woman_smiling_and_using_laptop_during_video_call_in_cozy_wooden_room.jpg",
+      "channel": "_festomanolo",
+      "date": "2026-12-30T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmy5peya800049kc4h103x3cm"
+        }
+      ],
+      "scheduledAt": 1798367228.594308,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
