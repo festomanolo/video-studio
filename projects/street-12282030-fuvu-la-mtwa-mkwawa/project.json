@@ -297,3 +297,302 @@
             "id": "mk",
             "look": "chief"
           }
+        ],
+        "crowd": {
+          "act": "run",
+          "count": 22,
+          "mood": "scared"
+        },
+        "label": "Kalenga, 30 Oktoba 1894",
+        "props": [
+          {
+            "at": [
+              0.9,
+              -0.1
+            ],
+            "kind": "cannon"
+          },
+          {
+            "at": [
+              -1.6,
+              -3
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "cannon",
+            "shake": true
+          },
+          {
+            "cam": "establish",
+            "cue": "ngome"
+          },
+          {
+            "cam": "close",
+            "cue": "Mkwawa",
+            "focus": "mk"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Aliendelea kupigana hadi Juni 1898. Akazingirwa, akachagua kifo kuliko kukamatwa.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "spear",
+            "id": "mk",
+            "look": "chief",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "idle",
+          "count": 36,
+          "look": "askari"
+        },
+        "label": "19 Juni 1898",
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "orbit",
+            "focus": "mk"
+          },
+          {
+            "cam": "wide",
+            "cue": "Akazingirwa"
+          },
+          {
+            "cam": "push",
+            "cue": "kifo",
+            "focus": "mk"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Fuvu lake likapelekwa Ujerumani. Wachache wanajua lilikuja kupatikana makumbusho mjini Bremen.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.8,
+              0
+            ],
+            "face": 45,
+            "id": "g",
+            "look": "scholar"
+          }
+        ],
+        "era": "modern",
+        "label": "Bremen, Ujerumani",
+        "props": [
+          {
+            "at": [
+              0.6,
+              0.3
+            ],
+            "id": "kasha",
+            "kind": "chest"
+          },
+          {
+            "at": [
+              1.6,
+              -1.2
+            ],
+            "kind": "books"
+          },
+          {
+            "at": [
+              -1.7,
+              -1.5
+            ],
+            "kind": "column"
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "kasha"
+          },
+          {
+            "cam": "close",
+            "cue": "Wachache",
+            "focus": "g",
+            "mood": {
+              "g": "scared"
+            }
+          },
+          {
+            "cam": "pull",
+            "cue": "makumbusho",
+            "focus": "g"
+          }
+        ],
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mwaka 1954 likarudi nyumbani, Kalenga. Lakini wengine wana shaka: ni lake kweli?",
+      "visual": {
+        "cast": [
+          {
+            "act": "pray",
+            "at": [
+              -0.9,
+              -0.3
+            ],
+            "face": 50,
+            "id": "e",
+            "look": "elder"
+          },
+          {
+            "act": "pray",
+            "at": [
+              0.9,
+              -0.3
+            ],
+            "id": "ma",
+            "look": "mama"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 34,
+          "mood": "sad"
+        },
+        "era": "africa",
+        "label": "Kalenga, 1954",
+        "photo": {
+          "caption": "Picha: Chifu Adam Sapi, mjukuu wa Mkwawa, Juni 1954",
+          "commons": "File:The National Archives UK - CO 1069-159-91.jpg",
+          "cue": "likarudi"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              0.4
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              0.4
+            ],
+            "kind": "skull",
+            "y": 0.85
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "Kalenga",
+            "focus": "e"
+          },
+          {
+            "cam": "insert",
+            "cue": "wengine",
+            "focus": "skull"
+          }
+        ],
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wewe unaonaje: ni fuvu la Mkwawa kweli, au la mtu mwingine? Nifollow!",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "photo": {
+          "caption": "Picha: makumbusho ya Kalenga",
+          "commons": "File:The National Archives UK - CO 1069-159-73.jpg",
+          "cue": "fuvu"
+        },
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "au",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "Nifollow",
+            "do": {
+              "s": "wave"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Aliwashinda Wajerumani pale Lugalo, na hakukubali kukamatwa.\nFuvu lake lilirudi mwaka 1954, lakini bado wengine wana shaka.\nWewe unaamini lililopo Kalenga ni lake kweli?",
+    "hashtags": [
+      "#Mkwawa",
+      "#historia",
+      "#Iringa",
+      "#Tanzania",
+      "#Wahehe"
+    ],
+    "hook": "Kwa nini mkataba uliomaliza Vita Kuu ya Kwanza ulitaja fuvu la Mkwawa? 😳",
+    "ytDescription": "Hadithi ya kweli ya Mtwa Mkwawa, ushindi wa Lugalo na safari ya fuvu lake hadi Ujerumani na kurudi Kalenga. Nifollow upate simulizi nyingine za historia yetu.",
+    "ytTags": [
+      "Mkwawa",
+      "fuvu la Mkwawa",
+      "historia ya Tanzania",
+      "Wahehe",
+      "Lugalo",
+      "Kalenga",
+      "Iringa"
+    ],
+    "ytTitle": "Fuvu la Mkwawa: kwa nini mkataba wa dunia ulilidai?"
+  },
+  "style": "cinematic",
+  "theme": "ember",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street-george"
+  }
+}
