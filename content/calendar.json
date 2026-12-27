@@ -3062,6 +3062,8 @@
       "hook": "Sweden's mighty new warship sailed about 1,300 metres, then sank.",
       "id": "c0163",
       "job": "j1a2b71e62da",
+      "makeTries": null,
+      "output": "projects/mix-12282100-the-vasa-the-warship/out/mix-12282100-the-vasa-the-warship.mp4",
       "planned": true,
       "project": "mix-12282100-the-vasa-the-warship",
       "slot": "21:00",
