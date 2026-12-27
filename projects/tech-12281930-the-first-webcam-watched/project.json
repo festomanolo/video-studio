@@ -1,0 +1,265 @@
+{
+  "caption": "The first webcam had one job: watch the coffee. #webcam #techhistory #coffee #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12281930-the-first-webcam-watched",
+  "mode": "explainer",
+  "music": {
+    "query": "light acoustic morning",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The first webcam had one job: watch the coffee.",
+      "visual": {
+        "bgQuery": "coffee pot",
+        "kicker": "THE FIRST WEBCAM",
+        "title": "Its Only Job: Watch Coffee",
+        "type": "title"
+      }
+    },
+    {
+      "say": "In 1991, computer researchers at the University of Cambridge shared one coffee pot.",
+      "visual": {
+        "bgQuery": "Cambridge University",
+        "label": "one shared coffee pot",
+        "sub": "University of Cambridge computer laboratory",
+        "type": "stat",
+        "value": "1991"
+      }
+    },
+    {
+      "say": "Imagine walking over for a cup, and finding the pot empty.",
+      "visual": {
+        "bgQuery": "empty coffee cup",
+        "items": [
+          {
+            "cue": "walking",
+            "icon": "🚶",
+            "text": "Leave your desk"
+          },
+          {
+            "cue": "cup",
+            "icon": "☕",
+            "text": "Want a cup"
+          },
+          {
+            "cue": "empty",
+            "icon": "😩",
+            "text": "Pot is empty"
+          }
+        ],
+        "title": "The Wasted Walk",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "So they pointed a camera at it, and checked from their desks.",
+      "visual": {
+        "bgQuery": "office desk computer",
+        "nodes": [
+          {
+            "cue": "pointed",
+            "id": "pot",
+            "label": "Coffee Pot",
+            "sub": "full or empty?"
+          },
+          {
+            "cue": "camera",
+            "id": "cam",
+            "label": "Camera",
+            "sub": "keeps watching"
+          },
+          {
+            "cue": "desks",
+            "id": "desk",
+            "label": "Your Desk",
+            "sub": "check first"
+          }
+        ],
+        "title": "Look Before You Walk",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "It was like a little window into the coffee room. Then it widened.",
+      "visual": {
+        "bgQuery": "small window",
+        "kicker": "AT FIRST, ONLY NEARBY COMPUTERS",
+        "subtitle": "Who else would want to look?",
+        "title": "A Little Window",
+        "type": "title"
+      }
+    },
+    {
+      "say": "In 1993 it went on the World Wide Web. People worldwide watched.",
+      "visual": {
+        "kicker": "1993: WORLD WIDE WEB",
+        "preset": "globe",
+        "subtitle": "A coffee pot, seen from far away",
+        "title": "The World Watched",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "The famous Trojan Room coffee pot was finally switched off in 2001.",
+      "visual": {
+        "bgQuery": "coffee maker",
+        "label": "the camera is switched off",
+        "sub": "The Trojan Room coffee pot: widely called the first webcam",
+        "type": "stat",
+        "value": "2001"
+      }
+    },
+    {
+      "say": "Small problems can start huge things. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "video call laptop",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Small Problems Can Start Huge Things",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "To save a wasted walk to an empty pot.\nThen it went on the web, and people around the world watched.\nWhat tiny daily problem would you point a camera at?",
+    "card": {
+      "bottom": "It saved a wasted walk. Small problems can start huge things.",
+      "top": "The first webcam had one job: watch the coffee"
+    },
+    "hashtags": [
+      "#webcam",
+      "#trojanroomcoffeepot",
+      "#techhistory",
+      "#worldwideweb",
+      "#coffee"
+    ],
+    "hook": "The first webcam had one job: watch the coffee. Why would anyone need that?",
+    "ytDescription": "In 1991, University of Cambridge researchers pointed a camera at a shared coffee pot so they could check it from their desks. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "first webcam",
+      "Trojan Room coffee pot",
+      "webcam history",
+      "University of Cambridge",
+      "World Wide Web",
+      "history of tech"
+    ],
+    "ytTitle": "The First Webcam Had One Job: Watch a Coffee Pot"
+  },
+  "style": "editorial",
+  "theme": "wall",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Webcam ya kwanza ilikuwa na kazi moja: kuangalia kahawa.",
+          "visual": {
+            "kicker": "WEBCAM YA KWANZA",
+            "title": "Kazi Yake: Kuangalia Kahawa"
+          }
+        },
+        {
+          "say": "Mwaka tisini na moja, watafiti wa kompyuta Chuo Kikuu cha Cambridge walishiriki birika moja la kahawa.",
+          "visual": {
+            "label": "birika moja la kahawa kwa wote",
+            "sub": "Maabara ya kompyuta, Chuo Kikuu cha Cambridge"
+          }
+        },
+        {
+          "say": "Fikiria unatembea kwenda kuchukua kikombe, unakuta birika ni tupu.",
+          "visual": {
+            "items": [
+              {
+                "cue": "unatembea",
+                "icon": "🚶",
+                "text": "Unaacha meza yako"
+              },
+              {
+                "cue": "kikombe",
+                "icon": "☕",
+                "text": "Unataka kikombe"
+              },
+              {
+                "cue": "tupu",
+                "icon": "😩",
+                "text": "Birika ni tupu"
+              }
+            ],
+            "title": "Safari Ya Bure"
+          }
+        },
+        {
+          "say": "Basi wakaelekeza kamera kwenye birika, wakawa wanaangalia wakiwa mezani kwao.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "wakaelekeza",
+                "id": "pot",
+                "label": "Birika La Kahawa",
+                "sub": "lina kitu au tupu?"
+              },
+              {
+                "cue": "kamera",
+                "id": "cam",
+                "label": "Kamera",
+                "sub": "inaliangalia"
+              },
+              {
+                "cue": "mezani",
+                "id": "desk",
+                "label": "Meza Yako",
+                "sub": "angalia kwanza"
+              }
+            ],
+            "title": "Angalia Kwanza, Ndipo Utembee"
+          }
+        },
+        {
+          "say": "Ilikuwa kama dirisha dogo la kuchungulia chumba cha kahawa. Kisha likapanuka.",
+          "visual": {
+            "kicker": "MWANZONI, KOMPYUTA ZA KARIBU TU",
+            "subtitle": "Nani mwingine angetaka kuchungulia?",
+            "title": "Dirisha Dogo"
+          }
+        },
+        {
+          "say": "Mwaka tisini na tatu kamera hiyo iliwekwa kwenye intaneti. Watu duniani kote wakaitazama.",
+          "visual": {
+            "kicker": "1993: WORLD WIDE WEB",
+            "subtitle": "Birika la kahawa, linaonekana kutoka mbali",
+            "title": "Dunia Ikatazama"
+          }
+        },
+        {
+          "say": "Kamera ya birika hilo maarufu la Trojan Room ilizimwa mwaka elfu mbili na moja.",
+          "visual": {
+            "label": "kamera inazimwa",
+            "sub": "Birika la Trojan Room: wengi huiita webcam ya kwanza"
+          }
+        },
+        {
+          "say": "Tatizo dogo linaweza kuanzisha jambo kubwa. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Tatizo Dogo Huanzisha Makubwa"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Ili asitembee bure na kukuta birika tupu.\nBaadaye ikawekwa mtandaoni, na watu duniani kote wakaitazama.\nWewe ungeelekeza kamera kwenye tatizo gani dogo la kila siku?",
+        "hashtags": [
+          "#webcam",
+          "#historiayateknolojia",
+          "#teknolojia",
+          "#kahawa",
+          "#intaneti"
+        ],
+        "hook": "Webcam ya kwanza ilikuwa na kazi moja: kuangalia kahawa. Kwa nini mtu ahitaji hivyo?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
