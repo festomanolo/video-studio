@@ -2256,6 +2256,7 @@
       "topic": "The probe that flew closer to the Sun than anything before"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-25",
       "engine": "studio",
@@ -2265,6 +2266,8 @@
       "hook": "Your e-reader page is made of tiny moving specks of ink.",
       "id": "c0114",
       "job": "j1a2b72a9070",
+      "makeTries": null,
+      "output": "projects/tech-12250730-how-an-reader-screen/out/tech-12250730-how-an-reader-screen.mp4",
       "planned": true,
       "project": "tech-12250730-how-an-reader-screen",
       "resume": true,
