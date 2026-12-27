@@ -1,0 +1,5 @@
+image "Cambridge University Rifle Ground 1886" by Ordnance Survey (Public domain) https://commons.wikimedia.org/wiki/File:Cambridge_University_Rifle_Ground_1886.jpg
+image "Drinking coffee on empty street (Unsplash)" by Stephan Vance stephanvancephoto (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Drinking_coffee_on_empty_street_(Unsplash).jpg
+image "Pretty Woman" by Bruce Mars (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/pretty-woman-RZ34ACF5IO
+image "Small stained glass window from Sainte-Chapelle (Stoning). Paris" by Ввласенко (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Small_stained_glass_window_from_Sainte-Chapelle_(Stoning)._Paris.jpg
+image "Coffee Maker" by Nathan Dumlao (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/coffee-maker-E613O10GBW
