@@ -2692,6 +2692,8 @@
       "notes": "Debated: some people doubt the returned skull is really his. Say so. Pictures (checked): File:Iringa - Kalenga 1894.png (map of his capital); File:Lugalo German Monument.jpg (monument at the Lugalo battlefield); File:The National Archives UK - CO 1069-159-91.jpg (his grandson, Chief Adam Sapi, on 9 June 1954, the day the skull was returned); File:The National Archives UK - CO 1069-159-73.jpg (the museum at Kalenga). No picture of the skull itself; no certain photograph of Mkwawa exists. Finished example of this very story: projects/street-sample-fuvu-la-mkwawa/project.json (reuse its scenes, photos and music).",
       "output": "projects/street-12282030-fuvu-la-mtwa-mkwawa/out/street-12282030-fuvu-la-mtwa-mkwawa.mp4",
       "project": "street-12282030-fuvu-la-mtwa-mkwawa",
+      "resume": null,
+      "retryAfter": null,
       "slot": "20:30",
       "status": "making",
       "topic": "Fuvu la Mtwa Mkwawa"
