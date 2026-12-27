@@ -76,5 +76,14 @@
           },
           {
             "label": "southern ocean",
+            "value": "southern ocean"
+          },
+          {
+            "label": "geography facts",
+            "value": "geography facts"
+          },
+          {
+            "label": "oceans",
+            "value": "oceans"
   "status": "pending"
 }
