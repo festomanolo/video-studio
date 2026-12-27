@@ -109,6 +109,7 @@
       "visual": {
         "bgQuery": "open door light",
         "cta": "Follow for the magic hiding in your everyday tech",
+        "hostClip": "assets/avatar-video/gemini/tech-12270730-quiz-recap-this-week/outro.mp4",
         "title": "Every question opens a door",
         "type": "outro"
       }
