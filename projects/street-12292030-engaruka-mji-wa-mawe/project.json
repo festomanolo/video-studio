@@ -1,0 +1,643 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "Engaruka: mji wa mawe ulioachwa, na sababu haijulikani. #historia #Tanzania #Engaruka #BondeLaUfa",
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-12292030-engaruka-mji-wa-mawe",
+  "mode": "trend",
+  "music": {
+    "query": "id:0fe24229-118d-4e24-8c46-97f2c0841756",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Mji huu wa mawe uliachwa, na hakuna anayejua sababu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              1.2,
+              -2.5
+            ],
+            "id": "e",
+            "look": "elder",
+            "mood": "sad"
+          }
+        ],
+        "era": "africa",
+        "props": [
+          {
+            "at": [
+              0,
+              0.6
+            ],
+            "id": "jiwe",
+            "kind": "rock",
+            "size": 1.6
+          },
+          {
+            "at": [
+              -0.9,
+              -0.4
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              0.9,
+              -0.6
+            ],
+            "kind": "rock"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "jiwe",
+            "shake": true
+          },
+          {
+            "cam": "low",
+            "cue": "mawe",
+            "focus": "jiwe"
+          },
+          {
+            "cam": "top",
+            "cue": "hakuna"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Na walichokiacha nyuma ni kikubwa kuliko unavyoweza kudhania.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
+              0.2
+            ],
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "smug"
+          }
+        ],
+        "era": "africa",
+        "props": [
+          {
+            "at": [
+              0.7,
+              0
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              1.1,
+              -1
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              -1.1,
+              -1.4
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              0.1,
+              -2
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              1.4,
+              -2.6
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              -1.8,
+              -3
+            ],
+            "kind": "acacia"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "s"
+          },
+          {
+            "cam": "crane",
+            "cue": "kikubwa"
+          }
+        ],
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Hii ni Engaruka, kaskazini mwa Tanzania, ndani ya Bonde la Ufa.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              0,
+              0
+            ],
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "era": "africa",
+        "label": "Engaruka, kaskazini mwa Tanzania",
+        "props": [
+          {
+            "at": [
+              -1,
+              -0.8
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              1,
+              -1.2
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              1.8,
+              -2.5
+            ],
+            "kind": "acacia"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "kaskazini",
+            "focus": "s"
+          },
+          {
+            "cam": "pull",
+            "cue": "Bonde"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, karne ya kumi na tano. Wakulima wanapanga jiwe juu ya jiwe.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "w",
+            "id": "m",
+            "look": "mkulima"
+          },
+          {
+            "act": "give",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "m",
+            "id": "w",
+            "look": "mama"
+          }
+        ],
+        "crowd": {
+          "act": "work",
+          "count": 18,
+          "look": "mkulima"
+        },
+        "era": "africa",
+        "label": "Karne ya 15",
+        "props": [
+          {
+            "at": [
+              0,
+              0.4
+            ],
+            "id": "jiwe",
+            "kind": "rock"
+          },
+          {
+            "at": [
+              1.2,
+              -0.8
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              -1.2,
+              -1
+            ],
+            "kind": "rock"
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "Wakulima",
+            "focus": "m"
+          },
+          {
+            "cam": "insert",
+            "cue": "jiwe",
+            "focus": "jiwe"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Walichimba mifereji. Maji yalipopita na udongo wenye rutuba, waliunasa shambani.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.6,
+              0
+            ],
+            "id": "m",
+            "look": "mkulima"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.8,
+              0.3
+            ],
+            "face": "m",
+            "id": "k",
+            "look": "mtoto",
+            "mood": "happy"
+          }
+        ],
+        "era": "africa",
+        "label": "Mifereji ya umwagiliaji",
+        "props": [
+          {
+            "at": [
+              0.2,
+              -0.7
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              1.2,
+              -1.2
+            ],
+            "kind": "rock"
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "m"
+          },
+          {
+            "cam": "close",
+            "cue": "Maji",
+            "focus": "k"
+          },
+          {
+            "cam": "top",
+            "cue": "waliunasa"
+          }
+        ],
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Ni hekta elfu mbili hivi. Afrika Mashariki, hakuna kubwa hivi lililoachwa.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "smug"
+          }
+        ],
+        "era": "africa",
+        "label": "Matuta na mifereji: hekta 2,000 hivi",
+        "props": [
+          {
+            "at": [
+              -1,
+              -0.6
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              0.9,
+              -1
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              -0.4,
+              -2
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              1.5,
+              -2.4
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              -1.6,
+              -3
+            ],
+            "kind": "rock"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "close",
+            "cue": "Afrika",
+            "focus": "s"
+          },
+          {
+            "cam": "orbit",
+            "cue": "lililoachwa",
+            "focus": "s"
+          }
+        ],
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo pagumu. Mashamba haya yaliachwa. Kwa nini? Haijulikani.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "e",
+            "look": "elder",
+            "mood": "sad"
+          }
+        ],
+        "era": "africa",
+        "props": [
+          {
+            "at": [
+              -0.9,
+              -0.5
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              1,
+              -0.9
+            ],
+            "kind": "rock"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "e"
+          },
+          {
+            "cam": "pull",
+            "cue": "Mashamba",
+            "focus": "e"
+          },
+          {
+            "cam": "extreme",
+            "cue": "Haijulikani",
+            "focus": "e",
+            "shake": true
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Kuna nadharia kwamba wageni ndio waliujenga. Utafiti haukupata ushahidi. Waliojenga ni Waafrika.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "m",
+            "id": "s",
+            "look": "msimulizi"
+          },
+          {
+            "act": "work",
+            "at": [
+              0.7,
+              0
+            ],
+            "id": "m",
+            "look": "mkulima"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 16,
+          "mood": "calm"
+        },
+        "era": "africa",
+        "props": [
+          {
+            "at": [
+              0.3,
+              0.5
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              1.3,
+              -0.6
+            ],
+            "kind": "rock"
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "Utafiti",
+            "focus": "s"
+          },
+          {
+            "cam": "low",
+            "cue": "Waliojenga",
+            "do": {
+              "m": "cheer"
+            },
+            "focus": "m",
+            "mood": {
+              "m": "happy"
+            }
+          }
+        ],
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wewe unaonaje: waliondoka kwa hiari, au walilazimika? Andika chini, kisha nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "era": "africa",
+        "props": [
+          {
+            "at": [
+              -1,
+              -0.7
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              1.1,
+              -1
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              -1.8,
+              -2.8
+            ],
+            "kind": "acacia"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "s"
+          },
+          {
+            "cam": "medium",
+            "cue": "au",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow",
+            "do": {
+              "s": "wave"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Engaruka: matuta ya mawe na mifereji iliyojengwa na Waafrika, kisha ikaachwa.\nUnaonaje, waliondoka kwa hiari au walilazimika?",
+    "hashtags": [
+      "#historia",
+      "#Tanzania",
+      "#Engaruka",
+      "#BondeLaUfa",
+      "#magofu"
+    ],
+    "hook": "Mji wa mawe Tanzania uliachwa, na sababu yake bado ni fumbo 👀",
+    "ytDescription": "Kaskazini mwa Tanzania kuna matuta ya mawe na mifereji ya umwagiliaji yaliyoachwa. Nifollow kwa simulizi nyingine za historia na siri zake.",
+    "ytTags": [
+      "Engaruka",
+      "historia ya Tanzania",
+      "Bonde la Ufa",
+      "magofu ya Engaruka",
+      "historia ya Afrika"
+    ],
+    "ytTitle": "Engaruka: mji wa mawe ulioachwa na hakuna anayejua kwa nini"
+  },
+  "style": "cinematic",
+  "theme": "sunset",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street"
+  }
+}
