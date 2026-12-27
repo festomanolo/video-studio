@@ -1,0 +1,7 @@
+image "DNA Model Crick-Watson" by User:Alkivar (Public domain) https://commons.wikimedia.org/wiki/File:DNA_Model_Crick-Watson.jpg
+image "Leaf 1 web" by Jon Sullivan (Public domain) https://commons.wikimedia.org/wiki/File:Leaf_1_web.jpg
+image "Drop on the tip" by Alexander Bogatyrev (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Drop_on_the_tip.jpg
+image "16 mm Film Reel (With Film)" by DiscoA340 (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:16_mm_Film_Reel_(With_Film).jpg
+image "Test tubes" by Jeffrey M. Vinocur (CC BY 2.5, https://creativecommons.org/licenses/by/2.5) https://commons.wikimedia.org/wiki/File:Test_tubes.jpg
+image "Ur Photografiskt Album för år 1861 öfver fångar förvarade å Landskrona fästning - NMA.0056768 (2)" by Mats Landin (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Ur_Photografiskt_Album_f%C3%B6r_%C3%A5r_1861_%C3%B6fver_f%C3%A5ngar_f%C3%B6rvarade_%C3%A5_Landskrona_f%C3%A4stning_-_NMA.0056768_(2).jpg
+image "DNA Double Helix by NHGRI" by National Human Genome Research Institute (Public domain) https://commons.wikimedia.org/wiki/File:DNA_Double_Helix_by_NHGRI.jpg
