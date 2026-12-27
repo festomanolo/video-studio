@@ -1,0 +1,176 @@
+{
+  "caption": "No moving parts, yet it can power your home. #solarpanel #solarenergy #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12280730-how-solar-panel-turns-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "bright hopeful acoustic electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Bamba bapa lisilo na sehemu inayosogea linaweza kuwasha umeme nyumbani kwako.",
+      "visual": {
+        "bgQuery": "rooftop solar panels",
+        "kicker": "HAKUNA KINACHOSOGEA",
+        "subtitle": "Linafanyaje hivyo?",
+        "title": "Bamba Bapa Lawasha Nyumba",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Bell Labs walionyesha seli ya kwanza ya sola ya silicon inayofaa kutumika mwaka elfu moja mia tisa hamsini na nne.",
+      "visual": {
+        "bgQuery": "silicon solar cell",
+        "label": "Seli ya kwanza ya sola ya silicon inayofaa",
+        "sub": "Ilionyeshwa na Bell Labs",
+        "type": "stat",
+        "value": "1954"
+      }
+    },
+    {
+      "say": "Paneli ya leo ina seli nyingi, kwa kawaida za silicon. Nini kinaziamsha?",
+      "visual": {
+        "imageQuery": "solar panel cells close up",
+        "kicker": "NDANI YA PANELI",
+        "preset": "hero",
+        "subtitle": "Kwa kawaida za silicon",
+        "title": "Seli Ndogo Nyingi",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Vifurushi vidogo vya nishati ya mwanga, viitwavyo photons, hufyatua electrons kama gololi.",
+      "visual": {
+        "bgQuery": "sunlight sky",
+        "nodes": [
+          {
+            "cue": "Vifurushi",
+            "id": "light",
+            "label": "Mwanga Wa Jua",
+            "sub": "vifurushi vidogo vya nishati"
+          },
+          {
+            "cue": "photons",
+            "id": "photon",
+            "label": "Photons",
+            "sub": "zinagonga seli"
+          },
+          {
+            "cue": "electrons",
+            "id": "electron",
+            "label": "Electrons",
+            "sub": "zinafyatuka, kama gololi"
+          }
+        ],
+        "title": "Mwanga Unagonga Seli",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Msukumo uliomo ndani, kama mteremko, unazipeleka upande mmoja. Huo ndio umeme!",
+      "visual": {
+        "bgQuery": "glass marbles",
+        "nodes": [
+          {
+            "cue": "Msukumo",
+            "id": "push",
+            "label": "Msukumo Wa Ndani",
+            "sub": "nguvu ya umeme"
+          },
+          {
+            "cue": "unazipeleka",
+            "id": "flow",
+            "label": "Electrons Zinateleza",
+            "sub": "zote upande mmoja"
+          },
+          {
+            "cue": "umeme",
+            "id": "power",
+            "label": "Umeme"
+          }
+        ],
+        "title": "Upande Mmoja Tu",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Ila nyumba nyingi zinahitaji umeme wa aina nyingine, kwa hiyo inverter huubadilisha.",
+      "visual": {
+        "bgQuery": "solar inverter",
+        "nodes": [
+          {
+            "cue": "aina",
+            "id": "dc",
+            "label": "Kutoka Kwenye Paneli",
+            "sub": "direct current (DC)"
+          },
+          {
+            "cue": "inverter",
+            "id": "inverter",
+            "label": "Kisanduku Cha Inverter",
+            "sub": "kinaubadilisha"
+          },
+          {
+            "cue": "huubadilisha",
+            "id": "ac",
+            "label": "Nyumba Nyingi Hutumia",
+            "sub": "alternating current (AC)"
+          }
+        ],
+        "title": "Unaandaliwa Kwa Nyumbani",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Changamoto? Mawingu yakiwepo umeme unapungua, na usiku hakuna kabisa.",
+      "visual": {
+        "bgQuery": "cloudy sky",
+        "items": [
+          {
+            "cue": "Mawingu",
+            "icon": "☁️",
+            "text": "Mawingu: umeme unapungua"
+          },
+          {
+            "cue": "usiku",
+            "icon": "🌙",
+            "text": "Usiku: hakuna umeme"
+          }
+        ],
+        "title": "Changamoto Yake",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Jua linaweza kuwa umeme wako. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "sunrise solar panels",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Jua Linakuwa Umeme Wako",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mwanga unafyatua electrons, msukumo wa ndani unazipeleka upande mmoja, na huo ndio umeme.\nUngekuwa na umeme wa jua, ungewasha nini kwanza?",
+    "hashtags": [
+      "#umemewajua",
+      "#sola",
+      "#teknolojia",
+      "#sayansi",
+      "#maajabu"
+    ],
+    "hook": "Bamba bapa lisilosogea linaweza kuwasha umeme nyumbani. Ndani yake kunatokea nini?"
+  },
+  "style": "clean",
+  "theme": "studio",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "timesteps": 10
+  }
+}
