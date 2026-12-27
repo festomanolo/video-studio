@@ -3052,6 +3052,7 @@
       "topic": "Would you rather: talking animals edition"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-28",
       "engine": "studio",
