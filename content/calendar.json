@@ -2270,10 +2270,10 @@
       "output": "projects/tech-12250730-how-an-reader-screen/out/tech-12250730-how-an-reader-screen.mp4",
       "planned": true,
       "project": "tech-12250730-how-an-reader-screen",
-      "resume": true,
-      "retryAfter": 1798322400.0,
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
-      "status": "making",
+      "status": "ready",
       "topic": "How an e-reader screen looks like paper",
       "tries": 0
     },
