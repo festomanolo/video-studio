@@ -2734,8 +2734,9 @@
       "job": "j1a2b82850e4",
       "manual": true,
       "notes": "Debated: why it was abandoned is unclear. Research found no evidence that outsiders built it; say it was built by Africans, and do not name one certain people.",
+      "project": "street-12292030-engaruka-mji-wa-mawe",
       "slot": "20:30",
-      "status": "planned",
+      "status": "making",
       "topic": "Engaruka mji wa mawe uliotoweka"
     },
     {
@@ -2903,6 +2904,8 @@
     {
       "channel": "tech",
       "date": "2026-12-29",
+      "engine": "studio",
+      "error": null,
       "facts": "A typical speaker has a coil of wire next to a magnet, attached to a cone. An electric signal flows through the coil and changes many times a second. The magnet pushes and pulls the coil, so the cone moves back and forth. The cone pushes the air, and those air waves are the sound we hear. Faster shaking makes a higher note; bigger movement makes a louder sound. The musical note A commonly used for tuning is 440 vibrations per second.",
       "format": "how it works",
       "hook": "Every song from your speaker is just something shaking.",
