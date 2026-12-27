@@ -3066,6 +3066,8 @@
       "output": "projects/mix-12282100-the-vasa-the-warship/out/mix-12282100-the-vasa-the-warship.mp4",
       "planned": true,
       "project": "mix-12282100-the-vasa-the-warship",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "The Vasa: the warship that sank on its first trip"
