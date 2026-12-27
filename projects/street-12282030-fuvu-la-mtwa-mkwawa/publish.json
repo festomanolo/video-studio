@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "f1bb91c9-66b2-45e9-8e00-1b0eb3eb3737",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/PR1oejckGJ.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798369478.337452,
+  "queuedAt": 1798369347.417727,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Kwa nini mkataba uliomaliza Vita Kuu ya Kwanza ulitaja fuvu la Mkwawa? 😳\n\nAliwashinda Wajerumani pale Lugalo, na hakukubali kukamatwa. Fuvu lake lilirudi mwaka 1954, lakini bado wengine wana shaka. Wewe unaamini lililopo Kalenga ni lake kweli?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#Mkwawa #historia #Iringa #Tanzania #Wahehe\n\nCredits:\nmusic \"Ceramic_Djembe_Jamming_Small_Room.wav\" by RutgerMuller (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/RutgerMuller/sounds/365260\nimage \"Iringa - Kalenga 1894\" by Tom von Prince (1866–1914) (Public domain) https://commons.wikimedia.org/wiki/File:Iringa_-_Kalenga_1894.png\nimage \"Lugalo German Monument\" by Caligula (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Lugalo_German_Monument.jpg\nimage \"The National Archives UK - CO 1069-159-91\" by The National Archives UK - Flickr account (OGL v1.0, http://NationalArchives.gov.uk/doc/open-government-licence/version/1/) https://commons.wikimedia.org/wiki/File:The_National_Archives_UK_-_CO_1069-159-91.jpg\nimage \"The National Archives UK - CO 1069-159-73\" by The National Archives UK - Flickr account (OGL v1.0, http://NationalArchives.gov.uk/doc/open-government-licence/version/1/) https://commons.wikimedia.org/wiki/File:The_National_Archives_UK_-_CO_1069-159-73.jpg",
+      "channel": "the.citystreet",
+      "date": "2026-12-28T17:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "20:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmy5qr65m00059kc42zxlfz0l"
+        }
+      ],
+      "scheduledAt": 1798369478.337415,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
