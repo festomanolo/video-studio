@@ -22,7 +22,7 @@
       "id": "instagram-faceless",
       "integration": "cmwx4yzxd0003tlln0k2s5zan",
       "kind": "schedule",
-      "local": "07:30 local, weekday",
+      "local": "19:30 local, weekday",
       "platform": "instagram",
       "result": [
         {
