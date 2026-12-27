@@ -103,5 +103,14 @@
             "value": "earthfacts"
           },
           {
-  "status": "pending"
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Top 5 Biggest Oceans: Can You Name the Smallest? #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
 }
