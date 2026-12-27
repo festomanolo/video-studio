@@ -2910,7 +2910,10 @@
       "format": "how it works",
       "hook": "Every song from your speaker is just something shaking.",
       "id": "c0150",
+      "job": "j1a2b8287a1d",
+      "manual": true,
       "planned": true,
+      "project": "tech-12290730-how-speaker-turns-electricity",
       "slot": "07:30",
       "status": "planned",
       "topic": "How a speaker turns electricity into music"
