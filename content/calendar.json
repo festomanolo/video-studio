@@ -2669,8 +2669,12 @@
       "job": "j1a2b6262033",
       "makeTries": null,
       "notes": "Sehemu ya 1 kati ya 3: say so on the label of the first scene and end with a teaser for part 2 (their money). Source: projects/mix-11302100-knights-templar-part-nine/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length).",
+      "output": "projects/street-12281230-knights-templar-sehemu-ya/out/street-12281230-knights-templar-sehemu-ya.mp4",
+      "project": "street-12281230-knights-templar-sehemu-ya",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:30",
-      "status": "planned",
+      "status": "ready",
       "topic": "Knights Templar sehemu ya 1"
     },
     {
