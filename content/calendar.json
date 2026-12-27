@@ -2859,6 +2859,7 @@
       "topic": "How a solar panel turns sunshine into electricity"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-28",
       "engine": "studio",
