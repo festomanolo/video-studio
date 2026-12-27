@@ -2873,6 +2873,8 @@
       "output": "projects/tech-12281930-the-first-webcam-watched/out/tech-12281930-the-first-webcam-watched.mp4",
       "planned": true,
       "project": "tech-12281930-the-first-webcam-watched",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "The first webcam watched a coffee pot"
