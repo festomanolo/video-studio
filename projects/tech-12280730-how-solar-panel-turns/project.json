@@ -1,0 +1,331 @@
+{
+  "caption": "No moving parts, yet it can power your home. #solarpanel #solarenergy #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12280730-how-solar-panel-turns",
+  "mode": "explainer",
+  "music": {
+    "query": "bright hopeful acoustic electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "A flat sheet with no moving parts can power your home.",
+      "visual": {
+        "bgQuery": "rooftop solar panels",
+        "hostClip": "assets/avatar-video/gemini/tech-12280730-how-solar-panel-turns/hook.mp4",
+        "kicker": "NO MOVING PARTS",
+        "subtitle": "How does it do that?",
+        "title": "A Flat Sheet Powers Homes",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Bell Labs showed the first practical silicon solar cell in 1954.",
+      "visual": {
+        "bgQuery": "silicon solar cell",
+        "label": "First practical silicon solar cell",
+        "sub": "Shown by Bell Labs",
+        "type": "stat",
+        "value": "1954"
+      }
+    },
+    {
+      "say": "Today's panel holds many cells, usually silicon. So what wakes them up?",
+      "visual": {
+        "imageQuery": "solar panel cells close up",
+        "kicker": "INSIDE THE PANEL",
+        "preset": "hero",
+        "subtitle": "Usually made of silicon",
+        "title": "Many Small Cells",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Light's tiny energy packets, called photons, knock electrons loose like marbles.",
+      "visual": {
+        "bgQuery": "sunlight sky",
+        "nodes": [
+          {
+            "cue": "Light's",
+            "id": "light",
+            "label": "Sunlight",
+            "sub": "tiny packets of energy"
+          },
+          {
+            "cue": "photons",
+            "id": "photon",
+            "label": "Photons",
+            "sub": "hit the cell"
+          },
+          {
+            "cue": "electrons",
+            "id": "electron",
+            "label": "Electrons",
+            "sub": "knocked loose, like marbles"
+          }
+        ],
+        "title": "Light Hits The Cell",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "A built-in push, like a slope, rolls them one way. That's electricity!",
+      "visual": {
+        "bgQuery": "glass marbles",
+        "nodes": [
+          {
+            "cue": "push",
+            "id": "push",
+            "label": "Built-In Push",
+            "sub": "an electric field"
+          },
+          {
+            "cue": "rolls",
+            "id": "flow",
+            "label": "Electrons Roll",
+            "sub": "all one way"
+          },
+          {
+            "cue": "electricity",
+            "id": "power",
+            "label": "Electricity"
+          }
+        ],
+        "title": "One Way Only",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "But most homes need a different kind, so an inverter box changes it.",
+      "visual": {
+        "bgQuery": "solar inverter",
+        "nodes": [
+          {
+            "cue": "different",
+            "id": "dc",
+            "label": "From The Panel",
+            "sub": "direct current (DC)"
+          },
+          {
+            "cue": "inverter",
+            "id": "inverter",
+            "label": "Inverter Box",
+            "sub": "changes it"
+          },
+          {
+            "cue": "changes",
+            "id": "ac",
+            "label": "Most Homes Use",
+            "sub": "alternating current (AC)"
+          }
+        ],
+        "title": "Make It Home Ready",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "The catch? Clouds mean less power, and at night there's none.",
+      "visual": {
+        "bgQuery": "cloudy sky",
+        "items": [
+          {
+            "cue": "Clouds",
+            "icon": "☁️",
+            "text": "Clouds: less power"
+          },
+          {
+            "cue": "night",
+            "icon": "🌙",
+            "text": "Night: no power"
+          }
+        ],
+        "title": "The Catch",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Sunshine can become your power. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "sunrise solar panels",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "hostClip": "assets/avatar-video/gemini/tech-12280730-how-solar-panel-turns/outro.mp4",
+        "title": "Sunshine Becomes Your Power",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Light knocks electrons loose, a built-in push sends them one way, and that flow is electricity.\nWhat would you power first with sunshine?",
+    "card": {
+      "bottom": "Light knocks electrons loose, and their one-way flow is electricity.",
+      "top": "A flat sheet with no moving parts can power your home"
+    },
+    "hashtags": [
+      "#solarpanel",
+      "#solarenergy",
+      "#howitworks",
+      "#cleanenergy",
+      "#everydaytech"
+    ],
+    "hook": "A flat sheet with no moving parts can power your home. So what is happening inside it?",
+    "ytDescription": "Light knocks electrons loose inside a solar cell, and a built-in electric field pushes them one way to make electricity. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "how solar panels work",
+      "solar energy explained",
+      "solar cell",
+      "inverter",
+      "how it works",
+      "tech for beginners"
+    ],
+    "ytTitle": "No Moving Parts: How Does a Solar Panel Make Electricity?"
+  },
+  "style": "clean",
+  "theme": "studio",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Bamba bapa lisilo na sehemu inayosogea linaweza kuwasha umeme nyumbani kwako.",
+          "visual": {
+            "kicker": "HAKUNA KINACHOSOGEA",
+            "subtitle": "Linafanyaje hivyo?",
+            "title": "Bamba Bapa Lawasha Nyumba"
+          }
+        },
+        {
+          "say": "Bell Labs walionyesha seli ya kwanza ya sola ya silicon inayofaa kutumika mwaka elfu moja mia tisa hamsini na nne.",
+          "visual": {
+            "label": "Seli ya kwanza ya sola ya silicon inayofaa",
+            "sub": "Ilionyeshwa na Bell Labs"
+          }
+        },
+        {
+          "say": "Paneli ya leo ina seli nyingi, kwa kawaida za silicon. Nini kinaziamsha?",
+          "visual": {
+            "kicker": "NDANI YA PANELI",
+            "subtitle": "Kwa kawaida za silicon",
+            "title": "Seli Ndogo Nyingi"
+          }
+        },
+        {
+          "say": "Vifurushi vidogo vya nishati ya mwanga, viitwavyo photons, hufyatua electrons kama gololi.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Vifurushi",
+                "id": "light",
+                "label": "Mwanga Wa Jua",
+                "sub": "vifurushi vidogo vya nishati"
+              },
+              {
+                "cue": "photons",
+                "id": "photon",
+                "label": "Photons",
+                "sub": "zinagonga seli"
+              },
+              {
+                "cue": "electrons",
+                "id": "electron",
+                "label": "Electrons",
+                "sub": "zinafyatuka, kama gololi"
+              }
+            ],
+            "title": "Mwanga Unagonga Seli"
+          }
+        },
+        {
+          "say": "Msukumo uliomo ndani, kama mteremko, unazipeleka upande mmoja. Huo ndio umeme!",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Msukumo",
+                "id": "push",
+                "label": "Msukumo Wa Ndani",
+                "sub": "nguvu ya umeme"
+              },
+              {
+                "cue": "unazipeleka",
+                "id": "flow",
+                "label": "Electrons Zinateleza",
+                "sub": "zote upande mmoja"
+              },
+              {
+                "cue": "umeme",
+                "id": "power",
+                "label": "Umeme"
+              }
+            ],
+            "title": "Upande Mmoja Tu"
+          }
+        },
+        {
+          "say": "Ila nyumba nyingi zinahitaji umeme wa aina nyingine, kwa hiyo inverter huubadilisha.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "aina",
+                "id": "dc",
+                "label": "Kutoka Kwenye Paneli",
+                "sub": "direct current (DC)"
+              },
+              {
+                "cue": "inverter",
+                "id": "inverter",
+                "label": "Kisanduku Cha Inverter",
+                "sub": "kinaubadilisha"
+              },
+              {
+                "cue": "huubadilisha",
+                "id": "ac",
+                "label": "Nyumba Nyingi Hutumia",
+                "sub": "alternating current (AC)"
+              }
+            ],
+            "title": "Unaandaliwa Kwa Nyumbani"
+          }
+        },
+        {
+          "say": "Changamoto? Mawingu yakiwepo umeme unapungua, na usiku hakuna kabisa.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Mawingu",
+                "icon": "☁️",
+                "text": "Mawingu: umeme unapungua"
+              },
+              {
+                "cue": "usiku",
+                "icon": "🌙",
+                "text": "Usiku: hakuna umeme"
+              }
+            ],
+            "title": "Changamoto Yake"
+          }
+        },
+        {
+          "say": "Jua linaweza kuwa umeme wako. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Jua Linakuwa Umeme Wako"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Mwanga unafyatua electrons, msukumo wa ndani unazipeleka upande mmoja, na huo ndio umeme.\nUngekuwa na umeme wa jua, ungewasha nini kwanza?",
+        "hashtags": [
+          "#umemewajua",
+          "#sola",
+          "#teknolojia",
+          "#sayansi",
+          "#maajabu"
+        ],
+        "hook": "Bamba bapa lisilosogea linaweza kuwasha umeme nyumbani. Ndani yake kunatokea nini?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
