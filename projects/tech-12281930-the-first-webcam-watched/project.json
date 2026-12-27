@@ -13,6 +13,7 @@
       "say": "The first webcam had one job: watch the coffee.",
       "visual": {
         "bgQuery": "coffee pot",
+        "hostClip": "assets/avatar-video/gemini/tech-12281930-the-first-webcam-watched/hook.mp4",
         "kicker": "THE FIRST WEBCAM",
         "title": "Its Only Job: Watch Coffee",
         "type": "title"
