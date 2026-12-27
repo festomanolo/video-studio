@@ -1,0 +1,529 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "In 1925, sled dog teams relayed medicine to Nome, Alaska. Balto became famous, but Togo ran a much longer part. Who is a hero you never thanked? #balto #togo #serumrun #sleddogs #hiddenhistory",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12292100-the-1925-serum-run",
+  "mode": "trend",
+  "music": {
+    "query": "calm cinematic ambient",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "In 1925, a town's only hope was running on four legs.",
+      "visual": {
+        "cast": [
+          {
+            "act": "run",
+            "at": [
+              -0.3,
+              0.1
+            ],
+            "id": "musher",
+            "look": "polar",
+            "mood": "scared",
+            "to": [
+              0.3,
+              0.1
+            ]
+          }
+        ],
+        "era": "modern",
+        "label": "Alaska, 1925",
+        "photo": {
+          "caption": "Gunnar Kaasen and Balto",
+          "commons": "File:Gunnar Kaasen and dog Balto, Seattle, March 21, 1925 (MOHAI 4619).jpg",
+          "cue": "four",
+          "secs": 2.0
+        },
+        "set": "ice",
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "musher",
+            "shake": true
+          },
+          {
+            "cam": "wide",
+            "cue": "hope"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "snow"
+      }
+    },
+    {
+      "say": "That winter, a disease called diphtheria threatened Nome, Alaska, especially its children.",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "id": "child",
+            "look": "child",
+            "mood": "sad"
+          },
+          {
+            "act": "pray",
+            "at": [
+              0.6,
+              0.0
+            ],
+            "face": "child",
+            "id": "mother",
+            "look": "woman",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "Nome, Alaska",
+        "props": [
+          {
+            "at": [
+              -1.1,
+              -1.4
+            ],
+            "id": "bed",
+            "kind": "bed"
+          },
+          {
+            "at": [
+              1.1,
+              -1.3
+            ],
+            "id": "candles",
+            "kind": "candles"
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "medium"
+          },
+          {
+            "cam": "close",
+            "cue": "threatened",
+            "focus": "mother"
+          },
+          {
+            "cam": "push",
+            "cue": "children",
+            "focus": "child"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "The town needed a medicine called antitoxin. A train carried it as far as Nenana.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "id": "doc",
+            "look": "scientist",
+            "mood": "sad"
+          },
+          {
+            "act": "give",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "doc",
+            "hold": "bag",
+            "id": "porter",
+            "look": "worker"
+          }
+        ],
+        "era": "modern",
+        "label": "Nenana",
+        "props": [
+          {
+            "at": [
+              0.1,
+              -0.6
+            ],
+            "id": "crate",
+            "kind": "crate",
+            "size": 0.9
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "doc"
+          },
+          {
+            "cam": "insert",
+            "cue": "antitoxin",
+            "focus": "crate"
+          },
+          {
+            "cam": "wide",
+            "cue": "train"
+          }
+        ],
+        "time": "grey",
+        "type": "toon",
+        "weather": "snow"
+      }
+    },
+    {
+      "say": "From there, 20 mushers and about 150 sled dogs passed it on, team to team.",
+      "visual": {
+        "cast": [
+          {
+            "act": "give",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "face": "second",
+            "hold": "bag",
+            "id": "first",
+            "look": "polar"
+          },
+          {
+            "act": "give",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "first",
+            "id": "second",
+            "look": "polar",
+            "outfit": {
+              "top": "#8d2436"
+            }
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 18,
+          "look": "polar"
+        },
+        "era": "modern",
+        "set": "ice",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "wide",
+            "cue": "about"
+          },
+          {
+            "cam": "medium",
+            "cue": "passed",
+            "focus": "second"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon",
+        "weather": "snow"
+      }
+    },
+    {
+      "say": "They covered about 674 miles in roughly five and a half days, through extreme cold.",
+      "visual": {
+        "cast": [
+          {
+            "act": "run",
+            "at": [
+              -0.9,
+              0.2
+            ],
+            "hold": "lantern",
+            "id": "runner",
+            "look": "polar",
+            "mood": "scared",
+            "to": [
+              0.8,
+              0.2
+            ]
+          }
+        ],
+        "era": "modern",
+        "label": "About 1,085 kilometres",
+        "set": "ice",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "track",
+            "cue": "roughly",
+            "focus": "runner"
+          },
+          {
+            "cam": "extreme",
+            "cue": "extreme",
+            "focus": "runner",
+            "shake": true
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "snow"
+      }
+    },
+    {
+      "say": "Balto led the final team into Nome, driven by Gunnar Kaasen. That dog became famous.",
+      "visual": {
+        "cast": [
+          {
+            "act": "wave",
+            "at": [
+              0,
+              0.1
+            ],
+            "id": "kaasen",
+            "look": "polar",
+            "mood": "happy"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 28,
+          "mood": "happy"
+        },
+        "era": "modern",
+        "label": "The final team",
+        "photo": {
+          "caption": "Gunnar Kaasen with Balto",
+          "commons": "File:Gunnar Kaasen with Balto.jpg",
+          "cue": "driven",
+          "secs": 3.2
+        },
+        "set": "street",
+        "shots": [
+          {
+            "cam": "pull"
+          },
+          {
+            "cam": "medium",
+            "cue": "driven",
+            "focus": "kaasen"
+          },
+          {
+            "cam": "low",
+            "cue": "famous",
+            "do": {
+              "kaasen": "cheer"
+            },
+            "focus": "kaasen"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon",
+        "weather": "snow"
+      }
+    },
+    {
+      "say": "Today, there's a statue of Balto in New York's Central Park. But that's only part of the story.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "guide",
+            "id": "visitor",
+            "look": "child",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Central Park, New York",
+        "photo": {
+          "caption": "Balto's statue",
+          "commons": "File:Balto.jpg",
+          "cue": "statue",
+          "secs": 2.8
+        },
+        "set": "field",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "statue",
+            "focus": "visitor"
+          },
+          {
+            "cam": "close",
+            "cue": "only",
+            "do": {
+              "guide": "think"
+            },
+            "focus": "guide",
+            "mood": {
+              "guide": "calm"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Another dog, Togo, with musher Leonhard Seppala, covered a much longer and very dangerous stretch.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.8,
+              0.1
+            ],
+            "id": "seppala",
+            "look": "polar",
+            "mood": "scared",
+            "outfit": {
+              "top": "#7d5a36"
+            },
+            "to": [
+              0.4,
+              0.1
+            ]
+          }
+        ],
+        "era": "modern",
+        "label": "Togo and Seppala",
+        "photo": {
+          "caption": "Seppala and his sled dogs, Togo at left",
+          "commons": "File:Leonhard Seppala with dogs.jpg",
+          "cue": "Togo",
+          "secs": 3.4
+        },
+        "set": "ice",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "top",
+            "cue": "much"
+          },
+          {
+            "cam": "close",
+            "cue": "dangerous",
+            "focus": "seppala",
+            "shake": true
+          }
+        ],
+        "time": "grey",
+        "type": "toon",
+        "weather": "snow"
+      }
+    },
+    {
+      "say": "Balto got the statue. So who are the heroes we forget to thank?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
+              0.2
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.7,
+              0.0
+            ],
+            "face": "guide",
+            "id": "musher",
+            "look": "polar",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "set": "ice",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "close",
+            "cue": "who",
+            "focus": "guide"
+          },
+          {
+            "cam": "push",
+            "cue": "forget",
+            "focus": "musher",
+            "mood": {
+              "musher": "happy"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "snow"
+      }
+    }
+  ],
+  "social": {
+    "caption": "In 1925, sled dog teams carried medicine to Nome, Alaska, through extreme cold.\nBalto became famous, and Togo's part deserves to be remembered too.\nWho is a hero people forget to thank?",
+    "hashtags": [
+      "#balto",
+      "#togo",
+      "#serumrun",
+      "#sleddogs",
+      "#hiddenhistory"
+    ],
+    "hook": "Balto got the statue. But another dog ran a much longer, very dangerous part of the route.",
+    "ytDescription": "In 1925, mushers and sled dogs relayed diphtheria antitoxin to Nome, Alaska. Follow for more Hidden History.",
+    "ytTags": [
+      "1925 serum run",
+      "balto",
+      "togo sled dog",
+      "nome alaska",
+      "leonhard seppala",
+      "gunnar kaasen",
+      "sled dogs",
+      "hidden history"
+    ],
+    "ytTitle": "Balto Got the Statue. What About Togo? The 1925 Serum Run"
+  },
+  "style": "editorial",
+  "theme": "ocean",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
