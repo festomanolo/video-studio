@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "3217bf4b-6c92-48ac-87db-90d13fc8fe43",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/ns8ZB9Zi1p.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "daabe81a-e09c-4291-9cd7-c8e6cbb738d2",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/nAEAICBoA8.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798378196.676883,
+  "queuedAt": 1798378088.609259,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "The words on your e-reader aren't glowing. They're made of something that moves.\n\nTiny capsules hold black and white specks, and a small electric push decides which colour you see. Room light does the rest, just like on paper. Do you prefer reading on paper or on a screen?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#ereader #eink #howitworks #everydaytech #EverydayTechMagic\n\nCredits:\nimage \"Amazon Kindle Paperwhite 5 Eleventh Generation (C2V2L3) 6-inch e-reader in etui\" by WrS.tm.pl (Public domain) https://commons.wikimedia.org/wiki/File:Amazon_Kindle_Paperwhite_5_Eleventh_Generation_(C2V2L3)_6-inch_e-reader_in_etui.jpg\nimage \"Soul Bowl 70, Tulane Stadium - Crowd shot\" by Uncredited photographer for the Jambalaya (Public domain) https://commons.wikimedia.org/wiki/File:Soul_Bowl_70,_Tulane_Stadium_-_Crowd_shot.jpg\nimage \"Moving Water and Ink (Unsplash)\" by Adrien Ledoux adrienl (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Moving_Water_and_Ink_(Unsplash).jpg\nimage \"E-ink display\" by Nikita Mikheev (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:E-ink_display.jpg\nimage \"Open Book Tahquitz\" by OMCV (Public domain) https://commons.wikimedia.org/wiki/File:Open_Book_Tahquitz.JPG\nimage \"Kobo H20 e-reader\" by Marley Sexton (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Kobo_H20_e-reader.jpg",
+      "channel": "_festomanolo",
+      "date": "2026-12-30T16:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmy5vy1bw00089kc4w6ue7e8j"
+        }
+      ],
+      "scheduledAt": 1798378196.676853,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
