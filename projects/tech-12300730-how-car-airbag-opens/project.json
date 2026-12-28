@@ -38,3 +38,24 @@
             "id": "sensors",
             "label": "Car Sensors",
             "sub": "notice violent slowdown"
+          },
+          {
+            "cue": "computer",
+            "id": "computer",
+            "label": "Small Computer",
+            "sub": "makes the call"
+          },
+          {
+            "cue": "airbag",
+            "id": "airbag",
+            "label": "Airbag Fires",
+            "sub": "triggers right away"
+          }
+        ],
+        "title": "How It Triggers",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Many airbags make gas with a fast chemical reaction; some use stored gas.",
+      "visual": {
