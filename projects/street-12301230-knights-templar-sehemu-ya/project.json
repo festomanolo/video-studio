@@ -470,3 +470,46 @@
           {
             "cam": "push",
             "focus": "j"
+          },
+          {
+            "cam": "close",
+            "cue": "Jacques",
+            "focus": "j"
+          },
+          {
+            "cam": "crane",
+            "cue": "moto"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Kuna nadharia msako huo ulileta nuksi ya Ijumaa tarehe 13, lakini wanahistoria hawajathibitisha; bado wanabishana.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.75,
+              0
+            ],
+            "face": "w",
+            "hold": "book",
+            "id": "sc",
+            "look": "scholar",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.8,
+              0
+            ],
+            "face": "sc",
+            "id": "w",
+            "look": "woman",
+            "mood": "scared"
+          }
