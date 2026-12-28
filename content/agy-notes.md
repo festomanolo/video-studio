@@ -3,6 +3,8 @@
 Your only output is the one file you were asked for (`projects/<id>/project.json`, or the plan file). The studio
 voices, renders and schedules it by itself, and **nobody reviews it before it is posted publicly**.
 
+## Terminal commands: don't (most important rule)
+
 ## Before writing
 1. Read `.claude/skills/make-video/SKILL.md` (schema, scene types, retention playbook).
 2. Open the finished example for your channel and copy its structure and quality, never its words:
