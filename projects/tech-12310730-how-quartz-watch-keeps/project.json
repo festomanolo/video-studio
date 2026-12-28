@@ -96,3 +96,36 @@
             "label": "One Exact Pulse",
             "sub": "every single second"
           }
+        ],
+        "title": "From Crystal to One Second",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "That pulse moves the hands or changes the digits for tonight's countdown.",
+      "visual": {
+        "bgQuery": "analog watch dial",
+        "items": [
+          {
+            "cue": "hands",
+            "icon": "⌚",
+            "text": "Moves the watch hands"
+          },
+          {
+            "cue": "digits",
+            "icon": "🔢",
+            "text": "Or changes the digits"
+          },
+          {
+            "cue": "countdown",
+            "icon": "✨",
+            "text": "Keeps tonight's countdown steady"
+          }
+        ],
+        "title": "One Pulse, Right on Time",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "A tiny crystal keeps us on time. Follow for the magic hiding in your everyday tech.",
+      "visual": {
