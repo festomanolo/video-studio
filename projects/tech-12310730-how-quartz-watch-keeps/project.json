@@ -1,0 +1,32 @@
+{
+  "caption": "Inside a cheap watch, a tiny crystal shakes 32,768 times a second to keep time. #quartzwatch #howitworks #watches #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12310730-how-quartz-watch-keeps",
+  "mode": "explainer",
+  "music": {
+    "query": "soft ambient ticks minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Inside a cheap watch, a crystal shakes thousands of times a second.",
+      "visual": {
+        "bgQuery": "wristwatch closeup",
+        "kicker": "HOW A QUARTZ WATCH WORKS",
+        "title": "A Watch's Hidden Crystal",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Tonight, many people will count down the year's last seconds. What keeps your watch steady?",
+      "visual": {
+        "bgQuery": "fireworks night",
+        "items": [
+          {
+            "cue": "Tonight",
+            "icon": "🎆",
+            "text": "New Year countdown tonight"
+          },
+          {
+            "cue": "last",
