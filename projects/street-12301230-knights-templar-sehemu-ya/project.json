@@ -599,3 +599,46 @@
             "cue": "Unadhani",
             "focus": "s"
           },
+          {
+            "cam": "wide",
+            "cue": "Nifollow",
+            "do": {
+              "s": "wave"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mfalme Philip wa Nne alidaiwa madeni makubwa na Knights Templar.\nTarehe 13 Oktoba 1307 aliwakamata kote Ufaransa, na mwaka 1312 Papa Clement wa Tano akalifuta shirika hilo.\nWewe unadhani Ijumaa tarehe 13 ni nuksi kweli au ni simulizi tu?",
+    "hashtags": [
+      "#KnightsTemplar",
+      "#IjumaaTarehe13",
+      "#historia",
+      "#Ufaransa",
+      "#Tanzania"
+    ],
+    "hook": "Asubuhi moja mwaka 1307, mfalme aliwakamata Templar kote Ufaransa. Kwa nini hasa?",
+    "ytDescription": "Tarehe 13 Oktoba 1307, Mfalme Philip wa Nne wa Ufaransa aliwakamata Knights Templar kote nchini humo, na mwaka 1314 Jacques de Molay alichomwa moto Paris. Je, tukio hili ndilo lililoleta nuksi ya Ijumaa tarehe 13, au ni hadithi maarufu tu? Nifollow upate simulizi nyingine za siri za historia ya dunia.",
+    "ytTags": [
+      "Knights Templar",
+      "Ijumaa tarehe 13",
+      "historia ya dunia",
+      "Jacques de Molay",
+      "Mfalme Philip wa Nne",
+      "Ufaransa",
+      "siri za dunia"
+    ],
+    "ytTitle": "Knights Templar (Sehemu 3): Ijumaa tarehe 13 na mwisho wao"
+  },
+  "style": "editorial",
+  "theme": "slate",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street"
+  }
+}
