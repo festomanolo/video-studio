@@ -3169,6 +3169,8 @@
       "format": "jokes",
       "hook": "I told the cloud a secret. It leaked by lunchtime.",
       "id": "c0166",
+      "job": "j1a2bc07e019",
+      "manual": true,
       "planned": true,
       "slot": "12:00",
       "status": "planned",
