@@ -1,0 +1,290 @@
+{
+  "caption": "One New Year's Eve, the world feared its own computers. #y2k #millenniumbug #techhistory #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12311930-y2k-the-new-year",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient cinematic tension",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "One New Year's Eve, the world feared its own computers.",
+      "visual": {
+        "bgQuery": "New Year fireworks",
+        "hostClip": "assets/avatar-video/gemini/tech-12311930-y2k-the-new-year/hook.mp4",
+        "kicker": "THE Y2K BUG",
+        "title": "When Computers Feared Midnight",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Older programs saved space by storing years with just two digits, writing 1999 as 99.",
+      "visual": {
+        "bgQuery": "vintage computer",
+        "label": "two digits stored for 1999",
+        "sub": "Older programs saved memory space this way",
+        "type": "stat",
+        "value": "99"
+      }
+    },
+    {
+      "say": "Like a two-wheel date stamp, when 2000 arrived as 00, computers could read 1900.",
+      "visual": {
+        "bgQuery": "date stamp",
+        "nodes": [
+          {
+            "cue": "two-wheel",
+            "id": "y99",
+            "label": "Year 99",
+            "sub": "read as 1999"
+          },
+          {
+            "cue": "2000",
+            "id": "y00",
+            "label": "Year 00",
+            "sub": "arrives at midnight"
+          },
+          {
+            "cue": "1900",
+            "id": "err",
+            "label": "Reads 1900",
+            "sub": "dates go wrong"
+          }
+        ],
+        "title": "How Two Digits Confuse A Clock",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "People called it the millennium bug, and worried vital dates would fail at midnight.",
+      "visual": {
+        "bgQuery": "digital clock",
+        "items": [
+          {
+            "cue": "called",
+            "icon": "🐛",
+            "text": "Also called the Y2K bug"
+          },
+          {
+            "cue": "dates",
+            "icon": "📅",
+            "text": "Dates could jump back"
+          },
+          {
+            "cue": "midnight",
+            "icon": "🕛",
+            "text": "Midnight on New Year's Eve"
+          }
+        ],
+        "title": "The Millennium Bug Worry",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "In the years before, programmers worldwide checked and repaired huge amounts of old code.",
+      "visual": {
+        "kicker": "QUIET TEAMWORK",
+        "preset": "globe",
+        "subtitle": "Checking systems around the world before midnight",
+        "title": "Programmers Repaired The Code",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "When midnight came on 31 December 1999, small faults appeared, but no worldwide disaster.",
+      "visual": {
+        "bgQuery": "midnight clock",
+        "label": "31 December at midnight",
+        "sub": "Some small faults, but no worldwide disaster",
+        "type": "stat",
+        "value": "1999"
+      }
+    },
+    {
+      "say": "How big the danger was is still debated, though many experts think repairs prevented trouble.",
+      "visual": {
+        "bgQuery": "server room",
+        "items": [
+          {
+            "cue": "debated",
+            "icon": "🤔",
+            "text": "True danger is still debated"
+          },
+          {
+            "cue": "experts",
+            "icon": "🛠️",
+            "text": "Many experts credit the repairs"
+          },
+          {
+            "cue": "repairs",
+            "icon": "✅",
+            "text": "Problems fixed before midnight"
+          }
+        ],
+        "title": "Why So Little Went Wrong",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Quietly fix a problem in time, and nothing happens. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "person typing laptop",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Nothing Happened Because People Fixed It",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Older programs stored 1999 as just 99, so 00 looked like 1900.\nProgrammers worldwide quietly repaired the code before midnight.\nDo you remember where you were on New Year's Eve 1999?",
+    "card": {
+      "bottom": "Programmers fixed the two-digit date bug before midnight.",
+      "top": "One New Year's Eve, the world feared its own computers"
+    },
+    "hashtags": [
+      "#y2k",
+      "#millenniumbug",
+      "#techhistory",
+      "#coding",
+      "#everydaytech"
+    ],
+    "hook": "One New Year's Eve, the world feared its own computers. Why did almost nothing break at midnight?",
+    "ytDescription": "Before midnight on 31 December 1999, programmers around the world worked to fix a two-digit date bug that could have made 2000 look like 1900. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "Y2K",
+      "Y2K bug",
+      "millennium bug",
+      "1999",
+      "history of tech",
+      "computer history"
+    ],
+    "ytTitle": "Y2K: Why the World Feared Its Computers on New Year's Eve"
+  },
+  "style": "cinematic",
+  "theme": "night",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Usiku mmoja wa mwaka mpya, dunia nzima iliogopa kompyuta zake yenyewe.",
+          "visual": {
+            "kicker": "TATIZO LA Y2K",
+            "title": "Kompyuta Zilipoogopwa Usiku Wa Mwaka Mpya"
+          }
+        },
+        {
+          "say": "Programu za zamani ziliokoa nafasi kwa kuandika mwaka kwa tarakimu mbili, tisini na tisa.",
+          "visual": {
+            "label": "tarakimu mbili kwa mwaka",
+            "sub": "Programu za zamani zilihifadhi kumbukumbu hivi"
+          }
+        },
+        {
+          "say": "Kama muhuri wa tarehe wa gurudumu mbili, sifuri sifuri ingeweza kusomeka elfu moja mia tisa.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "muhuri",
+                "id": "y99",
+                "label": "Mwaka 99",
+                "sub": "unasomeka 1999"
+              },
+              {
+                "cue": "sifuri",
+                "id": "y00",
+                "label": "Mwaka 00",
+                "sub": "unafika saa sita usiku"
+              },
+              {
+                "cue": "kusomeka",
+                "id": "err",
+                "label": "Inasoma 1900",
+                "sub": "tarehe zinaharibika"
+              }
+            ],
+            "title": "Tarakimu Mbili Zinavyochanganya Saa"
+          }
+        },
+        {
+          "say": "Watu walikiita tatizo la milenia, wakihofia tarehe muhimu zingeshindwa kufanya kazi.",
+          "visual": {
+            "items": [
+              {
+                "cue": "walikiita",
+                "text": "Pia iliitwa Y2K bug"
+              },
+              {
+                "cue": "tarehe",
+                "text": "Tarehe zingeweza kurudi nyuma"
+              },
+              {
+                "cue": "kazi",
+                "text": "Usiku wa mwaka mpya"
+              }
+            ],
+            "title": "Hofu Ya Tatizo La Milenia"
+          }
+        },
+        {
+          "say": "Miaka iliyotangulia, wataalamu wa programu duniani kote walikagua na kurekebisha msimbo mwingi wa zamani.",
+          "visual": {
+            "kicker": "USHIRIKIANO KIMYA KIMYA",
+            "subtitle": "Kukagua mifumo duniani kote kabla ya saa sita",
+            "title": "Wataalamu Walirekebisha Msimbo"
+          }
+        },
+        {
+          "say": "Saa sita usiku tarehe thelathini na moja Desemba, kasoro ndogo zilitokea, bila janga kubwa.",
+          "visual": {
+            "label": "31 Desemba saa sita usiku",
+            "sub": "Kasoro chache ndogo, lakini hakuna janga la dunia"
+          }
+        },
+        {
+          "say": "Ukubwa wa hatari bado unabishaniwa, ila wataalamu wengi wanaamini marekebisho hayo yalizuia matatizo.",
+          "visual": {
+            "items": [
+              {
+                "cue": "unabishaniwa",
+                "text": "Ukubwa wa hatari bado unabishaniwa"
+              },
+              {
+                "cue": "wataalamu",
+                "text": "Wataalamu wengi wanasifu marekebisho"
+              },
+              {
+                "cue": "marekebisho",
+                "text": "Matatizo yalitatuliwa kabla ya usiku"
+              }
+            ],
+            "title": "Kwa Nini Mambo Yalienda Sawa"
+          }
+        },
+        {
+          "say": "Tatizo likitatuliwa mapema kimya kimya, huonekana hakijatokea. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Hakuna Kilichoharibika Kwa Sababu Ilitatuliwa"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Programu za zamani ziliandika 1999 kama 99, hivyo 00 ilionekana kama 1900.\nWataalamu duniani kote walirekebisha msimbo kabla ya saa sita usiku.\nWewe unakumbuka wapi ulipokuwa usiku wa mwaka mpya 1999?",
+        "hashtags": [
+          "#y2k",
+          "#historiayateknolojia",
+          "#teknolojia",
+          "#kompyuta",
+          "#programu"
+        ],
+        "hook": "Usiku mmoja wa mwaka mpya, dunia iliogopa kompyuta zake. Kwa nini karibu hakuna kilichoharibika?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
