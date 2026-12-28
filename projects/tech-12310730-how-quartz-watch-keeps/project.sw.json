@@ -61,3 +61,35 @@
         "sub": "Inapopata umeme kutoka kwenye betri",
         "type": "stat",
         "value": "32,768"
+      }
+    },
+    {
+      "say": "Fikiria mapigo ya moyo yaliyo sawa, ila ya haraka mno. Unayapunguzaje kasi?",
+      "visual": {
+        "kicker": "MWENDO ULIO SAWA",
+        "preset": "cubes",
+        "subtitle": "Mapigo tulivu yanayohitaji kupunguzwa kasi",
+        "title": "Haraka Mno Kuonyesha",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Chipu ndogo huhesabu mitikisiko, na kugawa idadi hiyo nusu mara kumi na tano hadi pigo moja kamili kwa sekunde.",
+      "visual": {
+        "bgQuery": "microchip circuit",
+        "nodes": [
+          {
+            "cue": "Chipu",
+            "id": "count",
+            "label": "Chipu Ndogo",
+            "sub": "inahesabu mitikisiko 32,768"
+          },
+          {
+            "cue": "nusu",
+            "id": "halve",
+            "label": "Gawa Nusu Mara 15",
+            "sub": "inapunguza idadi nusu nusu"
+          },
+          {
+            "cue": "pigo",
+            "id": "pulse",
