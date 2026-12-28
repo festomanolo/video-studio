@@ -354,3 +354,47 @@
           {
             "cam": "pull",
             "focus": "e"
+          },
+          {
+            "cam": "close",
+            "cue": "Wajerumani",
+            "focus": "o"
+          },
+          {
+            "cam": "wide",
+            "cue": "Walidhani"
+          }
+        ],
+        "time": "grey",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo walipokosea. Badala ya kuzimika, vita vilienea kusini kote hadi mwaka 1907.",
+      "visual": {
+        "cast": [
+          {
+            "act": "run",
+            "at": [
+              -0.8,
+              0.2
+            ],
+            "hold": "spear",
+            "id": "w",
+            "look": "warrior",
+            "mood": "angry",
+            "to": [
+              0.4,
+              0.2
+            ]
+          },
+          {
+            "act": "point",
+            "at": [
+              0.9,
+              -0.3
+            ],
+            "face": "w",
+            "hold": "torch",
+            "id": "c",
