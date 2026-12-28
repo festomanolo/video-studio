@@ -30,3 +30,36 @@
      ],
      "objects": [
       { "id": "hill", "type": "poly", "points": [["-3", "s"], ["-3+e", "s+m*e"], ["-3+e", "-5.5"], ["-3", "-5.5"]], "fill": "softgreen", "color": "softgreen", "width": 0, "opacity": 0.45 },
+      { "id": "path", "type": "line", "x1": -3, "y1": "s", "x2": "-3+e", "y2": "s+m*e", "color": "green", "width": 14 },
+      { "id": "across", "type": "line", "x1": -3, "y1": "s", "x2": "-3+r", "y2": "s", "color": "blue", "width": 11, "head": "end", "enter": "pop" },
+      { "id": "rise", "type": "line", "x1": "-3+r", "y1": "s", "x2": "-3+r", "y2": "s+m*r*k", "color": "amber", "width": 11, "head": "end", "enter": "pop" },
+      { "id": "me", "type": "mascot", "x": "-3+p", "y": "s+m*p", "rot": "atan2(m,1)" }
+     ] } },
+  { "say": "Start at the bottom. Go one square across. The path takes you up two squares.",
+    "visual": { "type": "lesson", "card": "",
+     "do": [
+      { "set": { "p": 0, "me.mood": "calm" }, "until": "bottom" },
+      { "cue": "one", "set": { "r": 1 }, "until": "across" },
+      { "cue": "takes", "set": { "p": 1, "k": 1 }, "until": "two" }
+     ],
+     "objects": [
+      { "id": "la", "type": "label", "cue": "one", "x": "-3+r/2", "y": "s-0.55", "text": "{{floor(r+0.01)}}", "color": "softblue", "size": 0.75 },
+      { "id": "lu", "type": "label", "cue": "up", "x": "-2.4+r", "y": "s+m*r*k/2", "text": "{{floor(m*r*k+0.01)}}", "color": "amber", "size": 0.75 }
+     ] } },
+  { "say": "Two up, one across. Two divided by one is two.",
+    "visual": { "type": "lesson",
+     "do": [
+      { "cue": "Two", "pulse": ["lu", "rise"] },
+      { "cue": "one", "pulse": ["la", "across"] },
+      { "cue": "Two#2", "card": "[deepamber:2]" },
+      { "cue": "one#2", "card": "[deepamber:2] ÷ [blue:1]" },
+      { "cue": "two#3", "card": "[deepamber:2] ÷ [blue:1] = 2", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+     ] } },
+  { "say": "That number is the gradient. It is how far up you go, for each step across.",
+    "visual": { "type": "lesson",
+     "do": [
+      { "cue": "gradient", "card": "gradient = 2", "pulse": ["path"] },
+      { "cue": "up", "card": "gradient = [deepamber:up] ÷ [blue:across]", "pulse": ["rise", "lu"] },
+      { "cue": "across", "pulse": ["across", "la"] }
+     ] } },
+  { "say": "Does a longer walk change it? Go three across. Now you are up six. Six divided by three is still two!",
