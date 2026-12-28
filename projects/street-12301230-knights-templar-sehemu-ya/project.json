@@ -169,3 +169,46 @@
             "hold": "scroll",
             "id": "k",
             "look": "king",
+            "mood": "angry"
+          },
+          {
+            "act": "kneel",
+            "at": [
+              0.8,
+              0
+            ],
+            "face": "k",
+            "hold": "spear",
+            "id": "g",
+            "look": "guard"
+          }
+        ],
+        "era": "medieval",
+        "label": "13 Oktoba 1307",
+        "photo": {
+          "caption": "Mchoro: Mfalme Philip wa Nne wa Ufaransa, karibu 1313",
+          "commons": "File:Philip IV, King of France 1285-1314.jpg",
+          "cue": "Philip"
+        },
+        "props": [
+          {
+            "at": [
+              -1.2,
+              -1.2
+            ],
+            "kind": "throne"
+          },
+          {
+            "at": [
+              1.4,
+              -1.8
+            ],
+            "kind": "banner"
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
