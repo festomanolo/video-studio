@@ -1,6 +1,10 @@
 {
   "account": "faceless",
   "attempts": 0,
+  "coverMedia": {
+    "id": "1864ac94-35d2-4599-b61c-e2e9ed9420c1",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/vMPO0o2rCV.jpg"
+  },
   "error": null,
   "nextAttempt": 0,
   "queuedAt": 1798455864.098385,
