@@ -176,3 +176,47 @@
             "act": "cheer",
             "at": [
               0.75,
+              0.1
+            ],
+            "face": "c",
+            "id": "mk",
+            "look": "mkulima",
+            "mood": "angry"
+          }
+        ],
+        "crowd": {
+          "act": "angry",
+          "count": 30,
+          "look": "mkulima"
+        },
+        "label": "Matumbi, Julai 1905",
+        "photo": {
+          "caption": "Mchoro: ramani ya Afrika Mashariki ya Kijerumani, 1905",
+          "commons": "File:094 deutsch-ostafrika (1905).png",
+          "cue": "Julai",
+          "secs": 3.0
+        },
+        "props": [
+          {
+            "at": [
+              1.1,
+              -0.5
+            ],
+            "kind": "drum"
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "low",
+            "cue": "Matumbi",
+            "focus": "c"
+          },
+          {
+            "cam": "wide",
+            "cue": "vikaanza"
+          }
+        ],
