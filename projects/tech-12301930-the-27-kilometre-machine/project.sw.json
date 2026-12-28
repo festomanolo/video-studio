@@ -1,0 +1,48 @@
+{
+  "caption": "The biggest machine of its kind studies the smallest things we know. #LargeHadronCollider #CERN #HiggsBoson #particlephysics #scienceexplained",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12301930-the-27-kilometre-machine-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient electronic minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Mashine kubwa zaidi ya aina yake inachunguza vitu vidogo zaidi tunavyovijua.",
+      "visual": {
+        "bgQuery": "particle accelerator",
+        "kicker": "UKUBWA WA KUSHANGAZA",
+        "title": "Mashine Kubwa, Vitu Vidogo",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Pale CERN, pete ya kilomita ishirini na saba iko kama mita mia moja chini ya ardhi.",
+      "visual": {
+        "bgQuery": "underground tunnel",
+        "label": "kilomita za mzunguko",
+        "sub": "Large Hadron Collider karibu na Geneva · chini ya mpaka wa Ufaransa na Uswisi",
+        "type": "stat",
+        "value": "27"
+      }
+    },
+    {
+      "say": "Kama uwanja wa mbio, inagongesha chembe ndogo za atomi ziitwazo protoni ili kuona kinachotoka.",
+      "visual": {
+        "bgQuery": "race track",
+        "nodes": [
+          {
+            "cue": "uwanja",
+            "id": "ring",
+            "label": "Uwanja Wa Mbio",
+            "sub": "Large Hadron Collider"
+          },
+          {
+            "cue": "protoni",
+            "id": "protons",
+            "label": "Protoni Zinagongana",
+            "sub": "chembe ndogo za atomi"
+          },
+          {
