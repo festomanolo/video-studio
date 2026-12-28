@@ -56,7 +56,10 @@ fn latest_slot(c: &Value, now: f64) -> Option<f64> {
     best
 }
 
-fn prompt(root: &Path) -> String {
+const API: &str = "http://127.0.0.1:4317/api";
+
+fn prompt(root: &Path, status: &Value) -> String {
+    let disk = Command::new("df").arg("-h").arg(root).output().map(|o| String::from_utf8_lossy(&o.stdout).to_string()).unwrap_or_default();
     format!(
         "You are the SUPERVISOR of this video studio's two automations: (1) nightly video production (calendar items in \
 content/calendar.json made by the autopilot between 01:00 and 06:00) and (2) publishing every finished video to AutoPost \
