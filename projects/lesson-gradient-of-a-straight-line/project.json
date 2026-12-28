@@ -136,7 +136,7 @@
       { "cue": "zero#2", "card": "[deepamber:0] ÷ [blue:4] = 0", "set": { "me.mood": "happy" }, "pulse": ["me"] }
      ],
      "objects": [
-      { "id": "f4", "type": "label", "cue": "across", "x": -1, "y": -0.6, "text": "4", "color": "softblue", "size": 0.75 }
+      { "id": "f4", "type": "label", "cue": "up", "x": -1, "y": -0.6, "text": "4", "color": "softblue", "size": 0.75 }
      ] } },
   { "say": "Road builders use this. A small gradient is easy for a full car. A big gradient is hard work!",
     "visual": { "type": "lesson", "clear": true, "card": "",
