@@ -162,3 +162,57 @@
             "outfit": {
               "hair": "#241a14",
               "legs": "#4a4038",
+              "size": 0.91,
+              "top": "#5d7348",
+              "trim": "#c7b28a"
+            },
+            "to": [
+              0.05,
+              0.25
+            ]
+          }
+        ],
+        "era": "modern",
+        "label": "South-Western France",
+        "props": [
+          {
+            "at": [
+              -0.05,
+              -1.5
+            ],
+            "id": "boulder",
+            "kind": "rock",
+            "size": 1.45
+          },
+          {
+            "at": [
+              1.2,
+              -1.7
+            ],
+            "id": "rock2",
+            "kind": "rock",
+            "size": 1.0
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "track",
+            "cue": "Marcel",
+            "focus": "marcel"
+          },
+          {
+            "cam": "low",
+            "cue": "explored",
+            "do": {
+              "friend1": "look",
+              "friend2": "point",
+              "marcel": "kneel"
+            },
+            "focus": "marcel"
+          }
+        ],
+        "time": "day",
