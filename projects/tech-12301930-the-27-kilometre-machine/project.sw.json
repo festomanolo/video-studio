@@ -46,3 +46,51 @@
             "sub": "chembe ndogo za atomi"
           },
           {
+            "cue": "kinachotoka",
+            "id": "study",
+            "label": "Kuona Kinachotoka",
+            "sub": "wanasayansi wanachunguza"
+          }
+        ],
+        "title": "Inavyofanya Kazi",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kila protoni hukimbia karibu na kasi ya mwanga, zaidi ya mizunguko elfu kumi na moja kwa sekunde.",
+      "visual": {
+        "kicker": "KARIBU NA KASI YA MWANGA",
+        "preset": "orbit",
+        "subtitle": "Kila protoni ikizunguka pete ya kilomita 27",
+        "title": "Mizunguko 11,000+ Kwa Sekunde",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Unaziongozaje? Sumaku hupozwa kama nyuzi hasi mia mbili sabini na moja, baridi kuliko anga za juu.",
+      "visual": {
+        "bgQuery": "frost crystals",
+        "label": "nyuzi joto Selsiasi",
+        "sub": "Sumaku kuu: baridi kidogo kuliko anga tupu za juu",
+        "type": "stat",
+        "value": "-271"
+      }
+    },
+    {
+      "say": "Ilianza mwaka elfu mbili na nane. Tarehe nne Julai elfu mbili kumi na mbili, CERN ilitangaza chembe mpya.",
+      "visual": {
+        "bgQuery": "science laboratory",
+        "items": [
+          {
+            "cue": "Ilianza",
+            "icon": "⚡",
+            "text": "2008: Large Hadron Collider inaanza"
+          },
+          {
+            "cue": "Julai",
+            "icon": "📅",
+            "text": "4 Julai 2012: CERN inatangaza ugunduzi"
+          },
+          {
+            "cue": "chembe",
+            "icon": "✨",
