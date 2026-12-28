@@ -1,0 +1,619 @@
+{
+ "id": "lesson-strong-passwords",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": {
+  "style": "none"
+ },
+ "voice": {
+  "engine": "kokoro",
+  "speaker": "af_heart",
+  "sentenceGap": 0.35
+ },
+ "publish": {
+  "skip": true
+ },
+ "caption": "Every extra character multiplies the work of a thief, so a long mixed password is very hard to guess.",
+ "lesson": {
+  "title": "Cybersecurity: why long passwords win",
+  "cover": 28,
+  "subject": "Computer Science",
+  "level": "Form 2",
+  "topic": "Cybersecurity",
+  "summary": "Every extra character multiplies the work of a thief, so a long mixed password is very hard to guess.",
+  "facts": [
+   "10*10 == 100",
+   "10^3 == 1000",
+   "10^4 == 10000",
+   "10000/1000 == 10",
+   "26+26+10 == 62",
+   "62^8 > 200*10^12",
+   "62^8/1000/(365*24*3600) > 6000"
+  ],
+  "quiz": [
+   {
+    "q": "A lock has 5 digits. How many codes are possible?",
+    "options": [
+     "50",
+     "10,000",
+     "100,000"
+    ],
+    "answer": 2,
+    "why": "10 × 10 × 10 × 10 × 10 = 100,000."
+   },
+   {
+    "q": "Which password is the hardest to guess?",
+    "options": [
+     "12345678",
+     "Mto7!Kiti#42w",
+     "juma"
+    ],
+    "answer": 1,
+    "why": "It is long, mixes kinds of characters and is not a common word."
+   },
+   {
+    "q": "Why does a common password fall quickly even when it is long?",
+    "options": [
+     "Thieves try common passwords first",
+     "Long passwords are always weak",
+     "Computers cannot store it"
+    ],
+    "answer": 0,
+    "why": "Attack programs begin with lists of common passwords."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "This box has a lock with one digit. How long will it keep a thief out?",
+   "visual": {
+    "type": "lesson",
+    "vars": {
+     "c": 7
+    },
+    "card": "1 digit",
+    "do": [
+     {
+      "cue": "thief",
+      "card": "1 digit = ? tries",
+      "pulse": [
+       "rob"
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "id": "b1",
+      "type": "rect",
+      "x": 0,
+      "y": 1.2,
+      "w": 1.7,
+      "h": 2.2,
+      "fill": "softblue"
+     },
+     {
+      "id": "d1",
+      "type": "label",
+      "x": 0,
+      "y": 1.2,
+      "text": "{{floor(c+0.001)}}",
+      "style": "plain",
+      "size": 1.3
+     },
+     {
+      "id": "me",
+      "type": "mascot",
+      "x": -3.6,
+      "y": -5.2,
+      "mood": "think"
+     },
+     {
+      "id": "rob",
+      "type": "label",
+      "x": 3.2,
+      "y": -4.3,
+      "text": "thief",
+      "style": "plain",
+      "size": 0.65
+     }
+    ],
+    "room": "class"
+   }
+  },
+  {
+   "say": "One digit means ten choices, from zero to nine. Ten tries, and the lock is open.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "zero",
+      "set": {
+       "c": 0
+      },
+      "over": 0
+     },
+     {
+      "cue": "zero",
+      "until": "nine",
+      "at": 0.2,
+      "ease": "linear",
+      "set": {
+       "c": 9
+      }
+     },
+     {
+      "cue": "Ten#2",
+      "card": "1 digit = [coral:10] tries",
+      "set": {
+       "b1.fill": "softcoral",
+       "me.mood": "sad"
+      },
+      "over": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "say": "Add one more digit. Now each of the ten choices has ten more. Ten times ten is one hundred.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "Add",
+      "set": {
+       "b1.x": -0.95,
+       "d1.x": -0.95,
+       "b1.fill": "softblue",
+       "c": 0,
+       "d1.text": "{{floor((c+0.001)/10)}}"
+      },
+      "over": 0.4
+     },
+     {
+      "cue": "each",
+      "until": "hundred",
+      "ease": "linear",
+      "set": {
+       "c": 99
+      }
+     },
+     {
+      "cue": "times",
+      "card": "10 × 10"
+     },
+     {
+      "cue": "hundred",
+      "card": "10 × 10 = [deepamber:100]"
+     }
+    ],
+    "objects": [
+     {
+      "id": "b2",
+      "type": "rect",
+      "x": 0.95,
+      "y": 1.2,
+      "w": 1.7,
+      "h": 2.2,
+      "fill": "softblue",
+      "cue": "more"
+     },
+     {
+      "id": "d2",
+      "type": "label",
+      "x": 0.95,
+      "y": 1.2,
+      "text": "{{mod(floor(c+0.001),10)}}",
+      "style": "plain",
+      "size": 1.3,
+      "cue": "more"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Every new digit multiplies the work by ten. Three digits: one thousand. Four digits: ten thousand.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "new",
+      "set": {
+       "b1.x": -2.85,
+       "d1.x": -2.85,
+       "b2.x": -0.95,
+       "d2.x": -0.95
+      },
+      "over": 0.8
+     },
+     {
+      "cue": "Three",
+      "card": "3 digits = [deepamber:1 000]"
+     },
+     {
+      "cue": "Four",
+      "card": "4 digits = [deepamber:10 000]",
+      "set": {
+       "me.mood": "happy"
+      },
+      "over": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "id": "b3",
+      "type": "rect",
+      "x": 0.95,
+      "y": 1.2,
+      "w": 1.7,
+      "h": 2.2,
+      "fill": "softblue",
+      "cue": "Three"
+     },
+     {
+      "id": "d3",
+      "type": "label",
+      "x": 0.95,
+      "y": 1.2,
+      "text": "9",
+      "style": "plain",
+      "size": 1.3,
+      "cue": "Three"
+     },
+     {
+      "id": "b4",
+      "type": "rect",
+      "x": 2.85,
+      "y": 1.2,
+      "w": 1.7,
+      "h": 2.2,
+      "fill": "softblue",
+      "cue": "Four"
+     },
+     {
+      "id": "d4",
+      "type": "label",
+      "x": 2.85,
+      "y": 1.2,
+      "text": "9",
+      "style": "plain",
+      "size": 1.3,
+      "cue": "Four"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Is ten thousand a lot? Not for a computer. If it tries one thousand every second, it needs only ten seconds.",
+   "visual": {
+    "type": "lesson",
+    "vars": {
+     "s": 0
+    },
+    "do": [
+     {
+      "cue": "tries",
+      "set": {
+       "s": 0
+      },
+      "over": 0
+     },
+     {
+      "cue": "one",
+      "until": "seconds",
+      "ease": "linear",
+      "set": {
+       "s": 10
+      }
+     },
+     {
+      "cue": "seconds",
+      "card": "open in [coral:10 seconds]",
+      "set": {
+       "me.mood": "wow",
+       "b1.fill": "softcoral",
+       "b2.fill": "softcoral",
+       "b3.fill": "softcoral",
+       "b4.fill": "softcoral"
+      },
+      "over": 0.2
+     }
+    ],
+    "objects": [
+     {
+      "id": "tb",
+      "type": "rect",
+      "x": -3.5,
+      "y": -1.6,
+      "w": 7,
+      "h": 0.7,
+      "fill": "paper",
+      "align": "left",
+      "cue": "tries"
+     },
+     {
+      "id": "tf",
+      "type": "rect",
+      "x": -3.5,
+      "y": -1.6,
+      "w": "max(0.01,7*s/10)",
+      "h": 0.7,
+      "fill": "coral",
+      "align": "left",
+      "cue": "tries"
+     },
+     {
+      "id": "ts",
+      "type": "label",
+      "x": 0,
+      "y": -2.6,
+      "text": "{{floor(s+0.001)}} seconds",
+      "style": "plain",
+      "size": 0.65,
+      "cue": "tries"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So make each place harder. Use small letters, capital letters and digits. That is sixty two choices, not ten.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "make",
+      "card": "",
+      "hide": [
+       "tb",
+       "tf",
+       "ts"
+      ],
+      "set": {
+       "b1.fill": "softgreen",
+       "b2.fill": "softgreen",
+       "b3.fill": "softgreen",
+       "b4.fill": "softgreen"
+      },
+      "over": 0.3
+     },
+     {
+      "cue": "small",
+      "card": "26",
+      "set": {
+       "d1.text": "k"
+      },
+      "over": 0
+     },
+     {
+      "cue": "capital",
+      "card": "26 + 26",
+      "set": {
+       "d2.text": "M"
+      },
+      "over": 0
+     },
+     {
+      "cue": "digits",
+      "card": "26 + 26 + 10",
+      "set": {
+       "d3.text": "7",
+       "d4.text": "t"
+      },
+      "over": 0
+     },
+     {
+      "cue": "sixty",
+      "card": "26 + 26 + 10 = [deepteal:62]"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then make it longer. With eight places, there are more than two hundred trillion passwords.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "eight",
+      "card": "62^8"
+     },
+     {
+      "cue": "trillion",
+      "card": "over [deepteal:200 trillion]"
+     }
+    ],
+    "objects": [
+     {
+      "id": "row",
+      "type": "rect",
+      "cue": "eight",
+      "repeat": 4,
+      "x": "-2.85+i*1.9",
+      "y": -1.4,
+      "w": 1.7,
+      "h": 2.2,
+      "fill": "softgreen"
+     },
+     {
+      "id": "e0",
+      "type": "label",
+      "x": -2.85,
+      "y": -1.4,
+      "text": "R",
+      "style": "plain",
+      "size": 1.3,
+      "cue": "eight"
+     },
+     {
+      "id": "e1",
+      "type": "label",
+      "x": -0.9500000000000002,
+      "y": -1.4,
+      "text": "4",
+      "style": "plain",
+      "size": 1.3,
+      "cue": "eight"
+     },
+     {
+      "id": "e2",
+      "type": "label",
+      "x": 0.9499999999999997,
+      "y": -1.4,
+      "text": "b",
+      "style": "plain",
+      "size": 1.3,
+      "cue": "eight"
+     },
+     {
+      "id": "e3",
+      "type": "label",
+      "x": 2.849999999999999,
+      "y": -1.4,
+      "text": "z",
+      "style": "plain",
+      "size": 1.3,
+      "cue": "eight"
+     }
+    ]
+   }
+  },
+  {
+   "say": "At the same speed, the thief now needs more than six thousand years!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "thief",
+      "pulse": [
+       "rob"
+      ]
+     },
+     {
+      "cue": "six",
+      "card": "over [deepteal:6 000 years]",
+      "pulse": [
+       "me",
+       "rob"
+      ],
+      "set": {
+       "me.mood": "happy",
+       "rob.text": "gives up"
+      },
+      "over": 0
+     }
+    ]
+   }
+  },
+  {
+   "say": "But a common password, like one two three four five, is tried first. So it falls at once.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "common",
+      "card": "",
+      "hide": [
+       "b1",
+       "b2",
+       "b3",
+       "b4",
+       "d1",
+       "d2",
+       "d3",
+       "d4",
+       "row",
+       "e0",
+       "e1",
+       "e2",
+       "e3"
+      ]
+     },
+     {
+      "cue": "falls",
+      "card": "tried [coral:first]",
+      "pulse": [
+       "bad"
+      ],
+      "set": {
+       "me.mood": "sad",
+       "rob.text": "thief"
+      },
+      "over": 0
+     }
+    ],
+    "objects": [
+     {
+      "id": "bad",
+      "type": "label",
+      "x": 0,
+      "y": 1.2,
+      "text": "12345",
+      "size": 1.5,
+      "color": "softcoral",
+      "cue": "common"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So remember: long, mixed, and never a common word. That is a strong lock.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "remember",
+      "card": "",
+      "hide": [
+       "bad"
+      ]
+     },
+     {
+      "cue": "strong",
+      "card": "a [deepteal:strong] password",
+      "pulse": [
+       "me"
+      ],
+      "set": {
+       "me.mood": "happy"
+      },
+      "over": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "id": "g1",
+      "type": "label",
+      "x": 0,
+      "y": 2.4,
+      "text": "long",
+      "size": 1,
+      "color": "softgreen",
+      "cue": "long"
+     },
+     {
+      "id": "g2",
+      "type": "label",
+      "x": 0,
+      "y": 0.6,
+      "text": "mixed",
+      "size": 1,
+      "color": "softgreen",
+      "cue": "mixed"
+     },
+     {
+      "id": "g3",
+      "type": "label",
+      "x": 0,
+      "y": -1.2,
+      "text": "not common",
+      "size": 1,
+      "color": "softgreen",
+      "cue": "never"
+     }
+    ]
+   }
+  }
+ ]
+}
