@@ -2975,6 +2975,8 @@
       "output": "projects/tech-12300730-how-car-airbag-opens/out/tech-12300730-how-car-airbag-opens.mp4",
       "planned": true,
       "project": "tech-12300730-how-car-airbag-opens",
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How a car airbag opens in time"
