@@ -764,3 +764,58 @@
           {
             "cam": "orbit"
           },
+          {
+            "cam": "medium",
+            "cue": "paintings",
+            "do": {
+              "guide": "look"
+            },
+            "focus": "guide"
+          },
+          {
+            "cam": "push",
+            "cue": "What",
+            "do": {
+              "guide": "talk"
+            },
+            "focus": "guide",
+            "mood": {
+              "guide": "calm"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "In September 1940, 18-year-old Marcel Ravidat and friends found Lascaux, covered in hundreds of animal paintings.\nIt opened in 1948, but visitors' breath and body heat began to damage the paintings, closing it in 1963.\nWhat do you think those ancient painters were trying to tell us?",
+    "hashtags": [
+      "#lascaux",
+      "#cavepaintings",
+      "#marcelravidat",
+      "#prehistory",
+      "#hiddenhistory"
+    ],
+    "hook": "In 1940, teenagers explored a hole in France and found a cave painted about 17,000 years ago.",
+    "ytDescription": "In September 1940, 18-year-old Marcel Ravidat and friends explored a hole in south-western France and discovered the Lascaux cave, covered with hundreds of paintings about 17,000 years old. Follow for more Hidden History.",
+    "ytTags": [
+      "lascaux cave",
+      "lascaux paintings",
+      "marcel ravidat",
+      "lascaux ii",
+      "prehistoric art",
+      "cave paintings",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "The Hole That Led Back 17,000 Years: How Teenagers Found Lascaux"
+  },
+  "style": "editorial",
+  "theme": "ember",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
