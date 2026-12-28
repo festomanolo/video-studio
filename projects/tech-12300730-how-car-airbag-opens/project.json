@@ -18,3 +18,23 @@
         "type": "title"
       }
     },
+    {
+      "say": "A blink takes about a tenth of a second or more. Too slow.",
+      "visual": {
+        "bgQuery": "human eye closeup",
+        "label": "of a second or more",
+        "sub": "how long a single blink takes",
+        "type": "stat",
+        "value": "1/10"
+      }
+    },
+    {
+      "say": "When car sensors notice a sudden, violent slowdown, a small computer fires the airbag.",
+      "visual": {
+        "bgQuery": "car dashboard",
+        "nodes": [
+          {
+            "cue": "sensors",
+            "id": "sensors",
+            "label": "Car Sensors",
+            "sub": "notice violent slowdown"
