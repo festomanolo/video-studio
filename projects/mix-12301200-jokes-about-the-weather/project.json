@@ -63,3 +63,11 @@
         "type": "fact",
         "label": "UMBRELLA",
         "text": "Suddenly a satellite dish ☂️",
+        "imageQuery": "yellow umbrella rain"
+      }
+    },
+    {
+      "hold": 0.9,
+      "say": "That same wind styled my hair for free. Honestly, I see why it doesn't charge.",
+      "visual": {
+        "type": "fact",
