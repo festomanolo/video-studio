@@ -334,3 +334,71 @@
       "channel": "street",
       "date": "2027-01-07",
       "slot": "20:30",
+      "topic": "Kimondo cha Mbozi kwa nini hakina shimo",
+      "hook": "Jiwe la angani lilianguka hapa bila kuacha shimo?",
+      "facts": "The Mbozi Meteorite, known locally as Kimondo cha Mbozi, rests on the slope of Marengi Hill in the Mbozi District of Songwe Region, southwestern Tanzania. It is an iron meteorite made of roughly 90 percent iron and 8 percent nickel, about 3 metres long and 1 metre high, with weight estimates between 16 and 25 metric tonnes, making it one of the largest meteorites ever found on Earth. Local communities knew of it long before outsiders documented it in 1930. Strangely, there is no impact crater around it, and no local legend recalls seeing it fall. Scientists think it landed thousands or even millions of years ago, long before current communities settled there, and that erosion and weathering slowly erased any crater.",
+      "notes": "Weight estimates disagree between sources (16 to 25 tonnes) because it has never been lifted onto a scale; give the range. Introduce theories about the missing crater with 'Kuna nadharia...' and say: many experts think erosion erased the crater over a very long time (wataalamu wengi wanadhani).",
+      "format": "nadharia"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-08",
+      "slot": "12:30",
+      "topic": "Meli ya Endurance iliyomezwa na barafu",
+      "hook": "Barafu ilivunja meli yao, lakini wote walirudi hai.",
+      "facts": "Ernest Shackleton's Antarctic expedition set out in 1914 on the ship Endurance. In early 1915 the ship became trapped in the ice of the Weddell Sea. The ice crushed it and it sank in November 1915. The 28 men camped on the drifting ice, then reached Elephant Island in lifeboats in April 1916. Shackleton and five others sailed a small lifeboat, the James Caird, about 1,300 kilometres to South Georgia to get help. All the men left on Elephant Island were rescued in August 1916. The wreck was found in March 2022, about 3,000 metres deep, remarkably well preserved. A famous newspaper advertisement for the crew is often quoted, but no original of it has been found. Do not say the whole expedition had no deaths: these facts are only about the 28 men of the Endurance.",
+      "notes": "Source: projects/mix-12212100-endurance-the-ship-the/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length).",
+      "format": "siri za dunia"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-08",
+      "slot": "20:30",
+      "topic": "Oldoinyo Lengai mlima wa Mungu wa Wamasai",
+      "hook": "Kwa nini lava ya mlima huu hugeuka nyeupe?",
+      "facts": "Ol Doinyo Lengai is an active volcano in the East African Rift of northern Tanzania. In the Maasai language its name means 'Mountain of God', after Engai, and Maasai elders tell traditions of the mountain as Engai's sacred dwelling place where people pray for rain, cattle and blessings. Scientifically, it is the only active volcano on Earth that erupts natrocarbonatite lava, rich in sodium and potassium carbonates instead of silica. Unlike ordinary lava that flows above 1,000 degrees Celsius and glows bright red, Lengai's lava erupts at about 500 to 600 degrees Celsius, flows fast like dark oil or water, and reacts rapidly with moisture in the air to turn chalky white, making the summit look snow-covered even without snow.",
+      "notes": "Introduce Maasai elder beliefs respectfully with 'Wazee wanasimulia...', then share the verified volcanic science.",
+      "format": "hadithi za wazee"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-09",
+      "slot": "12:30",
+      "topic": "Apollo 13 mlipuko njiani kwenda mwezini",
+      "hook": "Chombo chao kililipuka angani, wote watatu walirudi salama.",
+      "facts": "Hidden History: Apollo 13. Facts: launched on 11 April 1970 with astronauts Jim Lovell, Jack Swigert and Fred Haise; on 13 April 1970, an oxygen tank in the service module exploded on the way to the Moon; Swigert reported 'Houston, we've had a problem' (the popular version 'Houston, we have a problem' comes from the 1995 film); the Moon landing was cancelled; the crew used the lunar module, built for two people, as a lifeboat for three; engineers on the ground worked out how to fit square air filters into round holders using things on board, like tape and plastic; the spacecraft swung around the Moon and returned, splashing down safely in the Pacific Ocean on 17 April 1970. Tone: calm documentary narrator, myth-versus-fact on the famous quote, closing question about teamwork under pressure.",
+      "notes": "Source: projects/mix-12132100-apollo-13-houston-we/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length).",
+      "format": "siri za dunia"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-09",
+      "slot": "20:30",
+      "topic": "Makanisa ya mawe ya Lalibela Ethiopia",
+      "hook": "Walichongaje makanisa kumi na moja ndani ya mwamba?",
+      "facts": "In northern Ethiopia stand 11 medieval rock-hewn churches at Lalibela, carved downward directly into solid red volcanic rock using hand tools rather than built brick by brick. They are named after King Gebre Mesqel Lalibela of the Zagwe dynasty, who reigned in the late 12th and early 13th centuries, around 1181 to 1221. Tradition says he sought to create a New Jerusalem for Ethiopian pilgrims after Jerusalem became hard to reach in 1187; a stream there is even named the River Jordan. The most famous is the cross-shaped Church of Saint George (Biete Giyorgis). Named a UNESCO World Heritage Site in 1978, the churches remain active places of worship more than 800 years later.",
+      "notes": "Local legend says the churches were carved in 24 years with the help of angels, while archaeologists debate the exact timeline and many experts think they were carved in stages over a longer period (wataalamu wengi wanadhani). Keep tone respectful of Ethiopian Orthodox heritage.",
+      "format": "maajabu ya Afrika"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-10",
+      "slot": "12:30",
+      "topic": "Mbwa waliokimbia kuokoa mji mwaka 1925",
+      "hook": "Kwa nini dunia ilimsahau mbwa shujaa wa kweli?",
+      "facts": "In the winter of 1925 an outbreak of the disease diphtheria threatened Nome, Alaska, especially its children. The medicine, antitoxin, was taken by train to Nenana. From there 20 mushers and about 150 sled dogs relayed it about 674 miles (about 1,085 kilometres) to Nome in about five and a half days, through extreme cold. Balto led the final team, driven by Gunnar Kaasen, and became famous; there is a statue of him in New York's Central Park. The little-known detail: another dog, Togo, with musher Leonhard Seppala, covered a much longer and very dangerous part of the route. Closing question: who are the heroes we forget to thank?",
+      "notes": "Source: projects/mix-12292100-the-1925-serum-run/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length).",
+      "format": "siri za dunia"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-10",
+      "slot": "20:30",
+      "topic": "Sidi Mubarak Bombay kiongozi wa misafara",
+      "hook": "Kwa nini vitabu vilimsahau kiongozi aliyewaongoza wapelelezi wote?",
+      "facts": "Sidi Mubarak Bombay was born around 1820 into a Yao family near the border of modern Tanzania and Mozambique. Captured by slavers as a boy, he was taken through Kilwa and Zanzibar to India, where he learned Hindi before gaining his freedom and returning to Zanzibar. He became the indispensable guide and caravan captain for famous 19th-century expeditions across East and Central Africa, serving Richard Burton and John Hanning Speke in 1856 to 1859, Speke and James Grant, Henry Morton Stanley's 1871 search for David Livingstone, and Verney Lovett Cameron's crossing of the continent from 1873 to 1875. In 1876, the Royal Geographical Society in London awarded him a Silver Medal and a lifetime pension. He died in 1885.",
+      "notes": "His exact birth year is uncertain: say 'karibu mwaka 1820'. Check Commons for historic engravings or photographs of Sidi Mubarak Bombay; verify caption says Mchoro or Picha accurately.",
+      "format": "shujaa aliyesahaulika"
+    }
+  ]
+}
