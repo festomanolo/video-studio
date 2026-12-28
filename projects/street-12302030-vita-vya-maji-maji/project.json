@@ -131,3 +131,48 @@
               -1.2
             ],
             "kind": "cannon"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "Maji",
+            "focus": "o"
+          },
+          {
+            "cam": "low",
+            "cue": "kusimama",
+            "do": {
+              "w": "angry"
+            },
+            "focus": "w"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, mwaka 1905, mwezi Julai. Eneo la Matumbi, vita vya Maji Maji vikaanza.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.5,
+              0
+            ],
+            "face": "mk",
+            "hold": "staff",
+            "id": "c",
+            "look": "chief",
+            "mood": "angry"
+          },
+          {
+            "act": "cheer",
+            "at": [
+              0.75,
