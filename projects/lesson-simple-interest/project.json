@@ -1,0 +1,16 @@
+{
+ "id": "lesson-simple-interest",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "publish": { "skip": true },
+ "caption": "Borrow ten notes at ten percent, and one extra note is added each year. That extra is simple interest.",
+ "lesson": {
+  "title": "Simple interest: the extra notes",
+  "cover": 35,
+  "subject": "Mathematics",
+  "level": "Form 1",
