@@ -42,3 +42,25 @@
           },
           {
             "cue": "protons",
+            "id": "protons",
+            "label": "Protons Collide",
+            "sub": "tiny parts of atoms"
+          },
+          {
+            "cue": "emerges",
+            "id": "study",
+            "label": "Study What Emerges",
+            "sub": "scientists inspect the result"
+          }
+        ],
+        "title": "How the Giant Ring Works",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Each proton races near light speed, lapping the ring over 11,000 times a second.",
+      "visual": {
+        "kicker": "ALMOST THE SPEED OF LIGHT",
+        "preset": "orbit",
+        "subtitle": "Each proton racing around the 27-kilometre ring",
+        "title": "Over 11,000 Laps a Second",
