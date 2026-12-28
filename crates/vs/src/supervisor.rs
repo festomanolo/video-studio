@@ -161,7 +161,7 @@ fn run_once(root: &Path, reason: &str) {
     s["runningSince"] = Value::Null;
     s["lastRun"] = json!(epoch);
     s["lastReason"] = json!(reason);
-    s["lastOk"] = json!(status.map(|x| x.success()).unwrap_or(false));
+    s["lastOk"] = json!(ok);
     s["lastLog"] = json!(log.to_string_lossy());
     let _ = std::fs::write(dir(root).join("state.json"), serde_json::to_string_pretty(&s).unwrap_or_default());
 }
