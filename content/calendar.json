@@ -2912,6 +2912,7 @@
       "topic": "The first webcam watched a coffee pot"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-29",
       "engine": "studio",
