@@ -2925,9 +2925,11 @@
       "job": "j1a2bc28da9a",
       "makeTries": null,
       "manual": true,
+      "output": "projects/tech-12290730-how-speaker-turns-electricity/out/tech-12290730-how-speaker-turns-electricity.mp4",
       "planned": true,
       "project": "tech-12290730-how-speaker-turns-electricity",
-      "resume": true,
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How a speaker turns electricity into music"
