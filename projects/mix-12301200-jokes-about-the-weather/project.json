@@ -54,3 +54,12 @@
         "label": "FORECAST",
         "text": "Clear skies, strong chance of guessing 🌤️",
         "imageQuery": "sun behind clouds"
+      }
+    },
+    {
+      "hold": 0.9,
+      "say": "At least I brought an umbrella, until a breeze turned it into a satellite dish.",
+      "visual": {
+        "type": "fact",
+        "label": "UMBRELLA",
+        "text": "Suddenly a satellite dish ☂️",
