@@ -38,3 +38,11 @@
   "scenes": [
     {
       "hold": 0.6,
+      "say": "I told the cloud a secret. It leaked by lunchtime.",
+      "visual": {
+        "type": "hook",
+        "text": "I told the cloud a secret",
+        "emoji": "☁️",
+        "bgQuery": "rain clouds sky"
+      }
+    },
