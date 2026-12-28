@@ -63,3 +63,36 @@
         "value": "32,768"
       }
     },
+    {
+      "say": "Think of a steady heartbeat, only way too fast. How do you slow it down?",
+      "visual": {
+        "kicker": "STEADY RHYTHM",
+        "preset": "cubes",
+        "subtitle": "A rock-steady beat that needs slowing down",
+        "title": "Too Fast to Show",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "A small chip counts each vibration, halving 15 times to get exactly one pulse per second.",
+      "visual": {
+        "bgQuery": "microchip circuit",
+        "nodes": [
+          {
+            "cue": "chip",
+            "id": "count",
+            "label": "Small Chip",
+            "sub": "counts 32,768 vibrations"
+          },
+          {
+            "cue": "halving",
+            "id": "halve",
+            "label": "Halve 15 Times",
+            "sub": "cuts the number in half"
+          },
+          {
+            "cue": "pulse",
+            "id": "pulse",
+            "label": "One Exact Pulse",
+            "sub": "every single second"
+          }
