@@ -418,6 +418,10 @@ fn run() -> Result<()> {
             let root = std::env::var("VS_ROOT").map(PathBuf::from).or_else(|_| std::env::current_dir())?;
             println!("{}", serde_json::to_string_pretty(&publish::status(&root))?);
         }
+        Cmd::Supervise { once } => {
+            let root = std::env::var("VS_ROOT").map(PathBuf::from).or_else(|_| std::env::current_dir())?;
+            supervisor::serve(root, once);
+        }
         Cmd::Shelve => {
             let root = std::env::var("VS_ROOT").map(PathBuf::from).or_else(|_| std::env::current_dir())?;
             for (id, shelf, d) in publish::shelve_all(&root) {
