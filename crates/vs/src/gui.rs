@@ -1048,7 +1048,7 @@ impl Agent {
         match self {
             Agent::Antigravity => {
                 let home = std::env::var("HOME").unwrap_or_default();
-                let real = format!("{home}/.local/bin/antigravity");
+                // newer installs name the binary `agy` (the absolute path also skips any TTY shim on PATH)
                 if Path::new(&real).exists() { real } else { "antigravity".into() }
             }
             a => a.id().into(),
