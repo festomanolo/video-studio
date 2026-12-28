@@ -133,23 +133,6 @@
   "theme": "sunset",
   "voice": {
     "engine": "kokoro",
-        "options": [
-          "March",
-          "January",
-          "June",
-          "August"
-        ],
-        "answer": 1,
-        "countdown": 3
-      }
-    },
-    {
-      "say": "Did you score five for five? Comment your score and test a friend before midnight.",
-      "visual": {
-        "type": "outro",
-        "title": "HOW MANY OUT OF 5?",
-        "cta": "Comment your score 👇"
-      }
-    }
-  ]
+    "speaker": "af_heart"
+  }
 }
