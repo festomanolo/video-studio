@@ -3154,8 +3154,10 @@
       "output": "projects/mix-12292100-the-1925-serum-run/out/mix-12292100-the-1925-serum-run.mp4",
       "planned": true,
       "project": "mix-12292100-the-1925-serum-run",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
-      "status": "making",
+      "status": "ready",
       "topic": "The 1925 serum run: sled dogs that raced to save a town"
     },
     {
