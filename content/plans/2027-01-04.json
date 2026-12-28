@@ -132,3 +132,71 @@
       "date": "2027-01-04",
       "slot": "12:00",
       "topic": "Jokes about sleep, alarm clocks and Mondays",
+      "hook": "My alarm clock and I have a very toxic relationship.",
+      "facts": "Write 5 or 6 fresh, original, kind one-liner jokes about snooze buttons, pillows, naps, alarm clocks and Monday mornings. Pause one beat after each punchline. No facts needed. Ask viewers in the caption how many alarms they set each morning.",
+      "format": "jokes"
+    },
+    {
+      "channel": "mix",
+      "date": "2027-01-04",
+      "slot": "21:00",
+      "topic": "The 1911 theft that made the Mona Lisa famous",
+      "hook": "Before someone stole it in 1911, the Mona Lisa was not the world's most famous painting.",
+      "facts": "On 21 August 1911, Leonardo da Vinci's Mona Lisa was stolen from the Louvre museum in Paris. The thief was Vincenzo Peruggia, an Italian handyman who had worked at the museum; he lifted it from the wall, hid it under his smock and walked out. Museum staff did not report it missing until the next day. Newspapers worldwide splashed the mystery across front pages, and crowds lined up at the Louvre just to stare at the empty space on the wall. Police even questioned the young painter Pablo Picasso, who was innocent. Peruggia hid the painting in Paris for more than two years before trying to sell it in Florence in 1913, claiming he wanted to return it to Italy, which led to his arrest. Closing question: would anyone queue for hours to see it today if it had never been stolen?",
+      "format": "mini documentary",
+      "engine": "studio"
+    },
+    {
+      "channel": "mix",
+      "date": "2027-01-05",
+      "slot": "12:00",
+      "topic": "Quiz: which country invented it?",
+      "hook": "Five everyday inventions. Can you match every one to its home country?",
+      "facts": "Five multiple-choice questions, each with three distinct options and exactly one correct answer, and all five answers different. Q1: In which country was paper first invented during the Han dynasty? Options: China (correct), Egypt, Greece. Q2: In which country did doctor René Laennec invent the stethoscope in 1816? Options: France (correct), Spain, Sweden. Q3: In which country did Alessandro Volta build the first electric battery in 1800? Options: Italy (correct), Brazil, Norway. Q4: In which country were Lego bricks created? Options: Denmark (correct), Canada, Ireland. Q5: In which country was the QR code invented in 1994? Options: Japan (correct), Mexico, Turkey.",
+      "format": "quiz"
+    },
+    {
+      "channel": "mix",
+      "date": "2027-01-05",
+      "slot": "21:00",
+      "topic": "RMS Carpathia: the ship that raced through ice to save Titanic's survivors",
+      "hook": "When Titanic called for help, one captain turned his ship straight into the ice.",
+      "facts": "In the early hours of 15 April 1912, the passenger liner RMS Carpathia received the sinking Titanic's distress signal from about 58 nautical miles away. Captain Arthur Rostron ordered the ship turned around at once and pushed its engines past their normal speed through dark, ice-filled waters in the North Atlantic. Crewmen readied blankets, hot drinks, ladders and doctors while dodging icebergs in the night. Carpathia reached the drifting lifeboats before dawn and pulled 705 survivors from the cold sea, carrying them safely to New York. Closing question: in a crisis, what makes one person run toward danger while others hesitate?",
+      "format": "mini documentary",
+      "engine": "studio"
+    },
+    {
+      "channel": "mix",
+      "date": "2027-01-06",
+      "slot": "12:00",
+      "topic": "Would you rather: everyday skills edition",
+      "hook": "Speak every language or play every instrument? Pick fast.",
+      "facts": "Four fun, kind would-you-rather dilemmas about everyday skills, each with a harmless catch (for example speaking every language fluently but never being able to whisper versus playing every musical instrument only when nobody is watching, or cooking any meal from memory versus fixing anything broken on the first try). No real facts needed; invent nothing that claims to be real.",
+      "format": "would you rather"
+    },
+    {
+      "channel": "mix",
+      "date": "2027-01-06",
+      "slot": "21:00",
+      "topic": "Tulip Mania, 1637: myth versus fact",
+      "hook": "Did a single tulip bulb really crash the Dutch economy in 1637? That is a myth.",
+      "facts": "In the 1630s in the Dutch Republic, rare tulips with dramatic coloured stripes traded at huge prices among collectors and merchants, often through paper contracts agreed in taverns during the winter of 1636 and 1637. Centuries later, scientists discovered those prized stripes were actually caused by a plant virus that weakened the bulbs and made them scarce. In February 1637 buyers suddenly stopped paying the high prices and the market collapsed. The popular myth claims ordinary families sold their homes for bulbs and plunged the whole country into financial ruin. Archival research by historians such as Anne Goldgar shows the frenzy involved a relatively small group of buyers, very few people went bankrupt, and the wider Dutch economy kept thriving. Closing question: why do exaggerated stories stick better than the quieter truth?",
+      "format": "mini documentary",
+      "engine": "studio"
+    },
+    {
+      "channel": "mix",
+      "date": "2027-01-07",
+      "slot": "12:00",
+      "topic": "Did you know: plant and tree facts that sound unreal",
+      "hook": "One plant can grow almost a metre taller in a single day.",
+      "facts": "Certain species of bamboo are giant grasses that can grow up to about 90 centimetres to 1 metre in a single day under ideal conditions. Methuselah, a bristlecone pine in California's White Mountains, is over 4,850 years old, one of the oldest known individual non-clonal living trees. Hyperion, a coast redwood in California, is the tallest known living tree at about 116 metres high. Large African baobab trees have spongy trunks that can store tens of thousands of litres of water to survive dry seasons. Keep to these facts only.",
+      "format": "did you know facts"
+    },
+    {
+      "channel": "mix",
+      "date": "2027-01-07",
+      "slot": "21:00",
+      "topic": "The Lighthouse of Alexandria: the ancient wonder found underwater",
+      "hook": "One of the Seven Wonders of the Ancient World was found on the sea floor.",
+      "facts": "Built in the 3rd century BC on the small island of Pharos off Alexandria, Egypt, under kings Ptolemy I and Ptolemy II, the Lighthouse of Alexandria stood an estimated 100 to 115 metres tall. It guided sailors into the harbour for more than 1,500 years and gave several languages, including French and Spanish, their word for lighthouse. Major earthquakes between the 10th and 14th centuries, especially in 1303, toppled it, and its remaining stones were later reused to build the Citadel of Qaitbay. In 1994, French underwater archaeologist Jean-Yves Empereur and his team dived in Alexandria's Eastern Harbour and discovered giant sunken blocks, columns and statues from the lost wonder resting beneath the waves. Closing question: what other ancient wonders might still be waiting under the sea?",
