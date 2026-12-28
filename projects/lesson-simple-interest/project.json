@@ -30,3 +30,19 @@
    "20000*5*2/100 == 2000",
    "50000*12*(3/12)/100 == 1500",
    "30000*10*4/100 == 12000",
+   "30000+12000 == 42000"
+  ],
+  "quiz": [
+   {
+    "q": "You borrow 20,000 shillings at 5% simple interest a year. How much interest is there after 2 years?",
+    "options": ["1,000 shillings", "2,000 shillings", "22,000 shillings"],
+    "answer": 1,
+    "why": "20,000 × 5 × 2 ÷ 100 = 2,000. The 22,000 is the whole amount you pay back, not the interest."
+   },
+   {
+    "q": "A loan of 50,000 shillings has 12% simple interest a year. What is the interest for 3 months?",
+    "options": ["18,000 shillings", "6,000 shillings", "1,500 shillings"],
+    "answer": 2,
+    "why": "Time must be in years: 3 months is 0.25 of a year. 50,000 × 12 × 0.25 ÷ 100 = 1,500."
+   },
+   {
