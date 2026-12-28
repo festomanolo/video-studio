@@ -576,3 +576,48 @@
             "kind": "drum"
           }
         ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "low",
+            "cue": "Maji",
+            "focus": "c"
+          },
+          {
+            "cam": "orbit",
+            "cue": "umoja",
+            "focus": "c"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wewe unaonaje: kilichowaunganisha ni imani ya maji, au uchungu wa utawala wa kigeni? Nifollow!",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "au",
