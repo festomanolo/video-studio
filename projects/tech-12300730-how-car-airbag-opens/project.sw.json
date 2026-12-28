@@ -49,3 +49,55 @@
             "cue": "airbag",
             "id": "airbag",
             "label": "Airbag Inafyatuka",
+            "sub": "papo hapo"
+          }
+        ],
+        "title": "Jinsi Inavyofyatuka",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Airbag nyingi hutengeneza gesi kwa mmenyuko wa haraka wa kemikali; nyingine hutumia gesi iliyohifadhiwa.",
+      "visual": {
+        "bgQuery": "car airbag",
+        "items": [
+          {
+            "cue": "hutengeneza",
+            "icon": "⚡",
+            "text": "Nyingi: kemikali ya haraka hutengeneza gesi"
+          },
+          {
+            "cue": "nyingine",
+            "icon": "💨",
+            "text": "Nyingine: hutumia gesi iliyohifadhiwa"
+          }
+        ],
+        "title": "Gesi Inatoka Wapi?",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Inajaa ndani ya sehemu chache za mia za sekunde. Kisha inaanza kutoa gesi nje.",
+      "visual": {
+        "kicker": "HARAKA KULIKO KUPEPESA",
+        "preset": "cubes",
+        "subtitle": "Inajaa mara moja, kisha inatoa gesi",
+        "title": "Sehemu Chache Za Mia Za Sekunde",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Kwa nini? Puto lililofungwa lingekurusha nyuma. Matundu yanaruhusu gesi itoke ili ikudake taratibu.",
+      "visual": {
+        "bgQuery": "inflated balloon",
+        "kicker": "KWA NINI KUNA MATUNDU",
+        "subtitle": "Gesi inatoka kupitia matundu ili kupunguza mshtuko",
+        "title": "Ikudake, Isikurushe",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Airbag inafanya kazi pamoja na mkanda wako wa usalama, haichukui nafasi yake. Unahitaji vyote viwili.",
+      "visual": {
+        "bgQuery": "car seatbelt",
+        "items": [
