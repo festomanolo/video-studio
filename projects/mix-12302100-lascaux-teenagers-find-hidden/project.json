@@ -381,3 +381,57 @@
           {
             "cam": "pull"
           },
+          {
+            "cam": "establish",
+            "cue": "Lascaux"
+          },
+          {
+            "cam": "orbit",
+            "cue": "covered",
+            "do": {
+              "friend1": "cheer",
+              "marcel": "point"
+            }
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Across the stone were horses, bulls, and deer, about 17,000 years old.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "face": "right",
+            "hold": "torch",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              -0.1
+            ],
+            "face": "left",
+            "hold": "lantern",
+            "id": "marcel",
+            "look": "man",
+            "mood": "happy",
+            "outfit": {
+              "hair": "#3b2416",
+              "legs": "#4a4038",
+              "size": 0.94,
+              "top": "#3a5f7d",
+              "trim": "#c9a86a"
+            }
+          }
+        ],
+        "era": "modern",
