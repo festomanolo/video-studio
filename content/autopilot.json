@@ -1,5 +1,6 @@
 {
   "agent": "antigravity",
+  "aheadDays": 40,
   "enabled": true,
   "end": "23:59",
   "minutes": {
