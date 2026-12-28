@@ -40,3 +40,12 @@ PL
 launchctl bootstrap "gui/$(id -u)" "$PLIST"
 sleep 3
 curl -s -m 5 http://127.0.0.1:4317/api/health >/dev/null && echo "Video Studio is running: http://127.0.0.1:4317 (Calendar tab)" || echo "started; check $ROOT/.cache/gui/server.log"
+
+# The supervisor is its own agent, so it can restart the studio when that stops.
+SUP=com.videostudio.supervisor
+SUP_PLIST="$HOME/Library/LaunchAgents/$SUP.plist"
+launchctl bootout "gui/$(id -u)/$SUP" 2>/dev/null || true
+sed -e "s|$LABEL|$SUP|" -e "s|<string>gui</string><string>--no-open</string>|<string>supervise</string>|" \
+  -e "s|gui/server.log|supervisor/service.log|g" -e "s|Interactive|Background|" "$PLIST" > "$SUP_PLIST"
+mkdir -p "$ROOT/.cache/supervisor"
+launchctl bootstrap "gui/$(id -u)" "$SUP_PLIST"
