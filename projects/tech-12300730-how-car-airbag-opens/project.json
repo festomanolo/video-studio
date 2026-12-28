@@ -161,3 +161,23 @@
   "translations": {
     "sw": {
       "scenes": [
+        {
+          "say": "Airbag ya gari inafunguka haraka kuliko unavyoweza kupepesa jicho.",
+          "visual": {
+            "kicker": "AIRBAG YA GARI",
+            "title": "Haraka Kuliko Kupepesa"
+          }
+        },
+        {
+          "say": "Kupepesa jicho huchukua kama sehemu moja ya kumi ya sekunde au zaidi. Ni taratibu sana.",
+          "visual": {
+            "label": "ya sekunde au zaidi",
+            "sub": "muda wa kupepesa jicho mara moja"
+          }
+        },
+        {
+          "say": "Sensa za gari zikigundua kasi imepungua kwa ghafla na nguvu, kompyuta ndogo hufyatua airbag.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Sensa",
