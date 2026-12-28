@@ -1,16 +1,18 @@
 //! Supervisor: Google's Antigravity CLI (`agy`) watches video production and AutoPost publishing. It runs on its own
 //! (`vs supervise`, LaunchAgent `com.videostudio.supervisor`), so it keeps watching when `vs gui` is down.
 //!
-//! Runs at the times in `content/supervisor.json` (default 07:00 and 19:00, audience-local) and, because it checks
-//! "was the latest slot missed?", also shortly after the Mac starts up again when a slot passed while it was off.
-//! It may read `vs status`, edit `content/calendar.json`, and POST /api/publish/retry; never git, renders or code.
-//! State: `.cache/supervisor/state.json`; each run's log is `.cache/supervisor/<epoch>.log`; the report goes to
+//! Every 5 minutes, no agent: the studio server and AutoPost are checked and their LaunchAgents started if down.
+//! At the times in `content/supervisor.json` (audience-local; a missed slot is caught up) agy reads the status and
+//! answers with a report plus `RESET <calendar id>` / `RETRY <video id>` lines. agy runs no command and writes no
+//! file (headless agy loses its whole run on one refused command): this module checks and applies the actions
+//! through the studio's API, which holds the calendar lock.
+//! State: `.cache/supervisor/state.json`; each run's log is `.cache/supervisor/<epoch>.log`; reports go to
 //! `content/supervisor-log.md`.
 use serde_json::{json, Value};
 use std::path::{Path, PathBuf};
 use std::process::{Command, Stdio};
 
-const DEFAULTS: &str = r#"{ "enabled": true, "agent": "antigravity", "times": ["07:00", "19:00"], "tzOffsetMinutes": 180, "startupDelayMinutes": 4, "timeoutMinutes": 15 }"#;
+const DEFAULTS: &str = r#"{ "enabled": true, "agent": "antigravity", "times": ["01:00", "07:00", "13:00", "19:00"], "tzOffsetMinutes": 180, "startupDelayMinutes": 4, "timeoutMinutes": 15 }"#;
 
 fn cfg(root: &Path) -> Value {
     let mut c: Value = serde_json::from_str(DEFAULTS).unwrap();
