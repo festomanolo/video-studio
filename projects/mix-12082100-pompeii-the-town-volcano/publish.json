@@ -41,6 +41,9 @@
       "channel": "@the-templars",
       "date": "2027-01-02T07:00:00Z",
       "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "10:00 local, weekend",
       "platform": "youtube",
       "status": "error"
     }
