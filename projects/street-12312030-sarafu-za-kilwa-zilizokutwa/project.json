@@ -1,0 +1,274 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-12312030-sarafu-za-kilwa-zilizokutwa",
+  "mode": "trend",
+  "music": {
+    "query": "id:b22c3e69-5781-4abd-b2de-4a529b2e6aa2",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Sarafu za Kilwa zilikutwa Australia. Zilifikaje huko?",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              0.55,
+              0.5
+            ],
+            "face": "left",
+            "hold": "coin",
+            "id": "m",
+            "look": "soldier",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "Visiwa vya Wessel, 1944",
+        "props": [
+          {
+            "at": [
+              -0.35,
+              0.1
+            ],
+            "kind": "gold"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "gold",
+            "shake": true
+          },
+          {
+            "cam": "close",
+            "cue": "Australia",
+            "focus": "m"
+          },
+          {
+            "cam": "extreme",
+            "cue": "Zilifikaje",
+            "focus": "m"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mwaka 1944, mtaalamu wa rada Maurie Isenberg aliokota sarafu za zamani Visiwa vya Wessel, Australia.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.5,
+              0.2
+            ],
+            "face": "right",
+            "hold": "coin",
+            "id": "m",
+            "look": "soldier",
+            "to": [
+              0.2,
+              0.2
+            ]
+          }
+        ],
+        "era": "modern",
+        "label": "Wessel Islands, 1944",
+        "photo": {
+          "caption": "Picha: Visiwa vya Wessel, Australia, 1968",
+          "commons": "File:AS07-07-1769 - Apollo 7 - Apollo 7 Mission, Australia, Wessel Island, Howard Island - NARA - 16666220.jpg",
+          "cue": "Wessel"
+        },
+        "props": [
+          {
+            "at": [
+              -1.1,
+              -1.6
+            ],
+            "kind": "tent"
+          },
+          {
+            "at": [
+              0.6,
+              0.3
+            ],
+            "kind": "gold"
+          }
+        ],
+        "set": "camp",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "aliokota",
+            "focus": "m"
+          },
+          {
+            "cam": "insert",
+            "cue": "Wessel",
+            "focus": "gold"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Baadaye, baadhi zikatambulika kuwa sarafu za Kilwa za mamia ya miaka, kutoka kusini mwa Tanzania.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              0,
+              0
+            ],
+            "face": "camera",
+            "hold": "coin",
+            "id": "sc",
+            "look": "scientist"
+          }
+        ],
+        "era": "modern",
+        "label": "Sarafu za Kilwa",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "kind": "gold",
+            "y": 0.85
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "sc"
+          },
+          {
+            "cam": "insert",
+            "cue": "Kilwa",
+            "focus": "gold"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma. Kilwa ilikuwa mji tajiri wa biashara uliotengeneza sarafu zake yenyewe.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.65,
+              0
+            ],
+            "face": "e",
+            "hold": "coin",
+            "id": "t",
+            "look": "trader"
+          },
+          {
+            "act": "give",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "t",
+            "hold": "ivory",
+            "id": "e",
+            "look": "elder"
+          }
+        ],
+        "crowd": {
+          "act": "walk",
+          "count": 20
+        },
+        "label": "Kilwa Kisiwani",
+        "photo": {
+          "caption": "Picha: Magofu ya Nyumba Kuu, Kilwa Kisiwani",
+          "commons": "File:Great House (34201573126).jpg",
+          "cue": "Kilwa"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -3.5
+            ],
+            "kind": "dhow"
+          },
+          {
+            "at": [
+              -1.4,
+              -1.6
+            ],
+            "kind": "palm"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "tajiri",
+            "focus": "t"
+          },
+          {
+            "cam": "close",
+            "cue": "sarafu",
+            "focus": "e"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini mwaka 1505, Wareno waliiteka Kilwa. Biashara yake ya zamani ikabadilika kabisa.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "right",
+            "hold": "sword",
+            "id": "c",
+            "look": "captain"
+          },
+          {
+            "act": "scared",
+            "at": [
+              0.8,
+              0
