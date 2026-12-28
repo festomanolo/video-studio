@@ -241,3 +241,26 @@
         {
           "say": "Maswali makubwa zaidi yanatuleta pamoja. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
           "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Maswali Makubwa Yanatuleta Pamoja"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Pale CERN, pete ya kilomita 27 inakimbiza protoni karibu na kasi ya mwanga na kuzigongesha.\nSumaku zake ni baridi kuliko anga za juu, na mwaka 2012 ilisaidia kuthibitisha Higgs boson.\nNi fumbo gani kubwa la sayansi ungependa lipatiwe jibu katika maisha yako?",
+        "hashtags": [
+          "#LargeHadronCollider",
+          "#CERN",
+          "#HiggsBoson",
+          "#sayansi",
+          "#teknolojia"
+        ],
+        "hook": "Mashine kubwa zaidi ya aina yake iko kama mita 100 chini ya ardhi. Inatafuta nini?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
