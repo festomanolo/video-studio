@@ -117,7 +117,7 @@
      "do": [
       { "hide": ["g2", "g4", "d1", "d2", "p1", "p2"], "set": { "r": 0, "p": 0, "me.mood": "calm" }, "over": 0.5 },
       { "cue": "path", "set": { "m": -1, "s": 3, "e": 6.5, "me.mood": "wow" }, "until": "down" },
-      { "cue": "Go", "set": { "rise.color": "coral" }, "over": 0 },
+      { "cue": "Go", "set": { "rise.color": "coral", "rise.z": 60 }, "over": 0 },
       { "cue": "Go", "set": { "p": 3, "r": 3 }, "until": "drop" },
       { "cue": "minus", "card": "[coral:−3]", "pulse": ["h3"] },
       { "cue": "gradient", "card": "[coral:−3] ÷ [blue:3]" },
