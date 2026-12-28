@@ -108,3 +108,26 @@
         "bgQuery": "scientists control room",
         "kicker": "IDEA PROPOSED IN 1964",
         "subtitle": "Found by thousands of people from many countries",
+        "title": "The Higgs Boson",
+        "type": "title"
+      }
+    },
+    {
+      "say": "The biggest questions bring us together. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "night sky stars",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Big Questions Bring Us Together",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "At CERN, a 27-kilometre ring speeds protons near light speed and smashes them together.\nIts magnets run colder than empty space, and in 2012 it helped confirm the Higgs boson.\nWhat is one big mystery you hope science solves in your lifetime?",
+    "card": {
+      "bottom": "Protons lap it 11,000+ times a second to unlock nature's smallest clues.",
+      "top": "A 27-kilometre machine built for the tiniest things"
+    },
+    "hashtags": [
+      "#LargeHadronCollider",
+      "#CERN",
