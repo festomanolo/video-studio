@@ -61,21 +61,53 @@ const API: &str = "http://127.0.0.1:4317/api";
 fn prompt(root: &Path, status: &Value) -> String {
     let disk = Command::new("df").arg("-h").arg(root).output().map(|o| String::from_utf8_lossy(&o.stdout).to_string()).unwrap_or_default();
     format!(
-        "You are the SUPERVISOR of this video studio's two automations: (1) nightly video production (calendar items in \
-content/calendar.json made by the autopilot between 01:00 and 06:00) and (2) publishing every finished video to AutoPost \
-(state in projects/<id>/publish.json). Working directory: {root}. Read AGENTS.md and content/agy-notes.md (section 'Supervisor loop') first.\n\
-Steps:\n\
-1. Run `vs status` and read the JSON.\n\
-2. Calendar items with status failed: if the error says project.json is missing or invalid, or the agent finished without output, and tries is 3 or less, \
-reset ONLY that item in content/calendar.json: status planned, tries 0, delete its error and job fields. If the same item has already been reset by an earlier supervisor run \
-(see content/supervisor-log.md), leave it and report it. Never edit other items, other files, scripts or code.\n\
-3. Publish entries with status retry or pending for a long time: run `curl -s -X POST http://127.0.0.1:4317/api/publish/retry/<id>` for that video id. \
-If autopost.reachable is false, do not retry; report that AutoPost needs to be started (its LaunchAgents are com.autopost.colima and com.autopost.stack).\n\
-4. Also report anything odd: planned items dated today or earlier, autopost.recentErrors, many failures in a row.\n\
-5. Append a report to content/supervisor-log.md: a heading with the date and time, then 3 to 6 short lines: healthy / fixed / needs a human.\n\
-Rules: you may only run `vs status`, the curl retry above, and read-only commands (cat, ls, test, grep, head). No git, no vs make/render/build/publish, no code edits, no deleting files. Be brief.",
-        root = root.display()
+        "You are the SUPERVISOR of this video studio: (1) video production (items in content/calendar.json, made by the \
+autopilot) and (2) publishing finished videos to AutoPost. Working directory: {root}.\n\
+Do not run any terminal command and do not write any file: one refused command loses your run. You may read files with \
+your file tools (content/supervisor-log.md has earlier reports). Your final answer is your whole output.\n\n\
+STATUS NOW:\n{status}\n\nDISK:\n{disk}\n\
+Answer with 3 to 6 short report lines, each starting with \"- **healthy**:\", \"- **fixed**:\" or \"- **needs a human**:\". Report \
+AutoPost errors, many failures in a row, planned items dated before today, and under 8 GB of free disk.\n\
+Then, only if needed, action lines, one per line, nothing else on the line:\n\
+RESET <calendar item id>   (a failed item worth another try; not one that was RESET in an earlier report)\n\
+RETRY <video id>           (a publish entry stuck on retry or failed, only if autopost.reachable is true)\n",
+        root = root.display(),
+        status = serde_json::to_string_pretty(status).unwrap_or_default(),
     )
+}
+
+/// `RESET c0001` / `RETRY video-id` lines of the answer; anything else, or an unsafe id, is ignored.
+fn actions(answer: &str) -> Vec<(&str, &str)> {
+    answer
+        .lines()
+        .filter_map(|l| l.trim().split_once(' '))
+        .filter(|(verb, id)| matches!(*verb, "RESET" | "RETRY") && !id.is_empty() && id.chars().all(|c| c.is_ascii_lowercase() || c.is_ascii_digit() || c == '-'))
+        .take(20)
+        .collect()
+}
+
+fn post(path: &str, body: &str) -> bool {
+    Command::new("curl")
+        .args(["-sf", "-m", "30", "-X", "POST", "-H", "content-type: application/json", "-d", body])
+        .arg(format!("{API}/{path}"))
+        .stdout(Stdio::null())
+        .status()
+        .is_ok_and(|s| s.success())
+}
+
+fn studio_up() -> bool {
+    Command::new("curl").args(["-sf", "-m", "20"]).arg(format!("{API}/health")).stdout(Stdio::null()).status().is_ok_and(|s| s.success())
+}
+
+fn kickstart(label: &str, kill: bool) {
+    let uid = Command::new("id").arg("-u").output().map(|o| String::from_utf8_lossy(&o.stdout).trim().to_string()).unwrap_or_default();
+    let mut c = Command::new("launchctl");
+    c.arg("kickstart");
+    if kill {
+        c.arg("-k");
+    }
+    eprintln!("[vs] supervisor: starting {label}");
+    let _ = c.arg(format!("gui/{uid}/{label}")).status();
 }
 
 fn run_once(root: &Path, reason: &str) {
