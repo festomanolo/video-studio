@@ -52,3 +52,58 @@
         "era": "modern",
         "label": "Lascaux, 1940",
         "props": [
+          {
+            "at": [
+              0.1,
+              -1.6
+            ],
+            "id": "hole_rock",
+            "kind": "rock",
+            "size": 1.35
+          },
+          {
+            "at": [
+              0.1,
+              -0.9
+            ],
+            "id": "lamp",
+            "kind": "lantern",
+            "size": 0.9
+          }
+        ],
+        "set": "forest",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "found",
+            "do": {
+              "marcel": "point"
+            },
+            "focus": "marcel"
+          },
+          {
+            "cam": "close",
+            "cue": "led",
+            "do": {
+              "guide": "talk"
+            },
+            "focus": "guide",
+            "mood": {
+              "guide": "scared"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "That September in south-western France, 18-year-old Marcel Ravidat and friends explored the hole.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
