@@ -13,6 +13,7 @@
       "say": "Inside a cheap watch, a crystal shakes thousands of times a second.",
       "visual": {
         "bgQuery": "wristwatch closeup",
+        "hostClip": "assets/avatar-video/gemini/tech-12310730-how-quartz-watch-keeps/hook.mp4",
         "kicker": "HOW A QUARTZ WATCH WORKS",
         "title": "A Watch's Hidden Crystal",
         "type": "title"
