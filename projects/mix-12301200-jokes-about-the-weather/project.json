@@ -12,6 +12,22 @@
     "query": "playful acoustic",
     "volume": 0.08
   },
+  "scenes": [
+    {
+      "hold": 0.6,
+      "say": "I told the cloud a secret. It leaked by lunchtime.",
+      "visual": {
+        "bgQuery": "rain clouds sky",
+        "emoji": "☁️",
+        "text": "I told the cloud a secret",
+        "type": "hook"
+      }
+    },
+    {
+      "hold": 0.9,
+      "say": "I trusted the weather forecast. It promised clear skies, with a strong chance of guessing.",
+      "visual": {
+        "imageQuery": "sun behind clouds",
   "caption": "I told the cloud a secret and the whole sky teamed up against my walk. Which weather trick gets you most? #weatherjokes #rainydayhumor #umbrellafail #cleanjokes #dadjokes",
   "social": {
     "hook": "I trusted the weather forecast, opened my umbrella, and somehow came home owning a satellite dish.",
