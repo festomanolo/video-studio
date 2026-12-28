@@ -220,3 +220,48 @@
             "cue": "vikaanza"
           }
         ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Kiongozi wa kiroho, Kinjikitile Ngwale, aliwapa watu dawa ya maji. Waliamini itawalinda na risasi.",
+      "visual": {
+        "cast": [
+          {
+            "act": "give",
+            "at": [
+              -0.95,
+              0.1
+            ],
+            "face": "w",
+            "hold": "cup",
+            "id": "k",
+            "look": "elder",
+            "mood": "calm"
+          },
+          {
+            "act": "kneel",
+            "at": [
+              0.95,
+              0.1
+            ],
+            "face": "k",
+            "id": "w",
+            "look": "warrior",
+            "mood": "calm"
+          },
+          {
+            "act": "pray",
+            "at": [
+              1.1,
+              -1.1
+            ],
+            "face": "k",
+            "id": "m",
+            "look": "mama",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "look",
