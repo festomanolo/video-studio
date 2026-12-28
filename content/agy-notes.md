@@ -28,7 +28,7 @@ The only command you may run, on its own, is `target/release/vs search commons "
 - Always fill `social`. Vary theme and style from the previous video.
 
 ## Before you finish
-Re-read the file once against this list, check it with `python3 -m json.tool`, and fix what fails.
+Re-read the file once (with your file reading tool) against this list and fix what fails.
 Never run git, `vs make`, `vs build`, `vs render`, `vs publish` or `vs post`.
 
 ---
