@@ -44,7 +44,7 @@
      ],
      "objects": [
       { "id": "la", "type": "label", "cue": "one", "x": "-3+r/2", "y": "s-0.55", "text": "{{floor(r+0.01)}}", "color": "softblue", "size": 0.75 },
-      { "id": "lu", "type": "label", "cue": "up", "x": "-2.4+r", "y": "s+m*r*k/2", "text": "{{floor(m*r*k+0.01)}}", "color": "amber", "size": 0.75 }
+      { "id": "lu", "type": "label", "cue": "up", "x": "-2.4+r", "y": "s+m*r*k/2", "text": "{{floor(m*floor(r+0.01)*k+0.01)}}", "color": "amber", "size": 0.75 }
      ] } },
   { "say": "Two up, one across. Two divided by one is two.",
     "visual": { "type": "lesson",
