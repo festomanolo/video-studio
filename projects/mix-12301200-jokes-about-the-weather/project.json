@@ -45,6 +45,23 @@
     },
     {
       "hold": 0.9,
+      "say": "That same wind styled my hair for free. Honestly, I see why it doesn't charge.",
+      "visual": {
+        "imageQuery": "windy trees bending",
+        "label": "WIND",
+        "text": "Free hairstyle from the wind 🌬️",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.0,
+      "say": "How does rain know you wore clean shoes? It never knocks. It just drops in.",
+      "visual": {
+        "fx": [
+          {
+            "name": "rain",
+            "opacity": 0.55
+          }
   "caption": "I told the cloud a secret and the whole sky teamed up against my walk. Which weather trick gets you most? #weatherjokes #rainydayhumor #umbrellafail #cleanjokes #dadjokes",
   "social": {
     "hook": "I trusted the weather forecast, opened my umbrella, and somehow came home owning a satellite dish.",
