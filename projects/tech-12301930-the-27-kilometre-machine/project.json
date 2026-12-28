@@ -197,3 +197,25 @@
           "visual": {
             "kicker": "KARIBU NA KASI YA MWANGA",
             "subtitle": "Kila protoni ikizunguka pete ya kilomita 27",
+            "title": "Mizunguko 11,000+ Kwa Sekunde"
+          }
+        },
+        {
+          "say": "Unaziongozaje? Sumaku hupozwa kama nyuzi hasi mia mbili sabini na moja, baridi kuliko anga za juu.",
+          "visual": {
+            "label": "nyuzi joto Selsiasi",
+            "sub": "Sumaku kuu: baridi kidogo kuliko anga tupu za juu"
+          }
+        },
+        {
+          "say": "Ilianza mwaka elfu mbili na nane. Tarehe nne Julai elfu mbili kumi na mbili, CERN ilitangaza chembe mpya.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Ilianza",
+                "icon": "⚡",
+                "text": "2008: Large Hadron Collider inaanza"
+              },
+              {
+                "cue": "Julai",
+                "icon": "📅",
