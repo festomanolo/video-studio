@@ -126,3 +126,19 @@
    "say": "Walk on to year three. Every year adds the same: one more note. Three thousand!",
    "visual": {
     "type": "lesson",
+    "do": [
+     { "cue": "Walk", "set": { "yr": 3 }, "until": "same", "ease": "linear" },
+     { "cue": "Three#2", "card": "3 × 1,000 = [deepamber:3,000]", "set": { "me.mood": "wow" }, "pulse": ["val", "me"] }
+    ]
+   }
+  },
+  {
+   "say": "This extra money is called interest. The money you borrowed is the principal.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "extra", "pulse": ["in"], "set": { "me.mood": "calm" } },
+     { "cue": "interest", "card": "[deepamber:interest]" },
+     { "cue": "borrowed", "pulse": ["pn"] },
+     { "cue": "principal", "card": "[deepteal:principal]" }
+    ],
