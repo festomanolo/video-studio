@@ -1,0 +1,42 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-12301230-knights-templar-sehemu-ya",
+  "mode": "trend",
+  "music": {
+    "query": "id:14b001a3-41fc-441a-8cfd-849aa7e9ad5b",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Asubuhi moja, mfalme aliwakamata Templar kote Ufaransa.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.95,
+              -0.7
+            ],
+            "face": "t",
+            "hold": "spear",
+            "id": "g",
+            "look": "guard"
+          },
+          {
+            "act": "scared",
+            "at": [
+              0.95,
+              -0.7
+            ],
+            "face": "g",
+            "id": "t",
+            "look": "templar",
+            "mood": "scared"
