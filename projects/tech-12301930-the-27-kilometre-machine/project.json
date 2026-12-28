@@ -153,3 +153,25 @@
     "sw": {
       "scenes": [
         {
+          "say": "Mashine kubwa zaidi ya aina yake inachunguza vitu vidogo zaidi tunavyovijua.",
+          "visual": {
+            "kicker": "UKUBWA WA KUSHANGAZA",
+            "title": "Mashine Kubwa, Vitu Vidogo"
+          }
+        },
+        {
+          "say": "Pale CERN, pete ya kilomita ishirini na saba iko kama mita mia moja chini ya ardhi.",
+          "visual": {
+            "label": "kilomita za mzunguko",
+            "sub": "Large Hadron Collider karibu na Geneva · chini ya mpaka wa Ufaransa na Uswisi"
+          }
+        },
+        {
+          "say": "Kama uwanja wa mbio, inagongesha chembe ndogo za atomi ziitwazo protoni ili kuona kinachotoka.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "uwanja",
+                "id": "ring",
+                "label": "Uwanja Wa Mbio",
+                "sub": "Large Hadron Collider"
