@@ -532,3 +532,47 @@
             "at": [
               0,
               0
+            ],
+            "hold": "staff",
+            "id": "c",
+            "look": "chief",
+            "mood": "calm"
+          },
+          {
+            "act": "idle",
+            "at": [
+              -0.95,
+              -0.3
+            ],
+            "face": "c",
+            "id": "m",
+            "look": "mama",
+            "mood": "happy"
+          },
+          {
+            "act": "cheer",
+            "at": [
+              0.95,
+              -0.3
+            ],
+            "face": "c",
+            "id": "mk",
+            "look": "mkulima",
+            "mood": "happy"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 40,
+          "mood": "happy"
+        },
+        "label": "Umoja wa Taifa",
+        "props": [
+          {
+            "at": [
+              1.1,
+              0.3
+            ],
+            "kind": "drum"
+          }
+        ],
