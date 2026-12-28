@@ -3172,6 +3172,8 @@
       "job": "j1a2bc07e019",
       "manual": true,
       "planned": true,
+      "project": "mix-12301200-jokes-about-the-weather",
+      "resume": null,
       "slot": "12:00",
       "status": "planned",
       "topic": "Jokes about the weather"
