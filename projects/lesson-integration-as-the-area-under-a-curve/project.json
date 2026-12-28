@@ -173,7 +173,7 @@
     "type": "lesson",
     "card": "",
     "do": [
-     { "hide": ["ess"], "set": { "b": 0, "m": 0, "me.mood": "think", "tot.text": "area = {{b^3/3|1}}" }, "over": 1 },
+     { "hide": ["ess", "st"], "set": { "b": 0, "m": 0, "me.mood": "think", "tot.text": "area = {{b^3/3|1}}" }, "over": 1 },
      { "cue": "Walk", "set": { "b": 3, "m": 3, "me.mood": "calm" }, "until": "three", "ease": "linear" },
      { "cue": "cubed", "card": "[deepamber:area] up to x = [deepamber:{x^3/3}]" }
     ]
