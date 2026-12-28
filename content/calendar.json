@@ -3254,6 +3254,8 @@
     {
       "channel": "mix",
       "date": "2026-12-31",
+      "engine": "studio",
+      "error": null,
       "facts": "Five questions, exactly one correct answer each, all answers different, and each question has its own options. Q1: In which of these countries is it a famous tradition to eat 12 grapes at midnight on New Year's Eve? Spain (correct), Norway, Thailand, Kenya. Q2: In which city does a giant ball come down in Times Square? New York (correct), Miami, Chicago, Seattle. Q3: The song Auld Lang Syne is linked to the poet Robert Burns. Which country was Burns from? Scotland (correct), Italy, Mexico, India. Q4: In which of these countries do temple bells traditionally ring 108 times around New Year? Japan (correct), Brazil, Egypt, Canada. Q5: Which month is named after Janus, a Roman god shown with two faces? January (correct), March, June, August.",
       "format": "quiz",
       "hook": "Where do people race to eat twelve grapes at midnight?",
