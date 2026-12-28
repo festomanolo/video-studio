@@ -95,3 +95,11 @@
     {
       "hold": 1.0,
       "say": "Once I got home, the sun came out, acting like it never met those clouds.",
+      "visual": {
+        "type": "fact",
+        "label": "SUNSHINE",
+        "text": "Acting like it never met the clouds ☀️",
+        "imageQuery": "sunny blue sky",
+        "fx": [
+          {
+            "name": "sunburst",
