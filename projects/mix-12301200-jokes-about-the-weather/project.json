@@ -79,3 +79,11 @@
     {
       "hold": 1.0,
       "say": "How does rain know you wore clean shoes? It never knocks. It just drops in.",
+      "visual": {
+        "type": "fact",
+        "label": "RAIN",
+        "text": "Never knocks. Just drops in. 🌧️",
+        "imageQuery": "rain puddle street",
+        "fx": [
+          {
+            "name": "rain",
