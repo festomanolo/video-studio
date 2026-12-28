@@ -435,3 +435,58 @@
           }
         ],
         "era": "modern",
+        "label": "17,000 Years Old",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.6
+            ],
+            "id": "hearth",
+            "kind": "fire",
+            "size": 0.85
+          },
+          {
+            "at": [
+              1.5,
+              -2.1
+            ],
+            "id": "stone_slab",
+            "kind": "rock",
+            "size": 1.4
+          }
+        ],
+        "set": "cave",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "guide"
+          },
+          {
+            "cam": "insert",
+            "cue": "horses",
+            "focus": "hearth"
+          },
+          {
+            "cam": "push",
+            "cue": "about",
+            "do": {
+              "guide": "talk"
+            },
+            "focus": "guide"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "In 1948, the cave opened to the public. Then came an unexpected problem.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.85,
+              0.4
+            ],
