@@ -184,7 +184,7 @@
     "do": [
      { "cue": "pay", "card": "pay back = ?", "set": { "me.mood": "think" } },
      { "cue": "principal", "card": "[deepteal:10,000]", "pulse": ["np"] },
-     { "cue": "plus", "card": "[deepteal:10,000] + [deepamber:3,000]", "set": { "j": 1 }, "until": "interest", "hide": ["val", "pv"] },
+     { "cue": "plus", "card": "[deepteal:10,000] + [deepamber:3,000]", "set": { "j": 1 }, "until": "interest", "hide": ["val", "pv", "ni"] },
      { "cue": "Thirteen", "card": "[deepteal:10,000] + [deepamber:3,000] = 13,000", "set": { "me.mood": "happy" } }
     ],
     "objects": [
