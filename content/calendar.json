@@ -3279,6 +3279,8 @@
       "output": "projects/mix-12311200-quiz-new-year-around/out/mix-12311200-quiz-new-year-around.mp4",
       "planned": true,
       "project": "mix-12311200-quiz-new-year-around",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Quiz: New Year around the world"
