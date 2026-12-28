@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "ac25c6a6-8062-4f5e-ae57-6123b3c37c7f",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/tnVjPSaNzw.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798391677.275147,
+  "queuedAt": 1798391542.871162,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Waliapa kuwa maskini, lakini wafalme walienda kwao kukopa. Iliwezekanaje? 💰\n\nTemplar: watawa maskini, taasisi tajiri. Sehemu ya 2 kati ya 3. Unadhani kumkopesha mfalme ni nguvu au hatari?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#historia #Tanzania #Templar #Ufaransa #sirizadunia\n\nCredits:\nmusic \"Dark Strings Music 01\" by Magmi.Soundtracks (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/Magmi.Soundtracks/sounds/448216\nimage \"Templari Paris\" by Matthew Paris (Public domain) https://commons.wikimedia.org/wiki/File:Templari_Paris.jpg\nimage \"La Forbie\" by Matthew Paris (Public domain) https://commons.wikimedia.org/wiki/File:La_Forbie.jpg",
+      "channel": "the.citystreet",
+      "date": "2026-12-29T09:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmy63yz3n00079kwc7j9dgnb0"
+        }
+      ],
+      "scheduledAt": 1798391677.275135,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
