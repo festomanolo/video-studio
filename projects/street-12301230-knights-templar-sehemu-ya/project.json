@@ -427,3 +427,46 @@
             "cam": "low",
             "cue": "Papa",
             "focus": "p"
+          },
+          {
+            "cam": "orbit",
+            "cue": "shirika",
+            "focus": "p"
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Pale Paris mwaka 1314, kiongozi wao wa mwisho, Jacques de Molay, alichomwa moto.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              0,
+              0
+            ],
+            "id": "j",
+            "look": "templar",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 28,
+          "mood": "sad"
+        },
+        "era": "medieval",
+        "label": "Paris, 1314",
+        "photo": {
+          "caption": "Picha: kibao cha kumbukumbu ya Jacques de Molay, Paris",
+          "commons": "File:Rois maudits, pont neuf (10648321933).jpg",
+          "cue": "Jacques"
+        },
+        "set": "gate",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "j"
