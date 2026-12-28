@@ -142,3 +142,19 @@
      { "cue": "borrowed", "pulse": ["pn"] },
      { "cue": "principal", "card": "[deepteal:principal]" }
     ],
+    "objects": [
+     { "id": "ni", "type": "label", "x": 2.6, "y": -3.05, "text": "interest", "cue": "interest", "color": "amber", "size": 0.5 },
+     { "id": "np", "type": "label", "x": -2.6, "y": -3.05, "text": "principal", "cue": "principal", "color": "softteal", "size": 0.5 }
+    ]
+   }
+  },
+  {
+   "say": "The rate works only on the principal, never on the interest. So we call it simple interest.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "rate", "pulse": ["rate"] },
+     { "cue": "principal", "pulse": ["pn", "np"] },
+     { "cue": "interest", "pulse": ["ni"] },
+     { "cue": "simple", "card": "simple interest", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+    ],
