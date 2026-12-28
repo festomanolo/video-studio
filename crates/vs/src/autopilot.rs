@@ -466,6 +466,18 @@ fn run() -> &'static Mutex<Run> {
     R.get_or_init(|| Mutex::new(Run { busy_until: 0.0, caffeine_until: 0.0, plan_job: None, note: String::new() }))
 }
 
+/// Every channel slot of the week starting `mon` already has an item: there is nothing left to plan.
+fn week_full(st: &S, cal: &Value, mon: i64) -> bool {
+    let slots: usize = channels(st).iter().map(|c| c["slots"].as_array().map_or(0, |a| a.len())).sum();
+    let have = cal["items"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .filter(|i| i["status"] != "skipped" && i["date"].as_str().and_then(parse_day).is_some_and(|d| d >= mon && d <= mon + 6))
+        .count();
+    have >= slots * 7
+}
+
 pub fn start(st: S) {
     std::thread::spawn(move || loop {
         if let Err(e) = tick(&st) {
