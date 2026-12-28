@@ -132,6 +132,7 @@
       "visual": {
         "bgQuery": "person typing laptop",
         "cta": "Follow for the magic hiding in your everyday tech",
+        "hostClip": "assets/avatar-video/gemini/tech-12311930-y2k-the-new-year/outro.mp4",
         "title": "Nothing Happened Because People Fixed It",
         "type": "outro"
       }
