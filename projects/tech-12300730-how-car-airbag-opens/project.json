@@ -222,3 +222,24 @@
         {
           "say": "Inajaa ndani ya sehemu chache za mia za sekunde. Kisha inaanza kutoa gesi nje.",
           "visual": {
+            "kicker": "HARAKA KULIKO KUPEPESA",
+            "subtitle": "Inajaa mara moja, kisha inatoa gesi",
+            "title": "Sehemu Chache Za Mia Za Sekunde"
+          }
+        },
+        {
+          "say": "Kwa nini? Puto lililofungwa lingekurusha nyuma. Matundu yanaruhusu gesi itoke ili ikudake taratibu.",
+          "visual": {
+            "kicker": "KWA NINI KUNA MATUNDU",
+            "subtitle": "Gesi inatoka kupitia matundu ili kupunguza mshtuko",
+            "title": "Ikudake, Isikurushe"
+          }
+        },
+        {
+          "say": "Airbag inafanya kazi pamoja na mkanda wako wa usalama, haichukui nafasi yake. Unahitaji vyote viwili.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Airbag",
+                "icon": "🛡️",
+                "text": "Airbag inapunguza mshtuko"
