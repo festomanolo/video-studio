@@ -63,3 +63,36 @@
       { "cue": "across", "pulse": ["across", "la"] }
      ] } },
   { "say": "Does a longer walk change it? Go three across. Now you are up six. Six divided by three is still two!",
+    "visual": { "type": "lesson",
+     "do": [
+      { "cue": "longer", "card": "", "set": { "me.mood": "think" }, "pulse": ["me"] },
+      { "cue": "Go", "set": { "p": 3, "r": 3, "me.mood": "calm" }, "until": "six" },
+      { "cue": "Six#2", "card": "[deepamber:6]", "pulse": ["lu"] },
+      { "cue": "three#2", "card": "[deepamber:6] ÷ [blue:3]", "pulse": ["la"] },
+      { "cue": "two", "card": "[deepamber:6] ÷ [blue:3] = 2", "set": { "me.mood": "wow" }, "pulse": ["me"] }
+     ] } },
+  { "say": "Here is a gentle path, on a graph. Walk from the point one, one, to the point five, three.",
+    "visual": { "type": "lesson", "card": "",
+     "do": [
+      { "hide": ["la", "lu", "hill"], "set": { "r": 0, "p": 0, "m": 0.5, "e": 7.5, "me.mood": "calm" }, "until": "path" },
+      { "cue": "to", "set": { "p": 4, "r": 4 }, "until": "five" }
+     ],
+     "objects": [
+      { "id": "ax", "type": "axes", "x": -4, "y": -4, "right": 8.7, "up": 8.7, "cue": "graph", "z": -1 },
+      { "id": "nx", "type": "label", "cue": "graph", "repeat": 8, "x": "i-3", "y": -4.45, "text": "{{i+1}}", "style": "plain", "color": "ink", "size": 0.42 },
+      { "id": "ny", "type": "label", "cue": "graph", "repeat": 8, "x": -4.45, "y": "i-3", "text": "{{i+1}}", "style": "plain", "color": "ink", "size": 0.42 },
+      { "id": "zero", "type": "label", "cue": "graph", "x": -4.45, "y": -4.45, "text": "0", "style": "plain", "color": "ink", "size": 0.42 },
+      { "id": "axx", "type": "label", "cue": "graph", "x": 4.6, "y": -3.5, "text": "x", "style": "plain", "color": "blue", "size": 0.6 },
+      { "id": "axy", "type": "label", "cue": "graph", "x": -3.5, "y": 4.6, "text": "y", "style": "plain", "color": "deepamber", "size": 0.6 },
+      { "id": "d1", "type": "dot", "cue": "one", "x": -3, "y": -3, "r": 0.16, "color": "ink", "z": 1 },
+      { "id": "p1", "type": "label", "cue": "one", "x": -2.9, "y": -3.5, "text": "(1, 1)", "color": "white", "size": 0.48 },
+      { "id": "d2", "type": "dot", "cue": "five", "x": 1, "y": -1, "r": 0.16, "color": "ink", "z": 1 },
+      { "id": "p2", "type": "label", "cue": "five", "x": 2.6, "y": -1.3, "text": "(5, 3)", "color": "white", "size": 0.48 }
+     ] } },
+  { "say": "Up, from one to three, is two. Across, from one to five, is four. Two divided by four is one half.",
+    "visual": { "type": "lesson",
+     "do": [
+      { "cue": "Up", "pulse": ["rise"] },
+      { "cue": "three", "card": "[deepamber:3 − 1]" },
+      { "cue": "two", "card": "[deepamber:3 − 1 = 2]" },
+      { "cue": "Across", "pulse": ["across"] },
