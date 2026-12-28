@@ -124,12 +124,32 @@ fn run_once(root: &Path, reason: &str) {
     let home = std::env::var("HOME").unwrap_or_default();
     let bin = ["antigravity", "agy"].iter().map(|n| format!("{home}/.local/bin/{n}")).find(|p| Path::new(p).exists()).unwrap_or_else(|| "agy".into());
     eprintln!("[vs] supervisor ({reason}): Antigravity is checking production and AutoPost, log {}", log.display());
-    let mut cmd = Command::new(bin);
-    cmd.current_dir(root)
-        .args(["-p", &prompt(root), "--output-format", "text", "--mode", "accept-edits", "--print-timeout", &format!("{mins}m"), "--settings", settings])
-        .stdin(Stdio::null());
-    if let Some(f) = out {
-        cmd.stdout(f.try_clone().unwrap_or_else(|_| std::fs::File::create("/dev/null").unwrap())).stderr(f);
+    let out = Command::new(bin)
+        .current_dir(root)
+        .args(["-p", &prompt(root, &super::publish::status(root)), "--output-format", "text", "--print-timeout", &format!("{mins}m")])
+        .stdin(Stdio::null())
+        .output();
+    let (answer, errors) = match &out {
+        Ok(o) => (String::from_utf8_lossy(&o.stdout).to_string(), String::from_utf8_lossy(&o.stderr).to_string()),
+        Err(e) => (String::new(), format!("could not start agy: {e}")),
+    };
+    let _ = std::fs::write(&log, format!("{answer}\n{errors}"));
+    let report: Vec<&str> = answer.lines().map(str::trim).filter(|l| l.starts_with("- **")).collect();
+    let ok = !report.is_empty();
+
+    let past = std::fs::read_to_string(root.join("content/supervisor-log.md")).unwrap_or_default();
+    let mut done = Vec::new();
+    for (verb, id) in actions(&answer) {
+        let line = format!("{verb} {id}");
+        let worked = match verb {
+            "RESET" => {
+                let cal: Value = std::fs::read_to_string(root.join("content/calendar.json")).ok().and_then(|t| serde_json::from_str(&t).ok()).unwrap_or(Value::Null);
+                let failed = cal["items"].as_array().is_some_and(|a| a.iter().any(|i| i["id"] == id && i["status"] == "failed"));
+                failed && !past.lines().any(|l| l == format!("  - {line}: done")) && post(&format!("calendar/items/{id}/update"), r#"{"status":"planned"}"#)
+            }
+            _ => post(&format!("publish/retry/{id}"), "{}"),
+        };
+        done.push(format!("  - {line}: {}", if worked { "done" } else { "not applied" }));
     }
     let status = cmd.status();
     let mut s = state(root);
