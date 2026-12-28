@@ -120,3 +120,24 @@
         "title": "Built As a Team",
         "type": "bullets"
       }
+    },
+    {
+      "say": "Smart engineering protects you before you blink. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "modern car interior",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Protected Before You Blink",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Sensors catch a sudden, violent slowdown, a small computer fires the bag, and gas fills it in a few hundredths of a second.\nThen holes let gas escape so it cushions you instead of bouncing you like a sealed balloon.\nWhat other car safety feature have you always wondered about?",
+    "card": {
+      "bottom": "It fills in hundredths of a second, then lets gas out to cushion you.",
+      "top": "An airbag opens faster than you can blink"
+    },
+    "hashtags": [
+      "#airbag",
+      "#carsafety",
+      "#howitworks",
