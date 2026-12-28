@@ -172,3 +172,32 @@
      { "cue": "fives", "card": "[coral:d]: 5 boxes", "pulse": ["d3"] },
      { "cue": "ten", "card": "[coral:d]: 5 boxes, 10 electrons" }
     ]
+   }
+  },
+  {
+   "say": "Now fill them, lowest energy first. Nitrogen has seven electrons. Two. Two. And three.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "objects": [
+     { "id": "pole", "type": "line", "x1": 1.2, "y1": -5.3, "x2": 1.2, "y2": 2.3, "width": 6, "color": "line" },
+     { "id": "floor", "type": "line", "x1": 0.65, "y1": "-5.1+2*ramp(n,2,1)+ramp(n,4,1)+1.7*ramp(n,10,1)+ramp(n,12,1)+1.75*ramp(n,18,1)", "x2": 1.75, "y2": "-5.1+2*ramp(n,2,1)+ramp(n,4,1)+1.7*ramp(n,10,1)+ramp(n,12,1)+1.75*ramp(n,18,1)", "width": 12, "color": "brown" },
+     { "id": "me", "type": "mascot", "x": 1.2, "y": "-5.1+2*ramp(n,2,1)+ramp(n,4,1)+1.7*ramp(n,10,1)+ramp(n,12,1)+1.75*ramp(n,18,1)", "size": 0.9 },
+     { "id": "who", "type": "label", "x": 3.4, "y": 0.6, "text": "nitrogen", "color": "white", "size": 0.55, "cue": "Nitrogen" },
+     { "id": "count", "type": "label", "x": 3.4, "y": -0.9, "text": "{{floor(n+0.001)}}", "color": "amber", "size": 1.6, "cue": "Nitrogen" },
+     { "id": "countt", "type": "label", "x": 3.4, "y": -2.3, "text": "electrons", "style": "plain", "size": 0.48, "cue": "Nitrogen" }
+    ],
+    "do": [
+     { "hide": ["dd", "nu", "shape"] },
+     { "cue": "lowest", "pulse": ["s1", "ns1"] },
+     { "cue": "energy", "pulse": ["energyt"] },
+     { "cue": "Nitrogen", "card": "N: 7 electrons" },
+     { "cue": "Two", "set": { "n": 2 }, "ease": "linear", "over": 0.5, "card": "N:  1s^2" },
+     { "cue": "Two#2", "set": { "n": 4 }, "ease": "linear", "over": 0.5, "card": "N:  1s^2 2s^2" },
+     { "cue": "three", "set": { "n": 7 }, "ease": "linear", "over": 0.9, "card": "N:  1s^2 2s^2 2p^3" }
+    ]
+   }
+  },
+  {
+   "say": "Look at the P boxes. Each electron takes its own box first.",
+   "visual": {
