@@ -21,6 +21,7 @@
       ]
     },
     "owner": {
+      "keepSlots": true,
       "brandTags": [
         "#EverydayTechMagic"
       ],
