@@ -52,3 +52,57 @@
     "options": ["−5", "0", "5"],
     "answer": 2,
     "why": "Below the axis the integral counts as minus. The space itself is 5 square units, because an area is never negative."
+   },
+   {
+    "q": "A bicycle moves at a steady 4 metres per second for 5 seconds. What does the area under its speed graph tell you?",
+    "options": ["It went 20 metres", "It went 9 metres", "It got faster"],
+    "answer": 0,
+    "why": "The graph is a flat line, so the area is a rectangle: 4 × 5 = 20. Area under a speed graph is distance."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "This garden has one curved edge. How much ground does it cover?",
+   "visual": {
+    "type": "lesson",
+    "room": "field",
+    "card": "How much ground?",
+    "vars": { "b": 3, "m": 0, "n": 3 },
+    "objects": [
+     {
+      "id": "region", "type": "poly", "fill": "softamber", "color": "amber", "width": 4, "z": 0,
+      "points": [
+       ["2.2*b-3.3", "0*b-2.6"], ["0*b-3.3", "0*b-2.6"],
+       ["2.2*b*1/12-3.3", "0.55*(b*1/12)^2-2.6"], ["2.2*b*2/12-3.3", "0.55*(b*2/12)^2-2.6"], ["2.2*b*3/12-3.3", "0.55*(b*3/12)^2-2.6"],
+       ["2.2*b*4/12-3.3", "0.55*(b*4/12)^2-2.6"], ["2.2*b*5/12-3.3", "0.55*(b*5/12)^2-2.6"], ["2.2*b*6/12-3.3", "0.55*(b*6/12)^2-2.6"],
+       ["2.2*b*7/12-3.3", "0.55*(b*7/12)^2-2.6"], ["2.2*b*8/12-3.3", "0.55*(b*8/12)^2-2.6"], ["2.2*b*9/12-3.3", "0.55*(b*9/12)^2-2.6"],
+       ["2.2*b*10/12-3.3", "0.55*(b*10/12)^2-2.6"], ["2.2*b*11/12-3.3", "0.55*(b*11/12)^2-2.6"], ["2.2*b-3.3", "0.55*b^2-2.6"]
+      ]
+     },
+     { "id": "curve", "type": "plot", "fn": "x^2", "from": 0, "to": 3, "x0": -3.3, "y0": -2.6, "sx": 2.2, "sy": 0.55, "color": "blue", "width": 11, "z": 5 },
+     { "id": "me", "type": "mascot", "x": "2.2*m-3.3", "y": "0.55*m^2-2.6", "size": 0.9 }
+    ],
+    "do": [
+     { "cue": "curved", "set": { "m": 3 }, "until": "ground" },
+     { "cue": "cover", "set": { "me.mood": "think" }, "pulse": ["me"] }
+    ]
+   }
+  },
+  {
+   "say": "Its edge is y equals x squared, from zero to three.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "objects": [
+     { "id": "ax", "type": "axes", "x": -3.3, "y": -2.6, "left": 0.4, "right": 7.6, "up": 5.6, "down": 0.4, "z": 6 },
+     { "id": "eq", "type": "label", "x": -0.5, "y": 0.2, "text": "y = x^2", "color": "softblue", "size": 0.65, "cue": "y", "z": 8 },
+     { "id": "nums", "type": "label", "repeat": 4, "x": "2.2*i-3.3+if(i==0,0.3,0)", "y": -3.2, "text": "{{i}}", "color": "ink", "style": "plain", "size": 0.5, "cue": "zero" }
+    ],
+    "do": [
+     { "set": { "me.mood": "calm" } },
+     { "cue": "y", "card": "[blue:y = x^2]" },
+     { "cue": "three", "card": "[blue:y = x^2]  from 0 to 3", "pulse": ["nums"] }
+    ]
+   }
+  },
