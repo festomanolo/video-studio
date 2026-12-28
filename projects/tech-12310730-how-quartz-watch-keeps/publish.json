@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "14942689-fe77-47a9-a17a-08fce0a0ff22",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/m68XlkNPpq.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "d4d9288c-699c-4365-8917-13038ea25f27",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Hx4KGLVJL0.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798496591.820705,
+  "queuedAt": 1798496491.275291,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "Inside a cheap watch, a crystal shakes 32,768 times a second. How does that become one tick?\n\nA tiny quartz crystal shaped like a tuning fork vibrates when the battery powers it. A small chip counts those shakes and halves the number 15 times to make one pulse every second. Do you prefer a watch with hands or digital numbers?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#quartzwatch #howitworks #watchmaking #horology #EverydayTechMagic\n\nCredits:\nimage \"Ornate Closeup\" by Nathalie E. Julien (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/ornate-closeup-ECIQDVYS9W\nimage \"July 4th fireworks, Washington, D.C. (LOC)\" by Carol M. Highsmith (Public domain) https://commons.wikimedia.org/wiki/File:July_4th_fireworks,_Washington,_D.C._(LOC).jpg\nimage \"Rutilated crystal quartz Caillois Donation MNHN\" by Marie-Lan Taÿ Pamart (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Rutilated_crystal_quartz_Caillois_Donation_MNHN.jpg\nimage \"Benrus Watch Balance Wheel\" by Chris Burks Chetvorno (Public domain) https://commons.wikimedia.org/wiki/File:Benrus_Watch_Balance_Wheel.JPG\nimage \"Integrated circuit on microchip\" by unknown (Public domain) https://commons.wikimedia.org/wiki/File:Integrated_circuit_on_microchip.jpg\nimage \"Watch hands of Tissot chronograph watch\" by File:Diagonal lines (35421879586).jpg: Ralf Steinberger from Milan, Berlin + Munich, Italy + Germany derivative work: Pittigrilli (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Watch_hands_of_Tissot_chronograph_watch.jpg",
+      "channel": "_festomanolo",
+      "date": "2026-12-31T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmy7ufn9c000dtlv7lz4me2bh"
+        }
+      ],
+      "scheduledAt": 1798496591.820679,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
