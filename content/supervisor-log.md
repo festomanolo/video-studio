@@ -13,3 +13,5 @@
 
 ## 2026-12-28 14:04
 - **healthy**: AutoPost is reachable (`keyConfigured: true`, 0 recent errors, 25 scheduled ahead), 139 of 141 published videos are `done`, and `/Volumes/MacX` has 16 GiB free (92% used, above the 8 GB threshold).
+- **healthy**: Calendar production is ahead of schedule with 143 `ready` (covering every slot through 2026-12-29 except `c0070`), 1 `making` (`c0166`, 2026-12-30), and 0 `planned` items dated before today (2026-12-28).
+- **fixed**: Scheduling `RESET c0070` (2026-12-12, "Why dark mode saves battery on some phones", 1 try, not previously reset, script already written) after a single `"production failed — see the log above"` failure.
