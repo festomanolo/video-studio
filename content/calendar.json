@@ -2946,6 +2946,8 @@
       "output": "projects/tech-12291930-solar-sails-spaceships-pushed/out/tech-12291930-solar-sails-spaceships-pushed.mp4",
       "planned": true,
       "project": "tech-12291930-solar-sails-spaceships-pushed",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "Solar sails: spaceships pushed by sunlight"
