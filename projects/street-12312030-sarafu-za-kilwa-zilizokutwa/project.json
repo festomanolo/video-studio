@@ -272,3 +272,278 @@
             "at": [
               0.8,
               0
+            ],
+            "face": "c",
+            "hold": "ngao",
+            "id": "w",
+            "look": "warrior"
+          }
+        ],
+        "label": "Kilwa, 1505",
+        "photo": {
+          "caption": "Picha: Magofu ya Makutani, Kilwa Kisiwani",
+          "commons": "File:Makutani Palace ruins, Kilwa Kisiwani, built by the Omanis in the 18th century (1) (28456780874).jpg",
+          "cue": "Kilwa"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -4
+            ],
+            "kind": "ship"
+          }
+        ],
+        "set": "magofu",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "Wareno",
+            "focus": "c"
+          },
+          {
+            "cam": "wide",
+            "cue": "ikabadilika"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo fumbo linapoanza: kando yake kulikutwa pia sarafu za zamani za Uholanzi.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.5,
+              0
+            ],
+            "face": "camera",
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi"
+          }
+        ],
+        "era": "modern",
+        "label": "Fumbo la Ufuo",
+        "props": [
+          {
+            "at": [
+              0.7,
+              0.2
+            ],
+            "kind": "chest"
+          },
+          {
+            "at": [
+              0.7,
+              0.2
+            ],
+            "kind": "gold",
+            "y": 0.55
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "s"
+          },
+          {
+            "cam": "insert",
+            "cue": "sarafu",
+            "focus": "gold"
+          },
+          {
+            "cam": "close",
+            "cue": "Uholanzi",
+            "focus": "s"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Kuna nadharia mbili: wafanyabiashara wa Kilwa au Waarabu walifika huko, au mabaharia wa Ulaya walizibeba.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "right",
+            "hold": "telescope",
+            "id": "sa",
+            "look": "sailor"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "right",
+            "id": "t",
+            "look": "trader"
+          }
+        ],
+        "label": "Nadharia za Safari",
+        "photo": {
+          "caption": "Picha: Msikiti mdogo wa kale, Kilwa Kisiwani",
+          "commons": "File:Small domed mosque, Kilwa Kisiwani (2) (28455075953).jpg",
+          "cue": "Kilwa"
+        },
+        "props": [
+          {
+            "at": [
+              -1.1,
+              -2.5
+            ],
+            "kind": "dhow"
+          },
+          {
+            "at": [
+              1.1,
+              -3.5
+            ],
+            "kind": "ship"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "Kilwa",
+            "focus": "t"
+          },
+          {
+            "cam": "medium",
+            "cue": "mabaharia",
+            "focus": "sa"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Ushahidi haujathibitisha yoyote. Safari ya mwaka 2013 haikupata sarafu nyingine mpya ufukweni.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.5,
+              0
+            ],
+            "face": "camera",
+            "hold": "map",
+            "id": "ex",
+            "look": "explorer"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.6,
+              0
+            ],
+            "face": "ex",
+            "id": "sc",
+            "look": "scientist"
+          }
+        ],
+        "era": "modern",
+        "label": "Utafiti, 2013",
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "orbit",
+            "focus": "ex"
+          },
+          {
+            "cam": "close",
+            "cue": "haikupata",
+            "focus": "ex"
+          },
+          {
+            "cam": "pull",
+            "cue": "ufukweni"
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Je, ni wafanyabiashara wa Kilwa au mabaharia wa Ulaya? Andika maoni yako, kisha nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "wave",
+            "at": [
+              0,
+              0
+            ],
+            "face": "camera",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "label": "Wewe Unaonaje?",
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mwaka 1944, sarafu za kale za Kilwa zilikutwa Visiwa vya Wessel, Australia, pamoja na sarafu za Uholanzi. Safari ya 2013 haikupata nyingine, na hakuna nadharia iliyothibitishwa.\n\nJe, unadhani zilifikishwa na wafanyabiashara wa kale au mabaharia wa Ulaya?",
+    "hashtags": [
+      "#Kilwa",
+      "#Tanzania",
+      "#historia",
+      "#Australia",
+      "#simulizi"
+    ],
+    "hook": "Sarafu za Kilwa zilikutwa ufukweni Australia. Zilifikaje kutoka Tanzania?",
+    "ytDescription": "Sarafu za kale za Kilwa Kisiwani zilikutwa katika Visiwa vya Wessel nchini Australia mwaka 1944. Tazama simulizi nyingine za historia ya Tanzania kwenye chaneli yetu.",
+    "ytTags": [
+      "Kilwa Kisiwani",
+      "sarafu za Kilwa",
+      "historia ya Tanzania",
+      "Visiwa vya Wessel",
+      "simulizi"
+    ],
+    "ytTitle": "Sarafu za Kilwa Zilizokutwa Australia: Siri Isiyojibiwa"
+  },
+  "style": "cinematic",
+  "theme": "ocean",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street"
+  }
+}
