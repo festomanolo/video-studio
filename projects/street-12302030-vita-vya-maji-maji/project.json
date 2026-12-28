@@ -487,3 +487,48 @@
           "mood": "sad"
         },
         "label": "Inakadiriwa: 75,000 hadi 250,000+",
+        "photo": {
+          "caption": "Picha: Boma la Mahenge, Afrika Mashariki ya Kijerumani, 1907–1914",
+          "commons": "File:Boma Mahenge German East Africa 1907-14.jpg",
+          "cue": "Watafiti",
+          "secs": 3.0
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              0.3
+            ],
+            "kind": "lantern"
+          }
+        ],
+        "set": "magofu",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "close",
+            "cue": "Watafiti",
+            "focus": "e"
+          },
+          {
+            "cam": "pull",
+            "cue": "zaidi",
+            "focus": "m"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Watanzania leo wanakumbuka Maji Maji kama cheche ya mapema iliyoamsha umoja wa taifa.",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              0,
+              0
