@@ -185,7 +185,7 @@
      { "id": "me", "type": "mascot", "x": 1.2, "y": "-5.1+2*ramp(n,2,1)+ramp(n,4,1)+1.7*ramp(n,10,1)+ramp(n,12,1)+1.4*ramp(n,18,1)", "size": 0.9 },
      { "id": "who", "type": "label", "x": 3.4, "y": 0.6, "text": "nitrogen", "color": "white", "size": 0.55, "cue": "Nitrogen" },
      { "id": "count", "type": "label", "x": 3.4, "y": -0.9, "text": "{{floor(n+0.001)}}", "color": "amber", "size": 1.6, "cue": "Nitrogen" },
-     { "id": "countt", "type": "label", "x": 3.4, "y": -2.3, "text": "electrons", "style": "plain", "size": 0.48, "cue": "Nitrogen" }
+     { "id": "countt", "type": "label", "x": 3.4, "y": -2.3, "text": "placed", "style": "plain", "size": 0.48, "cue": "Nitrogen" }
     ],
     "do": [
      { "hide": ["dd", "nu", "shape"] },
