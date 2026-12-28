@@ -40,3 +40,46 @@
             "id": "t",
             "look": "templar",
             "mood": "scared"
+          }
+        ],
+        "crowd": {
+          "act": "walk",
+          "count": 20,
+          "hold": "torch",
+          "holdShare": 0.4,
+          "look": "guard"
+        },
+        "era": "medieval",
+        "label": "Sehemu ya 3 kati ya 3",
+        "props": [
+          {
+            "at": [
+              0,
+              0.2
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              0.2
+            ],
+            "id": "amri",
+            "kind": "letter",
+            "y": 0.85
+          }
+        ],
+        "set": "castle",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "amri",
+            "shake": true
+          },
+          {
+            "cam": "extreme",
+            "cue": "mfalme",
+            "focus": "t",
+            "mood": {
+              "t": "scared"
+            }
