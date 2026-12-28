@@ -29,3 +29,35 @@
             "text": "Kuukaribisha mwaka usiku huu"
           },
           {
+            "cue": "mwisho",
+            "icon": "⏱️",
+            "text": "Kuhesabu sekunde za mwisho"
+          },
+          {
+            "cue": "sawa",
+            "icon": "❓",
+            "text": "Nini kinaifanya iende sawa?"
+          }
+        ],
+        "title": "Kila Sekunde Ina Thamani",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Ni kipande kidogo cha fuwele ya quartz, kwa kawaida chenye umbo kama uma wa muziki.",
+      "visual": {
+        "bgQuery": "quartz crystal",
+        "kicker": "NDANI YA SAA YAKO",
+        "subtitle": "Kwa kawaida ina umbo la uma wa muziki",
+        "title": "Fuwele Ndogo Ya Quartz",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Betri inapoipa umeme, hutikisika mara elfu thelathini na mbili, mia saba sitini na nane kila sekunde.",
+      "visual": {
+        "bgQuery": "watch movement",
+        "label": "mitikisiko kila sekunde",
+        "sub": "Inapopata umeme kutoka kwenye betri",
+        "type": "stat",
+        "value": "32,768"
