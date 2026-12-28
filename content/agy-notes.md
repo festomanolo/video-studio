@@ -105,9 +105,8 @@ First run (week of 2026-11-30): it filled exactly the 10 empty slots, with a goo
   the window, the voice pauses at 06:00 (`VS_DEADLINE`, exit code 75, every finished line is cached), and it carries on the
   next night until the video renders. Short videos due today or tomorrow are always made first.
 
-## Supervisor loop (Antigravity or any agent) - production + AutoPost
-Run `vs status` (JSON): AutoPost reachability and what is scheduled ahead, calendar counts, failed items with their errors, per-video publish state.
-- Nightly window 01:00-06:00 makes the planned items; `vs gui` publishes each finished video to AutoPost by itself.
-- A failed item "the agent finished but project.json is missing or invalid" with a log line "no output produced - a tool required the command permission" means the headless agent ran a shell command that was auto-denied (2026-11-26: newer Antigravity builds verify their writes with `test`/`cat`). The GUI now passes a session-only read-only allow list with `--settings`; if a new command is denied, add it there (never git, vs make/render/build/publish).
-- Fix an item: set `status` to `planned` and `tries` to 0 in content/calendar.json. Re-queue a publish: `POST /api/publish/retry/<id>`.
-- Talk to the AutoPost session: it owns AutoPost (backend :3000, UI :4200, R2 storage); it must be asked to restart it. The studio never edits AutoPost code.
+## Supervisor (agy, standalone)
+`vs supervise` runs as its own LaunchAgent (`scripts/autopilot-install.sh`), log `.cache/supervisor/service.log`.
+Every 5 minutes it starts the studio server or AutoPost if down. At the times in `content/supervisor.json` agy reads
+the status and answers with a report and `RESET <id>` / `RETRY <id>` lines, which the service checks and applies.
+Reports: `content/supervisor-log.md`. Check once now: `vs supervise --once`. It never edits code or the calendar file.
