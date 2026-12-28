@@ -113,6 +113,13 @@ fn kickstart(label: &str, kill: bool) {
 fn run_once(root: &Path, reason: &str) {
     let c = cfg(root);
     let epoch = super::publish::now();
+    let mut s = state(root);
+    let mins = c["timeoutMinutes"].as_i64().unwrap_or(15);
+    if s["runningSince"].as_f64().is_some_and(|t| epoch - t < mins as f64 * 60.0) {
+        return; // a manual run and the scheduled one must not overlap
+    }
+    s["runningSince"] = json!(epoch);
+    save(root, &s);
     let log = dir(root).join(format!("{}.log", epoch as i64));
     let settings = r#"{"permissions":{"allow":["command(vs status)","command(curl -s -X POST http://127.0.0.1:4317/api/publish/retry)","command(cat)","command(ls)","command(test)","command(grep)","command(head)","command(tail)","command(wc)"]}}"#;
     let home = std::env::var("HOME").unwrap_or_default();
