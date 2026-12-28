@@ -3275,6 +3275,8 @@
       "hook": "Where do people race to eat twelve grapes at midnight?",
       "id": "c0168",
       "job": "j1a2be813233",
+      "makeTries": null,
+      "output": "projects/mix-12311200-quiz-new-year-around/out/mix-12311200-quiz-new-year-around.mp4",
       "planned": true,
       "project": "mix-12311200-quiz-new-year-around",
       "slot": "12:00",
