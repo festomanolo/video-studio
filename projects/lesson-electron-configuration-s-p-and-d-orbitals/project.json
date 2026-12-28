@@ -259,3 +259,32 @@
   {
    "say": "Four of these D electrons sit alone. They help a magnet pull an iron nail!",
    "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "alone", "type": "rect", "repeat": 4, "x": "2.29+0.74*i", "y": 4.2, "w": 0.66, "h": 0.66, "width": 9, "color": "purple", "cue": "Four" },
+     { "id": "m1", "type": "rect", "x": 3.4, "y": 0.6, "w": 1, "h": 1.2, "fill": "purple", "cue": "They" },
+     { "id": "m2", "type": "rect", "x": 3.4, "y": -0.6, "w": 1, "h": 1.2, "fill": "softpurple", "cue": "They" },
+     { "id": "nail", "type": "poly", "x": 3.4, "y": -4.8, "points": [[0,2],[0.14,1.7],[0.14,0.15],[0.4,0.15],[0.4,-0.05],[-0.4,-0.05],[-0.4,0.15],[-0.14,0.15],[-0.14,1.7]], "fill": "grey", "enter": "pop", "cue": "They" }
+    ],
+    "do": [
+     { "cue": "alone", "hide": ["who", "count", "countt"], "pulse": ["alone"] },
+     { "cue": "pull", "set": { "nail.y": -3.24 }, "over": 0.6 },
+     { "cue": "nail", "pulse": ["me"], "sfx": "chime" }
+    ]
+   }
+  },
+  {
+   "say": "Lowest first. One each. Then pair up. That is electron configuration!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "hide": ["alone"] },
+     { "cue": "Lowest", "card": "lowest first", "pulse": ["s1", "ns1"] },
+     { "cue": "One", "card": "lowest first → one each", "pulse": ["eud3"] },
+     { "cue": "pair", "card": "lowest first → one each → pair up", "pulse": ["edd3"] },
+     { "cue": "configuration", "card": "1s^2 2s^2 2p^6 3s^2 3p^6 [coral:3d^6] 4s^2", "pulse": ["me"] }
+    ]
+   }
+  }
+ ]
+}
