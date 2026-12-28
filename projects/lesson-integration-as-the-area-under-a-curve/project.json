@@ -106,3 +106,57 @@
     ]
    }
   },
+  {
+   "say": "Fit three strips under it, each one wide. Their heights are zero, one and four. Together, five.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "objects": [
+     { "id": "st", "type": "rect", "repeat": "round(n)", "x": "6.6*(i+0.5)/round(n)-3.3", "y": -2.6, "w": "6.6/round(n)", "h": "0.55*(3*i/round(n))^2", "align": "bottom", "r": 0, "fill": "softteal", "color": "deepteal", "width": "if(n>20,1.5,4)", "z": 3, "cue": "strips" },
+     { "id": "h0", "type": "label", "x": -2.2, "y": -2.2, "text": "0", "color": "white", "size": 0.5, "cue": "zero", "z": 9 },
+     { "id": "h1", "type": "label", "x": 0, "y": -2.3, "text": "1", "color": "white", "size": 0.5, "cue": "one#2", "z": 9 },
+     { "id": "h2", "type": "label", "x": 2.2, "y": -1.5, "text": "4", "color": "white", "size": 0.6, "cue": "four", "z": 9 },
+     { "id": "cnt", "type": "label", "x": -0.9, "y": 1.5, "text": "{{n}} strips", "color": "softteal", "size": 0.6, "cue": "strips", "z": 9 },
+     { "id": "tot", "type": "label", "x": -0.9, "y": 2.7, "text": "area = {{27*(round(n)-1)*(2*round(n)-1)/(6*round(n)^2)|1}}", "color": "softteal", "size": 0.65, "cue": "five", "z": 9 }
+    ],
+    "do": [
+     { "cue": "one", "pulse": ["cnt"] },
+     { "cue": "Together", "card": "[deepteal:0 + 1 + 4]" },
+     { "cue": "five", "card": "[deepteal:0 + 1 + 4 = 5]" }
+    ]
+   }
+  },
+  {
+   "say": "Too small! Cut thinner. Six strips: about six point nine. Thirty: about eight point six.",
+   "visual": {
+    "type": "lesson",
+    "card": "thinner strips, smaller gaps",
+    "do": [
+     { "hide": ["h0", "h1", "h2"], "set": { "me.mood": "think" } },
+     { "cue": "Six", "set": { "n": 6 }, "over": 0, "sfx": "switch", "pulse": ["cnt"] },
+     { "cue": "nine", "pulse": ["tot"] },
+     { "cue": "Thirty", "set": { "n": 30, "me.mood": "wow" }, "over": 0, "sfx": "switch", "pulse": ["cnt"] },
+     { "cue": "eight", "pulse": ["tot"] }
+    ]
+   }
+  },
+  {
+   "say": "Thinner and thinner, the total closes in on one number. Nine. The exact area.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "set": { "n": 90 }, "until": "number", "ease": "linear" },
+     { "cue": "Nine", "hide": ["st", "cnt"], "set": { "tot.text": "area = 9", "tot.color": "amber", "me.mood": "happy" }, "card": "[deepamber:area = 9]", "pulse": ["tot", "me"], "sfx": "chime" }
+    ]
+   }
+  },
+  {
+   "say": "This is integration. The long S means sum. D x is the tiny width of a strip.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "objects": [
+     { "id": "ess", "type": "label", "x": -0.9, "y": 1.45, "text": "∫", "color": "amber", "size": 1.1, "cue": "long", "z": 9 }
+    ],
+    "do": [
+     { "cue": "integration", "card": "integration", "set": { "me.mood": "calm" }, "pulse": ["me"] },
