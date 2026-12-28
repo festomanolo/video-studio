@@ -79,3 +79,84 @@
       "topic": "How Shazam names a song in a noisy room",
       "hook": "Shazam ignores most of the song, and that is why it works.",
       "facts": "Shazam was founded in 1999, and co-founder Avery Wang designed its song-matching algorithm. Instead of matching every detail of a recording, the app turns a short clip into a map of time and pitch, then picks out only the loudest frequency peaks, like stars in a night sky. Pairs of those bright peaks and the time between them form a compact audio fingerprint. Because the loudest peaks still stand out over chatter and clinking cups, the server can match that pattern against its database in seconds.",
+      "format": "how it works"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-15",
+      "slot": "19:30",
+      "topic": "How fast light races around the Earth",
+      "hook": "In one second, a flash of light could circle Earth seven and a half times.",
+      "facts": "Light and radio waves travel through empty space at about 299,792 kilometres per second. Earth is about 40,075 kilometres around at the equator, so in one second light in a vacuum covers a distance equal to about seven and a half trips around the planet. Inside glass fibre-optic cables, light slows down to roughly 200,000 kilometres per second, which is still fast enough for live video calls across continents to feel almost instant. Yet space is so vast that a radio signal from Mars takes several minutes to reach Earth. Inspiring idea: the fastest thing in nature still reminds us how huge the universe is.",
+      "format": "mind-blowing scale"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-16",
+      "slot": "07:30",
+      "topic": "How end-to-end encryption locks your messages",
+      "hook": "Even the company delivering your message cannot read what you wrote.",
+      "facts": "End-to-end encryption scrambles a message on your phone before it leaves, and only the receiver's device can unscramble it. A simple everyday analogy is an open padlock: anyone can snap your public padlock shut on a box, which is like your public key, but only you hold the private key that opens it. The messaging company's servers pass the locked box along without holding the key to open it. Even if someone taps the internet cable in between, they see only scrambled data.",
+      "format": "how it works"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-16",
+      "slot": "19:30",
+      "topic": "Mindset: Katherine Johnson checked the computer's maths by hand",
+      "hook": "Before flying to orbit, an astronaut asked one mathematician to check the computer.",
+      "facts": "Katherine Johnson was an African-American mathematician at NASA who calculated flight paths for early space missions. In 1962, NASA used new electronic computers to calculate the orbit for John Glenn's Friendship 7 flight, the first time an American orbited Earth. Glenn trusted Katherine Johnson's work so much that he asked engineers to have her check the computer's numbers by hand before launch. Her calculations matched, and the flight succeeded. In 2015 she received the Presidential Medal of Freedom. Inspiring idea: tools get smarter every year, yet clear human thinking still matters most.",
+      "format": "mindset (you can do this too)"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-17",
+      "slot": "07:30",
+      "topic": "Quiz recap: screens, lasers and electric brakes",
+      "hook": "Five questions from this week's tech magic. How many can you get?",
+      "facts": "Five multiple-choice questions, each with three distinct options and exactly one correct answer, and all five answers different. Q1: Which two subpixel colours mix on your phone screen to look yellow? Options: red and green (correct), blue and purple, orange and white. Q2: What metal is blasted with lasers inside ASML machines to print modern chips? Options: tin (correct), iron, silver. Q3: How many raised dots are in one Braille cell? Options: six (correct), twelve, twenty. Q4: What does an electric car's motor act as during regenerative braking? Options: a generator (correct), a heater, a loudspeaker. Q5: Which NASA mathematician did John Glenn ask to check the computer's orbit numbers in 1962? Options: Katherine Johnson (correct), Ada Lovelace, Grace Hopper.",
+      "format": "quiz recap",
+      "mode": "trend"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-17",
+      "slot": "19:30",
+      "topic": "CRISPR: editing DNA like a word processor",
+      "hook": "Scientists borrowed a trick from bacteria to edit DNA like text.",
+      "facts": "CRISPR is a gene-editing tool inspired by a natural defence that bacteria use to cut up invading viruses. In 2012, scientists Emmanuelle Charpentier and Jennifer Doudna showed how CRISPR-Cas9 could be guided to cut DNA at a chosen spot, like tiny molecular scissors. They won the Nobel Prize in Chemistry in 2020. In 2023, regulators in the United Kingdom and the United States approved the first CRISPR-based therapy, called Casgevy, for sickle cell disease. Scientists are still working to make gene editing safer, simpler and affordable for more people. Inspiring idea: nature often holds the blueprint for tomorrow's breakthroughs.",
+      "format": "future"
+    },
+    {
+      "channel": "mix",
+      "date": "2027-01-11",
+      "slot": "12:00",
+      "topic": "Quiz: match the famous landmark to its country",
+      "hook": "Five famous landmarks. Can you name every single country?",
+      "facts": "Five multiple-choice questions, each with three distinct options and exactly one correct answer, and all five answers different. Q1: In which country is the rock-carved ancient city of Petra? Options: Jordan (correct), Morocco, Greece. Q2: In which country is the Inca mountain city of Machu Picchu? Options: Peru (correct), Chile, Portugal. Q3: In which country is the temple complex of Angkor Wat? Options: Cambodia (correct), Vietnam, Nepal. Q4: In which country is the ancient Roman Colosseum? Options: Italy (correct), Turkey, Austria. Q5: In which country is Mount Kilimanjaro, Africa's highest mountain? Options: Tanzania (correct), Ethiopia, Ghana.",
+      "format": "quiz"
+    },
+    {
+      "channel": "mix",
+      "date": "2027-01-11",
+      "slot": "21:00",
+      "topic": "The London Beer Flood of 1814",
+      "hook": "In 1814, a wave of beer crashed through a London street.",
+      "facts": "On 17 October 1814, at Meux and Company's Horse Shoe Brewery near Tottenham Court Road in London, a giant wooden vat about 22 feet tall burst. It held over 3,500 barrels of porter beer, roughly 1.4 million litres. About an hour earlier an iron hoop had slipped off, and a clerk reported it, but a supervisor said no harm would come of it. When the vat ruptured, it knocked down the brewery's back brick wall and sent a wave of beer into the poor neighbourhood of St Giles, flooding basement rooms and collapsing two houses. Eight people died. The little-known detail: a coroner's jury ruled the deaths accidental, and Parliament refunded the excise tax the brewery had already paid on the spilled beer, saving the company from bankruptcy. Closing question: when a warning gets ignored, who pays the price?",
+      "format": "mini documentary",
+      "engine": "studio"
+    },
+    {
+      "channel": "mix",
+      "date": "2027-01-12",
+      "slot": "12:00",
+      "topic": "Jokes about music and instruments",
+      "hook": "Why could the piano player never open the door? Too many keys.",
+      "facts": "Write 5 or 6 fresh, original, kind one-liner jokes and puns about pianos, guitars, drums, choirs and songs. Pause one beat after each punchline. No facts needed. Ask viewers in the caption which instrument they play or wish they could play.",
+      "format": "jokes"
+    },
+    {
+      "channel": "mix",
+      "date": "2027-01-12",
+      "slot": "21:00",
+      "topic": "The Dead Sea Scrolls: a stone thrown into a cave",
