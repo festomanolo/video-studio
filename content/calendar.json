@@ -3031,6 +3031,8 @@
       "hook": "Inside a cheap watch, a crystal shakes thousands of times a second.",
       "id": "c0154",
       "job": "j1a2be736621",
+      "makeTries": null,
+      "output": "projects/tech-12310730-how-quartz-watch-keeps/out/tech-12310730-how-quartz-watch-keeps.mp4",
       "planned": true,
       "project": "tech-12310730-how-quartz-watch-keeps",
       "slot": "07:30",
