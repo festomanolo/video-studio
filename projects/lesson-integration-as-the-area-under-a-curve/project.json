@@ -96,7 +96,7 @@
     "card": "",
     "objects": [
      { "id": "ax", "type": "axes", "x": -3.3, "y": -2.6, "left": 0.4, "right": 7.6, "up": 5.6, "down": 0.4, "z": 6 },
-     { "id": "eq", "type": "label", "x": -0.5, "y": 0.2, "text": "y = x^2", "color": "softblue", "size": 0.65, "cue": "y", "z": 8 },
+     { "id": "eq", "type": "label", "x": -1.4, "y": 0.2, "text": "y = x^2", "color": "softblue", "size": 0.65, "cue": "y", "z": 8 },
      { "id": "nums", "type": "label", "repeat": 4, "x": "2.2*i-3.3+if(i==0,0.3,0)", "y": -3.2, "text": "{{i}}", "color": "ink", "style": "plain", "size": 0.5, "cue": "zero" }
     ],
     "do": [
