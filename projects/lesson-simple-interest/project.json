@@ -199,7 +199,7 @@
     "card": "",
     "do": [
      { "hide": ["tot"], "set": { "j": 0 }, "over": 0.6 },
-     { "at": 0.6, "show": ["pv"] },
+     { "at": 0.6, "show": ["pv", "ni"] },
      { "cue": "borrow", "at": 0.2,"set": { "yr": 0.5 }, "until": "months", "card": "6 months" },
      { "cue": "time", "card": "[blue:T] = 6 ?", "set": { "me.mood": "think" } },
      { "cue": "No", "card": "[blue:T] is in years", "set": { "me.mood": "wow" } },
