@@ -86,3 +86,25 @@
             "cue": "2008",
             "icon": "⚡",
             "text": "2008: Large Hadron Collider first starts"
+          },
+          {
+            "cue": "July",
+            "icon": "📅",
+            "text": "4 July 2012: CERN announces discovery"
+          },
+          {
+            "cue": "particle",
+            "icon": "✨",
+            "text": "A particle first proposed in 1964"
+          }
+        ],
+        "title": "From Startup to Discovery",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Confirmed as the Higgs boson, a 1964 idea, it took thousands from many countries.",
+      "visual": {
+        "bgQuery": "scientists control room",
+        "kicker": "IDEA PROPOSED IN 1964",
+        "subtitle": "Found by thousands of people from many countries",
