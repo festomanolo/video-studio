@@ -1,0 +1,172 @@
+{
+  "caption": "A spaceship can sail using nothing but sunlight. #solarsail #space #futuretech #sciencefacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12291930-solar-sails-spaceships-pushed-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient space wonder",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Chombo cha angani kinaweza kusafiri kwa mwanga wa jua tu.",
+      "visual": {
+        "bgQuery": "solar sail",
+        "kicker": "SAFARI ZA KESHO",
+        "subtitle": "Chombo cha angani kinachosukumwa na mwanga",
+        "title": "Kusafiri Kwa Mwanga Wa Jua",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Siri ni hii: mwanga una msukumo mdogo sana.",
+      "visual": {
+        "kicker": "SIRI YENYEWE",
+        "preset": "orbit",
+        "subtitle": "Kwa upole sana",
+        "title": "Mwanga Unasukuma",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Fikiria tanga la mashua, jembamba na linalong'aa, linalonasa mwanga badala ya upepo.",
+      "visual": {
+        "bgQuery": "sailboat",
+        "nodes": [
+          {
+            "cue": "Fikiria",
+            "id": "sun",
+            "label": "Mwanga Wa Jua",
+            "sub": "badala ya upepo"
+          },
+          {
+            "cue": "jembamba",
+            "id": "sail",
+            "label": "Tanga Linalong'aa",
+            "sub": "jembamba sana"
+          },
+          {
+            "cue": "linalonasa",
+            "id": "ship",
+            "label": "Msukumo",
+            "sub": "kwa chombo"
+          }
+        ],
+        "title": "Tanga La Jua",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Na ili kupata msukumo huo, chombo hakihitaji mafuta hata kidogo.",
+      "visual": {
+        "bgQuery": "sunrise from space",
+        "items": [
+          {
+            "cue": "msukumo",
+            "icon": "☀️",
+            "text": "Mwanga ndio unaosukuma"
+          },
+          {
+            "cue": "mafuta",
+            "icon": "⛽",
+            "text": "Hakuna mafuta yanayohitajika"
+          }
+        ],
+        "title": "Msukumo Bila Mafuta",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Msukumo ni hafifu, lakini hauachi, kwa hiyo kasi inaongezeka taratibu.",
+      "visual": {
+        "bgQuery": "starry sky",
+        "nodes": [
+          {
+            "cue": "hafifu",
+            "id": "weak",
+            "label": "Msukumo Hafifu"
+          },
+          {
+            "cue": "hauachi",
+            "id": "on",
+            "label": "Hauachi"
+          },
+          {
+            "cue": "kasi",
+            "id": "speed",
+            "label": "Kasi Inaongezeka",
+            "sub": "taratibu"
+          }
+        ],
+        "title": "Polepole Bila Kuacha",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Je, inafanya kazi? Mwaka elfu mbili na kumi, Japani ilirusha Ikaros, chombo cha kwanza kuonyesha hili kati ya sayari.",
+      "visual": {
+        "bgQuery": "IKAROS solar sail",
+        "items": [
+          {
+            "cue": "Japani",
+            "icon": "🚀",
+            "text": "IKAROS ya Japani"
+          },
+          {
+            "cue": "ilirusha",
+            "icon": "📅",
+            "text": "Ilirushwa mwaka 2010"
+          },
+          {
+            "cue": "kwanza",
+            "icon": "🪐",
+            "text": "Cha kwanza kusafiri hivi kati ya sayari"
+          }
+        ],
+        "title": "Je, Inafanya Kazi?",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Mwaka elfu mbili na kumi na tisa, LightSail mbili ya The Planetary Society ilitumia mwanga wa jua kubadili njia yake kuzunguka Dunia.",
+      "visual": {
+        "bgQuery": "Earth from orbit",
+        "label": "mita za mraba za tanga",
+        "sub": "LightSail 2 ilibadili njia yake kwa mwanga wa jua",
+        "type": "stat",
+        "value": "32"
+      }
+    },
+    {
+      "say": "Misukumo midogo isiyokoma inaweza kukufikisha mbali. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "Milky Way",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Kidogo Kidogo, Mbali",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Tanga jembamba linalong'aa linanasa msukumo mdogo wa mwanga wa jua.\nMsukumo ni hafifu, lakini hauachi, kwa hiyo kasi inaongezeka taratibu.\nUngekuwa na tanga hili, ungeenda wapi kwanza?",
+    "hashtags": [
+      "#anga",
+      "#teknolojia",
+      "#sayansi",
+      "#maajabu",
+      "#jifunze"
+    ],
+    "hook": "Chombo hiki cha angani kina tanga, lakini hakisubiri upepo wowote."
+  },
+  "style": "glow",
+  "theme": "night",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
