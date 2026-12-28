@@ -128,24 +128,7 @@
     ],
     "ytTitle": "Can You Pass This 5-Question New Year Around the World Quiz?"
   },
-  "scenes": [
-    {
-      "say": "Where do people race to eat twelve grapes at midnight?",
-      "visual": {
-        "type": "hook",
-        "text": "12 GRAPES AT MIDNIGHT?",
-        "emoji": "🎆"
-      }
-    },
-    {
-      "say": "Five New Year questions, one trip around the globe. Which country eats those grapes?",
-      "visual": {
-        "type": "quiz",
-        "question": "Which country eats 12 grapes on New Year's Eve?",
-        "options": [
-          "Norway",
-          "Spain",
-          "Thailand",
+  "style": "bold",
           "Kenya"
         ],
         "answer": 1,
