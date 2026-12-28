@@ -341,3 +341,46 @@
           {
             "at": [
               0,
+              -0.9
+            ],
+            "kind": "candles"
+          },
+          {
+            "at": [
+              -1.6,
+              -1.0
+            ],
+            "kind": "books"
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "uzushi",
+            "focus": "b"
+          },
+          {
+            "cam": "pull",
+            "cue": "mateso",
+            "focus": "t"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mwaka 1312, Papa Clement wa Tano akalifuta rasmi shirika lote la Knights Templar.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "scroll",
