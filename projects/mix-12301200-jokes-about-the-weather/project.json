@@ -46,3 +46,11 @@
         "bgQuery": "rain clouds sky"
       }
     },
+    {
+      "hold": 0.9,
+      "say": "I trusted the weather forecast. It promised clear skies, with a strong chance of guessing.",
+      "visual": {
+        "type": "fact",
+        "label": "FORECAST",
+        "text": "Clear skies, strong chance of guessing 🌤️",
+        "imageQuery": "sun behind clouds"
