@@ -1,0 +1,521 @@
+{
+ "id": "lesson-loops-filling-a-tank",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": {
+  "style": "none"
+ },
+ "voice": {
+  "engine": "kokoro",
+  "speaker": "af_heart",
+  "sentenceGap": 0.35
+ },
+ "publish": {
+  "skip": true
+ },
+ "caption": "A loop repeats one instruction while a question is answered yes: start, question, step.",
+ "lesson": {
+  "title": "Programming: a loop fills a tank",
+  "cover": 30,
+  "subject": "Computer Science",
+  "level": "Form 2",
+  "topic": "Introduction to computer programming",
+  "summary": "A loop repeats one instruction while a question is answered yes: start, question, step.",
+  "facts": [
+   "0<5",
+   "4<5",
+   "(5<5) == 0",
+   "0+1+1+1+1+1 == 5"
+  ],
+  "quiz": [
+   {
+    "q": "count starts at 0 and the loop runs while count < 3. How many times does it repeat?",
+    "options": [
+     "2",
+     "3",
+     "4"
+    ],
+    "answer": 1,
+    "why": "It runs for 0, 1 and 2: three times."
+   },
+   {
+    "q": "What happens if the count is never increased?",
+    "options": [
+     "The loop never ends",
+     "The loop runs once",
+     "The count becomes 5"
+    ],
+    "answer": 0,
+    "why": "The question is always answered yes, so it is an infinite loop."
+   },
+   {
+    "q": "Which part of a loop decides whether to repeat again?",
+    "options": [
+     "The question (condition)",
+     "The title",
+     "The output"
+    ],
+    "answer": 0,
+    "why": "The condition is checked before every repetition."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "This tank needs five buckets of water. How do you tell a computer to fill it?",
+   "visual": {
+    "type": "lesson",
+    "vars": {
+     "k": 0
+    },
+    "card": "5 buckets",
+    "do": [
+     {
+      "cue": "five",
+      "pulse": [
+       "tank",
+       "mk"
+      ]
+     },
+     {
+      "cue": "fill",
+      "card": "fill the tank?"
+     }
+    ],
+    "objects": [
+     {
+      "id": "wat",
+      "type": "rect",
+      "x": 1.8,
+      "y": -4.6,
+      "w": 4,
+      "h": "max(0.01,k*1.2)",
+      "fill": "softblue",
+      "align": "bottom",
+      "r": 0
+     },
+     {
+      "id": "tank",
+      "type": "poly",
+      "x": 1.8,
+      "y": -4.6,
+      "points": [
+       [
+        -2,
+        6.4
+       ],
+       [
+        -2,
+        0
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        6.4
+       ]
+      ],
+      "open": true,
+      "color": "ink",
+      "width": 10
+     },
+     {
+      "id": "mk",
+      "type": "label",
+      "repeat": 5,
+      "x": 4.4,
+      "y": "-3.4+i*1.2",
+      "text": "{{i+1}}",
+      "style": "plain",
+      "size": 0.45
+     },
+     {
+      "id": "me",
+      "type": "mascot",
+      "x": -3,
+      "y": -5.2,
+      "mood": "think"
+     },
+     {
+      "id": "bk",
+      "type": "prop",
+      "kind": "drop",
+      "x": -3,
+      "y": -2.4,
+      "size": 1
+     }
+    ],
+    "room": "class"
+   }
+  },
+  {
+   "say": "You could write: pour, pour, pour, pour, pour. Five lines. But what if the tank needs five hundred?",
+   "visual": {
+    "type": "lesson",
+    "vars": {
+     "n": 1
+    },
+    "card": "",
+    "do": [
+     {
+      "cue": "pour",
+      "set": {
+       "n": 1
+      },
+      "over": 0
+     },
+     {
+      "cue": "pour#2",
+      "set": {
+       "n": 2
+      },
+      "over": 0
+     },
+     {
+      "cue": "pour#3",
+      "set": {
+       "n": 3
+      },
+      "over": 0
+     },
+     {
+      "cue": "pour#4",
+      "set": {
+       "n": 4
+      },
+      "over": 0
+     },
+     {
+      "cue": "pour#5",
+      "set": {
+       "n": 5
+      },
+      "over": 0
+     },
+     {
+      "cue": "hundred",
+      "card": "500 lines?",
+      "set": {
+       "me.mood": "wow"
+      },
+      "over": 0
+     }
+    ],
+    "objects": [
+     {
+      "id": "ln",
+      "type": "label",
+      "cue": "pour",
+      "repeat": "n",
+      "x": -3,
+      "y": "3.6-i*0.85",
+      "text": "pour",
+      "style": "plain",
+      "size": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "say": "There is a shorter way. Write it once, and tell the computer to repeat it. That is called a loop.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "once",
+      "set": {
+       "me.mood": "happy",
+       "ln.y": 3.0,
+       "n": 1
+      },
+      "over": 0
+     },
+     {
+      "cue": "loop",
+      "card": "[deepamber:loop]"
+     }
+    ],
+    "objects": [
+     {
+      "id": "lp",
+      "type": "arc",
+      "cue": "repeat",
+      "x": -3,
+      "y": 3.0,
+      "r": 1.15,
+      "from": 60,
+      "to": 380,
+      "color": "deepamber",
+      "width": 9
+     }
+    ]
+   }
+  },
+  {
+   "say": "A loop needs a counter. Start it at zero.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "counter",
+      "card": "count = ?"
+     },
+     {
+      "cue": "zero",
+      "card": "count = [deepamber:0]"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then ask a question: is the count less than five? Yes. So pour one bucket, and add one to the count.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "pour",
+      "set": {
+       "k": 1
+      },
+      "over": 0.5
+     },
+     {
+      "cue": "add",
+      "card": "count = [deepamber:1]"
+     }
+    ],
+    "objects": [
+     {
+      "id": "ask",
+      "type": "label",
+      "x": -2.9,
+      "y": 0.8,
+      "text": "count < 5 ?",
+      "style": "plain",
+      "size": 0.5,
+      "cue": "question"
+     },
+     {
+      "id": "ans",
+      "type": "label",
+      "x": -2.9,
+      "y": -0.1,
+      "text": "yes",
+      "size": 0.75,
+      "color": "green",
+      "cue": "Yes"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Go back, and ask again. One is less than five. Pour. Two. Pour. Three. Pour. Four. Pour. Five.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "back",
+      "pulse": [
+       "lp",
+       "ask"
+      ]
+     },
+     {
+      "cue": "Two",
+      "card": "count = 2",
+      "sfx": "tick",
+      "set": {
+       "k": 2
+      },
+      "over": 0.3
+     },
+     {
+      "cue": "Three",
+      "card": "count = 3",
+      "sfx": "tick",
+      "set": {
+       "k": 3
+      },
+      "over": 0.3
+     },
+     {
+      "cue": "Four",
+      "card": "count = 4",
+      "sfx": "tick",
+      "set": {
+       "k": 4
+      },
+      "over": 0.3
+     },
+     {
+      "cue": "Five#2",
+      "card": "count = 5",
+      "sfx": "tick",
+      "set": {
+       "k": 5
+      },
+      "over": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ask once more. Is five less than five? No! So the loop stops, and the tank is full.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "more",
+      "card": "5 < 5 ?",
+      "pulse": [
+       "ask"
+      ]
+     },
+     {
+      "cue": "No",
+      "pulse": [
+       "ans"
+      ],
+      "set": {
+       "ans.text": "no",
+       "ans.color": "coral"
+      },
+      "over": 0
+     },
+     {
+      "cue": "full",
+      "card": "stop",
+      "pulse": [
+       "tank",
+       "me"
+      ],
+      "set": {
+       "me.mood": "happy"
+      },
+      "over": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now forget to add one. The count stays at zero, the answer is always yes, and the water never stops!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "forget",
+      "card": "count = 0",
+      "set": {
+       "me.mood": "think",
+       "k": 0
+      },
+      "over": 0.3
+     },
+     {
+      "cue": "yes",
+      "set": {
+       "ans.text": "yes",
+       "ans.color": "green"
+      },
+      "over": 0
+     },
+     {
+      "cue": "water",
+      "set": {
+       "k": 5.25
+      },
+      "over": 1
+     },
+     {
+      "cue": "never",
+      "card": "count = 0 … [coral:for ever]",
+      "set": {
+       "me.mood": "sad"
+      },
+      "over": 0
+     }
+    ],
+    "objects": [
+     {
+      "id": "spill",
+      "type": "prop",
+      "kind": "drop",
+      "cue": "never",
+      "repeat": 6,
+      "x": "if(mod(i,2)<1,-0.7,4.3)",
+      "y": "mix(1.6,-5,mod(t*0.8+i/6,1))",
+      "size": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "say": "That mistake is called an infinite loop. So remember three things: start, question, and step.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "infinite",
+      "card": "[coral:infinite loop]"
+     },
+     {
+      "cue": "remember",
+      "card": "",
+      "hide": [
+       "spill"
+      ],
+      "set": {
+       "k": 5
+      },
+      "over": 0.3
+     },
+     {
+      "cue": "start",
+      "card": "start"
+     },
+     {
+      "cue": "question",
+      "card": "start + question",
+      "pulse": [
+       "ask"
+      ]
+     },
+     {
+      "cue": "step",
+      "card": "start + question + step",
+      "set": {
+       "me.mood": "happy"
+      },
+      "over": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "say": "And for five hundred buckets? Change only one number.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "Change",
+      "card": "while count < [deepamber:500]",
+      "pulse": [
+       "ask",
+       "me"
+      ],
+      "set": {
+       "ask.text": "count < 500 ?",
+       "ask.size": 0.43
+      },
+      "over": 0
+     }
+    ]
+   }
+  }
+ ]
+}
