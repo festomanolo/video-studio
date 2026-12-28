@@ -129,25 +129,7 @@
     "ytTitle": "Can You Pass This 5-Question New Year Around the World Quiz?"
   },
   "style": "bold",
-          "Kenya"
-        ],
-        "answer": 1,
-        "countdown": 3
-      }
-    },
-    {
-      "say": "From midnight fruit to Times Square. In which city does a giant ball come down?",
-      "visual": {
-        "type": "quiz",
-        "question": "Where does a giant ball come down in Times Square?",
-        "options": [
-          "Chicago",
-          "Miami",
-          "New York",
-          "Seattle"
-        ],
-        "answer": 2,
-        "countdown": 3
+  "template": "quiz",
       }
     },
     {
