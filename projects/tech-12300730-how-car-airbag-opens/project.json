@@ -141,3 +141,23 @@
       "#airbag",
       "#carsafety",
       "#howitworks",
+      "#automotiveengineering",
+      "#everydaytech"
+    ],
+    "hook": "An airbag opens faster than you can blink. So why does it have holes to let gas out?",
+    "ytDescription": "Car sensors spot a sudden, violent slowdown and a small computer fills the airbag in a few hundredths of a second, faster than a blink. Then holes let gas escape so it cushions you alongside your seatbelt. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "how airbags work",
+      "car airbag",
+      "car safety",
+      "airbag inflation",
+      "how it works",
+      "everyday tech"
+    ],
+    "ytTitle": "Why Car Airbags Open Faster Than a Blink (And Have Holes)"
+  },
+  "style": "tech",
+  "theme": "charcoal",
+  "translations": {
+    "sw": {
+      "scenes": [
