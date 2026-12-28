@@ -384,3 +384,46 @@
               0
             ],
             "hold": "scroll",
+            "id": "p",
+            "look": "pope",
+            "mood": "sad"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 26,
+          "look": "monk",
+          "mood": "sad"
+        },
+        "era": "medieval",
+        "label": "Mwaka 1312",
+        "photo": {
+          "caption": "Mchoro: Papa Clement wa Tano, 1879",
+          "commons": "File:Clemens V. Clemente V, papa. Got Bertrand de.jpg",
+          "cue": "Clement"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -2.5
+            ],
+            "kind": "cross"
+          },
+          {
+            "at": [
+              -1.2,
+              -1.2
+            ],
+            "kind": "candles"
+          }
+        ],
+        "set": "church",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "low",
+            "cue": "Papa",
+            "focus": "p"
