@@ -175,3 +175,25 @@
                 "id": "ring",
                 "label": "Uwanja Wa Mbio",
                 "sub": "Large Hadron Collider"
+              },
+              {
+                "cue": "protoni",
+                "id": "protons",
+                "label": "Protoni Zinagongana",
+                "sub": "chembe ndogo za atomi"
+              },
+              {
+                "cue": "kinachotoka",
+                "id": "study",
+                "label": "Kuona Kinachotoka",
+                "sub": "wanasayansi wanachunguza"
+              }
+            ],
+            "title": "Inavyofanya Kazi"
+          }
+        },
+        {
+          "say": "Kila protoni hukimbia karibu na kasi ya mwanga, zaidi ya mizunguko elfu kumi na moja kwa sekunde.",
+          "visual": {
+            "kicker": "KARIBU NA KASI YA MWANGA",
+            "subtitle": "Kila protoni ikizunguka pete ya kilomita 27",
