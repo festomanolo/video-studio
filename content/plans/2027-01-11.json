@@ -323,3 +323,85 @@
       "notes": "Keep to historical origins up to 1891; no modern politics. Check Commons for historic photographs of Old Boma or Dar es Salaam harbour.",
       "format": "ilianzaje"
     },
+    {
+      "channel": "street",
+      "date": "2027-01-14",
+      "slot": "12:30",
+      "topic": "Vita vya ndege vya Australia mwaka 1932",
+      "hook": "Kwa nini jeshi lenye bunduki lilishindwa na ndege?",
+      "facts": "Hidden History: the Great Emu War. Facts: in late 1932, in Western Australia, about 20,000 emus moved into farming land and damaged wheat crops; farmers, many of them former soldiers, asked the government for help; the army sent Major G. P. W. Meredith with soldiers and two Lewis machine guns; the operation ran in November and December 1932; emus scattered into small groups and were hard to hit, and far fewer were killed than planned; the operation was called off and the press mocked it as the 'Emu War'; farmers were later helped with a bounty system and fencing. Tone: calm documentary narrator with a gentle wink, closing question about who really won.",
+      "notes": "Do not give exact emu kill counts or ammunition numbers. Source: projects/mix-12112100-the-great-emu-war/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length).",
+      "format": "siri za dunia"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-14",
+      "slot": "20:30",
+      "topic": "Ziwa Natron je linageuza ndege kuwa mawe",
+      "hook": "Kwa nini picha zilionyesha ndege walioganda kama mawe?",
+      "facts": "Lake Natron in northern Tanzania is a shallow salt and soda lake fed by mineral-rich hot springs with no outlet to the sea, so evaporation leaves heavy concentrations of sodium carbonate and sodium bicarbonate. Its water can reach a pH as high as 10.5, caustic enough to burn the skin and eyes of unadapted animals. Viral photographs of stiff, salt-crusted dead birds sparked a rumour that the lake turns living creatures instantly to stone. The evidence shows that is a myth: the birds were already dead when they washed ashore, and the salty soda water preserved and coated their bodies instead of letting them rot, before the dead birds were arranged for photographs. Despite the harsh water, Lake Natron is the single most important breeding ground in the world for lesser flamingos, because the caustic water keeps land predators away from their nests.",
+      "notes": "Introduce the rumour with 'Kuna nadharia...' and state plainly what the science shows. Do not name any living photographer. Do not show photos of dead animals; show Lake Natron and flamingos instead. Why some birds crash into the water is still studied; say: many experts think the mirror-like surface confuses migrating birds (wataalamu wengi wanadhani).",
+      "format": "nadharia"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-15",
+      "slot": "12:30",
+      "topic": "Jeshi la udongo la China lililozikwa",
+      "hook": "Wakulima walichimba kisima wakakuta jeshi la elfu nane.",
+      "facts": "In 1974 farmers digging a well near the city of Xi'an in China found pieces of clay figures. They belonged to the Terracotta Army, made to guard the tomb of Qin Shi Huang, the first emperor of China, who died in 210 BC. Experts estimate there are about 8,000 soldiers, with horses and chariots, and many are still buried. The faces differ from one another. The figures were originally painted in bright colours, much of which has been lost. The emperor's main tomb mound has not been excavated.",
+      "notes": "Source: projects/mix-12222100-the-terracotta-army-farmers/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length).",
+      "format": "siri za dunia"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-15",
+      "slot": "20:30",
+      "topic": "Hadithi ya wazee kuhusu Kibo na Mawenzi",
+      "hook": "Kwa nini kilele kimoja kimevunjika na kingine kimelainika?",
+      "facts": "Mount Kilimanjaro in northern Tanzania has two famous high peaks: Kibo, whose Uhuru Peak rises to 5,895 metres with a smooth snow-capped dome, and Mawenzi, which rises to 5,149 metres with jagged, broken cliffs. Chagga oral tradition tells a legend of Kibo and Mawenzi as two neighbours or brothers. In the story, Mawenzi repeatedly let his hearth fire go out and walked over to Kibo to borrow fire and food. After Mawenzi kept letting the fire die just to come back for more, Kibo grew angry and struck Mawenzi with a heavy wooden pestle, leaving Mawenzi scarred and jagged while Kibo stayed tall and smooth. Geologists explain that both peaks are volcanic cones and Mawenzi is older and heavily eroded.",
+      "notes": "Introduce the Chagga story explicitly with 'Wazee wanasimulia...' so viewers know it is traditional folklore, then share the real heights and geology.",
+      "format": "hadithi za wazee"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-16",
+      "slot": "12:30",
+      "topic": "Kaburi la Farao Tutankhamun na laana yake",
+      "hook": "Kwa nini walidai kaburi hili lina laana hatari?",
+      "facts": "In November 1922 the British archaeologist Howard Carter, funded by Lord Carnarvon, found the tomb of the Egyptian king Tutankhamun in the Valley of the Kings. A buried step was found on 4 November. On 26 November Carter made a small hole in a sealed door and looked in by candlelight. Asked if he could see anything, he later wrote that he answered: 'Yes, wonderful things.' Tutankhamun became king as a child, at about nine, and died at about nineteen, more than 3,000 years ago. His gold mask is world famous. The 'curse of the pharaoh' is a myth: say so plainly; Carter himself lived until 1939.",
+      "notes": "No pictures of mummies or human remains; show the gold mask, Valley of the Kings or excavations. Source: projects/mix-12262100-tutankhamun-tomb-wonderful-things/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length).",
+      "format": "siri za dunia"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-16",
+      "slot": "20:30",
+      "topic": "Timbuktu mji wa vitabu wa Afrika",
+      "hook": "Nani alisema Afrika haikuwa na vitabu vya zamani?",
+      "facts": "Timbuktu in Mali flourished as a major centre of trade and scholarship under the Mali Empire (13th to 15th centuries) and the Songhai Empire (15th and 16th centuries). Schools linked to mosques such as Sankore drew scholars who wrote and copied manuscripts on astronomy, mathematics, medicine, law, poetry and trade. Written in Arabic and in African languages using Arabic script, the collections are estimated at 300,000 to 500,000 manuscripts, kept for centuries by local families. When armed militants occupied northern Mali in 2012 and 2013 and burned thousands of texts, local librarians and residents secretly packed hundreds of thousands of manuscripts into trunks and smuggled them by car, cart and river boat to safety in Mali's capital, Bamako, saving most of the heritage.",
+      "notes": "The exact total number of manuscripts is estimated (300,000 to 500,000); say 'inakadiriwa'. Do not name any living people; refer to 'wakazi na wahifadhi wa maktaba'.",
+      "format": "maajabu ya Afrika"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-17",
+      "slot": "12:30",
+      "topic": "Meli ya kivita ya Vasa iliyozama mwanzo",
+      "hook": "Kwa nini meli kubwa ilizama safari yake ya kwanza?",
+      "facts": "The Vasa was a Swedish warship built for King Gustav II Adolf. On 10 August 1628 it set off on its first voyage in Stockholm. After about 1,300 metres, gusts of wind tipped it over; water poured in through the open gun ports and it sank. It was unstable: too heavy high up. About 30 people are thought to have died. The little-known detail: before the voyage, a stability test in which 30 men ran from side to side across the deck was stopped because the ship rolled so badly, yet it still sailed. An inquiry followed but nobody was punished. It was raised in 1961, remarkably well preserved, and is now in the Vasa Museum in Stockholm. Closing question: how often do people stay silent when the boss wants something done?",
+      "notes": "Source: projects/mix-12282100-the-vasa-the-warship/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length).",
+      "format": "siri za dunia"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-17",
+      "slot": "20:30",
+      "topic": "Siti binti Saad mama wa taarab",
+      "hook": "Muuzaji vyungu alifikaje India kurekodi muziki mwaka 1928?",
+      "facts": "Siti binti Saad was born around 1880 in the village of Fumba in Zanzibar to a poor family and moved to Ngambo in Stone Town in 1911, selling pottery to make a living. At that time, Taarab music in Zanzibar was sung mainly in Arabic by men for the royal court. Gifted with a powerful voice, Siti binti Saad trained with local musicians and transformed Taarab by singing in Kiswahili for ordinary people, tackling everyday life, love and injustice. Around 1928 and 1929, the Gramophone Company (His Master's Voice) brought her and her group across the Indian Ocean to Bombay, India, making her the first East African vocalist to make commercial gramophone records. Her records sold widely across East Africa. She died in August 1950, and poet Shaaban Robert published her biography in 1956.",
+      "notes": "Her exact birth year is not certain: say 'karibu mwaka 1880'. Her birth name was Mtumwa binti Saad.",
+      "format": "shujaa aliyesahaulika"
+    }
+  ]
+}
