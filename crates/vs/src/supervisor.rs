@@ -199,5 +199,23 @@ pub fn serve(root: PathBuf, once: bool) {
                 down = 0;
             }
         }
-    });
+        if super::publish::status(&root)["autopost"]["reachable"] == false {
+            kickstart("com.autopost.colima", false);
+            kickstart("com.autopost.stack", false);
+        }
+        let now = super::publish::now();
+        let Some(slot) = latest_slot(&c, now) else { continue };
+        if state(&root)["lastRun"].as_f64().unwrap_or(0.0) < slot {
+            run_once(&root, if now - slot > 3600.0 { "catch-up after the computer was off" } else { "scheduled" });
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    #[test]
+    fn only_known_actions_with_safe_ids_are_taken() {
+        let a = "- **fixed**: x\nRESET c0070\nRETRY mix-1\nDELETE c0001\nRETRY ../x\nRESET c0001 and more";
+        assert_eq!(super::actions(a), vec![("RESET", "c0070"), ("RETRY", "mix-1")]);
+    }
 }
