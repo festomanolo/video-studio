@@ -30,3 +30,36 @@
           },
           {
             "cue": "last",
+            "icon": "⏱️",
+            "text": "Counting the year's last seconds"
+          },
+          {
+            "cue": "steady",
+            "icon": "❓",
+            "text": "What keeps your watch steady?"
+          }
+        ],
+        "title": "Every Second Counts",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "A tiny piece of quartz crystal, usually shaped like a tuning fork.",
+      "visual": {
+        "bgQuery": "quartz crystal",
+        "kicker": "INSIDE YOUR WATCH",
+        "subtitle": "Usually shaped like a tuning fork",
+        "title": "A Tiny Quartz Crystal",
+        "type": "title"
+      }
+    },
+    {
+      "say": "When the battery gives it electricity, it vibrates 32,768 times every second.",
+      "visual": {
+        "bgQuery": "watch movement",
+        "label": "vibrations every second",
+        "sub": "Powered by the watch battery",
+        "type": "stat",
+        "value": "32,768"
+      }
+    },
