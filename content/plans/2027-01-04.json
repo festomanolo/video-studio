@@ -267,3 +267,70 @@
       "topic": "Moto mkubwa wa London wa mwaka 1666",
       "hook": "Moto ulioteketeza nyumba elfu ulisajili vifo sita tu?",
       "facts": "Hidden History: Great Fire of London. Facts: it began on 2 September 1666 in a bakery on Pudding Lane; it burned for about four days; it destroyed roughly 13,000 houses and 87 parish churches including old St Paul's Cathedral; only six deaths were officially recorded, though historians think the real number was higher; the disaster led to new building rules and the rise of fire insurance. Tone: calm documentary narrator.",
+      "notes": "Source: projects/mix-12042100-the-great-fire-of/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length).",
+      "format": "siri za dunia"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-04",
+      "slot": "20:30",
+      "topic": "Mfalme Kimweri wa ufalme wa Usambaa",
+      "hook": "Mfalme huyu alitawala milima yote hadi pwani.",
+      "facts": "Kimweri ye Nyumbai, also called Simba Mwene (Lion King), was the most powerful king of the Shambaa Kingdom in the Usambara Mountains of northeastern Tanzania. He belonged to the Kilindi dynasty founded in the 18th century by the hunter Mbegha, and ruled from roughly 1815 to 1862 from his hilltop capital at Vuga. Under his rule, the kingdom stretched from the Usambara highlands down to the Pangani valley and connected with coastal trade routes. In 1848, German missionary and explorer Johann Ludwig Krapf visited Vuga, met Kimweri face to face, and recorded the kingdom's organised governance and farming. After Kimweri died in 1862, succession struggles weakened the kingdom.",
+      "notes": "Kimweri's exact birth year and exact start of reign are uncertain: say 'karibu mwaka 1815'. No photograph of Kimweri exists; show the Usambara Mountains, Vuga hills or historical illustrations of the region, never someone else.",
+      "format": "machifu"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-05",
+      "slot": "12:30",
+      "topic": "Mwaka ambao kiangazi kilipotea duniani",
+      "hook": "Mlima mmoja ulifutaje msimu mzima wa joto duniani?",
+      "facts": "Hidden History: the Year Without a Summer. Facts: in April 1815 Mount Tambora on the island of Sumbawa in Indonesia erupted, the largest volcanic eruption in recorded history; it threw ash and sulphur gas high into the sky, which dimmed sunlight around the world; 1816 became known as the 'Year Without a Summer'; snow fell in New England in June 1816; crops failed in parts of Europe and North America and food prices rose; that cold, rainy summer, Mary Shelley began writing Frankenstein while staying near Lake Geneva in Switzerland. Tone: calm documentary narrator, closing question about how one mountain can change the weather of the whole planet.",
+      "notes": "Do not give death tolls or temperature drops. Source: projects/mix-12092100-1816-the-year-without/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length).",
+      "format": "siri za dunia"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-05",
+      "slot": "20:30",
+      "topic": "Mapango ya Amboni Tanga",
+      "hook": "Kwa nini mapango haya yana vyumba kumi gizani?",
+      "facts": "The Amboni Caves lie about 8 kilometres north of Tanga City in northeastern Tanzania and form the most extensive limestone cave system in East Africa. Geologists date the Jurassic limestone formation to about 150 million years ago. The site has 10 caves or chambers, with one main cave open for guided tours today. In 1892 a sisal company called Amboni Limited acquired the surrounding land; the British colonial government declared it a conservation area in 1922, and Tanzania's Department of Antiquities took over management in 1963. Local communities including the Digo, Segeju, Bondei and Sambaa have long revered chambers inside as sacred ancestral sites.",
+      "notes": "Treat local spiritual traditions with respect. Some popular local tales claim tunnels stretch all the way to Mount Kilimanjaro or Mombasa; if mentioned, introduce with 'Kuna simulizi...' and state plainly that no evidence proves such long tunnels.",
+      "format": "hidden gem"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-06",
+      "slot": "12:30",
+      "topic": "Mlipuko wa Krakatoa uliosikika baharini kote",
+      "hook": "Mlipuko huu ulisikika umbali wa kilomita elfu tano.",
+      "facts": "Krakatoa is a volcanic island in Indonesia (then the Dutch East Indies). Its biggest eruptions were on 26 and 27 August 1883. The final explosions were heard nearly 5,000 km away, including on Rodrigues island in the Indian Ocean. Huge tsunamis hit nearby coasts; more than 36,000 people died, most from the waves. Pressure waves from the blast travelled around the world several times and were recorded by instruments. Ash in the sky made sunsets unusually colourful for months and slightly cooled the world.",
+      "notes": "Source: projects/mix-12142100-krakatoa-1883-the-explosion/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length).",
+      "format": "siri za dunia"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-06",
+      "slot": "20:30",
+      "topic": "Vazi la kanga lilianzaje Afrika Mashariki",
+      "hook": "Vazi maarufu la Afrika lilianza kwa leso sita.",
+      "facts": "In the mid-19th century, around the 1850s and 1860s in Zanzibar and along the Swahili coast, Portuguese merchants traded printed square cotton handkerchiefs called lencos, which became 'leso' in Kiswahili. Fashionable coastal women began buying uncut sheets of six handkerchief squares and sewing them together into one large rectangular wrap. Seeing the demand, merchants and textile makers started printing the cloth as one single piece with a bold border (pindo) and patterned centre (mji). Early dark designs speckled with white dots reminded people of the spotted guinea fowl, called 'kanga' in Kiswahili, giving the cloth its name. Written Kiswahili proverbs (jina or methali) were added around the turn of the 20th century, turning the kanga into a talking cloth.",
+      "notes": "The exact year the first kanga was sewn is not recorded; say 'miaka ya 1850 na 1860'.",
+      "format": "ilianzaje"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-07",
+      "slot": "12:30",
+      "topic": "Dhoruba ya jua iliyowasha nyaya za telegrafu",
+      "hook": "Siku moja anga liliwasha nyaya bila betri yoyote.",
+      "facts": "On 1 September 1859 British astronomer Richard Carrington saw a bright flare on the Sun. A day later a huge geomagnetic storm hit Earth. Auroras (the northern lights) were seen as far south as the Caribbean. Telegraph systems failed in Europe and North America; operators reported sparks and shocks, and some sent messages with their batteries disconnected. Scientists warn that a similar storm today could harm power grids and satellites.",
+      "notes": "Source: projects/mix-12182100-the-carrington-event-1859/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length).",
+      "format": "siri za dunia"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-07",
+      "slot": "20:30",
