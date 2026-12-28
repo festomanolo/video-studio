@@ -91,3 +91,22 @@
             "value": "umbrellafail"
           },
           {
+            "label": "cleanjokes",
+            "value": "cleanjokes"
+          },
+          {
+            "label": "dadjokes",
+            "value": "dadjokes"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "I Told the Cloud a Secret (Clean Weather Jokes) #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
