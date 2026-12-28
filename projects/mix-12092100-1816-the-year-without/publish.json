@@ -13,7 +13,7 @@
   "nextAttempt": 0,
   "publishedAt": 1798456008.848482,
   "queuedAt": 1798455864.098385,
-  "status": "pending",
+  "status": "done",
   "targets": {
     "instagram-faceless": {
       "error": "upload failed: http://127.0.0.1:3000/public/v1/upload: Network Error: Broken pipe (os error 32)",
