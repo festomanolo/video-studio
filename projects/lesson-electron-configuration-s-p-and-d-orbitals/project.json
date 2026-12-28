@@ -201,3 +201,32 @@
   {
    "say": "Look at the P boxes. Each electron takes its own box first.",
    "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "P", "pulse": ["p2", "np2"] },
+     { "cue": "own", "pulse": ["eup2"], "set": { "me.mood": "happy" } }
+    ]
+   }
+  },
+  {
+   "say": "Oxygen has eight. Now two must share, so they pair up.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Oxygen", "card": "O: 8 electrons", "set": { "who.text": "oxygen", "me.mood": "calm" } },
+     { "cue": "eight", "set": { "n": 8 }, "over": 0.6 },
+     { "cue": "two", "card": "O:  1s^2 2s^2 2p^4" },
+     { "cue": "pair", "pulse": ["eup2", "edp2"] }
+    ]
+   }
+  },
+  {
+   "say": "Potassium has nineteen. After three P, you may expect three D. But no! The last one goes into four S.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Potassium", "card": "K: 19 electrons", "set": { "who.text": "potassium" } },
+     { "cue": "nineteen", "set": { "n": 18 }, "until": "P", "ease": "linear" },
+     { "cue": "expect", "set": { "me.mood": "think" } },
+     { "cue": "D", "card": "3d next?", "pulse": ["d3", "nd3"] },
+     { "cue": "last", "set": { "n": 19, "me.mood": "wow" }, "until": "four" },
