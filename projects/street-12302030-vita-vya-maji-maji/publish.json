@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "d89661c9-048a-4376-a6b9-7bf197db22a0",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/k3nuXH7VFU.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798483173.182602,
+  "queuedAt": 1798483083.828848,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Vita vikubwa kuliko vyote vya Tanganyika vilianza na maji. Ilitokeaje?\n\nJulai 1905 pale Matumbi, Kinjikitile Ngwale aliwapa watu dawa ya maji na cheche ya ujasiri. Alinyongwa wiki chache tu baadaye, lakini vita vilienea kusini kote hadi 1907. Wewe unaonaje: kilichowaunganisha ni imani ya maji, au uchungu wa utawala wa kigeni?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#VitaVyaMajiMaji #KinjikitileNgwale #Matumbi #historia #Tanzania\n\nCredits:\nimage \"Gustav Adolf von Götzen\" by unknown (Public domain) https://commons.wikimedia.org/wiki/File:Gustav_Adolf_von_G%C3%B6tzen.jpg\nimage \"Boma Mahenge German East Africa 1907-14\" by Kurt von Schleinitz (1859-1928) (Public domain) https://commons.wikimedia.org/wiki/File:Boma_Mahenge_German_East_Africa_1907-14.jpg",
+      "channel": "the.citystreet",
+      "date": "2026-12-30T17:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "20:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmy7mg1oq000atlv7fnwibv5r"
+        }
+      ],
+      "scheduledAt": 1798483173.182567,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
