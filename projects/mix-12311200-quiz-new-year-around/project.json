@@ -1,0 +1,44 @@
+{
+  "id": "mix-12311200-quiz-new-year-around",
+  "mode": "trend",
+  "template": "quiz",
+  "format": "vertical",
+  "fps": 30,
+  "theme": "sunset",
+  "style": "bold",
+  "avatar": {
+    "style": "none"
+  },
+  "music": {
+    "query": "upbeat electronic",
+    "volume": 0.08
+  },
+  "backgroundQuery": "fireworks night sky",
+  "caption": "Five New Year traditions around the world — from 12 grapes at midnight to 108 temple bells. How many out of five did you get right? #newyeartrivia #newyeartraditions #worldquiz #triviachallenge #newyearseve",
+  "social": {
+    "hook": "Where do people race to eat 12 grapes at midnight, and where do temple bells ring 108 times?",
+    "caption": "Test yourself on five New Year traditions from around the world — from Times Square to Auld Lang Syne and a two-faced Roman god.\nHow many out of five did you get right?",
+    "hashtags": [
+      "#newyeartrivia",
+      "#newyeartraditions",
+      "#worldquiz",
+      "#triviachallenge",
+      "#newyearseve"
+    ],
+    "ytTitle": "Can You Pass This 5-Question New Year Around the World Quiz?",
+    "ytDescription": "Test your knowledge of five New Year traditions around the world, from 12 midnight grapes to 108 temple bells and the Roman god Janus. Drop your score out of five in the comments and watch our next world trivia challenge!",
+    "ytTags": [
+      "new year quiz",
+      "new year traditions around the world",
+      "new years eve trivia",
+      "world trivia quiz",
+      "12 grapes midnight",
+      "times square ball",
+      "auld lang syne robert burns",
+      "108 temple bells"
+    ]
+  },
+  "scenes": [
+    {
+      "say": "Where do people race to eat twelve grapes at midnight?",
+      "visual": {
