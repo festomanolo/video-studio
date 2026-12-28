@@ -111,3 +111,12 @@
     {
       "hold": 0.8,
       "say": "Which weather trick gets you most? Drop it below, and learn from my mistake.",
+      "visual": {
+        "type": "outro",
+        "title": "Which weather trick gets you?",
+        "cta": "Tell us in the comments 👇",
+        "bgQuery": "rainbow after rain"
+      }
+    }
+  ]
+}
