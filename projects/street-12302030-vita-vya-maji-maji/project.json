@@ -398,3 +398,48 @@
             "face": "w",
             "hold": "torch",
             "id": "c",
+            "look": "chief",
+            "mood": "angry"
+          }
+        ],
+        "crowd": {
+          "act": "run",
+          "count": 44,
+          "hold": "torch",
+          "holdShare": 0.45,
+          "look": "warrior"
+        },
+        "label": "Kusini mwa Tanganyika, 1905–1907",
+        "photo": {
+          "caption": "Picha: uwanja wa Boma la Mahenge wakati wa Vita vya Maji Maji",
+          "commons": "File:Courtyard of the Mahenge Boma during the Majimaji War.png",
+          "cue": "Badala",
+          "secs": 3.0
+        },
+        "props": [
+          {
+            "at": [
+              -1.4,
+              -2.5
+            ],
+            "kind": "fire"
+          },
+          {
+            "at": [
+              1.1,
+              0.4
+            ],
+            "kind": "drum"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "track",
+            "focus": "w"
+          },
+          {
+            "cam": "low",
+            "cue": "vita",
+            "focus": "c",
+            "shake": true
