@@ -121,25 +121,6 @@
   "theme": "blueprint",
   "voice": {
     "engine": "kokoro",
-        "text": "Acting like it never met the clouds ☀️",
-        "imageQuery": "sunny blue sky",
-        "fx": [
-          {
-            "name": "sunburst",
-            "opacity": 0.45
-          }
-        ]
-      }
-    },
-    {
-      "hold": 0.8,
-      "say": "Which weather trick gets you most? Drop it below, and learn from my mistake.",
-      "visual": {
-        "type": "outro",
-        "title": "Which weather trick gets you?",
-        "cta": "Tell us in the comments 👇",
-        "bgQuery": "rainbow after rain"
-      }
-    }
-  ]
+    "speaker": "af_heart"
+  }
 }
