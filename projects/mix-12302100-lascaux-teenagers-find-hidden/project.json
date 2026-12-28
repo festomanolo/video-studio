@@ -545,3 +545,58 @@
               "visitor2": "point"
             },
             "focus": "guard"
+          },
+          {
+            "cam": "extreme",
+            "cue": "Then",
+            "do": {
+              "guard": "scared"
+            },
+            "focus": "guard",
+            "mood": {
+              "guard": "scared"
+            },
+            "shake": true
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Visitors' breath and body heat began damaging the paintings, closing it to the public in 1963.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.65,
+              0.15
+            ],
+            "face": "right",
+            "hold": "lantern",
+            "id": "sci",
+            "look": "scientist",
+            "mood": "scared"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.7,
+              0.15
+            ],
+            "face": "sci",
+            "hold": "key",
+            "id": "caretaker",
+            "look": "worker",
+            "mood": "sad"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 26,
+          "face": "away",
+          "mood": "calm"
+        },
+        "era": "modern",
+        "label": "Closed, 1963",
