@@ -65,3 +65,70 @@
     },
     {
       "channel": "tech",
+      "date": "2027-01-07",
+      "slot": "19:30",
+      "topic": "The first internet message crashed after two letters",
+      "hook": "The very first message sent over the early internet crashed mid-word.",
+      "facts": "On 29 October 1969, student programmer Charley Kline at the University of California, Los Angeles tried to send the word LOGIN to a computer at Stanford Research Institute over ARPANET, the forerunner of the internet. Talking on a telephone to programmer Bill Duvall at the other end, Kline typed L and confirmed it arrived, then typed O and confirmed it arrived. When he typed G, the system crashed. So the first message ever sent was simply LO. About an hour later, after a fix, the full word LOGIN went through. Inspiring idea: even the world's biggest breakthroughs often start with a crash.",
+      "format": "history of tech"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-08",
+      "slot": "07:30",
+      "topic": "How a plane's black box survives a crash",
+      "hook": "An aeroplane's black box is not actually black.",
+      "facts": "Aircraft carry two flight recorders, one for flight data and one for cockpit audio, both painted bright orange with reflective tape so search teams can spot them. Their memory chips sit inside a thick, insulated core wrapped in tough stainless steel or titanium built to survive huge impacts, crushing pressure and intense fuel fires above 1,000 degrees Celsius. If a recorder lands in water, an attached underwater beacon starts sending out acoustic pings for at least 30 days, and newer models are built to ping for up to 90 days.",
+      "format": "how it works"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-08",
+      "slot": "19:30",
+      "topic": "The supercomputer that counts a quintillion times a second",
+      "hook": "One machine can do a billion billion calculations in a single second.",
+      "facts": "In May 2022, a supercomputer called Frontier at Oak Ridge National Laboratory in Tennessee became the world's first official exascale supercomputer. It reached more than 1.1 quintillion calculations per second, where one quintillion is a one followed by 18 zeros, or a billion billion. Scientists use machines like Frontier to model climate, study new materials and simulate nuclear fusion. Inspiring idea: when thousands of small processors pull in the same direction, impossible maths becomes everyday work.",
+      "format": "mind-blowing scale"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-09",
+      "slot": "07:30",
+      "topic": "How an MRI sees inside your body without X-rays",
+      "hook": "An MRI machine turns the water inside your body into tiny compasses.",
+      "facts": "MRI stands for magnetic resonance imaging, and it uses strong magnets and radio waves instead of X-rays. Much of the human body is water, and every water molecule contains hydrogen atoms whose centres act like tiny magnets. Inside the scanner, a powerful magnet lines them up, then brief radio pulses nudge them out of line. As they snap back, they send out faint radio signals that differ between tissue types, letting a computer build detailed pictures of organs, muscles and the brain. Because the magnet is always strong, metal objects must stay out of the room.",
+      "format": "how it works"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-09",
+      "slot": "19:30",
+      "topic": "Mindset: Linus Torvalds started with 'just a hobby'",
+      "hook": "A 21-year-old posted a hobby project online, and now it runs much of the internet.",
+      "facts": "On 25 August 1991, Linus Torvalds, a 21-year-old university student in Helsinki, Finland, posted a message online about a free operating system he was building in his spare time. He wrote that it was 'just a hobby, won't be big and professional'. He shared the code openly, and programmers around the world began improving it together. That project became Linux, which today runs much of the world's web servers, supercomputers and Android phones. Inspiring idea: you do not need a grand plan to begin, just curiosity and the courage to share your work.",
+      "format": "mindset (you can do this too)"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-10",
+      "slot": "07:30",
+      "topic": "Quiz recap: kettles, lasers and the first email",
+      "hook": "Five questions from this week's tech magic. How many do you remember?",
+      "facts": "Five multiple-choice questions, each with three distinct options and exactly one correct answer, and all five answers different. Q1: What bends inside an electric kettle to switch it off when steam hits it? Options: a bimetallic strip (correct), a glass mirror, a rubber band. Q2: Which symbol did Ray Tomlinson choose in 1971 to connect a user's name to a computer? Options: the at sign (correct), the hash sign, the percent sign. Q3: What colour is an aircraft flight recorder, nicknamed the black box, actually painted? Options: bright orange (correct), jet black, dark blue. Q4: What two letters were sent before the first ARPANET message crashed in 1969? Options: L and O (correct), H and I, G and O. Q5: Which operating system did Linus Torvalds introduce in 1991 as 'just a hobby'? Options: Linux (correct), Windows, Android.",
+      "format": "quiz recap",
+      "mode": "trend"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-10",
+      "slot": "19:30",
+      "topic": "Turning salty seawater into clean drinking water",
+      "hook": "Scientists can squeeze fresh drinking water straight out of the ocean.",
+      "facts": "Most of the water on Earth is salty ocean water that humans cannot drink directly. Modern desalination plants use reverse osmosis: powerful pumps push seawater at high pressure against special membranes with microscopic pores. Water molecules slip through the membrane while dissolved salt and impurities are left behind. Today, desalination uses a lot of electricity and leaves behind very salty brine that must be handled carefully, so engineers are pairing plants with solar power and better membranes to lower costs. Inspiring idea: thoughtful engineering can help turn scarcity into abundance.",
+      "format": "future"
+    },
+    {
+      "channel": "mix",
+      "date": "2027-01-04",
+      "slot": "12:00",
+      "topic": "Jokes about sleep, alarm clocks and Mondays",
