@@ -35,3 +35,22 @@
       },
       "status": "scheduled"
     },
+    "youtube-faceless": {
+      "caption": "Clean, fresh jokes about leaky clouds, guessing weather forecasts, flipped umbrellas, wild wind and cheeky rain. Watch more clean jokes and playful quizzes on the channel next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#weatherjokes #rainydayhumor #umbrellafail #cleanjokes #dadjokes #Shorts\n\nCredits:\nimage \"Line for the 504 King outside St. Andrew station in the rain (3409993097)\" by Steve Harris from Toronto, Canada (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Line_for_the_504_King_outside_St._Andrew_station_in_the_rain_(3409993097).jpg\nimage \"W.E.F. Britten - The Early Poems of Alfred, Lord Tennyson - Sir Galahad\" by William Edward Frank Britten (1848–1916) Adam Cuerden (restoration) (Public domain) https://commons.wikimedia.org/wiki/File:W.E.F._Britten_-_The_Early_Poems_of_Alfred,_Lord_Tennyson_-_Sir_Galahad.jpg\nimage \"Rain in a puddle (6291268794)\" by oatsy40 (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Rain_in_a_puddle_(6291268794).jpg\nimage \"Sky Blue on a sunny day 1\" by Labeiorhuan (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Sky_Blue_on_a_sunny_day_1.jpg",
+      "channel": "@the-templars",
+      "date": "2026-12-30T09:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "12:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmy76owh80006tlv7ikum6t44"
+        }
+      ],
+      "scheduledAt": 1798456712.355432,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
