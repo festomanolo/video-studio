@@ -101,3 +101,55 @@
       "visual": {
         "bgQuery": "car seatbelt",
         "items": [
+          {
+            "cue": "Airbag",
+            "icon": "🛡️",
+            "text": "Airbag inapunguza mshtuko"
+          },
+          {
+            "cue": "mkanda",
+            "icon": "🔒",
+            "text": "Inafanya kazi na mkanda wa usalama"
+          },
+          {
+            "cue": "vyote",
+            "icon": "🤝",
+            "text": "Haichukui nafasi yake: unahitaji vyote"
+          }
+        ],
+        "title": "Vinafanya Kazi Pamoja",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Ubunifu mahiri unakulinda kabla hujapepesa jicho. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "modern car interior",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Inakulinda Kabla Hujapepesa",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Sensa za gari zinagundua kupungua kasi kwa ghafla, kompyuta ndogo inafyatua airbag, na gesi inaijaza ndani ya sehemu chache za mia za sekunde.\nKisha matundu yanaruhusu gesi itoke ili ikudake taratibu badala ya kukurusha kama puto.\nNi teknolojia gani nyingine ya gari ungependa tuielezee?",
+    "hashtags": [
+      "#airbag",
+      "#usalamabarabarani",
+      "#teknolojia",
+      "#magari",
+      "#elimu"
+    ],
+    "hook": "Airbag ya gari inafunguka haraka kuliko kupepesa. Kwa nini basi ina matundu ya kutoa gesi?"
+  },
+  "style": "tech",
+  "theme": "charcoal",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
