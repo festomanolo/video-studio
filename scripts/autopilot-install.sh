@@ -10,7 +10,10 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 LABEL=com.videostudio.gui
 PLIST="$HOME/Library/LaunchAgents/$LABEL.plist"
 launchctl bootout "gui/$(id -u)/$LABEL" 2>/dev/null || true
-if [ "${1:-}" = remove ]; then rm -f "$PLIST"; echo "removed $LABEL"; exit 0; fi
+if [ "${1:-}" = remove ]; then
+  launchctl bootout "gui/$(id -u)/com.videostudio.supervisor" 2>/dev/null || true
+  rm -f "$PLIST" "$HOME/Library/LaunchAgents/com.videostudio.supervisor.plist"; echo "removed"; exit 0
+fi
 pkill -f "target/release/vs gui" 2>/dev/null || true
 mkdir -p "$ROOT/.cache/gui" "$HOME/Library/LaunchAgents"
 cat > "$PLIST" <<PL
