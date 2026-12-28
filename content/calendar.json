@@ -3044,6 +3044,8 @@
     {
       "channel": "tech",
       "date": "2026-12-31",
+      "engine": "studio",
+      "error": null,
       "facts": "Many older computer programs saved space by storing a year with only two digits, so 1999 was written as 99. The worry: when 2000 arrived as 00, computers could read it as 1900 and get dates wrong. It was called the Y2K bug or the millennium bug. In the years before, programmers around the world checked and repaired huge amounts of code. When midnight came on 31 December 1999 there were some small faults but no worldwide disaster. Inspiring idea: when people quietly fix a problem in time, it can look as if nothing happened.",
       "format": "history of tech",
       "hook": "One New Year's Eve, the world feared its own computers.",
