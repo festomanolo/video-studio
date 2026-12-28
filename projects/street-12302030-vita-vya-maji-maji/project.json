@@ -621,3 +621,48 @@
           {
             "cam": "close",
             "cue": "au",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "Nifollow",
+            "do": {
+              "s": "wave"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Julai 1905 pale Matumbi, Kinjikitile Ngwale aliwapa watu dawa ya maji na cheche ya ujasiri.\nAlinyongwa wiki chache tu baadaye, lakini vita vilienea kusini kote hadi 1907.\nWewe unaonaje: kilichowaunganisha ni imani ya maji, au uchungu wa utawala wa kigeni?",
+    "hashtags": [
+      "#VitaVyaMajiMaji",
+      "#KinjikitileNgwale",
+      "#Matumbi",
+      "#historia",
+      "#Tanzania"
+    ],
+    "hook": "Vita vikubwa kuliko vyote vya Tanganyika vilianza na maji. Ilitokeaje?",
+    "ytDescription": "Julai 1905 pale Matumbi, Kinjikitile Ngwale aliongoza cheche ya Vita vya Maji Maji dhidi ya utawala wa Wajerumani hadi 1907. Nifollow upate simulizi nyingine za kweli za historia ya Tanzania na Afrika.",
+    "ytTags": [
+      "Vita vya Maji Maji",
+      "Kinjikitile Ngwale",
+      "Matumbi",
+      "historia ya Tanzania",
+      "Tanganyika",
+      "historia ya Afrika",
+      "City Street"
+    ],
+    "ytTitle": "Vita vya Maji Maji vilianzaje? Hadithi ya Kinjikitile na Matumbi"
+  },
+  "style": "cinematic",
+  "theme": "night",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street-george"
+  }
+}
