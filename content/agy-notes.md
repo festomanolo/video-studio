@@ -4,6 +4,9 @@ Your only output is the one file you were asked for (`projects/<id>/project.json
 voices, renders and schedules it by itself, and **nobody reviews it before it is posted publicly**.
 
 ## Terminal commands: don't (most important rule)
+You run without a person to approve commands. **One refused command ends your run and nothing is saved.**
+Read, list, search and write files with your file tools. No `python3`, no heredocs, no pipes, no `&&`, no `ls`.
+The only command you may run, on its own, is `target/release/vs search commons "<name>"`.
 
 ## Before writing
 1. Read `.claude/skills/make-video/SKILL.md` (schema, scene types, retention playbook).
