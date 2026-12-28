@@ -20,3 +20,25 @@
       }
     },
     {
+      "say": "At CERN near Geneva, a 27 kilometre ring sits about 100 metres underground.",
+      "visual": {
+        "bgQuery": "underground tunnel",
+        "label": "kilometres around",
+        "sub": "Large Hadron Collider · under the border of France and Switzerland",
+        "type": "stat",
+        "value": "27"
+      }
+    },
+    {
+      "say": "Like a giant racetrack, it smashes tiny atom parts called protons to see what emerges.",
+      "visual": {
+        "bgQuery": "race track",
+        "nodes": [
+          {
+            "cue": "racetrack",
+            "id": "ring",
+            "label": "Giant Racetrack",
+            "sub": "Large Hadron Collider"
+          },
+          {
+            "cue": "protons",
