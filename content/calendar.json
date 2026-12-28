@@ -2991,6 +2991,7 @@
       "topic": "How a car airbag opens in time"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-30",
       "engine": "studio",
