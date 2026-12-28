@@ -3177,7 +3177,7 @@
       "slot": "12:00",
       "status": "failed",
       "topic": "Jokes about the weather",
-      "tries": 1
+      "tries": 2
     },
     {
       "channel": "mix",
