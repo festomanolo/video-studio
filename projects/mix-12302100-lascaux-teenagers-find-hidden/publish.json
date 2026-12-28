@@ -1,0 +1,120 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "78ed2683-bee9-44b9-b687-c194940c6a10",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/m2iKpNvqm7.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "e7fe9082-6535-4e1d-9853-46307cc886aa",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/BtmpSjlC85.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798484056.226427,
+  "queuedAt": 1798483975.740935,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "In 1940, teenagers explored a hole in France and found a cave painted about 17,000 years ago.\n\nIn September 1940, 18-year-old Marcel Ravidat and friends found Lascaux, covered in hundreds of animal paintings. It opened in 1948, but visitors' breath and body heat began to damage the paintings, closing it in 1963. What do you think those ancient painters were trying to tell us?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#lascaux #cavepaintings #marcelravidat #prehistory #hiddenhistory",
+      "channel": "florah_vista",
+      "date": "2026-12-30T18:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "21:00 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmy7myyt7000btlv7qeyx3p76"
+        }
+      ],
+      "scheduledAt": 1798484055.873543,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "In September 1940, 18-year-old Marcel Ravidat and friends explored a hole in south-western France and discovered the Lascaux cave, covered with hundreds of paintings about 17,000 years old. Follow for more Hidden History.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#lascaux #cavepaintings #marcelravidat #prehistory #hiddenhistory #Shorts",
+      "channel": "@the-templars",
+      "date": "2026-12-30T18:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "21:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmy7myz0q000ctlv75v2taha2"
+        }
+      ],
+      "scheduledAt": 1798484056.226357,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "lascaux cave",
+            "value": "lascaux cave"
+          },
+          {
+            "label": "lascaux paintings",
+            "value": "lascaux paintings"
+          },
+          {
+            "label": "marcel ravidat",
+            "value": "marcel ravidat"
+          },
+          {
+            "label": "lascaux ii",
+            "value": "lascaux ii"
+          },
+          {
+            "label": "prehistoric art",
+            "value": "prehistoric art"
+          },
+          {
+            "label": "cave paintings",
+            "value": "cave paintings"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "lascaux",
+            "value": "lascaux"
+          },
+          {
+            "label": "cavepaintings",
+            "value": "cavepaintings"
+          },
+          {
+            "label": "marcelravidat",
+            "value": "marcelravidat"
+          },
+          {
+            "label": "prehistory",
+            "value": "prehistory"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "The Hole That Led Back 17,000 Years: How Teenagers Found Lascaux #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
