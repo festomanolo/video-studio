@@ -109,7 +109,7 @@
     "visual": { "type": "lesson",
      "do": [
       { "cue": "change", "card": "[deepamber:change in y]", "pulse": ["rise", "g2", "axy"] },
-      { "cue": "over", "card": "gradient = {[deepamber:change in y]/[blue:change in x]}" },
+      { "cue": "over", "card": "gradient = [deepamber:change in y] ÷ [blue:change in x]" },
       { "cue": "change#2", "pulse": ["across", "g4", "axx"] }
      ] } },
   { "say": "What if the path goes down? Go three across, and you drop three. Down is minus. So the gradient is minus one.",
