@@ -1049,7 +1049,7 @@ impl Agent {
             Agent::Antigravity => {
                 let home = std::env::var("HOME").unwrap_or_default();
                 // newer installs name the binary `agy` (the absolute path also skips any TTY shim on PATH)
-                if Path::new(&real).exists() { real } else { "antigravity".into() }
+                ["antigravity", "agy"].iter().map(|n| format!("{home}/.local/bin/{n}")).find(|p| Path::new(p).exists()).unwrap_or_else(|| "agy".into())
             }
             a => a.id().into(),
         }
