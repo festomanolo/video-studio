@@ -96,3 +96,36 @@
       { "cue": "three", "card": "[deepamber:3 − 1]" },
       { "cue": "two", "card": "[deepamber:3 − 1 = 2]" },
       { "cue": "Across", "pulse": ["across"] },
+      { "cue": "five", "card": "[blue:5 − 1]" },
+      { "cue": "four", "card": "[blue:5 − 1 = 4]" },
+      { "cue": "Two#2", "card": "[deepamber:2] ÷ [blue:4]", "pulse": ["g2", "g4"] },
+      { "cue": "half", "card": "[deepamber:2] ÷ [blue:4] = {1/2}", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+     ],
+     "objects": [
+      { "id": "g2", "type": "label", "cue": "two", "x": 1.6, "y": -2.2, "text": "2", "color": "amber", "size": 0.75 },
+      { "id": "g4", "type": "label", "cue": "four", "x": -0.7, "y": -3.5, "text": "4", "color": "softblue", "size": 0.75 }
+     ] } },
+  { "say": "On a graph, we say: change in y, over change in x.",
+    "visual": { "type": "lesson",
+     "do": [
+      { "cue": "change", "card": "[deepamber:change in y]", "pulse": ["rise", "g2", "axy"] },
+      { "cue": "over", "card": "gradient = {[deepamber:change in y]/[blue:change in x]}" },
+      { "cue": "change#2", "pulse": ["across", "g4", "axx"] }
+     ] } },
+  { "say": "What if the path goes down? Go three across, and you drop three. Down is minus. So the gradient is minus one.",
+    "visual": { "type": "lesson", "card": "",
+     "do": [
+      { "hide": ["g2", "g4", "d1", "d2", "p1", "p2"], "set": { "r": 0, "p": 0, "me.mood": "calm" }, "over": 0.5 },
+      { "cue": "path", "set": { "m": -1, "s": 3, "e": 6.5, "me.mood": "wow" }, "until": "down" },
+      { "cue": "Go", "set": { "rise.color": "coral" }, "over": 0 },
+      { "cue": "Go", "set": { "p": 3, "r": 3 }, "until": "drop" },
+      { "cue": "minus", "card": "[coral:−3]", "pulse": ["h3"] },
+      { "cue": "gradient", "card": "[coral:−3] ÷ [blue:3]" },
+      { "cue": "minus#2", "card": "[coral:−3] ÷ [blue:3] = −1", "pulse": ["me"] }
+     ],
+     "objects": [
+      { "id": "w3", "type": "label", "cue": "across", "x": -1.5, "y": 3.55, "text": "3", "color": "softblue", "size": 0.75 },
+      { "id": "h3", "type": "label", "cue": "minus", "x": 0.75, "y": 2, "text": "−3", "color": "coral", "size": 0.75 }
+     ] } },
+  { "say": "And a flat path? Four across, and you go up zero. Its gradient is zero.",
+    "visual": { "type": "lesson", "card": "",
