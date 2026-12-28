@@ -59,3 +59,23 @@
     {
       "say": "Many airbags make gas with a fast chemical reaction; some use stored gas.",
       "visual": {
+        "bgQuery": "car airbag",
+        "items": [
+          {
+            "cue": "make",
+            "icon": "⚡",
+            "text": "Many: fast chemical reaction makes gas"
+          },
+          {
+            "cue": "stored",
+            "icon": "💨",
+            "text": "Some: release stored gas"
+          }
+        ],
+        "title": "Where the Gas Comes From",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "It fills in a few hundredths of a second. Then it lets gas out.",
+      "visual": {
