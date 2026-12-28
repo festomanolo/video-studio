@@ -38,5 +38,6 @@
     "lastWeek": "2027-01-04",
     "weekday": 6
   },
+  "retries": 3,
   "start": "00:00"
 }
