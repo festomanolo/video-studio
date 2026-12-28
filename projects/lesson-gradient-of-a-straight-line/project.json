@@ -4,7 +4,7 @@
  "avatar": { "style": "none" },
  "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
  "publish": { "skip": true },
- "caption": "Walk up a path, count the squares up and the squares across, and you have found its gradient.",
+ "caption": "Walk up a path, count the squares up and the squares across, then divide up by across to find its gradient.",
  "lesson": {
   "title": "Gradient: how steep is a line?",
   "cover": 40,
