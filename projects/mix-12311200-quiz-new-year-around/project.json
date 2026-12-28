@@ -2,6 +2,12 @@
   "avatar": {
     "style": "none"
   },
+  "backgroundQuery": "fireworks night sky",
+  "caption": "Five New Year traditions around the world, from 12 grapes at midnight to 108 temple bells. How many out of five did you get right? #newyeartrivia #newyeartraditions #worldquiz #triviachallenge #newyearseve",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12311200-quiz-new-year-around",
+  "mode": "trend",
   "music": {
     "query": "upbeat electronic",
     "volume": 0.08
