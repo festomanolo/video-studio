@@ -129,3 +129,36 @@
      ] } },
   { "say": "And a flat path? Four across, and you go up zero. Its gradient is zero.",
     "visual": { "type": "lesson", "card": "",
+     "do": [
+      { "hide": ["w3", "h3"], "set": { "r": 0, "p": 0, "m": 0, "s": 0, "e": 7, "me.mood": "calm" }, "until": "flat" },
+      { "cue": "Four", "set": { "p": 4, "r": 4 }, "until": "up" },
+      { "cue": "zero", "card": "[deepamber:0] ÷ [blue:4]" },
+      { "cue": "zero#2", "card": "[deepamber:0] ÷ [blue:4] = 0", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+     ],
+     "objects": [
+      { "id": "f4", "type": "label", "cue": "across", "x": -1, "y": -0.6, "text": "4", "color": "softblue", "size": 0.75 }
+     ] } },
+  { "say": "Road builders use this. A small gradient is easy for a full car. A big gradient is hard work!",
+    "visual": { "type": "lesson", "clear": true, "card": "",
+     "vars": { "m": 0.2, "q": -3.4 },
+     "do": [
+      { "cue": "Road", "set": { "q": 0 }, "until": "easy", "ease": "linear" },
+      { "cue": "big", "set": { "m": 0.8, "me.mood": "wow" }, "until": "gradient#2" },
+      { "cue": "hard", "set": { "q": 0.6 }, "over": 3, "ease": "linear" }
+     ],
+     "objects": [
+      { "id": "land", "type": "poly", "points": [["-4.9", "-2.5"], ["4.9", "-2.5+m*9.8"], ["4.9", "-5.4"], ["-4.9", "-5.4"]], "fill": "softgreen", "color": "softgreen", "width": 0, "enter": "pop" },
+      { "id": "road", "type": "line", "x1": -4.9, "y1": -2.5, "x2": 4.9, "y2": "-2.5+m*9.8", "color": "line", "width": 16, "enter": "pop" },
+      { "id": "car", "type": "prop", "kind": "car", "x": "q-0.68*sin(atan2(m,1))", "y": "-2.5+m*(q+4.9)+0.68*cos(atan2(m,1))", "rot": "atan2(m,1)", "size": 1.2 },
+      { "id": "sign", "type": "label", "x": 0, "y": -4.3, "text": "gradient {{m|1}}", "cue": "small", "color": "white", "size": 0.75 },
+      { "id": "me", "type": "mascot", "x": 3.4, "y": "-2.5+m*8.3", "rot": "atan2(m,1)", "size": 0.8 }
+     ] } },
+  { "say": "Remember: gradient is how far up, for each step across.",
+    "visual": { "type": "lesson",
+     "do": [
+      { "cue": "gradient", "card": "gradient = [deepamber:up] ÷ [blue:across]", "set": { "me.mood": "happy" }, "pulse": ["sign"] },
+      { "cue": "up", "pulse": ["me"] },
+      { "cue": "across", "pulse": ["road"] }
+     ] } }
+ ]
+}
