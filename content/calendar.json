@@ -3265,6 +3265,7 @@
       "topic": "Lascaux: teenagers find a hidden painted cave"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-31",
       "engine": "studio",
