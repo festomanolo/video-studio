@@ -2923,6 +2923,7 @@
       "id": "c0150",
       "interrupts": 3,
       "job": "j1a2bc28da9a",
+      "makeTries": null,
       "manual": true,
       "planned": true,
       "project": "tech-12290730-how-speaker-turns-electricity",
