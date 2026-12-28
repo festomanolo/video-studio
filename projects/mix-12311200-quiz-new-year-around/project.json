@@ -42,3 +42,48 @@
     {
       "say": "Where do people race to eat twelve grapes at midnight?",
       "visual": {
+        "type": "hook",
+        "text": "12 GRAPES AT MIDNIGHT?",
+        "emoji": "🎆"
+      }
+    },
+    {
+      "say": "Five New Year questions, one trip around the globe. Which country eats those grapes?",
+      "visual": {
+        "type": "quiz",
+        "question": "Which country eats 12 grapes on New Year's Eve?",
+        "options": [
+          "Norway",
+          "Spain",
+          "Thailand",
+          "Kenya"
+        ],
+        "answer": 1,
+        "countdown": 3
+      }
+    },
+    {
+      "say": "From midnight fruit to Times Square. In which city does a giant ball come down?",
+      "visual": {
+        "type": "quiz",
+        "question": "Where does a giant ball come down in Times Square?",
+        "options": [
+          "Chicago",
+          "Miami",
+          "New York",
+          "Seattle"
+        ],
+        "answer": 2,
+        "countdown": 3
+      }
+    },
+    {
+      "say": "The song Auld Lang Syne links to poet Robert Burns. Which country was he from?",
+      "visual": {
+        "type": "quiz",
+        "question": "Poet Robert Burns of Auld Lang Syne was from where?",
+        "options": [
+          "Scotland",
+          "Italy",
+          "Mexico",
+          "India"
