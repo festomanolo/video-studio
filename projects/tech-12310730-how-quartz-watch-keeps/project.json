@@ -162,3 +162,36 @@
     "ytTitle": "Why a Cheap Watch Has a Crystal Shaking 32,768 Times a Second"
   },
   "style": "glow",
+  "theme": "royal",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Ndani ya saa ya bei nafuu, fuwele ndogo hutikisika maelfu ya mara kwa sekunde.",
+          "visual": {
+            "kicker": "JINSI SAA YA QUARTZ INAVYOFANYA KAZI",
+            "title": "Fuwele Iliyofichwa Ndani Ya Saa"
+          }
+        },
+        {
+          "say": "Usiku wa leo, watu wengi watahesabu sekunde za mwisho za mwaka. Nini kinaifanya saa yako iende sawa?",
+          "visual": {
+            "items": [
+              {
+                "cue": "Usiku",
+                "icon": "🎆",
+                "text": "Kuukaribisha mwaka usiku huu"
+              },
+              {
+                "cue": "mwisho",
+                "icon": "⏱️",
+                "text": "Kuhesabu sekunde za mwisho"
+              },
+              {
+                "cue": "sawa",
+                "icon": "❓",
+                "text": "Nini kinaifanya iende sawa?"
+              }
+            ],
+            "title": "Kila Sekunde Ina Thamani"
+          }
