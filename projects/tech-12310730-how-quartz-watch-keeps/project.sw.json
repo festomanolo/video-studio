@@ -1,0 +1,31 @@
+{
+  "caption": "Inside a cheap watch, a tiny crystal shakes 32,768 times a second to keep time. #quartzwatch #howitworks #watches #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12310730-how-quartz-watch-keeps-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "soft ambient ticks minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Ndani ya saa ya bei nafuu, fuwele ndogo hutikisika maelfu ya mara kwa sekunde.",
+      "visual": {
+        "bgQuery": "wristwatch closeup",
+        "kicker": "JINSI SAA YA QUARTZ INAVYOFANYA KAZI",
+        "title": "Fuwele Iliyofichwa Ndani Ya Saa",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Usiku wa leo, watu wengi watahesabu sekunde za mwisho za mwaka. Nini kinaifanya saa yako iende sawa?",
+      "visual": {
+        "bgQuery": "fireworks night",
+        "items": [
+          {
+            "cue": "Usiku",
+            "icon": "🎆",
+            "text": "Kuukaribisha mwaka usiku huu"
+          },
+          {
