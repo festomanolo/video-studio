@@ -1,0 +1,54 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "In 1940, teenagers in south-western France found the Lascaux cave, covered with hundreds of paintings about 17,000 years old. What do you think they were trying to tell us? #lascaux #cavepaintings #marcelravidat #prehistory #hiddenhistory",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12302100-lascaux-teenagers-find-hidden",
+  "mode": "trend",
+  "music": {
+    "query": "calm mysterious ambient",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "In 1940, teenagers found a hole that led back 17,000 years.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.7,
+              0.2
+            ],
+            "face": "camera",
+            "hold": "lantern",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              -0.3
+            ],
+            "face": "left",
+            "hold": "bag",
+            "id": "marcel",
+            "look": "man",
+            "mood": "happy",
+            "outfit": {
+              "hair": "#3b2416",
+              "legs": "#4a4038",
+              "size": 0.94,
+              "top": "#3a5f7d",
+              "trim": "#c9a86a"
+            }
+          }
+        ],
+        "era": "modern",
+        "label": "Lascaux, 1940",
+        "props": [
