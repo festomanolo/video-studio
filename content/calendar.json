@@ -2959,6 +2959,8 @@
     {
       "channel": "tech",
       "date": "2026-12-30",
+      "engine": "studio",
+      "error": null,
       "facts": "Sensors in a car notice a sudden, violent slowdown. A small computer then fires the airbag. In many airbags a fast chemical reaction makes gas that fills the bag; some use stored gas. The bag fills in a few hundredths of a second. A blink takes about a tenth of a second or more. The bag then lets gas out through holes so it cushions instead of bouncing you. Airbags work together with seatbelts and do not replace them.",
       "format": "how it works",
       "hook": "An airbag opens faster than you can blink.",
