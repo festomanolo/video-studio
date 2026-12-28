@@ -3035,6 +3035,8 @@
       "output": "projects/tech-12310730-how-quartz-watch-keeps/out/tech-12310730-how-quartz-watch-keeps.mp4",
       "planned": true,
       "project": "tech-12310730-how-quartz-watch-keeps",
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How a quartz watch keeps time"
