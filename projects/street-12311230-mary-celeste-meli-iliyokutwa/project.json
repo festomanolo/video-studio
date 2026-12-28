@@ -1,0 +1,615 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-12311230-mary-celeste-meli-iliyokutwa",
+  "mode": "trend",
+  "music": {
+    "query": "id:2dd00900-c00e-49fb-9be4-f15102770c43",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Watu kumi walipotea baharini. Meli yao ilikutwa salama.",
+      "visual": {
+        "era": "modern",
+        "label": "Bahari ya Atlantiki, 1872",
+        "props": [
+          {
+            "at": [
+              0,
+              0
+            ],
+            "id": "meli",
+            "kind": "ship"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "extreme",
+            "focus": "meli"
+          },
+          {
+            "cam": "wide",
+            "cue": "baharini"
+          },
+          {
+            "cam": "orbit",
+            "cue": "salama",
+            "focus": "meli"
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, mwaka 1872. Meli ya biashara Mary Celeste iliondoka New York kwenda Genoa, Italia.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.6,
+              0.2
+            ],
+            "face": "right",
+            "hold": "telescope",
+            "id": "cap",
+            "look": "captain"
+          },
+          {
+            "act": "work",
+            "at": [
+              0.7,
+              0.3
+            ],
+            "face": "cap",
+            "hold": "bag",
+            "id": "s1",
+            "look": "sailor"
+          }
+        ],
+        "crowd": {
+          "act": "walk",
+          "count": 18,
+          "look": "sailor"
+        },
+        "era": "modern",
+        "label": "New York, Novemba 1872",
+        "photo": {
+          "caption": "Mchoro: meli ya Mary Celeste, mwaka 1861",
+          "commons": "File:Mary Celeste as Amazon in 1861.jpg",
+          "cue": "Mary"
+        },
+        "props": [
+          {
+            "at": [
+              0.2,
+              -2.5
+            ],
+            "kind": "ship"
+          },
+          {
+            "at": [
+              -1.2,
+              -0.5
+            ],
+            "kind": "crate"
+          },
+          {
+            "at": [
+              1.2,
+              -0.6
+            ],
+            "kind": "barrel"
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "Meli",
+            "focus": "cap"
+          },
+          {
+            "cam": "push",
+            "cue": "Genoa",
+            "focus": "s1"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Walipanda watu kumi: Nahodha Benjamin Briggs, mkewe, binti yao wa miaka miwili, na mabaharia saba.",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              -0.9,
+              0
+            ],
+            "face": "w",
+            "id": "cap",
+            "look": "captain",
+            "mood": "happy"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0,
+              0.1
+            ],
+            "face": "cap",
+            "id": "w",
+            "look": "woman",
+            "mood": "happy"
+          },
+          {
+            "act": "wave",
+            "at": [
+              0.7,
+              0.3
+            ],
+            "face": "w",
+            "id": "c",
+            "look": "child",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Watu kumi melini",
+        "props": [
+          {
+            "at": [
+              -0.2,
+              -1.2
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              -0.2,
+              -1.2
+            ],
+            "kind": "map",
+            "y": 0.85
+          },
+          {
+            "at": [
+              1.3,
+              -1.0
+            ],
+            "kind": "lantern"
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "Nahodha",
+            "focus": "cap"
+          },
+          {
+            "cam": "medium",
+            "cue": "binti",
+            "focus": "c"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Tarehe nne Desemba, meli ya Dei Gratia ilikuta Mary Celeste ikielea Atlantiki, bila mtu yeyote.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.5,
+              0.2
+            ],
+            "face": "right",
+            "hold": "telescope",
+            "id": "s1",
+            "look": "sailor",
+            "mood": "scared"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.6,
+              0.3
+            ],
+            "face": "right",
+            "id": "cap2",
+            "look": "captain",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "4 Desemba 1872",
+        "photo": {
+          "caption": "Mchoro: meli ya Mary Celeste ikielea baharini",
+          "commons": "File:Mary Celeste engraving.jpg",
+          "cue": "Mary"
+        },
+        "props": [
+          {
+            "at": [
+              1.5,
+              -2.0
+            ],
+            "id": "meli",
+            "kind": "ship"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "Dei",
+            "focus": "s1"
+          },
+          {
+            "cam": "pull",
+            "cue": "bila",
+            "focus": "meli"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo penye fumbo: meli ilikuwa salama kabisa, ila mashua ya uokoaji ilikuwa imetoweka.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              0,
+              0.1
+            ],
+            "face": "camera",
+            "hold": "lantern",
+            "id": "s1",
+            "look": "sailor",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "Fumbo la bahari",
+        "props": [
+          {
+            "at": [
+              -0.8,
+              -1.5
+            ],
+            "id": "meli",
+            "kind": "ship"
+          },
+          {
+            "at": [
+              0.9,
+              0.2
+            ],
+            "kind": "barrel"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "orbit",
+            "focus": "s1"
+          },
+          {
+            "cam": "wide",
+            "cue": "salama"
+          },
+          {
+            "cam": "extreme",
+            "cue": "mashua",
+            "focus": "s1",
+            "shake": true
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mapipa ya pombe ya viwandani yalikuwa karibu yote salama. Watu wale kumi hawakupatikana kamwe.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.7,
+              0.2
+            ],
+            "face": "pipa",
+            "hold": "lantern",
+            "id": "s1",
+            "look": "sailor"
+          }
+        ],
+        "era": "modern",
+        "label": "Shehena ilibaki salama",
+        "props": [
+          {
+            "at": [
+              0.6,
+              0.1
+            ],
+            "id": "pipa",
+            "kind": "barrel"
+          },
+          {
+            "at": [
+              1.2,
+              -0.5
+            ],
+            "kind": "barrel"
+          },
+          {
+            "at": [
+              0.2,
+              -0.8
+            ],
+            "kind": "crate"
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "pipa"
+          },
+          {
+            "cam": "medium",
+            "cue": "karibu",
+            "focus": "s1"
+          },
+          {
+            "cam": "pull",
+            "cue": "hawakupatikana",
+            "focus": "s1"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wataalamu wengi wanaamini walikimbia kwa hofu kuwa mvuke wa pombe ile ungelipuka ghafla.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "camera",
+            "hold": "book",
+            "id": "sc",
+            "look": "scientist"
+          },
+          {
+            "act": "scared",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "sc",
+            "id": "g",
+            "look": "gentleman"
+          }
+        ],
+        "era": "modern",
+        "label": "Nadharia ya wataalamu",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              1.1,
+              -0.3
+            ],
+            "id": "pipa",
+            "kind": "barrel"
+          },
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "sc"
+          },
+          {
+            "cam": "close",
+            "cue": "hofu",
+            "focus": "g"
+          },
+          {
+            "cam": "insert",
+            "cue": "ungelipuka",
+            "focus": "pipa",
+            "shake": true
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Na ile hadithi ya kifungua kinywa cha moto mezani? Hiyo ilitungwa baadaye kwenye vitabu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "meza",
+            "hold": "book",
+            "id": "sch",
+            "look": "scholar"
+          }
+        ],
+        "era": "modern",
+        "label": "Ukweli vs hadithi",
+        "props": [
+          {
+            "at": [
+              0.5,
+              0.2
+            ],
+            "id": "meza",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.5,
+              0.2
+            ],
+            "id": "kitabu",
+            "kind": "books",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.2,
+              0.2
+            ],
+            "kind": "pot",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "kitabu"
+          },
+          {
+            "cam": "medium",
+            "cue": "mezani",
+            "focus": "sch"
+          },
+          {
+            "cam": "low",
+            "cue": "kwenye",
+            "focus": "sch"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wewe unaonaje: walikimbia hofu ya mlipuko, au kuna siri nyingine? Andika chini, kisha nifollow!",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "era": "africa",
+        "label": "Siri za Dunia",
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "siri",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow",
+            "do": {
+              "s": "wave"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mwaka 1872, meli ya Mary Celeste ilikutwa ikielea Atlantiki bila mtu yeyote ndani.\nMashua ya uokoaji ilitoweka, lakini shehena ya pombe ilibaki salama.\nUnadhani walikimbia hofu ya mlipuko, au kuna siri nyingine?",
+    "hashtags": [
+      "#MaryCeleste",
+      "#historia",
+      "#Tanzania",
+      "#sirizadunia",
+      "#simulizi"
+    ],
+    "hook": "Watu kumi walipotea baharini, lakini meli yao Mary Celeste ilikutwa salama kabisa 🚢",
+    "ytDescription": "Hadithi ya kweli ya meli ya Mary Celeste iliyokutwa ikielea Atlantiki mwaka 1872 bila mtu yeyote ndani. Wataalamu wengi wanaamini walikimbia hofu ya mlipuko wa pombe, lakini ukweli haujulikani. Nifollow upate simulizi nyingine za siri za dunia.",
+    "ytTags": [
+      "Mary Celeste",
+      "siri za dunia",
+      "historia",
+      "simulizi za kweli",
+      "Tanzania",
+      "meli iliyopotea"
+    ],
+    "ytTitle": "Mary Celeste: Meli Iliyokutwa Baharini Bila Mtu Yeyote"
+  },
+  "style": "cinematic",
+  "theme": "slate",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street-george"
+  }
+}
