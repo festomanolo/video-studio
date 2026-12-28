@@ -64,3 +64,25 @@
         "preset": "orbit",
         "subtitle": "Each proton racing around the 27-kilometre ring",
         "title": "Over 11,000 Laps a Second",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "How do you steer them? Magnets cooled near minus 271 degrees Celsius, colder than space.",
+      "visual": {
+        "bgQuery": "frost crystals",
+        "label": "degrees Celsius",
+        "sub": "Main magnets: slightly colder than empty outer space",
+        "type": "stat",
+        "value": "-271"
+      }
+    },
+    {
+      "say": "It started in 2008. On July 4, 2012, CERN announced a new particle.",
+      "visual": {
+        "bgQuery": "science laboratory",
+        "items": [
+          {
+            "cue": "2008",
+            "icon": "⚡",
+            "text": "2008: Large Hadron Collider first starts"
