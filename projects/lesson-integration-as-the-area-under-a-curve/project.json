@@ -160,3 +160,57 @@
     ],
     "do": [
      { "cue": "integration", "card": "integration", "set": { "me.mood": "calm" }, "pulse": ["me"] },
+     { "cue": "long", "card": "[deepamber:∫]" },
+     { "cue": "sum", "card": "[deepamber:∫_0^3] [blue:x^2]", "pulse": ["ess"] },
+     { "cue": "D", "card": "[deepamber:∫_0^3] [blue:x^2] [deepteal:dx]" },
+     { "cue": "strip", "card": "[deepamber:∫_0^3] [blue:x^2] [deepteal:dx] = [deepamber:9]" }
+    ]
+   }
+  },
+  {
+   "say": "A faster way? Walk from zero. The area behind you is x cubed over three.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "hide": ["ess"], "set": { "b": 0, "m": 0, "me.mood": "think", "tot.text": "area = {{b^3/3|1}}" }, "over": 1 },
+     { "cue": "Walk", "set": { "b": 3, "m": 3, "me.mood": "calm" }, "until": "three", "ease": "linear" },
+     { "cue": "cubed", "card": "[deepamber:area] up to x = [deepamber:{x^3/3}]" }
+    ]
+   }
+  },
+  {
+   "say": "Differentiate that, and you get x squared. Integration undoes differentiation.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Differentiate", "card": "differentiate [deepamber:{x^3/3}]" },
+     { "cue": "squared", "card": "differentiate [deepamber:{x^3/3}] = [blue:x^2]", "pulse": ["eq"] },
+     { "cue": "undoes", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+    ]
+   }
+  },
+  {
+   "say": "Put in three: twenty seven over three. Nine! Zero gives nothing.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "cue": "three", "card": "[deepamber:{3^3/3}]", "pulse": ["nums"] },
+     { "cue": "seven", "card": "[deepamber:{27/3}]" },
+     { "cue": "Nine", "card": "[deepamber:{27/3} = 9]", "pulse": ["me", "tot"] },
+     { "cue": "Zero", "card": "[deepamber:{27/3} − {0/3} = 9]", "pulse": ["nums"] }
+    ]
+   }
+  },
+  {
+   "say": "Try y equals x, up to four. The triangle is eight. The rule, sixteen over two, is eight!",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "",
+    "vars": { "b": 0, "c": 0 },
+    "objects": [
+     {
+      "id": "pos", "type": "poly", "fill": "softamber", "color": "amber", "width": 4,
+      "points": [["1.3*c-2.9", "0*c-1.4"], ["1.3*max(b,c)-2.9", "0*c-1.4"], ["1.3*max(b,c)-2.9", "1.3*(max(b,c)-c)-1.4"]]
