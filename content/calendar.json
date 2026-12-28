@@ -2750,6 +2750,7 @@
       "topic": "Engaruka mji wa mawe uliotoweka"
     },
     {
+      "authFails": null,
       "channel": "street",
       "date": "2026-12-30",
       "engine": "studio",
