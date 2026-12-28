@@ -443,3 +443,47 @@
             "cue": "vita",
             "focus": "c",
             "shake": true
+          },
+          {
+            "cam": "top",
+            "cue": "kusini"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Wajerumani walikadiria vifo elfu sabini na tano. Watafiti baadaye? Inakadiriwa zaidi ya laki mbili na nusu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "pray",
+            "at": [
+              -0.75,
+              0
+            ],
+            "face": "m",
+            "id": "e",
+            "look": "elder",
+            "mood": "sad"
+          },
+          {
+            "act": "pray",
+            "at": [
+              0.75,
+              0
+            ],
+            "face": "e",
+            "id": "m",
+            "look": "mama",
+            "mood": "sad"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 30,
+          "mood": "sad"
+        },
+        "label": "Inakadiriwa: 75,000 hadi 250,000+",
