@@ -1,0 +1,44 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-12302030-vita-vya-maji-maji",
+  "mode": "trend",
+  "music": {
+    "query": "id:7a03d5d7-7a2d-4ffb-a7de-78f7747468bd",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Vita vikubwa kuliko vyote vya Tanganyika vilianza na maji.",
+      "visual": {
+        "cast": [
+          {
+            "act": "give",
+            "at": [
+              -1.0,
+              -0.7
+            ],
+            "face": "w",
+            "hold": "cup",
+            "id": "k",
+            "look": "elder",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              1.1,
+              0.0
+            ],
+            "face": "k",
+            "id": "w",
+            "look": "warrior",
+            "mood": "calm"
+          }
