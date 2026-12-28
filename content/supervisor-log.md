@@ -10,3 +10,4 @@
 - **needs a human**: AutoPost is unreachable (`reachable: false`, port 3000 connection refused / broken pipe); skipped publish retries for 4 `retry` videos (`mix-12032100-council-of-nicaea-325` [7 attempts], `tech-11300730-why-your-phone-battery`, `mix-11301200-quiz-is-it-true`, `tech-11301930-mindset-everyone-starts-at`) — start LaunchAgents `com.autopost.colima` and `com.autopost.stack`.
 - **needs a human**: Left 3 failed items untouched: `c0034` (2026-11-27, `cinematic` finished without output again after the 12:34 supervisor reset), `c0009` (`error: "failed"`, 2 tries), and `c0045` (`error: "production failed — see the log above"`, 1 try); note 8 failures occurred in a burst today.
 - **needs a human**: Past/today items still unmade: `c0030` (2026-11-25, `planned`), `c0003` (2026-11-26, `planned`), and `c0034` (2026-11-27 21:00, `failed`).
+
