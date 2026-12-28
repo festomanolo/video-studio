@@ -1,0 +1,529 @@
+{
+ "id": "lesson-python-if-elif-else",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": {
+  "style": "none"
+ },
+ "voice": {
+  "engine": "kokoro",
+  "speaker": "af_heart",
+  "sentenceGap": 0.35
+ },
+ "publish": {
+  "skip": true
+ },
+ "caption": "Python checks the doors from the top and goes in at the first one that says yes.",
+ "lesson": {
+  "title": "Python: three doors called if, elif, else",
+  "cover": 22,
+  "subject": "Computer Science",
+  "level": "Form 2",
+  "topic": "Python programming",
+  "summary": "Python checks the doors from the top and goes in at the first one that says yes.",
+  "facts": [
+   "80>=75",
+   "(58>=75) == 0",
+   "58>=45",
+   "(20>=75) == 0",
+   "(20>=45) == 0",
+   "80>=45"
+  ],
+  "quiz": [
+   {
+    "q": "Doors: if mark >= 75, elif mark >= 45, else. Which door does 75 take?",
+    "options": [
+     "if",
+     "elif",
+     "else"
+    ],
+    "answer": 0,
+    "why": "75 >= 75 is true, so the first door says yes."
+   },
+   {
+    "q": "How many of the three messages are shown for one mark?",
+    "options": [
+     "Exactly one",
+     "Up to three",
+     "None"
+    ],
+    "answer": 0,
+    "why": "Python takes the first true door and skips the rest."
+   },
+   {
+    "q": "Which part has no question of its own?",
+    "options": [
+     "if",
+     "elif",
+     "else"
+    ],
+    "answer": 2,
+    "why": "else takes everything that is left."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "A student has a mark. Which message should Python show?",
+   "visual": {
+    "type": "lesson",
+    "vars": {
+     "mx": -3.6,
+     "my": 3.6,
+     "m": 80
+    },
+    "card": "mark = 80",
+    "do": [
+     {
+      "cue": "message",
+      "card": "mark → message"
+     }
+    ],
+    "objects": [
+     {
+      "id": "g0",
+      "type": "rect",
+      "x": 0.6,
+      "y": 2.6,
+      "w": 3.6,
+      "h": 1.5,
+      "fill": "softteal"
+     },
+     {
+      "id": "g1",
+      "type": "rect",
+      "x": 0.6,
+      "y": -0.2,
+      "w": 3.6,
+      "h": 1.5,
+      "fill": "softteal"
+     },
+     {
+      "id": "g2",
+      "type": "rect",
+      "x": 0.6,
+      "y": -3.0,
+      "w": 3.6,
+      "h": 1.5,
+      "fill": "softteal"
+     },
+     {
+      "id": "me",
+      "type": "mascot",
+      "x": "mx",
+      "y": "my",
+      "size": 0.8,
+      "mood": "think"
+     },
+     {
+      "id": "tag",
+      "type": "label",
+      "x": "mx+1.15",
+      "y": "my+0.75",
+      "text": "{{m}}",
+      "size": 0.6,
+      "color": "amber"
+     }
+    ],
+    "room": "class"
+   }
+  },
+  {
+   "say": "Picture three doors, one below another. Python starts at the top, and asks one question at each door.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "Picture",
+      "card": "",
+      "set": {
+       "my": 3.7
+      },
+      "over": 0.8
+     },
+     {
+      "cue": "top",
+      "pulse": [
+       "g0"
+      ]
+     },
+     {
+      "cue": "three",
+      "pulse": [
+       "g0",
+       "g1",
+       "g2"
+      ]
+     },
+     {
+      "cue": "each",
+      "pulse": [
+       "g1",
+       "g2"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "The first door is if. Is the mark seventy five or more? The next is elif. Is it forty five or more?",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "if",
+      "pulse": [
+       "g0"
+      ]
+     },
+     {
+      "cue": "elif",
+      "pulse": [
+       "g1"
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "id": "q0",
+      "type": "label",
+      "x": 0.6,
+      "y": 2.6,
+      "text": "if  mark ≥ 75",
+      "style": "plain",
+      "size": 0.5,
+      "cue": "if"
+     },
+     {
+      "id": "q1",
+      "type": "label",
+      "x": 0.6,
+      "y": -0.2,
+      "text": "elif  mark ≥ 45",
+      "style": "plain",
+      "size": 0.5,
+      "cue": "elif"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The last door is else. It has no question. It takes everyone who is left.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "else",
+      "pulse": [
+       "g2"
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "id": "q2",
+      "type": "label",
+      "x": 0.6,
+      "y": -3.0,
+      "text": "else",
+      "style": "plain",
+      "size": 0.6,
+      "cue": "else"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Send in eighty. At the first door: yes! Python shows Excellent, and skips the other doors.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "eighty",
+      "card": "mark = 80",
+      "set": {
+       "my": 1.7000000000000002
+      },
+      "over": 0.6
+     },
+     {
+      "cue": "yes",
+      "pulse": [
+       "g0"
+      ],
+      "set": {
+       "g0.fill": "softgreen",
+       "me.mood": "happy"
+      },
+      "over": 0.2
+     },
+     {
+      "cue": "skips",
+      "set": {
+       "g1.fill": "grey",
+       "g2.fill": "grey"
+      },
+      "over": 0.3
+     }
+    ],
+    "objects": [
+     {
+      "id": "r0",
+      "type": "label",
+      "x": 3.55,
+      "y": 1.4500000000000002,
+      "text": "Excellent",
+      "style": "plain",
+      "size": 0.5,
+      "cue": "Excellent"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now send in fifty eight. First door: no. Go down. Second door: yes! Good.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "send",
+      "card": "mark = 58",
+      "hide": [
+       "r0"
+      ],
+      "set": {
+       "g0.fill": "softteal",
+       "g1.fill": "softteal",
+       "g2.fill": "softteal",
+       "m": 58,
+       "me.mood": "think"
+      },
+      "over": 0
+     },
+     {
+      "cue": "no",
+      "set": {
+       "g0.fill": "softcoral"
+      },
+      "over": 0.2
+     },
+     {
+      "cue": "down",
+      "set": {
+       "my": -1.1
+      },
+      "over": 0.6
+     },
+     {
+      "cue": "yes",
+      "pulse": [
+       "g1"
+      ],
+      "set": {
+       "g1.fill": "softgreen",
+       "me.mood": "happy"
+      },
+      "over": 0.2
+     }
+    ],
+    "objects": [
+     {
+      "id": "r1",
+      "type": "label",
+      "x": 3.55,
+      "y": -1.3499999999999999,
+      "text": "Good",
+      "style": "plain",
+      "size": 0.5,
+      "cue": "Good"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Send in twenty. No. No. So else takes it: Try again.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "Send",
+      "card": "mark = 20",
+      "hide": [
+       "r1"
+      ],
+      "set": {
+       "g0.fill": "softteal",
+       "g1.fill": "softteal",
+       "m": 20,
+       "my": 1.7000000000000002,
+       "me.mood": "think"
+      },
+      "over": 0.4
+     },
+     {
+      "cue": "No",
+      "set": {
+       "g0.fill": "softcoral",
+       "my": -1.1
+      },
+      "over": 0.4
+     },
+     {
+      "cue": "No#2",
+      "set": {
+       "g1.fill": "softcoral",
+       "my": -3.9
+      },
+      "over": 0.4
+     },
+     {
+      "cue": "else",
+      "pulse": [
+       "g2"
+      ],
+      "set": {
+       "g2.fill": "softgreen"
+      },
+      "over": 0.2
+     }
+    ],
+    "objects": [
+     {
+      "id": "r2",
+      "type": "label",
+      "x": 3.55,
+      "y": -4.15,
+      "text": "Try again",
+      "style": "plain",
+      "size": 0.45,
+      "cue": "Try"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But wait. What if we swap the first two doors? Eighty meets forty five first. Is it forty five or more? Yes. Wrong message!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "wait",
+      "card": "mark = 80",
+      "hide": [
+       "r2"
+      ],
+      "set": {
+       "g0.fill": "softteal",
+       "g1.fill": "softteal",
+       "g2.fill": "softteal",
+       "m": 80,
+       "my": 1.7000000000000002
+      },
+      "over": 0.5
+     },
+     {
+      "cue": "swap",
+      "pulse": [
+       "g0",
+       "g1"
+      ],
+      "set": {
+       "q0.text": "if  mark ≥ 45",
+       "q1.text": "elif  mark ≥ 75"
+      },
+      "over": 0
+     },
+     {
+      "cue": "Yes",
+      "set": {
+       "g0.fill": "softcoral",
+       "me.mood": "sad"
+      },
+      "over": 0.2
+     },
+     {
+      "cue": "Wrong",
+      "card": "80 → Good [coral:✗]"
+     }
+    ],
+    "objects": [
+     {
+      "id": "r3",
+      "type": "label",
+      "x": 3.55,
+      "y": 1.4500000000000002,
+      "text": "Good",
+      "style": "plain",
+      "size": 0.5,
+      "cue": "Yes"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So the order matters. Put the hardest question at the top.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "order",
+      "card": "",
+      "hide": [
+       "r3"
+      ]
+     },
+     {
+      "cue": "Put",
+      "card": "hardest question [deepteal:first]",
+      "pulse": [
+       "g0"
+      ],
+      "set": {
+       "q0.text": "if  mark ≥ 75",
+       "q1.text": "elif  mark ≥ 45",
+       "g0.fill": "softgreen",
+       "me.mood": "happy"
+      },
+      "over": 0
+     }
+    ]
+   }
+  },
+  {
+   "say": "If, elif, else. Three doors, but only one message.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "If",
+      "pulse": [
+       "g0"
+      ]
+     },
+     {
+      "cue": "elif",
+      "pulse": [
+       "g1"
+      ]
+     },
+     {
+      "cue": "else",
+      "pulse": [
+       "g2"
+      ]
+     },
+     {
+      "cue": "one",
+      "card": "only [deepteal:one] message",
+      "pulse": [
+       "me"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
