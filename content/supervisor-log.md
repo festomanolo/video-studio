@@ -28,3 +28,4 @@
 - **needs a human**: One `planned` item is dated before today (`2026-12-28`): `c0070` (`2026-12-12`, "Why dark mode saves battery on some phones"), which was reset at 14:04; because `aheadDays` is 40 in [autopilot.json](file:///Volumes/MacX/projects/video-studio/content/autopilot.json) and autopilot queues overdue items behind all upcoming items, trigger `c0070` manually in the GUI or mark it `skipped` in [calendar.json](file:///Volumes/MacX/projects/video-studio/content/calendar.json).
 
 ## 2026-12-29 01:05
+- **healthy**: AutoPost is reachable (`keyConfigured: true`, 0 recent errors, 32 scheduled ahead) and all 147 publish entries are `done`.
