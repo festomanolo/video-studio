@@ -84,7 +84,7 @@
      { "id": "eud3", "type": "line", "repeat": 5, "x1": "1.41+0.74*i", "y1": 3.94, "x2": "1.41+0.74*i", "y2": 4.46, "head": "end", "width": 7, "color": "deepamber", "enter": "fade", "opacity": "ramp(n,20+i,1)" },
      { "id": "edd3", "type": "line", "repeat": 5, "x1": "1.69+0.74*i", "y1": 4.46, "x2": "1.69+0.74*i", "y2": 3.94, "head": "end", "width": 7, "color": "deepamber", "enter": "fade", "opacity": "ramp(n,25+i,1)" },
      { "id": "pile", "type": "dot", "repeat": 26, "x": "1.65+0.5*mod(i,6)", "y": "0.6-0.5*floor(i/6)+0.05*sin(t*150+i*70)", "r": 0.18, "color": "amber", "stroke": "ink" },
-     { "id": "me", "type": "mascot", "x": 2.9, "y": -4.6, "size": 1.2, "looky": 1 }
+     { "id": "me", "type": "mascot", "x": 2.9, "y": -5, "size": 1.2, "looky": 1 }
     ],
     "do": [
      { "cue": "electrons", "pulse": ["pile"] },
