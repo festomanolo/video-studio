@@ -126,3 +126,46 @@
         "crowd": {
           "act": "run",
           "count": 28,
+          "face": "right",
+          "hold": "spear",
+          "holdShare": 0.5,
+          "look": "guard"
+        },
+        "era": "medieval",
+        "set": "street",
+        "shots": [
+          {
+            "cam": "track",
+            "focus": "t"
+          },
+          {
+            "cam": "close",
+            "cue": "mpigo",
+            "do": {
+              "p": "scared"
+            },
+            "focus": "p"
+          },
+          {
+            "cam": "top",
+            "cue": "onyo"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, mwaka 1307, tarehe 13 Oktoba. Mfalme Philip wa Nne akatoa amri.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "g",
+            "hold": "scroll",
+            "id": "k",
+            "look": "king",
