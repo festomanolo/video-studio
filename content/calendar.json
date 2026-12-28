@@ -3824,6 +3824,81 @@
       "slot": "20:30",
       "status": "planned",
       "topic": "Siti binti Saad mama wa taarab"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-04",
+      "facts": "When water boils in an electric kettle, hot steam travels down a small tube to the base. There it hits a bimetallic strip, made of two different metals bonded together. When heated, one metal expands more than the other, so the strip suddenly bends and flicks the power switch off with a click. Bill Russell and Peter Hobbs introduced the first fully automatic electric kettle using this idea in 1955.",
+      "format": "how it works",
+      "hook": "Your electric kettle has no computer chip, yet it knows when water boils.",
+      "id": "c0218",
+      "planned": true,
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "How an electric kettle knows when to switch off"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-04",
+      "facts": "In 1971, programmer Ray Tomlinson was working at the engineering firm BBN in Cambridge, Massachusetts. He sent the first network email across ARPANET, an early forerunner of the internet, between two computers sitting side by side in the same room. He picked the at sign (@) from his keyboard to separate a person's name from the computer's name, because it was not used in people's names. Tomlinson later said he forgot the exact test text, likely random keyboard letters such as QWERTYUIOP. Inspiring idea: small experiments in one room can connect the whole planet.",
+      "format": "history of tech",
+      "hook": "The very first email only travelled a few feet.",
+      "id": "c0219",
+      "planned": true,
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "The first email went to the computer right next door"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-05",
+      "facts": "Search engines send automated programs called web crawlers to read public web pages ahead of time. They organise the words and links they find into a huge index, much like the index at the back of a textbook. When you type a question, the search engine checks its index rather than visiting billions of live websites on the spot, then ranks the most relevant pages in a fraction of a second. That is why brand-new pages may take a little while to appear in search results.",
+      "format": "how it works",
+      "hook": "A search engine does not search the live internet when you press enter.",
+      "id": "c0220",
+      "planned": true,
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "How a search engine answers in a fraction of a second"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-05",
+      "facts": "During Apollo 11 in July 1969, and later Apollo 14 and 15, astronauts placed special mirror panels called retroreflectors on the Moon; Soviet uncrewed rovers carried reflectors too. Observatories on Earth fire laser pulses at them, and the round trip takes about 2.5 seconds. Out of trillions of light particles sent in a pulse, only a handful bounce back to the telescope. By timing that trip over decades, scientists measured that the Moon is slowly moving away from Earth by about 3.8 centimetres every year. Inspiring idea: careful tools built well can keep teaching us for generations.",
+      "format": "mind-blowing scale",
+      "hook": "Scientists still fire lasers at mirrors astronauts left on the Moon.",
+      "id": "c0221",
+      "planned": true,
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "The mirrors on the Moon we still shoot with lasers"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-06",
+      "facts": "A photoelectric smoke detector has a dark inner chamber with a small light beam aimed straight past a light sensor, so normally the sensor sees darkness. When smoke drifts into the chamber, tiny smoke particles bounce and scatter some of that light in all directions. Part of the scattered light hits the sensor, which immediately triggers the loud alarm. Everyday analogy: dust floating through a sunbeam in a dark room makes the beam suddenly visible.",
+      "format": "how it works",
+      "hook": "Inside many smoke alarms, a tiny light beam is trying to miss a sensor.",
+      "id": "c0222",
+      "planned": true,
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "How a smoke detector spots smoke in the dark"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-06",
+      "facts": "Traditional communication satellites orbit at about 35,786 kilometres above the equator, so they hover over one spot on Earth, but radio signals take a noticeable fraction of a second to make the round trip. Newer internet satellites fly in low Earth orbit, only a few hundred kilometres up, cutting signal travel time dramatically so video calls feel smooth. Because they are closer, each satellite sees a smaller patch of ground and moves across the sky fast, so networks need thousands of satellites handing off the signal. This helps reach remote villages, islands and ships where burying cables is hard. Inspiring idea: changing your distance from a problem can change what becomes possible.",
+      "format": "future",
+      "hook": "Moving satellites much closer to Earth changed how fast space internet feels.",
+      "id": "c0223",
+      "planned": true,
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "Low-orbit satellites: internet from much closer to Earth"
+    },
+    {
+      "channel": "tech",
     }
   ],
   "next": 218
