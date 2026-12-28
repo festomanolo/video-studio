@@ -3019,6 +3019,8 @@
     {
       "channel": "tech",
       "date": "2026-12-31",
+      "engine": "studio",
+      "error": null,
       "facts": "A quartz watch has a tiny piece of quartz crystal, usually shaped like a tuning fork. When the battery gives it electricity, it vibrates 32,768 times every second. A small chip counts the vibrations and, by halving the number 15 times, gets exactly one pulse per second. That pulse moves the hands or changes the digits. Timely link: tonight many people will count down the last seconds of the year.",
       "format": "how it works",
       "hook": "Inside a cheap watch, a crystal shakes thousands of times a second.",
