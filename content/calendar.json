@@ -2815,6 +2815,8 @@
     {
       "channel": "street",
       "date": "2026-12-31",
+      "engine": "studio",
+      "error": null,
       "facts": "Kilwa, an island off southern Tanzania, was a rich trading city that struck its own coins. In 1944 Maurie Isenberg, an Australian radar operator, found a few old coins on a beach in the Wessel Islands of northern Australia; some were later identified as Kilwa coins, hundreds of years old. Dutch coins were found with them. A 2013 expedition found no more. Portugal seized Kilwa in 1505.",
       "format": "nadharia",
       "hook": "Sarafu za Kilwa zilikutwa Australia. Zilifikaje huko?",
