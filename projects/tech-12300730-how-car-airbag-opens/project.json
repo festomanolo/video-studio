@@ -202,3 +202,23 @@
           }
         },
         {
+          "say": "Airbag nyingi hutengeneza gesi kwa mmenyuko wa haraka wa kemikali; nyingine hutumia gesi iliyohifadhiwa.",
+          "visual": {
+            "items": [
+              {
+                "cue": "hutengeneza",
+                "icon": "⚡",
+                "text": "Nyingi: kemikali ya haraka hutengeneza gesi"
+              },
+              {
+                "cue": "nyingine",
+                "icon": "💨",
+                "text": "Nyingine: hutumia gesi iliyohifadhiwa"
+              }
+            ],
+            "title": "Gesi Inatoka Wapi?"
+          }
+        },
+        {
+          "say": "Inajaa ndani ya sehemu chache za mia za sekunde. Kisha inaanza kutoa gesi nje.",
+          "visual": {
