@@ -212,3 +212,46 @@
             "cam": "crane"
           },
           {
+            "cam": "low",
+            "cue": "Mfalme",
+            "focus": "k"
+          },
+          {
+            "cam": "medium",
+            "cue": "amri",
+            "focus": "g"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Siri ilikuwa moja: Philip alidaiwa madeni makubwa na Templar. Ukivunja shirika, deni linaisha.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.75,
+              0
+            ],
+            "face": "t",
+            "id": "k",
+            "look": "king",
+            "mood": "smug"
+          },
+          {
+            "act": "give",
+            "at": [
+              0.85,
+              0
+            ],
+            "face": "k",
+            "hold": "scroll",
+            "id": "t",
+            "look": "templar"
+          }
+        ],
+        "era": "medieval",
+        "label": "Madeni ya mfalme",
