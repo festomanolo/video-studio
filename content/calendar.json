@@ -2920,7 +2920,7 @@
       "format": "how it works",
       "hook": "Every song from your speaker is just something shaking.",
       "id": "c0150",
-      "interrupts": 1,
+      "interrupts": 2,
       "job": "j1a2bc0696d0",
       "manual": true,
       "planned": true,
