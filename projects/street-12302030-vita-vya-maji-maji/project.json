@@ -309,3 +309,48 @@
             "mood": {
               "w": "happy"
             }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wiki chache tu baadaye, tarehe nne Agosti 1905, Wajerumani walimnyonga Kinjikitile. Walidhani vita vimekwisha.",
+      "visual": {
+        "cast": [
+          {
+            "act": "pray",
+            "at": [
+              -0.75,
+              0.1
+            ],
+            "face": "o",
+            "id": "e",
+            "look": "elder",
+            "mood": "sad"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.8,
+              -0.1
+            ],
+            "face": "e",
+            "id": "o",
+            "look": "officer",
+            "mood": "smug"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 24,
+          "mood": "sad"
+        },
+        "era": "africa",
+        "label": "4 Agosti 1905",
+        "set": "field",
+        "shots": [
+          {
+            "cam": "pull",
+            "focus": "e"
