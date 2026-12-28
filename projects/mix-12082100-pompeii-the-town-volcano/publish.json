@@ -45,7 +45,77 @@
       "kind": "schedule",
       "local": "10:00 local, weekend",
       "platform": "youtube",
-      "status": "error"
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmy768mfw0002tlv75lzy3xdd"
+        }
+      ],
+      "scheduledAt": 1798455952.856135,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "pompeii",
+            "value": "pompeii"
+          },
+          {
+            "label": "mount vesuvius",
+            "value": "mount vesuvius"
+          },
+          {
+            "label": "ad 79 eruption",
+            "value": "ad 79 eruption"
+          },
+          {
+            "label": "herculaneum",
+            "value": "herculaneum"
+          },
+          {
+            "label": "pliny the younger",
+            "value": "pliny the younger"
+          },
+          {
+            "label": "pompeii plaster casts",
+            "value": "pompeii plaster casts"
+          },
+          {
+            "label": "giuseppe fiorelli",
+            "value": "giuseppe fiorelli"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "vesuvius",
+            "value": "vesuvius"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "ancientrome",
+            "value": "ancientrome"
+          },
+          {
+            "label": "archaeology",
+            "value": "archaeology"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Pompeii: The Town a Volcano Kept for 1,700 Years #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
     }
   }
 }
