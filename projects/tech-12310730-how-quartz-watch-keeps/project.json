@@ -195,3 +195,36 @@
             ],
             "title": "Kila Sekunde Ina Thamani"
           }
+        },
+        {
+          "say": "Ni kipande kidogo cha fuwele ya quartz, kwa kawaida chenye umbo kama uma wa muziki.",
+          "visual": {
+            "kicker": "NDANI YA SAA YAKO",
+            "subtitle": "Kwa kawaida ina umbo la uma wa muziki",
+            "title": "Fuwele Ndogo Ya Quartz"
+          }
+        },
+        {
+          "say": "Betri inapoipa umeme, hutikisika mara elfu thelathini na mbili, mia saba sitini na nane kila sekunde.",
+          "visual": {
+            "label": "mitikisiko kila sekunde",
+            "sub": "Inapopata umeme kutoka kwenye betri"
+          }
+        },
+        {
+          "say": "Fikiria mapigo ya moyo yaliyo sawa, ila ya haraka mno. Unayapunguzaje kasi?",
+          "visual": {
+            "kicker": "MWENDO ULIO SAWA",
+            "subtitle": "Mapigo tulivu yanayohitaji kupunguzwa kasi",
+            "title": "Haraka Mno Kuonyesha"
+          }
+        },
+        {
+          "say": "Chipu ndogo huhesabu mitikisiko, na kugawa idadi hiyo nusu mara kumi na tano hadi pigo moja kamili kwa sekunde.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Chipu",
+                "id": "count",
+                "label": "Chipu Ndogo",
+                "sub": "inahesabu mitikisiko 32,768"
