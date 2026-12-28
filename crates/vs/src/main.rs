@@ -176,6 +176,12 @@ enum Cmd {
     },
     /// Health report (JSON) of production and publishing, for a supervising agent
     Status,
+    /// The standalone supervisor: agy watches production and AutoPost, and the services are restarted if down
+    Supervise {
+        /// check once now and exit
+        #[arg(long)]
+        once: bool,
+    },
     /// File every finished video under output/festomanolo (own voice + avatar) or output/general
     Shelve,
     /// Upload the rendered video to AutoPost as a draft (or --when now / ISO date)
