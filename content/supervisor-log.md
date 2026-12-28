@@ -22,3 +22,4 @@
   - RETRY mix-12092100-1816-the-year-without: done
 
 ## 2026-12-28 19:05
+- **healthy**: AutoPost is reachable (`keyConfigured: true`, 0 recent errors, 31 scheduled ahead) and all 143 publish entries are `done`, including both retried uploads from 14:04 (`mix-12082100-pompeii-the-town-volcano` and `mix-12092100-1816-the-year-without`).
