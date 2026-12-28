@@ -298,3 +298,46 @@
               "k": "laugh",
               "t": "scared"
             },
+            "mood": {
+              "k": "smug",
+              "t": "scared"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo mambo yalibadilika: waliwashtaki kwa uzushi, na wengi walikiri kwa mateso.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.8,
+              0
+            ],
+            "face": "t",
+            "hold": "scroll",
+            "id": "b",
+            "look": "bishop"
+          },
+          {
+            "act": "kneel",
+            "at": [
+              0.8,
+              0
+            ],
+            "face": "b",
+            "id": "t",
+            "look": "templar",
+            "mood": "sad"
+          }
+        ],
+        "era": "medieval",
+        "label": "Mashtaka ya uzushi",
+        "props": [
+          {
+            "at": [
+              0,
