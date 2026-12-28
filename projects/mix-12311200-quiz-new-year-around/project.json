@@ -86,7 +86,25 @@
       "visual": {
         "answer": 1,
         "countdown": 3,
-  "caption": "Five New Year traditions around the world — from 12 grapes at midnight to 108 temple bells. How many out of five did you get right? #newyeartrivia #newyeartraditions #worldquiz #triviachallenge #newyearseve",
+        "options": [
+          "March",
+          "January",
+          "June",
+          "August"
+        ],
+        "question": "Which month is named after two-faced Roman god Janus?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Did you score five for five? Comment your score and test a friend before midnight.",
+      "visual": {
+        "cta": "Comment your score 👇",
+        "title": "HOW MANY OUT OF 5?",
+        "type": "outro"
+      }
+    }
+  ],
   "social": {
     "hook": "Where do people race to eat 12 grapes at midnight, and where do temple bells ring 108 times?",
     "caption": "Test yourself on five New Year traditions from around the world — from Times Square to Auld Lang Syne and a two-faced Roman god.\nHow many out of five did you get right?",
