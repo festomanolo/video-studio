@@ -600,3 +600,57 @@
         },
         "era": "modern",
         "label": "Closed, 1963",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -0.8
+            ],
+            "id": "cave_lantern",
+            "kind": "lantern",
+            "size": 0.9
+          }
+        ],
+        "set": "cave",
+        "shots": [
+          {
+            "cam": "top"
+          },
+          {
+            "cam": "close",
+            "cue": "damaging",
+            "do": {
+              "sci": "scared"
+            },
+            "focus": "sci",
+            "shake": true
+          },
+          {
+            "cam": "medium",
+            "cue": "closing",
+            "do": {
+              "caretaker": "point",
+              "sci": "think"
+            },
+            "focus": "caretaker",
+            "mood": {
+              "caretaker": "angry"
+            }
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "So a copy of part of the cave, Lascaux Two, opened in 1983.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.7,
+              0.15
+            ],
+            "face": "right",
+            "hold": "hammer",
