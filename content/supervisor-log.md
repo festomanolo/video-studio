@@ -16,3 +16,5 @@
 - **healthy**: Calendar production is ahead of schedule with 143 `ready` (covering every slot through 2026-12-29 except `c0070`), 1 `making` (`c0166`, 2026-12-30), and 0 `planned` items dated before today (2026-12-28).
 - **fixed**: Scheduling `RESET c0070` (2026-12-12, "Why dark mode saves battery on some phones", 1 try, not previously reset, script already written) after a single `"production failed — see the log above"` failure.
 - **fixed**: Scheduling `RETRY` for the 2 `failed` AutoPost uploads (`mix-12082100-pompeii-the-town-volcano` and `mix-12092100-1816-the-year-without`), which capped at 12 attempts during earlier `Broken pipe (os error 32)` errors while AutoPost is now reachable.
+- **needs a human**: `c0070` is past-dated (2026-12-12), and if either `c0070` or the two `Broken pipe` uploads fail again after retry (e.g., upload size/timeout on `127.0.0.1:3000/public/v1/upload`), inspect the job and AutoPost logs; also watch disk space as `/Volumes/MacX` is at 92% capacity (16 GiB free).
+  - RESET c0070: done
