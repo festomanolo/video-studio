@@ -87,3 +87,47 @@
     {
       "say": "Wajerumani walikuwa na risasi. Maji yangewapa vipi watu ujasiri wa kusimama dhidi yao?",
       "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.85,
+              0
+            ],
+            "face": "w",
+            "id": "o",
+            "look": "officer",
+            "mood": "smug"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.85,
+              0.2
+            ],
+            "face": "o",
+            "hold": "spear",
+            "id": "w",
+            "look": "warrior",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "idle",
+          "count": 26,
+          "face": "right",
+          "look": "askari"
+        },
+        "photo": {
+          "caption": "Picha: Gavana wa Ujerumani, Gustav Adolf von Götzen",
+          "commons": "File:Gustav Adolf von Götzen.jpg",
+          "cue": "walikuwa",
+          "secs": 2.8
+        },
+        "props": [
+          {
+            "at": [
+              -1.1,
+              -1.2
+            ],
+            "kind": "cannon"
