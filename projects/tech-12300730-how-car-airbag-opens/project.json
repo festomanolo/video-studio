@@ -79,3 +79,24 @@
     {
       "say": "It fills in a few hundredths of a second. Then it lets gas out.",
       "visual": {
+        "kicker": "FASTER THAN A BLINK",
+        "preset": "cubes",
+        "subtitle": "Fills in a flash, then lets gas out",
+        "title": "A Few Hundredths of a Second",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Why? A sealed balloon bounces you back. Holes let gas escape to cushion you.",
+      "visual": {
+        "bgQuery": "inflated balloon",
+        "kicker": "WHY THE HOLES MATTER",
+        "subtitle": "Gas escapes through holes to soften the stop",
+        "title": "Cushion, Never Bounce",
+        "type": "title"
+      }
+    },
+    {
+      "say": "An airbag works with your seatbelt, never replacing it. You need both.",
+      "visual": {
+        "bgQuery": "car seatbelt",
