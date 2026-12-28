@@ -2961,6 +2961,7 @@
       "topic": "Solar sails: spaceships pushed by sunlight"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-30",
       "engine": "studio",
