@@ -3164,7 +3164,7 @@
       "channel": "mix",
       "date": "2026-12-30",
       "engine": "studio",
-      "error": "could not start `antigravity` (is Antigravity installed and on PATH?): No such file or directory (os error 2)",
+      "error": null,
       "facts": "Write 5 or 6 fresh, original, kind jokes about rain, wind, clouds, umbrellas and weather forecasts. No jokes about disasters. No facts needed.",
       "format": "jokes",
       "hook": "I told the cloud a secret. It leaked by lunchtime.",
