@@ -110,3 +110,19 @@
   {
    "say": "Now walk one year. One extra note! One thousand shillings.",
    "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "walk", "set": { "yr": 1 }, "until": "year", "card": "" },
+     { "cue": "extra", "hide": ["pick"], "set": { "me.mood": "happy" }, "pulse": ["me"] }
+    ],
+    "objects": [
+     { "id": "in", "type": "rect", "repeat": "max(0,ceil(yr*r/10-0.001))", "x": "mix(2.6,-2.6,clamp(2*j-1,0,1))", "y": "mix(-2.6,3.4,clamp(2*j,0,1))+0.6*i", "w": 2.4, "h": "0.6*clamp(yr*r/10-i,0,1)", "align": "bottom", "fill": "amber" },
+     { "id": "it", "type": "label", "repeat": "floor(yr*r/10+0.001)", "x": "mix(2.6,-2.6,clamp(2*j-1,0,1))", "y": "mix(-2.6,3.4,clamp(2*j,0,1))+0.3+0.6*i", "text": "1,000", "style": "plain", "size": 0.38 },
+     { "id": "val", "type": "label", "x": 2.6, "y": "-2.1+0.06*yr*r", "text": "{{floor(round(yr*round(r))/10)}},{{mod(round(yr*round(r)),10)}}00", "cue": "one#3", "color": "amber", "size": 0.7 }
+    ]
+   }
+  },
+  {
+   "say": "Walk on to year three. Every year adds the same: one more note. Three thousand!",
+   "visual": {
+    "type": "lesson",
