@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "c1308cf5-3795-4570-9583-4838529a1695",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/6f9yyjr6Mc.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "6f64366d-cc05-40ec-aeb3-489610b13d32",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/h97xBrcJeG.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798455664.175543,
+  "queuedAt": 1798455562.835223,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "Every song from your speaker is just something shaking. So what is doing the shaking?\n\nA changing electric signal and a magnet move a coil and cone, and the cone pushes air into sound. What song would you play first on a great speaker?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#speaker #howitworks #soundscience #everydaytech #EverydayTechMagic\n\nCredits:\nimage \"Voicecoil of large speaker\" by Peter Hebels (Public domain) https://commons.wikimedia.org/wiki/File:Voicecoil_of_large_speaker.jpg\nimage \"Shaping bell for loudspeaker\" by libraryofcongress (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6981496/shaping-bell-for-loudspeaker\nimage \"Rice Kellogg loudspeaker 2\" by Chester W. Rice, Edward W. Kellogg (Public domain) https://commons.wikimedia.org/wiki/File:Rice_Kellogg_loudspeaker_2.jpg\nimage \"SLNSW 44011 Radio speaker showing magnet\" by Sam Hood (Public domain) https://commons.wikimedia.org/wiki/File:SLNSW_44011_Radio_speaker_showing_magnet.jpg\nimage \"Fan, hand screen (AM 285-1)\" by unknown (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Fan,_hand_screen_(AM_285-1).jpg\nimage \"Professional equalizer from dbx for 19 inch rack\" by mytdx 4 (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Professional_equalizer_from_dbx_for_19_inch_rack.jpg\nimage \"Journal des Dames et des\" by rijksmuseum (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/13747931/image-paper-cartoon-face\nimage \"Music listener\" by Kashirin Nickolai (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Music_listener.jpg",
+      "channel": "_festomanolo",
+      "date": "2026-12-29T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmy762flf0000tlv7xm9dju5l"
+        }
+      ],
+      "scheduledAt": 1798455664.175163,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
