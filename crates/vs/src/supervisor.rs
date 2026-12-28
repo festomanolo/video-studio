@@ -1,5 +1,5 @@
-//! Supervisor: Google's Antigravity CLI (`agy`) watches the two automations (nightly video production and AutoPost
-//! publishing), fixes what it is allowed to fix, and writes a report. Not Claude: this runs inside `vs gui`.
+//! Supervisor: Google's Antigravity CLI (`agy`) watches video production and AutoPost publishing. It runs on its own
+//! (`vs supervise`, LaunchAgent `com.videostudio.supervisor`), so it keeps watching when `vs gui` is down.
 //!
 //! Runs at the times in `content/supervisor.json` (default 07:00 and 19:00, audience-local) and, because it checks
 //! "was the latest slot missed?", also shortly after the Mac starts up again when a slot passed while it was off.
