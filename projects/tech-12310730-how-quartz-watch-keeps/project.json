@@ -129,3 +129,36 @@
     {
       "say": "A tiny crystal keeps us on time. Follow for the magic hiding in your everyday tech.",
       "visual": {
+        "bgQuery": "gold wristwatch",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "A Tiny Crystal Keeps Us on Time",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "A tiny quartz crystal shaped like a tuning fork vibrates when the battery powers it.\nA small chip counts those shakes and halves the number 15 times to make one pulse every second.\nDo you prefer a watch with hands or digital numbers?",
+    "card": {
+      "bottom": "A small chip halves it 15 times to get one exact pulse per second.",
+      "top": "Inside a cheap watch, a crystal shakes 32,768 times a second"
+    },
+    "hashtags": [
+      "#quartzwatch",
+      "#howitworks",
+      "#watchmaking",
+      "#horology",
+      "#everydaytech"
+    ],
+    "hook": "Inside a cheap watch, a crystal shakes 32,768 times a second. How does that become one tick?",
+    "ytDescription": "Inside a quartz watch, battery power makes a tiny tuning-fork crystal vibrate 32,768 times every second, and a small chip halves that count 15 times to create one pulse per second. That single pulse moves the hands or changes the digits right on time. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "how a quartz watch works",
+      "quartz crystal watch",
+      "32768 vibrations",
+      "how watches keep time",
+      "how it works",
+      "everyday tech"
+    ],
+    "ytTitle": "Why a Cheap Watch Has a Crystal Shaking 32,768 Times a Second"
+  },
+  "style": "glow",
