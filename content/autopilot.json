@@ -1,5 +1,5 @@
 {
-  "agent": "claude",
+  "agent": "antigravity",
   "enabled": true,
   "end": "09:00",
   "minutes": {
