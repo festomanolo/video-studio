@@ -30,3 +30,4 @@
 ## 2026-12-29 01:05
 - **healthy**: AutoPost is reachable (`keyConfigured: true`, 0 recent errors, 32 scheduled ahead) and all 147 publish entries are `done`.
 - **healthy**: Calendar production has 0 failed items, 149 `ready` (all `tech`, `mix`, and `street` slots covered through `2026-12-30` except `c0070`), and 2 actively `making` for `2026-12-31` (`c0154` and `c0168`).
+- **healthy**: `/Volumes/MacX` has 15 GiB free (92% used, down from 16 GiB at 19:05), above the 8 GB threshold though worth monitoring as production continues.
