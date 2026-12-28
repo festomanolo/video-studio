@@ -2984,6 +2984,8 @@
     {
       "channel": "tech",
       "date": "2026-12-30",
+      "engine": "studio",
+      "error": null,
       "facts": "The Large Hadron Collider is at CERN, near Geneva, under the border of France and Switzerland. It is a ring 27 kilometres around, in a tunnel about 100 metres underground. It first started in 2008. It speeds up protons, tiny parts of atoms, to almost the speed of light, so each one goes around the ring more than 11,000 times every second. Then it makes them collide so scientists can study what comes out. Its main magnets are kept at about minus 271 degrees Celsius, slightly colder than empty outer space. On 4 July 2012 CERN announced the discovery of a particle later confirmed to be a Higgs boson, an idea proposed in 1964. Inspiring idea: some questions are so big that thousands of people from many countries answer them together.",
       "format": "mind-blowing scale",
       "hook": "The biggest machine of its kind studies the smallest things we know.",
