@@ -49,7 +49,24 @@
         ],
         "question": "Where does a giant ball come down in Times Square?",
         "type": "quiz"
-  "backgroundQuery": "fireworks night sky",
+      }
+    },
+    {
+      "say": "The song Auld Lang Syne links to poet Robert Burns. Which country was he from?",
+      "visual": {
+        "answer": 0,
+        "countdown": 3,
+        "options": [
+          "Scotland",
+          "Italy",
+          "Mexico",
+          "India"
+        ],
+        "question": "Poet Robert Burns of Auld Lang Syne was from where?",
+        "type": "quiz"
+      }
+    },
+    {
   "caption": "Five New Year traditions around the world — from 12 grapes at midnight to 108 temple bells. How many out of five did you get right? #newyeartrivia #newyeartraditions #worldquiz #triviachallenge #newyearseve",
   "social": {
     "hook": "Where do people race to eat 12 grapes at midnight, and where do temple bells ring 108 times?",
