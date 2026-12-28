@@ -100,3 +100,23 @@
       "say": "An airbag works with your seatbelt, never replacing it. You need both.",
       "visual": {
         "bgQuery": "car seatbelt",
+        "items": [
+          {
+            "cue": "airbag",
+            "icon": "🛡️",
+            "text": "Airbag cushions the stop"
+          },
+          {
+            "cue": "seatbelt",
+            "icon": "🔒",
+            "text": "Works together with your seatbelt"
+          },
+          {
+            "cue": "both",
+            "icon": "🤝",
+            "text": "Never replaces it: you need both"
+          }
+        ],
+        "title": "Built As a Team",
+        "type": "bullets"
+      }
