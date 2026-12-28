@@ -125,7 +125,7 @@
      ],
      "objects": [
       { "id": "w3", "type": "label", "cue": "drop", "x": -1.5, "y": 3.55, "text": "3", "color": "softblue", "size": 0.75 },
-      { "id": "h3", "type": "label", "cue": "minus", "x": 0.75, "y": 2, "text": "−3", "color": "coral", "size": 0.75 }
+      { "id": "h3", "type": "label", "cue": "minus", "x": 0.75, "y": 2, "text": "−3", "style": "plain", "color": "coral", "size": 0.75 }
      ] } },
   { "say": "And a flat path? Four across, and you go up zero. Its gradient is zero.",
     "visual": { "type": "lesson", "card": "",
