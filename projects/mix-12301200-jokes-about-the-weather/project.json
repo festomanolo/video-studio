@@ -120,27 +120,7 @@
   "style": "glow",
   "theme": "blueprint",
   "voice": {
-      "hold": 1.0,
-      "say": "How does rain know you wore clean shoes? It never knocks. It just drops in.",
-      "visual": {
-        "type": "fact",
-        "label": "RAIN",
-        "text": "Never knocks. Just drops in. 🌧️",
-        "imageQuery": "rain puddle street",
-        "fx": [
-          {
-            "name": "rain",
-            "opacity": 0.55
-          }
-        ]
-      }
-    },
-    {
-      "hold": 1.0,
-      "say": "Once I got home, the sun came out, acting like it never met those clouds.",
-      "visual": {
-        "type": "fact",
-        "label": "SUNSHINE",
+    "engine": "kokoro",
         "text": "Acting like it never met the clouds ☀️",
         "imageQuery": "sunny blue sky",
         "fx": [
