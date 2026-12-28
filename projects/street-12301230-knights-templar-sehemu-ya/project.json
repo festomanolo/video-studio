@@ -255,3 +255,46 @@
         ],
         "era": "medieval",
         "label": "Madeni ya mfalme",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "id": "dhahabu",
+            "kind": "gold",
+            "y": 0.85
+          },
+          {
+            "at": [
+              -1.5,
+              -1.1
+            ],
+            "kind": "chest"
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "dhahabu"
+          },
+          {
+            "cam": "close",
+            "cue": "Philip",
+            "focus": "k"
+          },
+          {
+            "cam": "medium",
+            "cue": "Ukivunja",
+            "do": {
+              "k": "laugh",
+              "t": "scared"
+            },
