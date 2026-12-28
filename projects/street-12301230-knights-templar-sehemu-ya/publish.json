@@ -9,3 +9,15 @@
   "publishedAt": 1798475180.719992,
   "queuedAt": 1798475095.32827,
   "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Asubuhi moja mwaka 1307, mfalme aliwakamata Templar kote Ufaransa. Kwa nini hasa?\n\nMfalme Philip wa Nne alidaiwa madeni makubwa na Knights Templar. Tarehe 13 Oktoba 1307 aliwakamata kote Ufaransa, na mwaka 1312 Papa Clement wa Tano akalifuta shirika hilo. Wewe unadhani Ijumaa tarehe 13 ni nuksi kweli au ni simulizi tu?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#KnightsTemplar #IjumaaTarehe13 #historia #Ufaransa #Tanzania\n\nCredits:\nmusic \"Dark Strings Music 01\" by Magmi.Soundtracks (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/Magmi.Soundtracks/sounds/448216\nimage \"Philip IV, King of France 1285-1314\" by Anonymous, original uploader https://en.wikipedia.org/wiki/User:Michaelsanders (Public domain) https://commons.wikimedia.org/wiki/File:Philip_IV,_King_of_France_1285-1314.jpg\nimage \"Clemens V. Clemente V, papa. Got Bertrand de\" by Oleografia Panigati e Meneghini Milano (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Clemens_V._Clemente_V,_papa._Got_Bertrand_de.jpg\nimage \"Rois maudits, pont neuf (10648321933)\" by Jeanne Menjoulet from Paris, France (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Rois_maudits,_pont_neuf_(10648321933).jpg\nimage \"Ruins of Templar Church, Western Heights, Dover - panoramio\" by Adrian Farwell (CC BY 3.0, https://creativecommons.org/licenses/by/3.0) https://commons.wikimedia.org/wiki/File:Ruins_of_Templar_Church,_Western_Heights,_Dover_-_panoramio.jpg",
+      "channel": "the.citystreet",
+      "date": "2026-12-30T09:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
