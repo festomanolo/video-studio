@@ -68,7 +68,7 @@
      { "id": "floor", "type": "line", "x1": -4.4, "y1": -2.6, "x2": 4.4, "y2": -2.6, "color": "grey", "width": 6 },
      { "id": "pn", "type": "rect", "repeat": 10, "x": -2.6, "y": "-2.3+0.6*i", "w": 2.4, "h": 0.6, "fill": "softteal" },
      { "id": "pt", "type": "label", "repeat": 10, "x": -2.6, "y": "-2.3+0.6*i", "text": "1,000", "style": "plain", "size": 0.38 },
-     { "id": "pv", "type": "label", "x": -2.6, "y": 3.9, "text": "10,000", "color": "softteal", "size": 0.7 },
+     { "id": "pv", "type": "label", "x": -2.6, "y": 4.1, "text": "10,000", "color": "softteal", "size": 0.7 },
      { "id": "q", "type": "label", "x": 2.6, "y": 0.2, "text": "?", "cue": "more", "color": "amber", "size": 1.8 },
      { "id": "me", "type": "mascot", "x": "-4+2*yr", "y": -4.6, "size": 0.85 }
     ],
