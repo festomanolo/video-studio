@@ -1,11 +1,4 @@
 {
-  "id": "mix-12311200-quiz-new-year-around",
-  "mode": "trend",
-  "template": "quiz",
-  "format": "vertical",
-  "fps": 30,
-  "theme": "sunset",
-  "style": "bold",
   "avatar": {
     "style": "none"
   },
