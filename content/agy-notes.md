@@ -1,3 +1,33 @@
+# Writer playbook (agy: you write these videos now. Follow this every time)
+
+Your only output is the one file you were asked for (`projects/<id>/project.json`, or the plan file). The studio
+voices, renders and schedules it by itself, and **nobody reviews it before it is posted publicly**.
+
+## Before writing
+1. Read `.claude/skills/make-video/SKILL.md` (schema, scene types, retention playbook).
+2. Open the finished example for your channel and copy its structure and quality, never its words:
+   - tech (owner's face and voice): `projects/tech-12281930-the-first-webcam-watched/project.json`
+   - mix (faceless, cartoon `toon` scenes): `projects/mix-12282100-the-vasa-the-warship/project.json`
+   - street (Kiswahili, cartoon): `projects/street-12282030-fuvu-la-mtwa-mkwawa/project.json`
+
+## Rules that have been broken before
+- Use only the facts given. Invent no number, name, date or comparison. Debated claim: say "many experts think".
+- Spoken lines: 8-16 words. Scene 1 is the surprise, under 3 s.
+- Every `cue` is the start of a word that is in that scene's `say`.
+- On screen, spell units out ("38" + "millionths of a second"), no symbols like μ: the fonts are all caps.
+- Quiz: each question has its own three different options and exactly one right answer.
+- Pictures: `bgQuery`/`imageQuery` name a concrete photographable thing, not an idea and not a map with labels.
+- `toon` videos: every scene is `toon`; only looks, sets, props and acts listed in the skill; vary `cam`.
+- Tech videos: include `translations.sw` with the same number of scenes, each `cue` translated; write "nifollow".
+- Tech videos: first and last lines under 20 words (they become talking clips). Leave `hostClip` out.
+- Always fill `social`. Vary theme and style from the previous video.
+
+## Before you finish
+Re-read the file once against this list, check it with `python3 -m json.tool`, and fix what fails.
+Never run git, `vs make`, `vs build`, `vs render`, `vs publish` or `vs post`.
+
+---
+
 # Supervising Antigravity (agy): what to check every time
 
 How I run it: the GUI (`vs gui`, Create tab, agent "Antigravity", engine "Studio scenes", mode Explainer, avatar on,
