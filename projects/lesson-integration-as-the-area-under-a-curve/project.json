@@ -268,3 +268,58 @@
      { "cue": "Plus", "card": "[coral:−2] + [deepamber:2]" },
      { "cue": "zero", "card": "[coral:−2] + [deepamber:2] = 0", "pulse": ["val", "me"] },
      { "cue": "real", "card": "real area", "set": { "me.mood": "think", "mn.text": "2" } },
+     { "cue": "Two#2", "card": "real area: [coral:2] + [deepamber:2]", "pulse": ["mn", "pl"] },
+     { "cue": "four#2", "card": "real area: [coral:2] + [deepamber:2] = 4", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+    ]
+   }
+  },
+  {
+   "say": "A car speeds up, then slows down. The area under its speed graph is how far it went.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "",
+    "vars": { "b": 0 },
+    "objects": [
+     {
+      "id": "region", "type": "poly", "fill": "softamber", "color": "amber", "width": 4, "z": 0,
+      "points": [
+       ["7.4*b-3.8", "0*b-1.6"], ["0*b-3.8", "0*b-1.6"],
+       ["7.4*b*1/16-3.8", "14.4*(b*1/16)*(1-b*1/16)-1.6"], ["7.4*b*2/16-3.8", "14.4*(b*2/16)*(1-b*2/16)-1.6"], ["7.4*b*3/16-3.8", "14.4*(b*3/16)*(1-b*3/16)-1.6"], ["7.4*b*4/16-3.8", "14.4*(b*4/16)*(1-b*4/16)-1.6"],
+       ["7.4*b*5/16-3.8", "14.4*(b*5/16)*(1-b*5/16)-1.6"], ["7.4*b*6/16-3.8", "14.4*(b*6/16)*(1-b*6/16)-1.6"], ["7.4*b*7/16-3.8", "14.4*(b*7/16)*(1-b*7/16)-1.6"], ["7.4*b*8/16-3.8", "14.4*(b*8/16)*(1-b*8/16)-1.6"],
+       ["7.4*b*9/16-3.8", "14.4*(b*9/16)*(1-b*9/16)-1.6"], ["7.4*b*10/16-3.8", "14.4*(b*10/16)*(1-b*10/16)-1.6"], ["7.4*b*11/16-3.8", "14.4*(b*11/16)*(1-b*11/16)-1.6"], ["7.4*b*12/16-3.8", "14.4*(b*12/16)*(1-b*12/16)-1.6"],
+       ["7.4*b*13/16-3.8", "14.4*(b*13/16)*(1-b*13/16)-1.6"], ["7.4*b*14/16-3.8", "14.4*(b*14/16)*(1-b*14/16)-1.6"], ["7.4*b*15/16-3.8", "14.4*(b*15/16)*(1-b*15/16)-1.6"], ["7.4*b-3.8", "14.4*b*(1-b)-1.6"]
+      ]
+     },
+     { "id": "curve", "type": "plot", "fn": "14.4*x*(1-x)", "from": 0, "to": 1, "x0": -3.8, "y0": -1.6, "sx": 7.4, "sy": 1, "color": "blue", "width": 11, "z": 5 },
+     { "id": "ax", "type": "axes", "x": -3.8, "y": -1.6, "left": 0.3, "right": 8.4, "up": 4.5, "down": 0.3, "z": 4 },
+     { "id": "sp", "type": "label", "x": -3.7, "y": 3.35, "text": "speed", "color": "ink", "style": "plain", "size": 0.5 },
+     { "id": "ti", "type": "label", "x": 3.9, "y": -2.1, "text": "time", "color": "ink", "style": "plain", "size": 0.5 },
+     { "id": "road", "type": "line", "x1": -4.8, "y1": -4.55, "x2": 4.8, "y2": -4.55, "color": "grey", "width": 5 },
+     { "id": "gone", "type": "line", "x1": -3.8, "y1": -4.55, "x2": "7.4*(3*b^2-2*b^3)-3.8", "y2": -4.55, "color": "amber", "width": 16, "enter": "fade" },
+     { "id": "car", "type": "prop", "kind": "car", "x": "7.4*(3*b^2-2*b^3)-3.8", "y": -4.1, "size": 0.9, "z": 6 },
+     { "id": "far", "type": "label", "x": 0, "y": -2.95, "text": "how far", "color": "amber", "size": 0.6, "cue": "far", "z": 9 },
+     { "id": "me", "type": "mascot", "x": "7.4*b-3.8", "y": "14.4*b*(1-b)-1.6", "size": 0.9 }
+    ],
+    "do": [
+     { "cue": "car", "set": { "b": 1 }, "until": "far", "ease": "linear" },
+     { "cue": "area", "card": "[deepamber:area] under speed graph" },
+     { "cue": "far", "card": "[deepamber:area] = [deepamber:how far]", "set": { "me.mood": "happy" }, "pulse": ["car"] }
+    ]
+   }
+  },
+  {
+   "say": "Remember: integration adds up thin strips, to find the area under a curve.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "thin", "type": "rect", "repeat": 30, "x": "7.4*(i+0.5)/30-3.8", "y": -1.6, "w": "7.4/30", "h": "14.4*((i+0.5)/30)*(1-(i+0.5)/30)", "align": "bottom", "r": 0, "fill": "softteal", "color": "deepteal", "width": 2, "z": 2, "cue": "adds" }
+    ],
+    "do": [
+     { "cue": "integration", "card": "[deepamber:∫] = add up [deepteal:thin strips]" },
+     { "cue": "area", "hide": ["thin"], "card": "[deepamber:∫] = [deepamber:area] under the [blue:curve]", "pulse": ["me"], "sfx": "sparkle" }
+    ]
+   }
+  }
+ ]
+}
