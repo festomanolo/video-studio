@@ -556,3 +556,46 @@
             "cam": "close",
             "cue": "wanahistoria",
             "do": {
+              "w": "look"
+            },
+            "focus": "sc"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Leo yamebaki majengo na hadithi zao. Unadhani Ijumaa tarehe 13 ni nuksi au simulizi? Nifollow!",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "era": "africa",
+        "photo": {
+          "caption": "Picha: mabaki ya kanisa la zamani la Templar",
+          "commons": "File:Ruins of Templar Church, Western Heights, Dover - panoramio.jpg",
+          "cue": "majengo",
+          "secs": 2.8
+        },
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "Unadhani",
+            "focus": "s"
+          },
