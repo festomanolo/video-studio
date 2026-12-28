@@ -151,8 +151,14 @@ fn run_once(root: &Path, reason: &str) {
         };
         done.push(format!("  - {line}: {}", if worked { "done" } else { "not applied" }));
     }
-    let status = cmd.status();
+
+    let date = Command::new("date").arg("+%Y-%m-%d %H:%M").output().map(|o| String::from_utf8_lossy(&o.stdout).trim().to_string()).unwrap_or_default();
+    let body = if ok { report.join("\n") } else { format!("- **needs a human**: the supervisor got no report from agy, see {}", log.display()) };
+    let entry = format!("\n## {date}\n{body}\n{}", done.iter().map(|d| format!("{d}\n")).collect::<String>());
+    let _ = std::fs::write(root.join("content/supervisor-log.md"), format!("{past}{entry}"));
+
     let mut s = state(root);
+    s["runningSince"] = Value::Null;
     s["lastRun"] = json!(epoch);
     s["lastReason"] = json!(reason);
     s["lastOk"] = json!(status.map(|x| x.success()).unwrap_or(false));
