@@ -162,7 +162,7 @@
      { "cue": "integration", "card": "integration", "set": { "me.mood": "calm" }, "pulse": ["me"] },
      { "cue": "long", "card": "[deepamber:∫]" },
      { "cue": "sum", "card": "[deepamber:∫_0^3] [blue:x^2]", "pulse": ["ess"] },
-     { "cue": "D", "card": "[deepamber:∫_0^3] [blue:x^2] [deepteal:dx]" },
+     { "cue": "D", "show": ["st"], "card": "[deepamber:∫_0^3] [blue:x^2] [deepteal:dx]" },
      { "cue": "strip", "card": "[deepamber:∫_0^3] [blue:x^2] [deepteal:dx] = [deepamber:9]" }
     ]
    }
