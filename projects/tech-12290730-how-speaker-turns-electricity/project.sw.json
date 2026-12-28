@@ -1,0 +1,180 @@
+{
+  "caption": "Your favorite song starts with something shaking. #speaker #howitworks #soundscience #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12290730-how-speaker-turns-electricity-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "warm upbeat funk instrumental",
+    "volume": 0.07
+  },
+  "scenes": [
+    {
+      "say": "Kila wimbo kutoka kwenye spika yako ni kitu kinachotikisika tu.",
+      "visual": {
+        "bgQuery": "loudspeaker",
+        "kicker": "NDANI YA SPIKA YAKO",
+        "subtitle": "Ni nini kinaitikisa?",
+        "title": "Muziki Ni Mitikisiko Tu",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Ndani ya spika ya kawaida, koili ya waya kwenye koni hukaa karibu na sumaku.",
+      "visual": {
+        "bgQuery": "loudspeaker cone",
+        "edges": [
+          [
+            "coil",
+            "cone"
+          ]
+        ],
+        "nodes": [
+          {
+            "cue": "koili",
+            "id": "coil",
+            "label": "Koili Ya Waya",
+            "sub": "imeshikizwa kwenye koni"
+          },
+          {
+            "cue": "koni",
+            "id": "cone",
+            "label": "Koni",
+            "sub": "sehemu inayosogea"
+          },
+          {
+            "cue": "sumaku",
+            "id": "magnet",
+            "label": "Sumaku",
+            "sub": "pembeni ya koili"
+          }
+        ],
+        "title": "Sehemu Tatu Muhimu",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Wimbo wako unaingia kwenye koili kama umeme, unaobadilika mara nyingi kila sekunde.",
+      "visual": {
+        "imageQuery": "loudspeaker voice coil",
+        "kicker": "ISHARA YA UMEME",
+        "preset": "hero",
+        "subtitle": "Unabadilika mara nyingi kwa sekunde",
+        "title": "Wimbo Wa Umeme",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Kwa hiyo sumaku inaisukuma na kuivuta koili, na koni inaenda mbele na nyuma.",
+      "visual": {
+        "bgQuery": "speaker magnet",
+        "items": [
+          {
+            "cue": "inaisukuma",
+            "icon": "➡️",
+            "text": "Sumaku inasukuma koili"
+          },
+          {
+            "cue": "kuivuta",
+            "icon": "⬅️",
+            "text": "Sumaku inavuta koili"
+          },
+          {
+            "cue": "koni",
+            "icon": "🔊",
+            "text": "Koni inaenda mbele na nyuma"
+          }
+        ],
+        "title": "Sasa Inasogea",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kama feni ya mkono, koni inasukuma hewa, na mawimbi hayo ndiyo sauti unayosikia.",
+      "visual": {
+        "bgQuery": "hand fan",
+        "nodes": [
+          {
+            "cue": "koni",
+            "id": "cone",
+            "label": "Koni",
+            "sub": "kama feni ya mkono"
+          },
+          {
+            "cue": "hewa",
+            "id": "air",
+            "label": "Mawimbi Ya Hewa",
+            "sub": "yanasukumwa nje"
+          },
+          {
+            "cue": "sauti",
+            "id": "ear",
+            "label": "Masikio Yako",
+            "sub": "yanasikia sauti"
+          }
+        ],
+        "title": "Kama Feni Ya Mkono",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Ikitikisika haraka zaidi, noti inakuwa ya juu. Ikisogea mbali zaidi, sauti inakuwa kubwa.",
+      "visual": {
+        "bgQuery": "sound equalizer",
+        "items": [
+          {
+            "cue": "haraka",
+            "icon": "🎵",
+            "text": "Kutikisika haraka: noti ya juu"
+          },
+          {
+            "cue": "Ikisogea",
+            "icon": "📢",
+            "text": "Kusogea mbali: sauti kubwa"
+          }
+        ],
+        "title": "Kanuni Mbili Rahisi",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Noti ya A, inayotumika sana kurekebisha sauti za ala, hutikisika mara mia nne arobaini kila sekunde!",
+      "visual": {
+        "bgQuery": "tuning fork",
+        "label": "mitikisiko kila sekunde",
+        "sub": "Noti ya A ya kurekebisha ala",
+        "type": "stat",
+        "value": "440"
+      }
+    },
+    {
+      "say": "Mitikisiko midogo inabeba wimbo unaoupenda. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "listening to music",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Mitikisiko Inakuwa Muziki",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Umeme unaobadilika na sumaku vinasogeza koili na koni, na koni inasukuma hewa kuwa sauti.\nNi wimbo gani ungeupiga kwanza kwenye spika nzuri?",
+    "hashtags": [
+      "#spika",
+      "#muziki",
+      "#sayansi",
+      "#teknolojia",
+      "#maajabu"
+    ],
+    "hook": "Kila wimbo kwenye spika yako ni kitu kinachotikisika tu. Ni nini kinakitikisa?"
+  },
+  "style": "bold",
+  "theme": "sunset",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "timesteps": 10
+  }
+}
