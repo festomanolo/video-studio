@@ -2931,6 +2931,7 @@
       "topic": "How a speaker turns electricity into music"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2026-12-29",
       "engine": "studio",
