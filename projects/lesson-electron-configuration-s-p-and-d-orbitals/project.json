@@ -85,3 +85,32 @@
      { "id": "edd3", "type": "line", "repeat": 5, "x1": "1.69+0.74*i", "y1": 4.46, "x2": "1.69+0.74*i", "y2": 3.94, "head": "end", "width": 7, "color": "deepamber", "enter": "fade", "opacity": "ramp(n,25+i,1)" },
      { "id": "pile", "type": "dot", "repeat": 26, "x": "1.65+0.5*mod(i,6)", "y": "0.6-0.5*floor(i/6)+0.05*sin(t*150+i*70)", "r": 0.18, "color": "amber", "stroke": "ink" },
      { "id": "me", "type": "mascot", "x": 2.9, "y": -4.6, "size": 1.2, "looky": 1 }
+    ],
+    "do": [
+     { "cue": "electrons", "pulse": ["pile"] },
+     { "cue": "Where", "card": "Where does each one go?", "set": { "me.mood": "think" }, "pulse": ["s1", "s2", "p2", "s3", "p3", "s4", "d3"] }
+    ]
+   }
+  },
+  {
+   "say": "Each box is an orbital: a space where an electron is likely to be found. It holds two at most, with opposite spins.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "big", "type": "rect", "x": 2.9, "y": -1.2, "w": 2.2, "h": 2.2, "fill": "white", "cue": "box" },
+     { "id": "bu", "type": "line", "x1": 2.45, "y1": -1.9, "x2": 2.45, "y2": -0.5, "head": "end", "width": 15, "color": "deepamber", "cue": "electron" },
+     { "id": "bd", "type": "line", "x1": 3.35, "y1": -0.5, "x2": 3.35, "y2": -1.9, "head": "end", "width": 15, "color": "deepamber", "cue": "two" }
+    ],
+    "do": [
+     { "hide": ["pile"], "set": { "me.mood": "calm" } },
+     { "cue": "box", "pulse": ["s1", "s2", "p2", "s3", "p3", "s4", "d3"] },
+     { "cue": "orbital", "card": "box = orbital" },
+     { "cue": "found", "pulse": ["bu"] },
+     { "cue": "two", "card": "1 orbital: [deepamber:2] at most" },
+     { "cue": "opposite", "pulse": ["bu", "bd"] }
+    ]
+   }
+  },
+  {
+   "say": "An S orbital is round, like a ball. Every shell has one.",
+   "visual": {
