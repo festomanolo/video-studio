@@ -2706,6 +2706,7 @@
       "topic": "Fuvu la Mtwa Mkwawa"
     },
     {
+      "authFails": null,
       "channel": "street",
       "date": "2026-12-29",
       "engine": "studio",
