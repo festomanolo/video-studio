@@ -2,8 +2,6 @@
   "avatar": {
     "style": "none"
   },
-  "theme": "blueprint",
-  "style": "glow",
   "backgroundQuery": "dramatic clouds sky",
   "music": {
     "query": "playful acoustic",
