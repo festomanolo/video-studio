@@ -30,6 +30,25 @@
           "Norway",
           "Spain",
           "Thailand",
+          "Kenya"
+        ],
+        "question": "Which country eats 12 grapes on New Year's Eve?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "From midnight fruit to Times Square. In which city does a giant ball come down?",
+      "visual": {
+        "answer": 2,
+        "countdown": 3,
+        "options": [
+          "Chicago",
+          "Miami",
+          "New York",
+          "Seattle"
+        ],
+        "question": "Where does a giant ball come down in Times Square?",
+        "type": "quiz"
   "backgroundQuery": "fireworks night sky",
   "caption": "Five New Year traditions around the world — from 12 grapes at midnight to 108 temple bells. How many out of five did you get right? #newyeartrivia #newyeartraditions #worldquiz #triviachallenge #newyearseve",
   "social": {
