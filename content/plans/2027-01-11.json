@@ -242,3 +242,84 @@
       "hook": "In 1859, Britain and the United States nearly went to war over a pig.",
       "facts": "In 1859, both the United States and Britain claimed San Juan Island in the Pacific Northwest. On 15 June 1859, an American farmer named Lyman Cutlar shot a pig owned by the British Hudson's Bay Company after finding it eating his potatoes. When British authorities threatened to arrest him, the American military sent soldiers under Captain George Pickett, and Britain answered with warships under Captain Geoffrey Phipps Hornby. Neither side wanted to fire the first shot, so the two countries agreed to a peaceful joint occupation of the island for 12 years. On 21 October 1872, German Emperor Wilhelm I arbitrated the border and awarded the San Juan Islands to the United States. The little-known detail: not a single human was killed; the pig was the only casualty. Closing question: how many big arguments start over something this small?",
       "format": "mini documentary",
+      "engine": "studio"
+    },
+    {
+      "channel": "mix",
+      "date": "2027-01-17",
+      "slot": "12:00",
+      "topic": "Jokes about books and libraries",
+      "hook": "I tried to build a library out of tall tales. It had too many stories.",
+      "facts": "Write 5 or 6 fresh, original, kind jokes and puns about books, bookmarks, libraries, overdue fines and reading. Pause one beat after each punchline. No facts needed. Ask viewers to share the last book they read in the comments.",
+      "format": "jokes"
+    },
+    {
+      "channel": "mix",
+      "date": "2027-01-17",
+      "slot": "21:00",
+      "topic": "The Ghost Army of World War II",
+      "hook": "During World War Two, 1,100 artists fooled an army with rubber tanks.",
+      "facts": "In 1944 and 1945, a secret United States Army unit called the 23rd Headquarters Special Troops operated in Europe. It had about 1,100 men, many recruited from art schools, design studios and sound engineering, including future fashion designer Bill Blass and painter Ellsworth Kelly. They staged more than 20 battlefield deceptions to make small groups look like huge armies. They inflated life-size rubber tanks and trucks for enemy planes to spot, blasted recorded tank and troop noises from giant speakers, and sent fake radio messages. Their missions stayed classified for more than 50 years until they were declassified in 1996. In 2022 the unit was awarded the Congressional Gold Medal. Closing question: when is imagination stronger than armour?",
+      "format": "mini documentary",
+      "engine": "studio"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-11",
+      "slot": "12:30",
+      "topic": "Maktaba ya Alexandria haikuungua usiku mmoja",
+      "hook": "Nani alitudanganya maktaba kubwa iliungua usiku mmoja?",
+      "facts": "Hidden History: Library of Alexandria. Facts: founded in the 3rd century BC under the Ptolemies in Egypt; scholars collected scrolls from across the known world; a fire during Julius Caesar's war in Alexandria in 48 BC damaged part of the city's collections; historians say the library faded slowly over centuries through lost funding and political upheaval, not one dramatic blaze. Tone: calm documentary narrator, myth-versus-fact structure.",
+      "notes": "Source: projects/mix-12052100-the-library-of-alexandria/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length).",
+      "format": "siri za dunia"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-11",
+      "slot": "20:30",
+      "topic": "Chifu Mirambo mfalme wa Wanyamwezi",
+      "hook": "Kwa nini Wazungu walimwita chifu huyu Napoleon?",
+      "facts": "Mirambo was a Nyamwezi leader born around 1840 in what is now western Tanzania. From his capital at Urambo, in today's Tabora Region, he united Nyamwezi chiefdoms into a powerful kingdom and controlled major inland caravan trade routes. His forces clashed with traders at Tabora and with the explorer Henry Morton Stanley, who nicknamed him the Napoleon of Central Africa, or the African Bonaparte. Mirambo died on 2 December 1884 after an illness, and without a strong successor his kingdom soon broke apart. Today Urambo District in Tanzania is named after his capital.",
+      "notes": "Mirambo's exact birth year is uncertain: say 'karibu mwaka 1840'. No verified photograph of Mirambo exists; show places, trade routes or historical maps instead, never someone else.",
+      "format": "machifu"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-12",
+      "slot": "12:30",
+      "topic": "Jiwe la Rosetta siri ya maandishi ya Misri",
+      "hook": "Kwa nini tangazo la kodi lilifungua siri ya Misri?",
+      "facts": "Hidden History: Rosetta Stone. Facts: carved in 196 BC with one decree written in three scripts: hieroglyphic, Demotic and ancient Greek; found in 1799 by French soldiers near the town of Rosetta (Rashid) in Egypt; it has been in the British Museum since 1802; Jean-Francois Champollion announced the decipherment of hieroglyphs in 1822, using the Greek text as a guide. Tone: calm documentary narrator.",
+      "notes": "Source: projects/mix-12062100-the-rosetta-stone-one/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length).",
+      "format": "siri za dunia"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-12",
+      "slot": "20:30",
+      "topic": "Michoro ya miamba ya Kondoa Irangi",
+      "hook": "Nani alichora wawindaji kwenye miamba hii zamani sana?",
+      "facts": "The Kondoa Rock-Art Sites are in the Dodoma Region of central Tanzania, along the slopes of the Maasai escarpment near the Great Rift Valley. They became a UNESCO World Heritage Site in 2006. More than 150 natural rock shelters across over 2,300 square kilometres hold thousands of rock paintings showing people, hunting scenes, wild animals such as giraffes and elephants, and later cattle. Archaeologists including Mary and Louis Leakey studied them. Most prominent paintings are estimated to be between 1,500 and several thousand years old, created first by hunter-gatherers and later by herders and farmers. Some local communities still treat certain shelters as sacred cultural places, and visitors can tour them today.",
+      "notes": "Exact ages of the oldest paintings are debated, with some estimates reaching over 10,000 years; say: many experts think the paintings span thousands of years (wataalamu wengi wanadhani). Do not claim one exact year.",
+      "format": "hidden gem"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-13",
+      "slot": "12:30",
+      "topic": "Pompeii mji uliozikwa na volkano",
+      "hook": "Volkano ilizika mji mzima chini ya majivu mazito.",
+      "facts": "Hidden History: Pompeii. Facts: Mount Vesuvius erupted in AD 79 and buried the Roman town of Pompeii, near today's Naples in Italy, under volcanic ash and pumice; the nearby town of Herculaneum was buried too; the writer Pliny the Younger watched the eruption from across the bay and described it in two letters; his uncle Pliny the Elder died while trying to rescue people; organised digging at Pompeii began in 1748; in 1863 the archaeologist Giuseppe Fiorelli poured plaster into hollow spaces left in the ash by bodies, creating the famous casts; Pompeii is a UNESCO World Heritage Site. Tone: calm documentary narrator.",
+      "notes": "The exact day is debated: for centuries it was dated 24 August, but newer evidence points to October. Say 'historians debate the exact day'. Do not give a death toll. No photos of human remains or body casts. Source: projects/mix-12082100-pompeii-the-town-volcano/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length).",
+      "format": "siri za dunia"
+    },
+    {
+      "channel": "street",
+      "date": "2027-01-13",
+      "slot": "20:30",
+      "topic": "Jina la Dar es Salaam lilianzaje",
+      "hook": "Jiji kubwa kuliko yote lilianza kama kijiji kidogo.",
+      "facts": "Before Dar es Salaam existed, the site was a small coastal fishing village called Mzizima, home mainly to Zaramo people beside a deep natural harbour. In 1862, Sultan Majid bin Said, the first Sultan of Zanzibar (who ruled from 1856 to 1870), planned a new mainland port town beside Mzizima. Major building began around 1866, and he named it Dar es Salaam, from Arabic words meaning House of Peace or Haven of Peace. After Sultan Majid died in 1870, his successor Sultan Barghash halted the project and the town declined for two decades. In 1891, German colonial rulers moved the capital of German East Africa from Bagamoyo to Dar es Salaam because of its deep harbour, turning it into the major city we know today.",
+      "notes": "Keep to historical origins up to 1891; no modern politics. Check Commons for historic photographs of Old Boma or Dar es Salaam harbour.",
+      "format": "ilianzaje"
+    },
