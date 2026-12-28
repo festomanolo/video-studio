@@ -27,3 +27,32 @@
    "2+2+6+2+6+2 == 20",
    "2+2+6+2+6+6+2 == 26",
    "5-(6-5) == 4",
+   "2+2+6+1 == 11",
+   "2+2+6+2+3 == 15"
+  ],
+  "quiz": [
+   {
+    "q": "Sodium has 11 electrons. What is its electron configuration?",
+    "options": ["1s² 2s² 2p⁷", "1s² 2s² 2p⁶ 3s¹", "1s² 2s² 2p⁶ 3p¹"],
+    "answer": 1,
+    "why": "The three 2p orbitals hold 6 at most. The last electron goes to the next lowest place, 3s."
+   },
+   {
+    "q": "Phosphorus has 15 electrons and ends in 3p³. How many of its electrons are unpaired?",
+    "options": ["0", "1", "3"],
+    "answer": 2,
+    "why": "The three 3p electrons each take their own orbital, so all 3 are alone."
+   },
+   {
+    "q": "Calcium has 20 electrons. Where do its last two go?",
+    "options": ["Both into 4s", "Both into 3d", "One into 4s and one into 3d"],
+    "answer": 0,
+    "why": "In calcium, 4s is lower in energy than 3d, and one orbital holds two electrons: 4s²."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Iron has twenty six electrons. Where does each one go?",
+   "visual": {
+    "type": "lesson",
