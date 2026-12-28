@@ -3294,6 +3294,94 @@
       "slot": "21:00",
       "status": "planned",
       "topic": "Stanislav Petrov: the officer who doubted the alarm"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-11",
+      "facts": "Every pixel on a typical screen has three tiny subpixels: red, green and blue. Human eyes have three types of colour-sensing cells, called cones, tuned mostly to red, green and blue light. When red and green subpixels glow together, they trigger our eyes the same way true yellow light does, so our brain sees yellow. Mixing red, green and blue at full strength looks white. All three off looks black. No yellow LED is needed.",
+      "format": "how it works",
+      "hook": "Your phone screen has no yellow light, yet you see yellow.",
+      "id": "c0176",
+      "planned": true,
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "How your screen makes yellow without a yellow light"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-11",
+      "facts": "Before the 1850s, people feared riding in lifts because a snapped rope meant a fatal fall. American mechanic Elisha Otis invented a safety brake with a spring that pushed metal catches into notched rails if the rope lost tension. In 1854, at the Crystal Palace exhibition in New York, he stood on a raised platform and had the hoisting rope cut. The platform stopped after falling only a few inches, and he called out 'All safe, gentlemen, all safe.' The first passenger elevator opened in 1857, making tall skyscrapers possible. Inspiring idea: solving one fear can unlock a whole new skyline.",
+      "format": "history of tech",
+      "hook": "In 1854, an inventor cut his own elevator rope in front of a crowd.",
+      "id": "c0177",
+      "planned": true,
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "The man who cut his own elevator rope on stage"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-12",
+      "facts": "A modern car key fob uses a system called rolling codes. Both the key and the car share the same secret formula and keep a matching count of button presses. Each time you press unlock, the key sends a brand-new code by radio. The car checks whether that code matches the next expected one in its list, opens the doors, and crosses off older codes. If someone records your radio signal, replaying that old code later will not unlock the car.",
+      "format": "how it works",
+      "hook": "Your car key never sends the same unlock code twice.",
+      "id": "c0178",
+      "planned": true,
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "How a car key fob stops thieves copying its signal"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-12",
+      "facts": "Modern advanced microchips are printed using extreme ultraviolet light with a wavelength of 13.5 nanometres, built by the Dutch company ASML. Because air and glass absorb that light, the whole process happens in a vacuum using ultra-smooth mirrors. Inside the machine, tiny droplets of molten tin fall and are blasted twice by a laser: first to flatten them, then to turn them into glowing plasma that gives off the light. This happens about 50,000 times every second. Inspiring idea: ordinary devices in your pocket depend on extraordinary teamwork and precision.",
+      "format": "mind-blowing scale",
+      "hook": "To make your phone chip, a laser shoots drops of melted metal.",
+      "id": "c0179",
+      "planned": true,
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "The machine that hits molten tin 50,000 times a second"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-13",
+      "facts": "Many traffic lights use an inductive loop: a coil of wire buried in shallow cuts in the road surface. Electricity running through the coil creates a magnetic field. When a car drives over it, the large amount of metal in the car changes the magnetic field and alters the coil's electrical behaviour. A controller box by the roadside notices that change and tells the traffic light a vehicle is waiting. Small bicycles with little metal sometimes fail to trigger older loops.",
+      "format": "how it works",
+      "hook": "The road under your tyres is quietly watching for your car.",
+      "id": "c0180",
+      "planned": true,
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "How a traffic light knows a car is waiting"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-13",
+      "facts": "Standard lithium-ion batteries move charged lithium ions between two sides through a liquid chemical called an electrolyte. That liquid can leak or catch fire if a battery is badly damaged or overheated. Solid-state batteries replace the liquid with a solid material, such as ceramic or solid polymer. Because solid electrolytes are not flammable like liquid ones and can work with denser battery parts, researchers aim for safer batteries that hold more energy and charge faster. Making them cheaply and reliably at large scale is still a major engineering challenge. Inspiring idea: even everyday inventions can still be reimagined from the inside out.",
+      "format": "future",
+      "hook": "Your phone battery has liquid inside, and scientists want to replace it.",
+      "id": "c0181",
+      "planned": true,
+      "slot": "19:30",
+      "status": "planned",
+      "topic": "Solid-state batteries: swapping liquid for solid power"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-14",
+      "facts": "Electric cars use a trick called regenerative braking. When you speed up, electricity from the battery turns the electric motor to spin the wheels. When you lift off or press the brake, the system runs the motor backwards as a generator. The spinning wheels turn the generator, which pushes electrical energy back into the battery while creating resistance that slows the car down. Electric cars still keep normal friction brakes for hard stops and coming to a full halt.",
+      "format": "how it works",
+      "hook": "Every time an electric car slows down, it refills its own battery.",
+      "id": "c0182",
+      "planned": true,
+      "slot": "07:30",
+      "status": "planned",
+      "topic": "How electric cars recharge when you brake"
+    },
+    {
+      "channel": "tech",
+      "date": "2027-01-14",
     }
   ],
   "next": 176
