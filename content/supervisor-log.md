@@ -27,3 +27,4 @@
 - **healthy**: `/Volumes/MacX` has 16 GiB free (92% used), above the 8 GB threshold though worth monitoring as production continues.
 - **needs a human**: One `planned` item is dated before today (`2026-12-28`): `c0070` (`2026-12-12`, "Why dark mode saves battery on some phones"), which was reset at 14:04; because `aheadDays` is 40 in [autopilot.json](file:///Volumes/MacX/projects/video-studio/content/autopilot.json) and autopilot queues overdue items behind all upcoming items, trigger `c0070` manually in the GUI or mark it `skipped` in [calendar.json](file:///Volumes/MacX/projects/video-studio/content/calendar.json).
 
+## 2026-12-29 01:05
