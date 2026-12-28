@@ -222,3 +222,20 @@
      { "cue": "ask", "card": "Ask first!", "set": { "me.mood": "think" } },
      { "cue": "rate", "card": "[coral:rate?]", "set": { "r": 20 }, "over": 0.9, "pulse": ["rate"] },
      { "cue": "how", "card": "[coral:rate?]  [blue:time?]", "set": { "yr": 4, "me.mood": "wow" }, "over": 1 }
+    ]
+   }
+  },
+  {
+   "say": "A higher rate, or a longer time, means more interest.",
+   "visual": {
+    "type": "lesson",
+    "card": "I = {[deepteal:P] × [coral:R] × [blue:T]/100}",
+    "do": [
+     { "cue": "rate", "pulse": ["rate"] },
+     { "cue": "time", "pulse": ["years"] },
+     { "cue": "more", "set": { "me.mood": "happy" }, "pulse": ["val", "ni", "me"] }
+    ]
+   }
+  }
+ ]
+}
