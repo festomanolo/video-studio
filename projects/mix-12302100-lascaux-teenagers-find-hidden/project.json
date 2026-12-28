@@ -271,3 +271,58 @@
           {
             "at": [
               0.9,
+              -2.5
+            ],
+            "id": "chart",
+            "kind": "map",
+            "size": 0.9
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "dog",
+            "do": {
+              "hist1": "laugh"
+            },
+            "focus": "hist1"
+          },
+          {
+            "cam": "over",
+            "cue": "though",
+            "do": {
+              "hist1": "think",
+              "hist2": "point"
+            },
+            "focus": "hist2",
+            "mood": {
+              "hist1": "calm",
+              "hist2": "angry"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Either way, they found the Lascaux cave. Hundreds of paintings covered its walls and ceilings.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.5,
+              0.2
+            ],
+            "face": "away",
+            "hold": "lantern",
+            "id": "marcel",
+            "look": "man",
+            "mood": "happy",
+            "outfit": {
+              "hair": "#3b2416",
