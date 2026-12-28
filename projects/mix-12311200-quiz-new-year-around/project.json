@@ -12,6 +12,24 @@
     "query": "upbeat electronic",
     "volume": 0.08
   },
+  "scenes": [
+    {
+      "say": "Where do people race to eat twelve grapes at midnight?",
+      "visual": {
+        "emoji": "🎆",
+        "text": "12 GRAPES AT MIDNIGHT?",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Five New Year questions, one trip around the globe. Which country eats those grapes?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
+        "options": [
+          "Norway",
+          "Spain",
+          "Thailand",
   "backgroundQuery": "fireworks night sky",
   "caption": "Five New Year traditions around the world — from 12 grapes at midnight to 108 temple bells. How many out of five did you get right? #newyeartrivia #newyeartraditions #worldquiz #triviachallenge #newyearseve",
   "social": {
