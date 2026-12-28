@@ -93,3 +93,35 @@
           {
             "cue": "pigo",
             "id": "pulse",
+            "label": "Pigo Moja Kamili",
+            "sub": "kila sekunde moja"
+          }
+        ],
+        "title": "Kutoka Fuwele Hadi Sekunde Moja",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Pigo hilo husogeza mishale ya saa au hubadilisha namba, usiku huu tunapohesabu sekunde.",
+      "visual": {
+        "bgQuery": "analog watch dial",
+        "items": [
+          {
+            "cue": "mishale",
+            "icon": "⌚",
+            "text": "Husogeza mishale ya saa"
+          },
+          {
+            "cue": "namba",
+            "icon": "🔢",
+            "text": "Au hubadilisha namba"
+          },
+          {
+            "cue": "usiku",
+            "icon": "✨",
+            "text": "Huweka hesabu ya usiku huu sawa"
+          }
+        ],
+        "title": "Pigo Moja, Muda Sawa",
+        "type": "bullets"
+      }
