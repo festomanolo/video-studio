@@ -83,3 +83,46 @@
             "mood": {
               "t": "scared"
             }
+          },
+          {
+            "cam": "wide",
+            "cue": "kote"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Kwa nini mfalme avamie shirika zima kwa mpigo mmoja bila onyo lolote?",
+      "visual": {
+        "cast": [
+          {
+            "act": "run",
+            "at": [
+              -0.9,
+              0.2
+            ],
+            "id": "t",
+            "look": "templar",
+            "mood": "scared",
+            "to": [
+              0.4,
+              0.2
+            ]
+          },
+          {
+            "act": "look",
+            "at": [
+              0.95,
+              -0.4
+            ],
+            "face": "t",
+            "id": "p",
+            "look": "peasant",
+            "mood": "scared"
+          }
+        ],
+        "crowd": {
+          "act": "run",
+          "count": 28,
