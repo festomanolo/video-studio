@@ -2965,6 +2965,7 @@
       "format": "how it works",
       "hook": "An airbag opens faster than you can blink.",
       "id": "c0152",
+      "job": "j1a2bc5e8cde",
       "planned": true,
       "slot": "07:30",
       "status": "planned",
