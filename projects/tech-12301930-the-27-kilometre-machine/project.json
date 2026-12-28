@@ -219,3 +219,25 @@
               {
                 "cue": "Julai",
                 "icon": "📅",
+                "text": "4 Julai 2012: CERN inatangaza ugunduzi"
+              },
+              {
+                "cue": "chembe",
+                "icon": "✨",
+                "text": "Wazo lililopendekezwa mwaka 1964"
+              }
+            ],
+            "title": "Kutoka Kuanza Hadi Ugunduzi"
+          }
+        },
+        {
+          "say": "Ilithibitishwa kuwa Higgs boson, wazo la sitini na nne, kwa kazi ya maelfu kutoka nchi nyingi.",
+          "visual": {
+            "kicker": "WAZO LA MWAKA 1964, LIMETHIBITISHWA",
+            "subtitle": "Maelfu ya watu kutoka nchi nyingi wakishirikiana",
+            "title": "Higgs Boson"
+          }
+        },
+        {
+          "say": "Maswali makubwa zaidi yanatuleta pamoja. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
