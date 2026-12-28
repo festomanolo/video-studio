@@ -2967,6 +2967,7 @@
       "id": "c0152",
       "job": "j1a2bc5e8cde",
       "planned": true,
+      "project": "tech-12300730-how-car-airbag-opens",
       "slot": "07:30",
       "status": "planned",
       "topic": "How a car airbag opens in time"
