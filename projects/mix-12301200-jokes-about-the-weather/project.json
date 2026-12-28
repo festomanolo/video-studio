@@ -62,6 +62,23 @@
             "name": "rain",
             "opacity": 0.55
           }
+        ],
+        "imageQuery": "rain puddle street",
+        "label": "RAIN",
+        "text": "How does rain know you wore clean shoes? 🌧️",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.0,
+      "say": "Once I got home, the sun came out, acting like it never met those clouds.",
+      "visual": {
+        "fx": [
+          {
+            "name": "sunburst",
+            "opacity": 0.45
+          }
+        ],
   "caption": "I told the cloud a secret and the whole sky teamed up against my walk. Which weather trick gets you most? #weatherjokes #rainydayhumor #umbrellafail #cleanjokes #dadjokes",
   "social": {
     "hook": "I trusted the weather forecast, opened my umbrella, and somehow came home owning a satellite dish.",
