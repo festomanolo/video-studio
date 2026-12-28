@@ -1,0 +1,473 @@
+{
+ "id": "lesson-arrays-in-c",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": {
+  "style": "none"
+ },
+ "voice": {
+  "engine": "kokoro",
+  "speaker": "af_heart",
+  "sentenceGap": 0.35
+ },
+ "publish": {
+  "skip": true
+ },
+ "caption": "An array keeps many values under one name, and its first box is number zero.",
+ "lesson": {
+  "title": "C programming: an array is a row of boxes",
+  "cover": 24,
+  "subject": "Computer Science",
+  "level": "Form 2",
+  "topic": "C programming",
+  "summary": "An array keeps many values under one name, and its first box is number zero.",
+  "facts": [
+   "12+7+15+9+20 == 63",
+   "5-1 == 4",
+   "12+7 == 19",
+   "19+15 == 34",
+   "34+9 == 43",
+   "43+20 == 63"
+  ],
+  "quiz": [
+   {
+    "q": "int a[8]; What is the index of the last box?",
+    "options": [
+     "8",
+     "7",
+     "9"
+    ],
+    "answer": 1,
+    "why": "Eight boxes are numbered 0 to 7."
+   },
+   {
+    "q": "int m[3] = {4, 6, 9}; What is m[1]?",
+    "options": [
+     "4",
+     "6",
+     "9"
+    ],
+    "answer": 1,
+    "why": "Index 0 is 4, so index 1 is 6."
+   },
+   {
+    "q": "Why is a loop useful with an array?",
+    "options": [
+     "It visits every box with one piece of code",
+     "It makes the array longer",
+     "It deletes the values"
+    ],
+    "answer": 0,
+    "why": "The loop variable becomes the index: 0, 1, 2 and so on."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Five students, five marks. Where does a C program keep them?",
+   "visual": {
+    "type": "lesson",
+    "vars": {
+     "p": 2,
+     "s": 0
+    },
+    "card": "5 marks",
+    "do": [
+     {
+      "cue": "keep",
+      "pulse": [
+       "bx"
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "id": "bx",
+      "type": "rect",
+      "repeat": 5,
+      "x": "-3.6+i*1.8",
+      "y": 1,
+      "w": 1.6,
+      "h": 1.8,
+      "fill": "softteal"
+     },
+     {
+      "id": "v0",
+      "type": "label",
+      "x": -3.6,
+      "y": 1,
+      "text": "12",
+      "style": "plain",
+      "size": 0.85
+     },
+     {
+      "id": "v1",
+      "type": "label",
+      "x": -1.8,
+      "y": 1,
+      "text": "7",
+      "style": "plain",
+      "size": 0.85
+     },
+     {
+      "id": "v2",
+      "type": "label",
+      "x": 0.0,
+      "y": 1,
+      "text": "15",
+      "style": "plain",
+      "size": 0.85
+     },
+     {
+      "id": "v3",
+      "type": "label",
+      "x": 1.8000000000000003,
+      "y": 1,
+      "text": "9",
+      "style": "plain",
+      "size": 0.85
+     },
+     {
+      "id": "v4",
+      "type": "label",
+      "x": 3.6,
+      "y": 1,
+      "text": "20",
+      "style": "plain",
+      "size": 0.85
+     },
+     {
+      "id": "me",
+      "type": "mascot",
+      "x": "-3.6+p*1.8",
+      "y": -4.2,
+      "mood": "think"
+     }
+    ],
+    "room": "class"
+   }
+  },
+  {
+   "say": "You could make five variables. But with a thousand students, you would need a thousand names.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "five",
+      "card": "a, b, c, d, e"
+     },
+     {
+      "cue": "thousand",
+      "card": "1 000 names?",
+      "set": {
+       "me.mood": "wow"
+      },
+      "over": 0
+     }
+    ]
+   }
+  },
+  {
+   "say": "An array is one name for a whole row of boxes. Here the name is mark, and it has five boxes.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "row",
+      "card": "",
+      "pulse": [
+       "bx"
+      ],
+      "set": {
+       "me.mood": "happy"
+      },
+      "over": 0.8
+     },
+     {
+      "cue": "mark",
+      "card": "int mark"
+     },
+     {
+      "cue": "five",
+      "card": "int mark[5]"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Each box has a number, called its index. And here is the surprise: the first box is number zero!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "index",
+      "card": "[deepamber:index]"
+     },
+     {
+      "cue": "first",
+      "until": "zero",
+      "set": {
+       "p": 0
+      }
+     },
+     {
+      "cue": "zero",
+      "card": "first box = [deepamber:0]",
+      "set": {
+       "me.mood": "wow"
+      },
+      "over": 0
+     }
+    ],
+    "objects": [
+     {
+      "id": "ix",
+      "type": "label",
+      "cue": "index",
+      "repeat": 5,
+      "x": "-3.6+i*1.8",
+      "y": -0.6,
+      "text": "{{i}}",
+      "size": 0.8,
+      "color": "amber"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Why zero? The index says how many boxes to step over. For the first box, you step over none.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "step",
+      "card": "index = steps from the start"
+     },
+     {
+      "cue": "none",
+      "pulse": [
+       "me",
+       "v0"
+      ],
+      "set": {
+       "me.mood": "happy"
+      },
+      "over": 0
+     }
+    ]
+   }
+  },
+  {
+   "say": "So what is in mark two? Step over two boxes. The value is fifteen.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "mark",
+      "card": "mark[2] = ?"
+     },
+     {
+      "cue": "Step",
+      "set": {
+       "p": 2
+      },
+      "over": 1.1
+     },
+     {
+      "cue": "fifteen",
+      "card": "mark[2] = 15",
+      "pulse": [
+       "v2"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "And what is in mark five? Step over five boxes, and you fall off the end! The last box is number four.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "mark",
+      "card": "mark[5] = ?",
+      "set": {
+       "me.mood": "think"
+      },
+      "over": 0
+     },
+     {
+      "cue": "Step",
+      "set": {
+       "p": 4.55
+      },
+      "over": 1.2
+     },
+     {
+      "cue": "fall",
+      "card": "mark[5] [coral:does not exist]",
+      "set": {
+       "me.rot": -35,
+       "me.mood": "sad"
+      },
+      "over": 0.4
+     },
+     {
+      "cue": "last",
+      "card": "last index = 5 − 1 = [deepamber:4]",
+      "pulse": [
+       "v4"
+      ],
+      "set": {
+       "me.rot": 0,
+       "me.mood": "happy",
+       "p": 4
+      },
+      "over": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now let a loop walk through the boxes, and add the marks. Zero, one, two, three, four.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "loop",
+      "card": "for (i = 0; i < 5; i++)",
+      "set": {
+       "p": 0
+      },
+      "over": 0.5
+     },
+     {
+      "cue": "Zero",
+      "sfx": "tick",
+      "pulse": [
+       "v0"
+      ],
+      "set": {
+       "p": 0,
+       "s": 12
+      },
+      "over": 0
+     },
+     {
+      "cue": "one",
+      "sfx": "tick",
+      "pulse": [
+       "v1"
+      ],
+      "set": {
+       "p": 1,
+       "s": 19
+      },
+      "over": 0
+     },
+     {
+      "cue": "two",
+      "sfx": "tick",
+      "pulse": [
+       "v2"
+      ],
+      "set": {
+       "p": 2,
+       "s": 34
+      },
+      "over": 0
+     },
+     {
+      "cue": "three",
+      "sfx": "tick",
+      "pulse": [
+       "v3"
+      ],
+      "set": {
+       "p": 3,
+       "s": 43
+      },
+      "over": 0
+     },
+     {
+      "cue": "four",
+      "sfx": "tick",
+      "pulse": [
+       "v4"
+      ],
+      "set": {
+       "p": 4,
+       "s": 63
+      },
+      "over": 0
+     }
+    ],
+    "objects": [
+     {
+      "id": "sum",
+      "type": "label",
+      "x": 0,
+      "y": 3.3,
+      "text": "{{s}}",
+      "size": 1.2,
+      "color": "amber",
+      "cue": "Zero"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The total is sixty three. With a thousand marks, the same loop would still work.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "total",
+      "card": "total = [deepamber:63]",
+      "pulse": [
+       "sum",
+       "me"
+      ]
+     },
+     {
+      "cue": "thousand",
+      "card": "i < [deepamber:1000]"
+     }
+    ]
+   }
+  },
+  {
+   "say": "One name, many boxes, and always count from zero.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "name",
+      "card": "one name"
+     },
+     {
+      "cue": "boxes",
+      "card": "one name, many boxes",
+      "pulse": [
+       "bx"
+      ]
+     },
+     {
+      "cue": "zero",
+      "card": "count from [deepamber:0]",
+      "pulse": [
+       "ix"
+      ],
+      "set": {
+       "p": 0
+      },
+      "over": 0.7
+     }
+    ]
+   }
+  }
+ ]
+}
