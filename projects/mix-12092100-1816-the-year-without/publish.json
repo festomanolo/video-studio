@@ -2,7 +2,7 @@
   "account": "faceless",
   "attempts": 0,
   "error": null,
-  "nextAttempt": 1796499965.546183,
+  "nextAttempt": 0,
   "queuedAt": 1796426949.832803,
   "status": "failed",
   "targets": {
