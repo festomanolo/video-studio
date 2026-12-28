@@ -228,3 +228,36 @@
                 "id": "count",
                 "label": "Chipu Ndogo",
                 "sub": "inahesabu mitikisiko 32,768"
+              },
+              {
+                "cue": "nusu",
+                "id": "halve",
+                "label": "Gawa Nusu Mara 15",
+                "sub": "inapunguza idadi nusu nusu"
+              },
+              {
+                "cue": "pigo",
+                "id": "pulse",
+                "label": "Pigo Moja Kamili",
+                "sub": "kila sekunde moja"
+              }
+            ],
+            "title": "Kutoka Fuwele Hadi Sekunde Moja"
+          }
+        },
+        {
+          "say": "Pigo hilo husogeza mishale ya saa au hubadilisha namba, usiku huu tunapohesabu sekunde.",
+          "visual": {
+            "items": [
+              {
+                "cue": "mishale",
+                "icon": "⌚",
+                "text": "Husogeza mishale ya saa"
+              },
+              {
+                "cue": "namba",
+                "icon": "🔢",
+                "text": "Au hubadilisha namba"
+              },
+              {
+                "cue": "usiku",
