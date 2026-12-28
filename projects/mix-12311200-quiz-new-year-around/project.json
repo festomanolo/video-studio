@@ -130,24 +130,8 @@
   },
   "style": "bold",
   "template": "quiz",
-      }
-    },
-    {
-      "say": "The song Auld Lang Syne links to poet Robert Burns. Which country was he from?",
-      "visual": {
-        "type": "quiz",
-        "question": "Poet Robert Burns of Auld Lang Syne was from where?",
-        "options": [
-          "Scotland",
-          "Italy",
-          "Mexico",
-          "India"
-        ],
-        "answer": 0,
-        "countdown": 3
-      }
-    },
-    {
+  "theme": "sunset",
+  "voice": {
       "say": "Not every celebration sings. Where do temple bells ring 108 times around New Year?",
       "visual": {
         "type": "quiz",
