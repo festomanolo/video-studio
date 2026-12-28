@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "804cbbd3-087a-4ddd-bd34-02a560f3a0f1",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/ZqcyUTUg5a.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798498920.072537,
+  "queuedAt": 1798498860.543737,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Watu kumi walipotea baharini, lakini meli yao Mary Celeste ilikutwa salama kabisa 🚢\n\nMwaka 1872, meli ya Mary Celeste ilikutwa ikielea Atlantiki bila mtu yeyote ndani. Mashua ya uokoaji ilitoweka, lakini shehena ya pombe ilibaki salama. Unadhani walikimbia hofu ya mlipuko, au kuna siri nyingine?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#MaryCeleste #historia #Tanzania #sirizadunia #simulizi\n\nCredits:\nmusic \"Dark Atmo Sea Beach Sad Mood Myst Thriller Fantasy.wav\" by szegvari (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/szegvari/sounds/614092\nimage \"Mary Celeste as Amazon in 1861\" by Unconfirmed, possibly Honore Pellegrin (1800–c.1870). This speculative attribution is suggested in Paul Begg: Mary Celeste: The Greatest Mystery of the Sea. Longmans Education Ltd, Harlow (UK) 2007. Plate 2 (Public domain) https://commons.wikimedia.org/wiki/File:Mary_Celeste_as_Amazon_in_1861.jpg\nimage \"Mary Celeste engraving\" by Original uploader was RedCoat10 at en.wikipedia (Original text : No illustrator given.) (Public domain) https://commons.wikimedia.org/wiki/File:Mary_Celeste_engraving.jpg",
+      "channel": "the.citystreet",
+      "date": "2026-12-31T09:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmy7vtk4j000gtlv7wigvtdpz"
+        }
+      ],
+      "scheduledAt": 1798498920.072517,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
