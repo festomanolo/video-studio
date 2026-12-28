@@ -28,6 +28,23 @@
       "say": "I trusted the weather forecast. It promised clear skies, with a strong chance of guessing.",
       "visual": {
         "imageQuery": "sun behind clouds",
+        "label": "FORECAST",
+        "text": "The forecast promised clear skies 🌤️",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 0.9,
+      "say": "At least I brought an umbrella, until a breeze turned it into a satellite dish.",
+      "visual": {
+        "imageQuery": "yellow umbrella rain",
+        "label": "UMBRELLA",
+        "text": "At least I brought an umbrella ☂️",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 0.9,
   "caption": "I told the cloud a secret and the whole sky teamed up against my walk. Which weather trick gets you most? #weatherjokes #rainydayhumor #umbrellafail #cleanjokes #dadjokes",
   "social": {
     "hook": "I trusted the weather forecast, opened my umbrella, and somehow came home owning a satellite dish.",
