@@ -3001,6 +3001,8 @@
       "hook": "The biggest machine of its kind studies the smallest things we know.",
       "id": "c0153",
       "job": "j1a2bd4bf30d",
+      "makeTries": null,
+      "output": "projects/tech-12301930-the-27-kilometre-machine/out/tech-12301930-the-27-kilometre-machine.mp4",
       "planned": true,
       "project": "tech-12301930-the-27-kilometre-machine",
       "slot": "19:30",
