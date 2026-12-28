@@ -190,3 +190,19 @@
     "objects": [
      { "id": "tot", "type": "label", "x": 1, "y": 4.2, "text": "13,000", "cue": "Thirteen", "color": "white", "size": 0.95 }
     ]
+   }
+  },
+  {
+   "say": "Now borrow for only six months. Is the time six? No! Time is in years, so it is half. Five hundred shillings.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "hide": ["tot"], "set": { "j": 0 }, "over": 0.6 },
+     { "at": 0.6, "show": ["pv"] },
+     { "cue": "borrow", "at": 0.2,"set": { "yr": 0.5 }, "until": "months", "card": "6 months" },
+     { "cue": "time", "card": "[blue:T] = 6 ?", "set": { "me.mood": "think" } },
+     { "cue": "No", "card": "[blue:T] is in years", "set": { "me.mood": "wow" } },
+     { "cue": "half", "card": "[blue:T] = {6/12} = 0.5", "pulse": ["me", "in"] },
+     { "cue": "five", "card": "{[deepteal:10,000] × [coral:10] × [blue:0.5]/100} = [deepamber:500]", "set": { "me.mood": "happy" } }
+    ],
