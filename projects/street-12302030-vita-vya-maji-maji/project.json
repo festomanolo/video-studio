@@ -42,3 +42,48 @@
             "look": "warrior",
             "mood": "calm"
           }
+        ],
+        "props": [
+          {
+            "at": [
+              0,
+              0.2
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              0.2
+            ],
+            "id": "chungu",
+            "kind": "pot",
+            "size": 1.2,
+            "y": 0.85
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "chungu",
+            "shake": true
+          },
+          {
+            "cam": "extreme",
+            "cue": "kuliko",
+            "focus": "w"
+          },
+          {
+            "cam": "insert",
+            "cue": "maji",
+            "focus": "chungu"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wajerumani walikuwa na risasi. Maji yangewapa vipi watu ujasiri wa kusimama dhidi yao?",
+      "visual": {
