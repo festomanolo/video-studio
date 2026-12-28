@@ -263,3 +263,24 @@
           "visual": {
             "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
             "title": "Inakulinda Kabla Hujapepesa"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Sensa za gari zinagundua kupungua kasi kwa ghafla, kompyuta ndogo inafyatua airbag, na gesi inaijaza ndani ya sehemu chache za mia za sekunde.\nKisha matundu yanaruhusu gesi itoke ili ikudake taratibu badala ya kukurusha kama puto.\nNi teknolojia gani nyingine ya gari ungependa tuielezee?",
+        "hashtags": [
+          "#airbag",
+          "#usalamabarabarani",
+          "#teknolojia",
+          "#magari",
+          "#elimu"
+        ],
+        "hook": "Airbag ya gari inafunguka haraka kuliko kupepesa. Kwa nini basi ina matundu ya kutoa gesi?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
