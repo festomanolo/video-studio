@@ -94,3 +94,19 @@
   {
    "say": "The lender asks for ten percent a year. That means ten out of every hundred. Here, one note out of ten.",
    "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "means", "pulse": ["rate"] },
+     { "cue": "hundred", "card": "[coral:10%] = {10/100}" },
+     { "cue": "one", "card": "[coral:10%] of [deepteal:10,000] = 1,000" },
+     { "cue": "ten#3", "pulse": ["pick"] }
+    ],
+    "objects": [
+     { "id": "rate", "type": "label", "x": 0, "y": 1.2, "text": "{{round(r)}}%\na year", "cue": "ten", "color": "softcoral", "size": 0.55 },
+     { "id": "pick", "type": "rect", "x": -2.6, "y": 3.1, "w": 2.6, "h": 0.72, "color": "coral", "width": 11, "cue": "one" }
+    ]
+   }
+  },
+  {
+   "say": "Now walk one year. One extra note! One thousand shillings.",
+   "visual": {
