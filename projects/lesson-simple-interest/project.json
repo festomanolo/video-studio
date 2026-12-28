@@ -174,3 +174,19 @@
      { "cue": "time", "card": "I = [deepteal:P] × [coral:R] × [blue:T]", "pulse": ["years", "me"] },
      { "cue": "divide", "card": "I = {[deepteal:P] × [coral:R] × [blue:T]/100}" },
      { "cue": "Three", "card": "{[deepteal:10,000] × [coral:10] × [blue:3]/100} = [deepamber:3,000]", "pulse": ["val"] }
+    ]
+   }
+  },
+  {
+   "say": "What do you pay back? Principal plus interest. Thirteen thousand shillings.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "pay", "card": "pay back = ?", "set": { "me.mood": "think" } },
+     { "cue": "principal", "card": "[deepteal:10,000]", "pulse": ["np"] },
+     { "cue": "plus", "card": "[deepteal:10,000] + [deepamber:3,000]", "set": { "j": 1 }, "until": "interest", "hide": ["val", "pv"] },
+     { "cue": "Thirteen", "card": "[deepteal:10,000] + [deepamber:3,000] = 13,000", "set": { "me.mood": "happy" } }
+    ],
+    "objects": [
+     { "id": "tot", "type": "label", "x": 1, "y": 4.2, "text": "13,000", "cue": "Thirteen", "color": "white", "size": 0.95 }
+    ]
