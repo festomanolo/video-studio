@@ -230,3 +230,32 @@
      { "cue": "expect", "set": { "me.mood": "think" } },
      { "cue": "D", "card": "3d next?", "pulse": ["d3", "nd3"] },
      { "cue": "last", "set": { "n": 19, "me.mood": "wow" }, "until": "four" },
+     { "cue": "four", "card": "1s^2 2s^2 2p^6 3s^2 3p^6 [blue:4s^1]", "pulse": ["s4", "ns4"] }
+    ]
+   }
+  },
+  {
+   "say": "In potassium, four S has lower energy than three D.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "four", "pulse": ["s4", "ns4"] },
+     { "cue": "three", "pulse": ["d3", "nd3"] }
+    ]
+   }
+  },
+  {
+   "say": "Back to iron. Two fill four S. The last six go into three D.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "iron", "card": "Fe: 26 electrons", "set": { "who.text": "iron", "me.mood": "calm" } },
+     { "cue": "Two", "set": { "n": 20 }, "over": 0.5, "card": "1s^2 2s^2 2p^6 3s^2 3p^6 [blue:4s^2]" },
+     { "cue": "last", "set": { "n": 26 }, "until": "D", "ease": "linear" },
+     { "cue": "D", "at": 0.3, "card": "1s^2 2s^2 2p^6 3s^2 3p^6 [coral:3d^6] 4s^2", "set": { "me.mood": "happy" }, "pulse": ["count"] }
+    ]
+   }
+  },
+  {
+   "say": "Four of these D electrons sit alone. They help a magnet pull an iron nail!",
+   "visual": {
