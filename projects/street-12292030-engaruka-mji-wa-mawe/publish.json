@@ -1,0 +1,36 @@
+{
+  "account": "street",
+  "attempts": 1,
+  "error": null,
+  "media": {
+    "id": "8f12ec0b-194d-4608-96cd-9ee286cdb541",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/GTkz6kAwPq.mp4"
+  },
+  "nextAttempt": 1798390574.803331,
+  "publishedAt": 1798390664.330735,
+  "queuedAt": 1798389550.157036,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Mji wa mawe Tanzania uliachwa, na sababu yake bado ni fumbo 👀\n\nEngaruka: matuta ya mawe na mifereji iliyojengwa na Waafrika, kisha ikaachwa. Unaonaje, waliondoka kwa hiari au walilazimika?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#historia #Tanzania #Engaruka #BondeLaUfa #magofu",
+      "channel": "the.citystreet",
+      "date": "2026-12-29T17:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "20:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmy63d9fe00069kwcdexmfynr"
+        }
+      ],
+      "scheduledAt": 1798390664.330702,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
