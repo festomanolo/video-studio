@@ -103,3 +103,11 @@
         "fx": [
           {
             "name": "sunburst",
+            "opacity": 0.45
+          }
+        ]
+      }
+    },
+    {
+      "hold": 0.8,
+      "say": "Which weather trick gets you most? Drop it below, and learn from my mistake.",
