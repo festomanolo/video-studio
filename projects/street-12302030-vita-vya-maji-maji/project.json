@@ -265,3 +265,47 @@
         ],
         "crowd": {
           "act": "look",
+          "count": 28,
+          "mood": "calm"
+        },
+        "label": "Kinjikitile Ngwale",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.7
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.7
+            ],
+            "id": "chungu",
+            "kind": "pot",
+            "size": 1.15,
+            "y": 0.85
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "k"
+          },
+          {
+            "cam": "insert",
+            "cue": "dawa",
+            "focus": "chungu"
+          },
+          {
+            "cam": "close",
+            "cue": "Waliamini",
+            "do": {
+              "w": "cheer"
+            },
+            "focus": "w",
+            "mood": {
+              "w": "happy"
+            }
