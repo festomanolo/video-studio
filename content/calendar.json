@@ -2773,6 +2773,8 @@
     {
       "channel": "street",
       "date": "2026-12-30",
+      "engine": "studio",
+      "error": null,
       "facts": "The Maji Maji war against German rule began in July 1905 in the Matumbi area and lasted until 1907. Kinjikitile Ngwale, a spiritual leader, gave people maji, a water medicine believed to protect them from bullets. He was hanged on 4 August 1905, only weeks after the war began, but it spread across the south. The German estimate was 75,000 deaths; later scholars estimate over 250,000. Tanzanians remember it as an early stirring of national unity.",
       "format": "ilianzaje",
       "hook": "Vita vikubwa kuliko vyote vya Tanganyika vilianza na maji.",
