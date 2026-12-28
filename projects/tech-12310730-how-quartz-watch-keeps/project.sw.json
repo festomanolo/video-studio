@@ -125,3 +125,35 @@
         "title": "Pigo Moja, Muda Sawa",
         "type": "bullets"
       }
+    },
+    {
+      "say": "Fuwele ndogo inatuweka sote kwenye muda. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "gold wristwatch",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Fuwele Ndogo Inatuweka Kwenye Muda",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Betri inapoipa umeme, fuwele ndogo ya quartz yenye umbo la uma wa muziki huanza kutikisika kwa kasi.\nChipu ndogo huigawa idadi hiyo nusu mara 15 ili kupata pigo moja kamili kila sekunde.\nWewe unapenda saa ya mishale au ya namba za kidijitali?",
+    "hashtags": [
+      "#saayaquartz",
+      "#teknolojia",
+      "#inavyofanyakazi",
+      "#sayansi",
+      "#elimu"
+    ],
+    "hook": "Ndani ya saa ya bei nafuu, fuwele hutikisika mara 32,768 kwa sekunde. Hiyo inakuwaje pigo moja?"
+  },
+  "style": "glow",
+  "theme": "royal",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "timesteps": 10
+  }
+}
