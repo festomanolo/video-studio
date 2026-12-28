@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "315af8cf-9999-4fd6-bda7-c447feda7684",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/PL1yfjgh9D.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "3bb45311-ed69-4090-ab8e-f91034e32f0c",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/DE7tEomNn0.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798472280.457356,
+  "queuedAt": 1798472177.322935,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "An airbag opens faster than you can blink. So why does it have holes to let gas out?\n\nSensors catch a sudden, violent slowdown, a small computer fires the bag, and gas fills it in a few hundredths of a second. Then holes let gas escape so it cushions you instead of bouncing you like a sealed balloon. What other car safety feature have you always wondered about?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#airbag #carsafety #howitworks #automotiveengineering #EverydayTechMagic\n\nCredits:\nimage \"Willys Quad 4x4 pilot car, 4-wheel steering, right front (1940)\" by unnamed (Public domain) https://commons.wikimedia.org/wiki/File:Willys_Quad_4x4_pilot_car,_4-wheel_steering,_right_front_(1940).jpg\nimage \"Butterfly Closeup\" by Kelly Ishmael (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/butterfly-closeup-LEHTQTIMJT\nimage \"003 Car dashboard manufacturing process - Opel car factory in Gliwice, Poland\" by Marek Ślusarczyk (Tupungato) Photo portfolio (CC BY 3.0, https://creativecommons.org/licenses/by/3.0) https://commons.wikimedia.org/wiki/File:003_Car_dashboard_manufacturing_process_-_Opel_car_factory_in_Gliwice,_Poland.jpg\nimage \"Suzuki Swift 2011 - Multilanguage Airbag Label\" by StomboyCarGeek (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Suzuki_Swift_2011_-_Multilanguage_Airbag_Label.jpg\nimage \"Travels in the Air - Interior of the Union balloon inflated with air\" by Author James Glaisher, Camille Flammarion, Wilfrid de Fonvielle, Gaston Tissandier Illustrator Albert Tissandier (Public domain) https://commons.wikimedia.org/wiki/File:Travels_in_the_Air_-_Interior_of_the_Union_balloon_inflated_with_air.jpg\nimage \"Child sits in a car while fastening a seatbelt in the drivers seat in a vehicle\" by Shixart1985 (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Child_sits_in_a_car_while_fastening_a_seatbelt_in_the_drivers_seat_in_a_vehicle.jpg\nimage \"Car interior view showing gear shift and remote on c",
+      "channel": "_festomanolo",
+      "date": "2026-12-30T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmy7fyhq70007tlv7avuyaqgj"
+        }
+      ],
+      "scheduledAt": 1798472280.456973,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
