@@ -1,0 +1,452 @@
+{
+ "id": "lesson-how-a-web-page-opens",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": {
+  "style": "none"
+ },
+ "voice": {
+  "engine": "kokoro",
+  "speaker": "af_heart",
+  "sentenceGap": 0.35
+ },
+ "publish": {
+  "skip": true
+ },
+ "caption": "Your browser asks DNS for the number behind a name, then asks the web server for the page.",
+ "lesson": {
+  "title": "The Internet: how a web page reaches you",
+  "cover": 30,
+  "subject": "Computer Science",
+  "level": "Form 2",
+  "topic": "The Internet",
+  "summary": "Your browser asks DNS for the number behind a name, then asks the web server for the page.",
+  "facts": [
+   "3+1 == 4"
+  ],
+  "quiz": [
+   {
+    "q": "What does DNS do?",
+    "options": [
+     "Draws the web page",
+     "Turns a website name into an IP address",
+     "Stores your passwords"
+    ],
+    "answer": 1,
+    "why": "DNS is like a phone book: you give a name and get a number."
+   },
+   {
+    "q": "A phone opens a website. Which one is the client?",
+    "options": [
+     "The phone",
+     "The web server",
+     "The DNS"
+    ],
+    "answer": 0,
+    "why": "The client is the one that asks. The server answers."
+   },
+   {
+    "q": "Why should you check the spelling of a web address?",
+    "options": [
+     "It makes the page load faster",
+     "A different name can lead to a different website",
+     "The browser needs capital letters"
+    ],
+    "answer": 1,
+    "why": "One wrong letter is another name, and it may belong to a fake site."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "You type a web address and press enter. A moment later, the page is there. Who brought it?",
+   "visual": {
+    "type": "lesson",
+    "vars": {
+     "mx": -1.4,
+     "my": -5.2,
+     "q": 0
+    },
+    "card": "www.tie.go.tz",
+    "do": [
+     {
+      "cue": "page",
+      "card": "www.tie.go.tz"
+     }
+    ],
+    "objects": [
+     {
+      "id": "phone",
+      "type": "rect",
+      "x": -3.3,
+      "y": -1.9,
+      "w": 2.4,
+      "h": 4,
+      "fill": "paper"
+     },
+     {
+      "id": "scr",
+      "type": "rect",
+      "x": -3.3,
+      "y": -1.8,
+      "w": 2,
+      "h": 3,
+      "fill": "softblue"
+     },
+     {
+      "id": "lp",
+      "type": "label",
+      "x": -3.3,
+      "y": 0.75,
+      "text": "your phone",
+      "style": "plain",
+      "size": 0.5
+     },
+     {
+      "id": "srv",
+      "type": "rect",
+      "x": 3.3,
+      "y": -1.9,
+      "w": 2.4,
+      "h": 4,
+      "fill": "softgreen"
+     },
+     {
+      "id": "sl",
+      "type": "line",
+      "repeat": 3,
+      "x1": 2.5,
+      "x2": 4.1,
+      "y1": "-1-i*0.9",
+      "y2": "-1-i*0.9",
+      "color": "deepteal",
+      "width": 8
+     },
+     {
+      "id": "ls",
+      "type": "label",
+      "x": 3.3,
+      "y": 0.75,
+      "text": "web server",
+      "style": "plain",
+      "size": 0.5
+     }
+    ],
+    "room": "class"
+   }
+  },
+  {
+   "say": "Meet the messenger. It carries your request.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "request",
+      "pulse": [
+       "me"
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "id": "me",
+      "type": "mascot",
+      "x": "mx",
+      "y": "my",
+      "mood": "happy"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But there is a problem. Computers do not find each other by name. They use numbers, called I P addresses.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "problem",
+      "set": {
+       "me.mood": "think"
+      },
+      "over": 0
+     },
+     {
+      "cue": "numbers",
+      "card": "name ✗   number ✓"
+     },
+     {
+      "cue": "addresses",
+      "card": "[deepteal:IP address]"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So first, the messenger runs to a kind of phone book, and asks: what is the number for this name?",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "runs",
+      "until": "book",
+      "set": {
+       "mx": 0,
+       "my": 1.1
+      }
+     },
+     {
+      "cue": "name",
+      "card": "www.tie.go.tz = ?"
+     }
+    ],
+    "objects": [
+     {
+      "id": "dns",
+      "type": "rect",
+      "x": 0,
+      "y": 3.6,
+      "w": 4.6,
+      "h": 1.8,
+      "fill": "softamber",
+      "cue": "phone"
+     },
+     {
+      "id": "ld",
+      "type": "label",
+      "x": 0,
+      "y": 3.6,
+      "text": "name → number",
+      "style": "plain",
+      "size": 0.5,
+      "cue": "phone"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The phone book answers with a number. Its real name is the Domain Name System. D N S.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "number",
+      "card": "www.tie.go.tz → [deepamber:a number]",
+      "set": {
+       "me.mood": "happy"
+      },
+      "over": 0.8
+     },
+     {
+      "cue": "Domain",
+      "pulse": [
+       "dns"
+      ],
+      "set": {
+       "ld.text": "DNS",
+       "ld.size": 0.9
+      },
+      "over": 0
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now the messenger knows where to go. It runs to the computer that keeps the website: the web server.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "runs",
+      "until": "keeps",
+      "set": {
+       "mx": 1.4,
+       "my": -5.2
+      }
+     },
+     {
+      "cue": "server",
+      "card": "request → server",
+      "pulse": [
+       "srv",
+       "ls"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "The server reads the request, and sends the page back, cut into small packets.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "packets",
+      "card": "page = many [deepamber:packets]"
+     }
+    ],
+    "objects": [
+     {
+      "id": "pk",
+      "type": "rect",
+      "cue": "sends",
+      "repeat": 5,
+      "x": "mix(2,-2,mod(t*0.45+i/5,1))",
+      "y": "-1.5+0.7*sin(180*mod(t*0.45+i/5,1))",
+      "w": 0.45,
+      "h": 0.45,
+      "fill": "amber"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Your browser joins the packets and draws the page. You asked, so you are the client. The server answered.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "draws",
+      "card": "",
+      "hide": [
+       "pk"
+      ]
+     },
+     {
+      "cue": "client",
+      "card": "[blue:client] asks",
+      "pulse": [
+       "lp"
+      ],
+      "set": {
+       "lp.text": "client"
+      },
+      "over": 0
+     },
+     {
+      "cue": "server",
+      "card": "[blue:client] asks, [deepteal:server] answers",
+      "pulse": [
+       "ls"
+      ],
+      "set": {
+       "ls.text": "server"
+      },
+      "over": 0
+     }
+    ],
+    "objects": [
+     {
+      "id": "p1",
+      "type": "rect",
+      "x": -3.3,
+      "y": -0.75,
+      "w": 1.6,
+      "h": 0.5,
+      "fill": "teal",
+      "cue": "draws"
+     },
+     {
+      "id": "p2",
+      "type": "rect",
+      "x": -3.7,
+      "y": -1.9,
+      "w": 0.8,
+      "h": 1.2,
+      "fill": "amber",
+      "cue": "draws",
+      "at": 0.2
+     },
+     {
+      "id": "p3",
+      "type": "line",
+      "cue": "draws",
+      "at": 0.4,
+      "repeat": 3,
+      "x1": -3.1,
+      "x2": -2.5,
+      "y1": "-1.5-i*0.4",
+      "y2": "-1.5-i*0.4",
+      "width": 6,
+      "color": "grey"
+     }
+    ]
+   }
+  },
+  {
+   "say": "What if one letter in the name is wrong? Then it is a different name, and you may reach a stranger's website.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "letter",
+      "card": "www.t[coral:l]e.go.tz",
+      "hide": [
+       "p1",
+       "p2",
+       "p3"
+      ],
+      "set": {
+       "me.mood": "wow"
+      },
+      "over": 0.8
+     },
+     {
+      "cue": "stranger",
+      "pulse": [
+       "srv"
+      ],
+      "set": {
+       "srv.fill": "softcoral",
+       "ls.text": "stranger"
+      },
+      "over": 0
+     }
+    ]
+   }
+  },
+  {
+   "say": "So check the name before you press enter. Then: look up, ask, and answer.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "check",
+      "card": "check the name",
+      "set": {
+       "srv.fill": "softgreen",
+       "ls.text": "web server",
+       "me.mood": "happy",
+       "mx": 0
+      },
+      "over": 0.8
+     },
+     {
+      "cue": "look",
+      "card": "look up",
+      "pulse": [
+       "dns"
+      ]
+     },
+     {
+      "cue": "ask",
+      "card": "look up → ask",
+      "pulse": [
+       "phone",
+       "scr"
+      ]
+     },
+     {
+      "cue": "answer",
+      "card": "look up → ask → answer",
+      "pulse": [
+       "srv"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
