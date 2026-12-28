@@ -131,3 +131,25 @@
     "hashtags": [
       "#LargeHadronCollider",
       "#CERN",
+      "#HiggsBoson",
+      "#particlephysics",
+      "#scienceexplained"
+    ],
+    "hook": "The biggest machine of its kind sits about 100 metres underground. What is it looking for?",
+    "ytDescription": "Under the border of France and Switzerland, CERN's 27-kilometre Large Hadron Collider accelerates protons near light speed to study what emerges when they collide. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "Large Hadron Collider",
+      "CERN",
+      "Higgs boson",
+      "particle accelerator",
+      "mind-blowing scale",
+      "how science works"
+    ],
+    "ytTitle": "The 27-Kilometre Underground Machine Built to Study the Tiniest Things"
+  },
+  "style": "tech",
+  "theme": "blueprint",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
