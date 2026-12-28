@@ -513,3 +513,46 @@
             "look": "woman",
             "mood": "scared"
           }
+        ],
+        "era": "modern",
+        "label": "Ijumaa tarehe 13?",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.7
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.7
+            ],
+            "id": "vitabu",
+            "kind": "books",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.9,
+              -0.8
+            ],
+            "kind": "lantern"
+          }
+        ],
+        "set": "tavern",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "w"
+          },
+          {
+            "cam": "insert",
+            "cue": "Ijumaa",
+            "focus": "vitabu"
+          },
+          {
+            "cam": "close",
+            "cue": "wanahistoria",
+            "do": {
