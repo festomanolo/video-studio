@@ -2,6 +2,7 @@
 # Keeps `vs gui` (web app + overnight autopilot) running at login, restarting it if it stops.
 #   scripts/autopilot-install.sh            install / reload
 #   scripts/autopilot-install.sh remove     uninstall
+# It also installs the standalone agy supervisor (com.videostudio.supervisor, `vs supervise`).
 # Waking a sleeping Mac before the window needs admin rights once (optional):
 #   sudo pmset repeat wakeorpoweron MTWRFSU 00:55:00
 set -euo pipefail
