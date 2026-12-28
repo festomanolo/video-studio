@@ -87,3 +87,48 @@
           "Italy",
           "Mexico",
           "India"
+        ],
+        "answer": 0,
+        "countdown": 3
+      }
+    },
+    {
+      "say": "Not every celebration sings. Where do temple bells ring 108 times around New Year?",
+      "visual": {
+        "type": "quiz",
+        "question": "Where do temple bells ring 108 times around New Year?",
+        "options": [
+          "Brazil",
+          "Egypt",
+          "Canada",
+          "Japan"
+        ],
+        "answer": 3,
+        "countdown": 3
+      }
+    },
+    {
+      "say": "Last question. Which month is named after Janus, a Roman god shown with two faces?",
+      "visual": {
+        "type": "quiz",
+        "question": "Which month is named after two-faced Roman god Janus?",
+        "options": [
+          "March",
+          "January",
+          "June",
+          "August"
+        ],
+        "answer": 1,
+        "countdown": 3
+      }
+    },
+    {
+      "say": "Did you score five for five? Comment your score and test a friend before midnight.",
+      "visual": {
+        "type": "outro",
+        "title": "HOW MANY OUT OF 5?",
+        "cta": "Comment your score 👇"
+      }
+    }
+  ]
+}
