@@ -87,3 +87,11 @@
         "fx": [
           {
             "name": "rain",
+            "opacity": 0.55
+          }
+        ]
+      }
+    },
+    {
+      "hold": 1.0,
+      "say": "Once I got home, the sun came out, acting like it never met those clouds.",
