@@ -181,3 +181,24 @@
             "nodes": [
               {
                 "cue": "Sensa",
+                "id": "sensors",
+                "label": "Sensa Za Gari",
+                "sub": "kupungua kasi kwa ghafla"
+              },
+              {
+                "cue": "kompyuta",
+                "id": "computer",
+                "label": "Kompyuta Ndogo",
+                "sub": "inaamua mara moja"
+              },
+              {
+                "cue": "airbag",
+                "id": "airbag",
+                "label": "Airbag Inafyatuka",
+                "sub": "papo hapo"
+              }
+            ],
+            "title": "Jinsi Inavyofyatuka"
+          }
+        },
+        {
