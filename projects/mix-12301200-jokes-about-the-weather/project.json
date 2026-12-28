@@ -118,27 +118,8 @@
     "ytTitle": "I Told the Cloud a Secret (Clean Weather Jokes)"
   },
   "style": "glow",
-    {
-      "hold": 0.9,
-      "say": "At least I brought an umbrella, until a breeze turned it into a satellite dish.",
-      "visual": {
-        "type": "fact",
-        "label": "UMBRELLA",
-        "text": "Suddenly a satellite dish ☂️",
-        "imageQuery": "yellow umbrella rain"
-      }
-    },
-    {
-      "hold": 0.9,
-      "say": "That same wind styled my hair for free. Honestly, I see why it doesn't charge.",
-      "visual": {
-        "type": "fact",
-        "label": "WIND",
-        "text": "Free hairstyle. Terrible reviews. 🌬️",
-        "imageQuery": "windy trees bending"
-      }
-    },
-    {
+  "theme": "blueprint",
+  "voice": {
       "hold": 1.0,
       "say": "How does rain know you wore clean shoes? It never knocks. It just drops in.",
       "visual": {
