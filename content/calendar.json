@@ -2971,6 +2971,8 @@
       "hook": "An airbag opens faster than you can blink.",
       "id": "c0152",
       "job": "j1a2bc5e8cde",
+      "makeTries": null,
+      "output": "projects/tech-12300730-how-car-airbag-opens/out/tech-12300730-how-car-airbag-opens.mp4",
       "planned": true,
       "project": "tech-12300730-how-car-airbag-opens",
       "slot": "07:30",
