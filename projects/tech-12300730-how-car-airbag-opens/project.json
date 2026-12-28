@@ -13,6 +13,7 @@
       "say": "An airbag opens faster than you can blink.",
       "visual": {
         "bgQuery": "car steering wheel",
+        "hostClip": "assets/avatar-video/gemini/tech-12300730-how-car-airbag-opens/hook.mp4",
         "kicker": "CAR AIRBAGS",
         "title": "Faster Than a Blink",
         "type": "title"
