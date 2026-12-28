@@ -79,7 +79,23 @@
             "opacity": 0.45
           }
         ],
-  "caption": "I told the cloud a secret and the whole sky teamed up against my walk. Which weather trick gets you most? #weatherjokes #rainydayhumor #umbrellafail #cleanjokes #dadjokes",
+        "imageQuery": "sunny blue sky",
+        "label": "SUNSHINE",
+        "text": "The moment I got home soaked... ☀️",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 0.8,
+      "say": "Which weather trick gets you most? Drop it below, and learn from my mistake.",
+      "visual": {
+        "bgQuery": "rainbow after rain",
+        "cta": "Tell us in the comments 👇",
+        "title": "Which weather trick gets you?",
+        "type": "outro"
+      }
+    }
+  ],
   "social": {
     "hook": "I trusted the weather forecast, opened my umbrella, and somehow came home owning a satellite dish.",
     "caption": "Leaky clouds, guessing forecasts, free wind hairstyles and rain that waits for clean shoes.\nSend this to someone who always forgets an umbrella.\nWhich weather trick gets you the most?",
