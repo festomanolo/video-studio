@@ -216,3 +216,58 @@
           }
         ],
         "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "A popular story says a dog named Robot found it, though historians debate that.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "face": "hist2",
+            "hold": "book",
+            "id": "hist1",
+            "look": "scholar",
+            "mood": "happy"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "hist1",
+            "hold": "scroll",
+            "id": "hist2",
+            "look": "scientist",
+            "mood": "smug"
+          }
+        ],
+        "era": "modern",
+        "label": "The Robot Story",
+        "props": [
+          {
+            "at": [
+              0,
+              -1.2
+            ],
+            "id": "desk",
+            "kind": "table"
+          },
+          {
+            "at": [
+              -0.3,
+              -1.2
+            ],
+            "id": "stack",
+            "kind": "books",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.9,
