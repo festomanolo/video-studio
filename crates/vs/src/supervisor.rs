@@ -163,7 +163,11 @@ fn run_once(root: &Path, reason: &str) {
     s["lastReason"] = json!(reason);
     s["lastOk"] = json!(ok);
     s["lastLog"] = json!(log.to_string_lossy());
-    let _ = std::fs::write(dir(root).join("state.json"), serde_json::to_string_pretty(&s).unwrap_or_default());
+    save(root, &s);
+}
+
+fn save(root: &Path, s: &Value) {
+    let _ = std::fs::write(dir(root).join("state.json"), serde_json::to_string_pretty(s).unwrap_or_default());
 }
 
 pub fn api_get(root: &Path) -> Value {
@@ -174,24 +178,25 @@ pub fn run_now(root: PathBuf) {
     std::thread::spawn(move || run_once(&root, "manual"));
 }
 
-pub fn start(root: PathBuf) {
-    std::thread::spawn(move || {
-        let boot = super::publish::now();
-        loop {
-            std::thread::sleep(std::time::Duration::from_secs(60));
-            let c = cfg(&root);
-            if c["enabled"] != true {
-                continue;
-            }
-            let now = super::publish::now();
-            let delay = c["startupDelayMinutes"].as_f64().unwrap_or(4.0) * 60.0;
-            if now - boot < delay {
-                continue; // after a restart give AutoPost and the studio a few minutes to come up
-            }
-            let Some(slot) = latest_slot(&c, now) else { continue };
-            let last = state(&root)["lastRun"].as_f64().unwrap_or(0.0);
-            if last < slot {
-                run_once(&root, if now - slot > 3600.0 { "catch-up after the computer was off" } else { "scheduled" });
+/// `vs supervise`: the standalone loop. `once` checks now and returns.
+pub fn serve(root: PathBuf, once: bool) {
+    if once {
+        return run_once(&root, "manual");
+    }
+    let mut down = 0;
+    loop {
+        // the first pass waits too, so the studio and AutoPost can come up after a boot
+        std::thread::sleep(std::time::Duration::from_secs(300));
+        let c = cfg(&root);
+        if c["enabled"] != true {
+            continue;
+        }
+        down = if studio_up() { 0 } else { down + 1 };
+        // start it if it is not running; kill it only when it has not answered for 15 minutes
+        if down > 0 {
+            kickstart("com.videostudio.gui", down >= 3);
+            if down >= 3 {
+                down = 0;
             }
         }
     });
