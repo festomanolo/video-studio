@@ -67,6 +67,25 @@
       }
     },
     {
+      "say": "Not every celebration sings. Where do temple bells ring 108 times around New Year?",
+      "visual": {
+        "answer": 3,
+        "countdown": 3,
+        "options": [
+          "Brazil",
+          "Egypt",
+          "Canada",
+          "Japan"
+        ],
+        "question": "Where do temple bells ring 108 times around New Year?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Last question. Which month is named after Janus, a Roman god shown with two faces?",
+      "visual": {
+        "answer": 1,
+        "countdown": 3,
   "caption": "Five New Year traditions around the world — from 12 grapes at midnight to 108 temple bells. How many out of five did you get right? #newyeartrivia #newyeartraditions #worldquiz #triviachallenge #newyearseve",
   "social": {
     "hook": "Where do people race to eat 12 grapes at midnight, and where do temple bells ring 108 times?",
