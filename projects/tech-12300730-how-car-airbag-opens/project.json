@@ -1,0 +1,20 @@
+{
+  "caption": "An airbag opens faster than you can blink, then lets gas out on purpose. #airbag #carsafety #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12300730-how-car-airbag-opens",
+  "mode": "explainer",
+  "music": {
+    "query": "soft electronic ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "An airbag opens faster than you can blink.",
+      "visual": {
+        "bgQuery": "car steering wheel",
+        "kicker": "CAR AIRBAGS",
+        "title": "Faster Than a Blink",
+        "type": "title"
+      }
+    },
