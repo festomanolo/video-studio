@@ -1,0 +1,40 @@
+{
+  "account": "owner",
+  "attempts": 4,
+  "coverMedia": {
+    "id": "c65c5286-0bc2-4810-82cf-0626958d935a",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/IX43AhHGQA.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "10e1ae1c-9889-4e1c-8b68-e72efb1a02e5",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/EUgg9xoUBD.mp4"
+  },
+  "nextAttempt": 1798402115.2133,
+  "publishedAt": 1798402163.997911,
+  "queuedAt": 1798396009.224168,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "This spaceship has a sail, but it isn't waiting for any wind.\n\nA thin, shiny sheet catches the tiny push of sunlight. The push is weak, but it keeps going, so speed slowly builds. Where would you sail first?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#solarsail #spaceexploration #futuretech #spacescience #EverydayTechMagic",
+      "channel": "_festomanolo",
+      "date": "2027-01-01T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmy6a7qoe00009k6xsb1tsyjl"
+        }
+      ],
+      "scheduledAt": 1798402163.99789,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
