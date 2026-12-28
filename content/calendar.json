@@ -3027,6 +3027,7 @@
       "id": "c0154",
       "job": "j1a2be736621",
       "planned": true,
+      "project": "tech-12310730-how-quartz-watch-keeps",
       "slot": "07:30",
       "status": "planned",
       "topic": "How a quartz watch keeps time"
