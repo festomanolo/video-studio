@@ -3176,7 +3176,8 @@
       "resume": null,
       "slot": "12:00",
       "status": "planned",
-      "topic": "Jokes about the weather"
+      "topic": "Jokes about the weather",
+      "tries": 1
     },
     {
       "channel": "mix",
