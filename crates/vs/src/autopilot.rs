@@ -515,7 +515,7 @@ fn tick(st: &S) -> Result<()> {
             let week = ymd(next_monday(c));
             let mut r = run().lock().unwrap();
             let plan_busy = r.plan_job.as_ref().is_some_and(|j| matches!(st.status(j).as_str(), "queued" | "script"));
-            if s["plan"]["enabled"] == true && s["plan"]["weekday"].as_i64() == Some(c.weekday) && s["plan"]["lastWeek"].as_str() != Some(&week) && !plan_busy && settings(st)["plan"]["lastWeek"].as_str() != Some(&week) {
+            if s["plan"]["enabled"] == true && s["plan"]["weekday"].as_i64() == Some(c.weekday) && s["plan"]["lastWeek"].as_str() != Some(&week) && !plan_busy && !week_full(st, &cal, next_monday(c)) && settings(st)["plan"]["lastWeek"].as_str() != Some(&week) {
                 drop(r);
                 drop(_g);
                 let job = start_plan(st, None)?;
