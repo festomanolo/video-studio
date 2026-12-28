@@ -45,7 +45,77 @@
       "kind": "schedule",
       "local": "10:00 local, weekend",
       "platform": "youtube",
-      "status": "error"
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmy769tn30004tlv735guwul1"
+        }
+      ],
+      "scheduledAt": 1798456008.848447,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "year without a summer",
+            "value": "year without a summer"
+          },
+          {
+            "label": "1816",
+            "value": "1816"
+          },
+          {
+            "label": "mount tambora",
+            "value": "mount tambora"
+          },
+          {
+            "label": "tambora eruption 1815",
+            "value": "tambora eruption 1815"
+          },
+          {
+            "label": "largest volcanic eruption",
+            "value": "largest volcanic eruption"
+          },
+          {
+            "label": "frankenstein mary shelley",
+            "value": "frankenstein mary shelley"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "history documentary",
+            "value": "history documentary"
+          },
+          {
+            "label": "yearwithoutasummer",
+            "value": "yearwithoutasummer"
+          },
+          {
+            "label": "mounttambora",
+            "value": "mounttambora"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "frankenstein",
+            "value": "frankenstein"
+          },
+          {
+            "label": "historyfacts",
+            "value": "historyfacts"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "1816: The Year It Snowed in June, and a Volcano Was to Blame #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
     }
   }
 }
