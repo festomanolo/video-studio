@@ -1,0 +1,22 @@
+{
+  "caption": "The biggest machine of its kind studies the smallest things we know. #LargeHadronCollider #CERN #HiggsBoson #particlephysics #scienceexplained",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12301930-the-27-kilometre-machine",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient electronic minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The biggest machine of its kind studies the smallest things we know.",
+      "visual": {
+        "bgQuery": "particle accelerator",
+        "hostClip": "assets/avatar-video/gemini/tech-12301930-the-27-kilometre-machine/hook.mp4",
+        "kicker": "MIND-BLOWING SCALE",
+        "title": "Biggest Machine, Smallest Things",
+        "type": "title"
+      }
+    },
+    {
