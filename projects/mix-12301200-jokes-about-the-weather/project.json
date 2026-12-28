@@ -117,27 +117,7 @@
     ],
     "ytTitle": "I Told the Cloud a Secret (Clean Weather Jokes)"
   },
-  "scenes": [
-    {
-      "hold": 0.6,
-      "say": "I told the cloud a secret. It leaked by lunchtime.",
-      "visual": {
-        "type": "hook",
-        "text": "I told the cloud a secret",
-        "emoji": "☁️",
-        "bgQuery": "rain clouds sky"
-      }
-    },
-    {
-      "hold": 0.9,
-      "say": "I trusted the weather forecast. It promised clear skies, with a strong chance of guessing.",
-      "visual": {
-        "type": "fact",
-        "label": "FORECAST",
-        "text": "Clear skies, strong chance of guessing 🌤️",
-        "imageQuery": "sun behind clouds"
-      }
-    },
+  "style": "glow",
     {
       "hold": 0.9,
       "say": "At least I brought an umbrella, until a breeze turned it into a satellite dish.",
