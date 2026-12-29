@@ -3186,8 +3186,10 @@
       "interrupts": 3,
       "job": "j1a2c121eb4b",
       "planned": true,
+      "project": "tech-01021930-mindset-william-kamkwamba-built",
+      "resume": true,
       "slot": "19:30",
-      "status": "planned",
+      "status": "making",
       "topic": "Mindset: William Kamkwamba built a windmill at 14"
     },
     {
@@ -3435,6 +3437,7 @@
       "topic": "Annie Moore: the first person through Ellis Island"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2027-01-02",
       "facts": "Muscle comes from the Latin word musculus, meaning little mouse. Robot comes from the Czech word robota, meaning forced labour, and became known through Karel Capek's play R.U.R., published in 1920. Quarantine comes from Italian words for forty days, the time ships had to wait in port to keep disease away. Alphabet comes from the first two Greek letters, alpha and beta. Emoji is a Japanese word made from e, picture, and moji, written character; its likeness to the English word emotion is a coincidence.",
