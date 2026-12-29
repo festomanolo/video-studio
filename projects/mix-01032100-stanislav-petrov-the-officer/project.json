@@ -453,3 +453,41 @@
         "props": [
           {
             "at": [
+              0.0,
+              -0.8
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.0,
+              -0.8
+            ],
+            "id": "letter",
+            "kind": "letter",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "known",
+            "focus": "letter"
+          },
+          {
+            "cam": "close",
+            "cue": "2017",
+            "focus": "guide"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "In a moment like that, would you trust the machine or your own judgement?",
+      "visual": {
