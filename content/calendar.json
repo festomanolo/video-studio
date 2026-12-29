@@ -3542,6 +3542,7 @@
       "channel": "mix",
       "date": "2027-01-03",
       "engine": "studio",
+      "error": null,
       "facts": "On 26 September 1983, during the Cold War, Soviet officer Stanislav Petrov was on duty at a centre watching for missile attacks. The warning system reported that the United States had launched missiles. Petrov judged it was a false alarm and reported a system fault instead of an attack. He was right: there were no missiles. The satellites had been fooled by sunlight reflecting off high clouds. The story became widely known only years later. Petrov died in 2017. Closing question: would you trust the machine or your own judgement?",
       "format": "mini documentary",
       "hook": "One night in 1983, a computer said nuclear missiles were coming.",
