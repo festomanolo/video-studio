@@ -3126,6 +3126,8 @@
       "output": "projects/tech-01011930-dart-the-day-humans/out/tech-01011930-dart-the-day-humans.mp4",
       "planned": true,
       "project": "tech-01011930-dart-the-day-humans",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "DART: the day humans moved an asteroid"
