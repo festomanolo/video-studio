@@ -1,0 +1,18 @@
+{
+ "id": "lesson-capacitors-in-series-and-parallel",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "publish": { "skip": true },
+ "caption": "Two capacitors make 9 µF side by side but only 2 µF in one line. Count the charge on the plates and see why.",
+ "lesson": {
+  "title": "Capacitors: why adding one can make less",
+  "cover": 27,
+  "subject": "Physics",
+  "level": "Form 6",
+  "topic": "Capacitors in series and parallel",
+  "summary": "Two capacitors make 9 µF side by side but only 2 µF in one line. Count the charge on the plates and see why.",
