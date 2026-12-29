@@ -1,0 +1,17 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "d55b345d-f75d-43cc-ae47-071610efa51c",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/d1aQXVEWFl.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "14fe67b7-a6a2-4f54-8658-62f27cead66e",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/pxTRCxJ0Eg.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798505172.208423,
+  "queuedAt": 1798505093.343585,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
