@@ -9,3 +9,14 @@
   "mode": "trend",
   "music": {
     "query": "upbeat cheerful",
+    "under": 16
+  },
+  "scenes": [
+    {
+      "hold": 0.4,
+      "say": "My resolution is to stop putting things off. Starting next week.",
+      "visual": {
+        "bgQuery": "wall clock",
+        "emoji": "⏰",
+        "text": "STOP PUTTING THINGS OFF",
+        "type": "hook"
