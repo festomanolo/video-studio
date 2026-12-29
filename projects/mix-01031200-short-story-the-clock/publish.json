@@ -1,0 +1,112 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "76ab860d-4682-45b4-8f7f-21def59bb813",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/zaJcEviDej.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "6bf4ba33-212a-4343-a95a-575e66a0cda9",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/RKBI9SKsHG.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798547394.011144,
+  "queuedAt": 1798547313.224528,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "A new worker tried to fix a station clock that was five minutes late. The town begged them not to.\n\nSome things aren't broken, they're kind. That tiny station clock gave people five extra minutes when it mattered most. Would you leave the clock late or set it on time?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#shortstory #wholesomestory #kindness #storytime #hiddenhistory\n\nCredits:\nmusic \"Weekend Days (Cut Version)\" by UNIVERSFIELD (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/UNIVERSFIELD/sounds/698302",
+      "channel": "florah_vista",
+      "date": "2027-01-03T09:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "12:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmy8ooict00049kj06cdg6yyd"
+        }
+      ],
+      "scheduledAt": 1798547393.586612,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "A new worker at a tiny train station wants to fix a clock that runs five minutes late, until the villagers reveal why it was set that way. Subscribe for more short stories.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#shortstory #wholesomestory #kindness #storytime #hiddenhistory #Shorts\n\nCredits:\nmusic \"Weekend Days (Cut Version)\" by UNIVERSFIELD (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/UNIVERSFIELD/sounds/698302",
+      "channel": "@the-templars",
+      "date": "2027-01-03T09:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "12:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmy8ooitf00059kj0l0chx6qp"
+        }
+      ],
+      "scheduledAt": 1798547394.011078,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "short story",
+            "value": "short story"
+          },
+          {
+            "label": "wholesome story",
+            "value": "wholesome story"
+          },
+          {
+            "label": "station clock",
+            "value": "station clock"
+          },
+          {
+            "label": "five minutes late",
+            "value": "five minutes late"
+          },
+          {
+            "label": "heartwarming story",
+            "value": "heartwarming story"
+          },
+          {
+            "label": "storytime",
+            "value": "storytime"
+          },
+          {
+            "label": "animated short",
+            "value": "animated short"
+          },
+          {
+            "label": "shortstory",
+            "value": "shortstory"
+          },
+          {
+            "label": "wholesomestory",
+            "value": "wholesomestory"
+          },
+          {
+            "label": "kindness",
+            "value": "kindness"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "The Station Clock That Was Always Five Minutes Late #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
