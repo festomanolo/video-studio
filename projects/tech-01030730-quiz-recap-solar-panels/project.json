@@ -82,3 +82,24 @@
         "question": "What vibrates inside a quartz watch to keep time?",
         "type": "quiz"
       }
+    },
+    {
+      "say": "Last question: in which country did William Kamkwamba build his famous windmill?",
+      "visual": {
+        "answer": 1,
+        "bgQuery": "wooden windmill",
+        "countdown": 3,
+        "options": [
+          "Peru",
+          "Malawi",
+          "Norway",
+          "Japan"
+        ],
+        "question": "In which country did William Kamkwamba build his windmill?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Curious minds notice what others miss. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "night sky stars",
