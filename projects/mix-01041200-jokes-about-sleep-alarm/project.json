@@ -32,3 +32,15 @@
         "text": "The only coworker who supports my morning decisions.",
         "type": "fact"
       }
+    },
+    {
+      "hold": 0.8,
+      "say": "My pillow always feels coldest and softest right when I have to leave.",
+      "visual": {
+        "bgQuery": "cozy bed",
+        "imageQuery": "white bed pillow",
+        "label": "THE PILLOW",
+        "text": "Coldest and softest right when it is time to leave.",
+        "type": "fact"
+      }
+    },
