@@ -40,3 +40,24 @@
       "visual": {
         "answer": 2,
         "bgQuery": "coffee pot",
+        "countdown": 3,
+        "options": [
+          "A fish tank",
+          "A clock tower",
+          "A coffee pot",
+          "A bird's nest"
+        ],
+        "question": "What did the first webcam watch?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Question three: what did NASA's DART spacecraft crash into on purpose?",
+      "visual": {
+        "answer": 3,
+        "bgQuery": "asteroid space",
+        "countdown": 3,
+        "options": [
+          "The Moon",
+          "Mars",
+          "The Sun",
