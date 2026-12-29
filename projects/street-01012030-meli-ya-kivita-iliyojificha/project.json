@@ -146,3 +146,40 @@
         "label": "Oktoba 1914",
         "photo": {
           "caption": "Picha: Meli ya kivita ya Ujerumani, SMS Königsberg",
+          "commons": "File:Gw konigsberg 01.jpg",
+          "cue": "Konigsberg"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -2.0
+            ],
+            "kind": "ship"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "iliharibika",
+            "focus": "ship",
+            "shake": true
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mitambo yake ilibebwa kwa nchi kavu hadi Dar es Salaam ikarabatiwe.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.7,
+              0
