@@ -156,3 +156,21 @@
      { "cue": "exactly", "set": { "dv": 1 }, "over": 0.4 },
      { "cue": "third", "card": "0.333… = [deepamber:{1/3}]", "set": { "frac.text": "x = {3/9} = {1/3}", "me.mood": "wow" }, "pulse": ["barfill", "me"], "sfx": "chime" }
     ]
+   }
+  },
+  {
+   "say": "Try zero point seven, seven, seven. Slide, then subtract. Nine x is seven, so x is seven ninths.",
+   "visual": {
+    "type": "lesson",
+    "card": "0.777… = ?",
+    "do": [
+     { "set": { "k": 0, "c": 0, "da": 7, "db": 7, "dv": 0 }, "over": 0 },
+     { "set": { "val": "7/9", "tname.text": "x", "me.mood": "calm" }, "hide": ["nx", "res", "frac", "minus", "sumline"] },
+     { "cue": "Slide", "set": { "k": 1, "tname.text": "10x" }, "over": 0.5, "sfx": "swoosh-air" },
+     { "cue": "subtract", "show": ["minus", "sumline"], "set": { "c": 6 }, "until": "Nine", "ease": "linear", "sfx": "swoosh-soft" },
+     { "cue": "Nine", "show": ["nx"], "card": "[deepteal:9x] = ?" },
+     { "cue": "seven#4", "show": ["res"], "set": { "res.text": "7" }, "card": "[deepteal:9x] = [deepamber:7]" },
+     { "cue": "seven#5", "show": ["frac"], "set": { "frac.text": "x = {7/9}", "n": 9 }, "over": 0, "card": "0.777… = [deepamber:{7/9}]" },
+     { "cue": "seven#5", "set": { "dv": 1, "me.mood": "happy" }, "over": 0.4 }
+    ]
+   }
