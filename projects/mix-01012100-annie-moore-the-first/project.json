@@ -317,3 +317,323 @@
         "set": "hall",
         "shots": [
           {
+            "cam": "medium"
+          },
+          {
+            "cam": "close",
+            "cue": "stepped",
+            "focus": "annie"
+          },
+          {
+            "cam": "insert",
+            "cue": "gold",
+            "focus": "gold"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "More than 12 million immigrants would pass through Ellis Island before it closed in 1954.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.75,
+              0.2
+            ],
+            "face": "camera",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "walk",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "hold": "bag",
+            "id": "worker",
+            "look": "worker",
+            "to": [
+              0.1,
+              0.1
+            ]
+          }
+        ],
+        "crowd": {
+          "act": "walk",
+          "count": 90,
+          "mood": "calm"
+        },
+        "era": "modern",
+        "label": "1892 – 1954",
+        "set": "street",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "establish",
+            "cue": "million"
+          },
+          {
+            "cam": "push",
+            "cue": "1954",
+            "focus": "guide"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "People say officials changed names, yet inspectors used ship lists; historians find little evidence of it.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "face": "table",
+            "hold": "scroll",
+            "id": "inspector",
+            "look": "scholar",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "inspector",
+            "id": "immigrant",
+            "look": "man",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "The name-change myth",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "id": "table",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "id": "letter",
+            "kind": "letter",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "medium"
+          },
+          {
+            "cam": "insert",
+            "cue": "ship",
+            "focus": "letter"
+          },
+          {
+            "cam": "close",
+            "cue": "little",
+            "do": {
+              "inspector": "think"
+            },
+            "focus": "inspector"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "A Texas Annie Moore was long mistaken for her, until 2006 proved Annie stayed in New York.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "face": "table",
+            "hold": "book",
+            "id": "researcher",
+            "look": "scientist",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "researcher",
+            "id": "colleague",
+            "look": "scholar",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "2006",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "id": "table",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "id": "books",
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "2006",
+            "do": {
+              "researcher": "point"
+            },
+            "focus": "researcher",
+            "mood": {
+              "researcher": "happy"
+            }
+          },
+          {
+            "cam": "medium",
+            "cue": "New",
+            "do": {
+              "colleague": "laugh"
+            },
+            "focus": "colleague",
+            "mood": {
+              "colleague": "happy"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Annie crossed an ocean to begin again. What would you carry to start a new life?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.55,
+              0.2
+            ],
+            "face": "camera",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "guide",
+            "hold": "bag",
+            "id": "annie",
+            "look": "woman",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Hidden History",
+        "props": [
+          {
+            "at": [
+              0,
+              -4.0
+            ],
+            "id": "ship",
+            "kind": "ship",
+            "size": 0.55
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "medium",
+            "cue": "begin",
+            "focus": "annie"
+          },
+          {
+            "cam": "push",
+            "cue": "What",
+            "do": {
+              "guide": "point"
+            },
+            "focus": "guide"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Annie Moore was the first immigrant registered at Ellis Island, arriving from County Cork with her two brothers.\nFor decades a Texas woman was mistaken for her, until 2006 proved Annie stayed in New York.\nWhat would you carry to start a new life?",
+    "hashtags": [
+      "#anniemoore",
+      "#ellisisland",
+      "#newyorkhistory",
+      "#hiddenhistory",
+      "#irishhistory"
+    ],
+    "hook": "On New Year's Day 1892, a teenage girl walked into history — yet for years, people got her story wrong.",
+    "ytDescription": "On 1 January 1892, Annie Moore from County Cork became the first immigrant registered at Ellis Island. Discover the real story behind the name-change myth and the 2006 discovery, and follow for more Hidden History.",
+    "ytTags": [
+      "annie moore",
+      "ellis island",
+      "new york harbour",
+      "county cork",
+      "immigration history",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "The First Immigrant at Ellis Island: Annie Moore, 1892"
+  },
+  "style": "cinematic",
+  "theme": "night",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
