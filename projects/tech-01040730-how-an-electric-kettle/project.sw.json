@@ -1,0 +1,54 @@
+{
+  "caption": "Your electric kettle has no computer chip, yet it knows when to switch off. #electrickettle #howitworks #everydaytech #physics",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01040730-how-an-electric-kettle-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "warm ambient minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Birika lako la umeme halina chipu ya kompyuta, lakini linajua maji yakichemka.",
+      "visual": {
+        "bgQuery": "electric kettle",
+        "kicker": "TEKNOLOJIA YA KILA SIKU",
+        "title": "Halina Chipu, Lakini Linajua",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Maji yakichemka juu, mvuke wa moto hushuka kupitia bomba dogo hadi chini.",
+      "visual": {
+        "bgQuery": "boiling water steam",
+        "items": [
+          {
+            "cue": "yakichemka",
+            "icon": "♨️",
+            "text": "Maji yanachemka juu"
+          },
+          {
+            "cue": "mvuke",
+            "icon": "💨",
+            "text": "Mvuke wa moto unatoka"
+          },
+          {
+            "cue": "bomba",
+            "icon": "⬇️",
+            "text": "Unashuka kwenye bomba dogo"
+          }
+        ],
+        "title": "Ishara Ya Mvuke",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Huko chini, mvuke hugonga vipande viwili vya chuma tofauti vilivyounganishwa pamoja.",
+      "visual": {
+        "bgQuery": "metal strip",
+        "nodes": [
+          {
+            "cue": "mvuke",
+            "id": "steam",
+            "label": "Mvuke Wa Moto",
