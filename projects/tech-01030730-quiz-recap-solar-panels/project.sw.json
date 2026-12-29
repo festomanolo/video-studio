@@ -33,3 +33,12 @@
         ],
         "question": "Paneli ya jua hubadilisha nini kuwa umeme?",
         "type": "quiz"
+      }
+    },
+    {
+      "say": "Swali la pili: webcam ya kwanza kabisa ilikuwa ikiangalia kitu gani?",
+      "visual": {
+        "answer": 2,
+        "bgQuery": "coffee pot",
+        "countdown": 3,
+        "options": [
