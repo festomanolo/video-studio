@@ -121,3 +121,12 @@
     "hook": "Maswali matano ya teknolojia ya wiki hii—utapata mangapi?"
   },
   "style": "bold",
+  "theme": "aurora",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "timesteps": 10
+  }
+}
