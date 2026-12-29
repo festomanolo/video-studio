@@ -324,3 +324,44 @@
             ],
             "id": "k",
             "look": "explorer",
+            "mood": "scared"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.9,
+              0.4
+            ],
+            "face": "k",
+            "id": "s1",
+            "look": "scientist"
+          }
+        ],
+        "era": "modern",
+        "photo": {
+          "caption": "Picha: Miti iliyolazwa Tunguska, 1929",
+          "commons": "File:Tunguska Ereignis-1.jpg",
+          "cue": "miti",
+          "secs": 3.0
+        },
+        "props": [
+          {
+            "at": [
+              -0.9,
+              0.2
+            ],
+            "kind": "pine"
+          },
+          {
+            "at": [
+              -0.4,
+              -0.5
+            ],
+            "kind": "rock"
+          }
+        ],
+        "set": "forest",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "k"
