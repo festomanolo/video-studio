@@ -3493,6 +3493,8 @@
     {
       "channel": "mix",
       "date": "2027-01-03",
+      "engine": "studio",
+      "error": null,
       "facts": "Original fiction, a warm 25-35 second story with a beginning, a small struggle and a happy ending: a new worker at a tiny train station wants to repair a clock that runs five minutes late; the villagers beg them not to; the worker learns that the old station keeper set it that way so that people who were running late could still say goodbye; the worker puts down the tools and leaves it as it is. Invent no real facts.",
       "format": "short story",
       "hook": "The station clock was always late, and nobody would fix it.",
