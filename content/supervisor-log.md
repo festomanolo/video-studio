@@ -48,3 +48,4 @@
 
 ## 2026-12-30 01:04
 - **healthy**: AutoPost is reachable (`keyConfigured: true`, 0 recent errors, 58 scheduled ahead) and every entry in `publish` is `done` with no errors.
+- **healthy**: Calendar production has 0 failed items, 173 `ready` (covering all slots through `2027-01-03` except `c0070`), 2 actively `making` (`c0218` and `c0232`, both for `2027-01-04`), and 83 `planned`.
