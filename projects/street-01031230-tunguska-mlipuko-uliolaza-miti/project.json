@@ -1,0 +1,40 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01031230-tunguska-mlipuko-uliolaza-miti",
+  "mode": "trend",
+  "music": {
+    "query": "id:b22c3e69-5781-4abd-b2de-4a529b2e6aa2",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Miti milioni themanini ililala chini. Shimo halikuonekana.",
+      "visual": {
+        "era": "modern",
+        "props": [
+          {
+            "at": [
+              -0.8,
+              0.2
+            ],
+            "kind": "pine"
+          },
+          {
+            "at": [
+              0.9,
+              -0.4
+            ],
+            "kind": "pine"
+          },
+          {
+            "at": [
+              0,
+              -1.2
