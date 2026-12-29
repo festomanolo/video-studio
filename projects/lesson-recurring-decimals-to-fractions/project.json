@@ -202,7 +202,7 @@
     "do": [
      { "cue": "Two", "hide": ["bad"], "card": "27 repeats: 2 digits" },
      { "cue": "slide", "set": { "k": 2, "me.mood": "calm" }, "until": "places", "sfx": "swoosh-air" },
-     { "cue": "slide", "set": { "tname.text": "100x" } },
+     { "cue": "slide", "set": { "tname.text": "100x", "tname.size": 0.52 }, "over": 0 },
      { "cue": "hundred", "pulse": ["tname"], "card": "[deepteal:100x] = 27.2727…" },
      { "cue": "match", "set": { "me.mood": "happy" } }
     ]
