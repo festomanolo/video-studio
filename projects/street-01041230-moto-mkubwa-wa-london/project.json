@@ -287,3 +287,39 @@
           },
           {
             "cam": "pull",
+            "cue": "majivu"
+          }
+        ],
+        "time": "grey",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo siri inapozidi: makanisa 87 na Kanisa Kuu la St Paul's nayo yalianguka.",
+      "visual": {
+        "cast": [
+          {
+            "act": "pray",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "cross",
+            "id": "b",
+            "look": "bishop",
+            "mood": "sad"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 28,
+          "mood": "sad"
+        },
+        "label": "Makanisa 87 na St Paul's",
+        "photo": {
+          "caption": "Mchoro: Moto na Kanisa la Old St Paul's, 1670",
+          "commons": "File:The Great Fire of London, with Ludgate and Old St. Paul's.JPG",
+          "cue": "Paul's"
+        },
+        "set": "church",
