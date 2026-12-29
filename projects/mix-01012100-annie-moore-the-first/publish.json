@@ -63,5 +63,13 @@
             "label": "ellis island",
             "value": "ellis island"
           },
+          {
+            "label": "new york harbour",
+            "value": "new york harbour"
+          },
+          {
+            "label": "county cork",
+            "value": "county cork"
+          },
   "status": "retry"
 }
