@@ -162,3 +162,86 @@
               {
                 "cue": "kwanza",
                 "icon": "📷",
+                "text": "Picha za kwanza zilitoka na ukungu"
+              },
+              {
+                "cue": "kioo",
+                "icon": "🪞",
+                "text": "Kioo kikuu kilikosewa umbo kidogo"
+              },
+              {
+                "cue": "kilikosewa",
+                "icon": "📐",
+                "text": "Kilikuwa bapa mno pembeni"
+              }
+            ],
+            "title": "Kilichoharibika"
+          }
+        },
+        {
+          "say": "Ukingo ulikuwa bapa kwa sehemu mbili za milioni moja ya mita, sehemu ya hamsini ya unywele.",
+          "visual": {
+            "label": "za milioni moja ya mita",
+            "sub": "Karibu sehemu moja ya hamsini ya unene wa unywele"
+          }
+        },
+        {
+          "say": "Disemba mwaka tisini na tatu, wanaanga waliifuata na kuifungia lenzi za kurekebisha, kama miwani.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "wanaanga",
+                "id": "astronauts",
+                "label": "Wanaanga",
+                "sub": "walifika Disemba 1993"
+              },
+              {
+                "cue": "lenzi",
+                "id": "optics",
+                "label": "Lenzi Za Kurekebisha",
+                "sub": "ziliwekwa kama miwani"
+              },
+              {
+                "cue": "miwani",
+                "id": "focus",
+                "label": "Picha Safi",
+                "sub": "mwanga ulilenga sawa"
+              }
+            ],
+            "title": "Miwani Ya Angani"
+          }
+        },
+        {
+          "say": "Baada ya hapo picha zikawa safi, na Hubble ikafanya ugunduzi mkubwa maarufu.",
+          "visual": {
+            "kicker": "BAADA YA MAREKEBISHO",
+            "subtitle": "Kutoka ukungu hadi ugunduzi maarufu",
+            "title": "Picha Safi"
+          }
+        },
+        {
+          "say": "Kosa si mwisho ukiamua kulirekebisha. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Kosa Si Mwisho Ukirekebisha"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Kioo cha Hubble kilikosewa kwa sehemu moja ya hamsini tu ya unywele.\nWanaanga walipanda mwaka tisini na tatu na kuifungia miwani ya angani.\nNi kosa gani kubwa ulilowahi kuligeuza kuwa ushindi?",
+        "hashtags": [
+          "#hubble",
+          "#angani",
+          "#historiayateknolojia",
+          "#teknolojia",
+          "#sayansi"
+        ],
+        "hook": "Darubini kubwa ya angani ilirushwa ikiwa na ukungu. Walirekebishaje tatizo hilo huko angani?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
