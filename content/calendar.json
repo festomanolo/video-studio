@@ -3096,6 +3096,8 @@
       "output": "projects/tech-01010730-how-thermos-keeps-drinks/out/tech-01010730-how-thermos-keeps-drinks.mp4",
       "planned": true,
       "project": "tech-01010730-how-thermos-keeps-drinks",
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How a thermos keeps drinks hot"
