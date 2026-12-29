@@ -215,3 +215,21 @@
      { "cue": "smaller", "pulse": ["cB"] }
     ]
    }
+  },
+  {
+   "say": "This is called series. The volts add, and each is Q over C. Q is the same, so cancel it.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "series", "card": "series", "set": { "me.mood": "calm" } },
+     { "cue": "volts", "card": "[deepamber:V = V_1 + V_2]", "pulse": ["vA", "vB"] },
+     { "cue": "Q", "card": "{Q/C} = {Q/C_1} + {Q/C_2}" },
+     { "cue": "cancel", "card": "{1/C} = {1/C_1} + {1/C_2}", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+    ]
+   }
+  },
+  {
+   "say": "Phone chargers can use capacitors side by side, to store more charge. For high voltages, engineers join several in a line, to share the volts.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
