@@ -106,3 +106,39 @@
           {
             "cam": "wide"
           },
+          {
+            "cam": "close",
+            "cue": "daftari",
+            "focus": "s"
+          },
+          {
+            "cam": "insert",
+            "cue": "sita",
+            "focus": "table"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, mwaka 1666. Tarehe mbili Septemba, moto ulianza kwenye duka la mikate, Pudding Lane.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.6,
+              0.2
+            ],
+            "face": "right",
+            "id": "w",
+            "look": "worker"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.7,
+              0.4
+            ],
+            "face": "w",
