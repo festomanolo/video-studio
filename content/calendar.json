@@ -3092,6 +3092,8 @@
       "hook": "The secret inside a thermos is almost nothing at all.",
       "id": "c0156",
       "job": "j1a2bf380477",
+      "makeTries": null,
+      "output": "projects/tech-01010730-how-thermos-keeps-drinks/out/tech-01010730-how-thermos-keeps-drinks.mp4",
       "planned": true,
       "project": "tech-01010730-how-thermos-keeps-drinks",
       "slot": "07:30",
