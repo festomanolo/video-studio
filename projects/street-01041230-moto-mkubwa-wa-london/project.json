@@ -34,3 +34,39 @@
         "props": [
           {
             "at": [
+              0.45,
+              0.3
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "fire",
+            "shake": true
+          },
+          {
+            "cam": "extreme",
+            "cue": "nyumba",
+            "focus": "g"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Jiji zima liliwaka moto, lakini daftari la serikali likabaki na majina sita pekee.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "right",
+            "hold": "scroll",
