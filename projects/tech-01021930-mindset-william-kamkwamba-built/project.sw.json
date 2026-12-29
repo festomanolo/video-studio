@@ -1,0 +1,160 @@
+{
+  "caption": "He had no school fees, so he built electricity from scrap. #williamkamkwamba #mindset #everydaytech #malawi",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01021930-mindset-william-kamkwamba-built-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "uplifting acoustic guitar",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Hakuwa na ada ya shule, akatengeneza umeme kwa vyuma chakavu.",
+      "visual": {
+        "bgQuery": "wooden windmill",
+        "kicker": "MTIZAMO",
+        "subtitle": "William Kamkwamba, Malawi",
+        "title": "Umeme Kutoka Vyuma Chakavu",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Wakati wa njaa miaka ya elfu mbili nchini Malawi, William Kamkwamba aliacha shule.",
+      "visual": {
+        "bgQuery": "rural classroom",
+        "items": [
+          {
+            "cue": "njaa",
+            "icon": "🌾",
+            "text": "Njaa ilipiga Malawi"
+          },
+          {
+            "cue": "Kamkwamba",
+            "icon": "👦",
+            "text": "William Kamkwamba"
+          },
+          {
+            "cue": "aliacha",
+            "icon": "🏫",
+            "text": "Hakuna ada ya shule"
+          }
+        ],
+        "title": "Kikwazo Kikubwa",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Badala ya kukata tamaa, alisoma vitabu maktaba, kikiwemo cha Using Energy.",
+      "visual": {
+        "bgQuery": "open library book",
+        "kicker": "KUJIFUNZA MWENYEWE",
+        "subtitle": "Vitabu vya bure maktaba",
+        "title": "Kusoma Using Energy",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Akiwa na miaka kumi na nne, alitengeneza kinu cha upepo kwa baiskeli na feni ya trekta.",
+      "visual": {
+        "bgQuery": "bicycle wheel",
+        "label": "miaka kumi na nne",
+        "sub": "Alijenga kinu cha upepo kwa vifaa vya baiskeli na feni ya trekta",
+        "type": "stat",
+        "value": "14"
+      }
+    },
+    {
+      "say": "Fikiria kama feni kinyume chake: upepo unazungusha mapanga na kutoa umeme.",
+      "visual": {
+        "bgQuery": "metal fan blades",
+        "nodes": [
+          {
+            "cue": "upepo",
+            "id": "wind",
+            "label": "Upepo",
+            "sub": "unasukuma mapanga"
+          },
+          {
+            "cue": "unazungusha",
+            "id": "blades",
+            "label": "Feni Ya Trekta",
+            "sub": "inazungusha vifaa vya baiskeli"
+          },
+          {
+            "cue": "umeme",
+            "id": "power",
+            "label": "Umeme",
+            "sub": "unaingia nyumbani"
+          }
+        ],
+        "title": "Feni Kinyume Chake",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Uliwasha taa nyumbani kwao, na majirani wakaja kuchaji simu zao.",
+      "visual": {
+        "bgQuery": "light bulb glowing",
+        "items": [
+          {
+            "cue": "taa",
+            "icon": "💡",
+            "text": "Taa ziliwaka nyumbani"
+          },
+          {
+            "cue": "majirani",
+            "icon": "🏘️",
+            "text": "Majirani walifika"
+          },
+          {
+            "cue": "simu",
+            "icon": "📱",
+            "text": "Walichaji simu zao"
+          }
+        ],
+        "title": "Umeme Kwa Kijiji",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Mwaka elfu mbili kumi na nne alihitimu Dartmouth, akisimulia The Boy Who Harnessed the Wind.",
+      "visual": {
+        "bgQuery": "university graduation",
+        "label": "alihitimu Chuo Kikuu cha Dartmouth",
+        "sub": "Marekani • Hadithi kwenye kitabu cha The Boy Who Harnessed the Wind",
+        "type": "stat",
+        "value": "2014"
+      }
+    },
+    {
+      "say": "Anza na ulichonacho na endelea kujifunza. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "person reading book",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Anza Na Ulichonacho",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "William Kamkwamba wa Malawi alisoma vitabu maktaba na kugeuza vifaa vya baiskeli na feni ya trekta kuwa kinu cha upepo.\nKikawasha taa nyumbani na kuchaji simu za majirani.\nUmewahi kutengeneza kitu gani kwa vifaa ulivyokuwa navyo?",
+    "hashtags": [
+      "#williamkamkwamba",
+      "#teknolojia",
+      "#ujuzi",
+      "#malawi",
+      "#mafanikio"
+    ],
+    "hook": "Hakuwa na ada ya shule, akatengeneza umeme kwa vyuma chakavu akiwa na miaka 14. Aliwezaje?"
+  },
+  "style": "clean",
+  "theme": "forest",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "timesteps": 10
+  }
+}
