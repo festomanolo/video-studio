@@ -1,0 +1,37 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01012030-meli-ya-kivita-iliyojificha",
+  "mode": "trend",
+  "music": {
+    "query": "id:2dd00900-c00e-49fb-9be4-f15102770c43",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Meli kubwa ya kivita ya Ujerumani iliwahi kujificha ndani ya mto Rufiji.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "telescope",
+            "id": "cap",
+            "look": "captain",
+            "mood": "smug"
+          }
+        ],
+        "label": "Delta ya Rufiji",
+        "props": [
+          {
+            "at": [
