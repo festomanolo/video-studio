@@ -442,3 +442,40 @@
               0
             ],
             "face": "right",
+            "id": "ask",
+            "look": "askari"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "ask",
+            "id": "off",
+            "look": "officer"
+          }
+        ],
+        "photo": {
+          "caption": "Picha: Mzinga uliookolewa kutoka meli ya Königsberg, 1916",
+          "commons": "File:Gun used by the German Schutztruppe in the battle for Kondoa Irangi from the cruiser \"Königsberg\" in position, 1916.png",
+          "cue": "mizinga"
+        },
+        "props": [
+          {
+            "at": [
+              0.1,
+              -0.5
+            ],
+            "kind": "cannon"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "cannon"
+          },
+          {
+            "cam": "medium",
+            "cue": "kumi"
