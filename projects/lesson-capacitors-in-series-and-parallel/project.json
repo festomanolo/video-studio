@@ -170,7 +170,7 @@
    }
   },
   {
-   "say": "Its own charge can only shift, minus up and plus down. So both hold the same charge.",
+   "say": "Its own charge can only shift. Electrons move up, and leave plus below. So both hold the same charge.",
    "visual": {
     "type": "lesson",
     "do": [
