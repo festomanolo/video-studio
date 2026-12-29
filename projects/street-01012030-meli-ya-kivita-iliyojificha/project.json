@@ -405,3 +405,40 @@
             "at": [
               0.2,
               -1.6
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "Malta",
+            "focus": "cap"
+          },
+          {
+            "cam": "insert",
+            "cue": "ikazamishwa",
+            "focus": "ship",
+            "shake": true
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Cha kushangaza: waliokoa mizinga yote kumi wakiitumia nchi kavu, meli ikizama mtoni.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "right",
