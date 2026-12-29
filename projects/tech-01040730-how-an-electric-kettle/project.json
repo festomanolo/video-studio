@@ -179,7 +179,6 @@
         {
           "say": "Maji yakichemka juu, mvuke wa moto hushuka kupitia bomba dogo hadi chini.",
           "visual": {
-            "title": "Ishara Ya Mvuke",
             "items": [
               {
                 "cue": "yakichemka",
@@ -196,7 +195,8 @@
                 "icon": "⬇️",
                 "text": "Unashuka kwenye bomba dogo"
               }
-            ]
+            ],
+            "title": "Ishara Ya Mvuke"
           }
         },
         {
