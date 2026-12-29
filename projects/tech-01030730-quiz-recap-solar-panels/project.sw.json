@@ -59,3 +59,12 @@
         "countdown": 3,
         "options": [
           "Mwezi",
+          "Sayari ya Mars",
+          "Jua",
+          "Asteroidi"
+        ],
+        "question": "Chombo cha NASA cha DART kiligonga nini kwa makusudi?",
+        "type": "quiz"
+      }
+    },
+    {
