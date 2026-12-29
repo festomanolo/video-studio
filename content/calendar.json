@@ -2912,7 +2912,8 @@
       "notes": "The outsider story is a debunked myth: say so plainly.",
       "output": "projects/street-01022030-great-zimbabwe-na-uongo/out/street-01022030-great-zimbabwe-na-uongo.mp4",
       "project": "street-01022030-great-zimbabwe-na-uongo",
-      "resume": true,
+      "resume": null,
+      "retryAfter": null,
       "slot": "20:30",
       "status": "making",
       "topic": "Great Zimbabwe na uongo wa wakoloni"
