@@ -3214,6 +3214,7 @@
       "hook": "Five questions from this week. Can you get them all?",
       "id": "c0160",
       "job": "j1a2c18fda7a",
+      "makeTries": 1,
       "mode": "trend",
       "planned": true,
       "project": "tech-01030730-quiz-recap-solar-panels",
