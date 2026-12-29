@@ -75,3 +75,14 @@
     {
       "hold": 0.8,
       "say": "I promised to use my phone less, right after checking how everyone else is doing.",
+      "visual": {
+        "imageQuery": "smartphone hand",
+        "label": "LESS SCREEN TIME",
+        "text": "Using the phone less, starting soon.",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 0.6,
+      "say": "Which resolution already slipped for you? Share this with a friend, because...",
+      "visual": {
