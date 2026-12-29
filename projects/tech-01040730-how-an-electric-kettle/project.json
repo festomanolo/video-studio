@@ -74,8 +74,9 @@
     {
       "say": "Picture a pair of runners holding hands: if one speeds up, they must curve.",
       "visual": {
-        "type": "title",
+        "bgQuery": "people running",
         "kicker": "HOW IT WORKS",
+        "subtitle": "Different speeds force a curve",
         "title": "One Pulls Ahead",
         "subtitle": "Different speeds force a curve",
         "bgQuery": "people running"
