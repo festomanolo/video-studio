@@ -80,3 +80,85 @@
             "label": "Correcting Optics",
             "sub": "fitted like glasses"
           },
+          {
+            "cue": "glasses",
+            "id": "focus",
+            "label": "Sharp Focus",
+            "sub": "clear deep-space views"
+          }
+        ],
+        "title": "Space Glasses",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "After that, the pictures turned sharp, and Hubble went on to make famous discoveries.",
+      "visual": {
+        "kicker": "AFTER THE FIX",
+        "preset": "orbit",
+        "subtitle": "From blurry images to famous discoveries",
+        "title": "Sharp Focus",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "A mistake isn't the end if you fix it. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "deep space galaxy",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Mistakes Can Be Fixed",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Hubble's main mirror was off by just one fiftieth of a human hair.\nAstronauts flew up in 1993 and fitted it with space glasses.\nWhat's the biggest mistake you turned around?",
+    "card": {
+      "bottom": "Astronauts gave Hubble glasses, and a mistake became a triumph.",
+      "top": "A giant space telescope launched with blurry eyesight"
+    },
+    "hashtags": [
+      "#hubble",
+      "#spacetelescope",
+      "#techhistory",
+      "#space",
+      "#astronomy"
+    ],
+    "hook": "A giant space telescope was launched with blurry eyesight. How did they fix it in space?",
+    "ytDescription": "In 1990, the Hubble Space Telescope launched with blurry vision because its mirror was off by a fraction of a hair. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "Hubble Space Telescope",
+      "Hubble mirror",
+      "space telescope",
+      "history of tech",
+      "astronomy",
+      "space glasses"
+    ],
+    "ytTitle": "Hubble: The Space Telescope That Needed Glasses"
+  },
+  "style": "cinematic",
+  "theme": "night",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Darubini kubwa ya angani ilirushwa ikiwa na macho yenye ukungu.",
+          "visual": {
+            "kicker": "DARUBINI YA HUBBLE",
+            "title": "Macho Yenye Ukungu"
+          }
+        },
+        {
+          "say": "Darubini ya Hubble ilirushwa angani Aprili mwaka tisini, tayari kutazama anga za mbali.",
+          "visual": {
+            "label": "ilirushwa angani Aprili",
+            "sub": "Darubini ya Angani ya Hubble"
+          }
+        },
+        {
+          "say": "Lakini picha zake za kwanza zilitoka na ukungu kwa sababu kioo kikuu kilikosewa kidogo.",
+          "visual": {
+            "items": [
+              {
+                "cue": "kwanza",
+                "icon": "📷",
