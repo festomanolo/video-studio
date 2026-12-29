@@ -1,0 +1,145 @@
+{
+  "caption": "Humans have already pushed an asteroid into a new path. #nasadart #planetarydefense #asteroid #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01011930-dart-the-day-humans-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient space minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Binadamu tayari wamesukuma asteroidi na kuibadilisha njia yake.",
+      "visual": {
+        "bgQuery": "asteroid space",
+        "kicker": "ULINZI WA DUNIA",
+        "title": "Siku Binadamu Waliposukuma Asteroidi",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Tarehe ishirini na sita Septemba elfu mbili ishirini na mbili, NASA iligonga Dimorphos kwa chombo cha DART.",
+      "visual": {
+        "bgQuery": "spacecraft rocket launch",
+        "label": "chombo cha DART kiligonga Dimorphos",
+        "sub": "26 Septemba 2022 — mgongano wa makusudi",
+        "type": "stat",
+        "value": "2022"
+      }
+    },
+    {
+      "say": "Dimorphos ina upana wa mita mia moja sitini, na inazunguka asteroidi kubwa zaidi inayoitwa Didymos.",
+      "visual": {
+        "bgQuery": "rocky moon crater",
+        "items": [
+          {
+            "cue": "mia",
+            "icon": "🪨",
+            "text": "Upana wa mita 160 hivi"
+          },
+          {
+            "cue": "inazunguka",
+            "icon": "🔄",
+            "text": "Inazunguka asteroidi kubwa"
+          },
+          {
+            "cue": "Didymos",
+            "icon": "🪐",
+            "text": "Didymos na Dimorphos"
+          }
+        ],
+        "title": "Lengo Lenyewe",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "DART iligonga kwa kilomita sita kwa sekunde, kama kugusa gololi ikabadilisha njia yake.",
+      "visual": {
+        "bgQuery": "glass marbles",
+        "nodes": [
+          {
+            "cue": "DART",
+            "id": "dart",
+            "label": "DART",
+            "sub": "kilomita 6 kwa sekunde"
+          },
+          {
+            "cue": "kugusa",
+            "id": "hit",
+            "label": "Msukumo Mdogo",
+            "sub": "kama kugusa gololi"
+          },
+          {
+            "cue": "njia",
+            "id": "path",
+            "label": "Njia Mpya",
+            "sub": "mzunguko unabadilika"
+          }
+        ],
+        "title": "Jinsi Ilivyofanya Kazi",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kabla ya mgongano, mzunguko mmoja ulichukua saa kumi na moja na dakika hamsini na tano. Baadaye ukapungua zaidi ya dakika thelathini.",
+      "visual": {
+        "bgQuery": "mechanical clock",
+        "label": "dakika zilizopungua kwa mzunguko",
+        "sub": "Kutoka saa 11 na dakika 55",
+        "type": "stat",
+        "value": "30"
+      }
+    },
+    {
+      "say": "Asteroidi hii haikuwa hatari kwa Dunia. NASA ilikuwa inajaribu jinsi ya kutulinda baadaye.",
+      "visual": {
+        "kicker": "HAKUKUWA NA HATARI",
+        "preset": "globe",
+        "subtitle": "Kujifunza jinsi ya kuilinda Dunia",
+        "title": "Jaribio La Baadaye",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Kusukuma jiwe la angani kunaonekana hakuwezekani, mpaka ukigawa tatizo na kufanya mazoezi mapema.",
+      "visual": {
+        "bgQuery": "night sky stars",
+        "kicker": "SOMO KUBWA",
+        "subtitle": "Msukumo mmoja mdogo unatosha",
+        "title": "Fanya Mazoezi Kabla Ya Tatizo",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Tatizo linaloonekana haliwezekani linaweza kufanyiwa mazoezi. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "telescope night sky",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+        "title": "Kila Tatizo Linaweza Kufanyiwa Mazoezi",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mwaka 2022, NASA iligonga asteroidi ndogo ya Dimorphos makusudi ili kupima kama tunaweza kuisogeza.\nMgongano huo ulipunguza zaidi ya dakika 30 kwenye mzunguko wake, ukithibitisha tunaweza kujiandaa mapema.\nUngependa kuongoza chombo cha kulinda Dunia?",
+    "hashtags": [
+      "#nasadart",
+      "#sayari",
+      "#asteroidi",
+      "#angani",
+      "#teknolojia"
+    ],
+    "hook": "Binadamu tayari wamewahi kusukuma asteroidi na kubadilisha njia yake. Ilitokeaje?"
+  },
+  "style": "tech",
+  "theme": "aurora",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
