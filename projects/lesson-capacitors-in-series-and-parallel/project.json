@@ -197,3 +197,21 @@
      { "cue": "six", "card": "[deepamber:2 V + 4 V = 6 V]", "pulse": ["segA", "segB", "read"] },
      { "cue": "big", "pulse": ["cA"] },
      { "cue": "small", "pulse": ["cB"] }
+    ],
+    "objects": [
+     { "id": "vA", "type": "label", "x": 2.85, "y": 1.6, "text": "2 V", "color": "softamber", "size": 0.56, "cue": "two" },
+     { "id": "vB", "type": "label", "x": 2.85, "y": -1.6, "text": "4 V", "color": "amber", "size": 0.56, "cue": "four" }
+    ]
+   }
+  },
+  {
+   "say": "Only twelve microcoulombs, for six volts. That is two microfarads, less than the smaller one!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Twelve", "card": "[coral:12 µC]", "pulse": ["sAp", "sApt"] },
+     { "cue": "six", "card": "[coral:12 µC] ÷ [deepamber:6 V]", "pulse": ["read"] },
+     { "cue": "two", "card": "[coral:12 µC] ÷ [deepamber:6 V] = [deepteal:2 µF]", "set": { "me.mood": "wow" }, "pulse": ["me"] },
+     { "cue": "smaller", "pulse": ["cB"] }
+    ]
+   }
