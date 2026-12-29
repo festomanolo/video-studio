@@ -1,0 +1,572 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01021230-antikythera-kompyuta-ya-miaka",
+  "mode": "trend",
+  "music": {
+    "query": "id:0fe24229-118d-4e24-8c46-97f2c0841756",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Kompyuta ya miaka elfu mbili ilikutwa chini ya bahari.",
+      "visual": {
+        "label": "Chini ya bahari",
+        "props": [
+          {
+            "at": [
+              0,
+              0.2
+            ],
+            "kind": "gears"
+          },
+          {
+            "at": [
+              -1.2,
+              -2.5
+            ],
+            "kind": "ship"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "gears",
+            "shake": true
+          },
+          {
+            "cam": "extreme",
+            "cue": "ilikutwa",
+            "focus": "gears"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wakati ule hapakuwa na umeme wala viwanda. Basi nani aliunda mtambo huu wa ajabu?",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              0,
+              0
+            ],
+            "id": "sc",
+            "look": "scholar",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "props": [
+          {
+            "at": [
+              0.4,
+              0.5
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.4,
+              0.5
+            ],
+            "kind": "gears",
+            "y": 0.85
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "sc"
+          },
+          {
+            "cam": "medium",
+            "cue": "Basi"
+          },
+          {
+            "cam": "insert",
+            "cue": "mtambo",
+            "focus": "gears"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, mwaka 1900. Wazamiaji wa sifongo walipata mabaki ya meli karibu na Antikythera.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.5,
+              0.2
+            ],
+            "face": "right",
+            "id": "cap",
+            "look": "captain"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.2
+            ],
+            "face": "cap",
+            "id": "sal",
+            "look": "sailor"
+          }
+        ],
+        "era": "modern",
+        "label": "Antikythera, Ugiriki · 1900",
+        "photo": {
+          "caption": "Picha: Kisiwa cha Antikythera, Ugiriki",
+          "commons": "File:Antikythera.JPG",
+          "cue": "Antikythera"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -1.5
+            ],
+            "kind": "ship"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "Wazamiaji",
+            "focus": "cap"
+          },
+          {
+            "cam": "wide",
+            "cue": "meli"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Walichukua donge la shaba iliyooza. Lakini mwaka 1902, mtu aligundua magurudumu ya gia ndani.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              0,
+              0
+            ],
+            "id": "sc",
+            "look": "scholar",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Uchunguzi · 1902",
+        "photo": {
+          "caption": "Picha: Kipande cha mtambo wa Antikythera",
+          "commons": "File:NAMA Machine d'Anticythère 1.jpg",
+          "cue": "shaba"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              0.6
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              0.6
+            ],
+            "kind": "gears",
+            "y": 0.85
+          },
+          {
+            "at": [
+              1.1,
+              -0.5
+            ],
+            "kind": "books"
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "sc"
+          },
+          {
+            "cam": "close",
+            "cue": "mwaka",
+            "focus": "sc",
+            "mood": {
+              "sc": "scared"
+            }
+          },
+          {
+            "cam": "insert",
+            "cue": "gia",
+            "focus": "gears",
+            "shake": true
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo penye fumbo: wataalamu wanabishana mwaka wake, na angalau gia thelathini zimesalia.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "s2",
+            "hold": "book",
+            "id": "s1",
+            "look": "scholar"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "s1",
+            "id": "s2",
+            "look": "woman"
+          }
+        ],
+        "era": "modern",
+        "label": "Zaidi ya gia 30",
+        "photo": {
+          "caption": "Picha: Magurudumu ya shaba ya mtambo huo",
+          "commons": "File:The Antikythera Mechanism (3471987204).jpg",
+          "cue": "gia"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              0.6
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              0.6
+            ],
+            "kind": "gears",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "wataalamu",
+            "focus": "s1"
+          },
+          {
+            "cam": "insert",
+            "cue": "thelathini",
+            "focus": "gears"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Ukiizungusha kwa mkono, ilipima mwendo wa Jua na Mwezi, na kutabiri kupatwa kwa jua.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "scroll",
+            "id": "gr",
+            "look": "greek"
+          }
+        ],
+        "era": "ancient",
+        "label": "Jua, Mwezi na kupatwa",
+        "props": [
+          {
+            "at": [
+              -0.9,
+              0.3
+            ],
+            "kind": "globe"
+          },
+          {
+            "at": [
+              0.9,
+              0.3
+            ],
+            "kind": "telescope"
+          },
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "kind": "candles"
+          }
+        ],
+        "set": "temple",
+        "shots": [
+          {
+            "cam": "orbit",
+            "focus": "gr"
+          },
+          {
+            "cam": "low",
+            "cue": "Jua",
+            "focus": "gr"
+          },
+          {
+            "cam": "push",
+            "cue": "kupatwa",
+            "focus": "gr"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Kitu ambacho wachache wanajua: ilifuata pia ratiba ya michezo ya zamani, ikiwemo Michezo ya Olimpiki.",
+      "visual": {
+        "cast": [
+          {
+            "act": "cheer",
+            "at": [
+              0,
+              0
+            ],
+            "id": "gr",
+            "look": "greek",
+            "mood": "happy"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 40,
+          "mood": "happy"
+        },
+        "era": "ancient",
+        "label": "Michezo ya Olimpiki",
+        "props": [
+          {
+            "at": [
+              -1.2,
+              -1.0
+            ],
+            "kind": "banner"
+          },
+          {
+            "at": [
+              1.3,
+              -1.2
+            ],
+            "kind": "column"
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "ratiba",
+            "focus": "gr"
+          },
+          {
+            "cam": "top",
+            "cue": "Olimpiki"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Leo inaitwa kompyuta ya kwanza ya kiufundi, na imehifadhiwa makumbusho ya kitaifa mjini Athens.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "m",
+            "id": "w",
+            "look": "woman"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "w",
+            "id": "m",
+            "look": "man"
+          }
+        ],
+        "era": "modern",
+        "label": "Athens, Ugiriki",
+        "photo": {
+          "caption": "Picha: Makumbusho ya Kitaifa ya Akiolojia, Athens",
+          "commons": "File:Aspiotis Athens Archaeological Museum 1.jpg",
+          "cue": "Athens"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              0.5
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              0.5
+            ],
+            "kind": "gears",
+            "y": 0.85
+          },
+          {
+            "at": [
+              -1.5,
+              -1.4
+            ],
+            "kind": "column"
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "pull",
+            "focus": "m"
+          },
+          {
+            "cam": "insert",
+            "cue": "imehifadhiwa",
+            "focus": "gears"
+          },
+          {
+            "cam": "wide",
+            "cue": "Athens"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Unafikiri ilikuwa kifaa cha kawaida cha wanajimu, au siri ya teknolojia iliyopotea? Nifollow!",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "au",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "Nifollow",
+            "do": {
+              "s": "wave"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Wazamiaji walipata donge la shaba mwaka 1900. Miaka miwili baadaye, wakakuta gia thelathini ndani.\nIliweza kupima Jua, Mwezi na hata Michezo ya Olimpiki.\nUnafikiri teknolojia hii ilitoka wapi?",
+    "hashtags": [
+      "#Antikythera",
+      "#historia",
+      "#Tanzania",
+      "#Ugiriki",
+      "#sirizadunia"
+    ],
+    "hook": "Kompyuta ya miaka 2,000 ilipatikana chini ya bahari. Ilikuwa inafanya nini?",
+    "ytDescription": "Mwaka 1900 wazamiaji walipata mabaki ya meli karibu na kisiwa cha Antikythera yenye mtambo wa shaba wa miaka elfu mbili. Nifollow upate hadithi nyingine za kweli za historia na siri za dunia.",
+    "ytTags": [
+      "Antikythera",
+      "kompyuta ya zamani",
+      "historia ya dunia",
+      "siri za dunia",
+      "Ugiriki",
+      "akiolojia",
+      "historia"
+    ],
+    "ytTitle": "Antikythera: Kompyuta ya Miaka 2,000 Chini ya Bahari"
+  },
+  "style": "cinematic",
+  "theme": "ocean",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street-george"
+  }
+}
