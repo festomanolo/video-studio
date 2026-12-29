@@ -1,0 +1,148 @@
+{
+  "caption": "The very first email only travelled a few feet. #emailhistory #arpanet #techhistory #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01041930-the-first-email-went",
+  "mode": "explainer",
+  "music": {
+    "query": "warm ambient synth",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The very first email only travelled a few feet.",
+      "visual": {
+        "bgQuery": "vintage computer",
+        "kicker": "THE FIRST EMAIL",
+        "title": "It Only Travelled Feet",
+        "type": "title"
+      }
+    },
+    {
+      "say": "In 1971, programmer Ray Tomlinson worked at B B N in Cambridge, Massachusetts.",
+      "visual": {
+        "bgQuery": "Cambridge Massachusetts",
+        "label": "Cambridge, Massachusetts",
+        "sub": "Ray Tomlinson at engineering firm BBN",
+        "type": "stat",
+        "value": "1971"
+      }
+    },
+    {
+      "say": "He sent it across ARPANET, an early internet, between two computers beside each other.",
+      "visual": {
+        "bgQuery": "mainframe computer room",
+        "nodes": [
+          {
+            "cue": "sent",
+            "id": "pc1",
+            "label": "Computer One",
+            "sub": "same room"
+          },
+          {
+            "cue": "ARPANET",
+            "id": "net",
+            "label": "ARPANET",
+            "sub": "early internet"
+          },
+          {
+            "cue": "beside",
+            "id": "pc2",
+            "label": "Computer Two",
+            "sub": "right next door"
+          }
+        ],
+        "title": "Same Room, First Network",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Just like a letter needs your name and street, he had to split both.",
+      "visual": {
+        "bgQuery": "paper envelope letter",
+        "items": [
+          {
+            "cue": "name",
+            "icon": "👤",
+            "text": "Who gets the message"
+          },
+          {
+            "cue": "street",
+            "icon": "🖥️",
+            "text": "Which computer holds it"
+          },
+          {
+            "cue": "split",
+            "icon": "✉️",
+            "text": "A symbol to split them"
+          }
+        ],
+        "title": "The Address Problem",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "So he picked the at sign, because nobody used it in their name.",
+      "visual": {
+        "bgQuery": "vintage typewriter keyboard",
+        "kicker": "THE @ SYMBOL",
+        "subtitle": "Not used in people's names",
+        "title": "Borrowed From His Keyboard",
+        "type": "title"
+      }
+    },
+    {
+      "say": "He even forgot the exact test text, likely just random keyboard letters.",
+      "visual": {
+        "bgQuery": "computer keyboard keys",
+        "items": [
+          {
+            "cue": "forgot",
+            "icon": "🤔",
+            "text": "Exact text was forgotten"
+          },
+          {
+            "cue": "test",
+            "icon": "🧪",
+            "text": "Just a quick test"
+          },
+          {
+            "cue": "letters",
+            "icon": "⌨️",
+            "text": "Likely: QWERTYUIOP"
+          }
+        ],
+        "title": "The Lost First Message",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "From two machines in one room, email grew to connect people everywhere.",
+      "visual": {
+        "kicker": "FROM ONE ROOM",
+        "preset": "globe",
+        "subtitle": "ARPANET became the internet we use",
+        "title": "To The Whole Planet",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Small experiments in one room can connect the whole planet. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "person typing laptop",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Small Experiments Connect The World",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "In 1971, Ray Tomlinson sent the first network email between two computers sitting side by side.\nHe picked the @ sign from his keyboard just to separate your name from your machine.\nWho was the first person you ever emailed?",
+    "card": {
+      "bottom": "Small experiments in one room can connect the whole planet.",
+      "top": "The first email only travelled a few feet"
+    },
+    "hashtags": [
+      "#emailhistory",
+      "#arpanet",
+      "#techhistory",
