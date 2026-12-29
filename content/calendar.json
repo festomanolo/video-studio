@@ -2842,6 +2842,7 @@
       "format": "siri za dunia",
       "hook": "Kwa nini mji huu uliwaambia wagonjwa waendelee kucheza?",
       "id": "c0142",
+      "job": "j1a2bf78b953",
       "notes": "The cause is still debated: say 'historians debate the cause; many experts think it was a kind of mass stress reaction in a time of famine and disease'. The number of dancers and claims that people danced to death are uncertain: say 'some accounts claim', and give no numbers. Source: projects/mix-12102100-the-dancing-plague-of/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length).",
       "slot": "12:30",
       "status": "planned",
