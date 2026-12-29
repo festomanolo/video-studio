@@ -1,0 +1,596 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "Everyday words carry secret histories from Latin, Czech, Italian, Greek, and Japanese. Which word origin surprised you most? #etymology #wordorigins #didyouknow #hiddenhistory #funfacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01021200-did-you-know-everyday",
+  "mode": "trend",
+  "music": {
+    "query": "curious acoustic ambient",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "The word muscle comes from a little mouse.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "guide",
+            "id": "roman",
+            "look": "roman",
+            "mood": "calm"
+          }
+        ],
+        "era": "ancient",
+        "label": "Muscle",
+        "props": [
+          {
+            "at": [
+              0.0,
+              0.5
+            ],
+            "id": "mouse",
+            "kind": "rat"
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "guide"
+          },
+          {
+            "cam": "insert",
+            "cue": "comes",
+            "focus": "mouse"
+          },
+          {
+            "cam": "wide",
+            "cue": "mouse",
+            "do": {
+              "roman": "laugh"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "It comes from the Latin word musculus, meaning little mouse, hiding in plain sight.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "hold": "scroll",
+            "id": "scholar",
+            "look": "scholar"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "scholar",
+            "id": "man",
+            "look": "roman",
+            "mood": "smug"
+          }
+        ],
+        "era": "ancient",
+        "label": "Latin: musculus",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -0.9
+            ],
+            "id": "table",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.2,
+              -0.9
+            ],
+            "id": "books",
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "scholar"
+          },
+          {
+            "cam": "close",
+            "cue": "musculus",
+            "do": {
+              "man": "laugh"
+            },
+            "focus": "man"
+          },
+          {
+            "cam": "pull",
+            "cue": "hiding"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Robot sounds futuristic, yet it comes from the Czech word robota, meaning forced labour.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.75,
+              0.1
+            ],
+            "hold": "hammer",
+            "id": "worker1",
+            "look": "worker",
+            "mood": "sad"
+          },
+          {
+            "act": "work",
+            "at": [
+              0.75,
+              0.2
+            ],
+            "id": "worker2",
+            "look": "worker",
+            "mood": "angry"
+          }
+        ],
+        "era": "modern",
+        "label": "Czech: robota",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -0.8
+            ],
+            "id": "gears",
+            "kind": "gears"
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "Czech",
+            "focus": "worker1"
+          },
+          {
+            "cam": "insert",
+            "cue": "forced",
+            "focus": "gears"
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "The word became known through Karel Capek's play R U R, published in 1920.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "hold": "book",
+            "id": "writer",
+            "look": "gentleman",
+            "mood": "calm"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "writer",
+            "id": "actor",
+            "look": "worker",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 24,
+          "mood": "calm"
+        },
+        "era": "modern",
+        "label": "R.U.R., 1920",
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "Karel",
+            "focus": "writer"
+          },
+          {
+            "cam": "close",
+            "cue": "1920",
+            "do": {
+              "actor": "point"
+            },
+            "focus": "actor"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Other words began at sea. Quarantine comes from Italian words meaning forty days.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "hold": "telescope",
+            "id": "captain",
+            "look": "captain",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.2
+            ],
+            "face": "captain",
+            "id": "sailor",
+            "look": "sailor",
+            "mood": "scared"
+          }
+        ],
+        "era": "medieval",
+        "label": "Quarantine",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -3.5
+            ],
+            "id": "ship",
+            "kind": "ship"
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "Quarantine",
+            "focus": "ship"
+          },
+          {
+            "cam": "close",
+            "cue": "forty",
+            "focus": "captain"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "That was the time ships had to wait in port to keep disease away.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.7,
+              0.1
+            ],
+            "face": "away",
+            "hold": "lantern",
+            "id": "guard",
+            "look": "guard",
+            "mood": "angry"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.65,
+              0.2
+            ],
+            "face": "guard",
+            "id": "sailor",
+            "look": "sailor",
+            "mood": "sad"
+          }
+        ],
+        "era": "medieval",
+        "label": "Forty days at sea",
+        "props": [
+          {
+            "at": [
+              0.1,
+              -0.8
+            ],
+            "id": "barrel",
+            "kind": "barrel"
+          },
+          {
+            "at": [
+              -0.2,
+              -1.0
+            ],
+            "id": "crate",
+            "kind": "crate"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "wait",
+            "focus": "sailor"
+          },
+          {
+            "cam": "low",
+            "cue": "disease",
+            "focus": "guard"
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Even our alphabet takes its name from the first two Greek letters, alpha and beta.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "hold": "scroll",
+            "id": "greek",
+            "look": "greek",
+            "mood": "happy"
+          },
+          {
+            "act": "read",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "greek",
+            "hold": "book",
+            "id": "student",
+            "look": "child"
+          }
+        ],
+        "era": "ancient",
+        "label": "Alpha + Beta",
+        "props": [
+          {
+            "at": [
+              -1.1,
+              -1.5
+            ],
+            "id": "col1",
+            "kind": "column"
+          },
+          {
+            "at": [
+              1.1,
+              -1.5
+            ],
+            "id": "col2",
+            "kind": "column"
+          }
+        ],
+        "set": "temple",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "first",
+            "focus": "greek"
+          },
+          {
+            "cam": "close",
+            "cue": "Greek",
+            "focus": "student"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "And emoji is Japanese, built from e for picture and moji for written character.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "id": "woman",
+            "look": "woman",
+            "mood": "happy"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "woman",
+            "id": "man",
+            "look": "man",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Japanese: e + moji",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -0.8
+            ],
+            "id": "screen",
+            "kind": "computer"
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "woman"
+          },
+          {
+            "cam": "insert",
+            "cue": "picture",
+            "focus": "screen"
+          },
+          {
+            "cam": "close",
+            "cue": "written",
+            "focus": "man"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Its likeness to emotion is just a coincidence. Which word origin surprised you most?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "guide",
+            "id": "visitor",
+            "look": "woman",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Hidden History",
+        "set": "street",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "close",
+            "cue": "coincidence",
+            "do": {
+              "visitor": "laugh"
+            },
+            "focus": "visitor"
+          },
+          {
+            "cam": "push",
+            "cue": "Which",
+            "focus": "guide"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Everyday words carry secret histories from Latin, Czech, Italian, Greek, and Japanese.\nEven robot started as a word for forced labour.\nWhich word origin surprised you most?",
+    "hashtags": [
+      "#etymology",
+      "#wordorigins",
+      "#didyouknow",
+      "#hiddenhistory",
+      "#funfacts"
+    ],
+    "hook": "The word muscle comes from a little mouse, and emoji has nothing to do with emotion.",
+    "ytDescription": "Muscle comes from a Latin word for little mouse, and robot began as a Czech word for forced labour. Follow for more Hidden History and everyday word stories.",
+    "ytTags": [
+      "word origins",
+      "etymology",
+      "did you know",
+      "hidden history",
+      "muscle origin",
+      "robot origin",
+      "quarantine origin",
+      "emoji origin"
+    ],
+    "ytTitle": "Everyday Words With Secret Origins You Never Knew"
+  },
+  "style": "editorial",
+  "theme": "royal",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
