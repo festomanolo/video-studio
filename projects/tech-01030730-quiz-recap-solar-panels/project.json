@@ -61,3 +61,24 @@
           "The Moon",
           "Mars",
           "The Sun",
+          "An asteroid"
+        ],
+        "question": "What did NASA's DART spacecraft crash into on purpose?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Question four: what vibrates inside a quartz watch to keep accurate time?",
+      "visual": {
+        "answer": 0,
+        "bgQuery": "quartz wristwatch",
+        "countdown": 3,
+        "options": [
+          "A tiny crystal",
+          "A drop of water",
+          "A steel marble",
+          "A paper cone"
+        ],
+        "question": "What vibrates inside a quartz watch to keep time?",
+        "type": "quiz"
+      }
