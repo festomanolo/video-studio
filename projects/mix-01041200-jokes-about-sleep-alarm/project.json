@@ -44,3 +44,15 @@
         "type": "fact"
       }
     },
+    {
+      "hold": 0.8,
+      "say": "I took a quick afternoon nap and woke up wondering what century it was.",
+      "visual": {
+        "bgQuery": "living room sofa",
+        "imageQuery": "person sleeping couch",
+        "label": "AFTERNOON NAP",
+        "text": "Woke up wondering what century it was.",
+        "type": "fact"
+      }
+    },
+    {
