@@ -73,3 +73,41 @@
           },
           {
             "cam": "extreme",
+            "cue": "missiles",
+            "focus": "tech",
+            "shake": true
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "On 26 September 1983, during the Cold War, Stanislav Petrov was on duty.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.65,
+              0.2
+            ],
+            "face": "petrov",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "work",
+            "at": [
+              0.65,
+              0.0
+            ],
+            "id": "petrov",
+            "look": "soldier",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Cold War, 1983",
+        "props": [
