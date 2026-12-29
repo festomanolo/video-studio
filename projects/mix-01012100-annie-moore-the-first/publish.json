@@ -46,5 +46,14 @@
       "local": "21:00 local, weekday",
       "platform": "youtube",
       "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmy8a91ty00019k8e0nfqgi4p"
+        }
+      ],
+      "scheduledAt": 1798523157.435463,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
   "status": "retry"
 }
