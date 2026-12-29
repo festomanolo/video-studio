@@ -3111,6 +3111,7 @@
       "format": "future",
       "hook": "Humans have already pushed an asteroid into a new path.",
       "id": "c0157",
+      "job": "j1a2bf8181c7",
       "planned": true,
       "slot": "19:30",
       "status": "planned",
