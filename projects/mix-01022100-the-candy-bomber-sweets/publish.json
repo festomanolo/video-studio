@@ -1,0 +1,116 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "b6099229-bc2e-41e7-9b73-8cac713947f3",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/QBXlgVa5gD.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "21bdb2ef-1f20-4881-9ad7-62e5e3d47015",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/2d3uzCIVq9.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798544720.331913,
+  "queuedAt": 1798544584.298094,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "A pilot once dropped sweets to children on tiny handkerchief parachutes during the Berlin Airlift.\n\nDuring the 1948–1949 Berlin blockade, American pilot Gail Halvorsen met children at the airport fence and began dropping sweets on handkerchief parachutes. Other pilots and people back home soon joined in. What small kindness could you start?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#candybomber #berlinairlift #gailhalvorsen #hiddenhistory #kindness\n\nCredits:\nmusic \"Scott Buckley - Signal To Noise (nomelody mix)\" by Scott Buckley (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://commons.wikimedia.org/w/index.php?curid=92078599",
+      "channel": "florah_vista",
+      "date": "2027-01-02T18:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "21:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmy8n36a200029kj0t6s7aw0i"
+        }
+      ],
+      "scheduledAt": 1798544719.069267,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "During the 1948–1949 Berlin blockade, American pilot Gail Halvorsen began dropping sweets on tiny handkerchief parachutes to children below. Follow Hidden History for more true stories from the past.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#candybomber #berlinairlift #gailhalvorsen #hiddenhistory #kindness #Shorts\n\nCredits:\nmusic \"Scott Buckley - Signal To Noise (nomelody mix)\" by Scott Buckley (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://commons.wikimedia.org/w/index.php?curid=92078599",
+      "channel": "@the-templars",
+      "date": "2027-01-02T18:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "21:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmy8n37ix00039kj0selmjzws"
+        }
+      ],
+      "scheduledAt": 1798544720.331851,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "candy bomber",
+            "value": "candy bomber"
+          },
+          {
+            "label": "gail halvorsen",
+            "value": "gail halvorsen"
+          },
+          {
+            "label": "berlin airlift",
+            "value": "berlin airlift"
+          },
+          {
+            "label": "west berlin",
+            "value": "west berlin"
+          },
+          {
+            "label": "1948 blockade",
+            "value": "1948 blockade"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "candybomber",
+            "value": "candybomber"
+          },
+          {
+            "label": "berlinairlift",
+            "value": "berlinairlift"
+          },
+          {
+            "label": "gailhalvorsen",
+            "value": "gailhalvorsen"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "kindness",
+            "value": "kindness"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "The Candy Bomber: Sweets Falling Over Berlin (1948) #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
