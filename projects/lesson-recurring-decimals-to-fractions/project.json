@@ -68,3 +68,21 @@
      { "id": "tmore", "type": "label", "style": "plain", "color": "ink", "size": 0.6, "x": 4.75, "y": 2.7, "text": "…", "opacity": "clamp(5-c,0,1)" },
      { "id": "barbg", "type": "rect", "align": "left", "x": -4.5, "y": -4.6, "w": 9, "h": 0.9, "fill": "white", "color": "ink", "width": 5 },
      { "id": "barfill", "type": "rect", "align": "left", "x": -4.5, "y": -4.6, "w": "9*val", "h": 0.9, "fill": "amber", "color": "ink", "width": 5 },
+     { "id": "cuts", "type": "line", "repeat": "max(n-1,1)", "x1": "-4.5+9*(i+1)/n", "x2": "-4.5+9*(i+1)/n", "y1": -5.05, "y2": -4.15, "color": "ink", "width": 5, "opacity": "dv" },
+     { "id": "b0", "type": "label", "style": "plain", "color": "ink", "size": 0.45, "x": -4.5, "y": -3.75, "text": "0" },
+     { "id": "b1", "type": "label", "style": "plain", "color": "ink", "size": 0.45, "x": 4.5, "y": -3.75, "text": "1" },
+     { "id": "me", "type": "mascot", "x": "-1+(0.5-k)*1.1", "y": 3.22, "size": 0.85 }
+    ],
+    "do": [
+     { "cue": "three#2", "pulse": ["tdigits"] },
+     { "cue": "never", "pulse": ["tmore"], "set": { "me.mood": "wow" } },
+     { "cue": "How", "card": "0.333… = [deepamber:?]", "set": { "me.mood": "think" }, "pulse": ["barfill"] }
+    ]
+   }
+  },
+  {
+   "say": "Call this number x. Now put a copy below it.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "tname", "type": "label", "cue": "x", "x": -4.2, "y": 2.7, "text": "x", "color": "softteal", "size": 0.65 },
