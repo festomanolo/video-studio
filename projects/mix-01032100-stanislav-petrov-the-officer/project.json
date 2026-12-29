@@ -111,3 +111,41 @@
         "era": "modern",
         "label": "Cold War, 1983",
         "props": [
+          {
+            "at": [
+              0.2,
+              -1.2
+            ],
+            "kind": "map"
+          },
+          {
+            "at": [
+              -0.8,
+              -1.0
+            ],
+            "kind": "globe"
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "Cold",
+            "focus": "guide"
+          },
+          {
+            "cam": "close",
+            "cue": "Stanislav",
+            "focus": "petrov"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "At a missile warning centre, the system claimed the United States had launched.",
+      "visual": {
