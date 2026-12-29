@@ -226,3 +226,21 @@
    "say": "Share one mango between three friends. The calculator gives an endless decimal. The fraction is exact: one third.",
    "visual": {
     "type": "lesson",
+    "clear": true,
+    "card": "1 mango ÷ 3",
+    "objects": [
+     { "id": "barbg", "type": "rect", "align": "left", "x": -4.5, "y": -4.6, "w": 9, "h": 0.9, "fill": "white", "color": "ink", "width": 5 },
+     { "id": "barfill", "type": "rect", "align": "left", "x": -4.5, "y": -4.6, "w": "9*val", "h": 0.9, "fill": "amber", "color": "ink", "width": 5 },
+     { "id": "cuts", "type": "line", "repeat": "max(n-1,1)", "x1": "-4.5+9*(i+1)/n", "x2": "-4.5+9*(i+1)/n", "y1": -5.05, "y2": -4.15, "color": "ink", "width": 5, "opacity": "dv" },
+     { "id": "b0", "type": "label", "style": "plain", "color": "ink", "size": 0.45, "x": -4.5, "y": -3.75, "text": "0" },
+     { "id": "b1", "type": "label", "style": "plain", "color": "ink", "size": 0.45, "x": 4.5, "y": -3.75, "text": "1" },
+     { "id": "mango", "type": "prop", "kind": "mango", "x": 0, "y": 3, "size": 2.4 },
+     { "id": "me", "type": "mascot", "x": -3.6, "y": 1.9 },
+     { "id": "dec", "type": "label", "cue": "endless", "x": -2.5, "y": -0.6, "text": "0.333…", "color": "softteal", "size": 0.8 },
+     { "id": "fr", "type": "label", "cue": "third", "x": 2.7, "y": -0.6, "text": "{1/3}", "color": "amber", "size": 1.1 }
+    ],
+    "do": [
+     { "set": { "val": "1/3", "n": 3, "dv": 0 }, "over": 0 },
+     { "cue": "three", "set": { "dv": 1 }, "over": 0.4, "pulse": ["mango"] },
+     { "cue": "exact", "set": { "me.mood": "happy" }, "pulse": ["barfill"] }
+    ]
