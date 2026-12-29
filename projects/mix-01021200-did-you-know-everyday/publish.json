@@ -1,0 +1,116 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "34db1f18-567a-439b-a1e4-c75bd4998d76",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/U7jNDJD5Rb.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "fd791303-9d23-4d65-9887-e7abd8c2ff0b",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/nRslKsgsUB.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798529361.409211,
+  "queuedAt": 1798529270.973093,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "The word muscle comes from a little mouse, and emoji has nothing to do with emotion.\n\nEveryday words carry secret histories from Latin, Czech, Italian, Greek, and Japanese. Even robot started as a word for forced labour. Which word origin surprised you most?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#etymology #wordorigins #didyouknow #hiddenhistory #funfacts",
+      "channel": "florah_vista",
+      "date": "2027-01-02T09:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "12:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmy8dy0ik00019kc689jlzjkq"
+        }
+      ],
+      "scheduledAt": 1798529361.066715,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Muscle comes from a Latin word for little mouse, and robot began as a Czech word for forced labour. Follow for more Hidden History and everyday word stories.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#etymology #wordorigins #didyouknow #hiddenhistory #funfacts #Shorts",
+      "channel": "@the-templars",
+      "date": "2027-01-02T09:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "12:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmy8dy0t100029kc6002rhiw3"
+        }
+      ],
+      "scheduledAt": 1798529361.409152,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "word origins",
+            "value": "word origins"
+          },
+          {
+            "label": "etymology",
+            "value": "etymology"
+          },
+          {
+            "label": "did you know",
+            "value": "did you know"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "muscle origin",
+            "value": "muscle origin"
+          },
+          {
+            "label": "robot origin",
+            "value": "robot origin"
+          },
+          {
+            "label": "quarantine origin",
+            "value": "quarantine origin"
+          },
+          {
+            "label": "emoji origin",
+            "value": "emoji origin"
+          },
+          {
+            "label": "wordorigins",
+            "value": "wordorigins"
+          },
+          {
+            "label": "didyouknow",
+            "value": "didyouknow"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "funfacts",
+            "value": "funfacts"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Everyday Words With Secret Origins You Never Knew #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
