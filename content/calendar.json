@@ -4291,6 +4291,8 @@
       "output": "projects/mix-01041200-jokes-about-sleep-alarm/out/mix-01041200-jokes-about-sleep-alarm.mp4",
       "planned": true,
       "project": "mix-01041200-jokes-about-sleep-alarm",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Jokes about sleep, alarm clocks and Mondays"
