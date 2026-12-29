@@ -8,12 +8,11 @@
     "query": "warm ambient minimal",
     "volume": 0.08
   },
-  "caption": "Your electric kettle has no computer chip, yet it knows when to switch off. #electrickettle #howitworks #everydaytech #physics",
   "scenes": [
     {
       "say": "Your electric kettle has no computer chip, yet it knows when water boils.",
       "visual": {
-        "type": "title",
+        "bgQuery": "electric kettle",
         "kicker": "EVERYDAY ENGINEERING",
         "title": "No Chip, Yet It Knows",
         "bgQuery": "electric kettle"
