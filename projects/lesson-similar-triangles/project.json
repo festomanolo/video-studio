@@ -161,7 +161,7 @@
     ],
     "do": [
      { "hide": ["lh"], "set": { "j": 1, "me.mood": "calm" }, "over": 1.2 },
-     { "set": { "j": 1, "me.mood": "calm" }, "over": 1.2 },
+     { "cue": "one", "show": ["lh"] },
      { "cue": "Double", "card": "every side × 2", "set": { "k": 2 }, "over": 1 },
      { "cue": "six", "pulse": ["lh"] },
      { "cue": "eight", "pulse": ["lb"] },
