@@ -339,3 +339,41 @@
               -0.8,
               -0.6
             ],
+            "kind": "chair"
+          },
+          {
+            "at": [
+              0.2,
+              -0.9
+            ],
+            "kind": "table"
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "truth",
+            "focus": "petrov"
+          },
+          {
+            "cam": "close",
+            "cue": "no",
+            "focus": "petrov",
+            "mood": {
+              "petrov": "happy"
+            }
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "The satellites had been fooled by sunlight reflecting off high clouds.",
+      "visual": {
+        "cast": [
+          {
