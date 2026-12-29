@@ -3218,6 +3218,7 @@
       "mode": "trend",
       "planned": true,
       "project": "tech-01030730-quiz-recap-solar-panels",
+      "resume": true,
       "slot": "07:30",
       "status": "making",
       "topic": "Quiz recap: solar panels, coffee cams and asteroids"
