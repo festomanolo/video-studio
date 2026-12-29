@@ -24,3 +24,12 @@
       "visual": {
         "answer": 1,
         "bgQuery": "solar panel roof",
+        "countdown": 3,
+        "options": [
+          "Sauti",
+          "Mwanga",
+          "Mvua",
+          "Harufu"
+        ],
+        "question": "Paneli ya jua hubadilisha nini kuwa umeme?",
+        "type": "quiz"
