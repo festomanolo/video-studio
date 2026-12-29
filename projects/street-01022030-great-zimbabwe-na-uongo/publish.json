@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "ff9f7c9a-581a-4eef-8f97-6801ba020f27",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/ZJpq2gSsrB.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798543720.526921,
+  "queuedAt": 1798543633.551354,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Walisema Waafrika hawawezi kujenga mji huu wa mawe. Ukweli ukawashangaza!\n\nKwa miaka mingi, wakoloni walidai Great Zimbabwe ilijengwa na wageni kutoka mbali. Lakini watafiti walipochunguza, ukweli ulibainika wazi. Je, unadhani walificha ukweli kwa makusudi au hawakuamini macho yao?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#GreatZimbabwe #historia #Afrika #Tanzania #maajabu\n\nCredits:\nmusic \"Egypt Detective Flute Orcherstra Piano Atmo Dark Thriller Strings Cinematic Music Surround.wav\" by szegvari (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/szegvari/sounds/609748\nimage \"Great Zimbabwe 8\" by Mike from Vancouver, Canada (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Great_Zimbabwe_8.jpg\nimage \"James Theodore Bent - Project Gutenberg eText 21569\" by Laffayette photo, London (Public domain) https://commons.wikimedia.org/wiki/File:James_Theodore_Bent_-_Project_Gutenberg_eText_21569.jpg\nimage \"Great-Zimbabwe-2\" by Image taken by Jan Derk in 1997 in Zimbabwe. (Public domain) https://commons.wikimedia.org/wiki/File:Great-Zimbabwe-2.jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-02T17:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "20:30 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmy8mhse500019kj0jgo7f6pk"
+        }
+      ],
+      "scheduledAt": 1798543720.526895,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
