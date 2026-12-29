@@ -3512,6 +3512,8 @@
       "hook": "The station clock was always late, and nobody would fix it.",
       "id": "c0174",
       "job": "j1a2c19c9b92",
+      "makeTries": null,
+      "output": "projects/mix-01031200-short-story-the-clock/out/mix-01031200-short-story-the-clock.mp4",
       "planned": true,
       "project": "mix-01031200-short-story-the-clock",
       "slot": "12:00",
