@@ -503,3 +503,40 @@
             "cue": "nifollow",
             "do": {
               "s": "wave"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Moto mkubwa wa London ulianza kwenye duka la mikate na kuwaka siku nne mfululizo.\nMakanisa 87 na Kanisa Kuu la St Paul's vilianguka, ila daftari rasmi liliandika vifo sita.\nJe, unadhani vifo vingine vilifichwa au havikuhesabiwa?",
+    "hashtags": [
+      "#historia",
+      "#Tanzania",
+      "#London",
+      "#sirizadunia",
+      "#simulizi"
+    ],
+    "hook": "Nyumba 13,000 ziliteketea London mwaka 1666, lakini vifo vilivyosajiliwa ni sita tu?",
+    "ytDescription": "Mwaka 1666 moto ulianza kwenye duka la mikate huko Pudding Lane na kuteketeza nyumba takribani 13,000 pamoja na makanisa 87. Tazama siri ya vifo sita vilivyosajiliwa na jinsi janga hili lilivyozaa bima ya moto, kisha fuatilia simulizi nyingine za historia hapa.",
+    "ytTags": [
+      "moto mkubwa wa london",
+      "historia ya dunia",
+      "siri za dunia",
+      "pudding lane 1666",
+      "bima ya moto",
+      "simulizi za kiswahili"
+    ],
+    "ytTitle": "Moto Mkubwa wa London 1666: Nyumba 13,000 Zateketea, Vifo Sita Tu?"
+  },
+  "style": "cinematic",
+  "theme": "charcoal",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street-george"
+  }
+}
