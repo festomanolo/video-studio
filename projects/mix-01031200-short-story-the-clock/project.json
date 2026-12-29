@@ -177,3 +177,182 @@
               -1.2
             ],
             "id": "gears",
+            "kind": "gears",
+            "y": 1.2
+          },
+          {
+            "at": [
+              -0.9,
+              -0.8
+            ],
+            "id": "chair",
+            "kind": "chair"
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "worker"
+          },
+          {
+            "cam": "insert",
+            "cue": "five",
+            "focus": "gears"
+          },
+          {
+            "cam": "push",
+            "cue": "tools",
+            "focus": "worker"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Before a single gear turned, the villagers rushed in and begged them to stop.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "face": "villager1",
+            "hold": "hammer",
+            "id": "worker",
+            "look": "worker",
+            "mood": "scared"
+          },
+          {
+            "act": "wave",
+            "at": [
+              0.6,
+              0.1
+            ],
+            "face": "worker",
+            "id": "villager1",
+            "look": "woman",
+            "mood": "scared"
+          },
+          {
+            "act": "point",
+            "at": [
+              1.0,
+              0.5
+            ],
+            "face": "worker",
+            "id": "villager2",
+            "look": "man",
+            "mood": "scared"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 18,
+          "mood": "scared"
+        },
+        "era": "modern",
+        "set": "gate",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "villagers",
+            "do": {
+              "villager1": "point"
+            },
+            "focus": "villager1"
+          },
+          {
+            "cam": "close",
+            "cue": "stop",
+            "focus": "worker"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Years ago, the old station keeper set it late on purpose, for a quiet reason.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.4,
+              0.1
+            ],
+            "hold": "key",
+            "id": "keeper",
+            "look": "gentleman",
+            "mood": "calm",
+            "outfit": {
+              "beard": "#d9d9d9",
+              "top": "#4a5568"
+            }
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.2
+            ],
+            "face": "keeper",
+            "id": "villager",
+            "look": "woman",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "The old keeper",
+        "props": [
+          {
+            "at": [
+              0,
+              -3.5
+            ],
+            "id": "tower",
+            "kind": "tower"
+          },
+          {
+            "at": [
+              -2.2,
+              -3.0
+            ],
+            "id": "house",
+            "kind": "house"
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "old",
+            "focus": "keeper"
+          },
+          {
+            "cam": "close",
+            "cue": "reason",
+            "focus": "keeper",
+            "mood": {
+              "keeper": "happy"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Those extra five minutes gave people who were running late one last chance to say goodbye.",
+      "visual": {
+        "cast": [
