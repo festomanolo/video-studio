@@ -88,3 +88,21 @@
      { "id": "cB", "type": "label", "x": "b*(1-m)-0.85", "y": "-1.6*m+1.2", "text": "3 µF", "color": "softteal", "size": 0.44 },
      { "id": "me", "type": "mascot", "x": "mix(b-2.2,-2.9,m)", "y": "mix(-5.25,-0.7,m)", "size": 0.95 }
     ]
+   }
+  },
+  {
+   "say": "Side by side, both touch the same two wires. So the battery charges both to six volts.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "set": { "m": 0, "me.mood": "calm" }, "over": 1 },
+     { "cue": "Both", "pulse": ["top", "top2"] },
+     { "cue": "two", "pulse": ["bot", "bot2"] },
+     { "cue": "battery", "set": { "q": 9 }, "until": "six", "ease": "linear", "pulse": ["bat"] },
+     { "cue": "volts", "card": "both get [deepamber:6 V]", "set": { "me.mood": "happy" }, "pulse": ["read"] }
+    ],
+    "objects": [
+     { "id": "gauge", "type": "ruler", "x": 4.35, "y": -2.4, "min": 0, "max": 6, "step": 1, "unit": 0.8, "w": 0.6, "value": "if(m<0.5,q*2/3,s*3)", "fill": "amber", "cue": "battery" },
+     { "id": "read", "type": "label", "x": 4.38, "y": 2.85, "text": "{{if(m<0.5,q*2/3,s*3)}} V", "color": "amber", "size": 0.44, "cue": "battery" }
+    ]
