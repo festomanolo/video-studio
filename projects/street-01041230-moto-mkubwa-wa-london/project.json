@@ -395,3 +395,39 @@
           {
             "cam": "insert",
             "cue": "rasmi",
+            "focus": "letter"
+          },
+          {
+            "cam": "close",
+            "cue": "wanahistoria",
+            "focus": "sc"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Janga hili lilibadilisha miji. Likaanzisha kanuni mpya za ujenzi na kuibuka kwa bima ya moto.",
+      "visual": {
+        "cast": [
+          {
+            "act": "give",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "m",
+            "hold": "scroll",
+            "id": "g",
+            "look": "gentleman"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "g",
+            "id": "m",
+            "look": "merchant",
