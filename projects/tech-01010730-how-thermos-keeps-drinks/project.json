@@ -13,6 +13,7 @@
       "say": "The secret inside a thermos is almost nothing at all.",
       "visual": {
         "bgQuery": "thermos flask",
+        "hostClip": "assets/avatar-video/gemini/tech-01010730-how-thermos-keeps-drinks/hook.mp4",
         "kicker": "EVERYDAY PHYSICS",
         "subtitle": "The power of empty space",
         "title": "How A Thermos Works",
