@@ -32,3 +32,20 @@
       "scheduledAt": 1798505172.015216,
       "settings": {
         "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "In 1582, Pope Gregory XIII corrected centuries of calendar drift by jumping straight from 4 October to 15 October. Follow for more Hidden History.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#gregoriancalendar #calendardrift #historymyths #hiddenhistory #fyp #Shorts",
+      "channel": "@the-templars",
+      "date": "2026-12-31T18:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "21:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmy7zjkbg000ktlv7clttq0hr"
+        }
