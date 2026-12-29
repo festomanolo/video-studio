@@ -3122,6 +3122,8 @@
       "hook": "Humans have already pushed an asteroid into a new path.",
       "id": "c0157",
       "job": "j1a2bf8181c7",
+      "makeTries": null,
+      "output": "projects/tech-01011930-dart-the-day-humans/out/tech-01011930-dart-the-day-humans.mp4",
       "planned": true,
       "project": "tech-01011930-dart-the-day-humans",
       "slot": "19:30",
