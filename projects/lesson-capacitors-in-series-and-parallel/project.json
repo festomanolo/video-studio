@@ -251,3 +251,22 @@
      { "id": "l1", "type": "label", "x": -2.5, "y": -2.5, "text": "more charge", "color": "softcoral", "size": 0.5, "cue": "more" },
      { "id": "hv", "type": "label", "x": 2.5, "y": 4.6, "text": "high voltage", "color": "amber", "size": 0.5, "cue": "voltage" },
      { "id": "sw", "type": "line", "repeat": 4, "x1": 2.5, "x2": 2.5, "y1": "if(i==0,4.1,2.75-1.8*(i-1))", "y2": "if(i==3,-1.5,3.25-1.8*i)", "color": "grey", "width": 9, "cue": "join" },
+     { "id": "st", "type": "line", "repeat": 3, "x1": 1.8, "x2": 3.2, "y1": "3.25-1.8*i", "y2": "3.25-1.8*i", "color": "teal", "width": 14, "cue": "join" },
+     { "id": "sb", "type": "line", "repeat": 3, "x1": 1.8, "x2": 3.2, "y1": "2.75-1.8*i", "y2": "2.75-1.8*i", "color": "teal", "width": 14, "cue": "join" },
+     { "id": "l2", "type": "label", "x": 2.5, "y": -2.5, "text": "shared volts", "color": "amber", "size": 0.5, "cue": "share" },
+     { "id": "me", "type": "mascot", "x": 0, "y": -5.2, "size": 1.1 }
+    ]
+   }
+  },
+  {
+   "say": "Side by side, the plates add. In a line, the volts add.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "plates", "card": "parallel: [deepteal:C = C_1 + C_2]", "pulse": ["pt", "pb", "l1"] },
+     { "cue": "volts", "card": "series: {1/C} = {1/C_1} + {1/C_2}", "pulse": ["st", "sb", "l2", "me"] }
+    ]
+   }
+  }
+ ]
+}
