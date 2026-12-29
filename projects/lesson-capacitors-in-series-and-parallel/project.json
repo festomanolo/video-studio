@@ -106,3 +106,21 @@
      { "id": "gauge", "type": "ruler", "x": 4.35, "y": -2.4, "min": 0, "max": 6, "step": 1, "unit": 0.8, "w": 0.6, "value": "if(m<0.5,q*2/3,s*3)", "fill": "amber", "cue": "battery" },
      { "id": "read", "type": "label", "x": 4.38, "y": 2.85, "text": "{{if(m<0.5,q*2/3,s*3)}} V", "color": "amber", "size": 0.44, "cue": "battery" }
     ]
+   }
+  },
+  {
+   "say": "Each plus is six microcoulombs. The big one holds six. The small one holds three.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Each", "card": "one [coral:+] is [coral:6 µC]", "pulse": ["qAp", "qBp"] },
+     { "cue": "big", "pulse": ["cA"] },
+     { "cue": "three", "card": "[coral:6 + 3 = 9] pluses" }
+    ],
+    "objects": [
+     { "id": "nA", "type": "label", "x": -0.4, "y": -1.45, "text": "6", "color": "softcoral", "size": 0.7, "cue": "six#2" },
+     { "id": "nB", "type": "label", "x": 2.45, "y": -1.45, "text": "3", "color": "softcoral", "size": 0.7, "cue": "three" }
+    ]
+   }
+  },
+  {
