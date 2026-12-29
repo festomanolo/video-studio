@@ -1,0 +1,82 @@
+{
+  "caption": "Hubble launched with blurry eyesight until astronauts gave it glasses. #hubble #spacetelescope #techhistory #space",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01031930-hubble-the-space-telescope",
+  "mode": "explainer",
+  "music": {
+    "query": "inspiring ambient space",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "A giant space telescope was launched with blurry eyesight.",
+      "visual": {
+        "bgQuery": "Hubble Space Telescope",
+        "kicker": "HUBBLE SPACE TELESCOPE",
+        "title": "Blurry Eyesight",
+        "type": "title"
+      }
+    },
+    {
+      "say": "The Hubble Space Telescope launched in April 1990, ready to see deep space.",
+      "visual": {
+        "bgQuery": "rocket launch space",
+        "label": "April launch into orbit",
+        "sub": "The Hubble Space Telescope",
+        "type": "stat",
+        "value": "1990"
+      }
+    },
+    {
+      "say": "Instead, its first pictures were blurry because its main mirror was shaped slightly wrong.",
+      "visual": {
+        "bgQuery": "blurry stars night",
+        "items": [
+          {
+            "cue": "first",
+            "icon": "📷",
+            "text": "First pictures came back blurry"
+          },
+          {
+            "cue": "mirror",
+            "icon": "🪞",
+            "text": "Main mirror shaped slightly wrong"
+          },
+          {
+            "cue": "wrong",
+            "icon": "📐",
+            "text": "Too flat at the outer edge"
+          }
+        ],
+        "title": "What Went Wrong",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Its edge was too flat by two millionths of a metre, one fiftieth of a hair.",
+      "visual": {
+        "bgQuery": "telescope mirror",
+        "label": "millionths of a metre off",
+        "sub": "About one fiftieth the width of a human hair",
+        "type": "stat",
+        "value": "2"
+      }
+    },
+    {
+      "say": "In December 1993, astronauts visited it and fitted correcting optics, a bit like glasses.",
+      "visual": {
+        "bgQuery": "astronaut spacewalk",
+        "nodes": [
+          {
+            "cue": "astronauts",
+            "id": "astronauts",
+            "label": "Astronauts",
+            "sub": "December 1993 visit"
+          },
+          {
+            "cue": "optics",
+            "id": "optics",
+            "label": "Correcting Optics",
+            "sub": "fitted like glasses"
+          },
