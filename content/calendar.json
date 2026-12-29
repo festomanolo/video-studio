@@ -3303,6 +3303,7 @@
       "channel": "mix",
       "date": "2026-12-31",
       "engine": "studio",
+      "error": null,
       "facts": "The old Julian calendar, introduced by Julius Caesar, made the year about 11 minutes too long. Over the centuries the calendar drifted about 10 days away from the seasons. Pope Gregory XIII ordered a correction. In Italy, Spain, Portugal and Poland, Thursday 4 October 1582 was followed by Friday 15 October 1582. The new rule: century years are leap years only if they divide by 400, so 2000 was a leap year but 1900 was not. Other countries changed later. Britain and its colonies changed in 1752, when 2 September was followed by 14 September. The myth: crowds in Britain are said to have rioted shouting 'Give us our eleven days'; say plainly that historians have found little evidence such riots happened. This Gregorian calendar is the one most of the world uses to count down to New Year. Closing question: what would you do if ten days vanished tonight?",
       "format": "mini documentary",
       "hook": "In 1582, people went to bed on the 4th and woke on the 15th.",
