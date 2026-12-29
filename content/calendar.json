@@ -3105,6 +3105,8 @@
     {
       "channel": "tech",
       "date": "2027-01-01",
+      "engine": "studio",
+      "error": null,
       "facts": "On 26 September 2022, NASA's DART spacecraft deliberately crashed into a small asteroid called Dimorphos, at about 6 kilometres per second. Dimorphos is about 160 metres across and orbits a bigger asteroid called Didymos. Before the hit, one orbit took 11 hours 55 minutes; afterwards it was more than 30 minutes shorter. The asteroid was no danger to Earth; it was a test of how to protect the planet in future. Inspiring idea: a problem that sounds impossible can be practised.",
       "format": "future",
       "hook": "Humans have already pushed an asteroid into a new path.",
