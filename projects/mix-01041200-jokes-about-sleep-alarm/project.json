@@ -79,3 +79,15 @@
     },
     {
       "hold": 0.8,
+      "say": "My blanket turns into warm gravity the exact second my feet touch the floor.",
+      "visual": {
+        "bgQuery": "bedsheets morning",
+        "imageQuery": "folded warm blanket",
+        "label": "WARM BLANKET",
+        "text": "Turns into warm gravity the second my feet touch the floor.",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 0.6,
+      "say": "Send this to a heavy sleeper, and tell me why Mondays still feel personal.",
