@@ -174,3 +174,20 @@
      { "cue": "seven#5", "set": { "dv": 1, "me.mood": "happy" }, "over": 0.4 }
     ]
    }
+  },
+  {
+   "say": "What about zero point two seven, two seven? Slide one place. Seven sits above two. No match!",
+   "visual": {
+    "type": "lesson",
+    "card": "0.2727… = ?",
+    "objects": [
+     { "id": "bad", "type": "rect", "cue": "Seven#3", "x": -0.45, "y": 1.85, "w": 1.2, "h": 2.95, "r": 0.2, "fill": "none", "color": "coral", "width": 10, "z": 8 }
+    ],
+    "do": [
+     { "set": { "k": 0, "c": 0, "per": 2, "da": 2, "db": 7, "dv": 0 }, "over": 0 },
+     { "set": { "val": "3/11", "tname.text": "x", "me.mood": "calm" }, "hide": ["nx", "res", "frac", "minus", "sumline"] },
+     { "cue": "Slide", "set": { "k": 1, "tname.text": "10x" }, "until": "place", "sfx": "swoosh-air" },
+     { "cue": "Seven#3", "set": { "me.mood": "think" } },
+     { "cue": "No", "pulse": ["bad"], "set": { "me.mood": "sad" }, "card": "[coral:no match]" }
+    ]
+   }
