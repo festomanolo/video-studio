@@ -107,3 +107,40 @@
         "time": "dawn",
         "type": "toon"
       }
+    },
+    {
+      "say": "Hakukuwa na muziki. Lakini wiki zilizofuata, watu wengine wengi walijiunga naye kucheza mitaani.",
+      "visual": {
+        "cast": [
+          {
+            "act": "dance",
+            "at": [
+              -0.8,
+              0.2
+            ],
+            "id": "frau",
+            "look": "woman",
+            "mood": "scared"
+          },
+          {
+            "act": "dance",
+            "at": [
+              0.7,
+              0
+            ],
+            "id": "m",
+            "look": "man",
+            "mood": "scared"
+          }
+        ],
+        "crowd": {
+          "act": "dance",
+          "count": 56,
+          "mood": "scared"
+        },
+        "set": "gate",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
