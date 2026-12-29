@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "21d62738-0780-44a2-987a-7c734e94238f",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/EyuIFWxCCC.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "0126f484-cada-45c5-b8b5-9bd2544fba1e",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/4B3egpyf3q.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798528638.914722,
+  "queuedAt": 1798528568.185345,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "That sliding door noticed you before you touched anything. Here is how it knows.\n\nA small sensor above the frame spots your movement using weak microwaves or invisible infrared light. Then a motor slides the door open while a doorway sensor keeps it from closing on you. Did you think it was a pressure mat under your feet?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#automaticdoors #howthingswork #sensors #everydaytech #EverydayTechMagic\n\nCredits:\nimage \"The old sliding glass door (1454063839)\" by Jim Moore (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:The_old_sliding_glass_door_(1454063839).jpg\nimage \"Kooltech Automatic Minibar 40liter\" by Kooltech at English Wikipedia (Public domain) https://commons.wikimedia.org/wiki/File:Kooltech_Automatic_Minibar_40liter.jpg\nimage \"Ripples in Motion Frozen in Time\" by SavidgeMichael (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Ripples_in_Motion_Frozen_in_Time.jpg\nimage \"Rangers Walking Up Natural Entrance, Carlsbad Cavern (51202715458)\" by CarlsbadCavernsNPS (Public domain) https://commons.wikimedia.org/wiki/File:Rangers_Walking_Up_Natural_Entrance,_Carlsbad_Cavern_(51202715458).jpg\nimage \"Ferraris motor\" by Silvanus Phillips Thompson (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Ferraris_motor.png\nimage \"The Prop Store of London - LA - in Aliens Nostromo doorway (6300941201)\" by The Conmunity - Pop Culture Geek from Los Angeles, CA, USA (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:The_Prop_Store_of_London_-_LA_-_in_Aliens_Nostromo_doorway_(6300941201).jpg\nimage \"Hempstead Valley Shopping Centre Interior – Modern atrium with glass roof and clerestory windows, Kent, England\" by John K Thorne (Public domain) https://commons.wikimedia.org/wiki/File:Hempstead_Valley_Shopping_Centre_Interior_%E2%80%93_Modern_atrium_with_glass_roof_and_clerestory_windows,_Kent,_England.jpg",
+      "channel": "_festomanolo",
+      "date": "2027-01-02T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmy8dijba00009kc6bbwp6blu"
+        }
+      ],
+      "scheduledAt": 1798528638.914685,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
