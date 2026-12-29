@@ -1,0 +1,628 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "In 1582, ten days were skipped to fix centuries of calendar drift. What would you do if ten days vanished tonight? #gregoriancalendar #1582 #calendardrift #historymyths #hiddenhistory",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-12312100-1582-the-year-ten",
+  "mode": "trend",
+  "music": {
+    "query": "mysterious history ambient",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "In 1582, people went to bed on the 4th and woke on the 15th.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.7,
+              0.1
+            ],
+            "face": "man",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "scared",
+            "at": [
+              0.65,
+              0.2
+            ],
+            "id": "man",
+            "look": "man",
+            "mood": "scared"
+          }
+        ],
+        "era": "medieval",
+        "label": "October 1582",
+        "props": [
+          {
+            "at": [
+              0.8,
+              -0.6
+            ],
+            "id": "bed",
+            "kind": "bed"
+          },
+          {
+            "at": [
+              -0.9,
+              -0.7
+            ],
+            "id": "candles",
+            "kind": "candles"
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "bed",
+            "do": {
+              "man": "lie"
+            },
+            "focus": "man"
+          },
+          {
+            "cam": "extreme",
+            "cue": "woke",
+            "do": {
+              "man": "scared"
+            },
+            "focus": "man",
+            "shake": true
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Why? The old Julian calendar, introduced by Julius Caesar, made the year eleven minutes too long.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "face": "senator",
+            "hold": "scroll",
+            "id": "caesar",
+            "look": "roman",
+            "mood": "smug"
+          },
+          {
+            "act": "read",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "caesar",
+            "hold": "scroll",
+            "id": "senator",
+            "look": "senator",
+            "mood": "calm"
+          }
+        ],
+        "era": "ancient",
+        "label": "The Julian calendar",
+        "props": [
+          {
+            "at": [
+              -1.1,
+              -1.2
+            ],
+            "id": "column",
+            "kind": "column"
+          },
+          {
+            "at": [
+              0.1,
+              -1.1
+            ],
+            "id": "table",
+            "kind": "table"
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "low",
+            "cue": "Julius",
+            "focus": "caesar"
+          },
+          {
+            "cam": "close",
+            "cue": "eleven",
+            "do": {
+              "senator": "think"
+            },
+            "focus": "senator"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Tiny error, huge drift. Over the centuries, the calendar slipped ten days behind the seasons.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "id": "farmer",
+            "look": "peasant",
+            "mood": "sad"
+          },
+          {
+            "act": "talk",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "farmer",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          }
+        ],
+        "era": "medieval",
+        "label": "Ten days adrift",
+        "props": [
+          {
+            "at": [
+              -1.1,
+              -1.3
+            ],
+            "id": "tree",
+            "kind": "tree"
+          },
+          {
+            "at": [
+              1.0,
+              -1.2
+            ],
+            "id": "cart",
+            "kind": "cart"
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "centuries",
+            "focus": "farmer"
+          },
+          {
+            "cam": "close",
+            "cue": "ten",
+            "do": {
+              "guide": "point"
+            },
+            "focus": "guide"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "So Pope Gregory the Thirteenth stepped in and ordered a sudden, dramatic correction.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              0,
+              0.1
+            ],
+            "hold": "staff",
+            "id": "pope",
+            "look": "pope",
+            "mood": "calm"
+          },
+          {
+            "act": "read",
+            "at": [
+              -0.85,
+              0.2
+            ],
+            "face": "pope",
+            "hold": "book",
+            "id": "scholar",
+            "look": "scholar",
+            "mood": "calm"
+          }
+        ],
+        "era": "medieval",
+        "label": "Pope Gregory XIII",
+        "props": [
+          {
+            "at": [
+              1.0,
+              -0.8
+            ],
+            "id": "candles",
+            "kind": "candles"
+          }
+        ],
+        "set": "church",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "low",
+            "cue": "Thirteenth",
+            "focus": "pope"
+          },
+          {
+            "cam": "insert",
+            "cue": "correction",
+            "focus": "candles"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "In Italy, Spain, Portugal, and Poland, Thursday October fourth was followed by Friday October fifteenth.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.7,
+              0.1
+            ],
+            "face": "woman",
+            "hold": "letter",
+            "id": "merchant",
+            "look": "merchant",
+            "mood": "scared"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "merchant",
+            "id": "woman",
+            "look": "woman",
+            "mood": "scared"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 28,
+          "mood": "scared"
+        },
+        "era": "medieval",
+        "label": "4 Oct to 15 Oct 1582",
+        "set": "street",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "Thursday",
+            "focus": "merchant"
+          },
+          {
+            "cam": "push",
+            "cue": "fifteenth",
+            "do": {
+              "woman": "scared"
+            },
+            "focus": "woman",
+            "shake": true
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Century years only stay leap years if divisible by four hundred: two thousand, not nineteen hundred.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "hold": "scroll",
+            "id": "scholar",
+            "look": "scholar",
+            "mood": "happy"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "scholar",
+            "hold": "telescope",
+            "id": "monk",
+            "look": "monk",
+            "mood": "calm"
+          }
+        ],
+        "era": "medieval",
+        "label": "2000: yes · 1900: no",
+        "props": [
+          {
+            "at": [
+              0,
+              -1.0
+            ],
+            "id": "table",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -1.0
+            ],
+            "id": "globe",
+            "kind": "globe",
+            "y": 0.85
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "scholar"
+          },
+          {
+            "cam": "insert",
+            "cue": "divisible",
+            "focus": "globe"
+          },
+          {
+            "cam": "close",
+            "cue": "thousand",
+            "do": {
+              "monk": "cheer"
+            },
+            "focus": "monk",
+            "mood": {
+              "monk": "happy"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Other countries changed later. In 1752, Britain and its colonies jumped from September second to fourteenth.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "face": "soldier",
+            "hold": "letter",
+            "id": "gent",
+            "look": "gentleman",
+            "mood": "calm"
+          },
+          {
+            "act": "read",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "gent",
+            "hold": "scroll",
+            "id": "soldier",
+            "look": "soldier",
+            "mood": "calm"
+          }
+        ],
+        "era": "medieval",
+        "label": "Britain, 1752",
+        "props": [
+          {
+            "at": [
+              0,
+              -4.2
+            ],
+            "id": "ship",
+            "kind": "ship",
+            "size": 0.6
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "1752",
+            "focus": "gent"
+          },
+          {
+            "cam": "close",
+            "cue": "fourteenth",
+            "do": {
+              "soldier": "look"
+            },
+            "focus": "soldier"
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Crowds supposedly rioted shouting, 'Give us our eleven days.' Historians found little evidence that happened.",
+      "visual": {
+        "cast": [
+          {
+            "act": "angry",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "id": "man",
+            "look": "man",
+            "mood": "angry"
+          },
+          {
+            "act": "talk",
+            "at": [
+              0.75,
+              0.1
+            ],
+            "face": "man",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "angry",
+          "count": 35,
+          "mood": "angry"
+        },
+        "era": "medieval",
+        "label": "The riot myth",
+        "set": "gate",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "Give",
+            "focus": "man",
+            "shake": true
+          },
+          {
+            "cam": "medium",
+            "cue": "Historians",
+            "do": {
+              "man": "idle"
+            },
+            "focus": "guide",
+            "mood": {
+              "man": "calm"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Most nations count New Year by it. What would you do if ten days vanished tonight?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0.1
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 40,
+          "mood": "happy"
+        },
+        "era": "modern",
+        "label": "New Year's Eve",
+        "set": "street",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "wide",
+            "cue": "New"
+          },
+          {
+            "cam": "push",
+            "cue": "What",
+            "do": {
+              "guide": "point"
+            },
+            "focus": "guide",
+            "mood": {
+              "guide": "calm"
+            }
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "confetti"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Julius Caesar's calendar drifted 10 days behind the seasons, so Pope Gregory XIII cut them out.\nBritain waited until 1752, and despite the famous myth, historians found little evidence of riots.\nWhat would you do if ten days vanished tonight?",
+    "hashtags": [
+      "#gregoriancalendar",
+      "#1582",
+      "#calendardrift",
+      "#historymyths",
+      "#hiddenhistory"
+    ],
+    "hook": "In 1582, people went to bed on October 4th and woke up on October 15th. Ten days just vanished.",
+    "ytDescription": "In 1582, Pope Gregory XIII corrected centuries of calendar drift by jumping straight from 4 October to 15 October. Follow for more Hidden History.",
+    "ytTags": [
+      "1582",
+      "ten days went missing",
+      "gregorian calendar",
+      "julian calendar",
+      "pope gregory xiii",
+      "1752 calendar",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "1582: The Year Ten Days Went Missing"
+  },
+  "style": "editorial",
+  "theme": "royal",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
