@@ -467,3 +467,39 @@
             "cue": "mpya",
             "focus": "g"
           },
+          {
+            "cam": "medium",
+            "cue": "bima"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Je, unadhani vifo vingine vilifichwa au havikuhesabiwa? Andika maoni yako, kisha nifollow kwa siri zaidi.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "calm"
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow",
+            "do": {
+              "s": "wave"
