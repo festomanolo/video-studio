@@ -1,0 +1,178 @@
+{
+  "caption": "That sliding door noticed you before you even touched it. #automaticdoors #everydaytech #howthingswork #sensors",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01020730-how-an-automatic-door-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "curious ambient synth",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Mlango huo wa kuteleza ulikutambua kabla hujagusa chochote.",
+      "visual": {
+        "bgQuery": "sliding glass door",
+        "kicker": "TEKNOLOJIA YA KILA SIKU",
+        "subtitle": "Bila kugusa kwa mikono",
+        "title": "Milango Inavyokutambua",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Angalia juu ya fremu. Kuna sensa ndogo inayochunga nafasi iliyoko mbele.",
+      "visual": {
+        "bgQuery": "automatic door sensor",
+        "kicker": "MLINZI WA JUU",
+        "subtitle": "Inaangalia kabla hujafika",
+        "title": "Imefichwa Juu Ya Mlango",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Sensa zingine hutuma mawimbi hafifu, kama mawimbi ya maji yanayogonga sakafu.",
+      "visual": {
+        "bgQuery": "water ripples",
+        "items": [
+          {
+            "cue": "hutuma",
+            "icon": "📡",
+            "text": "Hutuma mawimbi hafifu"
+          },
+          {
+            "cue": "maji",
+            "icon": "〰️",
+            "text": "Mawimbi husambaa mbele"
+          },
+          {
+            "cue": "yanayogonga",
+            "icon": "↩️",
+            "text": "Hurejea juu tena"
+          }
+        ],
+        "title": "Jinsi Sensa Inavyohisi",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kama mwangwi, mawimbi hayo yanayorudi hubadilika mara tu unapotembea kuyafuata.",
+      "visual": {
+        "bgQuery": "person walking entrance",
+        "nodes": [
+          {
+            "cue": "mwangwi",
+            "id": "wave",
+            "label": "Wimbi Tulivu",
+            "sub": "mlango mtupu"
+          },
+          {
+            "cue": "unapotembea",
+            "id": "you",
+            "label": "Unatembea",
+            "sub": "kitu kinachosogea"
+          },
+          {
+            "cue": "hubadilika",
+            "id": "shift",
+            "label": "Wimbi Hubadilika",
+            "sub": "sensa inatambua"
+          }
+        ],
+        "title": "Mwendo Hubadilisha Wimbi",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Milango mingine hutumia miale ya infrared, mwanga ambao macho yetu hayawezi kuuona.",
+      "visual": {
+        "kicker": "NJIA NYINGINE",
+        "preset": "orbit",
+        "subtitle": "Mwanga usioonekana kwa macho",
+        "title": "Miale Ya Infrared",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Kwa vyovyote, sensa ikikutambua tu, huiambia mota ifungue mlango.",
+      "visual": {
+        "bgQuery": "electric motor",
+        "nodes": [
+          {
+            "cue": "sensa",
+            "id": "sense",
+            "label": "Sensa",
+            "sub": "inatambua mwendo"
+          },
+          {
+            "cue": "huiambia",
+            "id": "signal",
+            "label": "Ishara",
+            "sub": "inaamuru kufunguka"
+          },
+          {
+            "cue": "mota",
+            "id": "motor",
+            "label": "Mota",
+            "sub": "inavuta mlango"
+          }
+        ],
+        "title": "Kutoka Ishara Hadi Kufunguka",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Milango mingi pia ina sensa ya usalama mlangoni, ili isiwafungie watu ndani.",
+      "visual": {
+        "bgQuery": "open store doorway",
+        "items": [
+          {
+            "cue": "usalama",
+            "icon": "🛡️",
+            "text": "Sensa ya ziada mlangoni"
+          },
+          {
+            "cue": "mlangoni",
+            "icon": "🚪",
+            "text": "Huchunga nafasi ya katikati"
+          },
+          {
+            "cue": "isiwafungie",
+            "icon": "✋",
+            "text": "Huzuia mlango kukubana"
+          }
+        ],
+        "title": "Usalama Uliopo Ndani",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Mawimbi yasiyoonekana hukukaribisha kila siku. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "modern glass entrance",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Mawimbi Yasiyoonekana Hukukaribisha",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Sensa ndogo juu ya mlango hutambua mwendo wako kwa mawimbi hafifu au miale ya infrared.\nKisha mota huvuta mlango na sensa ya usalama huzuia usikubane.\nUlidhani ni mkeka wa kukanyaga chini ya miguu yako?",
+    "hashtags": [
+      "#milangoyautomaatiki",
+      "#teknolojiayakilasiku",
+      "#inavyofanyakazi",
+      "#sensa"
+    ],
+    "hook": "Mlango huo wa kuteleza ulikutambua kabla hujagusa chochote. Hivi ndivyo unavyojua."
+  },
+  "style": "tech",
+  "theme": "ocean",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
