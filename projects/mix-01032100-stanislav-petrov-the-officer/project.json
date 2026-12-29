@@ -491,3 +491,41 @@
     {
       "say": "In a moment like that, would you trust the machine or your own judgement?",
       "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.65,
+              0.3
+            ],
+            "face": "camera",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "guide",
+            "id": "man",
+            "look": "man",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "set": "street",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "medium",
+            "cue": "trust",
+            "focus": "guide"
+          },
+          {
+            "cam": "push",
+            "cue": "judgement",
