@@ -3501,6 +3501,7 @@
       "id": "c0174",
       "job": "j1a2c19c9b92",
       "planned": true,
+      "project": "mix-01031200-short-story-the-clock",
       "slot": "12:00",
       "status": "planned",
       "topic": "Short story: the clock that was always five minutes late"
