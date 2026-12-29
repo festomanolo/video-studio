@@ -406,3 +406,44 @@
             "look": "scientist"
           }
         ],
+        "era": "modern",
+        "label": "Mlipuko wa Hewani",
+        "photo": {
+          "caption": "Picha: Eneo la mlipuko wa Tunguska, 1930",
+          "commons": "File:Тунгус метеорит Топи Тунгуски до14сент1930 ВС1931.JPG",
+          "cue": "angani",
+          "secs": 3.0
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "kind": "globe",
+            "y": 0.85
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "s1"
+          },
+          {
+            "cam": "insert",
+            "cue": "asteroidi",
+            "focus": "globe"
+          },
+          {
+            "cam": "close",
+            "cue": "hewani",
+            "focus": "s2"
+          }
