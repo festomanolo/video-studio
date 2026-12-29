@@ -415,3 +415,41 @@
             "cam": "medium",
             "cue": "clouds",
             "focus": "petrov"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "His story became widely known only years later. Petrov died in 2017.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "face": "visitor",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "sad"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "guide",
+            "id": "visitor",
+            "look": "woman",
+            "mood": "sad"
+          }
+        ],
+        "era": "modern",
+        "label": "Years later",
+        "props": [
+          {
+            "at": [
