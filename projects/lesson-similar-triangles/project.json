@@ -1,0 +1,234 @@
+{
+ "id": "lesson-similar-triangles",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "publish": { "skip": true },
+ "caption": "Find the height of a flagpole without climbing it: grow a small triangle until it fits the big one.",
+ "lesson": {
+  "title": "Similar triangles: same shape, new size",
+  "cover": 50.7,
+  "subject": "Mathematics",
+  "level": "Form 2",
+  "topic": "Similarity",
+  "summary": "Find the height of a flagpole without climbing it: grow a small triangle until it fits the big one.",
+  "facts": [
+   "3^2+4^2 == 5^2",
+   "3*2 == 6",
+   "4*2 == 8",
+   "5*2 == 10",
+   "4*3 == 12",
+   "3*3 == 9",
+   "9/12 == 3/4",
+   "4+8 == 12",
+   "3+8 == 11",
+   "11/12 != 3/4",
+   "15/5 == 3",
+   "8*3 == 24",
+   "180-50-60 == 70",
+   "180-50-70 == 60",
+   "5/1 == 5",
+   "2*5 == 10"
+  ],
+  "quiz": [
+   {
+    "q": "A 2 m stick has a 1 m shadow. At the same time, a tree has a 5 m shadow. How tall is the tree?",
+    "options": ["6 m", "10 m", "7 m"],
+    "answer": 1,
+    "why": "The shadow is 5 times as long, so the height is 5 times as big: 2 × 5 = 10 m."
+   },
+   {
+    "q": "One triangle has angles of 50° and 60°. Another has angles of 50° and 70°. Are they similar?",
+    "options": ["Yes", "No"],
+    "answer": 0,
+    "why": "Angles in a triangle add up to 180°. Both triangles have angles of 50°, 60° and 70°, so they have the same shape."
+   },
+   {
+    "q": "Two triangles are similar. The small one has sides of 5 cm and 8 cm. The 5 cm side matches 15 cm. What does the 8 cm side match?",
+    "options": ["18 cm", "16 cm", "24 cm"],
+    "answer": 2,
+    "why": "5 × 3 = 15, so every side is multiplied by 3, and 8 × 3 = 24. Adding 10 would change the shape."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "This flagpole is too tall to climb. So how tall is it?",
+   "visual": {
+    "type": "lesson",
+    "room": "field",
+    "card": "How tall is the flagpole?",
+    "vars": { "tx": -4.4, "u": 0.68, "g": -2.9, "k": 1, "d": 0, "mx": 2.4, "j": 0 },
+    "objects": [
+     { "id": "ground", "type": "line", "x1": -4.9, "y1": "g", "x2": 4.9, "y2": "g", "width": 5 },
+     { "id": "sun", "type": "prop", "kind": "sun", "x": 4.4, "y": 3.7, "size": 0.6 },
+     { "id": "flag", "type": "rect", "x": "tx+12*u", "y": 2.65, "w": 0.95, "h": 0.6, "align": "left", "fill": "green" },
+     { "id": "pole", "type": "line", "x1": "tx+12*u", "y1": "g", "x2": "tx+12*u", "y2": "g+9*u", "color": "deepamber", "width": 14 },
+     { "id": "q", "type": "label", "x": 4.4, "y": 0.2, "text": "?", "cue": "how", "color": "amber", "size": 1 },
+     { "id": "me", "type": "mascot", "x": "mix(mx,tx+4*k*u-0.9,j)", "y": "g", "size": 0.8, "mood": "think" }
+    ],
+    "do": [
+     { "cue": "how", "pulse": ["me"] }
+    ]
+   }
+  },
+  {
+   "say": "Look at its shadow. Walk along it and measure. Twelve metres.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "objects": [
+     { "id": "shadow", "type": "line", "cue": "shadow", "x1": "tx+12*u", "y1": "g", "x2": "tx", "y2": "g", "color": "softblue", "width": 16 },
+     { "id": "dim", "type": "line", "cue": "Walk", "x1": "tx+12*u", "y1": -4.25, "x2": "tx+(12-d)*u", "y2": -4.25, "color": "blue", "width": 6, "head": "both", "enter": "fade" },
+     { "id": "l12", "type": "label", "cue": "Walk", "x": -0.32, "y": -4.85, "text": "{{d}} m", "color": "softblue", "size": 0.6 }
+    ],
+    "do": [
+     { "set": { "mx": 3.76, "me.mood": "calm" }, "until": "shadow" },
+     { "cue": "Walk", "set": { "mx": -4.4, "d": 12 }, "until": "Twelve", "ease": "linear" },
+     { "cue": "metres", "pulse": ["l12"] }
+    ]
+   }
+  },
+  {
+   "say": "The pole, the shadow and a ray of sunlight make a big triangle.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "ray", "type": "line", "cue": "ray", "x1": "tx+12*u", "y1": "g+9*u", "x2": "tx", "y2": "g", "color": "coral", "width": 9 }
+    ],
+    "do": [
+     { "set": { "mx": 1.6 }, "over": 1.6 },
+     { "cue": "pole", "pulse": ["q"] },
+     { "cue": "triangle", "set": { "me.mood": "wow" }, "pulse": ["me"] }
+    ]
+   }
+  },
+  {
+   "say": "Now stand a stick so the two shadows end together. Three metres tall. Its shadow is four.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "tri", "type": "poly", "cue": "stick", "points": [["tx", "g"], ["tx+4*k*u", "g"], ["tx+4*k*u", "g+3*k*u"]], "fill": "softteal", "color": "coral", "width": 9 },
+     { "id": "base", "type": "line", "cue": "shadows", "x1": "tx+4*k*u", "y1": "g", "x2": "tx", "y2": "g", "color": "blue", "width": 16 },
+     { "id": "stick", "type": "line", "cue": "stick", "x1": "tx+4*k*u", "y1": "g", "x2": "tx+4*k*u", "y2": "g+3*k*u", "color": "deepamber", "width": 14 },
+     { "id": "lh", "type": "label", "cue": "three", "x": "tx+4*k*u+0.65", "y": "g+1.5*k*u", "text": "{{3*k}} m", "color": "amber", "size": 0.5 },
+     { "id": "lb", "type": "label", "cue": "four", "x": "tx+2*k*u", "y": -3.5, "text": "{{4*k}} m", "color": "softblue", "size": 0.5 }
+    ],
+    "do": [
+     { "cue": "stand", "set": { "mx": 0.3, "me.mood": "calm" } }
+    ]
+   }
+  },
+  {
+   "say": "The sunlight makes the same angle for both. Both stand straight up. So the last angle matches too.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "a1", "type": "arc", "cue": "angle", "x": "tx", "y": "g", "r": 0.85, "from": 0, "to": 36.87, "color": "deepteal", "fill": "teal", "width": 6 },
+     { "id": "r1", "type": "poly", "cue": "straight", "points": [["tx+4*k*u-0.32", "g"], ["tx+4*k*u-0.32", "g+0.32"], ["tx+4*k*u", "g+0.32"]], "open": true, "width": 5 },
+     { "id": "r2", "type": "poly", "cue": "straight", "points": [["tx+12*u-0.32", "g"], ["tx+12*u-0.32", "g+0.32"], ["tx+12*u", "g+0.32"]], "open": true, "width": 5 },
+     { "id": "t1", "type": "arc", "cue": "last", "x": "tx+4*k*u", "y": "g+3*k*u", "r": 0.6, "from": 216.87, "to": 270, "color": "green", "fill": "softgreen", "width": 6 },
+     { "id": "t2", "type": "arc", "cue": "last", "x": "tx+12*u", "y": "g+9*u", "r": 0.6, "from": 216.87, "to": 270, "color": "green", "fill": "softgreen", "width": 6 }
+    ],
+    "do": [
+     { "cue": "both", "pulse": ["a1"] },
+     { "cue": "matches", "pulse": ["t1", "t2"] }
+    ]
+   }
+  },
+  {
+   "say": "Same angles, so the same shape. Only the size is different. These are similar triangles.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "angles", "card": "same angles", "pulse": ["a1", "t1", "t2"] },
+     { "cue": "shape", "card": "same angles, same shape" },
+     { "cue": "different", "pulse": ["me"] },
+     { "cue": "similar", "card": "[deepteal:similar triangles]", "set": { "me.mood": "happy" }, "sfx": "chime" }
+    ]
+   }
+  },
+  {
+   "say": "Now push the small one bigger. Double it. Three becomes six. Four becomes eight. Five becomes ten.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "lr", "type": "label", "cue": "small", "x": "tx+2*k*u-0.5", "y": "g+1.5*k*u+0.55", "text": "{{5*k}} m", "color": "softcoral", "size": 0.5 }
+    ],
+    "do": [
+     { "set": { "j": 1, "me.mood": "calm" }, "over": 1.2 },
+     { "cue": "Double", "card": "every side × 2", "set": { "k": 2 }, "over": 1 },
+     { "cue": "six", "pulse": ["lh"] },
+     { "cue": "eight", "pulse": ["lb"] },
+     { "cue": "ten", "pulse": ["lr"] }
+    ]
+   }
+  },
+  {
+   "say": "Push until the shadow is twelve. That is four, times three.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "hide": ["lh", "lr"] },
+     { "cue": "Push", "set": { "k": 3 }, "until": "twelve" },
+     { "cue": "four", "card": "[blue:4] × 3 = [blue:12]", "pulse": ["lb"] }
+    ]
+   }
+  },
+  {
+   "say": "So the height is three, times three. The flagpole is nine metres tall!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "height", "card": "[deepamber:3] × 3", "pulse": ["q"] },
+     { "cue": "nine", "card": "[deepamber:3] × 3 = [deepamber:9]", "hide": ["q"], "show": ["lh"], "set": { "me.mood": "happy" }, "pulse": ["me"], "sfx": "sparkle" }
+    ]
+   }
+  },
+  {
+   "say": "But why not add? Four plus eight is twelve. Then three plus eight is eleven. Too tall! It misses the sunlight.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "over", "type": "line", "cue": "eleven", "x1": "tx+12*u", "y1": "g+9*u", "x2": "tx+12*u", "y2": "g+11*u", "color": "purple", "width": 12 },
+     { "id": "l11", "type": "label", "cue": "eleven", "x": 2.7, "y": 4.4, "text": "11 m", "color": "softpurple", "size": 0.6 }
+    ],
+    "do": [
+     { "card": "", "set": { "me.mood": "think" } },
+     { "cue": "Four", "card": "[blue:4] + 8 = [blue:12]" },
+     { "cue": "three", "card": "[deepamber:3] + 8 = [purple:11]" },
+     { "cue": "tall", "pulse": ["l11"], "set": { "me.mood": "wow" } },
+     { "cue": "misses", "card": "[coral:adding breaks the shape]", "pulse": ["over"] }
+    ]
+   }
+  },
+  {
+   "say": "So multiply, never add. This works for a big tree or a phone tower too.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "multiply", "card": "every side × 3", "hide": ["over", "l11"], "show": ["lr"], "set": { "me.mood": "happy" } },
+     { "cue": "tree", "pulse": ["lh"] },
+     { "cue": "tower", "pulse": ["lh"] },
+     { "cue": "too", "pulse": ["me", "lb"] }
+    ]
+   }
+  },
+  {
+   "say": "Similar triangles: same angles, and every side times the same number.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "angles", "card": "[deepteal:same angles]", "pulse": ["a1", "t1"] },
+     { "cue": "every", "card": "every side × same number", "pulse": ["lh", "lb", "lr"] },
+     { "cue": "number", "pulse": ["me"] }
+    ]
+   }
+  }
+ ]
+}
