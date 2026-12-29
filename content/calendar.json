@@ -3309,6 +3309,7 @@
       "topic": "Quiz: New Year around the world"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2026-12-31",
       "engine": "studio",
