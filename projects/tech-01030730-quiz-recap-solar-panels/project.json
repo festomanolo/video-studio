@@ -188,3 +188,24 @@
               "Fuwele ndogo",
               "Tone la maji",
               "Gololi ya chuma",
+              "Koni ya karatasi"
+            ],
+            "question": "Nini hutikisika ndani ya saa ya quartz kutunza muda?"
+          }
+        },
+        {
+          "say": "Swali la mwisho: William Kamkwamba alijenga mtambo wake wa upepo katika nchi gani?",
+          "visual": {
+            "options": [
+              "Peru",
+              "Malawi",
+              "Norway",
+              "Japan"
+            ],
+            "question": "William Kamkwamba alijenga kinu chake cha upepo nchi gani?"
+          }
+        },
+        {
+          "say": "Akili ya udadisi huona mengi. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
