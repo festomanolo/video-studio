@@ -2857,6 +2857,8 @@
     {
       "channel": "street",
       "date": "2027-01-01",
+      "engine": "studio",
+      "error": null,
       "facts": "The German cruiser Konigsberg hid in the Rufiji delta from October 1914, in the First World War, while its damaged machinery was carried overland to Dar es Salaam for repair. British ships searched for it and blocked the way out. Two shallow-water warships, Severn and Mersey, came from Malta. The ship was scuttled by its crew on 11 July 1915. They saved all ten of its main guns and used them on land. The wreck later sank into the river bed.",
       "format": "shujaa aliyesahaulika",
       "hook": "Meli kubwa ya kivita ya Ujerumani iliwahi kujificha ndani ya mto Rufiji.",
