@@ -440,3 +440,92 @@
             "act": "look",
             "at": [
               0.8,
+              0.2
+            ],
+            "face": "column",
+            "id": "m",
+            "look": "man",
+            "mood": "happy"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 24,
+          "mood": "happy"
+        },
+        "era": "modern",
+        "label": "Makumbusho ya Berlin",
+        "photo": {
+          "caption": "Picha: mifupa ya Giraffatitan, makumbusho ya Berlin, 2018",
+          "commons": "File:Giraffatitan brancai, Berlin Natural History Museum (1) (40183858641).jpg",
+          "cue": "Berlin"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "kind": "column",
+            "size": 1.8
+          },
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "kind": "skull",
+            "size": 1.4,
+            "y": 1.6
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "column"
+          },
+          {
+            "cam": "close",
+            "cue": "Giraffatitan",
+            "focus": "m"
+          },
+          {
+            "cam": "crane",
+            "cue": "zaidi"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Na jambo ambalo wengi hawajui: mnyama huyu alitembea Lindi miaka milioni mia moja hamsini iliyopita.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi"
+          }
+        ],
+        "label": "Miaka Milioni 150 Iliyopita",
+        "props": [
+          {
+            "at": [
+              -1.5,
+              -2
+            ],
+            "kind": "baobab"
+          },
+          {
+            "at": [
+              1.3,
+              -1.2
+            ],
+            "kind": "rock"
