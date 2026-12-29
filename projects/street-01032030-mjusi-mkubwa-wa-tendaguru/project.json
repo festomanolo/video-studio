@@ -352,3 +352,91 @@
           {
             "cam": "wide",
             "cue": "bandarini"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo siri inapokuwa kubwa. Mifupa hiyo ilisafirishwa Berlin, ikajengwa upya mwaka 1937.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.7,
+              0.2
+            ],
+            "face": "right",
+            "id": "s",
+            "look": "sailor"
+          },
+          {
+            "act": "read",
+            "at": [
+              0.7,
+              0.2
+            ],
+            "face": "s",
+            "hold": "book",
+            "id": "g",
+            "look": "scientist"
+          }
+        ],
+        "era": "modern",
+        "label": "Meli kuelekea Berlin, 1937",
+        "props": [
+          {
+            "at": [
+              0,
+              -2.2
+            ],
+            "kind": "ship"
+          },
+          {
+            "at": [
+              0.2,
+              -0.4
+            ],
+            "kind": "crate"
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "g"
+          },
+          {
+            "cam": "wide",
+            "cue": "ilisafirishwa"
+          },
+          {
+            "cam": "close",
+            "cue": "1937",
+            "focus": "g"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Leo Giraffatitan anasimama makumbusho ya Berlin, mrefu zaidi ya mita kumi na tatu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.8,
+              0.2
+            ],
+            "face": "column",
+            "id": "sc",
+            "look": "scientist"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.8,
