@@ -3332,6 +3332,8 @@
     {
       "channel": "mix",
       "date": "2027-01-01",
+      "engine": "studio",
+      "error": null,
       "facts": "Write 5 or 6 fresh, original, kind jokes about New Year's resolutions such as waking early, saving money, reading more and tidying up. No jokes about body size or weight. No facts needed.",
       "format": "jokes",
       "hook": "My resolution is to stop putting things off. Starting next week.",
