@@ -4105,6 +4105,8 @@
       "hook": "Your electric kettle has no computer chip, yet it knows when water boils.",
       "id": "c0218",
       "job": "j1a2c3996d0e",
+      "makeTries": null,
+      "output": "projects/tech-01040730-how-an-electric-kettle/out/tech-01040730-how-an-electric-kettle.mp4",
       "planned": true,
       "project": "tech-01040730-how-an-electric-kettle",
       "slot": "07:30",
