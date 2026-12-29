@@ -174,3 +174,92 @@
                 "icon": "🪨",
                 "text": "Upana wa mita 160 hivi"
               },
+              {
+                "cue": "inazunguka",
+                "icon": "🔄",
+                "text": "Inazunguka asteroidi kubwa"
+              },
+              {
+                "cue": "Didymos",
+                "icon": "🪐",
+                "text": "Didymos na Dimorphos"
+              }
+            ],
+            "title": "Lengo Lenyewe"
+          }
+        },
+        {
+          "say": "DART iligonga kwa kilomita sita kwa sekunde, kama kugusa gololi ikabadilisha njia yake.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "DART",
+                "id": "dart",
+                "label": "DART",
+                "sub": "kilomita 6 kwa sekunde"
+              },
+              {
+                "cue": "kugusa",
+                "id": "hit",
+                "label": "Msukumo Mdogo",
+                "sub": "kama kugusa gololi"
+              },
+              {
+                "cue": "njia",
+                "id": "path",
+                "label": "Njia Mpya",
+                "sub": "mzunguko unabadilika"
+              }
+            ],
+            "title": "Jinsi Ilivyofanya Kazi"
+          }
+        },
+        {
+          "say": "Kabla ya mgongano, mzunguko mmoja ulichukua saa kumi na moja na dakika hamsini na tano. Baadaye ukapungua zaidi ya dakika thelathini.",
+          "visual": {
+            "label": "dakika zilizopungua kwa mzunguko",
+            "sub": "Kutoka saa 11 na dakika 55"
+          }
+        },
+        {
+          "say": "Asteroidi hii haikuwa hatari kwa Dunia. NASA ilikuwa inajaribu jinsi ya kutulinda baadaye.",
+          "visual": {
+            "kicker": "HAKUKUWA NA HATARI",
+            "subtitle": "Kujifunza jinsi ya kuilinda Dunia",
+            "title": "Jaribio La Baadaye"
+          }
+        },
+        {
+          "say": "Kusukuma jiwe la angani kunaonekana hakuwezekani, mpaka ukigawa tatizo na kufanya mazoezi mapema.",
+          "visual": {
+            "kicker": "SOMO KUBWA",
+            "subtitle": "Msukumo mmoja mdogo unatosha",
+            "title": "Fanya Mazoezi Kabla Ya Tatizo"
+          }
+        },
+        {
+          "say": "Tatizo linaloonekana haliwezekani linaweza kufanyiwa mazoezi. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+            "title": "Kila Tatizo Linaweza Kufanyiwa Mazoezi"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Mwaka 2022, NASA iligonga asteroidi ndogo ya Dimorphos makusudi ili kupima kama tunaweza kuisogeza.\nMgongano huo ulipunguza zaidi ya dakika 30 kwenye mzunguko wake, ukithibitisha tunaweza kujiandaa mapema.\nUngependa kuongoza chombo cha kulinda Dunia?",
+        "hashtags": [
+          "#nasadart",
+          "#sayari",
+          "#asteroidi",
+          "#angani",
+          "#teknolojia"
+        ],
+        "hook": "Binadamu tayari wamewahi kusukuma asteroidi na kubadilisha njia yake. Ilitokeaje?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
