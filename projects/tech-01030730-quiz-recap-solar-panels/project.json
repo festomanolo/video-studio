@@ -103,3 +103,25 @@
       "say": "Curious minds notice what others miss. Follow for the magic hiding in your everyday tech.",
       "visual": {
         "bgQuery": "night sky stars",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "How Many Did You Get?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "From sunlight to deep space, everyday tech is full of surprises.\nTest yourself on all five before the countdown runs out.\nHow many out of five did you score?",
+    "card": {
+      "bottom": "From solar panels to asteroids, test your everyday tech score.",
+      "top": "Five tech questions. Can you get them all?"
+    },
+    "hashtags": [
+      "#techquiz",
+      "#everydaytech",
+      "#solarpower",
+      "#spacefacts",
+      "#sciencequiz"
+    ],
+    "hook": "Five tech questions from this week—how many can you get right?",
+    "ytDescription": "Test your knowledge with five quick questions on solar panels, the first webcam, NASA's DART mission, quartz watches, and William Kamkwamba's windmill. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
