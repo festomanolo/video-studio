@@ -56,3 +56,14 @@
       }
     },
     {
+      "hold": 0.8,
+      "say": "My alarm clock rings like it pays the rent and owns the whole house.",
+      "visual": {
+        "bgQuery": "nightstand clock",
+        "imageQuery": "retro alarm clock",
+        "label": "ALARM CLOCK",
+        "text": "Rings like it pays the rent and owns the house.",
+        "type": "fact"
+      }
+    },
+    {
