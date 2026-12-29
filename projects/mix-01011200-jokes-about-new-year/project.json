@@ -31,3 +31,14 @@
         "text": "Thanked the alarm and went back to sleep.",
         "type": "fact"
       }
+    },
+    {
+      "hold": 0.8,
+      "say": "My budget plan works great until a shiny coffee shop whispers my name outside.",
+      "visual": {
+        "imageQuery": "coffee cup cafe",
+        "label": "SAVING MONEY",
+        "text": "Budgeting until the coffee shop calls.",
+        "type": "fact"
+      }
+    },
