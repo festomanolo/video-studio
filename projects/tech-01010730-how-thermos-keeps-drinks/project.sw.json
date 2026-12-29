@@ -1,0 +1,58 @@
+{
+  "caption": "The secret inside a thermos is almost nothing at all. #thermos #everydayscience #physics #howitworks",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01010730-how-thermos-keeps-drinks-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "warm acoustic minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Siri iliyo ndani ya themosi si kitu chochote kabisa.",
+      "visual": {
+        "bgQuery": "thermos flask",
+        "kicker": "FIZIKIA YA KILA SIKU",
+        "subtitle": "Nguvu ya nafasi tupu",
+        "title": "Jinsi Themosi Inavyofanya Kazi",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Chupa hii ina kuta mbili na hewa imeondolewa kwenye nafasi iliyopo katikati.",
+      "visual": {
+        "bgQuery": "metal bottle",
+        "nodes": [
+          {
+            "cue": "kuta",
+            "id": "inner",
+            "label": "Ukuta Wa Ndani",
+            "sub": "unashikilia kinywaji"
+          },
+          {
+            "cue": "hewa",
+            "id": "gap",
+            "label": "Nafasi Tupu",
+            "sub": "hewa imeondolewa"
+          },
+          {
+            "cue": "katikati",
+            "id": "outer",
+            "label": "Ukuta Wa Nje",
+            "sub": "unafunga vizuri"
+          }
+        ],
+        "title": "Kuta Mbili, Nafasi Tupu",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Joto husafiri kirahisi kupitia vitu vinavyogusana na hewa inayosogea, hivyo uwazi huzuia mengi.",
+      "visual": {
+        "bgQuery": "hot tea cup",
+        "items": [
+          {
+            "cue": "vinavyogusana",
+            "icon": "🔥",
+            "text": "Joto hupita kwa kugusana"
