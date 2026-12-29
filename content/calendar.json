@@ -3088,6 +3088,7 @@
       "id": "c0156",
       "job": "j1a2bf380477",
       "planned": true,
+      "project": "tech-01010730-how-thermos-keeps-drinks",
       "slot": "07:30",
       "status": "planned",
       "topic": "How a thermos keeps drinks hot"
