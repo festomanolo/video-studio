@@ -144,3 +144,40 @@
             "cam": "wide"
           },
           {
+            "cam": "crane",
+            "cue": "wengi"
+          },
+          {
+            "cam": "close",
+            "cue": "mitaani",
+            "focus": "frau"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Viongozi wa mji wakadhani dawa ni kucheza zaidi. Wakajenga jukwaa na kuajiri wapiga muziki!",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.75,
+              0
+            ],
+            "face": "doc",
+            "id": "mayor",
+            "look": "merchant",
+            "mood": "smug"
+          },
+          {
+            "act": "talk",
+            "at": [
+              0.75,
+              0
+            ],
+            "face": "mayor",
+            "hold": "scroll",
+            "id": "doc",
