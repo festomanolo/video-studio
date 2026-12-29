@@ -159,7 +159,7 @@
     "do": [
      { "hide": ["sum"] },
      { "cue": "empty", "hide": ["bat", "batv"], "set": { "q": 0, "b": 3 }, "over": 0.8 },
-     { "cue": "join", "set": { "b": 3, "m": 1 }, "until": "line", "sfx": "swoosh-soft" },
+     { "cue": "join", "set": { "m": 1 }, "until": "line", "sfx": "swoosh-soft" },
      { "cue": "Look", "set": { "me.mood": "think" } },
      { "cue": "No", "pulse": ["isle"] },
      { "cue": "battery", "set": { "me.mood": "wow" }, "pulse": ["bat"] }
