@@ -86,3 +86,91 @@
       "visual": {
         "bgQuery": "mechanical clock",
         "label": "minutes shorter per orbit",
+        "sub": "Down from 11 hours 55 minutes",
+        "type": "stat",
+        "value": "30"
+      }
+    },
+    {
+      "say": "This asteroid was no danger to Earth. NASA was testing how to protect us later.",
+      "visual": {
+        "kicker": "NO DANGER TO EARTH",
+        "preset": "globe",
+        "subtitle": "Learning how to protect our planet",
+        "title": "A Test For The Future",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Moving a space rock sounds impossible, until you break it down and practise first.",
+      "visual": {
+        "bgQuery": "night sky stars",
+        "kicker": "THE LESSON",
+        "subtitle": "One small nudge can change an orbit",
+        "title": "Practise Before You Need It",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Impossible problems can be practised. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "telescope night sky",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Impossible Problems Can Be Practised",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "In 2022, NASA crashed a spacecraft into Dimorphos just to see if we could nudge it.\nOne hit cut more than 30 minutes off its orbit, proving we can practise before a real threat arrives.\nWould you volunteer to steer a planetary defense mission?",
+    "card": {
+      "bottom": "NASA's DART hit cut over 30 minutes off Dimorphos's orbit.",
+      "top": "Humans have already pushed an asteroid into a new path"
+    },
+    "hashtags": [
+      "#nasadart",
+      "#planetarydefense",
+      "#asteroid",
+      "#spaceengineering",
+      "#everydaytech"
+    ],
+    "hook": "Humans have already pushed an asteroid off its path. Here is how NASA tested it.",
+    "ytDescription": "On 26 September 2022, NASA's DART spacecraft deliberately hit the asteroid Dimorphos and shortened its orbit by over 30 minutes. Watch next for more everyday tech and space engineering stories.",
+    "ytTags": [
+      "NASA DART",
+      "Dimorphos",
+      "Didymos",
+      "asteroid deflection",
+      "planetary defense",
+      "space mission"
+    ],
+    "ytTitle": "How NASA Moved an Asteroid With One Spacecraft"
+  },
+  "style": "tech",
+  "theme": "aurora",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Binadamu tayari wamesukuma asteroidi na kuibadilisha njia yake.",
+          "visual": {
+            "kicker": "ULINZI WA DUNIA",
+            "title": "Siku Binadamu Waliposukuma Asteroidi"
+          }
+        },
+        {
+          "say": "Tarehe ishirini na sita Septemba elfu mbili ishirini na mbili, NASA iligonga Dimorphos kwa chombo cha DART.",
+          "visual": {
+            "label": "chombo cha DART kiligonga Dimorphos",
+            "sub": "26 Septemba 2022 — mgongano wa makusudi"
+          }
+        },
+        {
+          "say": "Dimorphos ina upana wa mita mia moja sitini, na inazunguka asteroidi kubwa zaidi inayoitwa Didymos.",
+          "visual": {
+            "items": [
+              {
+                "cue": "mia",
+                "icon": "🪨",
+                "text": "Upana wa mita 160 hivi"
+              },
