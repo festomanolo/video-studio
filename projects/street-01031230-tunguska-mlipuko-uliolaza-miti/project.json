@@ -365,3 +365,44 @@
           {
             "cam": "push",
             "focus": "k"
+          },
+          {
+            "cam": "wide",
+            "cue": "miti"
+          },
+          {
+            "cam": "extreme",
+            "cue": "shimo",
+            "focus": "k"
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wataalamu wengi wanadhani lilikuwa jiwe dogo la angani, asteroidi au kometa, iliyolipuka hewani.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "s2",
+            "hold": "telescope",
+            "id": "s1",
+            "look": "scientist"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "s1",
+            "id": "s2",
+            "look": "scientist"
+          }
+        ],
