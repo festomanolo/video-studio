@@ -4105,6 +4105,7 @@
       "id": "c0218",
       "job": "j1a2c3996d0e",
       "planned": true,
+      "project": "tech-01040730-how-an-electric-kettle",
       "slot": "07:30",
       "status": "planned",
       "topic": "How an electric kettle knows when to switch off"
