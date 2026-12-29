@@ -3179,6 +3179,7 @@
       "topic": "How an automatic door knows you are there"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2027-01-02",
       "engine": "studio",
