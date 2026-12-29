@@ -3112,6 +3112,7 @@
       "topic": "How a thermos keeps drinks hot"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2027-01-01",
       "engine": "studio",
