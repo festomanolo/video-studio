@@ -4277,6 +4277,7 @@
       "topic": "Turning salty seawater into clean drinking water"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2027-01-04",
       "engine": "studio",
