@@ -3080,6 +3080,8 @@
     {
       "channel": "tech",
       "date": "2027-01-01",
+      "engine": "studio",
+      "error": null,
       "facts": "A vacuum flask has two walls with the air removed from the space between them. Heat travels easily through things touching and through moving air; an empty gap blocks most of that. Shiny surfaces bounce back heat that travels as invisible radiation. The lid stops warm vapour escaping. Scottish scientist James Dewar invented the vacuum flask in 1892. It keeps cold drinks cold for the same reason. The drink inside still slowly changes temperature.",
       "format": "how it works",
       "hook": "The secret inside a thermos is almost nothing at all.",
