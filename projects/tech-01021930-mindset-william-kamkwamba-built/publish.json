@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "ebfbb112-8bbf-4fd4-b9ba-aeb97d90b795",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/jjc010DGAp.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "ea875319-94a7-4274-87ab-5886a8e2fcdb",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/3NEUgRhidM.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798540540.808194,
+  "queuedAt": 1798540447.199714,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "He had no school fees, so he built electricity from scrap at 14. How did he do it?\n\nWilliam Kamkwamba read library books in Malawi and turned bicycle parts and a tractor fan into power. Soon it lit his family's home and charged neighbours' phones. What is the most resourceful thing you have ever built?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#williamkamkwamba #theboywhoharnessedthewind #mindset #everydaytech #EverydayTechMagic\n\nCredits:\nmusic \"Weekend Days (Cut Version)\" by UNIVERSFIELD (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/UNIVERSFIELD/sounds/698302\nimage \"Windmill No.2 from Moshok\" by Perituss (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Windmill_No.2_from_Moshok.jpg\nimage \"US Navy 110308-N-EC642-113 Seabees repair a classroom roof at Escuela Rural Lempira during a weeklong Southern Partnership Station 2011 subject mat\" by U.S. Navy photo by Mass Communication Specialist 2nd Class Ricardo J. Reyes (Public domain) https://commons.wikimedia.org/wiki/File:US_Navy_110308-N-EC642-113_Seabees_repair_a_classroom_roof_at_Escuela_Rural_Lempira_during_a_weeklong_Southern_Partnership_Station_2011_subject_mat.jpg\nimage \"Henderson, Nevada - Green Valley Library, library book drop\" by Alexis Jazz (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Henderson,_Nevada_-_Green_Valley_Library,_library_book_drop.jpg\nimage \"Bicycle Wheel after Ice Rain\" by Bondarev.gal (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Bicycle_Wheel_after_Ice_Rain.jpg\nimage \"Metal fan blades and pulley parts inside a workshop machinery assembly\" by Shixart1985 (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Metal_fan_blades_and_pulley_parts_inside_a_workshop_machinery_assembly.jpg\nimage \"Light bulb glowing and additional lights in a blurry background. Bokeh effect - Flickr - Ivan Radic\" by Ivan Radic (CC BY 2.0, https://",
+      "channel": "_festomanolo",
+      "date": "2027-01-02T16:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:30 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmy8klmqv00009kj04czfw9tg"
+        }
+      ],
+      "scheduledAt": 1798540540.807647,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
