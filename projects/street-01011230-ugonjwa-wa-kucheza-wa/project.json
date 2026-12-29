@@ -364,3 +364,40 @@
               0
             ],
             "face": "w",
+            "id": "m",
+            "look": "man",
+            "mood": "sad"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 20,
+          "mood": "sad"
+        },
+        "photo": {
+          "caption": "Mchoro: msafara wa wagonjwa wa enzi hizo, 1564",
+          "commons": "File:Die Wallfahrt der Fallsuechtigen nach Meulebeeck.jpg",
+          "cue": "masimulizi"
+        },
+        "set": "street",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "kufa",
+            "focus": "m"
+          },
+          {
+            "cam": "low",
+            "cue": "haijulikani",
+            "focus": "w"
+          }
+        ],
+        "time": "grey",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
