@@ -3230,6 +3230,7 @@
       "topic": "Quiz recap: solar panels, coffee cams and asteroids"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2027-01-03",
       "engine": "studio",
