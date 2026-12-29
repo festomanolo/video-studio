@@ -479,3 +479,40 @@
           {
             "cam": "medium",
             "cue": "kumi"
+          },
+          {
+            "cam": "crane",
+            "cue": "mtoni"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Ilikuwa ujanja wa kijeshi au kosa la kujificha mtoni? Nifollow kwa hadithi nyingine.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "push",
+            "do": {
+              "s": "talk"
+            },
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "Nifollow",
