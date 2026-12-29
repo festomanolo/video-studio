@@ -1,0 +1,518 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01022030-great-zimbabwe-na-uongo",
+  "mode": "trend",
+  "music": {
+    "query": "id:0fe24229-118d-4e24-8c46-97f2c0841756",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Walisema Waafrika hawawezi kujenga hii. Walikuwa wanadanganya.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "angry"
+          }
+        ],
+        "label": "Great Zimbabwe",
+        "set": "zimbabwe",
+        "shots": [
+          {
+            "cam": "extreme",
+            "focus": "s",
+            "shake": true
+          },
+          {
+            "cam": "low",
+            "cue": "hawawezi",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "Walikuwa"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Katika Afrika ya Kusini, kuna mji wa mawe uliojengwa bila saruji hata tone.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "mk",
+            "id": "e",
+            "look": "elder"
+          },
+          {
+            "act": "work",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "e",
+            "hold": "hammer",
+            "id": "mk",
+            "look": "mkulima"
+          }
+        ],
+        "label": "Mji wa Mawe",
+        "photo": {
+          "caption": "Picha: Magofu ya Great Zimbabwe, 2014",
+          "commons": "File:Great Zimbabwe 8.jpg",
+          "cue": "mji"
+        },
+        "set": "zimbabwe",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "mawe",
+            "focus": "e"
+          },
+          {
+            "cam": "close",
+            "cue": "saruji",
+            "focus": "mk"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, mwaka 1891. Theodore Bent alidai wageni kama Wafinisia ndio waliojenga.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "tr",
+            "hold": "map",
+            "id": "bent",
+            "look": "gentleman",
+            "mood": "smug"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.75,
+              0
+            ],
+            "face": "bent",
+            "id": "tr",
+            "look": "trader"
+          }
+        ],
+        "label": "Mwaka 1891",
+        "photo": {
+          "caption": "Picha: James Theodore Bent, 1900",
+          "commons": "File:James Theodore Bent - Project Gutenberg eText 21569.jpg",
+          "cue": "Theodore"
+        },
+        "set": "zimbabwe",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "alidai",
+            "focus": "bent"
+          },
+          {
+            "cam": "medium",
+            "cue": "Wafinisia",
+            "do": {
+              "tr": "scared"
+            },
+            "focus": "tr"
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wengine wakauhusisha na Malkia wa Sheba. Nadharia hizo zote hazikuwa na ukweli wowote.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "of",
+            "hold": "scroll",
+            "id": "sc",
+            "look": "scholar",
+            "mood": "smug"
+          },
+          {
+            "act": "talk",
+            "at": [
+              0.75,
+              0
+            ],
+            "face": "sc",
+            "id": "of",
+            "look": "officer"
+          }
+        ],
+        "label": "Nadharia za Wageni",
+        "photo": {
+          "caption": "Picha: Utafiti wa Great Zimbabwe, 1891",
+          "commons": "File:The Discoveries at the Great Zimbabwe in Mashonaland.png",
+          "cue": "Malkia"
+        },
+        "set": "magofu",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "close",
+            "cue": "Malkia",
+            "focus": "sc"
+          },
+          {
+            "cam": "medium",
+            "cue": "ukweli",
+            "do": {
+              "sc": "scared"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo uchungu ulipoanzia. Uchimbaji wa Richard Hall uliharibu ushahidi mwingi muhimu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.2,
+              0
+            ],
+            "hold": "axe",
+            "id": "hall",
+            "look": "worker",
+            "mood": "angry"
+          }
+        ],
+        "label": "Uharibifu wa Ushahidi",
+        "props": [
+          {
+            "at": [
+              0.8,
+              0.2
+            ],
+            "kind": "crate"
+          },
+          {
+            "at": [
+              -0.8,
+              0.2
+            ],
+            "kind": "lantern"
+          }
+        ],
+        "set": "zimbabwe",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "hall",
+            "shake": true
+          },
+          {
+            "cam": "insert",
+            "cue": "Richard",
+            "focus": "crate"
+          },
+          {
+            "cam": "push",
+            "cue": "uliharibu",
+            "focus": "hall"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Hata hivyo, ushahidi uliobaki ulisema ukweli. Mwaka 1906, David Randall-MacIver alithibitisha ni kazi ya Waafrika.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "el",
+            "hold": "book",
+            "id": "mac",
+            "look": "scholar",
+            "mood": "happy"
+          },
+          {
+            "act": "talk",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "mac",
+            "id": "el",
+            "look": "elder"
+          }
+        ],
+        "label": "Mwaka 1906",
+        "photo": {
+          "caption": "Picha: Ukuta wa Great Enclosure, 1997",
+          "commons": "File:Great-Zimbabwe-2.jpg",
+          "cue": "ushahidi"
+        },
+        "set": "zimbabwe",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "1906",
+            "focus": "mac"
+          },
+          {
+            "cam": "medium",
+            "cue": "Waafrika",
+            "do": {
+              "el": "cheer"
+            },
+            "focus": "el"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mwaka 1929, Gertrude Caton-Thompson alithibitisha tena. Hadithi ya wageni ilikuwa uongo mtupu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.75,
+              0
+            ],
+            "face": "g",
+            "hold": "book",
+            "id": "ct",
+            "look": "woman",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.75,
+              0
+            ],
+            "face": "ct",
+            "id": "g",
+            "look": "gentleman",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "Mwaka 1929",
+        "photo": {
+          "caption": "Picha: Great Zimbabwe Hill Complex, 1997",
+          "commons": "File:Great-Zimbabwe-3.jpg",
+          "cue": "alithibitisha"
+        },
+        "props": [
+          {
+            "at": [
+              0.4,
+              -0.8
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.4,
+              -0.8
+            ],
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "medium"
+          },
+          {
+            "cam": "close",
+            "cue": "alithibitisha",
+            "focus": "ct"
+          },
+          {
+            "cam": "extreme",
+            "cue": "uongo",
+            "focus": "g"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Na jambo ambalo wengi hawajui? Nchi ya Zimbabwe ilichukua jina lake kutoka mji huu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "cheer",
+            "at": [
+              -0.6,
+              0
+            ],
+            "hold": "staff",
+            "id": "ch",
+            "look": "chief"
+          },
+          {
+            "act": "cheer",
+            "at": [
+              0.7,
+              0
+            ],
+            "id": "ma",
+            "look": "mama"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 35,
+          "mood": "happy"
+        },
+        "label": "Urithi wa Zimbabwe",
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "low",
+            "cue": "Zimbabwe",
+            "focus": "ch"
+          },
+          {
+            "cam": "wide",
+            "cue": "mji"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Je, walificha ukweli kwa makusudi au hawakuamini macho yao? Niambie, kisha nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "calm"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "macho",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow",
+            "do": {
+              "s": "wave"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kwa miaka mingi, wakoloni walidai Great Zimbabwe ilijengwa na wageni kutoka mbali. Lakini watafiti walipochunguza, ukweli ulibainika wazi.\n\nJe, unadhani walificha ukweli kwa makusudi au hawakuamini macho yao?",
+    "hashtags": [
+      "#GreatZimbabwe",
+      "#historia",
+      "#Afrika",
+      "#Tanzania",
+      "#maajabu"
+    ],
+    "hook": "Walisema Waafrika hawawezi kujenga mji huu wa mawe. Ukweli ukawashangaza!",
+    "ytDescription": "Kwa miaka mingi walisema Waafrika hawakuweza kujenga mji wa mawe wa Great Zimbabwe. Hivi ndivyo ukweli ulivyothibitishwa na watafiti.",
+    "ytTags": [
+      "Great Zimbabwe",
+      "historia ya Afrika",
+      "Tanzania",
+      "Kiswahili",
+      "maajabu ya Afrika"
+    ],
+    "ytTitle": "Great Zimbabwe na Uongo wa Wakoloni"
+  },
+  "style": "editorial",
+  "theme": "forest",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street"
+  }
+}
