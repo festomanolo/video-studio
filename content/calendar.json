@@ -3499,6 +3499,7 @@
       "format": "short story",
       "hook": "The station clock was always late, and nobody would fix it.",
       "id": "c0174",
+      "job": "j1a2c19c9b92",
       "planned": true,
       "slot": "12:00",
       "status": "planned",
