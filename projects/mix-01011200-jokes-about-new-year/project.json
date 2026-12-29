@@ -42,3 +42,14 @@
         "type": "fact"
       }
     },
+    {
+      "hold": 0.8,
+      "say": "I vowed to read more books, which mostly means dusting my nightstand every week.",
+      "visual": {
+        "imageQuery": "stack of books",
+        "label": "READING MORE",
+        "text": "More books, mostly on the nightstand.",
+        "type": "fact"
+      }
+    },
+    {
