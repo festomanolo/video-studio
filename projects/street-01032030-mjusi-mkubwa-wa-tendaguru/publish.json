@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "ceb543a3-d473-4b06-8270-57ffdc0aa90c",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/gbfItCe1wK.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798571430.318814,
+  "queuedAt": 1798571351.906242,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Mnyama mkubwa kuliko ghorofa tatu alitoka Lindi, lakini leo yuko Berlin.\n\nKati ya mwaka 1909 na 1913, zaidi ya tani mia mbili za mifupa ya dinosaria zilichimbwa Tendaguru, Lindi, zikabebwa hadi bandarini na kusafirishwa Berlin. Leo mifupa ya Giraffatitan yenye urefu wa zaidi ya mita kumi na tatu imesimama katika makumbusho ya Berlin tangu 1937. Je, unaona mifupa hii irudishwe Tanzania au ibaki Berlin?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#Tendaguru #Lindi #historia #Tanzania #Giraffatitan\n\nCredits:\nmusic \"Egypt Detective Flute Orcherstra Piano Atmo Dark Thriller Strings Cinematic Music Surround.wav\" by szegvari (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/szegvari/sounds/609748\nimage \"Janensch\" by Unknown authorUnknown author (Public domain) https://commons.wikimedia.org/wiki/File:Janensch.jpg\nimage \"Tendaguru Tendaguru3\" by Unknown authorUnknown author (Public domain) https://commons.wikimedia.org/wiki/File:Tendaguru_Tendaguru3.jpg\nimage \"Tendaguru Tendaguru1\" by Unknown authorUnknown author (Public domain) https://commons.wikimedia.org/wiki/File:Tendaguru_Tendaguru1.jpg\nimage \"Giraffatitan brancai, Berlin Natural History Museum (1) (40183858641)\" by Richard Mortel from Riyadh, Saudi Arabia (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Giraffatitan_brancai,_Berlin_Natural_History_Museum_(1)_(40183858641).jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-03T17:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "20:30 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmy92zpew000c9kj0zr6d3nmn"
+        }
+      ],
+      "scheduledAt": 1798571430.318799,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
