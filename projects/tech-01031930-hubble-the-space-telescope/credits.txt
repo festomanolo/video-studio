@@ -1,0 +1,5 @@
+music "Dystopian Future - FX Sounds (7).wav" by BurghRecords (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/BurghRecords/sounds/388750
+image "Framing the Night Sky" by ESO/G. Brammer (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Framing_the_Night_Sky.jpg
+image "James Webb Space Telescope Mirrors Will Piece Together Cosmic Puzzles (30108124923)" by Chris Gunn (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Mirrors_Will_Piece_Together_Cosmic_Puzzles_(30108124923).jpg
+image "STS-116 spacewalk 1" by NASA (Public domain) https://commons.wikimedia.org/wiki/File:STS-116_spacewalk_1.jpg
+image "Webb's First Deep Field" by NASA, ESA, CSA, and STScI (Public domain) https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg
