@@ -290,8 +290,13 @@
           "#teknolojia",
           "#fizikia",
           "#maajabu"
-        ]
+        ],
+        "hook": "Birika lako halina chipu ya kompyuta, je linajuaje muda wa kujizima?"
       }
     }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
   }
 }
