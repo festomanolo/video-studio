@@ -323,3 +323,39 @@
           "cue": "Paul's"
         },
         "set": "church",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "b"
+          },
+          {
+            "cam": "orbit",
+            "cue": "makanisa"
+          },
+          {
+            "cam": "close",
+            "cue": "Paul's",
+            "focus": "b"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Ajabu ni kwamba vifo sita tu vilisajiliwa rasmi, ingawa wanahistoria wanadhani vilikuwa vingi zaidi.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.5,
+              0
+            ],
+            "face": "right",
+            "hold": "book",
+            "id": "sc",
+            "look": "scholar"
+          },
+          {
