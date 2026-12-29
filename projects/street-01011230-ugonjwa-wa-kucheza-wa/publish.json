@@ -21,3 +21,15 @@
       "platform": "instagram",
       "result": [
         {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmy83a9ud000otlv7gaxg3xon"
+        }
+      ],
+      "scheduledAt": 1798511457.230809,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
