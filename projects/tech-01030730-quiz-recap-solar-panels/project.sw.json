@@ -103,3 +103,12 @@
       "say": "Akili ya udadisi huona mengi. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
       "visual": {
         "bgQuery": "night sky stars",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Umepata Mangapi?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kuanzia mwanga wa jua hadi anga za mbali, teknolojia ina maajabu mengi.\nJipime kwenye maswali yote matano kabla muda haujaisha.\nUmepata mangapi kati ya matano?",
+    "hashtags": [
