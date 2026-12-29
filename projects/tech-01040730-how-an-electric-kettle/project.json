@@ -78,8 +78,7 @@
         "kicker": "HOW IT WORKS",
         "subtitle": "Different speeds force a curve",
         "title": "One Pulls Ahead",
-        "subtitle": "Different speeds force a curve",
-        "bgQuery": "people running"
+        "type": "title"
       }
     },
     {
