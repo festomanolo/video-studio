@@ -327,3 +327,40 @@
         "shots": [
           {
             "cam": "insert",
+            "focus": "books"
+          },
+          {
+            "cam": "close",
+            "cue": "Kumbukumbu",
+            "focus": "doc"
+          },
+          {
+            "cam": "medium",
+            "cue": "madaktari"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Baadhi ya masimulizi yanadai wengine walicheza hadi kufa, lakini idadi kamili haijulikani hadi leo.",
+      "visual": {
+        "cast": [
+          {
+            "act": "lie",
+            "at": [
+              -0.5,
+              0.2
+            ],
+            "id": "w",
+            "look": "woman",
+            "mood": "sad"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "w",
