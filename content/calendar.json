@@ -2834,6 +2834,7 @@
       "topic": "Sarafu za Kilwa zilizokutwa Australia"
     },
     {
+      "authFails": null,
       "channel": "street",
       "date": "2027-01-01",
       "engine": "studio",
