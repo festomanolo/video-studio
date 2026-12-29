@@ -109,3 +109,40 @@
           {
             "cam": "close",
             "cue": "ilitoweka",
+            "focus": "cap"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, mwaka 1914. Vita Kuu ya Kwanza ilipofika Afrika Mashariki, Konigsberg iliharibika.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.5,
+              0
+            ],
+            "face": "right",
+            "id": "cap",
+            "look": "captain"
+          },
+          {
+            "act": "work",
+            "at": [
+              0.6,
+              0
+            ],
+            "face": "cap",
+            "hold": "hammer",
+            "id": "sai",
+            "look": "sailor"
+          }
+        ],
+        "era": "modern",
+        "label": "Oktoba 1914",
+        "photo": {
+          "caption": "Picha: Meli ya kivita ya Ujerumani, SMS Königsberg",
