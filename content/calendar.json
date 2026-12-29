@@ -3146,6 +3146,8 @@
       "format": "how it works",
       "hook": "That sliding door noticed you before you touched anything.",
       "id": "c0158",
+      "interrupts": 1,
+      "job": "j1a2c03dff12",
       "planned": true,
       "slot": "07:30",
       "status": "planned",
