@@ -4097,6 +4097,8 @@
     {
       "channel": "tech",
       "date": "2027-01-04",
+      "engine": "studio",
+      "error": null,
       "facts": "When water boils in an electric kettle, hot steam travels down a small tube to the base. There it hits a bimetallic strip, made of two different metals bonded together. When heated, one metal expands more than the other, so the strip suddenly bends and flicks the power switch off with a click. Bill Russell and Peter Hobbs introduced the first fully automatic electric kettle using this idea in 1955.",
       "format": "how it works",
       "hook": "Your electric kettle has no computer chip, yet it knows when water boils.",
