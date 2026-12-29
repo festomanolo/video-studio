@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "e2a62bd0-3f5b-414a-971c-a865b8fc4d9d",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/TaofJLaFwj.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798516716.570561,
+  "queuedAt": 1798516580.709561,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Meli ya kivita ya Ujerumani ilitoweka ndani ya mto Rufiji!\n\nMwaka 1914, meli ya Konigsberg ilijificha katikati ya mikoko ya Rufiji. Hata baada ya kuzamishwa, mizinga yake yote kumi ilitumika nchi kavu. Je, ilikuwa ujanja wa kijeshi au kosa la kujificha mtoni?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#Rufiji #historia #Tanzania #Konigsberg #simulizi\n\nCredits:\nmusic \"Dark Atmo Sea Beach Sad Mood Myst Thriller Fantasy.wav\" by szegvari (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/szegvari/sounds/614092\nimage \"WOHLTMANN(1904) p093 Stämmiger Mangrovenwald im Rufiji-Delta\" by WOHLTMANN, Ferdinand (1857-1919) (Public domain) https://commons.wikimedia.org/wiki/File:WOHLTMANN(1904)_p093_St%C3%A4mmiger_Mangrovenwald_im_Rufiji-Delta.jpg\nimage \"Gw konigsberg 01\" by Originally scanned from: GWS - The Great War: The Standard History of the All Europe Conflict (volume four) edited by H. W. Wilson and J. A. Hammerton (Amalgamated Press, London 1915) According to http://www.firstworldwar.com/photos/sources.htm, “Each photo is believed to be copyright-expired except where indicated.” The site has been up for seven years and sources for the photos cited so it is reasonable this claim of copyright expired status has stood the test of time. Note: other than the source of the image and the assertion of copyright free status, detail information such as credits for each photographer and image provider was not indicated for each image. (Public domain) https://commons.wikimedia.org/wiki/File:Gw_konigsberg_01.jpg\nimage \"Rovuma Tomondo Hedwig\" by Walther Dobbertin (Public domain) https://commons.wikimedia.org/wiki/File:Rovuma_Tomondo_Hedwig.jpg\nimage \"Gun used by the German Schutztruppe in the battle for Kondoa Irangi from the cruiser \"Königsberg\" in position, 1916\" by Unknown authorUnknown author (Public domain) https://commons.wikimedia.org/wiki/File:Gun_used_by_the_German_Schutztruppe_in_the_battle_for_Kondoa_Irangi_from_the_cruiser_%22K%C3%B6nigsberg%22_in_position,_1916.png",
+      "channel": "the.citystreet",
+      "date": "2027-01-01T17:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "20:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmy86f00i000qtlv7j9yoldxs"
+        }
+      ],
+      "scheduledAt": 1798516716.570544,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
