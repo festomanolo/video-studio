@@ -56,3 +56,62 @@
             "cue": "vinavyogusana",
             "icon": "🔥",
             "text": "Joto hupita kwa kugusana"
+          },
+          {
+            "cue": "hewa",
+            "icon": "💨",
+            "text": "Joto hufuata hewa inayosogea"
+          },
+          {
+            "cue": "uwazi",
+            "icon": "🛡️",
+            "text": "Uwazi huzuia joto jingi"
+          }
+        ],
+        "title": "Kwa Nini Joto Hushindwa",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Joto jingine huvuka kama miale isiyoonekana, hivyo kuta zinazong'aa hulirudisha ndani kama kioo.",
+      "visual": {
+        "kicker": "KINGA YA MIALE",
+        "preset": "orbit",
+        "subtitle": "Zinarudisha joto lisiloonekana ndani",
+        "title": "Kuta Zinazong'aa Kama Kioo",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Hata kuta zikifungwa, joto hupanda juu, hivyo mfuniko mkali huzuia mvuke wa moto kutoka.",
+      "visual": {
+        "bgQuery": "steaming coffee mug",
+        "items": [
+          {
+            "cue": "juu",
+            "icon": "⬆️",
+            "text": "Joto hupanda kuelekea juu"
+          },
+          {
+            "cue": "mfuniko",
+            "icon": "🔒",
+            "text": "Mfuniko unafunga kwa nguvu"
+          },
+          {
+            "cue": "mvuke",
+            "icon": "♨️",
+            "text": "Huzuia mvuke wa moto"
+          }
+        ],
+        "title": "Mfuniko Unazuia Mvuke",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Mwanasayansi wa Uskoti James Dewar alivumbua chupa hii mwaka elfu moja mia nane tisini na mbili.",
+      "visual": {
+        "bgQuery": "vintage glass flask",
+        "label": "chupa ya ombwe ilivumbuliwa",
+        "sub": "Mwanasayansi wa Uskoti James Dewar",
+        "type": "stat",
+        "value": "1892"
