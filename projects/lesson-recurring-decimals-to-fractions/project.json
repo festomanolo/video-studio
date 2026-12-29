@@ -91,7 +91,7 @@
      { "id": "bzerod", "type": "label", "cue": "copy", "style": "plain", "color": "ink", "size": 0.72, "x": -1.55, "y": 1, "text": "0" },
      { "id": "bdigits", "type": "label", "cue": "copy", "style": "plain", "color": "ink", "size": 0.72, "repeat": 5, "x": "-1+(i+0.5)*1.1", "y": 1, "text": "{{if(mod(i,per)<0.5,da,db)}}", "opacity": "1-clamp(c-i,0,1)" },
      { "id": "bdot", "type": "dot", "cue": "copy", "x": -1, "y": 0.58, "r": 0.13, "color": "ink", "z": 6 },
-     { "id": "bmore", "type": "label", "cue": "copy", "style": "plain", "color": "ink", "size": 0.6, "x": 4.75, "y": 1, "text": "…", "opacity": "clamp(5-c,0,1)" },
+     { "id": "bmore", "type": "label", "cue": "copy", "style": "plain", "color": "ink", "size": 0.4, "x": 4.75, "y": 1, "text": "…", "opacity": "clamp(5-c,0,1)" },
      { "id": "bname", "type": "label", "cue": "copy", "x": -4.2, "y": 1, "text": "x", "color": "softteal", "size": 0.65 }
     ],
     "do": [
