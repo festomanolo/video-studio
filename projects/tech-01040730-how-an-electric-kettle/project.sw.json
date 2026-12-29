@@ -52,3 +52,57 @@
             "cue": "mvuke",
             "id": "steam",
             "label": "Mvuke Wa Moto",
+            "sub": "unafika chini"
+          },
+          {
+            "cue": "chuma",
+            "id": "metals",
+            "label": "Vyuma Viwili",
+            "sub": "vimeunganishwa pamoja"
+          },
+          {
+            "cue": "pamoja",
+            "id": "strip",
+            "label": "Kipande Kimoja",
+            "sub": "kinaitikia joto"
+          }
+        ],
+        "title": "Ndani Ya Kitako",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Fikiria wakimbiaji wawili wameshikana mikono: mmoja akiongeza kasi ghafla, lazima wapinde.",
+      "visual": {
+        "bgQuery": "people running",
+        "kicker": "INAVYOFANYA KAZI",
+        "subtitle": "Kasi tofauti zinawalazimisha kupinda",
+        "title": "Mmoja Anatangulia",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Joto likipanda, chuma kimoja hutanuka zaidi, kipande kinapinda ghafla na kuzima swichi.",
+      "visual": {
+        "bgQuery": "light switch",
+        "nodes": [
+          {
+            "cue": "Joto",
+            "id": "heat",
+            "label": "Joto Linafika",
+            "sub": "chuma kimoja kinatanuka zaidi"
+          },
+          {
+            "cue": "kinapinda",
+            "id": "bend",
+            "label": "Kipande Kinapinda",
+            "sub": "kinajikunja ghafla"
+          },
+          {
+            "cue": "swichi",
+            "id": "off",
+            "label": "Umeme Unazima",
+            "sub": "swichi inalia klick"
+          }
+        ],
+        "title": "Klick Ya Ghafla",
