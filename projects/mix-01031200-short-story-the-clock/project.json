@@ -356,3 +356,182 @@
       "say": "Those extra five minutes gave people who were running late one last chance to say goodbye.",
       "visual": {
         "cast": [
+          {
+            "act": "run",
+            "at": [
+              -0.7,
+              0.1
+            ],
+            "face": "traveller2",
+            "hold": "bag",
+            "id": "traveller1",
+            "look": "woman",
+            "mood": "happy",
+            "to": [
+              -0.2,
+              0.1
+            ]
+          },
+          {
+            "act": "wave",
+            "at": [
+              0.6,
+              0.1
+            ],
+            "face": "traveller1",
+            "id": "traveller2",
+            "look": "man",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "props": [
+          {
+            "at": [
+              0.1,
+              -1.0
+            ],
+            "id": "lantern",
+            "kind": "lantern"
+          },
+          {
+            "at": [
+              -1.8,
+              -2.5
+            ],
+            "id": "tree",
+            "kind": "tree"
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "track",
+            "cue": "running",
+            "focus": "traveller1"
+          },
+          {
+            "cam": "close",
+            "cue": "goodbye",
+            "do": {
+              "traveller1": "wave"
+            },
+            "focus": "traveller2"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "So the new worker put down the tools, smiled, and left the clock five minutes behind.",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              -0.4,
+              0.1
+            ],
+            "face": "camera",
+            "id": "worker",
+            "look": "worker",
+            "mood": "happy"
+          },
+          {
+            "act": "talk",
+            "at": [
+              0.75,
+              0.1
+            ],
+            "face": "worker",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Five minutes late",
+        "props": [
+          {
+            "at": [
+              0,
+              -3.5
+            ],
+            "id": "clocktower",
+            "kind": "tower"
+          },
+          {
+            "at": [
+              -1.1,
+              -0.5
+            ],
+            "id": "table",
+            "kind": "table"
+          },
+          {
+            "at": [
+              -1.1,
+              -0.5
+            ],
+            "id": "lantern",
+            "kind": "lantern",
+            "y": 0.85
+          }
+        ],
+        "set": "gate",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "worker"
+          },
+          {
+            "cam": "close",
+            "cue": "smiled",
+            "do": {
+              "worker": "wave"
+            },
+            "focus": "worker"
+          },
+          {
+            "cam": "orbit",
+            "cue": "behind"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Some things aren't broken, they're kind.\nThat tiny station clock gave people five extra minutes when it mattered most.\nWould you leave the clock late or set it on time?",
+    "hashtags": [
+      "#shortstory",
+      "#wholesomestory",
+      "#kindness",
+      "#storytime",
+      "#hiddenhistory"
+    ],
+    "hook": "A new worker tried to fix a station clock that was five minutes late. The town begged them not to.",
+    "ytDescription": "A new worker at a tiny train station wants to fix a clock that runs five minutes late, until the villagers reveal why it was set that way. Subscribe for more short stories.",
+    "ytTags": [
+      "short story",
+      "wholesome story",
+      "station clock",
+      "five minutes late",
+      "heartwarming story",
+      "storytime",
+      "animated short"
+    ],
+    "ytTitle": "The Station Clock That Was Always Five Minutes Late"
+  },
+  "style": "editorial",
+  "theme": "cream",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
