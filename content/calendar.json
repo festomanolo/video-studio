@@ -3405,6 +3405,8 @@
       "output": "projects/mix-01012100-annie-moore-the-first/out/mix-01012100-annie-moore-the-first.mp4",
       "planned": true,
       "project": "mix-01012100-annie-moore-the-first",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "Annie Moore: the first person through Ellis Island"
