@@ -67,3 +67,15 @@
       }
     },
     {
+      "hold": 0.8,
+      "say": "Monday morning always arrives like a surprise pop quiz I definitely forgot to study for.",
+      "visual": {
+        "bgQuery": "morning coffee",
+        "imageQuery": "coffee cup desk",
+        "label": "MONDAY MORNING",
+        "text": "Arrives like a pop quiz I forgot to study for.",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 0.8,
