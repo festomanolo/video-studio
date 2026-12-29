@@ -4270,6 +4270,8 @@
     {
       "channel": "mix",
       "date": "2027-01-04",
+      "engine": "studio",
+      "error": null,
       "facts": "Write 5 or 6 fresh, original, kind one-liner jokes about snooze buttons, pillows, naps, alarm clocks and Monday mornings. Pause one beat after each punchline. No facts needed. Ask viewers in the caption how many alarms they set each morning.",
       "format": "jokes",
       "hook": "My alarm clock and I have a very toxic relationship.",
