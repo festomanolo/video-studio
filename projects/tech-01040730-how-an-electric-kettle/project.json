@@ -141,6 +141,10 @@
   ],
   "social": {
     "caption": "Hot steam travels down a tube to two bonded metals.\nOne expands more than the other, bending to flick the switch off.\nWhat other everyday gadget feels like quiet magic to you?",
+    "card": {
+      "bottom": "Steam bends two bonded metals to flick the power switch off.",
+      "top": "Your kettle has no chip, yet it knows when to stop"
+    },
     "hashtags": [
       "#electrickettle",
       "#howitworks",
