@@ -2942,6 +2942,8 @@
     {
       "channel": "street",
       "date": "2027-01-03",
+      "engine": "studio",
+      "error": null,
       "facts": "At Tendaguru hill in Lindi region, a German expedition dug up dinosaur bones from 1909 to 1913. More than 200 tonnes of bones were carried by African porters to the port and shipped to Berlin. The skeleton of Giraffatitan stands in Berlin's natural history museum, more than 13 metres high, and has been on show since 1937. It lived about 150 million years ago.",
       "format": "hidden gem",
       "hook": "Mnyama mkubwa kuliko nyumba ya ghorofa tatu alitoka Lindi. Leo yuko Berlin.",
