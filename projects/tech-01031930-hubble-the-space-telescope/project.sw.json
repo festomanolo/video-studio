@@ -1,0 +1,67 @@
+{
+  "caption": "Hubble launched with blurry eyesight until astronauts gave it glasses. #hubble #spacetelescope #techhistory #space",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01031930-hubble-the-space-telescope-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "inspiring ambient space",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Darubini kubwa ya angani ilirushwa ikiwa na macho yenye ukungu.",
+      "visual": {
+        "bgQuery": "Hubble Space Telescope",
+        "kicker": "DARUBINI YA HUBBLE",
+        "title": "Macho Yenye Ukungu",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Darubini ya Hubble ilirushwa angani Aprili mwaka tisini, tayari kutazama anga za mbali.",
+      "visual": {
+        "bgQuery": "rocket launch space",
+        "label": "ilirushwa angani Aprili",
+        "sub": "Darubini ya Angani ya Hubble",
+        "type": "stat",
+        "value": "1990"
+      }
+    },
+    {
+      "say": "Lakini picha zake za kwanza zilitoka na ukungu kwa sababu kioo kikuu kilikosewa kidogo.",
+      "visual": {
+        "bgQuery": "blurry stars night",
+        "items": [
+          {
+            "cue": "kwanza",
+            "icon": "📷",
+            "text": "Picha za kwanza zilitoka na ukungu"
+          },
+          {
+            "cue": "kioo",
+            "icon": "🪞",
+            "text": "Kioo kikuu kilikosewa umbo kidogo"
+          },
+          {
+            "cue": "kilikosewa",
+            "icon": "📐",
+            "text": "Kilikuwa bapa mno pembeni"
+          }
+        ],
+        "title": "Kilichoharibika",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Ukingo ulikuwa bapa kwa sehemu mbili za milioni moja ya mita, sehemu ya hamsini ya unywele.",
+      "visual": {
+        "bgQuery": "telescope mirror",
+        "label": "za milioni moja ya mita",
+        "sub": "Karibu sehemu moja ya hamsini ya unene wa unywele",
+        "type": "stat",
+        "value": "2"
+      }
+    },
+    {
+      "say": "Disemba mwaka tisini na tatu, wanaanga waliifuata na kuifungia lenzi za kurekebisha, kama miwani.",
