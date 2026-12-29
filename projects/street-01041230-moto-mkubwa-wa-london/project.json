@@ -70,3 +70,39 @@
             ],
             "face": "right",
             "hold": "scroll",
+            "id": "s",
+            "look": "scholar"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "s",
+            "id": "m",
+            "look": "merchant"
+          }
+        ],
+        "props": [
+          {
+            "at": [
+              0.1,
+              -0.7
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.1,
+              -0.7
+            ],
+            "kind": "candles",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "wide"
+          },
