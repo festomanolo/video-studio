@@ -3240,6 +3240,8 @@
       "hook": "A giant space telescope was launched with blurry eyesight.",
       "id": "c0161",
       "job": "j1a2c1c61801",
+      "makeTries": null,
+      "output": "projects/tech-01031930-hubble-the-space-telescope/out/tech-01031930-hubble-the-space-telescope.mp4",
       "planned": true,
       "project": "tech-01031930-hubble-the-space-telescope",
       "slot": "19:30",
