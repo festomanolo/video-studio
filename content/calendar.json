@@ -3559,6 +3559,8 @@
       "output": "projects/mix-01032100-stanislav-petrov-the-officer/out/mix-01032100-stanislav-petrov-the-officer.mp4",
       "planned": true,
       "project": "mix-01032100-stanislav-petrov-the-officer",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "Stanislav Petrov: the officer who doubted the alarm"
