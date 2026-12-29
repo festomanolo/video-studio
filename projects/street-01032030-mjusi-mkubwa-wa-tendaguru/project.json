@@ -529,3 +529,92 @@
               -1.2
             ],
             "kind": "rock"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "alitembea"
+          },
+          {
+            "cam": "extreme",
+            "cue": "hamsini",
+            "focus": "s"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Je, mifupa hii irudishwe nyumbani Tanzania, au ibaki Berlin? Andika maoni yako, kisha nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "calm"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "Berlin",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow",
+            "do": {
+              "s": "wave"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kati ya mwaka 1909 na 1913, zaidi ya tani mia mbili za mifupa ya dinosaria zilichimbwa Tendaguru, Lindi, zikabebwa hadi bandarini na kusafirishwa Berlin.\n\nLeo mifupa ya Giraffatitan yenye urefu wa zaidi ya mita kumi na tatu imesimama katika makumbusho ya Berlin tangu 1937.\n\nJe, unaona mifupa hii irudishwe Tanzania au ibaki Berlin?",
+    "hashtags": [
+      "#Tendaguru",
+      "#Lindi",
+      "#historia",
+      "#Tanzania",
+      "#Giraffatitan"
+    ],
+    "hook": "Mnyama mkubwa kuliko ghorofa tatu alitoka Lindi, lakini leo yuko Berlin.",
+    "ytDescription": "Zaidi ya tani 200 za mifupa ya dinosaria zilichimbwa Tendaguru, mkoani Lindi, kati ya 1909 na 1913 na kusafirishwa Berlin. Leo mifupa ya Giraffatitan yenye urefu wa zaidi ya mita 13 inasimama katika makumbusho ya historia ya asili Berlin tangu 1937. Tazama simulizi nyingine za historia ya Tanzania kwenye chaneli yetu.",
+    "ytTags": [
+      "Tendaguru",
+      "Lindi",
+      "Giraffatitan",
+      "historia ya Tanzania",
+      "Berlin"
+    ],
+    "ytTitle": "Mjusi Mkubwa wa Tendaguru: Kutoka Lindi Hadi Berlin"
+  },
+  "style": "editorial",
+  "theme": "forest",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street-george"
+  }
+}
