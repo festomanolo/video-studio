@@ -36,3 +36,4 @@
 ## 2026-12-29 08:47
 - **healthy**: AutoPost is reachable (`keyConfigured: true`, 0 recent errors, 43 scheduled ahead) and `/Volumes/MacX` has 14 GiB free (93% used, above the 8 GB threshold).
 - **healthy**: Calendar production has 0 failed items, 161 `ready`, 1 actively `making`, and 96 `planned`.
+- **fixed**: Scheduling `RETRY` for `mix-01012100-annie-moore-the-first`, which is stuck on `retry` (`attempts: 0`) after an earlier `Connection refused (os error 61)` on `127.0.0.1:3000/public/v1/integrations` while AutoPost is now reachable.
