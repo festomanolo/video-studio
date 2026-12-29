@@ -155,6 +155,7 @@
     "engine": "chatterbox",
     "lang": "sw",
     "sample": "sw",
+    "tempo": 1.16,
     "timesteps": 10
   }
 }
