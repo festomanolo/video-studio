@@ -91,3 +91,14 @@
     {
       "hold": 0.6,
       "say": "Send this to a heavy sleeper, and tell me why Mondays still feel personal.",
+      "visual": {
+        "bgQuery": "sunrise window",
+        "cta": "Comment your number",
+        "title": "How Many Alarms?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Snooze buttons, afternoon naps, and Monday mornings always win the battle.\nHow many alarms do you set each morning?",
+    "hashtags": [
