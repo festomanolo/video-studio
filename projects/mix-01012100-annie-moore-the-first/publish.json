@@ -38,5 +38,13 @@
     },
     "youtube-faceless": {
       "caption": "On 1 January 1892, Annie Moore from County Cork became the first immigrant registered at Ellis Island. Discover the real story behind the name-change myth and the 2006 discovery, and follow for more Hidden History.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#anniemoore #ellisisland #newyorkhistory #hiddenhistory #irishhistory #Shorts\n\nCredits:\nmusic \"Obsidian.wav\" by Evandro.Gomes (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/Evandro.Gomes/sounds/551119",
+      "channel": "@the-templars",
+      "date": "2027-01-01T18:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "21:00 local, weekday",
+      "platform": "youtube",
+      "result": [
   "status": "retry"
 }
