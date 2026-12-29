@@ -529,3 +529,41 @@
           {
             "cam": "push",
             "cue": "judgement",
+            "focus": "man"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "On 26 September 1983, Soviet officer Stanislav Petrov was on duty when the system reported a launch.\nHe judged it a false alarm, and sunlight on high clouds had fooled the satellites.\nWould you trust the machine or your own judgement?",
+    "hashtags": [
+      "#stanislavpetrov",
+      "#coldwar",
+      "#1983",
+      "#hiddenhistory",
+      "#history"
+    ],
+    "hook": "In 1983, a warning screen claimed nuclear missiles were on the way. One officer doubted it.",
+    "ytDescription": "On 26 September 1983, Stanislav Petrov reported a system fault instead of a nuclear attack when satellites were fooled by sunlight on high clouds. Follow for more Hidden History.",
+    "ytTags": [
+      "stanislav petrov",
+      "cold war",
+      "1983",
+      "false alarm",
+      "hidden history",
+      "mini documentary",
+      "soviet union",
+      "nuclear warning"
+    ],
+    "ytTitle": "The Officer Who Doubted a Nuclear Alarm: Stanislav Petrov, 1983"
+  },
+  "style": "cinematic",
+  "theme": "charcoal",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
