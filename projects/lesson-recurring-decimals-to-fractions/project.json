@@ -8,7 +8,7 @@
  "avatar": { "style": "none" },
  "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
  "publish": { "skip": true },
- "caption": "Slide a copy of the decimal until the endless tails match, then subtract: the tails vanish and a fraction is left.",
+ "caption": "Slide a copy of the decimal until the endless tails match, then subtract: the tails vanish and you can write the exact fraction.",
  "lesson": {
   "title": "Recurring decimals: cancel the endless tail",
   "cover": 32.9,
