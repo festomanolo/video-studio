@@ -202,3 +202,44 @@
               -0.7,
               0.3
             ],
+            "kind": "pine"
+          },
+          {
+            "at": [
+              0.8,
+              -0.5
+            ],
+            "kind": "pine"
+          },
+          {
+            "at": [
+              0.2,
+              0.6
+            ],
+            "kind": "rock"
+          }
+        ],
+        "set": "forest",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "push",
+            "cue": "mlipuko",
+            "shake": true
+          },
+          {
+            "cam": "wide",
+            "cue": "kilomita"
+          }
+        ],
+        "time": "day",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Msafara wa kwanza wa Leonid Kulik ulifika mwaka elfu moja mia tisa ishirini na saba.",
+      "visual": {
+        "cast": [
