@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "15e098bd-cab2-4e3d-a66d-84d04051c09b",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/mwlLFLG94V.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "b8c2dac6-a3fb-48b8-b582-aed35334af78",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/F5kVJPiQ3v.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798585757.515033,
+  "queuedAt": 1798585708.219662,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "Your kettle has no computer chip, so how does it always know when to switch off?\n\nHot steam travels down a tube to two bonded metals. One expands more than the other, bending to flick the switch off. What other everyday gadget feels like quiet magic to you?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#electrickettle #howitworks #everydaytech #physics #EverydayTechMagic\n\nCredits:\nimage \"Electric water boiler 2014\" by Lesekreis (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Electric_water_boiler_2014.JPG\nimage \"Steam-boiling green asparagus\" by W.carter (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Steam-boiling_green_asparagus.jpg\nimage \"Running through the woods 02\" by Oax Sport (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Running_through_the_woods_02.jpg\nimage \"Light switch wiring\" by Kurtkaiser (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Light_switch_wiring.jpg\nimage \"Little-Anita-is-interested-in-the-lost-property-in-SJ-352031520663\" by Unknown photographer (Public domain) https://commons.wikimedia.org/wiki/File:Little-Anita-is-interested-in-the-lost-property-in-SJ-352031520663.jpg\nimage \"A TEA-TASTING ROOM, CANTON\" by John Thomson (Public domain) https://commons.wikimedia.org/wiki/File:A_TEA-TASTING_ROOM,_CANTON.jpg",
+      "channel": "_festomanolo",
+      "date": "2027-01-04T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmy9bisa6000f9kj0mk3vwtla"
+        }
+      ],
+      "scheduledAt": 1798585757.514999,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
