@@ -263,8 +263,8 @@
           "say": "Sauti ile ya klick unayosikia ni fizikia safi ikifanya kazi ya ubongo mdogo.",
           "visual": {
             "kicker": "FIZIKIA SAFI",
-            "title": "Klick Ile Ya Ghafla",
-            "subtitle": "Joto pekee linazima swichi"
+            "subtitle": "Joto pekee linazima swichi",
+            "title": "Klick Ile Ya Ghafla"
           }
         },
         {
@@ -277,8 +277,8 @@
         {
           "say": "Ubunifu mzuri hauhitaji skrini kabisa. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
           "visual": {
-            "title": "Ubunifu Hauhitaji Skrini",
-            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku"
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Ubunifu Hauhitaji Skrini"
           }
         }
       ],
