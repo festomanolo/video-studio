@@ -117,6 +117,7 @@
       "visual": {
         "bgQuery": "telescope night sky",
         "cta": "Follow for the magic hiding in your everyday tech",
+        "hostClip": "assets/avatar-video/gemini/tech-01011930-dart-the-day-humans/outro.mp4",
         "title": "Impossible Problems Can Be Practised",
         "type": "outro"
       }
