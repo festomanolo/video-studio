@@ -331,3 +331,40 @@
           "caption": "Picha: Meli za msaada za Königsberg mdomoni mwa Rufiji, 1914–1915",
           "commons": "File:Rovuma Tomondo Hedwig.jpg",
           "cue": "mlango"
+        },
+        "props": [
+          {
+            "at": [
+              -0.8,
+              -2.2
+            ],
+            "kind": "ship"
+          },
+          {
+            "at": [
+              0.8,
+              -0.5
+            ],
+            "kind": "cannon"
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "low",
+            "cue": "Meli",
+            "focus": "off"
+          },
+          {
+            "cam": "orbit",
+            "cue": "nje"
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
