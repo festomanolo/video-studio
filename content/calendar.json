@@ -4454,6 +4454,8 @@
     {
       "channel": "street",
       "date": "2027-01-04",
+      "engine": "studio",
+      "error": null,
       "facts": "Hidden History: Great Fire of London. Facts: it began on 2 September 1666 in a bakery on Pudding Lane; it burned for about four days; it destroyed roughly 13,000 houses and 87 parish churches including old St Paul's Cathedral; only six deaths were officially recorded, though historians think the real number was higher; the disaster led to new building rules and the rise of fire insurance. Tone: calm documentary narrator.",
       "format": "siri za dunia",
       "hook": "Moto ulioteketeza nyumba elfu ulisajili vifo sita tu?",
