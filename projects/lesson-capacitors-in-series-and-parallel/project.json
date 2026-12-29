@@ -174,7 +174,7 @@
    "visual": {
     "type": "lesson",
     "do": [
-     { "cue": "shift", "set": { "s": 2 }, "until": "down", "ease": "linear" },
+     { "cue": "shift", "set": { "s": 2 }, "until": "below", "ease": "linear" },
      { "cue": "minus", "pulse": ["isle"] },
      { "cue": "Both", "pulse": ["cA", "cB"] },
      { "cue": "same", "card": "same [coral:charge] on both", "set": { "me.mood": "happy" }, "pulse": ["sAp", "sAn", "sBp", "sBn"] }
