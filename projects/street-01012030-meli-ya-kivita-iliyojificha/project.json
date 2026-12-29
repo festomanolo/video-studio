@@ -220,3 +220,40 @@
             "kind": "crate"
           }
         ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "gears"
+          },
+          {
+            "cam": "medium",
+            "cue": "nchi"
+          },
+          {
+            "cam": "push",
+            "cue": "Dar",
+            "focus": "w1"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wapagazi wa Kiafrika na wenyeji walijikuta wakibeba mzigo wa vita visivyokuwa vyao.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.7,
+              0.2
+            ],
+            "hold": "bag",
+            "id": "w1",
+            "look": "worker",
+            "mood": "sad"
+          },
+          {
+            "act": "look",
