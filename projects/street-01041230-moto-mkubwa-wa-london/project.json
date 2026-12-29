@@ -178,3 +178,39 @@
             "cue": "duka",
             "focus": "w"
           },
+          {
+            "cam": "push",
+            "cue": "Pudding",
+            "focus": "fire",
+            "shake": true
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Moto huo haukuzimika haraka. Uliendelea kuwaka kwa takribani siku nne mfululizo.",
+      "visual": {
+        "cast": [
+          {
+            "act": "run",
+            "at": [
+              -0.7,
+              0.3
+            ],
+            "hold": "bag",
+            "id": "m",
+            "look": "man",
+            "mood": "scared",
+            "to": [
+              0.8,
+              0.3
+            ]
+          },
+          {
+            "act": "run",
+            "at": [
+              -0.3,
+              0.6
+            ],
