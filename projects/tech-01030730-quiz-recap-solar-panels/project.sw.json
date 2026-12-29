@@ -6,3 +6,12 @@
   "id": "tech-01030730-quiz-recap-solar-panels-sw",
   "mode": "trend",
   "music": {
+    "query": "upbeat electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Maswali matano ya wiki hii. Je, unaweza kuyajibu yote?",
+      "visual": {
+        "bgQuery": "glowing neon grid",
+        "emoji": "🧠",
