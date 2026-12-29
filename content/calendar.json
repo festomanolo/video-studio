@@ -3190,6 +3190,8 @@
       "id": "c0159",
       "interrupts": 3,
       "job": "j1a2c121eb4b",
+      "makeTries": null,
+      "output": "projects/tech-01021930-mindset-william-kamkwamba-built/out/tech-01021930-mindset-william-kamkwamba-built.mp4",
       "planned": true,
       "project": "tech-01021930-mindset-william-kamkwamba-built",
       "resume": true,
