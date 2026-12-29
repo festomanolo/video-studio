@@ -202,7 +202,6 @@
         {
           "say": "Huko chini, mvuke hugonga vipande viwili vya chuma tofauti vilivyounganishwa pamoja.",
           "visual": {
-            "title": "Ndani Ya Kitako",
             "nodes": [
               {
                 "cue": "mvuke",
