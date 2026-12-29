@@ -1,0 +1,334 @@
+{
+  "caption": "That sliding door noticed you before you even touched it. #automaticdoors #everydaytech #howthingswork #sensors",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01020730-how-an-automatic-door",
+  "mode": "explainer",
+  "music": {
+    "query": "curious ambient synth",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "That sliding door noticed you before you touched anything.",
+      "visual": {
+        "bgQuery": "sliding glass door",
+        "hostClip": "assets/avatar-video/gemini/tech-01020730-how-an-automatic-door/hook.mp4",
+        "kicker": "EVERYDAY TECH",
+        "subtitle": "No hands required",
+        "title": "How Doors Spot You",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Look right above the frame. A small sensor watches the space in front.",
+      "visual": {
+        "bgQuery": "automatic door sensor",
+        "kicker": "THE WATCHER",
+        "subtitle": "Watching before you arrive",
+        "title": "Hidden Above The Door",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Some sensors send out weak microwaves, like invisible ripples bouncing off the floor.",
+      "visual": {
+        "bgQuery": "water ripples",
+        "items": [
+          {
+            "cue": "send",
+            "icon": "📡",
+            "text": "Sends weak microwaves"
+          },
+          {
+            "cue": "ripples",
+            "icon": "〰️",
+            "text": "Invisible waves spread out"
+          },
+          {
+            "cue": "bouncing",
+            "icon": "↩️",
+            "text": "Waves bounce back up"
+          }
+        ],
+        "title": "How Radar Doors Sense",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Like an echo, those bouncing waves change the moment you walk toward them.",
+      "visual": {
+        "bgQuery": "person walking entrance",
+        "nodes": [
+          {
+            "cue": "echo",
+            "id": "wave",
+            "label": "Steady Wave",
+            "sub": "empty doorway"
+          },
+          {
+            "cue": "walk",
+            "id": "you",
+            "label": "You Walk Up",
+            "sub": "moving target"
+          },
+          {
+            "cue": "change",
+            "id": "shift",
+            "label": "Wave Changes",
+            "sub": "sensor notices"
+          }
+        ],
+        "title": "Motion Changes The Wave",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Other doors use infrared, a kind of light our eyes cannot see.",
+      "visual": {
+        "kicker": "ANOTHER TRICK",
+        "preset": "orbit",
+        "subtitle": "Light our eyes miss",
+        "title": "Invisible Infrared Light",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Either way, once the sensor notices you, it tells a motor to slide open.",
+      "visual": {
+        "bgQuery": "electric motor",
+        "nodes": [
+          {
+            "cue": "sensor",
+            "id": "sense",
+            "label": "Sensor",
+            "sub": "spots movement"
+          },
+          {
+            "cue": "tells",
+            "id": "signal",
+            "label": "Signal",
+            "sub": "triggers action"
+          },
+          {
+            "cue": "motor",
+            "id": "motor",
+            "label": "Motor",
+            "sub": "slides door open"
+          }
+        ],
+        "title": "From Signal To Open",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Many doors also keep a safety sensor in the doorway, so they never close on you.",
+      "visual": {
+        "bgQuery": "open store doorway",
+        "items": [
+          {
+            "cue": "safety",
+            "icon": "🛡️",
+            "text": "Extra doorway sensor"
+          },
+          {
+            "cue": "doorway",
+            "icon": "🚪",
+            "text": "Watches the gap"
+          },
+          {
+            "cue": "close",
+            "icon": "✋",
+            "text": "Stops door closing on people"
+          }
+        ],
+        "title": "Built-In Safety",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Invisible waves greet you every day. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "modern glass entrance",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Invisible Waves Greet You",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "A small sensor above the frame spots your movement using weak microwaves or invisible infrared light.\nThen a motor slides the door open while a doorway sensor keeps it from closing on you.\nDid you think it was a pressure mat under your feet?",
+    "card": {
+      "bottom": "Sensors above the frame spot your motion before you touch anything.",
+      "top": "How does a sliding door know you are there?"
+    },
+    "hashtags": [
+      "#automaticdoors",
+      "#howthingswork",
+      "#sensors",
+      "#everydaytech"
+    ],
+    "hook": "That sliding door noticed you before you touched anything. Here is how it knows.",
+    "ytDescription": "Automatic sliding doors spot you from above using weak microwaves or invisible infrared light, then trigger a motor to open. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "how automatic doors work",
+      "automatic door sensor",
+      "microwave sensor",
+      "infrared sensor",
+      "everyday tech",
+      "how things work"
+    ],
+    "ytTitle": "How an Automatic Door Knows You Are There"
+  },
+  "style": "tech",
+  "theme": "ocean",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Mlango huo wa kuteleza ulikutambua kabla hujagusa chochote.",
+          "visual": {
+            "kicker": "TEKNOLOJIA YA KILA SIKU",
+            "subtitle": "Bila kugusa kwa mikono",
+            "title": "Milango Inavyokutambua"
+          }
+        },
+        {
+          "say": "Angalia juu ya fremu. Kuna sensa ndogo inayochunga nafasi iliyoko mbele.",
+          "visual": {
+            "kicker": "MLINZI WA JUU",
+            "subtitle": "Inaangalia kabla hujafika",
+            "title": "Imefichwa Juu Ya Mlango"
+          }
+        },
+        {
+          "say": "Sensa zingine hutuma mawimbi hafifu, kama mawimbi ya maji yanayogonga sakafu.",
+          "visual": {
+            "items": [
+              {
+                "cue": "hutuma",
+                "icon": "📡",
+                "text": "Hutuma mawimbi hafifu"
+              },
+              {
+                "cue": "maji",
+                "icon": "〰️",
+                "text": "Mawimbi husambaa mbele"
+              },
+              {
+                "cue": "yanayogonga",
+                "icon": "↩️",
+                "text": "Hurejea juu tena"
+              }
+            ],
+            "title": "Jinsi Sensa Inavyohisi"
+          }
+        },
+        {
+          "say": "Kama mwangwi, mawimbi hayo yanayorudi hubadilika mara tu unapotembea kuyafuata.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "mwangwi",
+                "id": "wave",
+                "label": "Wimbi Tulivu",
+                "sub": "mlango mtupu"
+              },
+              {
+                "cue": "unapotembea",
+                "id": "you",
+                "label": "Unatembea",
+                "sub": "kitu kinachosogea"
+              },
+              {
+                "cue": "hubadilika",
+                "id": "shift",
+                "label": "Wimbi Hubadilika",
+                "sub": "sensa inatambua"
+              }
+            ],
+            "title": "Mwendo Hubadilisha Wimbi"
+          }
+        },
+        {
+          "say": "Milango mingine hutumia miale ya infrared, mwanga ambao macho yetu hayawezi kuuona.",
+          "visual": {
+            "kicker": "NJIA NYINGINE",
+            "subtitle": "Mwanga usioonekana kwa macho",
+            "title": "Miale Ya Infrared"
+          }
+        },
+        {
+          "say": "Kwa vyovyote, sensa ikikutambua tu, huiambia mota ifungue mlango.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "sensa",
+                "id": "sense",
+                "label": "Sensa",
+                "sub": "inatambua mwendo"
+              },
+              {
+                "cue": "huiambia",
+                "id": "signal",
+                "label": "Ishara",
+                "sub": "inaamuru kufunguka"
+              },
+              {
+                "cue": "mota",
+                "id": "motor",
+                "label": "Mota",
+                "sub": "inavuta mlango"
+              }
+            ],
+            "title": "Kutoka Ishara Hadi Kufunguka"
+          }
+        },
+        {
+          "say": "Milango mingi pia ina sensa ya usalama mlangoni, ili isiwafungie watu ndani.",
+          "visual": {
+            "items": [
+              {
+                "cue": "usalama",
+                "icon": "🛡️",
+                "text": "Sensa ya ziada mlangoni"
+              },
+              {
+                "cue": "mlangoni",
+                "icon": "🚪",
+                "text": "Huchunga nafasi ya katikati"
+              },
+              {
+                "cue": "isiwafungie",
+                "icon": "✋",
+                "text": "Huzuia mlango kukubana"
+              }
+            ],
+            "title": "Usalama Uliopo Ndani"
+          }
+        },
+        {
+          "say": "Mawimbi yasiyoonekana hukukaribisha kila siku. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Mawimbi Yasiyoonekana Hukukaribisha"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Sensa ndogo juu ya mlango hutambua mwendo wako kwa mawimbi hafifu au miale ya infrared.\nKisha mota huvuta mlango na sensa ya usalama huzuia usikubane.\nUlidhani ni mkeka wa kukanyaga chini ya miguu yako?",
+        "hashtags": [
+          "#milangoyautomaatiki",
+          "#teknolojiayakilasiku",
+          "#inavyofanyakazi",
+          "#sensa"
+        ],
+        "hook": "Mlango huo wa kuteleza ulikutambua kabla hujagusa chochote. Hivi ndivyo unavyojua."
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
