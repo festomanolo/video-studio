@@ -3323,6 +3323,8 @@
       "output": "projects/mix-12312100-1582-the-year-ten/out/mix-12312100-1582-the-year-ten.mp4",
       "planned": true,
       "project": "mix-12312100-1582-the-year-ten",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "1582: the year ten days went missing"
