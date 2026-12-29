@@ -1,0 +1,88 @@
+{
+  "caption": "Humans have already pushed an asteroid into a new path. #nasadart #planetarydefense #asteroid #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01011930-dart-the-day-humans",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient space minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Humans have already pushed an asteroid into a new path.",
+      "visual": {
+        "bgQuery": "asteroid space",
+        "kicker": "PLANETARY DEFENSE",
+        "title": "The Day Humans Moved An Asteroid",
+        "type": "title"
+      }
+    },
+    {
+      "say": "On 26 September 2022, NASA slammed its DART spacecraft into an asteroid called Dimorphos.",
+      "visual": {
+        "bgQuery": "spacecraft rocket launch",
+        "label": "NASA DART spacecraft hits Dimorphos",
+        "sub": "26 September 2022 — a deliberate impact",
+        "type": "stat",
+        "value": "2022"
+      }
+    },
+    {
+      "say": "Dimorphos is about 160 metres wide, and orbits a bigger asteroid called Didymos.",
+      "visual": {
+        "bgQuery": "rocky moon crater",
+        "items": [
+          {
+            "cue": "160",
+            "icon": "🪨",
+            "text": "About 160 metres across"
+          },
+          {
+            "cue": "orbits",
+            "icon": "🔄",
+            "text": "Orbits a bigger asteroid"
+          },
+          {
+            "cue": "Didymos",
+            "icon": "🪐",
+            "text": "Pair: Didymos & Dimorphos"
+          }
+        ],
+        "title": "The Target",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "DART hit at six kilometres per second, like tapping a marble onto a new track.",
+      "visual": {
+        "bgQuery": "glass marbles",
+        "nodes": [
+          {
+            "cue": "DART",
+            "id": "dart",
+            "label": "DART",
+            "sub": "6 kilometres per second"
+          },
+          {
+            "cue": "tapping",
+            "id": "hit",
+            "label": "The Nudge",
+            "sub": "like tapping a marble"
+          },
+          {
+            "cue": "track",
+            "id": "path",
+            "label": "New Track",
+            "sub": "orbit shifts"
+          }
+        ],
+        "title": "How It Worked",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Before the hit, one orbit took 11 hours 55 minutes. Afterwards, over 30 minutes less.",
+      "visual": {
+        "bgQuery": "mechanical clock",
+        "label": "minutes shorter per orbit",
