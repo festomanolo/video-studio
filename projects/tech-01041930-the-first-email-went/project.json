@@ -13,6 +13,7 @@
       "say": "The very first email only travelled a few feet.",
       "visual": {
         "bgQuery": "vintage computer",
+        "hostClip": "assets/avatar-video/gemini/tech-01041930-the-first-email-went/hook.mp4",
         "kicker": "THE FIRST EMAIL",
         "title": "It Only Travelled Feet",
         "type": "title"
