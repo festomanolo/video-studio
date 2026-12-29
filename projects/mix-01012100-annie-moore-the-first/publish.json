@@ -13,5 +13,13 @@
   "nextAttempt": 1798523045.354775,
   "publishedAt": 1798523157.435514,
   "queuedAt": 1798522435.471709,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "On New Year's Day 1892, a teenage girl walked into history — yet for years, people got her story wrong.\n\nAnnie Moore was the first immigrant registered at Ellis Island, arriving from County Cork with her two brothers. For decades a Texas woman was mistaken for her, until 2006 proved Annie stayed in New York. What would you carry to start a new life?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#anniemoore #ellisisland #newyorkhistory #hiddenhistory #irishhistory\n\nCredits:\nmusic \"Obsidian.wav\" by Evandro.Gomes (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/Evandro.Gomes/sounds/551119",
+      "channel": "florah_vista",
+      "date": "2027-01-01T18:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
   "status": "retry"
 }
