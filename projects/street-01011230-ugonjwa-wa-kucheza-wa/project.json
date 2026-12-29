@@ -437,3 +437,40 @@
             "focus": "s"
           }
         ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "rain"
+      }
+    },
+    {
+      "say": "Je, unadhani walicheza kwa hofu na njaa, au kwa ugonjwa usiojulikana? Andika maoni, kisha nifollow!",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "au",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow",
+            "do": {
+              "s": "wave"
