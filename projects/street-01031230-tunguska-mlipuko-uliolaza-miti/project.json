@@ -79,3 +79,44 @@
           {
             "at": [
               0,
+              0
+            ],
+            "kind": "pine"
+          },
+          {
+            "at": [
+              0.9,
+              0.5
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              -1.0,
+              -1.5
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "forest",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "low",
+            "cue": "sekunde",
+            "focus": "pine",
+            "shake": true
+          },
+          {
+            "cam": "pull",
+            "cue": "ardhi"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
