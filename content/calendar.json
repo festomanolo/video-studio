@@ -3082,6 +3082,7 @@
       "topic": "Y2K: the New Year's Eve the world watched its computers"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2027-01-01",
       "engine": "studio",
