@@ -183,3 +183,40 @@
             "at": [
               -0.7,
               0
+            ],
+            "face": "right",
+            "id": "off",
+            "look": "officer"
+          },
+          {
+            "act": "walk",
+            "at": [
+              0.4,
+              0.2
+            ],
+            "hold": "hammer",
+            "id": "w1",
+            "look": "worker",
+            "to": [
+              0.9,
+              0.2
+            ]
+          }
+        ],
+        "label": "Hadi Dar es Salaam",
+        "props": [
+          {
+            "at": [
+              0.3,
+              -0.6
+            ],
+            "kind": "gears"
+          },
+          {
+            "at": [
+              -0.2,
+              -0.8
+            ],
+            "kind": "crate"
+          }
+        ],
