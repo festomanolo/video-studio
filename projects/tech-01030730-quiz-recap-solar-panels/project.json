@@ -1,0 +1,21 @@
+{
+  "backgroundQuery": "night sky stars",
+  "caption": "Five questions from this week. How many did you get? #techquiz #everydaytech #sciencequiz #spacefacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01030730-quiz-recap-solar-panels",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Five questions from this week. Can you get them all?",
+      "visual": {
+        "bgQuery": "glowing neon grid",
+        "emoji": "🧠",
+        "text": "5 Questions. Can You Get Them All?",
+        "type": "hook"
+      }
+    },
