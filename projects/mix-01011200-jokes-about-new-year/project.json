@@ -53,3 +53,14 @@
       }
     },
     {
+      "hold": 0.8,
+      "say": "My desk is finally spotless because I moved every messy pile into a drawer.",
+      "visual": {
+        "imageQuery": "wooden desk drawer",
+        "label": "TIDYING UP",
+        "text": "Spotless desk, very crowded drawer.",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 0.8,
