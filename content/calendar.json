@@ -3140,6 +3140,8 @@
     {
       "channel": "tech",
       "date": "2027-01-02",
+      "engine": "studio",
+      "error": null,
       "facts": "Many automatic doors have a sensor above them. Some send out weak microwaves and notice when the waves bouncing back change because something is moving. Others use infrared, a kind of light our eyes cannot see. When the sensor notices you, it tells a motor to open the door. Many doors also have a safety sensor in the doorway so they do not close on people.",
       "format": "how it works",
       "hook": "That sliding door noticed you before you touched anything.",
