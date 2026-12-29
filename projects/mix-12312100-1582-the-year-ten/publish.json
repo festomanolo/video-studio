@@ -15,3 +15,20 @@
   "status": "done",
   "targets": {
     "instagram-faceless": {
+      "caption": "In 1582, people went to bed on October 4th and woke up on October 15th. Ten days just vanished.\n\nJulius Caesar's calendar drifted 10 days behind the seasons, so Pope Gregory XIII cut them out. Britain waited until 1752, and despite the famous myth, historians found little evidence of riots. What would you do if ten days vanished tonight?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#gregoriancalendar #calendardrift #historymyths #hiddenhistory #fyp",
+      "channel": "florah_vista",
+      "date": "2026-12-31T18:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "21:00 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmy7zjk54000jtlv7ivr2550z"
+        }
+      ],
+      "scheduledAt": 1798505172.015216,
+      "settings": {
+        "post_type": "post"
