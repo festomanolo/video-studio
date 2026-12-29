@@ -167,3 +167,24 @@
               "Kiota cha ndege"
             ],
             "question": "Webcam ya kwanza iliangalia nini?"
+          }
+        },
+        {
+          "say": "Swali la tatu: chombo cha NASA cha DART kiligonga nini kwa makusudi?",
+          "visual": {
+            "options": [
+              "Mwezi",
+              "Sayari ya Mars",
+              "Jua",
+              "Asteroidi"
+            ],
+            "question": "Chombo cha NASA cha DART kiligonga nini kwa makusudi?"
+          }
+        },
+        {
+          "say": "Swali la nne: nini hutikisika ndani ya saa ya quartz ili kutunza muda?",
+          "visual": {
+            "options": [
+              "Fuwele ndogo",
+              "Tone la maji",
+              "Gololi ya chuma",
