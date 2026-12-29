@@ -229,14 +229,13 @@
           "say": "Fikiria wakimbiaji wawili wameshikana mikono: mmoja akiongeza kasi ghafla, lazima wapinde.",
           "visual": {
             "kicker": "INAVYOFANYA KAZI",
-            "title": "Mmoja Anatangulia",
-            "subtitle": "Kasi tofauti zinawalazimisha kupinda"
+            "subtitle": "Kasi tofauti zinawalazimisha kupinda",
+            "title": "Mmoja Anatangulia"
           }
         },
         {
           "say": "Joto likipanda, chuma kimoja hutanuka zaidi, kipande kinapinda ghafla na kuzima swichi.",
           "visual": {
-            "title": "Klick Ya Ghafla",
             "nodes": [
               {
                 "cue": "Joto",
