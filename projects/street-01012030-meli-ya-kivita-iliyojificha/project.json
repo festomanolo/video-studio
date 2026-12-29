@@ -294,3 +294,40 @@
         "set": "kijiji",
         "shots": [
           {
+            "cam": "medium"
+          },
+          {
+            "cam": "close",
+            "cue": "mzigo",
+            "focus": "w1"
+          },
+          {
+            "cam": "pull",
+            "cue": "visivyokuwa"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo mtego ulipofungwa. Meli za Uingereza zilifunga mlango, zikisubiri nje.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "telescope",
+            "id": "off",
+            "look": "officer",
+            "mood": "smug"
+          }
+        ],
+        "era": "modern",
+        "photo": {
+          "caption": "Picha: Meli za msaada za Königsberg mdomoni mwa Rufiji, 1914–1915",
+          "commons": "File:Rovuma Tomondo Hedwig.jpg",
+          "cue": "mlango"
