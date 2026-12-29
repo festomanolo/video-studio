@@ -161,3 +161,44 @@
             ],
             "kind": "pine"
           }
+        ],
+        "set": "camp",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "elfu",
+            "focus": "w"
+          },
+          {
+            "cam": "close",
+            "cue": "asubuhi",
+            "do": {
+              "m": "scared"
+            },
+            "focus": "m"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Karibu na Mto Podkamennaya Tunguska, mlipuko ulilaza kilomita za mraba elfu mbili mia moja hamsini.",
+      "visual": {
+        "era": "modern",
+        "label": "Mto Podkamennaya Tunguska",
+        "photo": {
+          "caption": "Picha: Mto Podkamennaya Tunguska, Siberia, 2008",
+          "commons": "File:2008 Steinige-Tunguska.jpg",
+          "cue": "Podkamennaya",
+          "secs": 3.0
+        },
+        "props": [
+          {
+            "at": [
+              -0.7,
+              0.3
+            ],
