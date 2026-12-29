@@ -359,3 +359,39 @@
             "look": "scholar"
           },
           {
+            "act": "look",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "sc",
+            "id": "g",
+            "look": "gentleman"
+          }
+        ],
+        "label": "Vifo sita rasmi",
+        "props": [
+          {
+            "at": [
+              0.1,
+              -0.8
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.1,
+              -0.8
+            ],
+            "kind": "letter",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "medium"
+          },
+          {
+            "cam": "insert",
+            "cue": "rasmi",
