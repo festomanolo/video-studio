@@ -68,3 +68,12 @@
       }
     },
     {
+      "say": "Swali la nne: nini hutikisika ndani ya saa ya quartz ili kutunza muda?",
+      "visual": {
+        "answer": 0,
+        "bgQuery": "quartz wristwatch",
+        "countdown": 3,
+        "options": [
+          "Fuwele ndogo",
+          "Tone la maji",
+          "Gololi ya chuma",
