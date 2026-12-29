@@ -21,8 +21,6 @@
     {
       "say": "When water boils at the top, hot steam travels down a small tube to the base.",
       "visual": {
-        "type": "bullets",
-        "title": "The Steam Signal",
         "bgQuery": "boiling water steam",
         "items": [
           {
@@ -40,7 +38,9 @@
             "icon": "⬇️",
             "text": "Travels down a small tube"
           }
-        ]
+        ],
+        "title": "The Steam Signal",
+        "type": "bullets"
       }
     },
     {
