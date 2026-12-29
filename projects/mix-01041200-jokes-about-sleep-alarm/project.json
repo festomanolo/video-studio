@@ -114,3 +114,15 @@
       "sleep jokes",
       "alarm clock humor",
       "monday morning",
+      "snooze button",
+      "relatable comedy"
+    ],
+    "ytTitle": "My Alarm Clock and I Have a Toxic Relationship"
+  },
+  "style": "bold",
+  "theme": "sunset",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
