@@ -175,3 +175,91 @@
         },
         "props": [
           {
+            "at": [
+              -1.5,
+              -1.5
+            ],
+            "kind": "tent"
+          },
+          {
+            "at": [
+              1.1,
+              -0.5
+            ],
+            "kind": "crate"
+          }
+        ],
+        "set": "camp",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "Tendaguru",
+            "focus": "o"
+          },
+          {
+            "cam": "close",
+            "cue": "Lindi",
+            "focus": "w"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Msafara wa Wajerumani ulichimba chini ya ardhi, na ukakuta mabaki ya viumbe wakubwa ajabu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.7,
+              0.1
+            ],
+            "hold": "hammer",
+            "id": "w1",
+            "look": "worker"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "w1",
+            "id": "w2",
+            "look": "elder"
+          }
+        ],
+        "era": "africa",
+        "label": "Uchimbaji wa Mifupa",
+        "photo": {
+          "caption": "Picha: uchimbaji wa mifupa huko Tendaguru",
+          "commons": "File:Tendaguru Tendaguru3.jpg",
+          "cue": "ulichimba"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -0.7
+            ],
+            "kind": "rock",
+            "size": 1.3
+          },
+          {
+            "at": [
+              1.2,
+              -0.4
+            ],
+            "kind": "crate"
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "wide"
+          },
