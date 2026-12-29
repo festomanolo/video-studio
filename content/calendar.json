@@ -3502,6 +3502,7 @@
       "topic": "The Candy Bomber: sweets falling over Berlin"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2027-01-03",
       "engine": "studio",
