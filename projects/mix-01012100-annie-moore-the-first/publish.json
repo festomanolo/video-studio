@@ -71,5 +71,14 @@
             "label": "county cork",
             "value": "county cork"
           },
+          {
+            "label": "immigration history",
+            "value": "immigration history"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
   "status": "retry"
 }
