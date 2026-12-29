@@ -160,6 +160,7 @@
      { "id": "lr", "type": "label", "cue": "small", "x": "tx+2*k*u-0.5", "y": "g+1.5*k*u+0.55", "text": "{{5*k}} m", "color": "softcoral", "size": 0.5 }
     ],
     "do": [
+     { "hide": ["lh"], "set": { "j": 1, "me.mood": "calm" }, "over": 1.2 },
      { "set": { "j": 1, "me.mood": "calm" }, "over": 1.2 },
      { "cue": "Double", "card": "every side × 2", "set": { "k": 2 }, "over": 1 },
      { "cue": "six", "pulse": ["lh"] },
