@@ -187,3 +187,41 @@
           {
             "at": [
               0.1,
+              -0.8
+            ],
+            "kind": "table"
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "system",
+            "focus": "tech"
+          },
+          {
+            "cam": "low",
+            "cue": "United",
+            "focus": "petrov",
+            "mood": {
+              "petrov": "scared"
+            },
+            "shake": true
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Nobody knew if war was starting. Many experts think it was very dangerous.",
+      "visual": {
+        "era": "modern",
+        "set": "city",
+        "shots": [
+          {
+            "cam": "crane"
+          },
