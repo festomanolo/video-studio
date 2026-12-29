@@ -38,3 +38,44 @@
             "at": [
               0,
               -1.2
+            ],
+            "kind": "pine"
+          },
+          {
+            "at": [
+              -1.5,
+              -2.0
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "forest",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "pine",
+            "shake": true
+          },
+          {
+            "cam": "top",
+            "cue": "ililala"
+          },
+          {
+            "cam": "wide",
+            "cue": "Shimo"
+          }
+        ],
+        "time": "grey",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Msitu mzima ulianguka kwa sekunde chache, bila dalili ya kilichogonga ardhi.",
+      "visual": {
+        "era": "modern",
+        "label": "Siberia, Urusi",
+        "props": [
+          {
+            "at": [
+              0,
