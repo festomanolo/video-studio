@@ -1,0 +1,17 @@
+{
+ "id": "lesson-recurring-decimals-to-fractions",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "publish": { "skip": true },
+ "caption": "Slide a copy of the decimal until the endless tails match, then subtract: the tails vanish and a fraction is left.",
+ "lesson": {
+  "title": "Recurring decimals: cancel the endless tail",
+  "cover": 32.9,
+  "subject": "Mathematics",
+  "level": "Form 1",
+  "topic": "Recurring decimals to fractions",
