@@ -254,3 +254,40 @@
         "label": "Strasbourg, 1518",
         "photo": {
           "caption": "Mchoro: hati ya mji wa Strasbourg kupiga marufuku ngoma, 1518",
+          "commons": "File:Interdiction danse Strasbourg Sebastien Brant 1518.jpg",
+          "cue": "marufuku"
+        },
+        "set": "church",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "marufuku",
+            "focus": "w"
+          },
+          {
+            "cam": "pull",
+            "cue": "hekaluni",
+            "focus": "b"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Hii si hadithi ya kubuni. Kumbukumbu za mji, mahubiri na maelezo ya madaktari yanathibitisha.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "right",
+            "hold": "scroll",
+            "id": "doc",
+            "look": "scholar"
