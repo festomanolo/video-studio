@@ -16,5 +16,88 @@
   "nextAttempt": 0,
   "publishedAt": 1798567938.788446,
   "queuedAt": 1798567729.867524,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Five tech questions from this week—how many can you get right?\n\nFrom sunlight to deep space, everyday tech is full of surprises. Test yourself on all five before the countdown runs out. How many out of five did you score?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#techquiz #everydaytech #solarpower #spacefacts #sciencequiz\n\nCredits:\nmusic \"Wah Wah Wah Wah\" by percypersimmon (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/percypersimmon/sounds/156592\nimage \"NGC 2040\" by ESA/Hubble, NASA and D. A Gouliermis. Acknowledgement: Flickr user Eedresha Sturdivant (BY 3.0, https://creativecommons.org/licenses/by/3.0/) https://commons.wikimedia.org/w/index.php?curid=19111771",
+      "channel": "florah_vista",
+      "date": "2027-01-03T04:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "07:30 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmy90v0cb00089kj0fbrskqx6"
+        }
+      ],
+      "scheduledAt": 1798567852.315208,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "instagram-faceless-sw": {
+      "caption": "Maswali matano ya teknolojia ya wiki hii—utapata mangapi?\n\nKuanzia mwanga wa jua hadi anga za mbali, teknolojia ina maajabu mengi. Jipime kwenye maswali yote matano kabla muda haujaisha. Umepata mangapi kati ya matano?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#maswaliyateknolojia #teknolojia #sayansi #nishatiyajua #anga\n\nCredits:\nmusic \"Wah Wah Wah Wah\" by percypersimmon (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/percypersimmon/sounds/156592\nimage \"NGC 2040\" by ESA/Hubble, NASA and D. A Gouliermis. Acknowledgement: Flickr user Eedresha Sturdivant (BY 3.0, https://creativecommons.org/licenses/by/3.0/) https://commons.wikimedia.org/w/index.php?curid=19111771",
+      "channel": "florah_vista",
+      "date": "2027-01-03T04:30:00Z",
+      "id": "instagram-faceless-sw",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "07:30 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmy90wun300099kj0qs37penf"
+        }
+      ],
+      "scheduledAt": 1798567937.945917,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Test your knowledge with five quick questions on solar panels, the first webcam, NASA's DART mission, quartz watches, and William Kamkwamba's windmill. Watch next: more magic hiding in your everyday tech.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#techquiz #everydaytech #solarpower #spacefacts #sciencequiz #Shorts\n\nCredits:\nmusic \"Wah Wah Wah Wah\" by percypersimmon (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/percypersimmon/sounds/156592\nimage \"NGC 2040\" by ESA/Hubble, NASA and D. A Gouliermis. Acknowledgement: Flickr user Eedresha Sturdivant (BY 3.0, https://creativecommons.org/licenses/by/3.0/) https://commons.wikimedia.org/w/index.php?curid=19111771",
+      "channel": "@the-templars",
+      "date": "2027-01-03T04:30:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "07:30 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmy90wuur000a9kj0736ek4yl"
+        }
+      ],
+      "scheduledAt": 1798567938.499034,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "tech quiz",
+            "value": "tech quiz"
+          },
+          {
+            "label": "everyday tech",
+            "value": "everyday tech"
+          },
+          {
+            "label": "solar panels",
+            "value": "solar panels"
+          },
+          {
+            "label": "first webcam",
+            "value": "first webcam"
+          },
+          {
+            "label": "NASA DART",
+            "value": "NASA DART"
+          },
   "status": "pending"
 }
