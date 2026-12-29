@@ -1,0 +1,302 @@
+{
+  "id": "tech-01040730-how-an-electric-kettle",
+  "mode": "explainer",
+  "format": "vertical",
+  "fps": 30,
+  "theme": "ember",
+  "style": "tech",
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  },
+  "music": {
+    "query": "warm ambient minimal",
+    "volume": 0.08
+  },
+  "caption": "Your electric kettle has no computer chip, yet it knows when to switch off. #electrickettle #howitworks #everydaytech #physics",
+  "scenes": [
+    {
+      "say": "Your electric kettle has no computer chip, yet it knows when water boils.",
+      "visual": {
+        "type": "title",
+        "kicker": "EVERYDAY ENGINEERING",
+        "title": "No Chip, Yet It Knows",
+        "bgQuery": "electric kettle"
+      }
+    },
+    {
+      "say": "When water boils at the top, hot steam travels down a small tube to the base.",
+      "visual": {
+        "type": "bullets",
+        "title": "The Steam Signal",
+        "bgQuery": "boiling water steam",
+        "items": [
+          {
+            "cue": "boils",
+            "icon": "♨️",
+            "text": "Water boils at the top"
+          },
+          {
+            "cue": "steam",
+            "icon": "💨",
+            "text": "Hot steam rises"
+          },
+          {
+            "cue": "tube",
+            "icon": "⬇️",
+            "text": "Travels down a small tube"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Inside that base, the steam hits two different metals bonded together as a bimetallic strip.",
+      "visual": {
+        "type": "diagram",
+        "title": "Inside The Base",
+        "bgQuery": "metal strip",
+        "nodes": [
+          {
+            "cue": "steam",
+            "id": "steam",
+            "label": "Hot Steam",
+            "sub": "reaches the base"
+          },
+          {
+            "cue": "metals",
+            "id": "metals",
+            "label": "Two Metals",
+            "sub": "bonded together"
+          },
+          {
+            "cue": "bimetallic",
+            "id": "strip",
+            "label": "Bimetallic Strip",
+            "sub": "reacts to heat"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Picture a pair of runners holding hands: if one speeds up, they must curve.",
+      "visual": {
+        "type": "title",
+        "kicker": "HOW IT WORKS",
+        "title": "One Pulls Ahead",
+        "subtitle": "Different speeds force a curve",
+        "bgQuery": "people running"
+      }
+    },
+    {
+      "say": "When heated, one metal expands more, so the strip suddenly bends and flicks the switch off.",
+      "visual": {
+        "type": "diagram",
+        "title": "The Sudden Click",
+        "bgQuery": "light switch",
+        "nodes": [
+          {
+            "cue": "heated",
+            "id": "heat",
+            "label": "Heat Hits",
+            "sub": "one metal expands more"
+          },
+          {
+            "cue": "bends",
+            "id": "bend",
+            "label": "Strip Bends",
+            "sub": "snaps into a curve"
+          },
+          {
+            "cue": "switch",
+            "id": "off",
+            "label": "Power Off",
+            "sub": "flicks with a click"
+          }
+        ]
+      }
+    },
+    {
+      "say": "That crisp click you hear is pure physics doing the work of a tiny brain.",
+      "visual": {
+        "type": "scene3d",
+        "preset": "orbit",
+        "kicker": "PURE PHYSICS",
+        "title": "That Crisp Click",
+        "subtitle": "Heat alone triggers the switch"
+      }
+    },
+    {
+      "say": "Bill Russell and Peter Hobbs introduced the first fully automatic electric kettle back in 1955.",
+      "visual": {
+        "type": "stat",
+        "value": "1955",
+        "label": "first fully automatic kettle",
+        "sub": "Introduced by Bill Russell and Peter Hobbs",
+        "bgQuery": "vintage kettle"
+      }
+    },
+    {
+      "say": "Clever design needs no screen at all. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "type": "outro",
+        "title": "Clever Design Needs No Screen",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "bgQuery": "pouring hot tea"
+      }
+    }
+  ],
+  "social": {
+    "hook": "Your kettle has no computer chip, so how does it always know when to switch off?",
+    "caption": "Hot steam travels down a tube to two bonded metals.\nOne expands more than the other, bending to flick the switch off.\nWhat other everyday gadget feels like quiet magic to you?",
+    "hashtags": [
+      "#electrickettle",
+      "#howitworks",
+      "#everydaytech",
+      "#physics",
+      "#engineering"
+    ],
+    "ytTitle": "How Your Electric Kettle Knows When to Switch Off",
+    "ytDescription": "An electric kettle has no computer chip, yet it shuts off at the exact right moment using steam and two bonded metals. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "electric kettle",
+      "how an electric kettle works",
+      "bimetallic strip",
+      "Bill Russell",
+      "Peter Hobbs",
+      "everyday tech"
+    ],
+    "card": {
+      "top": "Your kettle has no chip, yet it knows when to stop",
+      "bottom": "Steam bends two bonded metals to flick the power switch off."
+    }
+  },
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Birika lako la umeme halina chipu ya kompyuta, lakini linajua maji yakichemka.",
+          "visual": {
+            "kicker": "TEKNOLOJIA YA KILA SIKU",
+            "title": "Halina Chipu, Lakini Linajua"
+          }
+        },
+        {
+          "say": "Maji yakichemka juu, mvuke wa moto hushuka kupitia bomba dogo hadi chini.",
+          "visual": {
+            "title": "Ishara Ya Mvuke",
+            "items": [
+              {
+                "cue": "yakichemka",
+                "icon": "♨️",
+                "text": "Maji yanachemka juu"
+              },
+              {
+                "cue": "mvuke",
+                "icon": "💨",
+                "text": "Mvuke wa moto unatoka"
+              },
+              {
+                "cue": "bomba",
+                "icon": "⬇️",
+                "text": "Unashuka kwenye bomba dogo"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Huko chini, mvuke hugonga vipande viwili vya chuma tofauti vilivyounganishwa pamoja.",
+          "visual": {
+            "title": "Ndani Ya Kitako",
+            "nodes": [
+              {
+                "cue": "mvuke",
+                "id": "steam",
+                "label": "Mvuke Wa Moto",
+                "sub": "unafika chini"
+              },
+              {
+                "cue": "chuma",
+                "id": "metals",
+                "label": "Vyuma Viwili",
+                "sub": "vimeunganishwa pamoja"
+              },
+              {
+                "cue": "pamoja",
+                "id": "strip",
+                "label": "Kipande Kimoja",
+                "sub": "kinaitikia joto"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Fikiria wakimbiaji wawili wameshikana mikono: mmoja akiongeza kasi ghafla, lazima wapinde.",
+          "visual": {
+            "kicker": "INAVYOFANYA KAZI",
+            "title": "Mmoja Anatangulia",
+            "subtitle": "Kasi tofauti zinawalazimisha kupinda"
+          }
+        },
+        {
+          "say": "Joto likipanda, chuma kimoja hutanuka zaidi, kipande kinapinda ghafla na kuzima swichi.",
+          "visual": {
+            "title": "Klick Ya Ghafla",
+            "nodes": [
+              {
+                "cue": "Joto",
+                "id": "heat",
+                "label": "Joto Linafika",
+                "sub": "chuma kimoja kinatanuka zaidi"
+              },
+              {
+                "cue": "kinapinda",
+                "id": "bend",
+                "label": "Kipande Kinapinda",
+                "sub": "kinajikunja ghafla"
+              },
+              {
+                "cue": "swichi",
+                "id": "off",
+                "label": "Umeme Unazima",
+                "sub": "swichi inalia klick"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Sauti ile ya klick unayosikia ni fizikia safi ikifanya kazi ya ubongo mdogo.",
+          "visual": {
+            "kicker": "FIZIKIA SAFI",
+            "title": "Klick Ile Ya Ghafla",
+            "subtitle": "Joto pekee linazima swichi"
+          }
+        },
+        {
+          "say": "Bill Russell na Peter Hobbs walileta birika la kwanza linalojizima lenyewe mwaka hamsini na tano.",
+          "visual": {
+            "label": "birika la kwanza linalojizima",
+            "sub": "Lililetwa na Bill Russell na Peter Hobbs"
+          }
+        },
+        {
+          "say": "Ubunifu mzuri hauhitaji skrini kabisa. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "title": "Ubunifu Hauhitaji Skrini",
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku"
+          }
+        }
+      ],
+      "social": {
+        "hook": "Birika lako halina chipu ya kompyuta, je linajuaje muda wa kujizima?",
+        "caption": "Mvuke wa moto hushuka kwenye bomba hadi vyuma viwili vilivyounganishwa.\nKimoja hutanuka zaidi, kipande kinapinda na kuzima swichi.\nNi kifaa gani kingine cha kila siku kinakushangaza?",
+        "hashtags": [
+          "#birikalaumeme",
+          "#inavyofanyakazi",
+          "#teknolojia",
+          "#fizikia",
+          "#maajabu"
+        ]
+      }
+    }
+  }
+}
