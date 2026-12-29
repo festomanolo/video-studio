@@ -35,3 +35,41 @@
             ],
             "face": "petrov",
             "id": "tech",
+            "look": "scientist",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "26 September 1983",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -0.7
+            ],
+            "id": "computer",
+            "kind": "computer",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.0,
+              -0.7
+            ],
+            "kind": "table"
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "petrov",
+            "shake": true
+          },
+          {
+            "cam": "insert",
+            "cue": "computer",
+            "focus": "computer"
+          },
+          {
+            "cam": "extreme",
