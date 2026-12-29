@@ -19,3 +19,24 @@
         "type": "hook"
       }
     },
+    {
+      "say": "Question one: what does a solar panel turn into electricity for your home?",
+      "visual": {
+        "answer": 1,
+        "bgQuery": "solar panel roof",
+        "countdown": 3,
+        "options": [
+          "Sound",
+          "Light",
+          "Rain",
+          "Smells"
+        ],
+        "question": "What does a solar panel turn into electricity?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Question two: what did the very first webcam sit there and watch?",
+      "visual": {
+        "answer": 2,
+        "bgQuery": "coffee pot",
