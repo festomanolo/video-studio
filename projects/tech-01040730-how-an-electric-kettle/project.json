@@ -132,10 +132,10 @@
     {
       "say": "Clever design needs no screen at all. Follow for the magic hiding in your everyday tech.",
       "visual": {
-        "type": "outro",
-        "title": "Clever Design Needs No Screen",
+        "bgQuery": "pouring hot tea",
         "cta": "Follow for the magic hiding in your everyday tech",
-        "bgQuery": "pouring hot tea"
+        "title": "Clever Design Needs No Screen",
+        "type": "outro"
       }
     }
   ],
