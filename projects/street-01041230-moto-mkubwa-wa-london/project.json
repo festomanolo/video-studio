@@ -214,3 +214,39 @@
               -0.3,
               0.6
             ],
+            "id": "c",
+            "look": "child",
+            "mood": "scared",
+            "to": [
+              1.0,
+              0.6
+            ]
+          }
+        ],
+        "crowd": {
+          "act": "run",
+          "count": 32,
+          "mood": "scared"
+        },
+        "label": "Takribani siku nne",
+        "photo": {
+          "caption": "Mchoro: Moto mkubwa wa London, 1675",
+          "commons": "File:Great Fire London.jpg",
+          "cue": "nne"
+        },
+        "props": [
+          {
+            "at": [
+              -1.2,
+              -2.0
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "track",
+            "focus": "m"
+          },
+          {
