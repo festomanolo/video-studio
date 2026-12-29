@@ -106,3 +106,58 @@
           }
         ],
         "title": "Klick Ya Ghafla",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Sauti ile ya klick unayosikia ni fizikia safi ikifanya kazi ya ubongo mdogo.",
+      "visual": {
+        "kicker": "FIZIKIA SAFI",
+        "preset": "orbit",
+        "subtitle": "Joto pekee linazima swichi",
+        "title": "Klick Ile Ya Ghafla",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Bill Russell na Peter Hobbs walileta birika la kwanza linalojizima lenyewe mwaka hamsini na tano.",
+      "visual": {
+        "bgQuery": "vintage kettle",
+        "label": "birika la kwanza linalojizima",
+        "sub": "Lililetwa na Bill Russell na Peter Hobbs",
+        "type": "stat",
+        "value": "1955"
+      }
+    },
+    {
+      "say": "Ubunifu mzuri hauhitaji skrini kabisa. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "pouring hot tea",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Ubunifu Hauhitaji Skrini",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mvuke wa moto hushuka kwenye bomba hadi vyuma viwili vilivyounganishwa.\nKimoja hutanuka zaidi, kipande kinapinda na kuzima swichi.\nNi kifaa gani kingine cha kila siku kinakushangaza?",
+    "hashtags": [
+      "#birikalaumeme",
+      "#inavyofanyakazi",
+      "#teknolojia",
+      "#fizikia",
+      "#maajabu"
+    ],
+    "hook": "Birika lako halina chipu ya kompyuta, je linajuaje muda wa kujizima?"
+  },
+  "style": "tech",
+  "theme": "ember",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
