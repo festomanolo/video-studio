@@ -112,7 +112,7 @@
     {
       "say": "That crisp click you hear is pure physics doing the work of a tiny brain.",
       "visual": {
-        "type": "scene3d",
+        "kicker": "PURE PHYSICS",
         "preset": "orbit",
         "kicker": "PURE PHYSICS",
         "title": "That Crisp Click",
