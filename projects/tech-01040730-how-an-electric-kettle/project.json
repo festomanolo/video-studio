@@ -4,14 +4,6 @@
   "fps": 30,
   "id": "tech-01040730-how-an-electric-kettle",
   "mode": "explainer",
-  "format": "vertical",
-  "fps": 30,
-  "theme": "ember",
-  "style": "tech",
-  "voice": {
-    "clone": "fast",
-    "timesteps": 10
-  },
   "music": {
     "query": "warm ambient minimal",
     "volume": 0.08
