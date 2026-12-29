@@ -86,3 +86,11 @@
     {
       "say": "Swali la mwisho: William Kamkwamba alijenga mtambo wake wa upepo katika nchi gani?",
       "visual": {
+        "answer": 1,
+        "bgQuery": "wooden windmill",
+        "countdown": 3,
+        "options": [
+          "Peru",
+          "Malawi",
+          "Norway",
+          "Japan"
