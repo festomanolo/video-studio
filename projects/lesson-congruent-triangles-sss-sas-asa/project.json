@@ -1,0 +1,238 @@
+{
+ "id": "lesson-congruent-triangles-sss-sas-asa",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "publish": { "skip": true },
+ "caption": "Copy a roof frame with only three measurements, and see why SSS, SAS and ASA lock a triangle.",
+ "lesson": {
+  "title": "Congruent triangles: three facts lock it",
+  "cover": 34,
+  "subject": "Mathematics",
+  "level": "Form 2",
+  "topic": "Congruence",
+  "summary": "Copy a roof frame with only three measurements, and see why SSS, SAS and ASA always give an exact copy.",
+  "facts": [
+   "3+3 == 6",
+   "5^2+8^2-2*5*8*cos(60) == 7^2",
+   "sqrt(89-80*cos(60)) == 7",
+   "abs(atan2(5*sin(60),8-5*cos(60))-38.2132) < 0.001",
+   "50+60+70 == 180",
+   "6+8 > 10"
+  ],
+  "quiz": [
+   {
+    "q": "Two triangles both have sides 6 cm, 8 cm and 10 cm. Are they congruent?",
+    "options": ["Yes, by SSS", "Yes, by ASA", "We cannot know"],
+    "answer": 0,
+    "why": "All three sides match, so side, side, side makes them exact copies."
+   },
+   {
+    "q": "Two triangles both have sides 4 cm and 9 cm, with 50° between those sides. Which test shows they are congruent?",
+    "options": ["SSS", "ASA", "SAS"],
+    "answer": 2,
+    "why": "The angle sits between the two known sides: side, angle, side."
+   },
+   {
+    "q": "Two triangles both have angles 50°, 60° and 70°. Must they be congruent?",
+    "options": ["Yes, all the angles match", "No, one can be bigger"],
+    "answer": 1,
+    "why": "Equal angles give the same shape, but the size can be different. You need at least one side."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "This is a roof frame. You need another one, exactly the same. What must you measure?",
+   "visual": {
+    "type": "lesson",
+    "room": "field",
+    "card": "How do you copy a triangle?",
+    "vars": { "m": -3.6, "b": -4.2, "w": 0, "p": 110, "q": 12, "r": 0, "k": 0.4, "f": 1 },
+    "objects": [
+     { "id": "roof", "type": "poly", "points": [[-3.2, 1.1], [3.2, 1.1], [-1.2, 4.5641]], "fill": "white", "color": "ink", "width": 10, "z": -3 },
+     { "id": "q", "type": "label", "x": 1.2, "y": -3.2, "text": "?", "color": "amber", "size": 1.8, "cue": "another" },
+     { "id": "me", "type": "mascot", "x": "m", "y": -4.2, "mood": "calm" }
+    ],
+    "do": [
+     { "cue": "another", "set": { "m": -1.2 }, "until": "same" },
+     { "cue": "What", "set": { "me.mood": "think" }, "pulse": ["q"] }
+    ]
+   }
+  },
+  {
+   "say": "Three sides and three angles. Six things. But three can be enough.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "l5", "type": "label", "x": -2.85, "y": 3.2, "text": "5 m", "color": "softcoral", "size": 0.55, "cue": "Three" },
+     { "id": "l7", "type": "label", "x": 1.7, "y": 3.4, "text": "7 m", "color": "softblue", "size": 0.55, "cue": "Three", "at": 0.2 },
+     { "id": "l8", "type": "label", "x": 0, "y": 0.55, "text": "8 m", "color": "amber", "size": 0.55, "cue": "Three", "at": 0.4 },
+     { "id": "oa", "type": "arc", "x": -3.2, "y": 1.1, "r": 0.9, "from": 0, "to": 60, "color": "teal", "width": 9, "cue": "three#2" },
+     { "id": "ob", "type": "arc", "x": 3.2, "y": 1.1, "r": 1.1, "from": 141.7868, "to": 180, "color": "purple", "width": 9, "cue": "three#2", "at": 0.2 },
+     { "id": "oc", "type": "arc", "x": -1.2, "y": 4.5641, "r": 0.7, "from": 240, "to": 321.7868, "color": "grey", "width": 9, "cue": "three#2", "at": 0.4 }
+    ],
+    "do": [
+     { "cue": "angles", "card": "3 sides + 3 angles" },
+     { "cue": "But", "card": "Which 3 are enough?", "pulse": ["me"], "set": { "me.mood": "wow" } }
+    ]
+   }
+  },
+  {
+   "say": "Try only the sides. Lay down the eight. Swing the five and the seven until they meet. Locked!",
+   "visual": {
+    "type": "lesson",
+    "card": "3 sides",
+    "objects": [
+     { "id": "fill", "type": "poly", "points": [[-3.2, "b"], [3.2, "b"], [-1.2, "b+3.4641"]], "fill": "softgreen", "color": "green", "width": 5, "z": -1, "cue": "Locked" },
+     { "id": "ab", "type": "line", "x1": -3.2, "y1": "b", "x2": "-3.2+6.4*w", "y2": "b", "color": "deepamber", "width": 12, "cue": "Lay", "enter": "pop" },
+     { "id": "ac", "type": "line", "x1": -3.2, "y1": "b", "x2": "-3.2+4*cos(p)", "y2": "b+4*sin(p)", "color": "coral", "width": 12, "cue": "Swing" },
+     { "id": "bc", "type": "line", "x1": 3.2, "y1": "b", "x2": "3.2-5.6*cos(q)", "y2": "b+5.6*sin(q)", "color": "blue", "width": 12, "cue": "Swing" },
+     { "id": "c1", "type": "arc", "x": -3.2, "y": -4.2, "r": 4, "from": 46, "to": 74, "color": "grey", "width": 4, "cue": "meet" },
+     { "id": "c2", "type": "arc", "x": 3.2, "y": -4.2, "r": 5.6, "from": 133, "to": 150, "color": "grey", "width": 4, "cue": "meet" }
+    ],
+    "do": [
+     { "hide": ["q"], "set": { "m": -3.2, "me.mood": "calm" }, "over": 0.7 },
+     { "cue": "sides", "pulse": ["l5", "l7", "l8"] },
+     { "cue": "Lay", "set": { "w": 1, "m": 3.2 }, "until": "eight" },
+     { "cue": "Swing", "set": { "m": 4.2 }, "over": 0.5 },
+     { "cue": "Swing", "at": 0.3, "set": { "p": 45, "q": 50 }, "until": "seven" },
+     { "cue": "until", "set": { "p": 60, "q": 38.2132 }, "until": "meet" },
+     { "cue": "Locked", "sfx": "switch", "set": { "me.mood": "happy" } }
+    ]
+   }
+  },
+  {
+   "say": "Lift it up. It fits exactly! Same shape, same size. That is congruent. Side, side, side.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "hide": ["c1", "c2"] },
+     { "cue": "Lift", "set": { "b": 1.1 }, "until": "fits", "sfx": "swoosh-soft" },
+     { "cue": "exactly", "sfx": "sparkle", "pulse": ["me"] },
+     { "cue": "congruent", "card": "[green:congruent] = exact copy" },
+     { "cue": "That", "set": { "b": -4.2 }, "over": 0.8 },
+     { "cue": "side#2", "card": "[coral:S][blue:S][deepamber:S] = side, side, side", "pulse": ["l5", "l7", "l8"] }
+    ]
+   }
+  },
+  {
+   "say": "Now two sides. The five can still swing, so the gap changes. Fix the angle between them, sixty degrees. Now the gap has one length.",
+   "visual": {
+    "type": "lesson",
+    "card": "2 sides",
+    "objects": [
+     { "id": "fill2", "type": "poly", "points": [[-3.2, "b"], [3.2, "b"], [-1.2, "b+3.4641"]], "fill": "softgreen", "color": "green", "width": 5, "z": -1, "cue": "one" },
+     { "id": "gap", "type": "line", "x1": "-3.2+4*cos(p)", "y1": "b+4*sin(p)", "x2": 3.2, "y2": "b", "color": "blue", "width": 7, "dash": true, "cue": "swing" },
+     { "id": "gl", "type": "label", "x": "2*cos(p)+0.8", "y": "-4.2+2*sin(p)+0.55", "text": "{{sqrt(89-80*cos(p))|1}} m", "color": "softblue", "size": 0.55, "cue": "gap" },
+     { "id": "ca", "type": "arc", "x": -3.2, "y": -4.2, "r": 0.9, "from": 0, "to": "p", "color": "teal", "width": 9, "cue": "angle" },
+     { "id": "cd", "type": "label", "x": "-3.2+1.55*cos(p/2)", "y": "-4.2+1.55*sin(p/2)", "text": "{{p}}°", "color": "softteal", "size": 0.45, "cue": "angle" },
+     { "id": "od", "type": "label", "x": -1.86, "y": 1.87, "text": "60°", "color": "softteal", "size": 0.45, "cue": "sixty" }
+    ],
+    "do": [
+     { "hide": ["fill", "bc"], "set": { "me.mood": "calm" } },
+     { "cue": "two", "pulse": ["l5", "l8"] },
+     { "cue": "swing", "set": { "p": 95 }, "until": "so" },
+     { "cue": "gap", "set": { "p": 30 }, "until": "changes" },
+     { "cue": "Fix", "set": { "p": 60 }, "until": "sixty" },
+     { "cue": "sixty", "sfx": "switch", "card": "2 sides + [deepteal:60°]" },
+     { "cue": "one", "hide": ["gap"], "show": ["bc"], "set": { "me.mood": "happy" } }
+    ]
+   }
+  },
+  {
+   "say": "Side, angle, side. The angle must be between the two sides.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Side", "pulse": ["l5"], "card": "[coral:S]" },
+     { "cue": "angle", "pulse": ["cd"], "card": "[coral:S][deepteal:A]" },
+     { "cue": "side#2", "pulse": ["l8"], "card": "[coral:S][deepteal:A][deepamber:S] = side, angle, side" },
+     { "cue": "between", "pulse": ["cd", "od"] }
+    ]
+   }
+  },
+  {
+   "say": "Now one side, and the angle at each end. Draw two straight lines. They cross at one point. Angle, side, angle.",
+   "visual": {
+    "type": "lesson",
+    "card": "1 side + 2 angles",
+    "objects": [
+     { "id": "fill3", "type": "poly", "points": [[-3.2, "b"], [3.2, "b"], [-1.2, "b+3.4641"]], "fill": "softgreen", "color": "green", "width": 5, "z": -1, "cue": "point" },
+     { "id": "cb", "type": "arc", "x": 3.2, "y": -4.2, "r": 1.1, "from": 141.7868, "to": 180, "color": "purple", "width": 9, "cue": "each" },
+     { "id": "ra", "type": "line", "x1": -3.2, "y1": -4.2, "x2": "-3.2+4.6*r*cos(60)", "y2": "-4.2+4.6*r*sin(60)", "color": "ink", "width": 8, "cue": "Draw", "enter": "pop" },
+     { "id": "rb", "type": "line", "x1": 3.2, "y1": -4.2, "x2": "3.2-6.3*r*cos(38.2132)", "y2": "-4.2+6.3*r*sin(38.2132)", "color": "ink", "width": 8, "cue": "Draw", "enter": "pop" },
+     { "id": "tip", "type": "dot", "x": -1.2, "y": -0.7359, "r": 0.2, "color": "green", "stroke": "ink", "cue": "point" }
+    ],
+    "do": [
+     { "hide": ["fill2", "ac", "bc", "gl", "cd", "od"], "set": { "me.mood": "calm" } },
+     { "cue": "side", "pulse": ["l8"] },
+     { "cue": "Draw", "set": { "r": 1 }, "until": "cross" },
+     { "cue": "point", "set": { "me.mood": "happy" } },
+     { "cue": "Angle#2", "card": "[deepteal:A]" },
+     { "cue": "side#2", "card": "[deepteal:A][deepamber:S]", "pulse": ["l8"] },
+     { "cue": "angle#3", "card": "[deepteal:A][deepamber:S][purple:A] = angle, side, angle" }
+    ]
+   }
+  },
+  {
+   "say": "Are three angles enough? Watch. The angles stay the same, but the triangle grows. Same shape, different size. Not congruent!",
+   "visual": {
+    "type": "lesson",
+    "card": "3 angles?",
+    "objects": [
+     { "id": "grow", "type": "poly", "points": [[-3.2, -4.2], ["-3.2+6.4*k", -4.2], ["-3.2+2*k", "-4.2+3.4641*k"]], "fill": "white", "color": "ink", "width": 10 },
+     { "id": "ga", "type": "arc", "x": -3.2, "y": -4.2, "r": 0.55, "from": 0, "to": 60, "color": "teal", "width": 9 },
+     { "id": "gb", "type": "arc", "x": "-3.2+6.4*k", "y": -4.2, "r": 0.65, "from": 141.7868, "to": 180, "color": "purple", "width": 9 },
+     { "id": "gc", "type": "arc", "x": "-3.2+2*k", "y": "-4.2+3.4641*k", "r": 0.45, "from": 240, "to": 321.7868, "color": "grey", "width": 9 }
+    ],
+    "do": [
+     { "hide": ["fill3", "ab", "ca", "cb", "ra", "rb", "tip"], "set": { "m": 0.11, "me.mood": "think" }, "over": 0.6 },
+     { "cue": "angles#2", "pulse": ["ga", "gb", "gc"] },
+     { "cue": "but", "set": { "k": 1.05, "m": 4.27 }, "until": "grows" },
+     { "cue": "different", "set": { "k": 0.6, "m": 1.39 }, "over": 1 },
+     { "cue": "Not", "card": "3 angles: [coral:not enough]", "set": { "me.mood": "sad" }, "sfx": "impact" }
+    ]
+   }
+  },
+  {
+   "say": "Builders use this. Cut the same three lengths, and every roof frame matches.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "",
+    "objects": [
+     { "id": "frames", "type": "poly", "repeat": "floor(f+0.001)", "points": [["-3.6+0.7*i", "-1.5+0.5*i"], ["1.2+0.7*i", "-1.5+0.5*i"], ["-2.1+0.7*i", "1.098+0.5*i"]],"color": "brown", "width": 10 },
+     { "id": "wall", "type": "rect", "x": -1.2, "y": -3, "w": 4.8, "h": 3, "fill": "paper", "color": "ink" },
+     { "id": "door", "type": "rect", "x": -1.2, "y": -4.5, "w": 1.1, "h": 2, "align": "bottom", "fill": "brown", "color": "ink" },
+     { "id": "me", "type": "mascot", "x": "m", "y": -4.5, "mood": "happy" }
+    ],
+    "do": [
+     { "set": { "m": 2.4 }, "over": 0 },
+     { "cue": "Cut", "set": { "m": 3.4 }, "until": "lengths" },
+     { "cue": "three", "set": { "f": 4 }, "until": "matches", "ease": "linear" }
+    ]
+   }
+  },
+  {
+   "say": "Three sides. Two sides and the angle between. Two angles and the side between. Each one locks the triangle.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "s1", "type": "label", "x": -3, "y": 4, "text": "SSS", "color": "softcoral", "size": 0.95, "cue": "sides" },
+     { "id": "s2", "type": "label", "x": 0, "y": 4, "text": "SAS", "color": "softteal", "size": 0.95, "cue": "between" },
+     { "id": "s3", "type": "label", "x": 3, "y": 4, "text": "ASA", "color": "softpurple", "size": 0.95, "cue": "between#2" }
+    ],
+    "do": [
+     { "cue": "Each", "pulse": ["s1", "s2", "s3"] },
+     { "cue": "locks", "card": "[green:congruent] = exact copy", "pulse": ["me"] }
+    ]
+   }
+  }
+ ]
+}
