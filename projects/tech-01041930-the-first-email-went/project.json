@@ -132,6 +132,7 @@
       "visual": {
         "bgQuery": "person typing laptop",
         "cta": "Follow for the magic hiding in your everyday tech",
+        "hostClip": "assets/avatar-video/gemini/tech-01041930-the-first-email-went/outro.mp4",
         "title": "Small Experiments Connect The World",
         "type": "outro"
       }
