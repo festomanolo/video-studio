@@ -284,3 +284,43 @@
             ],
             "kind": "tent"
           },
+          {
+            "at": [
+              1.2,
+              -1.4
+            ],
+            "kind": "pine"
+          }
+        ],
+        "set": "camp",
+        "shots": [
+          {
+            "cam": "track",
+            "focus": "k"
+          },
+          {
+            "cam": "close",
+            "cue": "Kulik",
+            "focus": "k"
+          },
+          {
+            "cam": "medium",
+            "cue": "mwaka"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo fumbo lilipozaliwa. Kulik alikuta miti imelala, lakini hakukuwa na shimo lolote.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              0,
+              0
+            ],
+            "id": "k",
+            "look": "explorer",
