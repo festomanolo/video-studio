@@ -181,3 +181,39 @@
             "face": "mayor",
             "hold": "scroll",
             "id": "doc",
+            "look": "scholar"
+          }
+        ],
+        "props": [
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "medium"
+          },
+          {
+            "cam": "close",
+            "cue": "jukwaa",
+            "focus": "mayor"
+          },
+          {
+            "cam": "orbit",
+            "cue": "muziki"
+          }
+        ],
+        "time": "day",
