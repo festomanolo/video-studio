@@ -124,3 +124,22 @@
    }
   },
   {
+   "say": "Now slide them together. One wide capacitor! The plates add: six plus three is nine.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "hide": ["nA", "nB"] },
+     { "cue": "slide", "set": { "b": 1.7 }, "until": "together", "sfx": "swoosh-soft" },
+     { "cue": "wide", "set": { "me.mood": "wow" }, "pulse": ["me"] },
+     { "cue": "six", "card": "[deepteal:6 + 3]", "pulse": ["cA"] },
+     { "cue": "three", "pulse": ["cB"] },
+     { "cue": "nine", "card": "[deepteal:6 + 3 = 9 µF]" }
+    ],
+    "objects": [
+     { "id": "sum", "type": "label", "x": 0.35, "y": -1.7, "text": "9 µF", "color": "softteal", "size": 0.66, "cue": "nine" }
+    ]
+   }
+  },
+  {
+   "say": "This is called parallel. Capacitances add.",
