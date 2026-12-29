@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "b9ecc55b-f2eb-4860-9ff1-36c0df4c3674",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Yix1gnDT27.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798552562.11385,
+  "queuedAt": 1798552480.6674,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Miti milioni 80 ililala chini Siberia, lakini shimo la mgongano halikuonekana popote.\n\nMnamo Juni 1908, mlipuko mkubwa uliangusha msitu mzima karibu na Mto Podkamennaya Tunguska. Wataalamu wanasema jiwe la angani lililipuka hewani kabla halijagonga ardhi. Unadhani kingetokea nini kama mlipuko huo ungetokea juu ya jiji kubwa leo?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#Tunguska #historia #Tanzania #Siberia #sirizadunia\n\nCredits:\nmusic \"Suspenseful Strings Music 01\" by Magmi.Soundtracks (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/Magmi.Soundtracks/sounds/475737\nimage \"2008 Steinige-Tunguska\" by Cmbrenneisen58 (CC BY 3.0, https://creativecommons.org/licenses/by/3.0) https://commons.wikimedia.org/wiki/File:2008_Steinige-Tunguska.jpg\nimage \"1958 CPA 2196\" by Post of USSR (Public domain) https://commons.wikimedia.org/wiki/File:1958_CPA_2196.jpg\nimage \"Tunguska Ereignis-1\" by Leonid Kulik, the expedition to the Tunguska event (Public domain) https://commons.wikimedia.org/wiki/File:Tunguska_Ereignis-1.jpg\nimage \"Тунгус метеорит Топи Тунгуски до14сент1930 ВС1931\" by Не указан в первоисточнике, неизвестен. (Public domain) https://commons.wikimedia.org/wiki/File:%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81_%D0%BC%D0%B5%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D1%82_%D0%A2%D0%BE%D0%BF%D0%B8_%D0%A2%D1%83%D0%BD%D0%B3%D1%83%D1%81%D0%BA%D0%B8_%D0%B4%D0%BE14%D1%81%D0%B5%D0%BD%D1%821930_%D0%92%D0%A11931.JPG",
+      "channel": "the.citystreet",
+      "date": "2027-01-03T09:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "12:30 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmy8rrafg00069kj08i1eif5f"
+        }
+      ],
+      "scheduledAt": 1798552562.113813,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
