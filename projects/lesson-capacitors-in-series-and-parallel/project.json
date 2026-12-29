@@ -224,7 +224,7 @@
      { "cue": "series", "card": "series", "set": { "me.mood": "calm" } },
      { "cue": "volts", "card": "[deepamber:V = V_1 + V_2]", "pulse": ["vA", "vB"] },
      { "cue": "Q", "card": "  {Q/C} = {Q/C_1} + {Q/C_2}  " },
-     { "cue": "cancel", "card": "{1/C} = {1/C_1} + {1/C_2}", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+     { "cue": "cancel", "card": "  {1/C} = {1/C_1} + {1/C_2}  ", "set": { "me.mood": "happy" }, "pulse": ["me"] }
     ]
    }
   },
