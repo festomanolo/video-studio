@@ -65,7 +65,7 @@
      { "id": "tzerod", "type": "label", "style": "plain", "color": "ink", "size": 0.72, "x": "-1+(-0.5-k)*1.1", "y": 2.7, "text": "0", "opacity": "clamp(1-k,0,1)" },
      { "id": "tdigits", "type": "label", "style": "plain", "color": "ink", "size": 0.72, "repeat": 8, "x": "-1+(i+0.5-k)*1.1", "y": 2.7, "text": "{{if(mod(i,per)<0.5,da,db)}}", "opacity": "clamp((4.6-(-1+(i+0.5-k)*1.1))/0.6,0,1)*(1-if(i>k-0.5,clamp(c-(i-k),0,1),0))" },
      { "id": "tdot", "type": "dot", "x": -1, "y": 2.28, "r": 0.13, "color": "ink", "z": 6 },
-     { "id": "tmore", "type": "label", "style": "plain", "color": "ink", "size": 0.6, "x": 4.75, "y": 2.7, "text": "…", "opacity": "clamp(5-c,0,1)" },
+     { "id": "tmore", "type": "label", "style": "plain", "color": "ink", "size": 0.4, "x": 4.75, "y": 2.7, "text": "…", "opacity": "clamp(5-c,0,1)" },
      { "id": "barbg", "type": "rect", "align": "left", "x": -4.5, "y": -4.6, "w": 9, "h": 0.9, "fill": "white", "color": "ink", "width": 5 },
      { "id": "barfill", "type": "rect", "align": "left", "x": -4.5, "y": -4.6, "w": "9*val", "h": 0.9, "fill": "amber", "color": "ink", "width": 5 },
      { "id": "cuts", "type": "line", "repeat": "max(n-1,1)", "x1": "-4.5+9*(i+1)/n", "x2": "-4.5+9*(i+1)/n", "y1": -5.05, "y2": -4.15, "color": "ink", "width": 5, "opacity": "dv" },
