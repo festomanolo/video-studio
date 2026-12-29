@@ -164,6 +164,8 @@
     ],
     "ytTitle": "How Your Electric Kettle Knows When to Switch Off"
   },
+  "style": "tech",
+  "theme": "ember",
   "translations": {
     "sw": {
       "scenes": [
