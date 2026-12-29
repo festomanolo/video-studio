@@ -3153,6 +3153,7 @@
       "topic": "DART: the day humans moved an asteroid"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2027-01-02",
       "engine": "studio",
@@ -3161,11 +3162,14 @@
       "format": "how it works",
       "hook": "That sliding door noticed you before you touched anything.",
       "id": "c0158",
-      "interrupts": 1,
-      "job": "j1a2c03dff12",
+      "interrupts": 2,
+      "job": "j1a2c07b394b",
+      "makeTries": null,
+      "output": "projects/tech-01020730-how-an-automatic-door/out/tech-01020730-how-an-automatic-door.mp4",
       "planned": true,
       "project": "tech-01020730-how-an-automatic-door",
-      "resume": true,
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How an automatic door knows you are there"
