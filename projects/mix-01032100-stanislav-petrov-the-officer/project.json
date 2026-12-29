@@ -263,3 +263,41 @@
             "look": "scientist",
             "mood": "scared"
           }
+        ],
+        "era": "modern",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -0.9
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.0,
+              -0.9
+            ],
+            "kind": "computer",
+            "y": 0.85
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "petrov"
+          },
+          {
+            "cam": "close",
+            "cue": "called",
+            "do": {
+              "petrov": "talk"
+            },
+            "focus": "petrov"
+          },
+          {
+            "cam": "extreme",
+            "cue": "system",
+            "focus": "tech"
+          }
