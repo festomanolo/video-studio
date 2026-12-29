@@ -100,3 +100,21 @@
           },
           {
             "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "fyp",
+            "value": "fyp"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "1582: The Year Ten Days Went Missing #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
