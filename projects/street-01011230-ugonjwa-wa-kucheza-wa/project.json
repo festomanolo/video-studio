@@ -291,3 +291,39 @@
             "hold": "scroll",
             "id": "doc",
             "look": "scholar"
+          }
+        ],
+        "photo": {
+          "caption": "Mchoro: ndani ya kanisa kuu la Strasbourg, 1617",
+          "commons": "File:Interior of Strasbourg Cathedral.jpg",
+          "cue": "mahubiri"
+        },
+        "props": [
+          {
+            "at": [
+              0.5,
+              -0.2
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.5,
+              -0.2
+            ],
+            "kind": "books",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.9,
+              -0.2
+            ],
+            "kind": "candles",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "insert",
