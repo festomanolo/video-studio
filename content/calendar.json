@@ -3227,6 +3227,8 @@
     {
       "channel": "tech",
       "date": "2027-01-03",
+      "engine": "studio",
+      "error": null,
       "facts": "The Hubble Space Telescope was launched in April 1990. Its first pictures were blurry because its main mirror had been shaped very slightly wrong: too flat at the edge by about 2 millionths of a metre, roughly one fiftieth of the width of a human hair. In December 1993 astronauts visited it and fitted correcting optics, a bit like glasses. After that the pictures were sharp and Hubble went on to make famous discoveries. Inspiring idea: a mistake is not the end if you work to fix it.",
       "format": "history of tech",
       "hook": "A giant space telescope was launched with blurry eyesight.",
