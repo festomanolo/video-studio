@@ -9,3 +9,15 @@
   "mode": "trend",
   "music": {
     "query": "playful upbeat lofi",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "hold": 0.5,
+      "say": "My alarm clock and I have a very toxic relationship.",
+      "visual": {
+        "bgQuery": "alarm clock bed",
+        "emoji": "⏰",
+        "text": "My alarm clock & I...",
+        "type": "hook"
+      }
