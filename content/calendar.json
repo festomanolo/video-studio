@@ -3480,6 +3480,8 @@
       "hook": "A pilot once dropped sweets to children on tiny parachutes.",
       "id": "c0173",
       "job": "j1a2c18e033a",
+      "makeTries": null,
+      "output": "projects/mix-01022100-the-candy-bomber-sweets/out/mix-01022100-the-candy-bomber-sweets.mp4",
       "planned": true,
       "project": "mix-01022100-the-candy-bomber-sweets",
       "slot": "21:00",
