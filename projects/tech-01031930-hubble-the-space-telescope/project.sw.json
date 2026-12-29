@@ -65,3 +65,71 @@
     },
     {
       "say": "Disemba mwaka tisini na tatu, wanaanga waliifuata na kuifungia lenzi za kurekebisha, kama miwani.",
+      "visual": {
+        "bgQuery": "astronaut spacewalk",
+        "nodes": [
+          {
+            "cue": "wanaanga",
+            "id": "astronauts",
+            "label": "Wanaanga",
+            "sub": "walifika Disemba 1993"
+          },
+          {
+            "cue": "lenzi",
+            "id": "optics",
+            "label": "Lenzi Za Kurekebisha",
+            "sub": "ziliwekwa kama miwani"
+          },
+          {
+            "cue": "miwani",
+            "id": "focus",
+            "label": "Picha Safi",
+            "sub": "mwanga ulilenga sawa"
+          }
+        ],
+        "title": "Miwani Ya Angani",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Baada ya hapo picha zikawa safi, na Hubble ikafanya ugunduzi mkubwa maarufu.",
+      "visual": {
+        "kicker": "BAADA YA MAREKEBISHO",
+        "preset": "orbit",
+        "subtitle": "Kutoka ukungu hadi ugunduzi maarufu",
+        "title": "Picha Safi",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Kosa si mwisho ukiamua kulirekebisha. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "deep space galaxy",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Kosa Si Mwisho Ukirekebisha",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kioo cha Hubble kilikosewa kwa sehemu moja ya hamsini tu ya unywele.\nWanaanga walipanda mwaka tisini na tatu na kuifungia miwani ya angani.\nNi kosa gani kubwa ulilowahi kuligeuza kuwa ushindi?",
+    "hashtags": [
+      "#hubble",
+      "#angani",
+      "#historiayateknolojia",
+      "#teknolojia",
+      "#sayansi"
+    ],
+    "hook": "Darubini kubwa ya angani ilirushwa ikiwa na ukungu. Walirekebishaje tatizo hilo huko angani?"
+  },
+  "style": "cinematic",
+  "theme": "night",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.17,
+    "timesteps": 10
+  }
+}
