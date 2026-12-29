@@ -1,0 +1,88 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01032030-mjusi-mkubwa-wa-tendaguru",
+  "mode": "trend",
+  "music": {
+    "query": "id:0fe24229-118d-4e24-8c46-97f2c0841756",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Mnyama mkubwa kuliko nyumba ya ghorofa tatu alitoka Lindi. Leo yuko Berlin.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.8,
+              0
+            ],
+            "face": "skull",
+            "id": "g",
+            "look": "gentleman"
+          }
+        ],
+        "era": "modern",
+        "label": "Berlin, Ujerumani",
+        "props": [
+          {
+            "at": [
+              0.4,
+              -0.8
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.4,
+              -0.8
+            ],
+            "kind": "skull",
+            "size": 1.6,
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "skull",
+            "shake": true
+          },
+          {
+            "cam": "push",
+            "cue": "nyumba",
+            "focus": "g"
+          },
+          {
+            "cam": "wide",
+            "cue": "Berlin"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Si hadithi ya kubuni. Ni mifupa ya kweli ya dinosaria aliyeishi zamani sana.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "rock",
+            "id": "e",
+            "look": "elder"
+          },
+          {
