@@ -97,5 +97,13 @@
           },
           {
             "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "irishhistory",
+            "value": "irishhistory"
+          },
+          {
+            "label": "shorts",
   "status": "retry"
 }
