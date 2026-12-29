@@ -34,3 +34,21 @@
     "q": "A 2 µF and an 8 µF capacitor are uncharged, then joined in series to a battery. Which one gets more volts?",
     "options": ["The 8 µF", "Both the same", "The 2 µF"],
     "answer": 2,
+    "why": "Both hold the same charge, and V = Q ÷ C, so the smaller capacitance gets the bigger voltage."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Here are two capacitors, six and three. Side by side, they act like nine. In one line, only two! Why?",
+   "visual": {
+    "type": "lesson",
+    "room": "lab",
+    "card": "6 µF and 3 µF",
+    "vars": { "m": 0, "b": 3, "q": 0, "s": 0 },
+    "do": [
+     { "cue": "six", "pulse": ["cA"] },
+     { "cue": "three", "pulse": ["cB"] },
+     { "cue": "nine", "card": "side by side: [deepteal:9 µF]", "pulse": ["cA", "cB"] },
+     { "cue": "line", "set": { "m": 1 }, "over": 1.2, "sfx": "swoosh-soft" },
+     { "cue": "two#2", "card": "in one line: [deepteal:2 µF]", "set": { "me.mood": "wow" }, "pulse": ["me"] },
