@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "8c62f0dd-2a69-4d0b-803e-98b45b31c460",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/hnub02GYvN.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "2c8f3b58-dd9e-45ca-9c60-d1767e984cac",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/55oCXab32l.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798502594.646375,
+  "queuedAt": 1798502496.792111,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "One New Year's Eve, the world feared its own computers. Why did almost nothing break at midnight?\n\nOlder programs stored 1999 as just 99, so 00 looked like 1900. Programmers worldwide quietly repaired the code before midnight. Do you remember where you were on New Year's Eve 1999?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#y2k #millenniumbug #techhistory #coding #EverydayTechMagic\n\nCredits:\nimage \"Bratislava New Year Fireworks\" by Ondrejk (Public domain) https://commons.wikimedia.org/wiki/File:Bratislava_New_Year_Fireworks.jpg\nimage \"Date stamp 2025-04-17\" by Asanagi (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Date_stamp_2025-04-17.jpg\nimage \"Polytechnical Museum digital clock 20150214 164229\" by Svetlov Artem (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Polytechnical_Museum_digital_clock_20150214_164229.JPG\nimage \"Doomsday clock - January, 2025 (1.483 minutes or 89 seconds)\" by Vietnamese Editor (Public domain) https://commons.wikimedia.org/wiki/File:Doomsday_clock_-_January,_2025_(1.483_minutes_or_89_seconds).png\nimage \"Server Room (22397102849)\" by Carl Lender from Sunrise, USA (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Server_Room_(22397102849).jpg\nimage \"Hacker typing on a Linux laptop full of stickers\" by User:Kowalski7cc (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Hacker_typing_on_a_Linux_laptop_full_of_stickers.jpg",
+      "channel": "_festomanolo",
+      "date": "2026-12-31T16:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmy7y0be2000htlv7fqo6dwjg"
+        }
+      ],
+      "scheduledAt": 1798502594.645867,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
