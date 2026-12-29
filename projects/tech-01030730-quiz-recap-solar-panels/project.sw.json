@@ -77,3 +77,12 @@
           "Fuwele ndogo",
           "Tone la maji",
           "Gololi ya chuma",
+          "Koni ya karatasi"
+        ],
+        "question": "Nini hutikisika ndani ya saa ya quartz kutunza muda?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Swali la mwisho: William Kamkwamba alijenga mtambo wake wa upepo katika nchi gani?",
+      "visual": {
