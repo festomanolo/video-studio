@@ -243,3 +243,44 @@
       "say": "Msafara wa kwanza wa Leonid Kulik ulifika mwaka elfu moja mia tisa ishirini na saba.",
       "visual": {
         "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.5,
+              0
+            ],
+            "hold": "map",
+            "id": "k",
+            "look": "explorer",
+            "to": [
+              0.2,
+              0
+            ]
+          },
+          {
+            "act": "point",
+            "at": [
+              0.8,
+              0.3
+            ],
+            "face": "k",
+            "id": "s1",
+            "look": "scientist"
+          }
+        ],
+        "era": "modern",
+        "label": "Leonid Kulik · 1927",
+        "photo": {
+          "caption": "Mchoro: Stempu ya Leonid Kulik, 1958",
+          "commons": "File:1958 CPA 2196.jpg",
+          "cue": "Leonid",
+          "secs": 3.0
+        },
+        "props": [
+          {
+            "at": [
+              -1.5,
+              -1.3
+            ],
+            "kind": "tent"
+          },
