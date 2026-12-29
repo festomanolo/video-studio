@@ -1,0 +1,108 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "f309fc40-aa81-46a8-bb39-1623df32bc69",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/vz4Lbnm7ow.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "ed342d6a-3a4a-4d77-bdb0-2a0c5784558e",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/PQrscM4jT0.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798509321.682667,
+  "queuedAt": 1798509250.223003,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "My New Year's resolutions lasted almost as long as the countdown.\n\nFresh year, same cozy habits: snoozed alarms, crowded drawers, and celebratory takeout. Which resolution is already testing your patience?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#newyearsresolutions #newyearjokes #relatablehumor #resolutions #funnyshorts\n\nCredits:\nimage \"The Dollar Alarm Clock (poem)\" by John Healy (Public domain) https://commons.wikimedia.org/wiki/File:The_Dollar_Alarm_Clock_(poem).jpg\nimage \"Cup of coffee in Café Butter - Prenzlauer Berg, Berlin\" by Edward (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Cup_of_coffee_in_Caf%C3%A9_Butter_-_Prenzlauer_Berg,_Berlin.jpg\nimage \"Stack of multicolored books on a table\" by Alexander Grey (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Stack_of_multicolored_books_on_a_table.jpg\nimage \"GX-257 - Wooden desk drawer reveals organized stationery notebooks cables and small items beneath a green-trimmed tabletop\" by Palm Beach Police Department (Public domain) https://commons.wikimedia.org/wiki/File:GX-257_-_Wooden_desk_drawer_reveals_organized_stationery_notebooks_cables_and_small_items_beneath_a_green-trimmed_tabletop.jpg\nimage \"Fresh vegetables are being chopped for a hearty stew in a cozy kitchen\" by Shixart1985 (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Fresh_vegetables_are_being_chopped_for_a_hearty_stew_in_a_cozy_kitchen.jpg\nimage \"Black smartphone in hand (Unsplash)\" by Dennis Cortés cortes (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Black_smartphone_in_hand_(Unsplash).jpg",
+      "channel": "florah_vista",
+      "date": "2027-01-01T09:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "12:00 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmy820ht9000mtlv75yqrpl3c"
+        }
+      ],
+      "scheduledAt": 1798509321.422629,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Kind, relatable jokes about waking up early, saving money, reading more, and tidying up. Share this with a friend who already snoozed their alarm, and watch our other quick comedy shorts next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#newyearsresolutions #newyearjokes #relatablehumor #resolutions #funnyshorts #Shorts\n\nCredits:\nimage \"The Dollar Alarm Clock (poem)\" by John Healy (Public domain) https://commons.wikimedia.org/wiki/File:The_Dollar_Alarm_Clock_(poem).jpg\nimage \"Cup of coffee in Café Butter - Prenzlauer Berg, Berlin\" by Edward (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Cup_of_coffee_in_Caf%C3%A9_Butter_-_Prenzlauer_Berg,_Berlin.jpg\nimage \"Stack of multicolored books on a table\" by Alexander Grey (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Stack_of_multicolored_books_on_a_table.jpg\nimage \"GX-257 - Wooden desk drawer reveals organized stationery notebooks cables and small items beneath a green-trimmed tabletop\" by Palm Beach Police Department (Public domain) https://commons.wikimedia.org/wiki/File:GX-257_-_Wooden_desk_drawer_reveals_organized_stationery_notebooks_cables_and_small_items_beneath_a_green-trimmed_tabletop.jpg\nimage \"Fresh vegetables are being chopped for a hearty stew in a cozy kitchen\" by Shixart1985 (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Fresh_vegetables_are_being_chopped_for_a_hearty_stew_in_a_cozy_kitchen.jpg\nimage \"Black smartphone in hand (Unsplash)\" by Dennis Cortés cortes (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Black_smartphone_in_hand_(Unsplash).jpg",
+      "channel": "@the-templars",
+      "date": "2027-01-01T09:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "12:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmy820i2s000ntlv7eyu6ic0t"
+        }
+      ],
+      "scheduledAt": 1798509321.682608,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "new years resolutions",
+            "value": "new years resolutions"
+          },
+          {
+            "label": "new year jokes",
+            "value": "new year jokes"
+          },
+          {
+            "label": "relatable comedy",
+            "value": "relatable comedy"
+          },
+          {
+            "label": "clean humor",
+            "value": "clean humor"
+          },
+          {
+            "label": "short jokes",
+            "value": "short jokes"
+          },
+          {
+            "label": "newyearsresolutions",
+            "value": "newyearsresolutions"
+          },
+          {
+            "label": "newyearjokes",
+            "value": "newyearjokes"
+          },
+          {
+            "label": "relatablehumor",
+            "value": "relatablehumor"
+          },
+          {
+            "label": "resolutions",
+            "value": "resolutions"
+          },
+          {
+            "label": "funnyshorts",
+            "value": "funnyshorts"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Why New Year's Resolutions Barely Survive Day One #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
