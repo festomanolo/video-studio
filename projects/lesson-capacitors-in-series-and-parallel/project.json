@@ -179,3 +179,21 @@
      { "cue": "Both", "pulse": ["cA", "cB"] },
      { "cue": "same", "card": "same [coral:charge] on both", "set": { "me.mood": "happy" }, "pulse": ["sAp", "sAn", "sBp", "sBn"] }
     ],
+    "objects": [
+     { "id": "segB", "type": "rect", "x": 4.35, "y": -2.4, "w": 0.6, "h": "1.6*s", "align": "bottom", "r": 0, "fill": "amber" },
+     { "id": "segA", "type": "rect", "x": 4.35, "y": "-2.4+1.6*s", "w": 0.6, "h": "0.8*s", "align": "bottom", "r": 0, "fill": "softamber" }
+    ]
+   }
+  },
+  {
+   "say": "That puts two volts on the big one, and four on the small one. Two plus four is six.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "hide": ["isle"] },
+     { "cue": "two", "card": "[deepamber:2 V]" },
+     { "cue": "four", "card": "[deepamber:2 V + 4 V]" },
+     { "cue": "six", "card": "[deepamber:2 V + 4 V = 6 V]", "pulse": ["segA", "segB", "read"] },
+     { "cue": "big", "pulse": ["cA"] },
+     { "cue": "small", "pulse": ["cB"] }
