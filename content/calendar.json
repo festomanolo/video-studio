@@ -3353,6 +3353,8 @@
       "hook": "My resolution is to stop putting things off. Starting next week.",
       "id": "c0170",
       "job": "j1a2bf43a9cf",
+      "makeTries": null,
+      "output": "projects/mix-01011200-jokes-about-new-year/out/mix-01011200-jokes-about-new-year.mp4",
       "planned": true,
       "project": "mix-01011200-jokes-about-new-year",
       "slot": "12:00",
