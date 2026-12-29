@@ -99,5 +99,88 @@
             "label": "NASA DART",
             "value": "NASA DART"
           },
-  "status": "pending"
+          {
+            "label": "William Kamkwamba",
+            "value": "William Kamkwamba"
+          },
+          {
+            "label": "techquiz",
+            "value": "techquiz"
+          },
+          {
+            "label": "everydaytech",
+            "value": "everydaytech"
+          },
+          {
+            "label": "solarpower",
+            "value": "solarpower"
+          },
+          {
+            "label": "spacefacts",
+            "value": "spacefacts"
+          },
+          {
+            "label": "sciencequiz",
+            "value": "sciencequiz"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "5 Everyday Tech Questions: Can You Score 5/5? #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless-sw": {
+      "caption": "Maswali matano ya teknolojia ya wiki hii—utapata mangapi?\n\nKuanzia mwanga wa jua hadi anga za mbali, teknolojia ina maajabu mengi. Jipime kwenye maswali yote matano kabla muda haujaisha. Umepata mangapi kati ya matano?\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#maswaliyateknolojia #teknolojia #sayansi #nishatiyajua #anga #Shorts\n\nCredits:\nmusic \"Wah Wah Wah Wah\" by percypersimmon (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/percypersimmon/sounds/156592\nimage \"NGC 2040\" by ESA/Hubble, NASA and D. A Gouliermis. Acknowledgement: Flickr user Eedresha Sturdivant (BY 3.0, https://creativecommons.org/licenses/by/3.0/) https://commons.wikimedia.org/w/index.php?curid=19111771",
+      "channel": "@the-templars",
+      "date": "2027-01-03T04:30:00Z",
+      "id": "youtube-faceless-sw",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "07:30 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmy90wv9z000b9kj07ytc8hnu"
+        }
+      ],
+      "scheduledAt": 1798567938.788394,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "maswaliyateknolojia",
+            "value": "maswaliyateknolojia"
+          },
+          {
+            "label": "teknolojia",
+            "value": "teknolojia"
+          },
+          {
+            "label": "sayansi",
+            "value": "sayansi"
+          },
+          {
+            "label": "nishatiyajua",
+            "value": "nishatiyajua"
+          },
+          {
+            "label": "anga",
+            "value": "anga"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Maswali matano ya teknolojia ya wiki hii—utapata mangapi? #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
 }
