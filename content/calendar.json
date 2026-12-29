@@ -3484,6 +3484,8 @@
       "output": "projects/mix-01022100-the-candy-bomber-sweets/out/mix-01022100-the-candy-bomber-sweets.mp4",
       "planned": true,
       "project": "mix-01022100-the-candy-bomber-sweets",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "The Candy Bomber: sweets falling over Berlin"
