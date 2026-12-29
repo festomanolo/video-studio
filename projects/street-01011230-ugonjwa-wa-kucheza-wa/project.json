@@ -1,0 +1,36 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01011230-ugonjwa-wa-kucheza-wa",
+  "mode": "trend",
+  "music": {
+    "query": "id:b22c3e69-5781-4abd-b2de-4a529b2e6aa2",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Kwa nini mji huu uliwaambia wagonjwa waendelee kucheza?",
+      "visual": {
+        "cast": [
+          {
+            "act": "dance",
+            "at": [
+              0,
+              0
+            ],
+            "id": "frau",
+            "look": "woman",
+            "mood": "scared"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 24,
+          "mood": "scared"
