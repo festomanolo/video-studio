@@ -120,3 +120,44 @@
       }
     },
     {
+      "say": "Turudi nyuma, mwaka elfu moja mia tisa na nane, asubuhi ya tarehe thelathini Juni.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.6,
+              0.2
+            ],
+            "hold": "axe",
+            "id": "w",
+            "look": "worker"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "w",
+            "id": "m",
+            "look": "man"
+          }
+        ],
+        "era": "modern",
+        "label": "30 Juni 1908 · Podkamennaya Tunguska",
+        "props": [
+          {
+            "at": [
+              -1.4,
+              -1.2
+            ],
+            "kind": "tent"
+          },
+          {
+            "at": [
+              1.3,
+              -1.5
+            ],
+            "kind": "pine"
+          }
