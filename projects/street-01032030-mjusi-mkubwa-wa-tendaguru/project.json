@@ -263,3 +263,92 @@
           {
             "cam": "wide"
           },
+          {
+            "cam": "insert",
+            "cue": "ukakuta",
+            "focus": "rock",
+            "shake": true
+          },
+          {
+            "cam": "close",
+            "cue": "wakubwa",
+            "focus": "w2"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Zaidi ya tani mia mbili za mifupa zilibebwa na wapagazi wa Kiafrika hadi bandarini.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.8,
+              0.2
+            ],
+            "face": "right",
+            "hold": "bag",
+            "id": "p1",
+            "look": "worker",
+            "to": [
+              0.3,
+              0.2
+            ]
+          },
+          {
+            "act": "point",
+            "at": [
+              0.9,
+              0.4
+            ],
+            "face": "right",
+            "id": "p2",
+            "look": "trader"
+          }
+        ],
+        "crowd": {
+          "act": "walk",
+          "count": 28,
+          "face": "right",
+          "hold": "bag",
+          "holdShare": 0.8,
+          "look": "worker"
+        },
+        "label": "Safari ya Bandarini",
+        "photo": {
+          "caption": "Picha: Boheti bin Amrani huko Tendaguru",
+          "commons": "File:Tendaguru Tendaguru1.jpg",
+          "cue": "mifupa"
+        },
+        "props": [
+          {
+            "at": [
+              1.8,
+              -2.5
+            ],
+            "kind": "dhow"
+          },
+          {
+            "at": [
+              -0.2,
+              -0.6
+            ],
+            "kind": "crate"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "track",
+            "focus": "p1"
+          },
+          {
+            "cam": "crane",
+            "cue": "wapagazi"
+          },
+          {
+            "cam": "wide",
+            "cue": "bandarini"
