@@ -35,3 +35,40 @@
         "props": [
           {
             "at": [
+              0,
+              -2.2
+            ],
+            "kind": "ship"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "ship",
+            "shake": true
+          },
+          {
+            "cam": "extreme",
+            "cue": "kivita",
+            "focus": "cap"
+          },
+          {
+            "cam": "wide",
+            "cue": "Rufiji"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Katikati ya mikoko minene, meli nzima ya kivita ilitoweka machoni pa maadui.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.4,
+              0
+            ],
