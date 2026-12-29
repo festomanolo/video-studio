@@ -223,7 +223,7 @@
    }
   },
   {
-   "say": "Share one mango between three friends. The calculator gives an endless decimal. The fraction is exact: one third.",
+   "say": "Share one mango between three friends. Dividing gives an endless decimal. The fraction is exact: one third.",
    "visual": {
     "type": "lesson",
     "clear": true,
