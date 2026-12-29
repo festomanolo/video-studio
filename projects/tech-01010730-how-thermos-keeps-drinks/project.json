@@ -1,0 +1,328 @@
+{
+  "caption": "The secret inside a thermos is almost nothing at all. #thermos #everydayscience #physics #howitworks",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01010730-how-thermos-keeps-drinks",
+  "mode": "explainer",
+  "music": {
+    "query": "warm acoustic minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The secret inside a thermos is almost nothing at all.",
+      "visual": {
+        "bgQuery": "thermos flask",
+        "kicker": "EVERYDAY PHYSICS",
+        "subtitle": "The power of empty space",
+        "title": "How A Thermos Works",
+        "type": "title"
+      }
+    },
+    {
+      "say": "A vacuum flask has two walls with the air removed from the space between them.",
+      "visual": {
+        "bgQuery": "metal bottle",
+        "nodes": [
+          {
+            "cue": "two",
+            "id": "inner",
+            "label": "Inner Wall",
+            "sub": "holds your drink"
+          },
+          {
+            "cue": "air",
+            "id": "gap",
+            "label": "Empty Gap",
+            "sub": "air removed"
+          },
+          {
+            "cue": "between",
+            "id": "outer",
+            "label": "Outer Wall",
+            "sub": "keeps it sealed"
+          }
+        ],
+        "title": "Two Walls, Empty Space",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Heat travels easily through touching things and moving air; empty space blocks most of that.",
+      "visual": {
+        "bgQuery": "hot tea cup",
+        "items": [
+          {
+            "cue": "touching",
+            "icon": "🔥",
+            "text": "Heat moves by touching"
+          },
+          {
+            "cue": "moving",
+            "icon": "💨",
+            "text": "Heat rides moving air"
+          },
+          {
+            "cue": "blocks",
+            "icon": "🛡️",
+            "text": "Empty gap blocks most"
+          }
+        ],
+        "title": "Why Heat Gets Blocked",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Some heat still crosses as invisible radiation, so shiny walls bounce it back like a mirror.",
+      "visual": {
+        "kicker": "RADIATION SHIELD",
+        "preset": "orbit",
+        "subtitle": "Bouncing invisible heat back inside",
+        "title": "Shiny Mirror Walls",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Even with sealed walls, heat escapes upward, so the tight lid stops warm vapour escaping.",
+      "visual": {
+        "bgQuery": "steaming coffee mug",
+        "items": [
+          {
+            "cue": "upward",
+            "icon": "⬆️",
+            "text": "Heat rises to the top"
+          },
+          {
+            "cue": "lid",
+            "icon": "🔒",
+            "text": "Tight lid seals it in"
+          },
+          {
+            "cue": "vapour",
+            "icon": "♨️",
+            "text": "Stops warm vapour escaping"
+          }
+        ],
+        "title": "The Lid Traps Vapour",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Scottish scientist James Dewar invented this vacuum flask back in 1892.",
+      "visual": {
+        "bgQuery": "vintage glass flask",
+        "label": "vacuum flask invented",
+        "sub": "Scottish scientist James Dewar",
+        "type": "stat",
+        "value": "1892"
+      }
+    },
+    {
+      "say": "It keeps cold drinks cold the same way, though drinks still slowly change temperature.",
+      "visual": {
+        "bgQuery": "iced drink glass",
+        "items": [
+          {
+            "cue": "keeps",
+            "icon": "☕",
+            "text": "Keeps hot drinks hot"
+          },
+          {
+            "cue": "cold",
+            "icon": "🧊",
+            "text": "Keeps cold drinks cold"
+          },
+          {
+            "cue": "slowly",
+            "icon": "⏳",
+            "text": "Still changes slowly"
+          }
+        ],
+        "title": "Hot Or Cold",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Empty space works harder than you think. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "insulated water bottle",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Empty Space Works Hard",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Two walls, zero air between them, and shiny surfaces inside.\nEmpty space blocks heat from escaping, keeping hot drinks hot and cold drinks cold.\nWhat everyday object's hidden science surprises you most?",
+    "card": {
+      "bottom": "Empty space and shiny walls trap heat inside your drink.",
+      "top": "The secret inside a thermos is almost nothing"
+    },
+    "hashtags": [
+      "#thermos",
+      "#everydayscience",
+      "#physics",
+      "#howitworks",
+      "#techhistory"
+    ],
+    "hook": "The secret inside a thermos is almost nothing at all. How does nothing keep tea hot?",
+    "ytDescription": "A thermos relies on two walls with the air removed between them, shiny mirror-like surfaces, and a tight lid to slow down heat transfer. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "how a thermos works",
+      "vacuum flask",
+      "James Dewar",
+      "everyday physics",
+      "how it works",
+      "heat transfer"
+    ],
+    "ytTitle": "How A Thermos Keeps Drinks Hot Using Almost Nothing"
+  },
+  "style": "tech",
+  "theme": "ember",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Siri iliyo ndani ya themosi si kitu chochote kabisa.",
+          "visual": {
+            "kicker": "FIZIKIA YA KILA SIKU",
+            "subtitle": "Nguvu ya nafasi tupu",
+            "title": "Jinsi Themosi Inavyofanya Kazi"
+          }
+        },
+        {
+          "say": "Chupa hii ina kuta mbili na hewa imeondolewa kwenye nafasi iliyopo katikati.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "kuta",
+                "id": "inner",
+                "label": "Ukuta Wa Ndani",
+                "sub": "unashikilia kinywaji"
+              },
+              {
+                "cue": "hewa",
+                "id": "gap",
+                "label": "Nafasi Tupu",
+                "sub": "hewa imeondolewa"
+              },
+              {
+                "cue": "katikati",
+                "id": "outer",
+                "label": "Ukuta Wa Nje",
+                "sub": "unafunga vizuri"
+              }
+            ],
+            "title": "Kuta Mbili, Nafasi Tupu"
+          }
+        },
+        {
+          "say": "Joto husafiri kirahisi kupitia vitu vinavyogusana na hewa inayosogea, hivyo uwazi huzuia mengi.",
+          "visual": {
+            "items": [
+              {
+                "cue": "vinavyogusana",
+                "icon": "🔥",
+                "text": "Joto hupita kwa kugusana"
+              },
+              {
+                "cue": "hewa",
+                "icon": "💨",
+                "text": "Joto hufuata hewa inayosogea"
+              },
+              {
+                "cue": "uwazi",
+                "icon": "🛡️",
+                "text": "Uwazi huzuia joto jingi"
+              }
+            ],
+            "title": "Kwa Nini Joto Hushindwa"
+          }
+        },
+        {
+          "say": "Joto jingine huvuka kama miale isiyoonekana, hivyo kuta zinazong'aa hulirudisha ndani kama kioo.",
+          "visual": {
+            "kicker": "KINGA YA MIALE",
+            "subtitle": "Zinarudisha joto lisiloonekana ndani",
+            "title": "Kuta Zinazong'aa Kama Kioo"
+          }
+        },
+        {
+          "say": "Hata kuta zikifungwa, joto hupanda juu, hivyo mfuniko mkali huzuia mvuke wa moto kutoka.",
+          "visual": {
+            "items": [
+              {
+                "cue": "juu",
+                "icon": "⬆️",
+                "text": "Joto hupanda kuelekea juu"
+              },
+              {
+                "cue": "mfuniko",
+                "icon": "🔒",
+                "text": "Mfuniko unafunga kwa nguvu"
+              },
+              {
+                "cue": "mvuke",
+                "icon": "♨️",
+                "text": "Huzuia mvuke wa moto"
+              }
+            ],
+            "title": "Mfuniko Unazuia Mvuke"
+          }
+        },
+        {
+          "say": "Mwanasayansi wa Uskoti James Dewar alivumbua chupa hii mwaka elfu moja mia nane tisini na mbili.",
+          "visual": {
+            "label": "chupa ya ombwe ilivumbuliwa",
+            "sub": "Mwanasayansi wa Uskoti James Dewar"
+          }
+        },
+        {
+          "say": "Huweka vinywaji baridi vikiwa baridi vilevile, ingawa joto lake bado hubadilika taratibu sana.",
+          "visual": {
+            "items": [
+              {
+                "cue": "vinywaji",
+                "icon": "☕",
+                "text": "Huweka moto ubaki moto"
+              },
+              {
+                "cue": "baridi",
+                "icon": "🧊",
+                "text": "Huweka baridi ibaki baridi"
+              },
+              {
+                "cue": "taratibu",
+                "icon": "⏳",
+                "text": "Bado hubadilika taratibu"
+              }
+            ],
+            "title": "Moto Au Baridi"
+          }
+        },
+        {
+          "say": "Nafasi tupu inafanya kazi kubwa kuliko unavyodhani. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Nafasi Tupu Inafanya Kazi Kubwa"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Kuta mbili zisizo na hewa katikati, na kuta zinazong'aa ndani.\nNafasi tupu huzuia joto kutoroka, ikitunza vinywaji vya moto na baridi.\nNi kifaa gani cha kila siku unachotaka kujua siri yake?",
+        "hashtags": [
+          "#themosi",
+          "#sayansi",
+          "#fizikia",
+          "#teknolojia",
+          "#maajabu"
+        ],
+        "hook": "Siri iliyo ndani ya themosi si kitu chochote kabisa. Uwazi unatunzaje joto?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
