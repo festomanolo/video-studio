@@ -72,3 +72,40 @@
               -0.4,
               0
             ],
+            "face": "right",
+            "id": "cap",
+            "look": "captain"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.2
+            ],
+            "face": "cap",
+            "id": "sai",
+            "look": "sailor"
+          }
+        ],
+        "photo": {
+          "caption": "Picha: Msitu wa mikoko katika delta ya Rufiji, 1904",
+          "commons": "File:WOHLTMANN(1904) p093 Stämmiger Mangrovenwald im Rufiji-Delta.jpg",
+          "cue": "mikoko"
+        },
+        "props": [
+          {
+            "at": [
+              0.2,
+              -2.5
+            ],
+            "kind": "ship"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "close",
+            "cue": "ilitoweka",
