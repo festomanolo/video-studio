@@ -143,3 +143,21 @@
   },
   {
    "say": "This is called parallel. Capacitances add.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "parallel", "card": "parallel", "set": { "me.mood": "happy" } },
+     { "cue": "add", "card": "[deepteal:C = C_1 + C_2]", "pulse": ["sum", "me"] }
+    ]
+   }
+  },
+  {
+   "say": "Now empty them, and join them in one line. Look, the middle part has no wire to the battery!",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "do": [
+     { "hide": ["sum"] },
+     { "cue": "empty", "set": { "q": 0 }, "over": 0.8 },
+     { "cue": "join", "set": { "b": 3, "m": 1 }, "until": "line", "sfx": "swoosh-soft" },
+     { "cue": "Look", "set": { "me.mood": "think" } },
