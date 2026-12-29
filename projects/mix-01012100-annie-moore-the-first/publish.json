@@ -105,5 +105,13 @@
           },
           {
             "label": "shorts",
-  "status": "retry"
+            "value": "shorts"
+          }
+        ],
+        "title": "The First Immigrant at Ellis Island: Annie Moore, 1892 #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
 }
