@@ -71,3 +71,39 @@
             "look": "woman",
             "mood": "sad"
           },
+          {
+            "act": "think",
+            "at": [
+              1.1,
+              -0.6
+            ],
+            "face": "frau",
+            "id": "w",
+            "look": "man"
+          }
+        ],
+        "label": "Strasbourg, Julai 1518",
+        "photo": {
+          "caption": "Mchoro: tukio la 1518, uliochorwa baadaye, 1893",
+          "commons": "File:Danse Saint Guy 1518 Charles Spindler.jpg",
+          "cue": "kucheza"
+        },
+        "set": "street",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "Strasbourg",
+            "focus": "frau"
+          },
+          {
+            "cam": "low",
+            "cue": "barabarani",
+            "focus": "frau"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
