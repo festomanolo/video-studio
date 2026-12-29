@@ -15,7 +15,7 @@
   "subject": "Mathematics",
   "level": "Form 1",
   "topic": "Recurring decimals to fractions",
-  "summary": "Slide a copy of the decimal until the endless tails match, then subtract: the tails vanish and a fraction is left.",
+  "summary": "Slide a copy of the decimal until the endless tails match, then subtract: the tails vanish and you can write the exact fraction.",
   "facts": [
    "abs(1/3-0.333333333) < 0.00000001",
    "10-1 == 9",
