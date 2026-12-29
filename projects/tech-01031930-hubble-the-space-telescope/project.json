@@ -13,6 +13,7 @@
       "say": "A giant space telescope was launched with blurry eyesight.",
       "visual": {
         "bgQuery": "Hubble Space Telescope",
+        "hostClip": "assets/avatar-video/gemini/tech-01031930-hubble-the-space-telescope/hook.mp4",
         "kicker": "HUBBLE SPACE TELESCOPE",
         "title": "Blurry Eyesight",
         "type": "title"
