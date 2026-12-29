@@ -152,7 +152,7 @@
       "#physics",
       "#engineering"
     ],
-    "ytTitle": "How Your Electric Kettle Knows When to Switch Off",
+    "hook": "Your kettle has no computer chip, so how does it always know when to switch off?",
     "ytDescription": "An electric kettle has no computer chip, yet it shuts off at the exact right moment using steam and two bonded metals. Watch next: more magic hiding in your everyday tech.",
     "ytTags": [
       "electric kettle",
@@ -162,10 +162,7 @@
       "Peter Hobbs",
       "everyday tech"
     ],
-    "card": {
-      "top": "Your kettle has no chip, yet it knows when to stop",
-      "bottom": "Steam bends two bonded metals to flick the power switch off."
-    }
+    "ytTitle": "How Your Electric Kettle Knows When to Switch Off"
   },
   "translations": {
     "sw": {
