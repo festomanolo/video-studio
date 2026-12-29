@@ -3209,6 +3209,7 @@
       "format": "quiz recap",
       "hook": "Five questions from this week. Can you get them all?",
       "id": "c0160",
+      "job": "j1a2c18fda7a",
       "mode": "trend",
       "planned": true,
       "slot": "07:30",
