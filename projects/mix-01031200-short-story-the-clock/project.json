@@ -1,0 +1,179 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "Some things aren't broken, they're kind. Would you leave the clock late or set it on time? #shortstory #wholesomestory #kindness #storytime #hiddenhistory",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01031200-short-story-the-clock",
+  "mode": "trend",
+  "music": {
+    "query": "warm acoustic piano",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "The station clock was always late, and nobody would fix it.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.5,
+              0.1
+            ],
+            "hold": "hammer",
+            "id": "worker",
+            "look": "worker",
+            "mood": "calm"
+          },
+          {
+            "act": "talk",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "worker",
+            "id": "guide",
+            "look": "traveller"
+          }
+        ],
+        "era": "modern",
+        "label": "The Station Clock",
+        "props": [
+          {
+            "at": [
+              0,
+              -3.5
+            ],
+            "id": "clocktower",
+            "kind": "tower"
+          },
+          {
+            "at": [
+              0,
+              -3.2
+            ],
+            "id": "gears",
+            "kind": "gears",
+            "y": 2.2
+          }
+        ],
+        "set": "gate",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "clock",
+            "focus": "clocktower"
+          },
+          {
+            "cam": "close",
+            "cue": "nobody",
+            "focus": "worker"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "A new worker arrived at the tiny station and spotted the problem right away.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.8,
+              0.1
+            ],
+            "hold": "hammer",
+            "id": "worker",
+            "look": "worker",
+            "mood": "happy",
+            "to": [
+              0.1,
+              0.1
+            ]
+          }
+        ],
+        "era": "modern",
+        "label": "A new worker",
+        "props": [
+          {
+            "at": [
+              0.5,
+              -1.5
+            ],
+            "id": "clockgears",
+            "kind": "gears",
+            "y": 1.5
+          },
+          {
+            "at": [
+              0.5,
+              -1.5
+            ],
+            "id": "table",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.5,
+              -1.5
+            ],
+            "id": "lantern",
+            "kind": "lantern",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "tiny",
+            "do": {
+              "worker": "point"
+            },
+            "focus": "worker"
+          },
+          {
+            "cam": "insert",
+            "cue": "problem",
+            "focus": "clockgears"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "It ran five minutes behind, so they grabbed their tools to set it right.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              0,
+              0.1
+            ],
+            "hold": "hammer",
+            "id": "worker",
+            "look": "worker",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "props": [
+          {
+            "at": [
+              0,
+              -1.2
+            ],
+            "id": "gears",
