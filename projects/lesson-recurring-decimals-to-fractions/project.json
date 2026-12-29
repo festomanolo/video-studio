@@ -103,3 +103,21 @@
   {
    "say": "Multiply the top one by ten. Every digit slides one place to the left.",
    "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "ten", "set": { "tname.text": "10x" }, "pulse": ["tname"], "card": "[deepteal:10x] = ?" },
+     { "cue": "slides", "set": { "k": 1 }, "until": "place", "sfx": "swoosh-air" },
+     { "cue": "left", "card": "[deepteal:10x] = 3.333…", "set": { "me.mood": "happy" } }
+    ]
+   }
+  },
+  {
+   "say": "Look after the point. The two tails match! So subtract, and the endless part is gone.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "match", "type": "rect", "cue": "tails", "x": 1.75, "y": 1.85, "w": 5.7, "h": 2.95, "r": 0.2, "fill": "none", "color": "green", "width": 9, "z": 8 },
+     { "id": "minus", "type": "label", "cue": "subtract", "style": "plain", "color": "ink", "size": 0.9, "x": -3, "y": 1, "text": "−" },
+     { "id": "sumline", "type": "line", "cue": "subtract", "x1": -4.8, "x2": 4.5, "y1": 0.12, "y2": 0.12, "color": "ink", "width": 7 }
+    ],
+    "do": [
