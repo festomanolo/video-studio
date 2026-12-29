@@ -2905,9 +2905,13 @@
       "format": "maajabu ya Afrika",
       "hook": "Walisema Waafrika hawawezi kujenga hii. Walikuwa wanadanganya.",
       "id": "c0145",
+      "interrupts": 3,
+      "job": "j1a2c12264cc",
       "notes": "The outsider story is a debunked myth: say so plainly.",
+      "project": "street-01022030-great-zimbabwe-na-uongo",
+      "resume": true,
       "slot": "20:30",
-      "status": "planned",
+      "status": "making",
       "topic": "Great Zimbabwe na uongo wa wakoloni"
     },
     {
