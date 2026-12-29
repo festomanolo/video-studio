@@ -46,8 +46,6 @@
     {
       "say": "Inside that base, the steam hits two different metals bonded together as a bimetallic strip.",
       "visual": {
-        "type": "diagram",
-        "title": "Inside The Base",
         "bgQuery": "metal strip",
         "nodes": [
           {
