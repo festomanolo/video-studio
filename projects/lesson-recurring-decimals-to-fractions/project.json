@@ -191,3 +191,21 @@
      { "cue": "No", "pulse": ["bad"], "set": { "me.mood": "sad" }, "card": "[coral:no match]" }
     ]
    }
+  },
+  {
+   "say": "Two digits repeat, so slide two places. That means times one hundred. Now they match!",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "match", "type": "rect", "cue": "match", "x": 1.75, "y": 1.85, "w": 5.7, "h": 2.95, "r": 0.2, "fill": "none", "color": "green", "width": 9, "z": 8 }
+    ],
+    "do": [
+     { "cue": "Two", "hide": ["bad"], "card": "27 repeats: 2 digits" },
+     { "cue": "slide", "set": { "k": 2, "me.mood": "calm" }, "until": "places", "sfx": "swoosh-air" },
+     { "cue": "slide", "set": { "tname.text": "100x" } },
+     { "cue": "hundred", "pulse": ["tname"], "card": "[deepteal:100x] = 27.2727…" },
+     { "cue": "match", "set": { "me.mood": "happy" } }
+    ]
+   }
+  },
+  {
