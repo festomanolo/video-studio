@@ -4278,6 +4278,7 @@
       "id": "c0232",
       "job": "j1a2c3ad55ec",
       "planned": true,
+      "project": "mix-01041200-jokes-about-sleep-alarm",
       "slot": "12:00",
       "status": "planned",
       "topic": "Jokes about sleep, alarm clocks and Mondays"
