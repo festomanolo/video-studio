@@ -33,3 +33,20 @@
    {
     "q": "Write 0.555… as a fraction.",
     "options": ["5/10", "5/9", "5/99"],
+    "answer": 1,
+    "why": "10x − x = 9x, and 5.555… − 0.555… = 5. So 9x = 5 and x = 5/9."
+   },
+   {
+    "q": "x = 0.4545… What is the smallest number to multiply x by, so that the tails match?",
+    "options": ["10", "100", "1000"],
+    "answer": 1,
+    "why": "Two digits repeat (45), so slide two places: 100x = 45.4545…"
+   },
+   {
+    "q": "Write 0.1212… as a fraction in its lowest terms.",
+    "options": ["4/33", "12/100", "4/3"],
+    "answer": 0,
+    "why": "99x = 12, so x = 12/99. Divide top and bottom by 3 to get 4/33."
+   }
+  ]
+ },
