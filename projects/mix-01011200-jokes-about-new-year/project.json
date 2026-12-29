@@ -86,3 +86,14 @@
       "hold": 0.6,
       "say": "Which resolution already slipped for you? Share this with a friend, because...",
       "visual": {
+        "bgQuery": "sparklers celebration",
+        "cta": "Comment yours & send to a friend 👇",
+        "title": "WHICH ONE SLIPPED?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Fresh year, same cozy habits: snoozed alarms, crowded drawers, and celebratory takeout.\nWhich resolution is already testing your patience?",
+    "hashtags": [
+      "#newyearsresolutions",
