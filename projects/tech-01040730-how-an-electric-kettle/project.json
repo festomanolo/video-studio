@@ -84,8 +84,6 @@
     {
       "say": "When heated, one metal expands more, so the strip suddenly bends and flicks the switch off.",
       "visual": {
-        "type": "diagram",
-        "title": "The Sudden Click",
         "bgQuery": "light switch",
         "nodes": [
           {
@@ -106,7 +104,9 @@
             "label": "Power Off",
             "sub": "flicks with a click"
           }
-        ]
+        ],
+        "title": "The Sudden Click",
+        "type": "diagram"
       }
     },
     {
