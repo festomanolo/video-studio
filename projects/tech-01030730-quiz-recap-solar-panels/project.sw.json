@@ -15,3 +15,12 @@
       "visual": {
         "bgQuery": "glowing neon grid",
         "emoji": "🧠",
+        "text": "Maswali 5. Utayapata Yote?",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Swali la kwanza: paneli ya jua hubadilisha nini kuwa umeme wa nyumbani?",
+      "visual": {
+        "answer": 1,
+        "bgQuery": "solar panel roof",
