@@ -474,3 +474,40 @@
             "cue": "nifollow",
             "do": {
               "s": "wave"
+            }
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mwanamke mmoja alianza kucheza barabarani Strasbourg, kisha wengine wakajiunga naye.\nViongozi wakaajiri wapiga muziki, halafu wakapiga marufuku ngoma hadharani.\nUnadhani ni hofu na njaa, au ugonjwa usiojulikana?",
+    "hashtags": [
+      "#historia",
+      "#Tanzania",
+      "#Strasbourg",
+      "#sirizadunia",
+      "#simulizi"
+    ],
+    "hook": "Kwa nini mji mmoja mwaka 1518 uliwaambia wagonjwa waendelee kucheza?",
+    "ytDescription": "Julai mwaka 1518 mjini Strasbourg, Frau Troffea alianza kucheza barabarani na wengi wakajiunga naye. Kumbukumbu za mji zinaeleza yaliyotokea, na wataalamu bado wanajadili chanzo chake. Nifollow upate simulizi nyingine za siri za dunia.",
+    "ytTags": [
+      "ugonjwa wa kucheza 1518",
+      "Strasbourg 1518",
+      "Frau Troffea",
+      "historia ya dunia",
+      "siri za dunia",
+      "historia kwa Kiswahili"
+    ],
+    "ytTitle": "Ugonjwa wa Kucheza wa 1518: Mji Uliopiga Marufuku Muziki"
+  },
+  "style": "editorial",
+  "theme": "charcoal",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street"
+  }
+}
