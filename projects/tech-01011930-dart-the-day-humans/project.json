@@ -13,6 +13,7 @@
       "say": "Humans have already pushed an asteroid into a new path.",
       "visual": {
         "bgQuery": "asteroid space",
+        "hostClip": "assets/avatar-video/gemini/tech-01011930-dart-the-day-humans/hook.mp4",
         "kicker": "PLANETARY DEFENSE",
         "title": "The Day Humans Moved An Asteroid",
         "type": "title"
