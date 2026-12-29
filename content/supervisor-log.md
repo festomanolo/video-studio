@@ -38,3 +38,4 @@
 - **healthy**: Calendar production has 0 failed items, 161 `ready`, 1 actively `making`, and 96 `planned`.
 - **fixed**: Scheduling `RETRY` for `mix-01012100-annie-moore-the-first`, which is stuck on `retry` (`attempts: 0`) after an earlier `Connection refused (os error 61)` on `127.0.0.1:3000/public/v1/integrations` while AutoPost is now reachable.
 - **needs a human**: One `planned` item in [calendar.json](file:///Volumes/MacX/projects/video-studio/content/calendar.json#L1358-L1376) is dated before today (`2026-12-29`): `c0070` (`2026-12-12`, "Why dark mode saves battery on some phones", `tries: 1`), still waiting behind upcoming slots — trigger it manually in the GUI or mark it `skipped`.
+  - RETRY mix-01012100-annie-moore-the-first: done
