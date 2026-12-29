@@ -1,0 +1,154 @@
+{
+  "caption": "One New Year's Eve, the world feared its own computers. #y2k #millenniumbug #techhistory #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-12311930-y2k-the-new-year-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient cinematic tension",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Usiku mmoja wa mwaka mpya, dunia nzima iliogopa kompyuta zake yenyewe.",
+      "visual": {
+        "bgQuery": "New Year fireworks",
+        "kicker": "TATIZO LA Y2K",
+        "title": "Kompyuta Zilipoogopwa Usiku Wa Mwaka Mpya",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Programu za zamani ziliokoa nafasi kwa kuandika mwaka kwa tarakimu mbili, tisini na tisa.",
+      "visual": {
+        "bgQuery": "vintage computer",
+        "label": "tarakimu mbili kwa mwaka",
+        "sub": "Programu za zamani zilihifadhi kumbukumbu hivi",
+        "type": "stat",
+        "value": "99"
+      }
+    },
+    {
+      "say": "Kama muhuri wa tarehe wa gurudumu mbili, sifuri sifuri ingeweza kusomeka elfu moja mia tisa.",
+      "visual": {
+        "bgQuery": "date stamp",
+        "nodes": [
+          {
+            "cue": "muhuri",
+            "id": "y99",
+            "label": "Mwaka 99",
+            "sub": "unasomeka 1999"
+          },
+          {
+            "cue": "sifuri",
+            "id": "y00",
+            "label": "Mwaka 00",
+            "sub": "unafika saa sita usiku"
+          },
+          {
+            "cue": "kusomeka",
+            "id": "err",
+            "label": "Inasoma 1900",
+            "sub": "tarehe zinaharibika"
+          }
+        ],
+        "title": "Tarakimu Mbili Zinavyochanganya Saa",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Watu walikiita tatizo la milenia, wakihofia tarehe muhimu zingeshindwa kufanya kazi.",
+      "visual": {
+        "bgQuery": "digital clock",
+        "items": [
+          {
+            "cue": "walikiita",
+            "text": "Pia iliitwa Y2K bug"
+          },
+          {
+            "cue": "tarehe",
+            "text": "Tarehe zingeweza kurudi nyuma"
+          },
+          {
+            "cue": "kazi",
+            "text": "Usiku wa mwaka mpya"
+          }
+        ],
+        "title": "Hofu Ya Tatizo La Milenia",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Miaka iliyotangulia, wataalamu wa programu duniani kote walikagua na kurekebisha msimbo mwingi wa zamani.",
+      "visual": {
+        "kicker": "USHIRIKIANO KIMYA KIMYA",
+        "preset": "globe",
+        "subtitle": "Kukagua mifumo duniani kote kabla ya saa sita",
+        "title": "Wataalamu Walirekebisha Msimbo",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Saa sita usiku tarehe thelathini na moja Desemba, kasoro ndogo zilitokea, bila janga kubwa.",
+      "visual": {
+        "bgQuery": "midnight clock",
+        "label": "31 Desemba saa sita usiku",
+        "sub": "Kasoro chache ndogo, lakini hakuna janga la dunia",
+        "type": "stat",
+        "value": "1999"
+      }
+    },
+    {
+      "say": "Ukubwa wa hatari bado unabishaniwa, ila wataalamu wengi wanaamini marekebisho hayo yalizuia matatizo.",
+      "visual": {
+        "bgQuery": "server room",
+        "items": [
+          {
+            "cue": "unabishaniwa",
+            "text": "Ukubwa wa hatari bado unabishaniwa"
+          },
+          {
+            "cue": "wataalamu",
+            "text": "Wataalamu wengi wanasifu marekebisho"
+          },
+          {
+            "cue": "marekebisho",
+            "text": "Matatizo yalitatuliwa kabla ya usiku"
+          }
+        ],
+        "title": "Kwa Nini Mambo Yalienda Sawa",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Tatizo likitatuliwa mapema kimya kimya, huonekana hakijatokea. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "person typing laptop",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Hakuna Kilichoharibika Kwa Sababu Ilitatuliwa",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Programu za zamani ziliandika 1999 kama 99, hivyo 00 ilionekana kama 1900.\nWataalamu duniani kote walirekebisha msimbo kabla ya saa sita usiku.\nWewe unakumbuka wapi ulipokuwa usiku wa mwaka mpya 1999?",
+    "hashtags": [
+      "#y2k",
+      "#historiayateknolojia",
+      "#teknolojia",
+      "#kompyuta",
+      "#programu"
+    ],
+    "hook": "Usiku mmoja wa mwaka mpya, dunia iliogopa kompyuta zake. Kwa nini karibu hakuna kilichoharibika?"
+  },
+  "style": "cinematic",
+  "theme": "night",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
