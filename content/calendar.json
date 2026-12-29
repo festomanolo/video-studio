@@ -4287,6 +4287,8 @@
       "hook": "My alarm clock and I have a very toxic relationship.",
       "id": "c0232",
       "job": "j1a2c3ad55ec",
+      "makeTries": null,
+      "output": "projects/mix-01041200-jokes-about-sleep-alarm/out/mix-01041200-jokes-about-sleep-alarm.mp4",
       "planned": true,
       "project": "mix-01041200-jokes-about-sleep-alarm",
       "slot": "12:00",
