@@ -125,3 +125,24 @@
     "hook": "Five tech questions from this week—how many can you get right?",
     "ytDescription": "Test your knowledge with five quick questions on solar panels, the first webcam, NASA's DART mission, quartz watches, and William Kamkwamba's windmill. Watch next: more magic hiding in your everyday tech.",
     "ytTags": [
+      "tech quiz",
+      "everyday tech",
+      "solar panels",
+      "first webcam",
+      "NASA DART",
+      "William Kamkwamba"
+    ],
+    "ytTitle": "5 Everyday Tech Questions: Can You Score 5/5?"
+  },
+  "style": "bold",
+  "theme": "aurora",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Maswali matano ya wiki hii. Je, unaweza kuyajibu yote?",
+          "visual": {
+            "text": "Maswali 5. Utayapata Yote?"
+          }
+        },
+        {
