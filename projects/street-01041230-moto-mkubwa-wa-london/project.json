@@ -431,3 +431,39 @@
             "face": "g",
             "id": "m",
             "look": "merchant",
+            "mood": "calm"
+          }
+        ],
+        "label": "Kanuni mpya na bima",
+        "photo": {
+          "caption": "Picha: Mnara wa kumbukumbu ya moto wa London",
+          "commons": "File:Monument to the Great Fire of London 2026-09-22.jpg",
+          "cue": "mpya"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "kind": "map",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "close",
+            "cue": "mpya",
+            "focus": "g"
+          },
