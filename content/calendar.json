@@ -3357,6 +3357,8 @@
       "output": "projects/mix-01011200-jokes-about-new-year/out/mix-01011200-jokes-about-new-year.mp4",
       "planned": true,
       "project": "mix-01011200-jokes-about-new-year",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Jokes about New Year's resolutions"
