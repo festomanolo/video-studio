@@ -1,0 +1,120 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "fd55186e-ee40-4d6d-b5f0-ec7aae73de1d",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/bvo05dR39R.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "e88700e8-6e62-4af4-af56-48f108fbd3e6",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/IFQO8Aha8J.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798572321.584086,
+  "queuedAt": 1798572221.664669,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "In 1983, a warning screen claimed nuclear missiles were on the way. One officer doubted it.\n\nOn 26 September 1983, Soviet officer Stanislav Petrov was on duty when the system reported a launch. He judged it a false alarm, and sunlight on high clouds had fooled the satellites. Would you trust the machine or your own judgement?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#stanislavpetrov #coldwar #hiddenhistory #history #gps",
+      "channel": "florah_vista",
+      "date": "2027-01-03T18:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "21:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmy93isl5000d9kj0fzl0jzxo"
+        }
+      ],
+      "scheduledAt": 1798572321.056205,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "On 26 September 1983, Stanislav Petrov reported a system fault instead of a nuclear attack when satellites were fooled by sunlight on high clouds. Follow for more Hidden History.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#stanislavpetrov #coldwar #hiddenhistory #history #gps #Shorts",
+      "channel": "@the-templars",
+      "date": "2027-01-03T18:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "21:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmy93it1u000e9kj0mhiuj1tu"
+        }
+      ],
+      "scheduledAt": 1798572321.583996,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "stanislav petrov",
+            "value": "stanislav petrov"
+          },
+          {
+            "label": "cold war",
+            "value": "cold war"
+          },
+          {
+            "label": "1983",
+            "value": "1983"
+          },
+          {
+            "label": "false alarm",
+            "value": "false alarm"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "soviet union",
+            "value": "soviet union"
+          },
+          {
+            "label": "nuclear warning",
+            "value": "nuclear warning"
+          },
+          {
+            "label": "stanislavpetrov",
+            "value": "stanislavpetrov"
+          },
+          {
+            "label": "coldwar",
+            "value": "coldwar"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "history",
+            "value": "history"
+          },
+          {
+            "label": "gps",
+            "value": "gps"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "The Officer Who Doubted a Nuclear Alarm: Stanislav Petrov, 1983 #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
