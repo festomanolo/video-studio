@@ -488,3 +488,44 @@
           {
             "cam": "pull",
             "cue": "mbali"
+          },
+          {
+            "cam": "wide",
+            "cue": "hakuna"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Kama ingetokea juu ya jiji leo, mji ungesalimika au ungetoweka? Andika, kisha nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "ms",
+            "look": "msimulizi",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "walk",
+          "count": 16
+        },
+        "era": "modern",
+        "set": "street",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "ms"
+          },
+          {
+            "cam": "close",
+            "cue": "jiji",
+            "focus": "ms"
