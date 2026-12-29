@@ -146,3 +146,24 @@
           }
         },
         {
+          "say": "Swali la kwanza: paneli ya jua hubadilisha nini kuwa umeme wa nyumbani?",
+          "visual": {
+            "options": [
+              "Sauti",
+              "Mwanga",
+              "Mvua",
+              "Harufu"
+            ],
+            "question": "Paneli ya jua hubadilisha nini kuwa umeme?"
+          }
+        },
+        {
+          "say": "Swali la pili: webcam ya kwanza kabisa ilikuwa ikiangalia kitu gani?",
+          "visual": {
+            "options": [
+              "Tangi la samaki",
+              "Mnara wa saa",
+              "Birika la kahawa",
+              "Kiota cha ndege"
+            ],
+            "question": "Webcam ya kwanza iliangalia nini?"
