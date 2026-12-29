@@ -121,3 +121,20 @@
      { "id": "sumline", "type": "line", "cue": "subtract", "x1": -4.8, "x2": 4.5, "y1": 0.12, "y2": 0.12, "color": "ink", "width": 7 }
     ],
     "do": [
+     { "cue": "point", "pulse": ["tdot", "bdot"] },
+     { "cue": "subtract", "hide": ["match"], "card": "[deepteal:10x − x]" },
+     { "cue": "endless", "set": { "c": 6 }, "until": "gone", "ease": "linear", "sfx": "swoosh-soft" }
+    ]
+   }
+  },
+  {
+   "say": "Ten x, take away one x, is nine x. And only three is left.",
+   "visual": {
+    "type": "lesson",
+    "objects": [
+     { "id": "nx", "type": "label", "cue": "nine", "x": -4.2, "y": -0.7, "text": "9x", "color": "softteal", "size": 0.65 },
+     { "id": "res", "type": "label", "cue": "three", "x": "-1-per*0.55", "y": -0.7, "text": "3", "color": "amber", "size": 0.95 }
+    ],
+    "do": [
+     { "cue": "Ten", "pulse": ["tname"] },
+     { "cue": "one", "pulse": ["bname"] },
