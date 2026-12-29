@@ -3235,6 +3235,7 @@
       "id": "c0161",
       "job": "j1a2c1c61801",
       "planned": true,
+      "project": "tech-01031930-hubble-the-space-telescope",
       "slot": "19:30",
       "status": "planned",
       "topic": "Hubble: the space telescope that needed glasses"
