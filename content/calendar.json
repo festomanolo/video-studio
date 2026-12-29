@@ -4118,6 +4118,8 @@
     {
       "channel": "tech",
       "date": "2027-01-04",
+      "engine": "studio",
+      "error": null,
       "facts": "In 1971, programmer Ray Tomlinson was working at the engineering firm BBN in Cambridge, Massachusetts. He sent the first network email across ARPANET, an early forerunner of the internet, between two computers sitting side by side in the same room. He picked the at sign (@) from his keyboard to separate a person's name from the computer's name, because it was not used in people's names. Tomlinson later said he forgot the exact test text, likely random keyboard letters such as QWERTYUIOP. Inspiring idea: small experiments in one room can connect the whole planet.",
       "format": "history of tech",
       "hook": "The very first email only travelled a few feet.",
