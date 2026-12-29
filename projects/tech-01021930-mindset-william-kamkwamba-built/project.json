@@ -1,0 +1,299 @@
+{
+  "caption": "He had no school fees, so he built electricity from scrap. #williamkamkwamba #mindset #everydaytech #malawi",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01021930-mindset-william-kamkwamba-built",
+  "mode": "explainer",
+  "music": {
+    "query": "uplifting acoustic guitar",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "He had no school fees, so he built electricity from scrap.",
+      "visual": {
+        "bgQuery": "wooden windmill",
+        "hostClip": "assets/avatar-video/gemini/tech-01021930-mindset-william-kamkwamba-built/hook.mp4",
+        "kicker": "MINDSET",
+        "subtitle": "William Kamkwamba, Malawi",
+        "title": "Electricity From Scrap",
+        "type": "title"
+      }
+    },
+    {
+      "say": "During an early 2000s famine in Malawi, William Kamkwamba had to leave school.",
+      "visual": {
+        "bgQuery": "rural classroom",
+        "items": [
+          {
+            "cue": "famine",
+            "icon": "🌾",
+            "text": "Famine hit Malawi"
+          },
+          {
+            "cue": "Kamkwamba",
+            "icon": "👦",
+            "text": "William Kamkwamba"
+          },
+          {
+            "cue": "leave",
+            "icon": "🏫",
+            "text": "No school fees"
+          }
+        ],
+        "title": "A Hard Stop",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Instead of quitting, he read library books, including one called Using Energy.",
+      "visual": {
+        "bgQuery": "open library book",
+        "kicker": "SELF-TAUGHT",
+        "subtitle": "Free books at the local library",
+        "title": "Reading Using Energy",
+        "type": "title"
+      }
+    },
+    {
+      "say": "At 14, he turned bicycle parts and a tractor fan into a working windmill.",
+      "visual": {
+        "bgQuery": "bicycle wheel",
+        "label": "years old",
+        "sub": "Built a windmill from bicycle parts and a tractor fan",
+        "type": "stat",
+        "value": "14"
+      }
+    },
+    {
+      "say": "Think of it like a fan in reverse: wind spins blades to make power.",
+      "visual": {
+        "bgQuery": "metal fan blades",
+        "nodes": [
+          {
+            "cue": "wind",
+            "id": "wind",
+            "label": "Wind",
+            "sub": "pushes the blades"
+          },
+          {
+            "cue": "spins",
+            "id": "blades",
+            "label": "Tractor Fan",
+            "sub": "spins bicycle parts"
+          },
+          {
+            "cue": "power",
+            "id": "power",
+            "label": "Electricity",
+            "sub": "flows to the home"
+          }
+        ],
+        "title": "A Fan in Reverse",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "It powered lights in his family's home, and neighbours came to charge their phones.",
+      "visual": {
+        "bgQuery": "light bulb glowing",
+        "items": [
+          {
+            "cue": "lights",
+            "icon": "💡",
+            "text": "Lit his family's home"
+          },
+          {
+            "cue": "neighbours",
+            "icon": "🏘️",
+            "text": "Neighbours came over"
+          },
+          {
+            "cue": "phones",
+            "icon": "📱",
+            "text": "Charged their phones"
+          }
+        ],
+        "title": "Power for the Village",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "In 2014 he graduated from Dartmouth College, sharing The Boy Who Harnessed the Wind.",
+      "visual": {
+        "bgQuery": "university graduation",
+        "label": "graduated from Dartmouth College",
+        "sub": "United States • Story told in The Boy Who Harnessed the Wind",
+        "type": "stat",
+        "value": "2014"
+      }
+    },
+    {
+      "say": "Start with what you have, keep learning. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "person reading book",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "hostClip": "assets/avatar-video/gemini/tech-01021930-mindset-william-kamkwamba-built/outro.mp4",
+        "title": "Start With What You Have",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "William Kamkwamba read library books in Malawi and turned bicycle parts and a tractor fan into power.\nSoon it lit his family's home and charged neighbours' phones.\nWhat is the most resourceful thing you have ever built?",
+    "card": {
+      "bottom": "Start with what you have, keep learning, and build from there.",
+      "top": "He had no school fees, so he built electricity from scrap"
+    },
+    "hashtags": [
+      "#williamkamkwamba",
+      "#theboywhoharnessedthewind",
+      "#mindset",
+      "#everydaytech",
+      "#malawi"
+    ],
+    "hook": "He had no school fees, so he built electricity from scrap at 14. How did he do it?",
+    "ytDescription": "After leaving school during a famine in Malawi, 14-year-old William Kamkwamba learned from library books and built a windmill from scrap. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "William Kamkwamba",
+      "The Boy Who Harnessed the Wind",
+      "Malawi",
+      "windmill from scrap",
+      "mindset",
+      "everyday tech"
+    ],
+    "ytTitle": "He Built a Windmill From Scrap at 14 (William Kamkwamba)"
+  },
+  "style": "clean",
+  "theme": "forest",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Hakuwa na ada ya shule, akatengeneza umeme kwa vyuma chakavu.",
+          "visual": {
+            "kicker": "MTIZAMO",
+            "subtitle": "William Kamkwamba, Malawi",
+            "title": "Umeme Kutoka Vyuma Chakavu"
+          }
+        },
+        {
+          "say": "Wakati wa njaa miaka ya elfu mbili nchini Malawi, William Kamkwamba aliacha shule.",
+          "visual": {
+            "items": [
+              {
+                "cue": "njaa",
+                "icon": "🌾",
+                "text": "Njaa ilipiga Malawi"
+              },
+              {
+                "cue": "Kamkwamba",
+                "icon": "👦",
+                "text": "William Kamkwamba"
+              },
+              {
+                "cue": "aliacha",
+                "icon": "🏫",
+                "text": "Hakuna ada ya shule"
+              }
+            ],
+            "title": "Kikwazo Kikubwa"
+          }
+        },
+        {
+          "say": "Badala ya kukata tamaa, alisoma vitabu maktaba, kikiwemo cha Using Energy.",
+          "visual": {
+            "kicker": "KUJIFUNZA MWENYEWE",
+            "subtitle": "Vitabu vya bure maktaba",
+            "title": "Kusoma Using Energy"
+          }
+        },
+        {
+          "say": "Akiwa na miaka kumi na nne, alitengeneza kinu cha upepo kwa baiskeli na feni ya trekta.",
+          "visual": {
+            "label": "miaka kumi na nne",
+            "sub": "Alijenga kinu cha upepo kwa vifaa vya baiskeli na feni ya trekta"
+          }
+        },
+        {
+          "say": "Fikiria kama feni kinyume chake: upepo unazungusha mapanga na kutoa umeme.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "upepo",
+                "id": "wind",
+                "label": "Upepo",
+                "sub": "unasukuma mapanga"
+              },
+              {
+                "cue": "unazungusha",
+                "id": "blades",
+                "label": "Feni Ya Trekta",
+                "sub": "inazungusha vifaa vya baiskeli"
+              },
+              {
+                "cue": "umeme",
+                "id": "power",
+                "label": "Umeme",
+                "sub": "unaingia nyumbani"
+              }
+            ],
+            "title": "Feni Kinyume Chake"
+          }
+        },
+        {
+          "say": "Uliwasha taa nyumbani kwao, na majirani wakaja kuchaji simu zao.",
+          "visual": {
+            "items": [
+              {
+                "cue": "taa",
+                "icon": "💡",
+                "text": "Taa ziliwaka nyumbani"
+              },
+              {
+                "cue": "majirani",
+                "icon": "🏘️",
+                "text": "Majirani walifika"
+              },
+              {
+                "cue": "simu",
+                "icon": "📱",
+                "text": "Walichaji simu zao"
+              }
+            ],
+            "title": "Umeme Kwa Kijiji"
+          }
+        },
+        {
+          "say": "Mwaka elfu mbili kumi na nne alihitimu Dartmouth, akisimulia The Boy Who Harnessed the Wind.",
+          "visual": {
+            "label": "alihitimu Chuo Kikuu cha Dartmouth",
+            "sub": "Marekani • Hadithi kwenye kitabu cha The Boy Who Harnessed the Wind"
+          }
+        },
+        {
+          "say": "Anza na ulichonacho na endelea kujifunza. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Anza Na Ulichonacho"
+          }
+        }
+      ],
+      "social": {
+        "caption": "William Kamkwamba wa Malawi alisoma vitabu maktaba na kugeuza vifaa vya baiskeli na feni ya trekta kuwa kinu cha upepo.\nKikawasha taa nyumbani na kuchaji simu za majirani.\nUmewahi kutengeneza kitu gani kwa vifaa ulivyokuwa navyo?",
+        "hashtags": [
+          "#williamkamkwamba",
+          "#teknolojia",
+          "#ujuzi",
+          "#malawi",
+          "#mafanikio"
+        ],
+        "hook": "Hakuwa na ada ya shule, akatengeneza umeme kwa vyuma chakavu akiwa na miaka 14. Aliwezaje?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
