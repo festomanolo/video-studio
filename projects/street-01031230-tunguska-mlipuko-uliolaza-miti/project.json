@@ -529,3 +529,44 @@
             "cam": "close",
             "cue": "jiji",
             "focus": "ms"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mnamo Juni 1908, mlipuko mkubwa uliangusha msitu mzima karibu na Mto Podkamennaya Tunguska.\nWataalamu wanasema jiwe la angani lililipuka hewani kabla halijagonga ardhi.\nUnadhani kingetokea nini kama mlipuko huo ungetokea juu ya jiji kubwa leo?",
+    "hashtags": [
+      "#Tunguska",
+      "#historia",
+      "#Tanzania",
+      "#Siberia",
+      "#sirizadunia"
+    ],
+    "hook": "Miti milioni 80 ililala chini Siberia, lakini shimo la mgongano halikuonekana popote.",
+    "ytDescription": "Mnamo tarehe 30 Juni 1908, mlipuko wa ajabu karibu na Mto Podkamennaya Tunguska nchini Urusi uliangusha takriban miti milioni 80 bila kuacha shimo ardhini. Tazama simulizi nyingine za Siri za Dunia kwenye chaneli yetu.",
+    "ytTags": [
+      "Tunguska",
+      "historia ya dunia",
+      "siri za dunia",
+      "Siberia 1908",
+      "Leonid Kulik",
+      "mlipuko wa angani",
+      "Kiswahili"
+    ],
+    "ytTitle": "Tunguska 1908: Mlipuko Uliolaza Miti Milioni 80 Bila Shimo"
+  },
+  "style": "cinematic",
+  "theme": "forest",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street"
+  }
+}
