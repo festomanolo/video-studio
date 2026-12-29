@@ -142,3 +142,39 @@
               0.4
             ],
             "face": "w",
+            "id": "wm",
+            "look": "woman"
+          }
+        ],
+        "label": "Pudding Lane, 2 Septemba 1666",
+        "photo": {
+          "caption": "Picha: Mtaa wa Pudding Lane leo, London, 2006",
+          "commons": "File:Pudding Lane.png",
+          "cue": "Pudding"
+        },
+        "props": [
+          {
+            "at": [
+              -0.2,
+              -1.2
+            ],
+            "kind": "house"
+          },
+          {
+            "at": [
+              -0.2,
+              -0.5
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "duka",
+            "focus": "w"
+          },
