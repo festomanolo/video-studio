@@ -149,3 +149,41 @@
     {
       "say": "At a missile warning centre, the system claimed the United States had launched.",
       "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "id": "petrov",
+            "look": "soldier",
+            "mood": "calm"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "petrov",
+            "id": "tech",
+            "look": "scientist",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "Missile warning centre",
+        "props": [
+          {
+            "at": [
+              0.1,
+              -0.8
+            ],
+            "id": "computer",
+            "kind": "computer",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.1,
