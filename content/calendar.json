@@ -3244,6 +3244,8 @@
       "output": "projects/tech-01031930-hubble-the-space-telescope/out/tech-01031930-hubble-the-space-telescope.mp4",
       "planned": true,
       "project": "tech-01031930-hubble-the-space-telescope",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "Hubble: the space telescope that needed glasses"
