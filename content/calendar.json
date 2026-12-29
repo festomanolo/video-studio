@@ -3061,6 +3061,7 @@
       "hook": "One New Year's Eve, the world feared its own computers.",
       "id": "c0155",
       "job": "j1a2bec4a287",
+      "makeTries": null,
       "notes": "How serious the danger really was is still debated; say: many experts think the repair work is why so little went wrong. Give no cost figures.",
       "planned": true,
       "project": "tech-12311930-y2k-the-new-year",
