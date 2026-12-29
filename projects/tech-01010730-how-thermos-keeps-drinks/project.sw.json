@@ -115,3 +115,62 @@
         "sub": "Mwanasayansi wa Uskoti James Dewar",
         "type": "stat",
         "value": "1892"
+      }
+    },
+    {
+      "say": "Huweka vinywaji baridi vikiwa baridi vilevile, ingawa joto lake bado hubadilika taratibu sana.",
+      "visual": {
+        "bgQuery": "iced drink glass",
+        "items": [
+          {
+            "cue": "vinywaji",
+            "icon": "☕",
+            "text": "Huweka moto ubaki moto"
+          },
+          {
+            "cue": "baridi",
+            "icon": "🧊",
+            "text": "Huweka baridi ibaki baridi"
+          },
+          {
+            "cue": "taratibu",
+            "icon": "⏳",
+            "text": "Bado hubadilika taratibu"
+          }
+        ],
+        "title": "Moto Au Baridi",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Nafasi tupu inafanya kazi kubwa kuliko unavyodhani. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "insulated water bottle",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Nafasi Tupu Inafanya Kazi Kubwa",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kuta mbili zisizo na hewa katikati, na kuta zinazong'aa ndani.\nNafasi tupu huzuia joto kutoroka, ikitunza vinywaji vya moto na baridi.\nNi kifaa gani cha kila siku unachotaka kujua siri yake?",
+    "hashtags": [
+      "#themosi",
+      "#sayansi",
+      "#fizikia",
+      "#teknolojia",
+      "#maajabu"
+    ],
+    "hook": "Siri iliyo ndani ya themosi si kitu chochote kabisa. Uwazi unatunzaje joto?"
+  },
+  "style": "tech",
+  "theme": "ember",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.15,
+    "timesteps": 10
+  }
+}
