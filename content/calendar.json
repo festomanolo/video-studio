@@ -3194,7 +3194,8 @@
       "output": "projects/tech-01021930-mindset-william-kamkwamba-built/out/tech-01021930-mindset-william-kamkwamba-built.mp4",
       "planned": true,
       "project": "tech-01021930-mindset-william-kamkwamba-built",
-      "resume": true,
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "Mindset: William Kamkwamba built a windmill at 14"
