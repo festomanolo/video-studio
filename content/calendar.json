@@ -3516,6 +3516,8 @@
       "output": "projects/mix-01031200-short-story-the-clock/out/mix-01031200-short-story-the-clock.mp4",
       "planned": true,
       "project": "mix-01031200-short-story-the-clock",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Short story: the clock that was always five minutes late"
