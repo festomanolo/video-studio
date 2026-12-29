@@ -2836,6 +2836,8 @@
     {
       "channel": "street",
       "date": "2027-01-01",
+      "engine": "studio",
+      "error": null,
       "facts": "Hidden History: the Dancing Plague of 1518. Facts: in July 1518 in Strasbourg (then part of the Holy Roman Empire, today in France), a woman known as Frau Troffea began dancing in the street; over the following weeks many other people joined her; city leaders at first believed more dancing would cure it, so they set up a stage and hired musicians; later they banned public music and dancing and sent dancers to a shrine to pray for healing; city records, sermons and doctors' notes from the time describe the event. Tone: calm documentary narrator, myth-versus-fact structure.",
       "format": "siri za dunia",
       "hook": "Kwa nini mji huu uliwaambia wagonjwa waendelee kucheza?",
