@@ -250,3 +250,40 @@
             "focus": "m"
           },
           {
+            "cam": "low",
+            "cue": "kuwaka"
+          },
+          {
+            "cam": "wide",
+            "cue": "nne"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Ilipofika mwisho, takribani nyumba 13,000 zilikuwa zimeteketea na kuwa majivu.",
+      "visual": {
+        "label": "Takribani nyumba 13,000",
+        "props": [
+          {
+            "at": [
+              0,
+              0
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "city",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "top",
+            "cue": "13,000"
+          },
+          {
+            "cam": "pull",
