@@ -20,3 +20,14 @@
         "emoji": "⏰",
         "text": "STOP PUTTING THINGS OFF",
         "type": "hook"
+      }
+    },
+    {
+      "hold": 0.8,
+      "say": "I set my alarm for dawn, then thanked it kindly and went back to sleep.",
+      "visual": {
+        "imageQuery": "alarm clock bed",
+        "label": "WAKING EARLY",
+        "text": "Thanked the alarm and went back to sleep.",
+        "type": "fact"
+      }
