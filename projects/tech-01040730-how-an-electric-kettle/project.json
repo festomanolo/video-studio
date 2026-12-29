@@ -116,14 +116,13 @@
         "preset": "orbit",
         "subtitle": "Heat alone triggers the switch",
         "title": "That Crisp Click",
-        "subtitle": "Heat alone triggers the switch"
+        "type": "scene3d"
       }
     },
     {
       "say": "Bill Russell and Peter Hobbs introduced the first fully automatic electric kettle back in 1955.",
       "visual": {
-        "type": "stat",
-        "value": "1955",
+        "bgQuery": "vintage kettle",
         "label": "first fully automatic kettle",
         "sub": "Introduced by Bill Russell and Peter Hobbs",
         "bgQuery": "vintage kettle"
