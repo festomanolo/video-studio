@@ -2855,6 +2855,7 @@
       "topic": "Ugonjwa wa kucheza wa mwaka 1518"
     },
     {
+      "authFails": null,
       "channel": "street",
       "date": "2027-01-01",
       "engine": "studio",
