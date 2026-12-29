@@ -42,3 +42,11 @@
         "bgQuery": "coffee pot",
         "countdown": 3,
         "options": [
+          "Tangi la samaki",
+          "Mnara wa saa",
+          "Birika la kahawa",
+          "Kiota cha ndege"
+        ],
+        "question": "Webcam ya kwanza iliangalia nini?",
+        "type": "quiz"
+      }
