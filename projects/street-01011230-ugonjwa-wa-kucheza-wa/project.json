@@ -217,3 +217,40 @@
           }
         ],
         "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo walipobadili njia: wakapiga marufuku muziki hadharani, wakawapeleka wagonjwa kuomba hekaluni.",
+      "visual": {
+        "cast": [
+          {
+            "act": "pray",
+            "at": [
+              -0.7,
+              -0.2
+            ],
+            "face": "w",
+            "id": "b",
+            "look": "bishop"
+          },
+          {
+            "act": "kneel",
+            "at": [
+              0.7,
+              0.2
+            ],
+            "face": "b",
+            "id": "w",
+            "look": "woman",
+            "mood": "sad"
+          }
+        ],
+        "crowd": {
+          "act": "pray",
+          "count": 32,
+          "mood": "sad"
+        },
+        "label": "Strasbourg, 1518",
+        "photo": {
+          "caption": "Mchoro: hati ya mji wa Strasbourg kupiga marufuku ngoma, 1518",
