@@ -21,3 +21,14 @@
         "text": "My alarm clock & I...",
         "type": "hook"
       }
+    },
+    {
+      "hold": 0.8,
+      "say": "My snooze button is the only coworker who truly supports my morning decisions.",
+      "visual": {
+        "bgQuery": "bedroom morning",
+        "imageQuery": "alarm clock snooze",
+        "label": "SNOOZE BUTTON",
+        "text": "The only coworker who supports my morning decisions.",
+        "type": "fact"
+      }
