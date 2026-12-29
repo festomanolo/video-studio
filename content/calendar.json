@@ -3213,7 +3213,7 @@
       "channel": "tech",
       "date": "2027-01-03",
       "engine": "studio",
-      "error": "production failed; trying again in 15 min",
+      "error": null,
       "facts": "Five multiple-choice questions, each with exactly one correct answer. Q1: What does a solar panel turn into electricity? Options: light (correct), sound, rain, smells. Q2: What did the first webcam watch? Options: a coffee pot (correct), a fish tank, a clock tower, a bird's nest. Q3: What did NASA's DART spacecraft crash into on purpose? Options: an asteroid (correct), the Sun, the Moon, Mars. Q4: What vibrates inside a quartz watch to keep time? Options: a tiny crystal (correct), a drop of water, a steel marble, a paper cone. Q5: In which country did William Kamkwamba build his windmill? Options: Malawi (correct), Peru, Norway, Japan.",
       "format": "quiz recap",
       "hook": "Five questions from this week. Can you get them all?",
