@@ -447,3 +447,44 @@
             "cue": "hewani",
             "focus": "s2"
           }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Na siri ya kushangaza: eneo hilo lilikuwa mbali sana, hakuna kifo kilichothibitishwa.",
+      "visual": {
+        "era": "modern",
+        "label": "Hakuna Vifo Vilivyothibitishwa",
+        "props": [
+          {
+            "at": [
+              -1.0,
+              -0.5
+            ],
+            "kind": "pine"
+          },
+          {
+            "at": [
+              1.1,
+              -0.8
+            ],
+            "kind": "pine"
+          },
+          {
+            "at": [
+              0,
+              0.3
+            ],
+            "kind": "rock"
+          }
+        ],
+        "set": "forest",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "pull",
+            "cue": "mbali"
