@@ -34,3 +34,40 @@
           "act": "look",
           "count": 24,
           "mood": "scared"
+        },
+        "label": "Strasbourg, 1518",
+        "set": "street",
+        "shots": [
+          {
+            "cam": "extreme",
+            "focus": "frau",
+            "shake": true
+          },
+          {
+            "cam": "close",
+            "cue": "mji",
+            "focus": "frau"
+          },
+          {
+            "cam": "wide",
+            "cue": "waendelee"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, Julai mwaka 1518, Strasbourg, leo Ufaransa. Frau Troffea alianza kucheza barabarani.",
+      "visual": {
+        "cast": [
+          {
+            "act": "dance",
+            "at": [
+              0,
+              0
+            ],
+            "id": "frau",
+            "look": "woman",
+            "mood": "sad"
+          },
