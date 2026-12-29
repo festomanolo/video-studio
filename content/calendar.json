@@ -4126,6 +4126,7 @@
       "id": "c0219",
       "job": "j1a2c420d02e",
       "planned": true,
+      "project": "tech-01041930-the-first-email-went",
       "slot": "19:30",
       "status": "planned",
       "topic": "The first email went to the computer right next door"
