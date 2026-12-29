@@ -64,3 +64,14 @@
     },
     {
       "hold": 0.8,
+      "say": "I bought fresh groceries to cook at home, then ordered takeout to celebrate.",
+      "visual": {
+        "imageQuery": "fresh vegetables kitchen",
+        "label": "COOKING MORE",
+        "text": "Bought groceries, celebrated with takeout.",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 0.8,
+      "say": "I promised to use my phone less, right after checking how everyone else is doing.",
