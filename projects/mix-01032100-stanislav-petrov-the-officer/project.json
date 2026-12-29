@@ -225,3 +225,41 @@
           {
             "cam": "crane"
           },
+          {
+            "cam": "orbit",
+            "cue": "Many"
+          },
+          {
+            "cam": "push",
+            "cue": "dangerous"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Instead of reporting an attack, Petrov called it a false alarm and a system fault.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "id": "petrov",
+            "look": "soldier",
+            "mood": "calm"
+          },
+          {
+            "act": "scared",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "petrov",
+            "id": "tech",
+            "look": "scientist",
+            "mood": "scared"
+          }
