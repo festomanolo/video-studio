@@ -1,0 +1,579 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "During the 1948–1949 Berlin blockade, American pilot Gail Halvorsen dropped sweets on tiny handkerchief parachutes. What small kindness could you start? #candybomber #berlinairlift #gailhalvorsen #hiddenhistory #kindness",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01022100-the-candy-bomber-sweets",
+  "mode": "trend",
+  "music": {
+    "query": "warm hopeful piano",
+    "volume": 0.06
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "A pilot once dropped sweets to children on tiny parachutes.",
+      "visual": {
+        "cast": [
+          {
+            "act": "wave",
+            "at": [
+              -0.6,
+              0.2
+            ],
+            "face": "child1",
+            "id": "pilot",
+            "look": "explorer",
+            "mood": "happy"
+          },
+          {
+            "act": "cheer",
+            "at": [
+              0.55,
+              0.1
+            ],
+            "face": "pilot",
+            "id": "child1",
+            "look": "child",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              1.05,
+              0.4
+            ],
+            "face": "away",
+            "id": "child2",
+            "look": "child",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "West Berlin, 1948",
+        "set": "field",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "sweets",
+            "do": {
+              "child1": "laugh",
+              "child2": "cheer"
+            },
+            "focus": "child1"
+          },
+          {
+            "cam": "low",
+            "cue": "parachutes",
+            "focus": "pilot"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "After the Second World War, Soviet forces blocked roads, railways, and canals into West Berlin.",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "face": "camera",
+            "id": "guard1",
+            "look": "guard",
+            "mood": "angry"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.6,
+              0.1
+            ],
+            "face": "left",
+            "id": "guard2",
+            "look": "soldier",
+            "mood": "angry"
+          }
+        ],
+        "era": "modern",
+        "label": "The Blockade",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "id": "crate1",
+            "kind": "crate"
+          },
+          {
+            "at": [
+              -1.1,
+              -1.5
+            ],
+            "id": "cart1",
+            "kind": "cart"
+          }
+        ],
+        "set": "gate",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "blocked",
+            "do": {
+              "guard1": "point"
+            },
+            "focus": "guard1"
+          },
+          {
+            "cam": "push",
+            "cue": "West",
+            "focus": "guard2"
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "From June 1948 to May 1949, about two million people needed food and coal.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "face": "man",
+            "id": "woman",
+            "look": "woman",
+            "mood": "sad"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.6,
+              0.1
+            ],
+            "face": "woman",
+            "id": "man",
+            "look": "worker",
+            "mood": "sad"
+          }
+        ],
+        "crowd": {
+          "act": "idle",
+          "count": 45,
+          "mood": "sad"
+        },
+        "era": "modern",
+        "label": "June 1948 – May 1949",
+        "set": "street",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "two",
+            "focus": "woman"
+          },
+          {
+            "cam": "close",
+            "cue": "food",
+            "do": {
+              "woman": "look"
+            },
+            "focus": "man"
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "American, British, and Allied crews flew everything in, making over a quarter million flights.",
+      "visual": {
+        "era": "modern",
+        "label": "The Berlin Airlift",
+        "set": "city",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "top",
+            "cue": "flew"
+          },
+          {
+            "cam": "wide",
+            "cue": "quarter"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "One American pilot, Gail Halvorsen, met some children waiting by the airport fence.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "face": "child1",
+            "id": "halvorsen",
+            "look": "explorer",
+            "mood": "calm",
+            "to": [
+              -0.35,
+              0.1
+            ]
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "halvorsen",
+            "id": "child1",
+            "look": "child",
+            "mood": "calm"
+          },
+          {
+            "act": "wave",
+            "at": [
+              1.05,
+              0.35
+            ],
+            "face": "halvorsen",
+            "id": "child2",
+            "look": "child",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Gail Halvorsen",
+        "set": "gate",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "Gail",
+            "do": {
+              "halvorsen": "wave"
+            },
+            "focus": "halvorsen",
+            "mood": {
+              "halvorsen": "happy"
+            }
+          },
+          {
+            "cam": "close",
+            "cue": "children",
+            "focus": "child1",
+            "mood": {
+              "child1": "happy"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "He began dropping sweets to them on little parachutes made from handkerchiefs.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              0,
+              0.1
+            ],
+            "face": "camera",
+            "id": "halvorsen",
+            "look": "explorer",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Handkerchief Parachutes",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "id": "table",
+            "kind": "table"
+          },
+          {
+            "at": [
+              -0.2,
+              -0.8
+            ],
+            "id": "bag",
+            "kind": "bag",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.25,
+              -0.8
+            ],
+            "id": "letter",
+            "kind": "letter",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "halvorsen"
+          },
+          {
+            "cam": "insert",
+            "cue": "sweets",
+            "focus": "bag"
+          },
+          {
+            "cam": "close",
+            "cue": "handkerchiefs",
+            "do": {
+              "halvorsen": "give"
+            },
+            "focus": "halvorsen"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "How would they spot his plane? He wiggled his wings as a secret signal.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "face": "away",
+            "id": "child1",
+            "look": "child",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.55,
+              0.15
+            ],
+            "face": "away",
+            "id": "child2",
+            "look": "child",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "The Wing Signal",
+        "set": "field",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "child2"
+          },
+          {
+            "cam": "low",
+            "cue": "wiggled",
+            "do": {
+              "child2": "cheer"
+            },
+            "focus": "child1",
+            "mood": {
+              "child2": "happy"
+            }
+          },
+          {
+            "cam": "close",
+            "cue": "secret",
+            "do": {
+              "child1": "laugh"
+            },
+            "focus": "child1"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Word spread fast. Soon other pilots and people back home joined in too.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.7,
+              0.1
+            ],
+            "face": "pilot2",
+            "id": "pilot1",
+            "look": "explorer",
+            "mood": "happy"
+          },
+          {
+            "act": "cheer",
+            "at": [
+              0.6,
+              0.1
+            ],
+            "face": "pilot1",
+            "id": "pilot2",
+            "look": "captain",
+            "mood": "happy"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 35,
+          "mood": "happy"
+        },
+        "era": "modern",
+        "label": "Everyone Joined In",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "id": "crate",
+            "kind": "crate"
+          }
+        ],
+        "set": "camp",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "other",
+            "focus": "pilot2"
+          },
+          {
+            "cam": "wide",
+            "cue": "joined"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "A few handkerchiefs brought hope from the sky. What small kindness could you start?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.55,
+              0.2
+            ],
+            "face": "camera",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "wave",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "camera",
+            "id": "child1",
+            "look": "child",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Hidden History",
+        "set": "street",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "medium",
+            "cue": "hope",
+            "do": {
+              "child1": "laugh"
+            },
+            "focus": "child1"
+          },
+          {
+            "cam": "push",
+            "cue": "small",
+            "do": {
+              "guide": "point"
+            },
+            "focus": "guide"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "During the 1948–1949 Berlin blockade, American pilot Gail Halvorsen met children at the airport fence and began dropping sweets on handkerchief parachutes.\nOther pilots and people back home soon joined in.\nWhat small kindness could you start?",
+    "hashtags": [
+      "#candybomber",
+      "#berlinairlift",
+      "#gailhalvorsen",
+      "#hiddenhistory",
+      "#kindness"
+    ],
+    "hook": "A pilot once dropped sweets to children on tiny handkerchief parachutes during the Berlin Airlift.",
+    "ytDescription": "During the 1948–1949 Berlin blockade, American pilot Gail Halvorsen began dropping sweets on tiny handkerchief parachutes to children below. Follow Hidden History for more true stories from the past.",
+    "ytTags": [
+      "candy bomber",
+      "gail halvorsen",
+      "berlin airlift",
+      "west berlin",
+      "1948 blockade",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "The Candy Bomber: Sweets Falling Over Berlin (1948)"
+  },
+  "style": "editorial",
+  "theme": "night",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
