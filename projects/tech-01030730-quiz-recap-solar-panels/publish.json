@@ -1,4 +1,18 @@
 {
+  "account": "faceless",
+  "coverMedia": {
+    "id": "d8275341-86aa-4ad3-abc6-a4483ed6ff48",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/9oAqKGrcvQ.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "6eb33ab5-3180-41fb-8e38-3d614de9d112",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/WARTVdqSAr.mp4"
+  },
+  "media:tech-01030730-quiz-recap-solar-panels-sw": {
+    "id": "0c9ce8d6-2be8-45d4-970c-7967e4302a5e",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/ZRpySGgtxD.mp4"
+  },
   "nextAttempt": 0,
   "queuedAt": 1798567729.867524,
   "status": "pending"
