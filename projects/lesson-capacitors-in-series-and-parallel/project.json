@@ -161,3 +161,21 @@
      { "cue": "empty", "set": { "q": 0 }, "over": 0.8 },
      { "cue": "join", "set": { "b": 3, "m": 1 }, "until": "line", "sfx": "swoosh-soft" },
      { "cue": "Look", "set": { "me.mood": "think" } },
+     { "cue": "No", "pulse": ["isle"] },
+     { "cue": "battery", "set": { "me.mood": "wow" }, "pulse": ["bat"] }
+    ],
+    "objects": [
+     { "id": "isle", "type": "rect", "x": 0, "y": 0, "w": 4.1, "h": 2.95, "r": 0.3, "color": "purple", "width": 8, "enter": "fade", "cue": "middle" }
+    ]
+   }
+  },
+  {
+   "say": "Its own charge can only shift, minus up and plus down. So both hold the same charge.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "shift", "set": { "s": 2 }, "until": "down", "ease": "linear" },
+     { "cue": "minus", "pulse": ["isle"] },
+     { "cue": "Both", "pulse": ["cA", "cB"] },
+     { "cue": "same", "card": "same [coral:charge] on both", "set": { "me.mood": "happy" }, "pulse": ["sAp", "sAn", "sBp", "sBn"] }
+    ],
