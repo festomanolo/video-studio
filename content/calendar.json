@@ -2876,12 +2876,17 @@
       "topic": "Meli ya kivita iliyojificha Rufiji"
     },
     {
+      "authFails": null,
       "channel": "street",
       "date": "2027-01-02",
+      "engine": "studio",
+      "error": null,
       "facts": "Sponge divers found an ancient shipwreck off the Greek island of Antikythera in 1900. Among the objects recovered was a corroded lump of bronze, and in 1902 it was noticed to contain gear wheels. It is a hand-powered device from ancient Greece, about 2,000 years old; experts debate the exact date. At least 30 bronze gears survive. It modelled the movements of the Sun and Moon, predicted eclipses and tracked the cycle of athletic games including the Olympics. It is often called the first known analogue computer. It is kept in the National Archaeological Museum in Athens.",
       "format": "siri za dunia",
       "hook": "Kompyuta ya miaka elfu mbili ilikutwa chini ya bahari.",
       "id": "c0144",
+      "job": "j1a2c0a992d6",
+      "makeTries": null,
       "notes": "Pictures: File:NAMA Machine d'Anticythère 1.jpg; File:The Antikythera Mechanism (3471987204).jpg Source: projects/mix-12232100-the-antikythera-mechanism-000/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length).",
       "slot": "12:30",
       "status": "planned",
