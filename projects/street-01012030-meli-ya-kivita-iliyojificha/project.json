@@ -516,3 +516,41 @@
           {
             "cam": "wide",
             "cue": "Nifollow",
+            "do": {
+              "s": "wave"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mwaka 1914, meli ya Konigsberg ilijificha katikati ya mikoko ya Rufiji. Hata baada ya kuzamishwa, mizinga yake yote kumi ilitumika nchi kavu.\n\nJe, ilikuwa ujanja wa kijeshi au kosa la kujificha mtoni?",
+    "hashtags": [
+      "#Rufiji",
+      "#historia",
+      "#Tanzania",
+      "#Konigsberg",
+      "#simulizi"
+    ],
+    "hook": "Meli ya kivita ya Ujerumani ilitoweka ndani ya mto Rufiji!",
+    "ytDescription": "Katika Vita Kuu ya Kwanza ya Dunia, meli ya kivita ya Ujerumani Konigsberg ilijificha kwenye delta ya mto Rufiji huku mitambo yake ikibebwa hadi Dar es Salaam. Tazama jinsi meli za Severn na Mersey zilivyoipata na kilichotokea kwa mizinga yake.",
+    "ytTags": [
+      "Rufiji",
+      "SMS Konigsberg",
+      "historia ya Tanzania",
+      "Vita Kuu ya Kwanza",
+      "simulizi za kweli"
+    ],
+    "ytTitle": "Meli ya Kivita Iliyojificha Mto Rufiji (1914–1915)"
+  },
+  "style": "cinematic",
+  "theme": "ocean",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street-george"
+  }
+}
