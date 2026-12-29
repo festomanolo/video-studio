@@ -16,3 +16,21 @@
   "level": "Form 6",
   "topic": "Capacitors in series and parallel",
   "summary": "Two capacitors make 9 µF side by side but only 2 µF in one line. Count the charge on the plates and see why.",
+  "facts": ["6+3 == 9", "6*6 == 36", "3*6 == 18", "(36+18)/6 == 9", "2*6 == 12", "12/6 == 2", "12/3 == 4", "2+4 == 6", "2 < 3", "1/6+1/3 == 1/2", "1/(1/6+1/3) == 2", "1/(1/4+1/12) == 3", "2+5 == 7", "1/2 > 1/8"],
+  "quiz": [
+   {
+    "q": "A 4 µF and a 12 µF capacitor are joined in series. What is the total capacitance?",
+    "options": ["16 µF", "3 µF", "8 µF"],
+    "answer": 1,
+    "why": "1/4 + 1/12 = 4/12 = 1/3, so C = 3 µF. It is less than the smaller one."
+   },
+   {
+    "q": "A 2 µF and a 5 µF capacitor are joined in parallel. What is the total capacitance?",
+    "options": ["7 µF", "3.5 µF", "10 µF"],
+    "answer": 0,
+    "why": "In parallel, capacitances add: 2 + 5 = 7 µF."
+   },
+   {
+    "q": "A 2 µF and an 8 µF capacitor are uncharged, then joined in series to a battery. Which one gets more volts?",
+    "options": ["The 8 µF", "Both the same", "The 2 µF"],
+    "answer": 2,
