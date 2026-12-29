@@ -209,3 +209,20 @@
    }
   },
   {
+   "say": "Subtract. Ninety nine x is twenty seven. So x is twenty seven over ninety nine, which is three elevenths.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Subtract", "hide": ["match"], "show": ["minus", "sumline"], "set": { "c": 6 }, "until": "Ninety", "ease": "linear", "sfx": "swoosh-soft" },
+     { "cue": "nine", "show": ["nx"], "set": { "nx.text": "99x" }, "card": "[deepteal:99x] = ?" },
+     { "cue": "twenty", "show": ["res"], "set": { "res.text": "27" }, "card": "[deepteal:99x] = [deepamber:27]" },
+     { "cue": "twenty#2", "show": ["frac"], "set": { "frac.text": "x = {27/99}" }, "card": "[deepteal:x] = [deepamber:{27/99}]" },
+     { "cue": "three", "set": { "n": 11, "frac.text": "x = {27/99} = {3/11}" }, "over": 0, "card": "0.2727… = [deepamber:{3/11}]", "pulse": ["me"] },
+     { "cue": "three", "set": { "dv": 1, "me.mood": "wow" }, "over": 0.4 }
+    ]
+   }
+  },
+  {
+   "say": "Share one mango between three friends. The calculator gives an endless decimal. The fraction is exact: one third.",
+   "visual": {
+    "type": "lesson",
