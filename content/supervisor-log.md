@@ -34,3 +34,4 @@
 - **needs a human**: One `planned` item in [calendar.json](file:///Volumes/MacX/projects/video-studio/content/calendar.json#L1358-L1376) is dated before today: `c0070` (`2026-12-12`, "Why dark mode saves battery on some phones", `tries: 1`), still queued behind upcoming slots under `aheadDays: 40` in [autopilot.json](file:///Volumes/MacX/projects/video-studio/content/autopilot.json) — trigger it manually in the GUI or mark it `skipped`.
 
 ## 2026-12-29 08:47
+- **healthy**: AutoPost is reachable (`keyConfigured: true`, 0 recent errors, 43 scheduled ahead) and `/Volumes/MacX` has 14 GiB free (93% used, above the 8 GB threshold).
