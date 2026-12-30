@@ -21,3 +21,15 @@
         "text": "ALMOST 3X BIGGER",
         "type": "hook"
       }
+    },
+    {
+      "hold": 0.5,
+      "say": "Australia is a continent, not an island, so these five giants top the list.",
+      "visual": {
+        "bgQuery": "ocean waves aerial",
+        "imageQuery": "ocean waves aerial",
+        "label": "THE RULE",
+        "text": "AUSTRALIA IS A CONTINENT",
+        "type": "fact"
+      }
+    },
