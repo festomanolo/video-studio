@@ -41,3 +41,6 @@
       "date": "2027-01-08T09:00:00Z",
       "id": "youtube-faceless",
       "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "12:00 local, weekday",
+      "platform": "youtube",
