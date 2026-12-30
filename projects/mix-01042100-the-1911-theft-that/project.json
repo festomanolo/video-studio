@@ -303,3 +303,309 @@
             "mood": "calm"
           }
         ],
+        "crowd": {
+          "act": "look",
+          "count": 45,
+          "face": "away",
+          "mood": "calm"
+        },
+        "era": "modern",
+        "label": "An empty wall",
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "crane",
+            "cue": "crowds"
+          },
+          {
+            "cam": "over",
+            "cue": "empty",
+            "focus": "visitor2"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Police even questioned the young painter Pablo Picasso, who turned out to be completely innocent.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "face": "picasso",
+            "id": "police",
+            "look": "guard",
+            "mood": "angry"
+          },
+          {
+            "act": "scared",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "police",
+            "id": "picasso",
+            "look": "gentleman",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "Pablo Picasso",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.6
+            ],
+            "id": "table",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.6
+            ],
+            "id": "lamp",
+            "kind": "lantern",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "police"
+          },
+          {
+            "cam": "close",
+            "cue": "Picasso",
+            "focus": "picasso"
+          },
+          {
+            "cam": "push",
+            "cue": "innocent",
+            "focus": "picasso",
+            "mood": {
+              "picasso": "sad"
+            }
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Peruggia hid it in Paris for over two years, then offered it in Florence in 1913.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "hold": "bag",
+            "id": "thief",
+            "look": "worker",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "thief",
+            "id": "buyer",
+            "look": "merchant",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Florence, 1913",
+        "props": [
+          {
+            "at": [
+              -0.9,
+              -0.9
+            ],
+            "id": "chest",
+            "kind": "chest"
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "two",
+            "focus": "thief"
+          },
+          {
+            "cam": "orbit",
+            "cue": "Florence"
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "He claimed he wanted to return it to Italy, which led straight to his arrest.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "face": "thief",
+            "id": "officer",
+            "look": "guard",
+            "mood": "angry"
+          },
+          {
+            "act": "scared",
+            "at": [
+              0.6,
+              0.1
+            ],
+            "face": "officer",
+            "id": "thief",
+            "look": "worker",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "set": "street",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "thief"
+          },
+          {
+            "cam": "close",
+            "cue": "Italy",
+            "do": {
+              "officer": "walk"
+            },
+            "focus": "officer"
+          },
+          {
+            "cam": "extreme",
+            "cue": "arrest",
+            "focus": "thief",
+            "shake": true
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "So ask yourself: would anyone queue for hours to see it today if it was never stolen?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
+              0.2
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.65,
+              0.2
+            ],
+            "face": "guide",
+            "id": "visitor",
+            "look": "woman",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 35,
+          "face": "away",
+          "mood": "calm"
+        },
+        "era": "modern",
+        "label": "The Louvre today",
+        "props": [
+          {
+            "at": [
+              0,
+              -1.8
+            ],
+            "id": "painting",
+            "kind": "banner"
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "medium",
+            "cue": "queue",
+            "focus": "guide"
+          },
+          {
+            "cam": "push",
+            "cue": "stolen",
+            "focus": "visitor"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "In 1911, an Italian handyman walked out of the Louvre with the Mona Lisa under his smock.\nCrowds lined up just to stare at the empty wall.\nWould anyone queue for hours to see it today if it had never been stolen?",
+    "hashtags": [
+      "#monalisa",
+      "#louvre",
+      "#arthistory",
+      "#hiddenhistory",
+      "#1911"
+    ],
+    "hook": "Before 1911, the Mona Lisa was not the world's most famous painting. One theft changed everything.",
+    "ytDescription": "On 21 August 1911, handyman Vincenzo Peruggia walked out of the Louvre with the Mona Lisa hidden under his smock. The mystery drew crowds to stare at an empty wall and turned the painting into a global icon. Follow for more Hidden History.",
+    "ytTags": [
+      "mona lisa",
+      "1911 theft",
+      "vincenzo peruggia",
+      "louvre museum",
+      "leonardo da vinci",
+      "pablo picasso",
+      "art history",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "The 1911 Theft That Made the Mona Lisa Famous"
+  },
+  "style": "editorial",
+  "theme": "night",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
