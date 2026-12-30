@@ -21,5 +21,8 @@
       "id": "instagram-owner",
       "integration": "cmwwpcd200001tlufhpeh3ubo",
       "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
   "status": "pending"
 }
