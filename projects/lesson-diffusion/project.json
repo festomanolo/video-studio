@@ -138,3 +138,17 @@
      { "cue": "evenly", "set": { "s": 1 }, "until": "there", "ease": "out" },
      { "cue": "Four", "pulse": ["nl"], "card": "4 and 4" },
      { "cue": "four#2", "pulse": ["nr"] }
+    ]
+   }
+  },
+  {
+   "say": "Does it stop spreading now? No, never! Two still move one way, and two move back.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "stop", "card": "Does it stop?", "set": { "me.mood": "think" } },
+     { "cue": "never", "set": { "me.mood": "wow" } },
+     { "cue": "Two", "pulse": ["flux"] },
+     { "cue": "back", "card": "2 \u2212 2 = 0", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+    ],
+    "objects": [
