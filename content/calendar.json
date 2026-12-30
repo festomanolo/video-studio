@@ -4390,6 +4390,8 @@
     {
       "channel": "mix",
       "date": "2027-01-06",
+      "engine": "studio",
+      "error": null,
       "facts": "Four fun, kind would-you-rather dilemmas about everyday skills, each with a harmless catch (for example speaking every language fluently but never being able to whisper versus playing every musical instrument only when nobody is watching, or cooking any meal from memory versus fixing anything broken on the first try). No real facts needed; invent nothing that claims to be real.",
       "format": "would you rather",
       "hook": "Speak every language or play every instrument? Pick fast.",
