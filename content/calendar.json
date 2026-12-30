@@ -4561,6 +4561,8 @@
       "output": "projects/mix-01082100-the-pony-express-18/out/mix-01082100-the-pony-express-18.mp4",
       "planned": true,
       "project": "mix-01082100-the-pony-express-18",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "The Pony Express: 18 months of mail by horseback"
