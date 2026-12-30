@@ -195,3 +195,19 @@
     "objects": [
      { "id": "lab1", "type": "label", "x": 0, "y": 2.6, "text": "bedroom", "color": "softamber", "size": 0.5, "cue": "house" },
      { "id": "lab2", "type": "label", "x": 2.2, "y": 2.6, "text": "kitchen", "color": "softteal", "size": 0.5, "cue": "parallel" }
+    ]
+   }
+  },
+  {
+   "say": "Series: one path, same current, shared push. Parallel: many paths, same push, shared current.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Series", "card": "[deepteal:series]: one path" },
+     { "cue": "current", "card": "[deepteal:series]: same current, shared push" },
+     { "cue": "Parallel", "card": "[deepamber:parallel]: same push, shared current", "set": { "me.mood": "happy" }, "pulse": ["me", "bulb3", "bulb4"] }
+    ]
+   }
+  }
+ ]
+}
