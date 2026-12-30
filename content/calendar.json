@@ -4495,6 +4495,7 @@
       "topic": "Moto mkubwa wa London wa mwaka 1666"
     },
     {
+      "authFails": null,
       "channel": "street",
       "date": "2027-01-04",
       "engine": "studio",
