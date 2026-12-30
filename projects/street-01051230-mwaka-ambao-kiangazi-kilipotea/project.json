@@ -282,3 +282,44 @@
           {
             "cam": "top",
             "cue": "angani"
+          },
+          {
+            "cam": "close",
+            "cue": "mwanga",
+            "focus": "s2"
+          }
+        ],
+        "time": "grey",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Joto lilipotea. Ndipo mwaka 1816 ukaitwa Mwaka Ambao Kiangazi Kilipotea.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "camera",
+            "id": "g",
+            "look": "gentleman",
+            "mood": "sad"
+          },
+          {
+            "act": "scared",
+            "at": [
+              0.6,
+              0.2
+            ],
+            "face": "g",
+            "id": "c",
+            "look": "child",
+            "mood": "sad"
+          }
+        ],
+        "crowd": {
+          "act": "walk",
