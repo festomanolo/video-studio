@@ -124,3 +124,17 @@
      { "cue": "happens", "hide": ["bat", "x1", "x2"] }
     ],
     "objects": [
+     { "id": "bat", "type": "prop", "kind": "battery", "x": 0, "y": -0.2, "size": 1, "cue": "energy" },
+     { "id": "x1", "type": "line", "x1": -0.7, "y1": -0.9, "x2": 0.7, "y2": 0.5, "color": "coral", "width": 9, "cue": "energy" },
+     { "id": "x2", "type": "line", "x1": -0.7, "y1": 0.5, "x2": 0.7, "y2": -0.9, "color": "coral", "width": 9, "cue": "energy" }
+    ]
+   }
+  },
+  {
+   "say": "Soon it spreads evenly. Four particles here, four particles there.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "evenly", "set": { "s": 1 }, "until": "there", "ease": "out" },
+     { "cue": "Four", "pulse": ["nl"], "card": "4 and 4" },
+     { "cue": "four#2", "pulse": ["nr"] }
