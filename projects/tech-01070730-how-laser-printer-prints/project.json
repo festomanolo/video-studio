@@ -12,7 +12,7 @@
     {
       "say": "A laser printer does not spray wet ink. It melts powder onto paper.",
       "visual": {
-        "type": "title",
+        "bgQuery": "laser printer",
         "kicker": "HOW IT WORKS",
         "title": "Inkless Printing",
         "bgQuery": "laser printer"
