@@ -93,3 +93,51 @@
     {
       "say": "Roli hizo za moto, ziitwazo fuser, huyeyusha toner moja kwa moja kwenye nyuzi za karatasi.",
       "visual": {
+        "imageQuery": "laser printer paper",
+        "label": "FUSER YA MOTO",
+        "text": "Joto huyeyusha unga moja kwa moja kwenye nyuzi za karatasi",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Na ndiyo maana karatasi mpya zilizochapishwa hutoka zikiwa na joto.",
+      "visual": {
+        "bgQuery": "warm paper stack",
+        "kicker": "MATOKEO YAKE",
+        "subtitle": "Unga uliyeyushwa, si wino maji",
+        "title": "Hutoka Zina Joto",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Umeme tuli hugeuza vumbi kuwa maandishi safi. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "office printer",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Umeme Tuli, Si Wino Maji",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Umeme tuli huchora ukurasa wako kwenye pipa, kisha joto huyeyusha unga mkavu ndani ya karatasi.\nNdiyo maana karatasi mpya hutoka zina joto.\nUngependa tuchambue kifaa gani kingine cha kila siku?",
+    "hashtags": [
+      "#printayaleza",
+      "#umemetuli",
+      "#jinsiinavyofanyakazi",
+      "#teknolojia",
+      "#uchapishaji"
+    ],
+    "hook": "Printa ya leza hainyunyizi wino maji. Basi herufi hupatikana vipi kwenye karatasi?"
+  },
+  "style": "tech",
+  "theme": "blueprint",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
