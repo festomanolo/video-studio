@@ -81,3 +81,15 @@
       "hold": 0.6,
       "say": "And topping the list, Greenland is an autonomous territory of Denmark, at about 2,166,000 square kilometres.",
       "visual": {
+        "bgQuery": "greenland icebergs",
+        "imageQuery": "greenland icebergs",
+        "rank": 1,
+        "title": "Greenland",
+        "type": "list"
+      }
+    },
+    {
+      "hold": 0.8,
+      "say": "Which of these five giant islands would you visit first? Save this list for later.",
+      "visual": {
+        "bgQuery": "coral reef island",
