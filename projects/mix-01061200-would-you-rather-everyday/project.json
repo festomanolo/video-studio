@@ -32,3 +32,14 @@
         "b": "Play any instrument, only alone",
         "type": "wyr"
       }
+    },
+    {
+      "hold": 0.5,
+      "say": "Talking and music are fun, until dinner burns and your sink starts leaking.",
+      "visual": {
+        "bgQuery": "kitchen stove",
+        "imageQuery": "kitchen stove",
+        "label": "NEXT ROUND",
+        "text": "Kitchen genius vs. instant fixer",
+        "type": "fact"
+      }
