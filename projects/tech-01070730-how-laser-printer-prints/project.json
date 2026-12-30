@@ -59,7 +59,7 @@
         "imageQuery": "balloon static",
         "label": "TONER POWDER",
         "text": "Static electricity pulls dry powder onto the charged letters, like a balloon on a wall",
-        "imageQuery": "balloon static"
+        "type": "fact"
       }
     },
     {
