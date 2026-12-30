@@ -33,5 +33,15 @@
       "settings": {
         "post_type": "post"
       },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Built in the 3rd century BC on Pharos off Alexandria, the Lighthouse of Alexandria stood for over 1,500 years before earthquakes toppled it. In 1994, divers found its giant blocks, columns, and statues underwater. Follow for more Hidden History.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#lighthouseofalexandria #ancientwonders #underwaterarchaeology #alexandria #hiddenhistory #Shorts\n\nCredits:\nmusic \"Calm Ocean Breeze Simulation\" by ALLANZ10D (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/ALLANZ10D/sounds/235428",
+      "channel": "@the-templars",
+      "date": "2027-01-07T18:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "21:00 local, weekday",
   "status": "pending"
 }
