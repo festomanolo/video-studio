@@ -327,3 +327,40 @@
             "id": "tr",
             "look": "trader"
           },
+          {
+            "act": "point",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "tr",
+            "id": "ma",
+            "look": "mama",
+            "mood": "happy"
+          }
+        ],
+        "era": "africa",
+        "label": "Pindo na Mji",
+        "photo": {
+          "caption": "Picha: Kanga zikikauka Zanzibar, 2005",
+          "commons": "File:Kangas drying in Zanzibar.jpg",
+          "cue": "kitambaa"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "kind": "banner",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
