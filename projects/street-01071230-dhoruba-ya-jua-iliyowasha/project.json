@@ -515,3 +515,43 @@
             "cue": "gridi"
           },
           {
+            "cam": "orbit",
+            "cue": "setilaiti"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Ikipiga usiku wa leo, nini kitazima kwanza: umeme au setilaiti? Nifollow kwa siri zaidi.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "calm"
+          }
+        ],
+        "era": "africa",
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "umeme",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "Nifollow",
