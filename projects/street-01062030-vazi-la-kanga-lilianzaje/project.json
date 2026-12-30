@@ -400,3 +400,40 @@
               0
             ],
             "face": "el",
+            "id": "ma",
+            "look": "mama",
+            "mood": "happy"
+          }
+        ],
+        "label": "Ndege Kanga",
+        "photo": {
+          "caption": "Picha: Ndege kanga, Serengeti, 2007",
+          "commons": "File:Numida meleagris -Serengeti National Park, Tanzania-8 (1).jpg",
+          "cue": "ndege"
+        },
+        "props": [
+          {
+            "at": [
+              -1.1,
+              -1.8
+            ],
+            "kind": "acacia"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "ndege",
+            "focus": "el"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mwanzoni mwa karne ya ishirini, methali za Kiswahili zikaongezwa, kanga ikawa nguo inayozungumza.",
