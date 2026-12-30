@@ -20,3 +20,15 @@
     },
     {
       "say": "Satelaiti za zamani huzunguka kilomita elfu thelathini na tano mia saba themanini na sita juu.",
+      "visual": {
+        "bgQuery": "satellite in space",
+        "label": "kilomita juu ya ikweta",
+        "sub": "Satelaiti za zamani hukaa juu ya sehemu moja",
+        "type": "stat",
+        "value": "35,786"
+      }
+    },
+    {
+      "say": "Kutoka mbali huko, mawimbi ya redio huchukua muda unaoonekana kufika na kurudi.",
+      "visual": {
+        "bgQuery": "radio dish antenna",
