@@ -4214,6 +4214,8 @@
       "output": "projects/tech-01061930-low-orbit-satellites-internet/out/tech-01061930-low-orbit-satellites-internet.mp4",
       "planned": true,
       "project": "tech-01061930-low-orbit-satellites-internet",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "Low-orbit satellites: internet from much closer to Earth"
