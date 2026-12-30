@@ -4328,6 +4328,8 @@
     {
       "channel": "tech",
       "date": "2027-01-09",
+      "engine": "studio",
+      "error": null,
       "facts": "On 25 August 1991, Linus Torvalds, a 21-year-old university student in Helsinki, Finland, posted a message online about a free operating system he was building in his spare time. He wrote that it was 'just a hobby, won't be big and professional'. He shared the code openly, and programmers around the world began improving it together. That project became Linux, which today runs much of the world's web servers, supercomputers and Android phones. Inspiring idea: you do not need a grand plan to begin, just curiosity and the courage to share your work.",
       "format": "mindset (you can do this too)",
       "hook": "A 21-year-old posted a hobby project online, and now it runs much of the internet.",
