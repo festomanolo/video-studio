@@ -115,6 +115,7 @@
       "visual": {
         "bgQuery": "office printer",
         "cta": "Follow for the magic hiding in your everyday tech",
+        "hostClip": "assets/avatar-video/gemini/tech-01070730-how-laser-printer-prints/outro.mp4",
         "title": "Static Electricity, Not Wet Ink",
         "type": "outro"
       }
