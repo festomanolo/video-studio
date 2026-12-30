@@ -97,3 +97,20 @@
           {
             "label": "historymyths",
             "value": "historymyths"
+          },
+          {
+            "label": "didyouknow",
+            "value": "didyouknow"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Tulip Mania, 1637: The Crash That Didn't Happen #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
