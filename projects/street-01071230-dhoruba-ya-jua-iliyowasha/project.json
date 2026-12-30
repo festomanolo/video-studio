@@ -1,0 +1,39 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01071230-dhoruba-ya-jua-iliyowasha",
+  "mode": "trend",
+  "music": {
+    "query": "id:f4a47abd-629a-4216-bca5-1d3d1b637802",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Siku moja anga liliwasha nyaya bila betri yoyote.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.9,
+              0
+            ],
+            "face": "gears",
+            "id": "op",
+            "look": "worker",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "props": [
+          {
+            "at": [
+              0.2,
+              -0.5
