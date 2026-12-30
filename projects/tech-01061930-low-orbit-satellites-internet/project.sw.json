@@ -54,3 +54,15 @@
       }
     },
     {
+      "say": "Satelaiti mpya huruka kilomita chache tu juu, na kufanya simu za video ziende vizuri.",
+      "visual": {
+        "bgQuery": "video call phone",
+        "nodes": [
+          {
+            "cue": "mpya",
+            "id": "sat",
+            "label": "Mzingo Wa Chini",
+            "sub": "kilomita mia chache tu"
+          },
+          {
+            "cue": "chache",
