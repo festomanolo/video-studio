@@ -4319,6 +4319,8 @@
       "output": "projects/tech-01090730-how-an-mri-sees/out/tech-01090730-how-an-mri-sees.mp4",
       "planned": true,
       "project": "tech-01090730-how-an-mri-sees",
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How an MRI sees inside your body without X-rays"
