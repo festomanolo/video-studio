@@ -4221,6 +4221,7 @@
       "topic": "Low-orbit satellites: internet from much closer to Earth"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2027-01-07",
       "engine": "studio",
