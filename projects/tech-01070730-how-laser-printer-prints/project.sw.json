@@ -45,3 +45,51 @@
     },
     {
       "say": "Kisha mwanga wa leza huchora herufi zako kwa kubadilisha chaji hiyo kwa umbo kamili.",
+      "visual": {
+        "kicker": "MWANGA WA LEZA",
+        "preset": "orbit",
+        "subtitle": "Kubadilisha chaji kwa umbo la herufi",
+        "title": "Kuchora Kwa Mwanga",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Wino mkavu wa unga uitwao toner hunata kwenye mchoro huo, kama puto lililosuguliwa.",
+      "visual": {
+        "imageQuery": "balloon static",
+        "label": "UNGA WA TONER",
+        "text": "Umeme tuli huvuta unga mkavu kwenye herufi zenye chaji, kama puto ukutani",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Halafu pipa hilo huviringisha unga kwenye karatasi, na roli za moto huukandamiza.",
+      "visual": {
+        "bgQuery": "printing paper",
+        "nodes": [
+          {
+            "cue": "pipa",
+            "id": "drum",
+            "label": "Pipa Lenye Chaji",
+            "sub": "hubeba toner"
+          },
+          {
+            "cue": "karatasi",
+            "id": "paper",
+            "label": "Karatasi",
+            "sub": "huchukua unga"
+          },
+          {
+            "cue": "roli",
+            "id": "fuser",
+            "label": "Roli Za Moto",
+            "sub": "hukandamiza na kuyeyusha"
+          }
+        ],
+        "title": "Kutoka Pipa Hadi Karatasi",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Roli hizo za moto, ziitwazo fuser, huyeyusha toner moja kwa moja kwenye nyuzi za karatasi.",
+      "visual": {
