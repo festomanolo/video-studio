@@ -112,3 +112,15 @@
       "everyday skills",
       "would you rather game",
       "fun dilemmas",
+      "choices"
+    ],
+    "ytTitle": "Would You Rather: Everyday Skills Edition (4 Tough Catches)"
+  },
+  "style": "bold",
+  "template": "wyr",
+  "theme": "sunset",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
