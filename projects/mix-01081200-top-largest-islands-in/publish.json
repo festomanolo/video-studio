@@ -44,3 +44,6 @@
       "kind": "schedule",
       "local": "12:00 local, weekday",
       "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
