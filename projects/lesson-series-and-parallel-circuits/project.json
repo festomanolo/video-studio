@@ -43,3 +43,18 @@
     "answer": 1,
     "why": "Each parallel branch connects straight to the battery, so it gets the full nine volts."
    },
+   {
+    "q": "You want your bedroom lamp to keep working even if the kitchen bulb burns out. How should they be wired?",
+    "options": ["In series", "In parallel"],
+    "answer": 1,
+    "why": "Parallel branches are separate paths, so a broken bulb in one does not stop the other."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Here is a battery and one bulb, glowing bright. What if we add a second bulb, right after it?",
+   "visual": {
+    "type": "lesson",
+    "room": "lab",
+    "card": "",
