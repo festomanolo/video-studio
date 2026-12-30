@@ -46,3 +46,51 @@
               -0.3
             ],
             "kind": "rock"
+          }
+        ],
+        "set": "cave",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "lan",
+            "shake": true
+          },
+          {
+            "cam": "close",
+            "cue": "mapango",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "gizani"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Kilomita nane kaskazini mwa Tanga, chini ya ardhi kuna mji wa mawe uliolala.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.5,
+              0
+            ],
+            "face": "right",
+            "id": "s",
+            "look": "msimulizi"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.6,
+              0.2
+            ],
+            "face": "s",
+            "id": "m",
+            "look": "mtoto"
+          }
+        ],
