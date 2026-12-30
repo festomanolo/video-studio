@@ -110,3 +110,17 @@
     "do": [
      { "cue": "diffusion", "card": "[deepteal:diffusion]", "sfx": "chime" },
      { "cue": "crowded", "card": "crowded \u2192 empty" },
+     { "cue": "empty", "pulse": ["p"] }
+    ]
+   }
+  },
+  {
+   "say": "Nobody pushes these particles. No energy is used. It happens completely on its own.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Nobody", "card": "No energy needed" },
+     { "cue": "energy", "pulse": ["bat"] },
+     { "cue": "happens", "hide": ["bat", "x1", "x2"] }
+    ],
+    "objects": [
