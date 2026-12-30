@@ -283,3 +283,98 @@
           "commons": "File:Aerial view of Ol Doinyo Lengai erupting in 2008.jpg",
           "cue": "nyuzi"
         },
+        "props": [
+          {
+            "at": [
+              -0.8,
+              0.4
+            ],
+            "kind": "fire"
+          },
+          {
+            "at": [
+              0.8,
+              0.4
+            ],
+            "kind": "rock"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "s"
+          },
+          {
+            "cam": "insert",
+            "cue": "nyekundu",
+            "focus": "fire"
+          },
+          {
+            "cam": "close",
+            "cue": "hupoa",
+            "focus": "s"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Hutoka kwa nyuzi mia tano hadi mia sita, ikitiririka haraka kama mafuta meusi au maji.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "right",
+            "id": "e",
+            "look": "elder"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.7,
+              0.2
+            ],
+            "face": "right",
+            "id": "w",
+            "look": "warrior"
+          }
+        ],
+        "set": "magofu",
+        "shots": [
+          {
+            "cam": "track",
+            "focus": "w"
+          },
+          {
+            "cam": "close",
+            "cue": "haraka",
+            "do": {
+              "e": "scared"
+            },
+            "focus": "e"
+          },
+          {
+            "cam": "pull",
+            "cue": "maji",
+            "focus": "e"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Ikikutana na unyevu hewani hugeuka nyeupe kama chaki, na kilele huonekana kama kina theluji.",
+      "visual": {
+        "cast": [
+          {
+            "act": "cheer",
+            "at": [
+              0,
