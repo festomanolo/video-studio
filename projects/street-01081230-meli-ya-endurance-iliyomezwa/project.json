@@ -511,3 +511,43 @@
             "cam": "insert",
             "focus": "letter"
           },
+          {
+            "cam": "close",
+            "cue": "Hakuna",
+            "focus": "sc"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Ungekuwa mmoja wao, ungesubiri kisiwani au ungepanda boti? Niambie, kisha nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "face": "camera",
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "era": "africa",
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "au",
+            "focus": "s"
+          },
+          {
