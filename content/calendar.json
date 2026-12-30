@@ -4284,6 +4284,7 @@
       "topic": "How a plane's black box survives a crash"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2027-01-08",
       "engine": "studio",
