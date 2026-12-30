@@ -1,0 +1,47 @@
+{
+  "caption": "A laser printer melts dry powder onto paper using static electricity. #laserprinter #staticelectricity #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01070730-how-laser-printer-prints-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient tech pulse",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Printa ya leza hainyunyizi wino maji. Inayeyusha unga kwenye karatasi.",
+      "visual": {
+        "bgQuery": "laser printer",
+        "kicker": "JINSI INAVYOFANYA KAZI",
+        "title": "Uchapishaji Bila Wino",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Ndani yake, pipa linalozunguka hupata chaji ya umeme, tayari kubeba ukurasa wako.",
+      "visual": {
+        "bgQuery": "printer drum",
+        "items": [
+          {
+            "cue": "linalozunguka",
+            "icon": "🔄",
+            "text": "Pipa linalozunguka"
+          },
+          {
+            "cue": "umeme",
+            "icon": "⚡",
+            "text": "Chaji ya umeme"
+          },
+          {
+            "cue": "ukurasa",
+            "icon": "📄",
+            "text": "Tayari kwa ukurasa"
+          }
+        ],
+        "title": "Pipa Lenye Chaji",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kisha mwanga wa leza huchora herufi zako kwa kubadilisha chaji hiyo kwa umbo kamili.",
