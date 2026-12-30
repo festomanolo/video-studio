@@ -181,3 +181,39 @@
         "time": "day",
         "type": "toon"
       }
+    },
+    {
+      "say": "Wafanyabiashara Wareno walileta vitambaa vidogo vya mraba vilivyoitwa lencos, vikapewa jina la leso.",
+      "visual": {
+        "cast": [
+          {
+            "act": "give",
+            "at": [
+              -0.75,
+              0
+            ],
+            "face": "ma",
+            "hold": "bag",
+            "id": "me",
+            "look": "merchant"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.75,
+              0
+            ],
+            "face": "me",
+            "id": "ma",
+            "look": "mama",
+            "mood": "happy"
+          }
+        ],
+        "era": "africa",
+        "label": "Lencos -> Leso",
+        "props": [
+          {
+            "at": [
+              -1.4,
+              -2.5
+            ],
