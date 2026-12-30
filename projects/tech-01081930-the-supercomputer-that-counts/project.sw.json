@@ -1,0 +1,45 @@
+{
+  "caption": "One machine can do 1.1 quintillion calculations per second. #supercomputer #frontier #exascale #techfacts #computing",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01081930-the-supercomputer-that-counts-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient electronic pulse",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Mashine moja inaweza kufanya mahesabu bilioni bilioni kwa sekunde moja tu.",
+      "visual": {
+        "bgQuery": "supercomputer server room",
+        "kicker": "KASI YA AJABU",
+        "subtitle": "Kompyuta inaweza kwenda kasi kiasi gani?",
+        "title": "Bilioni Bilioni Kwa Sekunde",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Mei elfu mbili ishirini na mbili, Frontier huko Tennessee ikawa kompyuta ya kwanza ya exascale.",
+      "visual": {
+        "bgQuery": "data center racks",
+        "label": "Mei: kompyuta kuu ya kwanza ya exascale",
+        "sub": "Frontier katika Maabara ya Oak Ridge, Tennessee",
+        "type": "stat",
+        "value": "2022"
+      }
+    },
+    {
+      "say": "Ilifikia mahesabu zaidi ya kwintilioni moja nukta moja kwa sekunde, moja yenye sifuri kumi na nane.",
+      "visual": {
+        "bgQuery": "glowing fiber optic cables",
+        "label": "kwintilioni mahesabu kwa sekunde",
+        "sub": "namba moja ikifuatiwa na sifuri 18",
+        "type": "stat",
+        "value": "1.1"
+      }
+    },
+    {
+      "say": "Fikiria timu kubwa ya wapiga makasia, ambapo kila kasia linavuta upande mmoja.",
+      "visual": {
+        "bgQuery": "rowing crew oars water",
