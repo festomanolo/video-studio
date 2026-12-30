@@ -486,3 +486,43 @@
     {
       "say": "Humo ndani, mwandishi Mary Shelley alianza kuandika hadithi maarufu ya kutisha: kitabu cha Frankenstein.",
       "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "candle",
+            "id": "ms",
+            "look": "woman",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Mary Shelley · Frankenstein",
+        "photo": {
+          "caption": "Picha ya kitabu cha kwanza cha Frankenstein, 1818",
+          "commons": "File:Frankenstein 1818 edition title page.jpg",
+          "cue": "Mary"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -0.7
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.7
+            ],
+            "id": "b",
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
