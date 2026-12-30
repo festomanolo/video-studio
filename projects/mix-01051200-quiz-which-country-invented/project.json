@@ -1,0 +1,45 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "vintage light bulb",
+  "caption": "From ancient paper to the QR code in your pocket, every invention started somewhere. Which one surprised you the most? #inventionquiz #worldtrivia #historyquiz #didyouknow #quiztime",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01051200-quiz-which-country-invented",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat electronic",
+    "under": 16
+  },
+  "scenes": [
+    {
+      "say": "Five everyday inventions. Can you match every one to its home country?",
+      "visual": {
+        "bgQuery": "vintage light bulb",
+        "emoji": "🌍",
+        "text": "5 Everyday Inventions: Which Country?",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "Question one. Which country first invented paper during the Han dynasty?",
+      "visual": {
+        "answer": 0,
+        "bgQuery": "ancient paper scroll",
+        "countdown": 3,
+        "options": [
+          "China",
+          "Egypt",
+          "Greece"
+        ],
+        "question": "Where was paper invented during the Han dynasty?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Question two. Where did doctor René Laennec invent the stethoscope in eighteen sixteen?",
+      "visual": {
+        "answer": 1,
+        "bgQuery": "doctor stethoscope",
+        "countdown": 3,
