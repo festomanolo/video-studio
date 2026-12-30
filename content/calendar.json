@@ -4151,6 +4151,8 @@
       "output": "projects/tech-01050730-how-search-engine-answers/out/tech-01050730-how-search-engine-answers.mp4",
       "planned": true,
       "project": "tech-01050730-how-search-engine-answers",
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How a search engine answers in a fraction of a second"
