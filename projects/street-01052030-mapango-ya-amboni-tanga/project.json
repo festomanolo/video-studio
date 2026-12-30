@@ -382,3 +382,51 @@
           {
             "act": "pray",
             "at": [
+              -0.6,
+              0
+            ],
+            "face": "cnd",
+            "id": "e",
+            "look": "elder"
+          },
+          {
+            "act": "pray",
+            "at": [
+              0.6,
+              0
+            ],
+            "face": "cnd",
+            "id": "ma",
+            "look": "mama"
+          }
+        ],
+        "crowd": {
+          "act": "pray",
+          "count": 16,
+          "mood": "calm"
+        },
+        "era": "africa",
+        "label": "Heshima ya mababu",
+        "props": [
+          {
+            "at": [
+              0,
+              0.3
+            ],
+            "id": "cnd",
+            "kind": "candles"
+          },
+          {
+            "at": [
+              0.3,
+              0.5
+            ],
+            "kind": "pot"
+          }
+        ],
+        "set": "cave",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
