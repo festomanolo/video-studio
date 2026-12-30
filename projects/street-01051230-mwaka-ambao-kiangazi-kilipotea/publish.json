@@ -1,4 +1,10 @@
 {
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "3c23f0b6-d5d4-4e25-ba2b-f953a0891c02",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/uW5cUf8lDM.mp4"
+  },
   "nextAttempt": 0,
   "queuedAt": 1798605292.249844,
   "status": "pending"
