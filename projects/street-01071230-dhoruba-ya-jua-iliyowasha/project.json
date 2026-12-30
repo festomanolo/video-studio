@@ -276,3 +276,43 @@
             "focus": "planet"
           },
           {
+            "cam": "close",
+            "cue": "Dunia",
+            "focus": "rc",
+            "shake": true
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo maajabu yalipoanza. Mwanga wa kaskazini ulionekana mpaka Karibiani.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.7,
+              0
+            ],
+            "id": "sa",
+            "look": "sailor",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0
+            ],
+            "hold": "telescope",
+            "id": "ca",
+            "look": "captain",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 20,
