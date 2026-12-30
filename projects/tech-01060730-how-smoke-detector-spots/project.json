@@ -1,0 +1,148 @@
+{
+  "caption": "Inside many smoke alarms, a tiny light beam is trying to miss a sensor. #smokedetector #howitworks #everydaytech #homesafety",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01060730-how-smoke-detector-spots",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient minimal tech",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Inside many smoke alarms, a tiny light beam is trying to miss a sensor.",
+      "visual": {
+        "bgQuery": "smoke detector ceiling",
+        "kicker": "INSIDE YOUR SMOKE ALARM",
+        "title": "A Beam Trying To Miss",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Inside sits a dark chamber where a small light shines straight past a sensor.",
+      "visual": {
+        "bgQuery": "dark room flashlight",
+        "items": [
+          {
+            "cue": "dark",
+            "icon": "🌑",
+            "text": "Light-tight dark chamber"
+          },
+          {
+            "cue": "light",
+            "icon": "🔦",
+            "text": "Small beam shines straight"
+          },
+          {
+            "cue": "past",
+            "icon": "🎯",
+            "text": "Aimed past the sensor"
+          }
+        ],
+        "title": "The Dark Chamber",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "As long as the air stays clear, that sensor sits in total darkness.",
+      "visual": {
+        "bgQuery": "dark hallway night",
+        "kicker": "CLEAN AIR",
+        "subtitle": "Nothing hits the sensor",
+        "title": "Total Darkness, Quiet Alarm",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Picture dust floating through a sunbeam in a dark room, suddenly glowing bright.",
+      "visual": {
+        "bgQuery": "sunbeam dust dark room",
+        "kicker": "THE SUNBEAM TRICK",
+        "subtitle": "Tiny specks catch the beam",
+        "title": "Floating Dust Reveals Light",
+        "type": "title"
+      }
+    },
+    {
+      "say": "When smoke drifts inside, tiny smoke particles bounce that hidden light in every direction.",
+      "visual": {
+        "bgQuery": "rising smoke dark",
+        "items": [
+          {
+            "cue": "smoke",
+            "icon": "💨",
+            "text": "Smoke drifts inside"
+          },
+          {
+            "cue": "particles",
+            "icon": "✨",
+            "text": "Tiny particles catch light"
+          },
+          {
+            "cue": "bounce",
+            "icon": "🔀",
+            "text": "Light scatters everywhere"
+          }
+        ],
+        "title": "Smoke Enters The Chamber",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Part of that scattered light hits the sensor, immediately triggering the loud alarm.",
+      "visual": {
+        "bgQuery": "fire alarm ceiling",
+        "nodes": [
+          {
+            "cue": "scattered",
+            "id": "scatter",
+            "label": "Scattered Light",
+            "sub": "bounced by smoke"
+          },
+          {
+            "cue": "sensor",
+            "id": "sensor",
+            "label": "Light Sensor",
+            "sub": "spots the glow"
+          },
+          {
+            "cue": "alarm",
+            "id": "alarm",
+            "label": "Loud Alarm",
+            "sub": "triggers right away"
+          }
+        ],
+        "title": "From Darkness To Alarm",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "So the alarm only wakes up the moment its hidden beam finally gets caught.",
+      "visual": {
+        "kicker": "SIMPLE PHYSICS",
+        "preset": "orbit",
+        "subtitle": "One scattered beam saves lives",
+        "title": "Darkness Keeps You Safe",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "A tiny beam in the dark can save lives. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "home safety smoke alarm",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "A Tiny Beam Saves Lives",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "In clean air, the sensor sees total darkness.\nThe moment smoke drifts in, tiny particles scatter that beam onto the sensor.\nWhat everyday gadget's secret surprised you most?",
+    "card": {
+      "bottom": "When smoke drifts in, scattered light triggers the alarm.",
+      "top": "A tiny light beam is trying to miss a sensor"
+    },
+    "hashtags": [
+      "#smokedetector",
+      "#howitworks",
+      "#everydaytech",
