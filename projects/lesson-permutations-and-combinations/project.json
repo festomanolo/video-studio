@@ -367,3 +367,34 @@
      {
       "cue": "group",
       "set": {
+       "chipA.opacity": 1,
+       "chipA.x": 0.6,
+       "chipA.y": 0,
+       "chipC.x": -0.6,
+       "chipC.y": 0,
+       "chipB.opacity": 0.3,
+       "chipD.opacity": 0.3
+      },
+      "over": 0.8,
+      "show": [
+       "basket"
+      ],
+      "card": ""
+     },
+     {
+      "cue": "twice",
+      "pulse": [
+       "ordA",
+       "ordC"
+      ]
+     },
+     {
+      "cue": "six",
+      "card": "12 ÷ 2 = [deepteal:6]",
+      "pulse": [
+       "basket"
+      ]
+     }
+    ],
+    "objects": [
+     {
