@@ -4286,6 +4286,8 @@
     {
       "channel": "tech",
       "date": "2027-01-08",
+      "engine": "studio",
+      "error": null,
       "facts": "In May 2022, a supercomputer called Frontier at Oak Ridge National Laboratory in Tennessee became the world's first official exascale supercomputer. It reached more than 1.1 quintillion calculations per second, where one quintillion is a one followed by 18 zeros, or a billion billion. Scientists use machines like Frontier to model climate, study new materials and simulate nuclear fusion. Inspiring idea: when thousands of small processors pull in the same direction, impossible maths becomes everyday work.",
       "format": "mind-blowing scale",
       "hook": "One machine can do a billion billion calculations in a single second.",
