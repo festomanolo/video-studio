@@ -134,3 +134,19 @@
      "broken2": 0
     },
     "do": [
+     { "cue": "instead", "set": { "me.mood": "calm" } }
+    ],
+    "objects": [
+     { "id": "topRail", "type": "line", "x1": -3, "y1": 2, "x2": 3, "y2": 2, "color": "grey", "width": 6 },
+     { "id": "bottomRail", "type": "line", "x1": -3, "y1": -2, "x2": 3, "y2": -2, "color": "grey", "width": 6 },
+     { "id": "leftWire", "type": "line", "x1": -3, "y1": 2, "x2": -3, "y2": -2, "color": "grey", "width": 6 },
+     { "id": "battery2", "type": "prop", "kind": "battery", "x": -3, "y": 0, "size": 1.3, "z": 1 },
+     { "id": "branch1Top", "type": "line", "x1": 0, "y1": 2, "x2": 0, "y2": 0.9, "color": "grey", "width": 6 },
+     { "id": "branch1Bottom", "type": "line", "x1": 0, "y1": -0.9, "x2": 0, "y2": -2, "color": "grey", "width": 6 },
+     { "id": "bulb3", "type": "prop", "kind": "bulb", "x": 0, "y": 0, "size": 1.1, "z": 1, "cue": "separate", "level": "if(broken1==1,0,1)" },
+     { "id": "branch2Top", "type": "line", "x1": 2.2, "y1": 2, "x2": 2.2, "y2": 0.9, "color": "grey", "width": 6 },
+     { "id": "branch2Bottom", "type": "line", "x1": 2.2, "y1": -0.9, "x2": 2.2, "y2": -2, "color": "grey", "width": 6 },
+     { "id": "bulb4", "type": "prop", "kind": "bulb", "x": 2.2, "y": 0, "size": 1.1, "z": 1, "cue": "paths", "level": "if(broken2==1,0,1)" },
+     { "id": "me", "type": "mascot", "x": 0, "y": -3.2, "size": 0.9 }
+    ]
+   }
