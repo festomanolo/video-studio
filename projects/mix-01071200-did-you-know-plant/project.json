@@ -403,3 +403,61 @@
             "cue": "Earth",
             "do": {
               "kid": "cheer"
+            },
+            "focus": "kid"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Further west in California stands Hyperion, the tallest known living tree at about 116 metres.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.55,
+              0.2
+            ],
+            "face": "right",
+            "id": "hiker",
+            "look": "explorer",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.2
+            ],
+            "face": "left",
+            "id": "visitor",
+            "look": "woman",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Hyperion, California",
+        "props": [
+          {
+            "at": [
+              0.05,
+              -1.6
+            ],
+            "id": "hyperion",
+            "kind": "tree",
+            "size": 2.2
+          }
+        ],
+        "set": "forest",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "low",
+            "cue": "Hyperion",
+            "focus": "hyperion"
+          },
