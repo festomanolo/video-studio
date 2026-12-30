@@ -4752,6 +4752,8 @@
       "output": "projects/street-01072030-kimondo-cha-mbozi-kwa/out/street-01072030-kimondo-cha-mbozi-kwa.mp4",
       "planned": true,
       "project": "street-01072030-kimondo-cha-mbozi-kwa",
+      "resume": null,
+      "retryAfter": null,
       "slot": "20:30",
       "status": "making",
       "topic": "Kimondo cha Mbozi kwa nini hakina shimo"
