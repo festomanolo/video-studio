@@ -526,3 +526,51 @@
         ],
         "label": "Tanga, Tanzania",
         "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "gizani",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kilomita nane tu kutoka Tanga, chini ya ardhi kuna mapango makubwa zaidi Afrika Mashariki.\nKati ya vyumba kumi, ni kimoja tu kinachotembelewa leo.\nJe, ungeingia gizani peke yako?",
+    "hashtags": [
+      "#Amboni",
+      "#Tanga",
+      "#historia",
+      "#Tanzania",
+      "#simulizi"
+    ],
+    "hook": "Mapango ya miaka milioni 150 yenye vyumba kumi gizani kaskazini mwa Tanga",
+    "ytDescription": "Mapango ya Amboni kaskazini mwa Tanga yana historia ya miaka milioni 150 na heshima kubwa ya mababu. Tazama video zetu nyingine za historia ya Tanzania.",
+    "ytTags": [
+      "Mapango ya Amboni",
+      "Tanga Tanzania",
+      "historia ya Tanzania",
+      "Amboni Caves",
+      "simulizi za kweli"
+    ],
+    "ytTitle": "Siri ya Mapango ya Amboni Tanga Yenye Vyumba Kumi Gizani"
+  },
+  "style": "cinematic",
+  "theme": "forest",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street-george"
+  }
+}
