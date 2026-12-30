@@ -390,3 +390,35 @@
             "face": "camera",
             "hold": "lantern",
             "id": "s",
+            "look": "msimulizi"
+          }
+        ],
+        "era": "africa",
+        "props": [
+          {
+            "at": [
+              -0.9,
+              -0.7
+            ],
+            "kind": "rock",
+            "size": 1.4
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "vilifuta",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "jamii"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "rain"
