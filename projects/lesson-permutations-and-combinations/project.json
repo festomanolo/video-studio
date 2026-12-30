@@ -398,3 +398,34 @@
     ],
     "objects": [
      {
+      "id": "ordA",
+      "type": "label",
+      "x": -1.8,
+      "y": 1.7,
+      "text": "A then C",
+      "style": "plain",
+      "color": "ink",
+      "size": 0.5,
+      "cue": "group"
+     },
+     {
+      "id": "ordC",
+      "type": "label",
+      "x": 1.8,
+      "y": 1.7,
+      "text": "C then A",
+      "style": "plain",
+      "color": "ink",
+      "size": 0.5,
+      "cue": "group"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A race order is a permutation. Choosing a cleaning team is a combination.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "hide": [
