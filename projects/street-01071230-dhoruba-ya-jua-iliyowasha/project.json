@@ -37,3 +37,43 @@
             "at": [
               0.2,
               -0.5
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.2,
+              -0.5
+            ],
+            "kind": "gears",
+            "y": 0.85
+          },
+          {
+            "at": [
+              -0.2,
+              -0.5
+            ],
+            "kind": "letter",
+            "y": 0.85
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "gears",
+            "shake": true
+          },
+          {
+            "cam": "close",
+            "cue": "anga",
+            "focus": "op"
+          },
+          {
+            "cam": "extreme",
+            "cue": "nyaya",
+            "focus": "gears",
+            "shake": true
+          }
+        ],
+        "time": "night",
