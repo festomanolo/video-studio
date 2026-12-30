@@ -106,5 +106,15 @@
             "label": "hiddenhistory",
             "value": "hiddenhistory"
           },
-  "status": "pending"
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "The Ancient Wonder Found Underwater: Lighthouse of Alexandria #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
 }
