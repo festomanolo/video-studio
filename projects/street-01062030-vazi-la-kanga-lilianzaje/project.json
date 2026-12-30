@@ -364,3 +364,39 @@
           }
         ],
         "set": "room",
+        "shots": [
+          {
+            "cam": "medium"
+          },
+          {
+            "cam": "close",
+            "cue": "pindo",
+            "focus": "ma"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Miundo ya mwanzo yenye madoa meupe ilifanana na ndege kanga, ndipo vazi likapata jina lake.",
+      "visual": {
+        "cast": [
+          {
+            "act": "laugh",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "ma",
+            "id": "el",
+            "look": "elder",
+            "mood": "happy"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "el",
