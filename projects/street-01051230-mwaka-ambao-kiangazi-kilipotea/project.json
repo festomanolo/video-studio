@@ -567,3 +567,44 @@
             "cam": "close",
             "cue": "nguvu",
             "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "Nifollow"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mwaka 1815, Mlima Tambora ulilipuka na kufunika anga kwa majivu.\nMwaka uliofuata theluji ilinyesha Juni, na Mary Shelley akaandika Frankenstein.\nUnadhani mlima mmoja unaweza kubadili hali ya hewa ya dunia nzima?",
+    "hashtags": [
+      "#historia",
+      "#Tanzania",
+      "#Tambora",
+      "#Frankenstein",
+      "#simulizi"
+    ],
+    "hook": "Mlima mmoja huko Indonesia ulifutaje msimu mzima wa joto duniani mwaka 1816? 🌋",
+    "ytDescription": "Mlipuko wa Mlima Tambora mwaka 1815 ulififisha mwanga wa jua na kuleta theluji mwezi Juni mwaka 1816. Majira hayo ya baridi pia yalimpa Mary Shelley wazo la kuandika Frankenstein. Tazama siri nyingine za historia hapa chini.",
+    "ytTags": [
+      "mwaka bila kiangazi",
+      "1816",
+      "mlima tambora",
+      "frankenstein",
+      "mary shelley",
+      "historia ya dunia",
+      "siri za dunia"
+    ],
+    "ytTitle": "1816: Mwaka Ambao Kiangazi Kilipotea Duniani Kwa Sababu ya Mlima Mmoja"
+  },
+  "style": "cinematic",
+  "theme": "slate",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street"
+  }
+}
