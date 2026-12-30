@@ -33,3 +33,15 @@
         "type": "fact"
       }
     },
+    {
+      "hold": 0.5,
+      "say": "Number five is Baffin Island in Canada, covering about 507,000 square kilometres.",
+      "visual": {
+        "bgQuery": "arctic fjord snow",
+        "imageQuery": "arctic fjord snow",
+        "rank": 5,
+        "title": "Baffin Island, Canada",
+        "type": "list"
+      }
+    },
+    {
