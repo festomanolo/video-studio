@@ -213,3 +213,34 @@
      {
       "id": "slot1",
       "type": "label",
+      "x": -1.2,
+      "y": -2.3,
+      "text": "1st",
+      "style": "plain",
+      "color": "line",
+      "size": 0.5,
+      "cue": "first"
+     },
+     {
+      "id": "slot2",
+      "type": "label",
+      "x": 1.2,
+      "y": -2.3,
+      "text": "2nd",
+      "style": "plain",
+      "color": "line",
+      "size": 0.5,
+      "cue": "second"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A first, C second: that is one order.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "first",
+      "pulse": [
+       "chipA"
