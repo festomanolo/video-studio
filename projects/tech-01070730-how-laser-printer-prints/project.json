@@ -102,8 +102,9 @@
     {
       "say": "And that is why your freshly printed pages always come out warm.",
       "visual": {
-        "type": "title",
+        "bgQuery": "warm paper stack",
         "kicker": "THE PAYOFF",
+        "subtitle": "Melted powder, never wet ink",
         "title": "Warm Off The Press",
         "subtitle": "Melted powder, never wet ink",
         "bgQuery": "warm paper stack"
