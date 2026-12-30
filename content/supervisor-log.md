@@ -59,3 +59,4 @@
 - **needs a human**: One `planned` item in [calendar.json](file:///Volumes/MacX/projects/video-studio/content/calendar.json#L1358-L1376) is dated before today (`2026-12-30`): `c0070` (`2026-12-12`, "Why dark mode saves battery on some phones", `tries: 1`), which remains queued behind upcoming slots — trigger it manually in the GUI or mark it `skipped`.
 
 ## 2026-12-30 13:06
+- **healthy**: AutoPost is reachable (`keyConfigured: true`, 0 recent errors, 72 scheduled ahead) and every entry in `publish` has status `done` with no errors.
