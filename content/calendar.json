@@ -4497,6 +4497,8 @@
       "hook": "One of the Seven Wonders of the Ancient World was found on the sea floor.",
       "id": "c0239",
       "job": "j1a2c76abd02",
+      "makeTries": null,
+      "output": "projects/mix-01072100-the-lighthouse-of-alexandria/out/mix-01072100-the-lighthouse-of-alexandria.mp4",
       "planned": true,
       "project": "mix-01072100-the-lighthouse-of-alexandria",
       "slot": "21:00",
