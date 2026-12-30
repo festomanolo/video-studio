@@ -364,3 +364,43 @@
               0
             ],
             "face": "camera",
+            "id": "f1",
+            "look": "peasant",
+            "mood": "sad"
+          },
+          {
+            "act": "angry",
+            "at": [
+              0.8,
+              0.1
+            ],
+            "face": "f1",
+            "hold": "coin",
+            "id": "m1",
+            "look": "merchant"
+          }
+        ],
+        "era": "modern",
+        "label": "Ulaya na Amerika Kaskazini",
+        "props": [
+          {
+            "at": [
+              0.9,
+              -0.8
+            ],
+            "id": "c",
+            "kind": "cart"
+          },
+          {
+            "at": [
+              -1.0,
+              -0.5
+            ],
+            "kind": "crate"
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "wide"
+          },
