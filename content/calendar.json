@@ -4179,6 +4179,7 @@
       "topic": "The mirrors on the Moon we still shoot with lasers"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2027-01-06",
       "engine": "studio",
