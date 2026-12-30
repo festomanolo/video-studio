@@ -4570,6 +4570,8 @@
     {
       "channel": "mix",
       "date": "2027-01-09",
+      "engine": "studio",
+      "error": null,
       "facts": "Original fiction, a warm 25-35 second story with a beginning, a small struggle and a happy ending: a bright paper kite breaks loose from a windy hilltop and tumbles nervously over rooftops, afraid it will end up torn in a puddle; a gentle gust lifts it over a quiet courtyard wall and sets it down beside a shy child watching the sky from a step; the child ties on a new spool of string and runs laughing into the breeze, giving the kite a second flight. Invent no real facts.",
       "format": "short story",
       "hook": "When its string snapped, the paper kite thought its story was over.",
