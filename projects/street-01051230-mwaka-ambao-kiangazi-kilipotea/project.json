@@ -445,3 +445,44 @@
         },
         "props": [
           {
+            "at": [
+              0,
+              -0.8
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.2,
+              -0.8
+            ],
+            "id": "can",
+            "kind": "candles",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "orbit",
+            "focus": "ms"
+          },
+          {
+            "cam": "close",
+            "cue": "Geneva",
+            "focus": "ms"
+          },
+          {
+            "cam": "insert",
+            "cue": "mvua",
+            "focus": "can"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "rain"
+      }
+    },
+    {
+      "say": "Humo ndani, mwandishi Mary Shelley alianza kuandika hadithi maarufu ya kutisha: kitabu cha Frankenstein.",
+      "visual": {
