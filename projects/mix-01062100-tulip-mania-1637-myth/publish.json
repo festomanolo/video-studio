@@ -14,3 +14,20 @@
   "queuedAt": 1798630064.392307,
   "status": "done",
   "targets": {
+    "instagram-faceless": {
+      "caption": "Did a single tulip bulb really crash the Dutch economy in 1637? The archives tell a different story.\n\nIn 1637, striped tulips traded in taverns through paper contracts. Then buyers walked away, and historians found very few people actually went bankrupt. Why do exaggerated stories stick better than the quieter truth?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#tulipmania #dutchhistory #hiddenhistory #historymyths #didyouknow",
+      "channel": "florah_vista",
+      "date": "2027-01-06T18:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "21:00 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmya1y66200119kj0a432thmd"
+        }
+      ],
+      "scheduledAt": 1798630145.262271,
+      "settings": {
