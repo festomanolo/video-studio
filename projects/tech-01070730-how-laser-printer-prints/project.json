@@ -141,11 +141,10 @@
       "how it works",
       "everyday tech"
     ],
-    "card": {
-      "top": "A laser printer never sprays wet ink",
-      "bottom": "Static electricity and heat melt dry powder into the page."
-    }
+    "ytTitle": "How a Laser Printer Prints With Static Electricity"
   },
+  "style": "tech",
+  "theme": "blueprint",
   "translations": {
     "sw": {
       "scenes": [
