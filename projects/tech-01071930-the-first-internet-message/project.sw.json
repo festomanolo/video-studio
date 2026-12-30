@@ -1,0 +1,145 @@
+{
+  "caption": "The very first internet message crashed after two letters. #internethistory #arpanet #techhistory #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01071930-the-first-internet-message-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "warm analog documentary",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Ujumbe wa kwanza kabisa kutumwa kwenye intaneti ya mwanzo ulikwama katikati ya neno.",
+      "visual": {
+        "bgQuery": "vintage computer",
+        "kicker": "UJUMBE WA KWANZA WA INTANETI",
+        "title": "Ulikwama Katikati Ya Neno",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Tarehe ishirini na tisa Oktoba, mwaka sitini na tisa, mwanafunzi Charley Kline alijaribu kutuma neno login.",
+      "visual": {
+        "bgQuery": "university campus",
+        "label": "Oktoba ishirini na tisa",
+        "sub": "Chuo Kikuu cha California, Los Angeles",
+        "type": "stat",
+        "value": "1969"
+      }
+    },
+    {
+      "say": "Alilituma kupitia ARPANET kwenda kwa mtengeneza programu Bill Duvall katika taasisi ya Stanford.",
+      "visual": {
+        "bgQuery": "mainframe computer",
+        "nodes": [
+          {
+            "cue": "Alilituma",
+            "id": "kline",
+            "label": "Charley Kline",
+            "sub": "Los Angeles"
+          },
+          {
+            "cue": "ARPANET",
+            "id": "net",
+            "label": "ARPANET",
+            "sub": "intaneti ya mwanzo"
+          },
+          {
+            "cue": "Stanford",
+            "id": "duvall",
+            "label": "Bill Duvall",
+            "sub": "Stanford Research Institute"
+          }
+        ],
+        "title": "Kompyuta Mbili, Mtandao Mmoja",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Wakiongea kwenye simu kama kuhakikisha rafiki amesikia, aliandika herufi L, kisha O.",
+      "visual": {
+        "bgQuery": "rotary telephone",
+        "items": [
+          {
+            "cue": "simu",
+            "icon": "📞",
+            "text": "Piga simu kwa Bill"
+          },
+          {
+            "cue": "L",
+            "icon": "✅",
+            "text": "Andika L — imefika"
+          },
+          {
+            "cue": "O",
+            "icon": "✅",
+            "text": "Andika O — imefika"
+          }
+        ],
+        "title": "Herufi Moja Kwa Wakati",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Charley alipoandika G, mfumo mzima ulikwama. Ujumbe wa kwanza ukabaki kuwa LO tu.",
+      "visual": {
+        "bgQuery": "computer keyboard",
+        "kicker": "MFUMO ULIKWAMA",
+        "subtitle": "Ilisimama kwenye herufi G",
+        "title": "Ujumbe: LO",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Baada ya kama saa moja na marekebisho, neno zima la login lilifika salama.",
+      "visual": {
+        "bgQuery": "glowing computer screen",
+        "label": "saa moja hadi marekebisho",
+        "sub": "Neno zima LOGIN hatimaye lilifika",
+        "type": "stat",
+        "value": "1"
+      }
+    },
+    {
+      "say": "Kosa lile la herufi mbili likazaa mtandao wa dunia unaounganisha kila simu na kompyuta leo.",
+      "visual": {
+        "kicker": "KUTOKA LO HADI DUNIANI",
+        "preset": "globe",
+        "subtitle": "Ulianza na neno lililokwama",
+        "title": "Mtandao Wa Dunia",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Mafanikio makubwa mara nyingi huanza na kukwama. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "smartphone screen",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Mafanikio Huanza Na Kukwama",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mwaka 1969, Charley Kline alijaribu kutuma neno LOGIN kupitia ARPANET huku akiongea na Bill Duvall kwenye simu.\nHerufi L na O zilifika, kisha mfumo ukakwama kwenye G — ujumbe wa kwanza ukawa LO.\nUmeshawahi kupata hitilafu ndogo iliyoleta jambo kubwa?",
+    "hashtags": [
+      "#historiayaintaneti",
+      "#arpanet",
+      "#historiayateknolojia",
+      "#teknolojia",
+      "#elimuyateknolojia"
+    ],
+    "hook": "Ujumbe wa kwanza wa intaneti haukumaliza kuandikwa. Nini kilitokea?"
+  },
+  "style": "cinematic",
+  "theme": "blueprint",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
