@@ -27,3 +27,6 @@
     },
     {
       "say": "In May 2022, Frontier at Oak Ridge in Tennessee became the first official exascale supercomputer.",
+      "visual": {
+        "type": "stat",
+        "value": "2022",
