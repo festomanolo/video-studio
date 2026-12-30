@@ -40,3 +40,17 @@
  },
  "scenes": [
   {
+   "say": "You spray perfume in one corner of the room. Soon you smell it everywhere, but nobody carried it there. How does it travel?",
+   "visual": {
+    "type": "lesson",
+    "room": "class",
+    "card": "How does it travel?",
+    "vars": { "s": 0 },
+    "do": [
+     { "cue": "nobody", "set": { "me.mood": "think" } },
+     { "cue": "How", "card": "How does it travel?", "set": { "me.mood": "wow" }, "pulse": ["me"] }
+    ],
+    "objects": [
+     { "id": "mid", "type": "line", "x1": 0, "y1": 4.6, "x2": 0, "y2": -4.6, "color": "grey", "width": 3, "dash": true },
+     { "id": "walls", "type": "poly", "x": 0, "y": 0, "points": [[-4.4, 4.6], [-4.4, -4.6], [4.4, -4.6], [4.4, 4.6]], "open": true, "width": 7 },
+     { "id": "spray", "type": "prop", "kind": "cloud", "x": -2.6, "y": 3.6, "size": 1.1 },
