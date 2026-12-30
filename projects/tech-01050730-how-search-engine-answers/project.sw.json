@@ -78,3 +78,83 @@
           }
         ],
         "title": "Kama Faharasa Ya Kitabu",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Unapoandika swali, hukagua faharasa hiyo na kupanga kurasa bora zaidi.",
+      "visual": {
+        "kicker": "UNAPOTAFUTA",
+        "preset": "cubes",
+        "subtitle": "Matokeo muhimu hupanda juu",
+        "title": "Hukagua Faharasa, Hupanga Kurasa",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Unapata jibu kwa sehemu ndogo ya sekunde, kwa sababu kusoma kulifanyika mapema.",
+      "visual": {
+        "bgQuery": "person typing laptop",
+        "kicker": "MATOKEO YAKE",
+        "subtitle": "Kazi ngumu ya kusoma ilifanyika mapema",
+        "title": "Sehemu Ndogo Ya Sekunde",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Ndiyo maana kurasa mpya huchukua muda kidogo kabla ya kuonekana kwenye matokeo.",
+      "visual": {
+        "bgQuery": "hourglass sand",
+        "items": [
+          {
+            "cue": "mpya",
+            "icon": "✨",
+            "text": "Ukurasa mpya unawekwa"
+          },
+          {
+            "cue": "kidogo",
+            "icon": "⏳",
+            "text": "Husubiri crawler ifike"
+          },
+          {
+            "cue": "matokeo",
+            "icon": "🔎",
+            "text": "Huongezwa kwenye faharasa"
+          }
+        ],
+        "title": "Kwa Nini Kurasa Mpya Husubiri",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kila jibu la haraka huanza na maandalizi ya kimya. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "smartphone night screen",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Maandalizi Huanza Mapema",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Husoma kurasa za umma mapema na kuzipanga kwenye faharasa kubwa kama ya kitabu.\nUnapotafuta, hukagua faharasa hiyo kwa sehemu ndogo ya sekunde.\nNi teknolojia gani ya kila siku inayokushangaza zaidi?",
+    "hashtags": [
+      "#injiniyautafutaji",
+      "#teknolojia",
+      "#jinsiinavyofanyakazi",
+      "#intaneti",
+      "#elimu"
+    ],
+    "hook": "Injini ya utafutaji haitafuti intaneti nzima unapobonyeza enter. Basi kinatokea nini?"
+  },
+  "style": "tech",
+  "theme": "blueprint",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.14,
+    "timesteps": 10
+  }
+}
