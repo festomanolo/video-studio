@@ -4471,6 +4471,8 @@
       "output": "projects/mix-01071200-did-you-know-plant/out/mix-01071200-did-you-know-plant.mp4",
       "planned": true,
       "project": "mix-01071200-did-you-know-plant",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Did you know: plant and tree facts that sound unreal"
