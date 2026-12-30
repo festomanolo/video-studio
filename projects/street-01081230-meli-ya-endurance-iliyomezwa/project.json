@@ -353,3 +353,43 @@
             "look": "captain",
             "mood": "calm"
           },
+          {
+            "act": "work",
+            "at": [
+              0.6,
+              0
+            ],
+            "face": "right",
+            "id": "s1",
+            "look": "sailor",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "Kilomita 1,300",
+        "props": [
+          {
+            "at": [
+              0.1,
+              -1.1
+            ],
+            "kind": "ship"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "sh",
+            "shake": true
+          },
+          {
+            "cam": "push",
+            "cue": "1,300",
+            "focus": "ship"
+          },
+          {
+            "cam": "crane",
+            "cue": "South"
+          }
+        ],
