@@ -1,0 +1,131 @@
+{
+  "id": "tech-01070730-how-laser-printer-prints",
+  "mode": "explainer",
+  "format": "vertical",
+  "fps": 30,
+  "theme": "blueprint",
+  "style": "tech",
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  },
+  "music": {
+    "query": "ambient tech pulse",
+    "volume": 0.08
+  },
+  "caption": "A laser printer melts dry powder onto paper using static electricity. #laserprinter #staticelectricity #howitworks #everydaytech",
+  "scenes": [
+    {
+      "say": "A laser printer does not spray wet ink. It melts powder onto paper.",
+      "visual": {
+        "type": "title",
+        "kicker": "HOW IT WORKS",
+        "title": "Inkless Printing",
+        "bgQuery": "laser printer"
+      }
+    },
+    {
+      "say": "Inside, a spinning drum gets an electrical charge, ready to hold your page.",
+      "visual": {
+        "type": "bullets",
+        "title": "The Charged Drum",
+        "items": [
+          {
+            "cue": "spinning",
+            "icon": "🔄",
+            "text": "Spinning drum"
+          },
+          {
+            "cue": "electrical",
+            "icon": "⚡",
+            "text": "Electrical charge"
+          },
+          {
+            "cue": "page",
+            "icon": "📄",
+            "text": "Ready for your page"
+          }
+        ],
+        "bgQuery": "printer drum"
+      }
+    },
+    {
+      "say": "Then a laser beam draws your letters by flipping that charge in exact shapes.",
+      "visual": {
+        "type": "scene3d",
+        "preset": "orbit",
+        "kicker": "THE LASER BEAM",
+        "title": "Drawing With Light",
+        "subtitle": "Changing the charge in letter shapes"
+      }
+    },
+    {
+      "say": "Dry powdered ink called toner sticks only to that pattern, like a rubbed balloon.",
+      "visual": {
+        "type": "fact",
+        "label": "TONER POWDER",
+        "text": "Static electricity pulls dry powder onto the charged letters, like a balloon on a wall",
+        "imageQuery": "balloon static"
+      }
+    },
+    {
+      "say": "Next, the drum rolls that powder onto your paper, and hot rollers press it.",
+      "visual": {
+        "type": "diagram",
+        "title": "From Drum to Page",
+        "nodes": [
+          {
+            "id": "drum",
+            "label": "Charged Drum",
+            "sub": "holds toner",
+            "cue": "drum"
+          },
+          {
+            "id": "paper",
+            "label": "Paper",
+            "sub": "picks up powder",
+            "cue": "paper"
+          },
+          {
+            "id": "fuser",
+            "label": "Hot Rollers",
+            "sub": "press and melt",
+            "cue": "rollers"
+          }
+        ],
+        "bgQuery": "printing paper"
+      }
+    },
+    {
+      "say": "Those hot rollers, called a fuser, melt the toner straight into the paper fibres.",
+      "visual": {
+        "type": "fact",
+        "label": "THE FUSER",
+        "text": "Heat melts the powder right into the paper fibres",
+        "imageQuery": "laser printer paper"
+      }
+    },
+    {
+      "say": "And that is why your freshly printed pages always come out warm.",
+      "visual": {
+        "type": "title",
+        "kicker": "THE PAYOFF",
+        "title": "Warm Off The Press",
+        "subtitle": "Melted powder, never wet ink",
+        "bgQuery": "warm paper stack"
+      }
+    },
+    {
+      "say": "Static electricity turns dust into crisp words. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "type": "outro",
+        "title": "Static Electricity, Not Wet Ink",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "bgQuery": "office printer"
+      }
+    }
+  ],
+  "social": {
+    "hook": "A laser printer does not spray wet ink. So how do the letters get on the page?",
+    "caption": "Static electricity draws your page onto a spinning drum, then heat melts dry powder into the paper.\nThat is why fresh printouts always feel warm.\nWhat everyday machine should we open up next?",
+    "hashtags": [
