@@ -4265,6 +4265,8 @@
     {
       "channel": "tech",
       "date": "2027-01-08",
+      "engine": "studio",
+      "error": null,
       "facts": "Aircraft carry two flight recorders, one for flight data and one for cockpit audio, both painted bright orange with reflective tape so search teams can spot them. Their memory chips sit inside a thick, insulated core wrapped in tough stainless steel or titanium built to survive huge impacts, crushing pressure and intense fuel fires above 1,000 degrees Celsius. If a recorder lands in water, an attached underwater beacon starts sending out acoustic pings for at least 30 days, and newer models are built to ping for up to 90 days.",
       "format": "how it works",
       "hook": "An aeroplane's black box is not actually black.",
