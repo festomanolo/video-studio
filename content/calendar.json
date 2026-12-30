@@ -4381,6 +4381,8 @@
       "output": "projects/mix-01052100-rms-carpathia-the-ship/out/mix-01052100-rms-carpathia-the-ship.mp4",
       "planned": true,
       "project": "mix-01052100-rms-carpathia-the-ship",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "RMS Carpathia: the ship that raced through ice to save Titanic's survivors"
