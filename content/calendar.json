@@ -4252,6 +4252,7 @@
       "id": "c0225",
       "job": "j1a2c700c8f5",
       "planned": true,
+      "project": "tech-01071930-the-first-internet-message",
       "slot": "19:30",
       "status": "planned",
       "topic": "The first internet message crashed after two letters"
