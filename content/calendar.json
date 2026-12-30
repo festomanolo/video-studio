@@ -4294,6 +4294,7 @@
       "id": "c0227",
       "job": "j1a2c8572946",
       "planned": true,
+      "project": "tech-01081930-the-supercomputer-that-counts",
       "slot": "19:30",
       "status": "planned",
       "topic": "The supercomputer that counts a quintillion times a second"
