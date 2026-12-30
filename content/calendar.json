@@ -4210,6 +4210,8 @@
       "hook": "Moving satellites much closer to Earth changed how fast space internet feels.",
       "id": "c0223",
       "job": "j1a2c62c5bee",
+      "makeTries": null,
+      "output": "projects/tech-01061930-low-orbit-satellites-internet/out/tech-01061930-low-orbit-satellites-internet.mp4",
       "planned": true,
       "project": "tech-01061930-low-orbit-satellites-internet",
       "slot": "19:30",
