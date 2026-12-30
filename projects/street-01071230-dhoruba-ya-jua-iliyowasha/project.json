@@ -316,3 +316,43 @@
         "crowd": {
           "act": "look",
           "count": 20,
+          "mood": "calm"
+        },
+        "era": "modern",
+        "label": "Karibiani, 1859",
+        "photo": {
+          "caption": "Picha: mfano wa mwanga wa kaskazini (aurora), 2005",
+          "commons": "File:Aurora borealis over Eielson Air Force Base, Alaska.jpg",
+          "cue": "kaskazini"
+        },
+        "props": [
+          {
+            "at": [
+              1.4,
+              -3.0
+            ],
+            "kind": "ship"
+          },
+          {
+            "at": [
+              -1.1,
+              0.5
+            ],
+            "kind": "lantern"
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "low",
+            "cue": "Mwanga",
+            "focus": "sa"
+          },
+          {
+            "cam": "crane",
+            "cue": "Karibiani"
+          }
+        ],
