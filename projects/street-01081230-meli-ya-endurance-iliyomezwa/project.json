@@ -393,3 +393,42 @@
             "cue": "South"
           }
         ],
+        "time": "grey",
+        "type": "toon",
+        "weather": "rain"
+      }
+    },
+    {
+      "say": "Agosti 1916, wote waliobaki kisiwani waliokolewa. Meli ilipatikana Machi 2022, karibu mita 3,000 chini.",
+      "visual": {
+        "cast": [
+          {
+            "act": "cheer",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "camera",
+            "id": "e1",
+            "look": "explorer",
+            "mood": "happy"
+          },
+          {
+            "act": "wave",
+            "at": [
+              0.6,
+              0
+            ],
+            "face": "camera",
+            "id": "s1",
+            "look": "sailor",
+            "mood": "happy"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 26,
+          "look": "polar",
+          "mood": "happy"
+        },
+        "era": "modern",
