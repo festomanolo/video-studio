@@ -1,2 +1,4 @@
 music "Dark Atmo Sea Beach Sad Mood Myst Thriller Fantasy.wav" by szegvari (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/szegvari/sounds/614092
 image "Ernest Shackleton, portrait photo by Frank Hurley, 1916" by Frank Hurley (Public domain) https://commons.wikimedia.org/wiki/File:Ernest_Shackleton,_portrait_photo_by_Frank_Hurley,_1916.jpg
+image "Shackleton's expedition to the Antarctic winter flashlight scene in the Weddell Sea, showing Endurance stuck fast. LCCN2013646120" by Underwood &amp; Underwood, copyright claimant (Public domain) https://commons.wikimedia.org/wiki/File:Shackleton%27s_expedition_to_the_Antarctic_winter_flashlight_scene_in_the_Weddell_Sea,_showing_Endurance_stuck_fast._LCCN2013646120.jpg
+image "Endurance Final Sinking" by Frank Hurley (Public domain) https://commons.wikimedia.org/wiki/File:Endurance_Final_Sinking.jpg
