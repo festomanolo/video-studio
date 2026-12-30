@@ -180,3 +180,17 @@
      { "id": "co2", "type": "dot", "repeat": 4, "r": 0.26, "color": "coral", "stroke": "ink", "cue": "Carbon",
        "x": "mix(2.3,-2.3,o)+0.5*cos(i*90+45)", "y": "0.5*sin(i*90+45)+0.08*sin(t*100+i*80)" },
      { "id": "o2label", "type": "label", "x": -2.3, "y": 2.3, "text": "O_2", "color": "blue", "size": 0.6, "cue": "Oxygen" },
+     { "id": "co2label", "type": "label", "x": 2.3, "y": 2.3, "text": "CO_2", "color": "coral", "size": 0.6, "cue": "Carbon" },
+     { "id": "me4", "type": "mascot", "x": 0, "y": -4.4, "size": 0.9, "mood": "calm" }
+    ]
+   }
+  },
+  {
+   "say": "A tea bag colours a whole cup this way. Diffusion keeps every living thing alive.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "",
+    "vars": { "c": 0 },
+    "do": [
+     { "cue": "tea", "pulse": ["teabag"] },
