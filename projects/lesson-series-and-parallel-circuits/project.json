@@ -119,3 +119,18 @@
      { "cue": "dark", "set": { "me.mood": "wow" }, "pulse": ["me"], "card": "one break = both dark" }
     ],
     "objects": [
+     { "id": "gap", "type": "label", "x": -1.9, "y": 2, "text": "X", "color": "coral", "size": 0.6, "cue": "Break" }
+    ]
+   }
+  },
+  {
+   "say": "Now put these two bulbs on separate paths instead.",
+   "visual": {
+    "type": "lesson",
+    "clear": true,
+    "card": "",
+    "vars": {
+     "broken1": 0,
+     "broken2": 0
+    },
+    "do": [
