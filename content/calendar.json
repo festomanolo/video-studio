@@ -4564,6 +4564,8 @@
     {
       "channel": "street",
       "date": "2027-01-05",
+      "engine": "studio",
+      "error": null,
       "facts": "The Amboni Caves lie about 8 kilometres north of Tanga City in northeastern Tanzania and form the most extensive limestone cave system in East Africa. Geologists date the Jurassic limestone formation to about 150 million years ago. The site has 10 caves or chambers, with one main cave open for guided tours today. In 1892 a sisal company called Amboni Limited acquired the surrounding land; the British colonial government declared it a conservation area in 1922, and Tanzania's Department of Antiquities took over management in 1963. Local communities including the Digo, Segeju, Bondei and Sambaa have long revered chambers inside as sacred ancestral sites.",
       "format": "hidden gem",
       "hook": "Kwa nini mapango haya yana vyumba kumi gizani?",
