@@ -526,3 +526,44 @@
         ],
         "set": "hall",
         "shots": [
+          {
+            "cam": "push",
+            "focus": "ms"
+          },
+          {
+            "cam": "insert",
+            "cue": "Frankenstein",
+            "focus": "b"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mlima mmoja ulibadili hali ya dunia. Je, ni nguvu ya asili au onyo? Nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "calm"
+          }
+        ],
+        "era": "africa",
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "nguvu",
+            "focus": "s"
