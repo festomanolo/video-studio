@@ -1,0 +1,5 @@
+image "Enter" by Jonas Bergsten (Public domain) https://commons.wikimedia.org/wiki/File:Enter.png
+image "Blurry Lights" by Negative Space (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://stocksnap.io/photo/blurry-lights-R8AHVI8RWM
+image "Book of Knowledge 1919 Vol 20, Poetry Index Start" by Randal Oulton (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Book_of_Knowledge_1919_Vol_20,_Poetry_Index_Start.jpg
+image "Hand-laptop-notebook-typing (23698140194)" by www.Pixel.la Free Stock Photos (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Hand-laptop-notebook-typing_(23698140194).jpg
+image "All Saints church Edingthorpe Norfolk (2935689858)" by David from Colorado Springs, United States (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:All_Saints_church_Edingthorpe_Norfolk_(2935689858).jpg
