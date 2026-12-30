@@ -4147,6 +4147,8 @@
       "hook": "A search engine does not search the live internet when you press enter.",
       "id": "c0220",
       "job": "j1a2c4b8a9fc",
+      "makeTries": null,
+      "output": "projects/tech-01050730-how-search-engine-answers/out/tech-01050730-how-search-engine-answers.mp4",
       "planned": true,
       "project": "tech-01050730-how-search-engine-answers",
       "slot": "07:30",
