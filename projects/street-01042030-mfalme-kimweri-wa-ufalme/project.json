@@ -1,0 +1,34 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01042030-mfalme-kimweri-wa-ufalme",
+  "mode": "trend",
+  "music": {
+    "query": "id:599edeaf-0e13-4d0b-aa5d-f2dd0293c2d9",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Mfalme huyu alitawala milima yote hadi pwani.",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "staff",
+            "id": "k",
+            "look": "chief",
+            "mood": "calm"
+          }
+        ],
+        "label": "Milima ya Usambara",
