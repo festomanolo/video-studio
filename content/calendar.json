@@ -4510,6 +4510,8 @@
     {
       "channel": "mix",
       "date": "2027-01-08",
+      "engine": "studio",
+      "error": null,
       "facts": "Top five largest islands on Earth by area (Australia is classified as a continent, not an island): 5. Baffin Island in Canada, about 507,000 square kilometres. 4. Madagascar off southeastern Africa, about 587,000 square kilometres. 3. Borneo, shared by Indonesia, Malaysia and Brunei, about 748,000 square kilometres. 2. New Guinea, shared by Indonesia and Papua New Guinea, about 786,000 square kilometres. 1. Greenland, an autonomous territory of Denmark, about 2,166,000 square kilometres. Count down from 5 to 1.",
       "format": "top 5 list",
       "hook": "Number one is almost three times bigger than number two.",
