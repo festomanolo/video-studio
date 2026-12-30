@@ -4467,6 +4467,8 @@
       "hook": "One plant can grow almost a metre taller in a single day.",
       "id": "c0238",
       "job": "j1a2c6b9574f",
+      "makeTries": null,
+      "output": "projects/mix-01071200-did-you-know-plant/out/mix-01071200-did-you-know-plant.mp4",
       "planned": true,
       "project": "mix-01071200-did-you-know-plant",
       "slot": "12:00",
