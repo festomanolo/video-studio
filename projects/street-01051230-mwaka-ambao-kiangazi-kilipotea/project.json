@@ -120,3 +120,43 @@
               1.0,
               -0.8
             ],
+            "kind": "cart"
+          }
+        ],
+        "set": "ice",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "theluji",
+            "focus": "m"
+          },
+          {
+            "cam": "low",
+            "cue": "mashamba",
+            "focus": "w"
+          }
+        ],
+        "time": "grey",
+        "type": "toon",
+        "weather": "snow"
+      }
+    },
+    {
+      "say": "Turudi nyuma, Aprili 1815. Mlima Tambora huko Sumbawa, Indonesia, ulilipuka kwa kishindo kikubwa zaidi.",
+      "visual": {
+        "cast": [
+          {
+            "act": "run",
+            "at": [
+              -0.7,
+              0.2
+            ],
+            "face": "left",
+            "id": "v1",
+            "look": "man",
+            "mood": "scared"
+          },
+          {
