@@ -422,3 +422,36 @@
         "time": "dusk",
         "type": "toon",
         "weather": "rain"
+      }
+    },
+    {
+      "say": "Unadhani shimo lilifutwa na muda au kuna siri nyingine? Andika chini kisha nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "wave",
+            "at": [
+              0,
+              0
+            ],
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "Andika",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow"
+          }
+        ],
