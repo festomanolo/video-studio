@@ -473,3 +473,40 @@
         "shots": [
           {
             "cam": "medium"
+          },
+          {
+            "cam": "extreme",
+            "cue": "inayozungumza",
+            "focus": "ma"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Je, kanga huvutia zaidi kwa rangi zake au kwa methali zake? Andika chini, kisha nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow",
+            "do": {
