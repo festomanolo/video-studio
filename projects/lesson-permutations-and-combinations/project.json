@@ -90,3 +90,34 @@
       "style": "chip",
       "size": 0.75,
       "cue": "friends"
+     },
+     {
+      "id": "chipC",
+      "type": "label",
+      "x": 1,
+      "y": 2.6,
+      "text": "C",
+      "style": "chip",
+      "size": 0.75,
+      "cue": "race"
+     },
+     {
+      "id": "chipD",
+      "type": "label",
+      "x": 3,
+      "y": 2.6,
+      "text": "D",
+      "style": "chip",
+      "size": 0.75,
+      "cue": "Pick"
+     },
+     {
+      "id": "me",
+      "type": "mascot",
+      "x": -4,
+      "y": -4.4,
+      "mood": "think"
+     }
+    ]
+   }
+  },
