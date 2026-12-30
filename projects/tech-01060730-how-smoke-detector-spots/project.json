@@ -13,6 +13,7 @@
       "say": "Inside many smoke alarms, a tiny light beam is trying to miss a sensor.",
       "visual": {
         "bgQuery": "smoke detector ceiling",
+        "hostClip": "assets/avatar-video/gemini/tech-01060730-how-smoke-detector-spots/hook.mp4",
         "kicker": "INSIDE YOUR SMOKE ALARM",
         "title": "A Beam Trying To Miss",
         "type": "title"
