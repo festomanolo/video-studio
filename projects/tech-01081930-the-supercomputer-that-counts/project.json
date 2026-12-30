@@ -171,11 +171,11 @@
               {
                 "cue": "timu",
                 "id": "crew",
-                "cue": "timu",
                 "label": "Timu Moja",
                 "sub": "ikifanya kazi pamoja"
               },
               {
+                "cue": "kasia",
                 "id": "oar",
                 "cue": "kasia",
                 "label": "Kila Kasia",
