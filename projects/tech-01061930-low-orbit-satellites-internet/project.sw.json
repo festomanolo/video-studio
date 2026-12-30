@@ -9,3 +9,14 @@
     "volume": 0.08
   },
   "scenes": [
+    {
+      "say": "Kusogeza satelaiti karibu zaidi na Dunia kumebadilisha kasi ya intaneti ya angani.",
+      "visual": {
+        "bgQuery": "Earth from space",
+        "kicker": "INTANETI YA ANGANI",
+        "title": "Karibu Zaidi Na Dunia",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Satelaiti za zamani huzunguka kilomita elfu thelathini na tano mia saba themanini na sita juu.",
