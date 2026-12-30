@@ -150,3 +150,18 @@
      { "id": "me", "type": "mascot", "x": 0, "y": -3.2, "size": 0.9 }
     ]
    }
+  },
+  {
+   "say": "Each bulb feels the full push: six volts, same as the battery. But current splits between them: two amps, and two amps, four in total.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "six", "card": "[amber:6V] and [amber:6V]" },
+     { "cue": "total", "card": "[teal:2A] + [teal:2A] = [teal:4A]" },
+     { "cue": "battery", "pulse": ["vb1", "vb2"] }
+    ],
+    "objects": [
+     { "id": "vb1", "type": "label", "x": 0, "y": 1.3, "text": "6V", "color": "amber", "size": 0.5, "cue": "full" },
+     { "id": "vb2", "type": "label", "x": 2.2, "y": 1.3, "text": "6V", "color": "amber", "size": 0.5, "cue": "full" },
+     { "id": "ib1", "type": "label", "x": 0, "y": -2.4, "text": "2A", "color": "teal", "size": 0.5, "cue": "two" },
+     { "id": "ib2", "type": "label", "x": 2.2, "y": -2.4, "text": "2A", "color": "teal", "size": 0.5, "cue": "two#2" },
