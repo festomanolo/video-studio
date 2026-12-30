@@ -1,0 +1,114 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "From April 1860 to October 1861, Pony Express riders carried mail nearly 2,000 miles in about 10 days. Then the transcontinental telegraph connected both coasts, and the service ended days later. Which modern job could vanish just as fast when a new tool arrives? #ponyexpress #americanhistory #hiddenhistory #telegraph #historymyths",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01082100-the-pony-express-18",
+  "mode": "trend",
+  "music": {
+    "query": "calm acoustic guitar",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "America's most famous mail service lasted only 18 months.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "run",
+            "at": [
+              0.85,
+              0.2
+            ],
+            "hold": "bag",
+            "id": "rider",
+            "look": "man",
+            "mood": "happy",
+            "to": [
+              -0.1,
+              0.2
+            ]
+          }
+        ],
+        "era": "modern",
+        "label": "The Pony Express",
+        "props": [
+          {
+            "at": [
+              0.4,
+              -0.5
+            ],
+            "id": "letter1",
+            "kind": "letter",
+            "y": 0.85
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "guide"
+          },
+          {
+            "cam": "wide",
+            "cue": "famous"
+          },
+          {
+            "cam": "close",
+            "cue": "18",
+            "do": {
+              "guide": "point"
+            },
+            "focus": "guide"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "In April 1860, it linked St. Joseph, Missouri, with Sacramento, California, across nearly 2,000 miles.",
+      "visual": {
+        "cast": [
+          {
+            "act": "run",
+            "at": [
+              -0.9,
+              0.1
+            ],
+            "hold": "bag",
+            "id": "rider",
+            "look": "man",
+            "mood": "calm",
+            "to": [
+              0.7,
+              0.1
+            ]
+          },
+          {
+            "act": "point",
+            "at": [
+              0.8,
+              -0.4
+            ],
+            "face": "rider",
+            "id": "helper",
+            "look": "worker",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "April 1860",
