@@ -224,13 +224,12 @@
         {
           "say": "Vipande vidogo vikishirikiana hubadili kila kitu. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
           "visual": {
-            "title": "Ushirikiano Unabadili Kila Kitu",
-            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku"
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Ushirikiano Unabadili Kila Kitu"
           }
         }
       ],
       "social": {
-        "hook": "Mashine moja inafanya mahesabu kwintilioni moja kwa sekunde. Inawezekanaje?",
         "caption": "Kompyuta ya Frontier huko Tennessee ilikuwa ya kwanza kufikia kiwango cha exascale.\nSiri yake ni kuunganisha maelfu ya prosesa ndogo zinazovuta upande mmoja.\nUngependa kompyuta hii ikusaidie kutatua tatizo gani kubwa?",
         "hashtags": [
           "#kompyuta",
