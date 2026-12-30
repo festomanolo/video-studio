@@ -4531,6 +4531,8 @@
       "output": "projects/mix-01081200-top-largest-islands-in/out/mix-01081200-top-largest-islands-in.mp4",
       "planned": true,
       "project": "mix-01081200-top-largest-islands-in",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Top 5 largest islands in the world"
