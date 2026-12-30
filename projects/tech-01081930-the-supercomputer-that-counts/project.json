@@ -4,3 +4,6 @@
   "format": "vertical",
   "fps": 30,
   "theme": "ocean",
+  "style": "tech",
+  "voice": {
+    "clone": "fast",
