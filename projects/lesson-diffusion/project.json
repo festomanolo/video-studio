@@ -194,3 +194,18 @@
     "vars": { "c": 0 },
     "do": [
      { "cue": "tea", "pulse": ["teabag"] },
+     { "cue": "colours", "set": { "c": 1 }, "until": "way", "ease": "out" },
+     { "cue": "Diffusion", "card": "[deepteal:diffusion]", "sfx": "chime" },
+     { "cue": "alive", "set": { "me5.mood": "happy" }, "pulse": ["me5"] }
+    ],
+    "objects": [
+     { "id": "cup", "type": "rect", "x": 0, "y": -1, "w": 3.6, "h": 5, "r": 0.3, "fill": "softblue", "color": "ink", "width": 6 },
+     { "id": "teabag", "type": "rect", "x": 0, "y": 1.1, "w": 0.9, "h": 1.1, "r": 0.15, "fill": "brown", "color": "ink", "width": 4, "cue": "tea" },
+     { "id": "colorDots", "type": "dot", "repeat": 10, "r": 0.18, "color": "coral", "cue": "colours",
+       "x": "mix(0.15*cos(i*36), 1.3*cos(i*36), c)", "y": "mix(1.0+0.15*sin(i*36), -0.8+1.1*sin(i*36), c)" },
+     { "id": "me5", "type": "mascot", "x": 3.2, "y": -3.8, "size": 0.95, "mood": "happy" }
+    ]
+   }
+  }
+ ]
+}
