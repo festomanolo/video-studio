@@ -1,0 +1,4 @@
+music "Ceramic_Djembe_Jamming_Small_Room.wav" by RutgerMuller (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/RutgerMuller/sounds/365260
+image "Western Usambara" by David Ashby (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Western_Usambara.jpg
+image "Pangani River2" by Aslak Raanes (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Pangani_River2.jpg
+image "Johann Ludwig Krapf" by Unknown authorUnknown author (Public domain) https://commons.wikimedia.org/wiki/File:Johann_Ludwig_Krapf.jpg
