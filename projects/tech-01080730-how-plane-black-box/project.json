@@ -1,0 +1,297 @@
+{
+  "caption": "An aeroplane's black box is not actually black. #blackbox #flightrecorder #aviationtech #engineering #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01080730-how-plane-black-box",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient tech pulse",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "An aeroplane's black box is not actually black.",
+      "visual": {
+        "bgQuery": "commercial airplane wing",
+        "kicker": "FLIGHT RECORDERS",
+        "subtitle": "How crash data survives the worst",
+        "title": "Not Actually Black",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Planes carry two bright orange boxes with reflective tape for flight data and audio.",
+      "visual": {
+        "bgQuery": "airplane cockpit",
+        "items": [
+          {
+            "cue": "two",
+            "icon": "📦",
+            "text": "Two flight recorders"
+          },
+          {
+            "cue": "orange",
+            "icon": "🟠",
+            "text": "Bright orange with reflective tape"
+          },
+          {
+            "cue": "data",
+            "icon": "🎙️",
+            "text": "Flight data and cockpit audio"
+          }
+        ],
+        "title": "Built To Be Spotted",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Like a diary in a safe, memory chips sit inside a thick insulated core.",
+      "visual": {
+        "bgQuery": "stainless steel metal",
+        "nodes": [
+          {
+            "cue": "memory",
+            "id": "chips",
+            "label": "Memory Chips",
+            "sub": "the fragile data"
+          },
+          {
+            "cue": "insulated",
+            "id": "core",
+            "label": "Insulated Core",
+            "sub": "thick heat shield"
+          },
+          {
+            "cue": "safe",
+            "id": "shell",
+            "label": "Metal Safe",
+            "sub": "tough outer shell"
+          }
+        ],
+        "title": "Layers Of Protection",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Tough stainless steel or titanium shields those chips from huge impacts and crushing pressure.",
+      "visual": {
+        "bgQuery": "titanium metal armor",
+        "items": [
+          {
+            "cue": "steel",
+            "icon": "🛡️",
+            "text": "Stainless steel or titanium"
+          },
+          {
+            "cue": "impacts",
+            "icon": "💥",
+            "text": "Built for huge impacts"
+          },
+          {
+            "cue": "pressure",
+            "icon": "🌊",
+            "text": "Resists crushing pressure"
+          }
+        ],
+        "title": "Armored Shell",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "That insulated armor even protects the data through fuel fires above one thousand degrees Celsius.",
+      "visual": {
+        "bgQuery": "bright orange flames",
+        "label": "degrees Celsius",
+        "sub": "Survives intense aircraft fuel fires",
+        "type": "stat",
+        "value": "1,000"
+      }
+    },
+    {
+      "say": "If it lands in water, an attached beacon sends out acoustic pings for searchers.",
+      "visual": {
+        "kicker": "IF IT LANDS IN WATER",
+        "preset": "orbit",
+        "subtitle": "An attached beacon guides search teams",
+        "title": "Acoustic Pings",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "That underwater beacon pings for at least thirty days, and newer models reach ninety days.",
+      "visual": {
+        "bgQuery": "deep ocean water",
+        "label": "days of underwater pings",
+        "sub": "At least 30 days; newer models up to 90",
+        "type": "stat",
+        "value": "90"
+      }
+    },
+    {
+      "say": "Tiny boxes protect huge answers. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "airplane flying sky",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Tiny Boxes, Huge Answers",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "They are bright orange with reflective tape so search teams can spot them.\nInside, memory chips sit in an insulated steel or titanium core built for fire, impact, and deep water.\nWhat piece of aviation engineering amazes you most?",
+    "card": {
+      "bottom": "Orange armor, 1,000-degree fire shields, and 90-day ocean pings.",
+      "top": "An aeroplane's black box is not actually black"
+    },
+    "hashtags": [
+      "#blackbox",
+      "#flightrecorder",
+      "#aviationtech",
+      "#engineering",
+      "#everydaytech"
+    ],
+    "hook": "An aeroplane's black box is not actually black. So how does it survive a crash?",
+    "ytDescription": "Aircraft carry two bright orange flight recorders wrapped in insulated stainless steel or titanium to protect vital flight data and cockpit audio. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "plane black box",
+      "flight data recorder",
+      "cockpit voice recorder",
+      "aviation engineering",
+      "how black box works",
+      "everyday tech"
+    ],
+    "ytTitle": "How a Plane's Black Box Survives Almost Anything"
+  },
+  "style": "tech",
+  "theme": "ember",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Sanduku jeusi la ndege halina rangi nyeusi kabisa.",
+          "visual": {
+            "kicker": "VINASA DATA VYA NDEGE",
+            "subtitle": "Jinsi data za ajali zinavyosalimika",
+            "title": "Si Jeusi Kabisa"
+          }
+        },
+        {
+          "say": "Ndege hubeba masanduku mawili ya machungwa yenye utepe unaong'aa kwa data na sauti.",
+          "visual": {
+            "items": [
+              {
+                "cue": "mawili",
+                "icon": "📦",
+                "text": "Masanduku mawili ya ndege"
+              },
+              {
+                "cue": "machungwa",
+                "icon": "🟠",
+                "text": "Rangi ya machungwa na utepe"
+              },
+              {
+                "cue": "data",
+                "icon": "🎙️",
+                "text": "Data za safari na sauti"
+              }
+            ],
+            "title": "Vinasa Data Viwili"
+          }
+        },
+        {
+          "say": "Kama shajara ndani ya sefu, chipu za kumbukumbu hukaa ndani ya kiini kizito.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "chipu",
+                "id": "chips",
+                "label": "Chipu Za Kumbukumbu",
+                "sub": "data muhimu"
+              },
+              {
+                "cue": "kiini",
+                "id": "core",
+                "label": "Kiini Kizito",
+                "sub": "kinga ya joto"
+              },
+              {
+                "cue": "sefu",
+                "id": "shell",
+                "label": "Sefu Ya Chuma",
+                "sub": "gamba gumu la nje"
+              }
+            ],
+            "title": "Kiini Kilicholindwa"
+          }
+        },
+        {
+          "say": "Chuma cha pua au titani huzilinda chipu hizo dhidi ya vishindo na mgandamizo mkubwa.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Chuma",
+                "icon": "🛡️",
+                "text": "Chuma cha pua au titani"
+              },
+              {
+                "cue": "vishindo",
+                "icon": "💥",
+                "text": "Hustahimili vishindo vikubwa"
+              },
+              {
+                "cue": "mgandamizo",
+                "icon": "🌊",
+                "text": "Hustahimili mgandamizo mkubwa"
+              }
+            ],
+            "title": "Imeundwa Kuhimili"
+          }
+        },
+        {
+          "say": "Kinga hiyo pia hulinda data kwenye moto mkali wa mafuta zaidi ya nyuzi elfu moja.",
+          "visual": {
+            "label": "nyuzi joto za Selsiasi",
+            "sub": "Hustahimili moto mkali wa mafuta ya ndege"
+          }
+        },
+        {
+          "say": "Ikianguka majini, kifaa maalumu huanza kutuma mawimbi ya sauti ili watafutaji wakipate.",
+          "visual": {
+            "kicker": "IKIANGUKA MAJINI",
+            "subtitle": "Kifaa cha majini huongoza timu za utafutaji",
+            "title": "Mawimbi Ya Sauti"
+          }
+        },
+        {
+          "say": "Kifaa hicho hutuma sauti kwa angalau siku thelathini, na vipya hufika siku tisini.",
+          "visual": {
+            "label": "siku za mawimbi majini",
+            "sub": "Angalau siku 30; vipya hadi siku 90"
+          }
+        },
+        {
+          "say": "Sanduku dogo hulinda majibu makubwa. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Sanduku Dogo, Majibu Makubwa"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Zina rangi ya machungwa na utepe unaong'aa ili watafutaji wazipate haraka.\nNdani yake, chipu zimehifadhiwa kwenye chuma kigumu kinachohimili moto, kishindo na kina kirefu cha maji.\nNi teknolojia gani ya usafiri wa anga inayokuvutia zaidi?",
+        "hashtags": [
+          "#blackbox",
+          "#teknolojiayandege",
+          "#uhandisi",
+          "#teknolojia",
+          "#anga"
+        ],
+        "hook": "Sanduku jeusi la ndege halina rangi nyeusi kabisa. Linasalimika vipi kwenye ajali?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
