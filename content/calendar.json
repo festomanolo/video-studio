@@ -4591,6 +4591,8 @@
       "output": "projects/mix-01091200-short-story-the-runaway/out/mix-01091200-short-story-the-runaway.mp4",
       "planned": true,
       "project": "mix-01091200-short-story-the-runaway",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Short story: the runaway kite that found a new friend"
