@@ -96,7 +96,7 @@
         "imageQuery": "laser printer paper",
         "label": "THE FUSER",
         "text": "Heat melts the powder right into the paper fibres",
-        "imageQuery": "laser printer paper"
+        "type": "fact"
       }
     },
     {
