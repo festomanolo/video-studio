@@ -12,3 +12,17 @@
  "lesson": {
   "title": "Diffusion: why smell fills a room",
   "cover": 30,
+  "subject": "Biology",
+  "level": "Form 1",
+  "topic": "Diffusion",
+  "summary": "Particles move by themselves from where they are crowded to where they are few, until they spread evenly.",
+  "facts": ["8-3 == 5", "0+3 == 3", "5+3 == 8", "4+4 == 8", "2-2 == 0"],
+  "quiz": [
+   {
+    "q": "Why does oxygen move from the air sacs in your lungs into your blood?",
+    "options": ["Blood pumps it in using energy", "There is more oxygen in the air sacs than in the blood", "Oxygen is magnetically attracted to blood"],
+    "answer": 1,
+    "why": "Diffusion moves oxygen from where it is crowded, the air sacs, to where it is scarce, the blood. It needs no energy."
+   },
+   {
+    "q": "You drop a few crystals of purple dye into a still glass of water. After an hour, with no stirring, the colour has spread through the whole glass. What caused this?",
