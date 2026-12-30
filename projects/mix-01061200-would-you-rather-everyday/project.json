@@ -43,3 +43,15 @@
         "text": "Kitchen genius vs. instant fixer",
         "type": "fact"
       }
+    },
+    {
+      "hold": 1.5,
+      "say": "Cook any meal without measuring, or fix anything broken while singing out loud?",
+      "visual": {
+        "a": "Cook any meal, no recipes",
+        "aPct": 56,
+        "b": "Fix anything, must sing loudly",
+        "type": "wyr"
+      }
+    },
+    {
