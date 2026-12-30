@@ -4476,6 +4476,8 @@
       "output": "projects/street-01041230-moto-mkubwa-wa-london/out/street-01041230-moto-mkubwa-wa-london.mp4",
       "planned": true,
       "project": "street-01041230-moto-mkubwa-wa-london",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:30",
       "status": "making",
       "topic": "Moto mkubwa wa London wa mwaka 1666"
