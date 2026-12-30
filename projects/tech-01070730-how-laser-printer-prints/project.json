@@ -86,13 +86,14 @@
             "sub": "press and melt"
           }
         ],
-        "bgQuery": "printing paper"
+        "title": "From Drum to Page",
+        "type": "diagram"
       }
     },
     {
       "say": "Those hot rollers, called a fuser, melt the toner straight into the paper fibres.",
       "visual": {
-        "type": "fact",
+        "imageQuery": "laser printer paper",
         "label": "THE FUSER",
         "text": "Heat melts the powder right into the paper fibres",
         "imageQuery": "laser printer paper"
