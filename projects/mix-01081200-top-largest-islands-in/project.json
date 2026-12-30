@@ -57,3 +57,15 @@
     },
     {
       "hold": 0.5,
+      "say": "Three countries share number three, Borneo: Indonesia, Malaysia and Brunei, about 748,000 square kilometres.",
+      "visual": {
+        "bgQuery": "borneo rainforest river",
+        "imageQuery": "borneo rainforest river",
+        "rank": 3,
+        "title": "Borneo",
+        "type": "list"
+      }
+    },
+    {
+      "hold": 0.5,
+      "say": "At number two, New Guinea splits between Indonesia and Papua New Guinea, about 786,000 square kilometres.",
