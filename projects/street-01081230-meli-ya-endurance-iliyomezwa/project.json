@@ -37,3 +37,43 @@
           {
             "at": [
               0.3,
+              -1.0
+            ],
+            "kind": "ship"
+          },
+          {
+            "at": [
+              -1.0,
+              -0.6
+            ],
+            "kind": "rock"
+          }
+        ],
+        "set": "ice",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "ship",
+            "shake": true
+          },
+          {
+            "cam": "extreme",
+            "cue": "lakini",
+            "do": {
+              "cap": "look"
+            },
+            "focus": "cap"
+          }
+        ],
+        "time": "grey",
+        "type": "toon",
+        "weather": "snow"
+      }
+    },
+    {
+      "say": "Turudi nyuma, mwaka 1914. Ernest Shackleton aliondoka na meli ya Endurance kuelekea Antaktika.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
