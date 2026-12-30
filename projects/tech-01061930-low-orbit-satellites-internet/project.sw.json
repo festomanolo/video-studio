@@ -88,3 +88,15 @@
         "kicker": "CHANGAMOTO YAKE",
         "subtitle": "Karibu zaidi huona eneo dogo",
         "title": "Eneo Dogo Tu",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Kwa sababu zinapita angani haraka, maelfu ya satelaiti hupokezana mawimbi yako.",
+      "visual": {
+        "kicker": "KUPOKEZANA ANGANI",
+        "preset": "globe",
+        "subtitle": "Zinapokezana mawimbi angani",
+        "title": "Maelfu Angani",
+        "type": "scene3d"
+      }
