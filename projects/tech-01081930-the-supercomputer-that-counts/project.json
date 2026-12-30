@@ -57,8 +57,8 @@
             "sub": "moves together"
           },
           {
-            "id": "speed",
             "cue": "direction",
+            "id": "speed",
             "label": "Same Direction",
             "sub": "massive power"
           }
