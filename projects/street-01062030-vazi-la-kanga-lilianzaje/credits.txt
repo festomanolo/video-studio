@@ -1,0 +1,5 @@
+music "Ceramic_Djembe_Jamming_Small_Room.wav" by RutgerMuller (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/RutgerMuller/sounds/365260
+image "Stone Town, Zanzibar (1)" by Paul Brockmeyer from Chicago, USA (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Stone_Town,_Zanzibar_(1).jpg
+image "Kangas drying in Zanzibar" by Flickr user Lall (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Kangas_drying_in_Zanzibar.jpg
+image "Numida meleagris -Serengeti National Park, Tanzania-8 (1)" by Bob (CC BY 3.0, https://creativecommons.org/licenses/by/3.0) https://commons.wikimedia.org/wiki/File:Numida_meleagris_-Serengeti_National_Park,_Tanzania-8_(1).jpg
+image "KangaSiyu1" by Petr Berka (Petrberka) (Public domain) https://commons.wikimedia.org/wiki/File:KangaSiyu1.jpg
