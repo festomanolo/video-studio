@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "03a706f6-543d-48c1-ac21-a03ab0268bc3",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/doI3TP6VTu.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798612816.040457,
+  "queuedAt": 1798612689.34162,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Mapango ya miaka milioni 150 yenye vyumba kumi gizani kaskazini mwa Tanga.\n\nKilomita nane tu kutoka Tanga, chini ya ardhi kuna mapango makubwa zaidi Afrika Mashariki. Kati ya vyumba kumi, ni kimoja tu kinachotembelewa leo. Je, ungeingia gizani peke yako?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#Amboni #Tanga #historia #Tanzania #simulizi\n\nCredits:\nmusic \"Egypt Detective Flute Orcherstra Piano Atmo Dark Thriller Strings Cinematic Music Surround.wav\" by szegvari (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/szegvari/sounds/609748\nimage \"Amboni caves, Tanga\" by Shaun D Metcalfe away in Thailand (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Amboni_caves,_Tanga.jpg\nimage \"In Amboni caves, Tanga\" by Aslak Raanes from Trondheim, Norway (aslakr) (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:In_Amboni_caves,_Tanga.jpg\nimage \"Peering through the vines, Amboni Caves\" by Shaun Metcalfe (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Peering_through_the_vines,_Amboni_Caves.jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-05T17:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "20:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmy9rmqjo000s9kj0g9xuwdrt"
+        }
+      ],
+      "scheduledAt": 1798612816.040425,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
