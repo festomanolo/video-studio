@@ -8,5 +8,28 @@
   "nextAttempt": 0,
   "publishedAt": 1798605374.14968,
   "queuedAt": 1798605292.249844,
-  "status": "pending"
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Mlima mmoja huko Indonesia ulifutaje msimu mzima wa joto duniani mwaka 1816? 🌋\n\nMwaka 1815, Mlima Tambora ulilipuka na kufunika anga kwa majivu. Mwaka uliofuata theluji ilinyesha Juni, na Mary Shelley akaandika Frankenstein. Unadhani mlima mmoja unaweza kubadili hali ya hewa ya dunia nzima?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#historia #Tanzania #Tambora #Frankenstein #simulizi\n\nCredits:\nmusic \"Cinematic Documentary Ambient\" by UNIVERSFIELD (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/UNIVERSFIELD/sounds/711635\nimage \"Mount Tambora Volcano, Sumbawa Island, Indonesia\" by This image was taken by the NASA Expedition 20 crew. (Public domain) https://commons.wikimedia.org/wiki/File:Mount_Tambora_Volcano,_Sumbawa_Island,_Indonesia.jpg\nimage \"Portrait of Mary Wollstonecraft Shelley (Bodleian)\" by Richard Rothwell (Public domain) https://commons.wikimedia.org/wiki/File:Portrait_of_Mary_Wollstonecraft_Shelley_(Bodleian).jpg\nimage \"Frankenstein 1818 edition title page\" by Author Mary Shelley; publisher Lackington, Hughes, Harding, Mavor &amp; Jones (Public domain) https://commons.wikimedia.org/wiki/File:Frankenstein_1818_edition_title_page.jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-05T09:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmy9n78le000q9kj0yr8ilvay"
+        }
+      ],
+      "scheduledAt": 1798605374.149008,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
 }
