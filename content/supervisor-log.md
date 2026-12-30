@@ -58,3 +58,4 @@
 - **healthy**: `/Volumes/MacX` has `11Gi` free (`171Gi` / `182Gi`, 95% used), above the 8 GB threshold, though worth monitoring as production continues.
 - **needs a human**: One `planned` item in [calendar.json](file:///Volumes/MacX/projects/video-studio/content/calendar.json#L1358-L1376) is dated before today (`2026-12-30`): `c0070` (`2026-12-12`, "Why dark mode saves battery on some phones", `tries: 1`), which remains queued behind upcoming slots — trigger it manually in the GUI or mark it `skipped`.
 
+## 2026-12-30 13:06
