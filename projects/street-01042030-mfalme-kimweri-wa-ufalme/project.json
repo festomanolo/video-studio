@@ -483,3 +483,38 @@
           {
             "cam": "wide",
             "cue": "nifollow"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kimweri ye Nyumbai, Simba Mwene, aliijenga himaya ya Wasambaa kuanzia karibu mwaka 1815 hadi 1862.\n\nJe, ufalme huo ulidumu kwa sababu ya utawala imara au biashara ya pwani?",
+    "hashtags": [
+      "#historia",
+      "#Tanzania",
+      "#Usambaa",
+      "#Kimweri",
+      "#simulizi"
+    ],
+    "hook": "Mfalme wa Usambaa aliyetawala kutoka milima ya Vuga hadi pwani 👑",
+    "ytDescription": "Simulizi ya kweli ya Mfalme Kimweri ye Nyumbai aliyetawala milima ya Usambara kutoka Vuga hadi bonde la Pangani. Tazama historia nyingine za machifu wa Tanzania kwenye chaneli hii.",
+    "ytTags": [
+      "Kimweri",
+      "Usambaa",
+      "historia ya Tanzania",
+      "machifu",
+      "Vuga"
+    ],
+    "ytTitle": "Mfalme Kimweri: Siri ya Ufalme wa Usambaa"
+  },
+  "style": "editorial",
+  "theme": "forest",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street"
+  }
+}
