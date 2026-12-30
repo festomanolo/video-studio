@@ -4619,6 +4619,7 @@
       "topic": "Mapango ya Amboni Tanga"
     },
     {
+      "authFails": null,
       "channel": "street",
       "date": "2027-01-06",
       "engine": "studio",
