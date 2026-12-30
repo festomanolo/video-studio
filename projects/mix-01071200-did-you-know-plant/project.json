@@ -113,3 +113,61 @@
         "era": "modern",
         "props": [
           {
+            "at": [
+              0.1,
+              -1.8
+            ],
+            "id": "shoot",
+            "kind": "tree",
+            "size": 1.1
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "bamboo",
+            "focus": "botanist"
+          },
+          {
+            "cam": "close",
+            "cue": "giant",
+            "do": {
+              "viewer": "cheer"
+            },
+            "focus": "viewer",
+            "mood": {
+              "viewer": "happy"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Under ideal conditions, they can shoot up 90 centimetres to 1 metre every day.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.5,
+              0.1
+            ],
+            "face": "right",
+            "id": "hiker",
+            "look": "explorer",
+            "mood": "calm"
+          },
+          {
+            "act": "talk",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "hiker",
+            "id": "guide",
