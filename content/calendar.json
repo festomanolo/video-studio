@@ -4461,6 +4461,7 @@
       "topic": "Operation Mincemeat: the fake briefcase that fooled an army"
     },
     {
+      "authFails": null,
       "channel": "street",
       "date": "2027-01-04",
       "engine": "studio",
