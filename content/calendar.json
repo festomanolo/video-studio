@@ -4337,6 +4337,7 @@
       "topic": "The 1911 theft that made the Mona Lisa famous"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2027-01-05",
       "engine": "studio",
