@@ -86,3 +86,6 @@
     {
       "say": "Scientists use that power to model climate, study new materials, and simulate nuclear fusion.",
       "visual": {
+        "type": "bullets",
+        "title": "What It Solves",
+        "items": [
