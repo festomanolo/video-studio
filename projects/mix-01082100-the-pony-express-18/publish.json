@@ -1,0 +1,60 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "e72e78e1-2da7-484a-8533-e312654aa7c6",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/WSTwKYTgul.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "a41b9f00-a0b0-45c6-9ed5-8af99e2bdf93",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/D5e81QQlSV.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798668043.917844,
+  "queuedAt": 1798667958.176241,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "America's most famous mail service lasted just 18 months—and its most quoted advert may be a myth.\n\nFrom April 1860 to October 1861, Pony Express riders carried mail nearly 2,000 miles in about 10 days. Then the transcontinental telegraph connected both coasts, and the service ended days later. Which modern job could vanish just as fast when a new tool arrives?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#ponyexpress #americanhistory #hiddenhistory #telegraph #historymyths",
+      "channel": "florah_vista",
+      "date": "2027-01-08T18:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "21:00 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmyaoig7d001h9kj0idrye3f7"
+        }
+      ],
+      "scheduledAt": 1798668043.234756,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "The Pony Express carried mail nearly 2,000 miles in about 10 days, but shut down on 26 October 1861 just days after the transcontinental telegraph connected both coasts. Historians also found no proof the famous 'orphans preferred' advert ever ran in 1860. Follow for more Hidden History.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#ponyexpress #americanhistory #hiddenhistory #telegraph #historymyths #Shorts",
+      "channel": "@the-templars",
+      "date": "2027-01-08T18:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "21:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmyaoigsq001i9kj0ix3syih9"
+        }
+      ],
+      "scheduledAt": 1798668043.917781,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "pony express",
+            "value": "pony express"
+          },
