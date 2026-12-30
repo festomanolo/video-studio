@@ -4139,6 +4139,8 @@
     {
       "channel": "tech",
       "date": "2027-01-05",
+      "engine": "studio",
+      "error": null,
       "facts": "Search engines send automated programs called web crawlers to read public web pages ahead of time. They organise the words and links they find into a huge index, much like the index at the back of a textbook. When you type a question, the search engine checks its index rather than visiting billions of live websites on the spot, then ranks the most relevant pages in a fraction of a second. That is why brand-new pages may take a little while to appear in search results.",
       "format": "how it works",
       "hook": "A search engine does not search the live internet when you press enter.",
