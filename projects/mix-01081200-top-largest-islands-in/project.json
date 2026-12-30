@@ -45,3 +45,15 @@
       }
     },
     {
+      "hold": 0.5,
+      "say": "Off southeastern Africa, number four Madagascar spans about 587,000 square kilometres.",
+      "visual": {
+        "bgQuery": "madagascar baobab trees",
+        "imageQuery": "madagascar baobab trees",
+        "rank": 4,
+        "title": "Madagascar",
+        "type": "list"
+      }
+    },
+    {
+      "hold": 0.5,
