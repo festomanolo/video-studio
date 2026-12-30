@@ -1,0 +1,30 @@
+{
+ "id": "lesson-permutations-and-combinations",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": {
+  "style": "none"
+ },
+ "voice": {
+  "engine": "kokoro",
+  "speaker": "af_heart",
+  "sentenceGap": 0.35
+ },
+ "publish": {
+  "skip": true
+ },
+ "caption": "A race has an order, but a team does not: that is the difference between permutations and combinations.",
+ "lesson": {
+  "title": "Permutations and combinations: order or not",
+  "cover": 29,
+  "subject": "Mathematics",
+  "level": "Form 5",
+  "topic": "Permutations and combinations",
+  "summary": "Four friends can run a race in order, or just form a team with no order at all.",
+  "facts": [
+   "4*3 == 12",
+   "12/2 == 6",
+   "3*2 == 6",
