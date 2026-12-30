@@ -237,8 +237,13 @@
           "#teknolojia",
           "#sayansi",
           "#maajabuyateknolojia"
-        ]
+        ],
+        "hook": "Mashine moja inafanya mahesabu kwintilioni moja kwa sekunde. Inawezekanaje?"
       }
     }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
   }
 }
