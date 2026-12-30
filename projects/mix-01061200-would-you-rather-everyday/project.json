@@ -9,3 +9,14 @@
   "id": "mix-01061200-would-you-rather-everyday",
   "mode": "trend",
   "music": {
+    "query": "upbeat groove",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "hold": 0.4,
+      "say": "Speak every language or play every instrument? Pick fast.",
+      "visual": {
+        "bgQuery": "acoustic guitar",
+        "emoji": "🤯",
+        "text": "EVERY LANGUAGE OR EVERY INSTRUMENT?",
