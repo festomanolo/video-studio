@@ -51,3 +51,56 @@
         ],
         "title": "Kwa Nini Maji Ni Muhimu",
         "type": "bullets"
+      }
+    },
+    {
+      "say": "Ndani ya mashine, sumaku kali huzipanga mstari mmoja, kisha mawimbi mafupi ya redio huzisukuma kidogo.",
+      "visual": {
+        "bgQuery": "MRI machine",
+        "nodes": [
+          {
+            "cue": "mashine",
+            "id": "scan",
+            "label": "Ndani Ya Mashine",
+            "sub": "chembe za maji zinasubiri"
+          },
+          {
+            "cue": "sumaku",
+            "id": "line",
+            "label": "Sumaku Kali",
+            "sub": "huzipanga mstari mmoja"
+          },
+          {
+            "cue": "redio",
+            "id": "nudge",
+            "label": "Mawimbi Ya Redio",
+            "sub": "huzisukuma kutoka mstari"
+          }
+        ],
+        "title": "Panga Mstari, Kisha Sukuma",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Zinaporudi kwenye mstari, kila aina ya nyama mwilini hutuma mawimbi hafifu yanayotofautiana.",
+      "visual": {
+        "kicker": "ZINAPORUDI MSTARI",
+        "preset": "orbit",
+        "subtitle": "Kila nyama, mawimbi yake",
+        "title": "Mawimbi Hafifu Ya Redio",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Kompyuta husoma mawimbi hayo ili kuchora picha za ndani za viungo, misuli na ubongo.",
+      "visual": {
+        "bgQuery": "brain MRI scan",
+        "items": [
+          {
+            "cue": "viungo",
+            "icon": "🫀",
+            "text": "Picha za kina za viungo"
+          },
+          {
+            "cue": "misuli",
+            "icon": "💪",
