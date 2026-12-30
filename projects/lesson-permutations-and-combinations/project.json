@@ -121,3 +121,34 @@
     ]
    }
   },
+  {
+   "say": "Pick A and C. The other two just wait.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "Pick",
+      "card": "choose 2 of 4",
+      "pulse": [
+       "chipA",
+       "chipC"
+      ]
+     },
+     {
+      "cue": "wait",
+      "set": {
+       "chipB.opacity": 0.3,
+       "chipD.opacity": 0.3
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "A group like this has no order. This is a combination.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "group",
+      "set": {
