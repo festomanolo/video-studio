@@ -31,3 +31,19 @@
       ],
       "scheduledAt": 1798630145.262271,
       "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "In the 1630s, rare virus-striped tulips traded for huge prices in the Dutch Republic, until buyers walked away in February 1637. Archival research by Anne Goldgar shows the crash was far smaller than the famous myth claims. Follow for more Hidden History.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#tulipmania #dutchhistory #hiddenhistory #historymyths #didyouknow #Shorts",
+      "channel": "@the-templars",
+      "date": "2027-01-06T18:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "21:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
