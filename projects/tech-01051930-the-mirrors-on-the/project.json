@@ -1,0 +1,82 @@
+{
+  "caption": "Scientists still fire lasers at mirrors astronauts left on the Moon. #moonlasers #apollo11 #spacefacts #retroreflector #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01051930-the-mirrors-on-the",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient space minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Scientists still fire lasers at mirrors astronauts left on the Moon.",
+      "visual": {
+        "bgQuery": "moon night sky",
+        "kicker": "STILL RUNNING SINCE 1969",
+        "title": "Lasers Aimed at the Moon",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Starting in July 1969, Apollo missions and Soviet rovers left mirror panels on the Moon.",
+      "visual": {
+        "bgQuery": "Apollo astronaut moon",
+        "items": [
+          {
+            "cue": "July",
+            "icon": "🚀",
+            "text": "July 1969: Apollo 11"
+          },
+          {
+            "cue": "Apollo",
+            "icon": "🌕",
+            "text": "Apollo 14 and Apollo 15"
+          },
+          {
+            "cue": "Soviet",
+            "icon": "🤖",
+            "text": "Soviet uncrewed rovers"
+          }
+        ],
+        "title": "Placed on the Moon",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Observatories fire a laser pulse, and like a bicycle reflector, the mirror bounces it back.",
+      "visual": {
+        "bgQuery": "telescope observatory night",
+        "nodes": [
+          {
+            "cue": "Observatories",
+            "id": "obs",
+            "label": "Observatory",
+            "sub": "fires laser pulse"
+          },
+          {
+            "cue": "bicycle",
+            "id": "refl",
+            "label": "Moon Mirror",
+            "sub": "like a bike reflector"
+          },
+          {
+            "cue": "bounces",
+            "id": "ret",
+            "label": "Straight Back",
+            "sub": "returns to telescope"
+          }
+        ],
+        "title": "How Retroreflectors Work",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Each laser pulse makes the round trip to the Moon in about two point five seconds.",
+      "visual": {
+        "bgQuery": "green laser observatory sky",
+        "label": "seconds round trip",
+        "sub": "From Earth observatory to the Moon and back",
+        "type": "stat",
+        "value": "2.5"
+      }
