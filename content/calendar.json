@@ -4527,6 +4527,8 @@
       "hook": "Number one is almost three times bigger than number two.",
       "id": "c0240",
       "job": "j1a2c7a74779",
+      "makeTries": null,
+      "output": "projects/mix-01081200-top-largest-islands-in/out/mix-01081200-top-largest-islands-in.mp4",
       "planned": true,
       "project": "mix-01081200-top-largest-islands-in",
       "slot": "12:00",
