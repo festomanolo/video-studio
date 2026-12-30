@@ -42,3 +42,47 @@
               0.4,
               0.2
             ],
+            "id": "roketi",
+            "kind": "rocket"
+          },
+          {
+            "at": [
+              -1.2,
+              -2.0
+            ],
+            "kind": "planet"
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "roketi",
+            "shake": true
+          },
+          {
+            "cam": "extreme",
+            "cue": "angani",
+            "focus": "a1"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Turudi nyuma, mwaka 1970. Safari ya kwenda Mwezini ilianza tarehe 11 Aprili.",
+      "visual": {
+        "cast": [
+          {
+            "act": "wave",
+            "at": [
+              -0.9,
+              0
+            ],
+            "face": "right",
+            "id": "c1",
+            "look": "scientist",
+            "mood": "happy",
+            "outfit": {
