@@ -1,0 +1,116 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "e5ac5e1f-c058-4fa4-955b-e9f2ecb3c270",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/cR98BVNaww.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "2240bcc6-1256-4cb5-905b-9adab3bd6818",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/gOBF3D7Ung.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798635094.693793,
+  "queuedAt": 1798635017.597458,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "One plant can grow almost a metre in a single day, and another has lived over 4,850 years.\n\nBamboo can shoot up 90 centimetres to 1 metre in a single day. Meanwhile, a bristlecone pine named Methuselah is over 4,850 years old. Which plant fact sounds the most unreal to you?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#plantfacts #treefacts #didyouknow #naturefacts #botany",
+      "channel": "florah_vista",
+      "date": "2027-01-07T09:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "12:00 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmya4w8qq00149kj0byx41lle"
+        }
+      ],
+      "scheduledAt": 1798635094.288112,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "From bamboo growing almost a metre in a day to Hyperion, the tallest known living tree at about 116 metres. Follow for more surprising nature facts.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#plantfacts #treefacts #didyouknow #naturefacts #botany #Shorts",
+      "channel": "@the-templars",
+      "date": "2027-01-07T09:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "12:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmya4w94u00159kj0jx2ujn1m"
+        }
+      ],
+      "scheduledAt": 1798635094.693721,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "plant facts",
+            "value": "plant facts"
+          },
+          {
+            "label": "tree facts",
+            "value": "tree facts"
+          },
+          {
+            "label": "bamboo",
+            "value": "bamboo"
+          },
+          {
+            "label": "methuselah",
+            "value": "methuselah"
+          },
+          {
+            "label": "hyperion",
+            "value": "hyperion"
+          },
+          {
+            "label": "baobab",
+            "value": "baobab"
+          },
+          {
+            "label": "did you know",
+            "value": "did you know"
+          },
+          {
+            "label": "plantfacts",
+            "value": "plantfacts"
+          },
+          {
+            "label": "treefacts",
+            "value": "treefacts"
+          },
+          {
+            "label": "didyouknow",
+            "value": "didyouknow"
+          },
+          {
+            "label": "naturefacts",
+            "value": "naturefacts"
+          },
+          {
+            "label": "botany",
+            "value": "botany"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Plant and Tree Facts That Sound Unreal #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
