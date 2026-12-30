@@ -4315,6 +4315,8 @@
       "hook": "An MRI machine turns the water inside your body into tiny compasses.",
       "id": "c0228",
       "job": "j1a2c8e79ecd",
+      "makeTries": null,
+      "output": "projects/tech-01090730-how-an-mri-sees/out/tech-01090730-how-an-mri-sees.mp4",
       "planned": true,
       "project": "tech-01090730-how-an-mri-sees",
       "slot": "07:30",
