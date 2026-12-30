@@ -4126,6 +4126,8 @@
       "hook": "The very first email only travelled a few feet.",
       "id": "c0219",
       "job": "j1a2c420d02e",
+      "makeTries": null,
+      "output": "projects/tech-01041930-the-first-email-went/out/tech-01041930-the-first-email-went.mp4",
       "planned": true,
       "project": "tech-01041930-the-first-email-went",
       "slot": "19:30",
