@@ -21,3 +21,10 @@
         "emoji": "🪁",
         "text": "ITS STRING SNAPPED",
         "type": "hook"
+      }
+    },
+    {
+      "hold": 0.4,
+      "say": "Torn from a windy hilltop, the bright kite tumbled nervously over rooftops.",
+      "visual": {
+        "bgQuery": "windy sky",
