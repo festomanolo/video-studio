@@ -78,3 +78,84 @@
         "bgQuery": "titanium metal armor",
         "items": [
           {
+            "cue": "Chuma",
+            "icon": "🛡️",
+            "text": "Chuma cha pua au titani"
+          },
+          {
+            "cue": "vishindo",
+            "icon": "💥",
+            "text": "Hustahimili vishindo vikubwa"
+          },
+          {
+            "cue": "mgandamizo",
+            "icon": "🌊",
+            "text": "Hustahimili mgandamizo mkubwa"
+          }
+        ],
+        "title": "Imeundwa Kuhimili",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kinga hiyo pia hulinda data kwenye moto mkali wa mafuta zaidi ya nyuzi elfu moja.",
+      "visual": {
+        "bgQuery": "bright orange flames",
+        "label": "nyuzi joto za Selsiasi",
+        "sub": "Hustahimili moto mkali wa mafuta ya ndege",
+        "type": "stat",
+        "value": "1,000"
+      }
+    },
+    {
+      "say": "Ikianguka majini, kifaa maalumu huanza kutuma mawimbi ya sauti ili watafutaji wakipate.",
+      "visual": {
+        "kicker": "IKIANGUKA MAJINI",
+        "preset": "orbit",
+        "subtitle": "Kifaa cha majini huongoza timu za utafutaji",
+        "title": "Mawimbi Ya Sauti",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Kifaa hicho hutuma sauti kwa angalau siku thelathini, na vipya hufika siku tisini.",
+      "visual": {
+        "bgQuery": "deep ocean water",
+        "label": "siku za mawimbi majini",
+        "sub": "Angalau siku 30; vipya hadi siku 90",
+        "type": "stat",
+        "value": "90"
+      }
+    },
+    {
+      "say": "Sanduku dogo hulinda majibu makubwa. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "airplane flying sky",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Sanduku Dogo, Majibu Makubwa",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Zina rangi ya machungwa na utepe unaong'aa ili watafutaji wazipate haraka.\nNdani yake, chipu zimehifadhiwa kwenye chuma kigumu kinachohimili moto, kishindo na kina kirefu cha maji.\nNi teknolojia gani ya usafiri wa anga inayokuvutia zaidi?",
+    "hashtags": [
+      "#blackbox",
+      "#teknolojiayandege",
+      "#uhandisi",
+      "#teknolojia",
+      "#anga"
+    ],
+    "hook": "Sanduku jeusi la ndege halina rangi nyeusi kabisa. Linasalimika vipi kwenye ajali?"
+  },
+  "style": "tech",
+  "theme": "ember",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.15,
+    "timesteps": 10
+  }
+}
