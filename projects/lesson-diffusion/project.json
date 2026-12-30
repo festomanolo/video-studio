@@ -68,3 +68,17 @@
     "do": [
      { "cue": "Look", "card": "Particles never stop moving" },
      { "cue": "closer", "pulse": ["p"] },
+     { "cue": "random", "pulse": ["burst"] }
+    ],
+    "objects": [
+     { "id": "burst", "type": "line", "repeat": 6, "cue": "jiggling", "color": "line", "width": 6, "head": "end",
+       "x1": "-2.6+0.3*cos(i*60)", "y1": "2.6+0.3*sin(i*60)",
+       "x2": "-2.6+0.9*cos(i*60)", "y2": "2.6+0.9*sin(i*60)" }
+    ]
+   }
+  },
+  {
+   "say": "Count them. Eight particles crowd this corner. None are over here yet.",
+   "visual": {
+    "type": "lesson",
+    "do": [
