@@ -250,8 +250,13 @@
           "#jinsiinavyofanyakazi",
           "#teknolojia",
           "#uchapishaji"
-        ]
+        ],
+        "hook": "Printa ya leza hainyunyizi wino maji. Basi herufi hupatikana vipi kwenye karatasi?"
       }
     }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
   }
 }
