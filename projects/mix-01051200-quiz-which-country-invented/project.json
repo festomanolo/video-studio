@@ -43,3 +43,49 @@
         "answer": 1,
         "bgQuery": "doctor stethoscope",
         "countdown": 3,
+        "options": [
+          "Sweden",
+          "France",
+          "Spain"
+        ],
+        "question": "Where did René Laennec invent the stethoscope in 1816?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Question three. Which country saw Alessandro Volta build the first electric battery in eighteen hundred?",
+      "visual": {
+        "answer": 2,
+        "bgQuery": "copper battery coils",
+        "countdown": 3,
+        "options": [
+          "Brazil",
+          "Norway",
+          "Italy"
+        ],
+        "question": "Where did Alessandro Volta build the first electric battery in 1800?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Question four. Which country created the plastic bricks we know as Lego?",
+      "visual": {
+        "answer": 0,
+        "bgQuery": "colorful plastic bricks",
+        "countdown": 3,
+        "options": [
+          "Denmark",
+          "Canada",
+          "Ireland"
+        ],
+        "question": "In which country were Lego bricks created?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Final question. Which country invented the Q R code back in nineteen ninety four?",
+      "visual": {
+        "answer": 1,
+        "bgQuery": "qr code phone",
+        "countdown": 3,
+        "options": [
