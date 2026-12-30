@@ -105,3 +105,11 @@
       "heartwarming"
     ],
     "ytTitle": "The Runaway Kite That Found a New Friend"
+  },
+  "style": "editorial",
+  "theme": "sunset",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
