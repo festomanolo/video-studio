@@ -44,3 +44,10 @@
         "text": "Afraid of ending up torn in a puddle below.",
         "type": "fact"
       }
+    },
+    {
+      "hold": 0.4,
+      "say": "Then a gentle gust caught its tail and lifted it higher.",
+      "visual": {
+        "bgQuery": "clouds sunlight",
+        "type": "captions"
