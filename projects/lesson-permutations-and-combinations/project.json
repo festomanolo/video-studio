@@ -244,3 +244,34 @@
       "cue": "first",
       "pulse": [
        "chipA"
+      ]
+     },
+     {
+      "cue": "order",
+      "card": "A then C",
+      "pulse": [
+       "chipA",
+       "chipC"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now swap them: C first, A second. That is a different order!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "swap",
+      "set": {
+       "chipA.y": 0.5
+      },
+      "over": 0.4
+     },
+     {
+      "cue": "swap",
+      "at": 0.4,
+      "set": {
+       "chipA.x": 1.2,
+       "chipC.x": -1.2
