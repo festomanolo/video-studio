@@ -51,3 +51,11 @@
       "visual": {
         "bgQuery": "clouds sunlight",
         "type": "captions"
+      }
+    },
+    {
+      "hold": 0.4,
+      "say": "It drifted over a quiet courtyard wall and landed beside a step.",
+      "visual": {
+        "bgQuery": "courtyard wall",
+        "imageQuery": "courtyard wall",
