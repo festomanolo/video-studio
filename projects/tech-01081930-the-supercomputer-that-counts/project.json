@@ -17,3 +17,6 @@
   "scenes": [
     {
       "say": "One machine can do a billion billion calculations in a single second.",
+      "visual": {
+        "type": "title",
+        "kicker": "MIND-BLOWING SCALE",
