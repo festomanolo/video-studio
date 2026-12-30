@@ -148,3 +148,6 @@
       "scenes": [
         {
           "say": "Mashine moja inaweza kufanya mahesabu bilioni bilioni kwa sekunde moja tu.",
+          "visual": {
+            "kicker": "KASI YA AJABU",
+            "title": "Bilioni Bilioni Kwa Sekunde",
