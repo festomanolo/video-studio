@@ -4172,6 +4172,8 @@
       "output": "projects/tech-01051930-the-mirrors-on-the/out/tech-01051930-the-mirrors-on-the.mp4",
       "planned": true,
       "project": "tech-01051930-the-mirrors-on-the",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "The mirrors on the Moon we still shoot with lasers"
