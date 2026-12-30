@@ -1,0 +1,305 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "In 1911, an Italian handyman walked out of the Louvre with the Mona Lisa under his smock. Would anyone queue for hours to see it today if it had never been stolen? #monalisa #louvre #arthistory #hiddenhistory #1911",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01042100-the-1911-theft-that",
+  "mode": "trend",
+  "music": {
+    "query": "mysterious piano ambient",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "Before someone stole it in 1911, the Mona Lisa was not the world's most famous painting.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "walk",
+            "at": [
+              0.55,
+              0.2
+            ],
+            "id": "visitor",
+            "look": "woman",
+            "mood": "calm",
+            "to": [
+              1.1,
+              0.2
+            ]
+          }
+        ],
+        "era": "modern",
+        "label": "Paris, 1911",
+        "props": [
+          {
+            "at": [
+              0,
+              -1.8
+            ],
+            "id": "painting",
+            "kind": "banner"
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "1911",
+            "focus": "guide"
+          },
+          {
+            "cam": "close",
+            "cue": "famous",
+            "do": {
+              "visitor": "look"
+            },
+            "focus": "visitor"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "On 21 August 1911, Leonardo da Vinci's Mona Lisa vanished from the Louvre museum in Paris.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.65,
+              0.2
+            ],
+            "id": "guard",
+            "look": "guard",
+            "mood": "scared"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.65,
+              0.2
+            ],
+            "face": "guard",
+            "id": "curator",
+            "look": "gentleman",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "The Louvre, 21 August 1911",
+        "props": [
+          {
+            "at": [
+              0.8,
+              -1.0
+            ],
+            "id": "chair",
+            "kind": "chair"
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "close",
+            "cue": "vanished",
+            "focus": "guard",
+            "shake": true
+          },
+          {
+            "cam": "wide",
+            "cue": "Louvre"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Italian handyman Vincenzo Peruggia, who had worked there, lifted it under his smock and walked out.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.8,
+              0.1
+            ],
+            "hold": "hammer",
+            "id": "thief",
+            "look": "worker",
+            "mood": "smug",
+            "to": [
+              0.85,
+              0.1
+            ]
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.6,
+              -0.8
+            ],
+            "face": "away",
+            "id": "guard",
+            "look": "guard",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Vincenzo Peruggia",
+        "props": [
+          {
+            "at": [
+              -1.0,
+              -0.9
+            ],
+            "id": "crate",
+            "kind": "crate"
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "thief"
+          },
+          {
+            "cam": "close",
+            "cue": "lifted",
+            "do": {
+              "thief": "walk"
+            },
+            "focus": "thief"
+          },
+          {
+            "cam": "track",
+            "cue": "walked",
+            "focus": "thief"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Nobody noticed at first. Museum staff did not even report it missing until the next day.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "hold": "letter",
+            "id": "staff",
+            "look": "gentleman",
+            "mood": "calm"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "staff",
+            "id": "clerk",
+            "look": "man",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "The next day",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "id": "desk",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "id": "report",
+            "kind": "letter",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "report",
+            "focus": "report"
+          },
+          {
+            "cam": "close",
+            "cue": "next",
+            "do": {
+              "staff": "scared"
+            },
+            "focus": "staff",
+            "mood": {
+              "staff": "scared"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Newspapers worldwide splashed the mystery on front pages, and crowds queued to stare at the empty wall.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "face": "away",
+            "id": "visitor1",
+            "look": "woman",
+            "mood": "calm"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.55,
+              0.2
+            ],
+            "face": "away",
+            "id": "visitor2",
+            "look": "man",
+            "mood": "calm"
+          }
+        ],
