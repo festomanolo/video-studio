@@ -100,3 +100,14 @@
         "title": "Maelfu Angani",
         "type": "scene3d"
       }
+    },
+    {
+      "say": "Hii inafikisha intaneti yenye kasi vijijini, visiwani, na melini ambako kuchimba nyaya ni kugumu.",
+      "visual": {
+        "bgQuery": "remote village mountains",
+        "items": [
+          {
+            "cue": "vijijini",
+            "icon": "🏡",
+            "text": "Vijiji vya mbali"
+          },
