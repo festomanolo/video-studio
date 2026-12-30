@@ -174,15 +174,16 @@
                 "icon": "📄",
                 "text": "Tayari kwa ukurasa"
               }
-            ]
+            ],
+            "title": "Pipa Lenye Chaji"
           }
         },
         {
           "say": "Kisha mwanga wa leza huchora herufi zako kwa kubadilisha chaji hiyo kwa umbo kamili.",
           "visual": {
             "kicker": "MWANGA WA LEZA",
-            "title": "Kuchora Kwa Mwanga",
-            "subtitle": "Kubadilisha chaji kwa umbo la herufi"
+            "subtitle": "Kubadilisha chaji kwa umbo la herufi",
+            "title": "Kuchora Kwa Mwanga"
           }
         },
         {
