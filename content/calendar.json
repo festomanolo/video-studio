@@ -4546,6 +4546,7 @@
       "channel": "mix",
       "date": "2027-01-08",
       "engine": "studio",
+      "error": null,
       "facts": "The Pony Express began in April 1860, carrying letters nearly 2,000 miles between St. Joseph, Missouri, and Sacramento, California. Young, lightweight riders swapped to fresh horses every 10 to 15 miles, cutting coast-to-coast mail delivery down to about 10 days. Yet the venture lost money and shut down on 26 October 1861, just days after the transcontinental telegraph line connected both coasts and sent messages instantly. The myth: a famous advert asking for teenage riders saying 'orphans preferred' is often quoted, but historians have found no proof it was ever printed in 1860; the phrase has been traced to a magazine article in 1923. Closing question: which modern job could vanish just as fast when a new wire or tool arrives?",
       "format": "mini documentary",
       "hook": "America's most famous mail service lasted only 18 months.",
