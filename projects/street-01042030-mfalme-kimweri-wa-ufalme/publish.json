@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "6580c4e5-6977-42a6-a363-961ba69eebb8",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Un1ZW4AJgr.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798596832.285624,
+  "queuedAt": 1798596757.013249,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Mfalme wa Usambaa aliyetawala kutoka milima ya Vuga hadi pwani 👑\n\nKimweri ye Nyumbai, Simba Mwene, aliijenga himaya ya Wasambaa kuanzia karibu mwaka 1815 hadi 1862. Je, ufalme huo ulidumu kwa sababu ya utawala imara au biashara ya pwani?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#historia #Tanzania #Usambaa #Kimweri #simulizi\n\nCredits:\nmusic \"Ceramic_Djembe_Jamming_Small_Room.wav\" by RutgerMuller (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/RutgerMuller/sounds/365260\nimage \"Western Usambara\" by David Ashby (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Western_Usambara.jpg\nimage \"Pangani River2\" by Aslak Raanes (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Pangani_River2.jpg\nimage \"Johann Ludwig Krapf\" by Unknown authorUnknown author (Public domain) https://commons.wikimedia.org/wiki/File:Johann_Ludwig_Krapf.jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-04T17:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "20:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmy9i45m7000k9kj0iqtgkc6s"
+        }
+      ],
+      "scheduledAt": 1798596832.285584,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
