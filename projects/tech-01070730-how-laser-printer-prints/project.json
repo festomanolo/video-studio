@@ -77,8 +77,7 @@
             "cue": "paper",
             "id": "paper",
             "label": "Paper",
-            "sub": "picks up powder",
-            "cue": "paper"
+            "sub": "picks up powder"
           },
           {
             "id": "fuser",
