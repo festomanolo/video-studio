@@ -43,3 +43,48 @@
       "say": "Fikiria timu kubwa ya wapiga makasia, ambapo kila kasia linavuta upande mmoja.",
       "visual": {
         "bgQuery": "rowing crew oars water",
+        "nodes": [
+          {
+            "cue": "timu",
+            "id": "crew",
+            "label": "Timu Moja",
+            "sub": "ikifanya kazi pamoja"
+          },
+          {
+            "cue": "kasia",
+            "id": "oar",
+            "label": "Kila Kasia",
+            "sub": "linasonga pamoja"
+          },
+          {
+            "cue": "upande",
+            "id": "speed",
+            "label": "Upande Mmoja",
+            "sub": "nguvu kubwa"
+          }
+        ],
+        "title": "Kuvuta Pamoja",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Frontier inaunganisha maelfu ya prosesa ndogo ili hesabu ngumu ziwe kazi ya kawaida.",
+      "visual": {
+        "kicker": "MUUNDO WA FRONTIER",
+        "preset": "cubes",
+        "subtitle": "Zinavuta upande mmoja",
+        "title": "Maelfu Ya Prosesa Ndogo",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Wanasayansi wanaitumia kupima tabianchi, kuchunguza vifaa vipya, na kuiga nguvu ya nyuklia.",
+      "visual": {
+        "bgQuery": "fusion reactor plasma",
+        "items": [
+          {
+            "cue": "tabianchi",
+            "icon": "🌍",
+            "text": "Kupima mabadiliko ya tabianchi"
+          },
+          {
