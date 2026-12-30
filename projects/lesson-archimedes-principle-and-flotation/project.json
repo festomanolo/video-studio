@@ -1,0 +1,97 @@
+{
+ "id": "lesson-archimedes-principle-and-flotation",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": {
+  "style": "none"
+ },
+ "voice": {
+  "engine": "kokoro",
+  "speaker": "af_heart",
+  "sentenceGap": 0.35
+ },
+ "publish": {
+  "skip": true
+ },
+ "caption": "A spring balance loses weight in water, and that loss explains why a heavy ship floats but a small nail sinks.",
+ "lesson": {
+  "title": "Archimedes' Principle: why things float",
+  "cover": 45,
+  "subject": "Physics",
+  "level": "Form 1",
+  "topic": "Archimedes' principle and flotation",
+  "summary": "A spring balance loses weight in water. That loss reveals the secret of floating and sinking.",
+  "facts": [
+   "10-7==3",
+   "8-5==3"
+  ],
+  "quiz": [
+   {
+    "q": "A stone weighs eight newtons in air and five newtons in water. What is the upthrust?",
+    "options": ["3 N", "13 N", "5 N"],
+    "answer": 0,
+    "why": "Upthrust is the loss in weight: 8 minus 5 is 3 newtons."
+   },
+   {
+    "q": "An object floats with half of it under water. What does this tell us?",
+    "options": ["Upthrust is bigger than its weight", "Upthrust equals its weight", "Upthrust is zero"],
+    "answer": 1,
+    "why": "A floating object is still, so upthrust exactly balances its weight."
+   },
+   {
+    "q": "Why does a heavy iron ship float while a small iron nail sinks?",
+    "options": ["The ship is made of lighter metal", "The ship's wide shape displaces more water, giving more upthrust", "Ships only float in salty water"],
+    "answer": 1,
+    "why": "The ship's shape pushes aside enough water to equal its weight; the nail's small shape cannot."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "This stone hangs from a spring, ten newtons heavy. Watch it go into water.",
+   "visual": {
+    "type": "lesson",
+    "room": "lab",
+    "clear": true,
+    "card": "What happens in water?",
+    "vars": { "d": 0 },
+    "do": [
+     { "cue": "Watch", "set": { "me.mood": "think" } },
+     { "cue": "water", "pulse": ["block", "spring"] }
+    ],
+    "objects": [
+     { "id": "tankOutline", "type": "rect", "x": -1.5, "y": -5.4, "w": 6.4, "h": 4.3, "align": "bottom", "fill": "none", "color": "ink", "width": 3 },
+     { "id": "tankWater", "type": "rect", "x": -1.5, "y": -5.3, "w": 6, "h": 3.8, "align": "bottom", "fill": "softblue", "color": "blue" },
+     { "id": "spring", "type": "spring", "x1": -1.5, "y1": 4.3, "x2": -1.5, "y2": "mix(1.2,-3.0,d)+0.7", "w": 0.4, "coils": 6, "color": "ink" },
+     { "id": "block", "type": "prop", "kind": "weight", "x": -1.5, "y": "mix(1.2,-3.0,d)", "size": 1.4, "cue": "stone" },
+     { "id": "reading", "type": "label", "x": 1.8, "y": 3.3, "text": "{{round(10-3*d)}} N", "color": "deepamber", "size": 0.8, "cue": "ten" },
+     { "id": "me", "type": "mascot", "x": -4.2, "y": -4.6, "size": 0.8 }
+    ]
+   }
+  },
+  {
+   "say": "Now lower it into the water. The reading drops to seven newtons!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "lower", "set": { "d": 1 }, "until": "water", "ease": "out", "sfx": "swoosh-soft" },
+     { "cue": "reading", "pulse": ["block"] },
+     { "cue": "seven", "pulse": ["reading"], "set": { "me.mood": "wow" } }
+    ]
+   }
+  },
+  {
+   "say": "The water it pushed away has weight too. That water weighs three newtons.",
+   "visual": {
+    "type": "lesson",
+    "vars": { "c": 0 },
+    "do": [
+     { "card": "" },
+     { "cue": "pushed", "set": { "c": 1 }, "until": "away", "ease": "linear", "sfx": "swoosh-air" },
+     { "cue": "weight", "pulse": ["beaker"] },
+     { "cue": "three", "card": "3 N", "pulse": ["beaker"] }
+    ],
+    "objects": [
