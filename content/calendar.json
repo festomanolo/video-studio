@@ -4231,6 +4231,8 @@
       "hook": "A laser printer does not spray wet ink. It melts powder onto paper.",
       "id": "c0224",
       "job": "j1a2c6a4c14d",
+      "makeTries": null,
+      "output": "projects/tech-01070730-how-laser-printer-prints/out/tech-01070730-how-laser-printer-prints.mp4",
       "planned": true,
       "project": "tech-01070730-how-laser-printer-prints",
       "slot": "07:30",
