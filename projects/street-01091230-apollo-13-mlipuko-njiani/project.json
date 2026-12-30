@@ -1,0 +1,44 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01091230-apollo-13-mlipuko-njiani",
+  "mode": "trend",
+  "music": {
+    "query": "id:b22c3e69-5781-4abd-b2de-4a529b2e6aa2",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Chombo chao kililipuka angani, wote watatu walirudi salama.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "right",
+            "id": "a1",
+            "look": "scientist",
+            "mood": "scared",
+            "outfit": {
+              "top": "#e6ebf2"
+            }
+          }
+        ],
+        "era": "modern",
+        "label": "Apollo 13, 1970",
+        "props": [
+          {
+            "at": [
+              0.4,
+              0.2
+            ],
