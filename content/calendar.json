@@ -4200,6 +4200,7 @@
       "topic": "How a smoke detector spots smoke in the dark"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2027-01-06",
       "engine": "studio",
