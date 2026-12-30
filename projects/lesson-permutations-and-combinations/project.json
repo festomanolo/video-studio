@@ -182,3 +182,34 @@
    }
   },
   {
+   "say": "Now also choose who runs first, and who runs second.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "card": "who is first?"
+     },
+     {
+      "cue": "first",
+      "set": {
+       "chipA.x": -1.2,
+       "chipA.y": -1.3
+      },
+      "over": 0.8
+     },
+     {
+      "cue": "second",
+      "set": {
+       "chipC.x": 1.2,
+       "chipC.y": -1.3
+      },
+      "over": 0.8,
+      "hide": [
+       "basket"
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "id": "slot1",
+      "type": "label",
