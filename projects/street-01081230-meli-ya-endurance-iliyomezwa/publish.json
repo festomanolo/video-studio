@@ -8,5 +8,28 @@
   "nextAttempt": 0,
   "publishedAt": 1798657638.467384,
   "queuedAt": 1798657468.252796,
-  "status": "pending"
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Barafu ilivunja meli yao Antaktika, lakini wote 28 walirudi hai. Waliponea wapi?\n\nMeli ya Endurance ilizama mwaka 1915 kwenye barafu ya Bahari ya Weddell. Wanaume 28 walipiga kambi juu ya barafu, kisha wakasafiri kwa boti ndogo kutafuta msaada. Ungekuwa mmoja wao, ungesubiri kisiwani au ungepanda boti?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#historia #Tanzania #Endurance #Shackleton #Antaktika\n\nCredits:\nmusic \"Dark Atmo Sea Beach Sad Mood Myst Thriller Fantasy.wav\" by szegvari (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/szegvari/sounds/614092\nimage \"Ernest Shackleton, portrait photo by Frank Hurley, 1916\" by Frank Hurley (Public domain) https://commons.wikimedia.org/wiki/File:Ernest_Shackleton,_portrait_photo_by_Frank_Hurley,_1916.jpg\nimage \"Shackleton's expedition to the Antarctic winter flashlight scene in the Weddell Sea, showing Endurance stuck fast. LCCN2013646120\" by Underwood &amp; Underwood, copyright claimant (Public domain) https://commons.wikimedia.org/wiki/File:Shackleton%27s_expedition_to_the_Antarctic_winter_flashlight_scene_in_the_Weddell_Sea,_showing_Endurance_stuck_fast._LCCN2013646120.jpg\nimage \"Endurance Final Sinking\" by Frank Hurley (Public domain) https://commons.wikimedia.org/wiki/File:Endurance_Final_Sinking.jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-08T09:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmyaibfwg001e9kj0xhi9hvhz"
+        }
+      ],
+      "scheduledAt": 1798657638.467359,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
 }
