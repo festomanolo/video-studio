@@ -1,0 +1,95 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01082030-oldoinyo-lengai-mlima-wa",
+  "mode": "trend",
+  "music": {
+    "query": "id:f4a47abd-629a-4216-bca5-1d3d1b637802",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Kwa nini lava ya mlima huu hugeuka nyeupe?",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.3
+            ],
+            "face": "left",
+            "id": "s",
+            "look": "msimulizi"
+          }
+        ],
+        "label": "Mlima wa Siri",
+        "props": [
+          {
+            "at": [
+              -0.3,
+              0.3
+            ],
+            "kind": "rock",
+            "size": 1.4
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "rock",
+            "shake": true
+          },
+          {
+            "cam": "extreme",
+            "cue": "mlima",
+            "focus": "s"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Kwa Kimasai ni Mlima wa Mungu, Ol Doinyo Lengai, katika Bonde la Ufa Tanzania.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "right",
+            "id": "s",
+            "look": "msimulizi"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.8,
+              0.2
+            ],
+            "face": "right",
+            "hold": "staff",
+            "id": "w",
+            "look": "warrior"
+          }
+        ],
+        "label": "Ol Doinyo Lengai, Tanzania",
+        "photo": {
+          "caption": "Picha: Mlima Ol Doinyo Lengai, Tanzania, 2012",
+          "commons": "File:Ol Doinyo Lengai volcano in Tanzania 20120217.jpg",
+          "cue": "Lengai"
+        },
+        "set": "savanna",
+        "shots": [
