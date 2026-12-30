@@ -1,0 +1,15 @@
+{
+ "id": "lesson-series-and-parallel-circuits",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": {
+  "style": "none"
+ },
+ "publish": {
+  "skip": true
+ },
+ "voice": {
+  "engine": "kokoro",
