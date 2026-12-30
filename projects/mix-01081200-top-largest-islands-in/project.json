@@ -9,3 +9,15 @@
   "mode": "trend",
   "music": {
     "query": "upbeat ambient travel",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "hold": 0.4,
+      "say": "Number one is almost three times bigger than number two.",
+      "visual": {
+        "bgQuery": "tropical island ocean",
+        "emoji": "🏝️",
+        "text": "ALMOST 3X BIGGER",
+        "type": "hook"
+      }
