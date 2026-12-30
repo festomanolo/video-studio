@@ -614,3 +614,48 @@
           {
             "cam": "medium",
             "cue": "zaidi",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "Nifollow",
+            "do": {
+              "s": "wave"
+            }
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Tangi la oksijeni lililipuka tarehe 13 Aprili 1970.\nChombo cha watu wawili kikabeba watatu, na kichujio cha mraba kikafungwa kwa tepu na plastiki.\nKwenye dharura kubwa, kipi kinasaidia zaidi: utulivu au ubunifu?",
+    "hashtags": [
+      "#Apollo13",
+      "#historia",
+      "#Tanzania",
+      "#angani",
+      "#simulizi"
+    ],
+    "hook": "Chombo chao kililipuka angani njiani kwenda Mwezini, lakini wote watatu walirudi hai. Walinusurikaje?",
+    "ytDescription": "Tarehe 13 Aprili 1970 tangi la oksijeni lililipuka kwenye Apollo 13, lakini Jim Lovell, Jack Swigert na Fred Haise walirudi salama duniani. Nifollow upate simulizi nyingine za historia ya dunia.",
+    "ytTags": [
+      "Apollo 13",
+      "historia ya dunia",
+      "Mwezi",
+      "Jim Lovell",
+      "Jack Swigert",
+      "Fred Haise",
+      "simulizi"
+    ],
+    "ytTitle": "Apollo 13: Mlipuko Angani na Siri ya Kichujio cha Hewa"
+  },
+  "style": "cinematic",
+  "theme": "slate",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street"
+  }
+}
