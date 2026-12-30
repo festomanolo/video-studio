@@ -435,3 +435,43 @@
         "label": "Bila betri yoyote",
         "photo": {
           "caption": "Picha: mashine ya telegrafu ya miaka ya 1860",
+          "commons": "File:Telegraph Key & Relay - Victorian Telegraph Service, 1860s.jpg",
+          "cue": "ujumbe"
+        },
+        "props": [
+          {
+            "at": [
+              0.2,
+              -0.6
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.2,
+              -0.6
+            ],
+            "kind": "gears",
+            "y": 0.85
+          },
+          {
+            "at": [
+              -0.4,
+              -0.6
+            ],
+            "kind": "letter",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "op"
+          },
+          {
+            "cam": "insert",
+            "cue": "ujumbe",
+            "focus": "gears"
+          },
+          {
