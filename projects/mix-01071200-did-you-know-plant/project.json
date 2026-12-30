@@ -287,3 +287,61 @@
               -0.6,
               0.2
             ],
+            "face": "right",
+            "hold": "lantern",
+            "id": "hiker",
+            "look": "explorer",
+            "mood": "calm"
+          },
+          {
+            "act": "talk",
+            "at": [
+              0.65,
+              0.2
+            ],
+            "face": "hiker",
+            "hold": "scroll",
+            "id": "botanist",
+            "look": "scientist",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Methuselah",
+        "props": [
+          {
+            "at": [
+              0.05,
+              -1.4
+            ],
+            "id": "methuselah",
+            "kind": "pine",
+            "size": 1.4
+          },
+          {
+            "at": [
+              0.9,
+              -1.8
+            ],
+            "id": "rock2",
+            "kind": "rock"
+          }
+        ],
+        "set": "camp",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "bristlecone",
+            "focus": "botanist"
+          },
+          {
+            "cam": "low",
+            "cue": "4,850",
+            "do": {
+              "hiker": "think"
+            },
+            "focus": "methuselah"
+          }
