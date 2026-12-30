@@ -26,3 +26,17 @@
    },
    {
     "q": "You drop a few crystals of purple dye into a still glass of water. After an hour, with no stirring, the colour has spread through the whole glass. What caused this?",
+    "options": ["Diffusion of the dye particles", "Osmosis of the water", "The crystals dissolving by using their own energy"],
+    "answer": 0,
+    "why": "The dissolved dye particles move on their own from where they are crowded, near the crystal, to where they are few, spreading the colour."
+   },
+   {
+    "q": "A room now has the same smell on both sides. Do the perfume particles stop moving?",
+    "options": ["Yes, they stop completely", "No, they keep moving both ways equally", "No, they only move backward now"],
+    "answer": 1,
+    "why": "Particles never stop moving. Once the concentration is equal, they move both ways at the same rate, so there is no further change."
+   }
+  ]
+ },
+ "scenes": [
+  {
