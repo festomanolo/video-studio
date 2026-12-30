@@ -378,3 +378,99 @@
             "act": "cheer",
             "at": [
               0,
+              0
+            ],
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 24,
+          "mood": "happy"
+        },
+        "label": "Siri ya Kilele Cheupe",
+        "photo": {
+          "caption": "Picha: kilele cheupe cha Ol Doinyo Lengai, 2007",
+          "commons": "File:Ol Doinyo Lengai Crater.jpg",
+          "cue": "chaki"
+        },
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "wide",
+            "cue": "nyeupe"
+          },
+          {
+            "cam": "close",
+            "cue": "theluji",
+            "focus": "s"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Unavutiwa zaidi na hadithi za wazee au sayansi ya lava nyeupe? Andika chini, kisha nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "wave",
+            "at": [
+              0,
+              0
+            ],
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Wazee wa Kimasai wanauita Ol Doinyo Lengai, Mlima wa Mungu. Sayansi nayo inafichua kuwa ni volkeno pekee duniani yenye lava ya natrocarbonatite inayogeuka nyeupe.\n\nUnavutiwa zaidi na hadithi za wazee au sayansi yake?",
+    "hashtags": [
+      "#OldoinyoLengai",
+      "#Tanzania",
+      "#historia",
+      "#Wamasai",
+      "#simulizi"
+    ],
+    "hook": "Kwa nini lava ya mlima huu wa Tanzania hugeuka nyeupe kama theluji? 🌋",
+    "ytDescription": "Ol Doinyo Lengai ni mlima mtakatifu wa Wamasai na volkeno pekee duniani inayotoa lava ya natrocarbonatite. Tazama jinsi imani za wazee na sayansi zinavyokutana kwenye mlima huu wa kipekee.\n\nTazama simulizi nyingine za historia ya Tanzania kwenye chaneli yetu.",
+    "ytTags": [
+      "Oldoinyo Lengai",
+      "Tanzania",
+      "Mlima wa Mungu",
+      "Wamasai",
+      "historia ya Tanzania"
+    ],
+    "ytTitle": "Kwa Nini Lava ya Ol Doinyo Lengai Hugeuka Nyeupe?"
+  },
+  "style": "cinematic",
+  "theme": "charcoal",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street"
+  }
+}
