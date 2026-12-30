@@ -171,3 +171,38 @@
             "at": [
               -0.9,
               0.2
+            ],
+            "face": "k",
+            "hold": "ngao",
+            "id": "w",
+            "look": "warrior"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 32,
+          "mood": "happy"
+        },
+        "label": "Vuga, karibu 1815",
+        "props": [
+          {
+            "at": [
+              0.9,
+              0.2
+            ],
+            "kind": "drum"
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "close",
+            "cue": "Kimweri",
+            "focus": "k"
+          },
+          {
+            "cam": "wide",
+            "cue": "Vuga"
