@@ -136,3 +136,38 @@
           {
             "cam": "establish"
           },
+          {
+            "cam": "medium",
+            "cue": "Mwindaji",
+            "focus": "mb"
+          },
+          {
+            "cam": "low",
+            "cue": "ukoo",
+            "focus": "mb"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Karibu mwaka 1815, Kimweri ye Nyumbai wa ukoo huo alitawala kutoka kilele cha Vuga.",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "staff",
+            "id": "k",
+            "look": "chief",
+            "mood": "smug"
+          },
+          {
+            "act": "cheer",
+            "at": [
+              -0.9,
+              0.2
