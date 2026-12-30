@@ -135,11 +135,10 @@
       "supercomputers explained",
       "everyday tech"
     ],
-    "card": {
-      "top": "One machine: 1.1 quintillion calculations a second",
-      "bottom": "Thousands of small processors pulling together make impossible maths routine."
-    }
+    "ytTitle": "The Supercomputer That Counts a Quintillion Times a Second"
   },
+  "style": "tech",
+  "theme": "ocean",
   "translations": {
     "sw": {
       "scenes": [
