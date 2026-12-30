@@ -4338,6 +4338,7 @@
       "id": "c0234",
       "job": "j1a2c4c7dbf5",
       "planned": true,
+      "project": "mix-01051200-quiz-which-country-invented",
       "slot": "12:00",
       "status": "planned",
       "topic": "Quiz: which country invented it?"
