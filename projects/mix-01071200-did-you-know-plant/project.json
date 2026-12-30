@@ -461,3 +461,61 @@
             "cue": "Hyperion",
             "focus": "hyperion"
           },
+          {
+            "cam": "extreme",
+            "cue": "116",
+            "do": {
+              "visitor": "scared"
+            },
+            "focus": "visitor",
+            "mood": {
+              "visitor": "scared"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "And in dry seasons, large African baobab trees store tens of thousands of litres inside spongy trunks.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "face": "right",
+            "hold": "staff",
+            "id": "narrator",
+            "look": "msimulizi",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "narrator",
+            "id": "farmer",
+            "look": "mkulima",
+            "mood": "calm"
+          }
+        ],
+        "era": "africa",
+        "label": "African Baobab",
+        "props": [
+          {
+            "at": [
+              0.05,
+              -1.8
+            ],
+            "id": "baobab1",
+            "kind": "baobab",
+            "size": 1.4
+          }
+        ],
+        "set": "savanna",
