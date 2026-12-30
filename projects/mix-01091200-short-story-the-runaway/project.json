@@ -59,3 +59,11 @@
       "visual": {
         "bgQuery": "courtyard wall",
         "imageQuery": "courtyard wall",
+        "label": "A QUIET COURTYARD",
+        "text": "A gentle gust carries it over the courtyard wall.",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 0.4,
+      "say": "A shy child watching the sky picked it up with a smile.",
