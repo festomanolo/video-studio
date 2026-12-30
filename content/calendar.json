@@ -4366,6 +4366,7 @@
       "channel": "mix",
       "date": "2027-01-05",
       "engine": "studio",
+      "error": null,
       "facts": "In the early hours of 15 April 1912, the passenger liner RMS Carpathia received the sinking Titanic's distress signal from about 58 nautical miles away. Captain Arthur Rostron ordered the ship turned around at once and pushed its engines past their normal speed through dark, ice-filled waters in the North Atlantic. Crewmen readied blankets, hot drinks, ladders and doctors while dodging icebergs in the night. Carpathia reached the drifting lifeboats before dawn and pulled 705 survivors from the cold sea, carrying them safely to New York. Closing question: in a crisis, what makes one person run toward danger while others hesitate?",
       "format": "mini documentary",
       "hook": "When Titanic called for help, one captain turned his ship straight into the ice.",
