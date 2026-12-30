@@ -122,3 +122,15 @@
             "text": "Meli baharini"
           }
         ],
+        "title": "Ambako Nyaya Hazifiki",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kubadili umbali wako kunaweza kubadili kinachowezekana. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "night sky stars",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Badili Umbali Wako",
+        "type": "outro"
+      }
