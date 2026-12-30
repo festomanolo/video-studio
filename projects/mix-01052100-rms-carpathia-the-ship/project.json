@@ -1,0 +1,300 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "When Titanic called for help, RMS Carpathia raced 58 nautical miles through ice in the dark to save 705 survivors. In a crisis, what makes one person run toward danger while others hesitate? #rmscarpathia #titanic #hiddenhistory #maritimehistory #historyfacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01052100-rms-carpathia-the-ship",
+  "mode": "trend",
+  "music": {
+    "query": "calm ocean ambient",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "When Titanic called for help, one captain turned his ship straight into the ice.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "hold": "telescope",
+            "id": "captain",
+            "look": "captain",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "captain",
+            "id": "sailor",
+            "look": "sailor",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "North Atlantic, 1912",
+        "props": [
+          {
+            "at": [
+              0.2,
+              -3.5
+            ],
+            "id": "ship",
+            "kind": "ship",
+            "size": 0.7
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "captain",
+            "focus": "captain"
+          },
+          {
+            "cam": "extreme",
+            "cue": "ice",
+            "focus": "sailor",
+            "shake": true
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "snow"
+      }
+    },
+    {
+      "say": "In the early hours of 15 April 1912, R M S Carpathia caught a distress signal.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              0.0,
+              0.1
+            ],
+            "id": "operator",
+            "look": "sailor",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "15 April 1912",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -0.8
+            ],
+            "id": "table",
+            "kind": "table"
+          },
+          {
+            "at": [
+              -0.15,
+              -0.8
+            ],
+            "id": "letter",
+            "kind": "letter",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.35,
+              -0.8
+            ],
+            "id": "lantern",
+            "kind": "lantern",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "Carpathia",
+            "focus": "operator"
+          },
+          {
+            "cam": "insert",
+            "cue": "distress",
+            "focus": "letter"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "The sinking Titanic lay about 58 nautical miles away, across dark and freezing water.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.55,
+              0.2
+            ],
+            "hold": "lantern",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "sad"
+          }
+        ],
+        "era": "modern",
+        "label": "58 nautical miles away",
+        "props": [
+          {
+            "at": [
+              0.6,
+              -4.0
+            ],
+            "id": "ship",
+            "kind": "ship",
+            "size": 0.55
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "58",
+            "focus": "guide"
+          },
+          {
+            "cam": "insert",
+            "cue": "dark",
+            "focus": "ship"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Captain Arthur Rostron gave one order: turn the ship around at once.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.5,
+              0.1
+            ],
+            "id": "captain",
+            "look": "captain",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.6,
+              0.1
+            ],
+            "face": "captain",
+            "id": "officer",
+            "look": "sailor",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Captain Arthur Rostron",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -0.9
+            ],
+            "id": "table",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.0,
+              -0.9
+            ],
+            "id": "map",
+            "kind": "map",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "captain"
+          },
+          {
+            "cam": "close",
+            "cue": "Rostron",
+            "focus": "captain"
+          },
+          {
+            "cam": "insert",
+            "cue": "turn",
+            "focus": "map"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "He pushed Carpathia's engines past their normal speed through the North Atlantic night.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "hold": "hammer",
+            "id": "stoker",
+            "look": "worker",
+            "mood": "angry"
+          },
+          {
+            "act": "run",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "stoker",
+            "id": "mate",
+            "look": "worker",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.2
+            ],
+            "id": "gears",
+            "kind": "gears"
+          },
+          {
+            "at": [
+              -0.9,
+              -1.0
