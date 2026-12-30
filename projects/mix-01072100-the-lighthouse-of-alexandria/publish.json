@@ -43,5 +43,16 @@
       "integration": "cmwwrrd0q0001tlcjj5nbljew",
       "kind": "schedule",
       "local": "21:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmyaay96f001a9kj0zntx6450"
+        }
+      ],
+      "scheduledAt": 1798645265.769599,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
   "status": "pending"
 }
