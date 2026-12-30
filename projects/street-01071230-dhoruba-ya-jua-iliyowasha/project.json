@@ -157,3 +157,43 @@
       }
     },
     {
+      "say": "Turudi nyuma, tarehe moja Septemba mwaka 1859. Richard Carrington aliangalia Jua.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "telescope",
+            "id": "rc",
+            "look": "scientist",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "1 Septemba 1859",
+        "photo": {
+          "caption": "Picha ya Richard Carrington, kabla ya 1875",
+          "commons": "File:Maull & Polyblank photograph of Richard C. Carrington.jpg",
+          "cue": "Richard"
+        },
+        "props": [
+          {
+            "at": [
+              0.8,
+              -0.5
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.8,
+              -0.5
+            ],
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "lab",
