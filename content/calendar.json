@@ -4722,6 +4722,8 @@
     {
       "channel": "street",
       "date": "2027-01-07",
+      "engine": "studio",
+      "error": null,
       "facts": "The Mbozi Meteorite, known locally as Kimondo cha Mbozi, rests on the slope of Marengi Hill in the Mbozi District of Songwe Region, southwestern Tanzania. It is an iron meteorite made of roughly 90 percent iron and 8 percent nickel, about 3 metres long and 1 metre high, with weight estimates between 16 and 25 metric tonnes, making it one of the largest meteorites ever found on Earth. Local communities knew of it long before outsiders documented it in 1930. Strangely, there is no impact crater around it, and no local legend recalls seeing it fall. Scientists think it landed thousands or even millions of years ago, long before current communities settled there, and that erosion and weathering slowly erased any crater.",
       "format": "nadharia",
       "hook": "Jiwe la angani lilianguka hapa bila kuacha shimo?",
