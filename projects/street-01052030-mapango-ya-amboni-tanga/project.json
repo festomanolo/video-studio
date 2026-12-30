@@ -286,3 +286,51 @@
         "props": [
           {
             "at": [
+              -1.0,
+              -1.0
+            ],
+            "kind": "tree"
+          },
+          {
+            "at": [
+              0.9,
+              -0.7
+            ],
+            "kind": "rock"
+          }
+        ],
+        "set": "forest",
+        "shots": [
+          {
+            "cam": "medium"
+          },
+          {
+            "cam": "close",
+            "cue": "1922",
+            "focus": "e"
+          },
+          {
+            "cam": "orbit",
+            "cue": "1963",
+            "focus": "a"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo siri ilipo. Kuna mapango kumi, ila moja tu ndilo hutembelewa.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "torch",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "scared"
+          }
