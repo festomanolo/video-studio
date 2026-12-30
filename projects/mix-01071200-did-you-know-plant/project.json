@@ -55,3 +55,61 @@
         ],
         "set": "forest",
         "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "almost",
+            "do": {
+              "guide": "talk"
+            },
+            "focus": "guide"
+          },
+          {
+            "cam": "insert",
+            "cue": "single",
+            "do": {
+              "hiker": "cheer"
+            },
+            "focus": "bamboo",
+            "mood": {
+              "hiker": "happy"
+            }
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Most people picture bamboo as a tree, but certain species are actually giant grasses.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "face": "right",
+            "hold": "book",
+            "id": "botanist",
+            "look": "scientist",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "botanist",
+            "id": "viewer",
+            "look": "woman",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "props": [
+          {
