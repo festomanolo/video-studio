@@ -54,5 +54,15 @@
       "settings": {
         "selfDeclaredMadeForKids": "no",
         "tags": [
+          {
+            "label": "lighthouse of alexandria",
+            "value": "lighthouse of alexandria"
+          },
+          {
+            "label": "seven wonders",
+            "value": "seven wonders"
+          },
+          {
+            "label": "ancient world",
   "status": "pending"
 }
