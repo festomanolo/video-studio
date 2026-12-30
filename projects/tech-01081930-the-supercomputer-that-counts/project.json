@@ -47,11 +47,11 @@
           {
             "cue": "crew",
             "id": "crew",
-            "cue": "crew",
             "label": "One Crew",
             "sub": "working as one"
           },
           {
+            "cue": "oar",
             "id": "oar",
             "cue": "oar",
             "label": "Every Oar",
