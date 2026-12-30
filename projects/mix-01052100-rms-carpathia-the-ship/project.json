@@ -298,3 +298,304 @@
             "at": [
               -0.9,
               -1.0
+            ],
+            "id": "fire",
+            "kind": "fire"
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "engines",
+            "focus": "gears",
+            "shake": true
+          },
+          {
+            "cam": "close",
+            "cue": "North",
+            "focus": "stoker"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "In total darkness, lookouts scanned for icebergs while the ship raced forward.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.45,
+              0.1
+            ],
+            "hold": "telescope",
+            "id": "lookout",
+            "look": "sailor",
+            "mood": "scared"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.6,
+              0.2
+            ],
+            "face": "right",
+            "id": "captain",
+            "look": "captain",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "set": "ice",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "lookouts",
+            "focus": "lookout"
+          },
+          {
+            "cam": "orbit",
+            "cue": "raced",
+            "focus": "captain"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "snow"
+      }
+    },
+    {
+      "say": "Meanwhile, the crew readied blankets, hot drinks, ladders, and doctors for the survivors.",
+      "visual": {
+        "cast": [
+          {
+            "act": "give",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "hold": "cup",
+            "id": "crew",
+            "look": "sailor",
+            "mood": "calm"
+          },
+          {
+            "act": "work",
+            "at": [
+              0.55,
+              0.1
+            ],
+            "face": "crew",
+            "hold": "bag",
+            "id": "doc",
+            "look": "doctor",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Preparing for rescue",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.0
+            ],
+            "id": "table",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.9,
+              -0.8
+            ],
+            "id": "crate",
+            "kind": "crate"
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "hot",
+            "focus": "crew"
+          },
+          {
+            "cam": "medium",
+            "cue": "doctors",
+            "focus": "doc"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Before dawn, Carpathia reached the drifting lifeboats and pulled 705 survivors from the cold sea.",
+      "visual": {
+        "cast": [
+          {
+            "act": "give",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "id": "sailor",
+            "look": "sailor",
+            "mood": "happy"
+          },
+          {
+            "act": "wave",
+            "at": [
+              0.5,
+              0.1
+            ],
+            "face": "sailor",
+            "id": "survivor",
+            "look": "woman",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "705 survivors saved",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -3.2
+            ],
+            "id": "ship",
+            "kind": "ship",
+            "size": 0.7
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "wide",
+            "cue": "drifting"
+          },
+          {
+            "cam": "close",
+            "cue": "705",
+            "do": {
+              "survivor": "cheer"
+            },
+            "focus": "survivor"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Safely in New York, one question remains: what makes someone run toward danger while others hesitate?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.55,
+              0.25
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.6,
+              0.1
+            ],
+            "face": "guide",
+            "id": "captain",
+            "look": "captain",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 25,
+          "mood": "happy"
+        },
+        "era": "modern",
+        "label": "New York",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -3.8
+            ],
+            "id": "ship",
+            "kind": "ship",
+            "size": 0.65
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "New",
+            "focus": "captain"
+          },
+          {
+            "cam": "push",
+            "cue": "what",
+            "do": {
+              "captain": "think"
+            },
+            "focus": "guide"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "In the early hours of 15 April 1912, RMS Carpathia raced 58 nautical miles through dark, ice-filled waters.\nBefore dawn, Captain Arthur Rostron and his crew pulled 705 survivors from drifting lifeboats.\nIn a crisis, what makes one person run toward danger while others hesitate?",
+    "hashtags": [
+      "#rmscarpathia",
+      "#titanic",
+      "#hiddenhistory",
+      "#maritimehistory",
+      "#historyfacts"
+    ],
+    "hook": "When Titanic called for help, one captain turned his ship straight into the ice.",
+    "ytDescription": "On 15 April 1912, Captain Arthur Rostron pushed RMS Carpathia past normal speed through ice-filled North Atlantic waters to rescue 705 Titanic survivors. Follow for more Hidden History.",
+    "ytTags": [
+      "rms carpathia",
+      "titanic rescue",
+      "captain arthur rostron",
+      "15 april 1912",
+      "north atlantic",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "RMS Carpathia: The Ship That Raced Through Ice to Save 705 Lives"
+  },
+  "style": "editorial",
+  "theme": "ocean",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
