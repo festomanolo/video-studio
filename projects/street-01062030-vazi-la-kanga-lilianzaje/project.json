@@ -290,3 +290,40 @@
             ],
             "kind": "loom",
             "y": 0.85
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "ma1"
+          },
+          {
+            "cam": "medium",
+            "cue": "Wanawake"
+          },
+          {
+            "cam": "insert",
+            "cue": "kubwa",
+            "focus": "loom"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wafanyabiashara walipoona soko hilo, wakaanza kuchapisha kitambaa kimoja chenye pindo pana na mji katikati.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "ma",
+            "hold": "scroll",
+            "id": "tr",
+            "look": "trader"
+          },
