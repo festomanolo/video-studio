@@ -82,3 +82,17 @@
    "visual": {
     "type": "lesson",
     "do": [
+     { "cue": "Count", "card": "Count the particles" },
+     { "cue": "Eight", "pulse": ["nl"] },
+     { "cue": "None", "pulse": ["nr"] }
+    ],
+    "objects": [
+     { "id": "nl", "type": "label", "x": -3, "y": 4.9, "text": "{{round(8-4*s)}} particles", "color": "purple", "size": 0.55, "cue": "Eight" },
+     { "id": "nr", "type": "label", "x": 3, "y": 4.9, "text": "{{round(4*s)}} particles", "color": "purple", "size": 0.55, "cue": "None" }
+    ]
+   }
+  },
+  {
+   "say": "Now watch them spread. The empty side gains three. The crowded side still has five.",
+   "visual": {
+    "type": "lesson",
