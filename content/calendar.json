@@ -4321,6 +4321,8 @@
       "output": "projects/mix-01042100-the-1911-theft-that/out/mix-01042100-the-1911-theft-that.mp4",
       "planned": true,
       "project": "mix-01042100-the-1911-theft-that",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "The 1911 theft that made the Mona Lisa famous"
