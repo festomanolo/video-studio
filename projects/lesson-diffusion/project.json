@@ -166,3 +166,17 @@
     "vars": { "o": 0 },
     "do": [
      { "cue": "breathe", "card": "Gas exchange" },
+     { "cue": "Oxygen", "set": { "o": 1 }, "until": "blood", "ease": "out" },
+     { "cue": "diffusion", "card": "[blue:O_2] in, [coral:CO_2] out", "sfx": "chime" },
+     { "cue": "out", "set": { "me4.mood": "happy" }, "pulse": ["me4"] }
+    ],
+    "objects": [
+     { "id": "sac", "type": "circle", "x": -2.3, "y": 0, "r": 1.9, "fill": "softblue", "color": "blue", "width": 6 },
+     { "id": "sacLabel", "type": "label", "x": -2.3, "y": -2.5, "text": "air sac", "color": "blue", "size": 0.45 },
+     { "id": "vessel", "type": "rect", "x": 2.3, "y": 0, "w": 3.6, "h": 2.8, "r": 0.6, "fill": "softcoral", "color": "coral", "width": 6 },
+     { "id": "vesselLabel", "type": "label", "x": 2.3, "y": -2.5, "text": "blood", "color": "coral", "size": 0.5 },
+     { "id": "o2", "type": "dot", "repeat": 4, "r": 0.26, "color": "blue", "stroke": "ink", "cue": "Oxygen",
+       "x": "mix(-2.3,2.3,o)+0.5*cos(i*90)", "y": "0.5*sin(i*90)+0.08*sin(t*100+i*60)" },
+     { "id": "co2", "type": "dot", "repeat": 4, "r": 0.26, "color": "coral", "stroke": "ink", "cue": "Carbon",
+       "x": "mix(2.3,-2.3,o)+0.5*cos(i*90+45)", "y": "0.5*sin(i*90+45)+0.08*sin(t*100+i*80)" },
+     { "id": "o2label", "type": "label", "x": -2.3, "y": 2.3, "text": "O_2", "color": "blue", "size": 0.6, "cue": "Oxygen" },
