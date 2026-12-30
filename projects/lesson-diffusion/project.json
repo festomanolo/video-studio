@@ -1,0 +1,14 @@
+{
+ "id": "lesson-diffusion",
+ "mode": "trend",
+ "format": "vertical",
+ "fps": 30,
+ "style": "clean",
+ "photos": false,
+ "avatar": { "style": "none" },
+ "publish": { "skip": true },
+ "voice": { "engine": "kokoro", "speaker": "af_heart", "sentenceGap": 0.35 },
+ "caption": "Particles move by themselves from where they are crowded to where they are few, until they spread evenly.",
+ "lesson": {
+  "title": "Diffusion: why smell fills a room",
+  "cover": 30,
