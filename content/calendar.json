@@ -4517,6 +4517,7 @@
       "topic": "The Lighthouse of Alexandria: the ancient wonder found underwater"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2027-01-08",
       "engine": "studio",
