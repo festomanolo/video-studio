@@ -77,3 +77,42 @@
           {
             "act": "point",
             "at": [
+              -0.3,
+              0.2
+            ],
+            "face": "camera",
+            "hold": "telescope",
+            "id": "sh",
+            "look": "captain",
+            "mood": "happy"
+          },
+          {
+            "act": "work",
+            "at": [
+              0.8,
+              0.4
+            ],
+            "face": "sh",
+            "hold": "bag",
+            "id": "s1",
+            "look": "sailor"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 18,
+          "look": "sailor"
+        },
+        "era": "modern",
+        "label": "1914",
+        "photo": {
+          "caption": "Picha: Ernest Shackleton, 1916",
+          "commons": "File:Ernest Shackleton, portrait photo by Frank Hurley, 1916.jpg",
+          "cue": "Shackleton"
+        },
+        "props": [
+          {
+            "at": [
+              0.2,
+              -2.0
+            ],
