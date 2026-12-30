@@ -9,3 +9,15 @@
   "publishedAt": 1798589800.527911,
   "queuedAt": 1798589697.589175,
   "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Nyumba 13,000 ziliteketea London mwaka 1666, lakini vifo vilivyosajiliwa ni sita tu?\n\nMoto mkubwa wa London ulianza kwenye duka la mikate na kuwaka siku nne mfululizo. Makanisa 87 na Kanisa Kuu la St Paul's vilianguka, ila daftari rasmi liliandika vifo sita. Je, unadhani vifo vingine vilifichwa au havikuhesabiwa?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#historia #Tanzania #London #sirizadunia #simulizi\n\nCredits:\nmusic \"Suspenseful Strings Music 01\" by Magmi.Soundtracks (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/Magmi.Soundtracks/sounds/475737\nimage \"Pudding Lane\" by Hassocks5489 (Public domain) https://commons.wikimedia.org/wiki/File:Pudding_Lane.png\nimage \"Great Fire London\" by Unknown artistUnknown artist (Public domain) https://commons.wikimedia.org/wiki/File:Great_Fire_London.jpg\nimage \"The Great Fire of London, with Ludgate and Old St. Paul's\" by Unknown authorUnknown author (Public domain) https://commons.wikimedia.org/wiki/File:The_Great_Fire_of_London,_with_Ludgate_and_Old_St._Paul%27s.JPG\nimage \"Monument to the Great Fire of London 2026-09-22\" by Andy Li (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Monument_to_the_Great_Fire_of_London_2026-09-22.jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-04T09:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
