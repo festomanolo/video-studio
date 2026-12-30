@@ -4574,6 +4574,7 @@
       "topic": "Mwaka ambao kiangazi kilipotea duniani"
     },
     {
+      "authFails": null,
       "channel": "street",
       "date": "2027-01-05",
       "engine": "studio",
