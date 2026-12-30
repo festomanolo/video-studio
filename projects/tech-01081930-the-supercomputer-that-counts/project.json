@@ -66,3 +66,7 @@
           {
             "id": "speed",
             "cue": "direction",
+            "label": "Same Direction",
+            "sub": "massive power"
+          }
+        ],
