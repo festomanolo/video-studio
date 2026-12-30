@@ -478,3 +478,51 @@
               -1.5
             ],
             "kind": "baobab"
+          },
+          {
+            "at": [
+              0,
+              0.5
+            ],
+            "id": "lan",
+            "kind": "lantern"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "Kilimanjaro",
+            "focus": "tr"
+          },
+          {
+            "cam": "medium",
+            "cue": "ushahidi",
+            "focus": "s"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Ungeingia peke yako gizani au ungebaki nje? Andika maoni yako, kisha nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "wave",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "label": "Tanga, Tanzania",
+        "set": "pwani",
