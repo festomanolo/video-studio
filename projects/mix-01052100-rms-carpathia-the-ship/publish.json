@@ -14,3 +14,20 @@
   "queuedAt": 1798613757.575123,
   "status": "done",
   "targets": {
+    "instagram-faceless": {
+      "caption": "When Titanic called for help, one captain turned his ship straight into the ice.\n\nIn the early hours of 15 April 1912, RMS Carpathia raced 58 nautical miles through dark, ice-filled waters. Before dawn, Captain Arthur Rostron and his crew pulled 705 survivors from drifting lifeboats. In a crisis, what makes one person run toward danger while others hesitate?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#rmscarpathia #titanic #hiddenhistory #maritimehistory #historyfacts\n\nCredits:\nmusic \"Calm Ocean Breeze Simulation\" by ALLANZ10D (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/ALLANZ10D/sounds/235428",
+      "channel": "florah_vista",
+      "date": "2027-01-05T18:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "21:00 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmy9s89d0000t9kj02lqthtcb"
+        }
+      ],
+      "scheduledAt": 1798613819.87059,
+      "settings": {
