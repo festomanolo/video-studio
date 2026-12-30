@@ -13,6 +13,7 @@
       "say": "Scientists still fire lasers at mirrors astronauts left on the Moon.",
       "visual": {
         "bgQuery": "moon night sky",
+        "hostClip": "assets/avatar-video/gemini/tech-01051930-the-mirrors-on-the/hook.mp4",
         "kicker": "STILL RUNNING SINCE 1969",
         "title": "Lasers Aimed at the Moon",
         "type": "title"
