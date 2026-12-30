@@ -4806,6 +4806,8 @@
     {
       "channel": "street",
       "date": "2027-01-08",
+      "engine": "studio",
+      "error": null,
       "facts": "Ol Doinyo Lengai is an active volcano in the East African Rift of northern Tanzania. In the Maasai language its name means 'Mountain of God', after Engai, and Maasai elders tell traditions of the mountain as Engai's sacred dwelling place where people pray for rain, cattle and blessings. Scientifically, it is the only active volcano on Earth that erupts natrocarbonatite lava, rich in sodium and potassium carbonates instead of silica. Unlike ordinary lava that flows above 1,000 degrees Celsius and glows bright red, Lengai's lava erupts at about 500 to 600 degrees Celsius, flows fast like dark oil or water, and reacts rapidly with moisture in the air to turn chalky white, making the summit look snow-covered even without snow.",
       "format": "hadithi za wazee",
       "hook": "Kwa nini lava ya mlima huu hugeuka nyeupe?",
