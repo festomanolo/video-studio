@@ -1,0 +1,295 @@
+{
+  "caption": "Moving satellites closer to Earth changed how fast space internet feels. #lowearthorbit #satelliteinternet #spacetechnology #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01061930-low-orbit-satellites-internet",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient space wonder",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Moving satellites much closer to Earth changed how fast space internet feels.",
+      "visual": {
+        "bgQuery": "Earth from space",
+        "kicker": "SPACE INTERNET",
+        "title": "Closer To Earth",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Traditional satellites orbit about 35,786 kilometres above the equator, hovering over one spot.",
+      "visual": {
+        "bgQuery": "satellite in space",
+        "label": "kilometres above the equator",
+        "sub": "Traditional satellites hover over one spot",
+        "type": "stat",
+        "value": "35,786"
+      }
+    },
+    {
+      "say": "From that far out, radio signals take a noticeable fraction of a second.",
+      "visual": {
+        "bgQuery": "radio dish antenna",
+        "items": [
+          {
+            "cue": "far",
+            "icon": "📡",
+            "text": "Long round trip"
+          },
+          {
+            "cue": "signals",
+            "icon": "⏳",
+            "text": "Noticeable delay"
+          },
+          {
+            "cue": "second",
+            "icon": "💬",
+            "text": "Video calls lag"
+          }
+        ],
+        "title": "The Distance Problem",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Newer internet satellites fly only a few hundred kilometres up, making video calls smooth.",
+      "visual": {
+        "bgQuery": "video call phone",
+        "nodes": [
+          {
+            "cue": "Newer",
+            "id": "sat",
+            "label": "Low Orbit",
+            "sub": "a few hundred kilometres"
+          },
+          {
+            "cue": "hundred",
+            "id": "sig",
+            "label": "Short Trip",
+            "sub": "cuts signal travel time"
+          },
+          {
+            "cue": "smooth",
+            "id": "call",
+            "label": "Smooth Call",
+            "sub": "feels natural"
+          }
+        ],
+        "title": "Much Closer To Home",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Like a flashlight held close, each satellite only sees a small patch below.",
+      "visual": {
+        "bgQuery": "flashlight beam dark",
+        "kicker": "THE TRADEOFF",
+        "subtitle": "Closer means less ground in view",
+        "title": "A Smaller Patch",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Because they race across the sky, thousands of satellites must hand off your signal.",
+      "visual": {
+        "kicker": "GLOBAL HANDOFF",
+        "preset": "globe",
+        "subtitle": "Passing your signal across the sky",
+        "title": "Thousands In Orbit",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "That brings fast internet to remote villages, islands, and ships where burying cables is hard.",
+      "visual": {
+        "bgQuery": "remote village mountains",
+        "items": [
+          {
+            "cue": "villages",
+            "icon": "🏡",
+            "text": "Remote villages"
+          },
+          {
+            "cue": "islands",
+            "icon": "🏝️",
+            "text": "Isolated islands"
+          },
+          {
+            "cue": "ships",
+            "icon": "🚢",
+            "text": "Ships at sea"
+          }
+        ],
+        "title": "Where Cables Cannot Go",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Changing your distance can change what is possible. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "night sky stars",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Change Your Distance",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Old satellites sit 35,786 kilometres up, so signals take a noticeable trip.\nFlying closer cuts that travel time, but takes thousands of satellites handing off the signal.\nWhere would you use fast internet far from any cable?",
+    "card": {
+      "bottom": "Flying a few hundred kilometres up cuts signal delay for smooth calls.",
+      "top": "Closer satellites changed how fast space internet feels"
+    },
+    "hashtags": [
+      "#lowearthorbit",
+      "#satelliteinternet",
+      "#spacetechnology",
+      "#everydaytech",
+      "#futuretech"
+    ],
+    "hook": "Moving satellites closer to Earth changed how fast space internet feels. Here is why.",
+    "ytDescription": "Traditional satellites hover 35,786 kilometres above the equator, adding a noticeable delay to every signal. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "low earth orbit",
+      "satellite internet",
+      "space internet",
+      "how satellites work",
+      "everyday tech"
+    ],
+    "ytTitle": "Why Moving Satellites Closer Makes Space Internet Fast"
+  },
+  "style": "tech",
+  "theme": "ocean",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Kusogeza satelaiti karibu zaidi na Dunia kumebadilisha kasi ya intaneti ya angani.",
+          "visual": {
+            "kicker": "INTANETI YA ANGANI",
+            "title": "Karibu Zaidi Na Dunia"
+          }
+        },
+        {
+          "say": "Satelaiti za zamani huzunguka kilomita elfu thelathini na tano mia saba themanini na sita juu.",
+          "visual": {
+            "label": "kilomita juu ya ikweta",
+            "sub": "Satelaiti za zamani hukaa juu ya sehemu moja"
+          }
+        },
+        {
+          "say": "Kutoka mbali huko, mawimbi ya redio huchukua muda unaoonekana kufika na kurudi.",
+          "visual": {
+            "items": [
+              {
+                "cue": "mbali",
+                "icon": "📡",
+                "text": "Safari ndefu ya mawimbi"
+              },
+              {
+                "cue": "muda",
+                "icon": "⏳",
+                "text": "Kuchelewa kunakoonekana"
+              },
+              {
+                "cue": "kurudi",
+                "icon": "💬",
+                "text": "Simu za video zinakwama"
+              }
+            ],
+            "title": "Tatizo La Umbali"
+          }
+        },
+        {
+          "say": "Satelaiti mpya huruka kilomita chache tu juu, na kufanya simu za video ziende vizuri.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "mpya",
+                "id": "sat",
+                "label": "Mzingo Wa Chini",
+                "sub": "kilomita mia chache tu"
+              },
+              {
+                "cue": "chache",
+                "id": "sig",
+                "label": "Safari Fupi",
+                "sub": "mawimbi yanafika haraka"
+              },
+              {
+                "cue": "vizuri",
+                "id": "call",
+                "label": "Simu Laini",
+                "sub": "bila kukwama"
+              }
+            ],
+            "title": "Karibu Zaidi Nasi"
+          }
+        },
+        {
+          "say": "Kama tochi iliyoshikwa karibu, kila satelaiti huona sehemu ndogo tu ya ardhi chini.",
+          "visual": {
+            "kicker": "CHANGAMOTO YAKE",
+            "subtitle": "Karibu zaidi huona eneo dogo",
+            "title": "Eneo Dogo Tu"
+          }
+        },
+        {
+          "say": "Kwa sababu zinapita angani haraka, maelfu ya satelaiti hupokezana mawimbi yako.",
+          "visual": {
+            "kicker": "KUPOKEZANA ANGANI",
+            "subtitle": "Zinapokezana mawimbi angani",
+            "title": "Maelfu Angani"
+          }
+        },
+        {
+          "say": "Hii inafikisha intaneti yenye kasi vijijini, visiwani, na melini ambako kuchimba nyaya ni kugumu.",
+          "visual": {
+            "items": [
+              {
+                "cue": "vijijini",
+                "icon": "🏡",
+                "text": "Vijiji vya mbali"
+              },
+              {
+                "cue": "visiwani",
+                "icon": "🏝️",
+                "text": "Visiwa vya mbali"
+              },
+              {
+                "cue": "melini",
+                "icon": "🚢",
+                "text": "Meli baharini"
+              }
+            ],
+            "title": "Ambako Nyaya Hazifiki"
+          }
+        },
+        {
+          "say": "Kubadili umbali wako kunaweza kubadili kinachowezekana. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Badili Umbali Wako"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Satelaiti za zamani ziko mbali sana, hivyo mawimbi huchukua muda kwenda na kurudi.\nKuleta maelfu karibu zaidi kunapunguza safari hiyo na kufikisha mtandao vijijini na visiwani.\nWewe ungetumia intaneti hii ukiwa wapi mbali na mji?",
+        "hashtags": [
+          "#intanetiyaangani",
+          "#satelaiti",
+          "#teknolojia",
+          "#maajabuyateknolojia",
+          "#elimu"
+        ],
+        "hook": "Kusogeza satelaiti karibu na Dunia kumebadilisha kasi ya intaneti ya angani. Kwa nini?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
