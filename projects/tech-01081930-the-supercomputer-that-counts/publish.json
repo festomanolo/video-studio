@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "fa3399b4-c8ce-4634-b311-b42ced644235",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/zBqgeSvNnw.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "2ebcb757-3ede-4cd9-bf1b-585ca9049dee",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/TsHFcqGzSh.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798663647.192202,
+  "queuedAt": 1798663570.562129,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "One machine can do 1.1 quintillion calculations every second. How is that even possible?\n\nFrontier in Tennessee was the first official exascale supercomputer. Instead of one giant brain, it links thousands of small processors pulling together. What impossible problem would you ask a supercomputer to solve first?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#supercomputer #frontier #exascale #techfacts #EverydayTechMagic\n\nCredits:\nimage \"Data Center Fish Eye View (noirlab-racks-155)\" by International Gemini Observatory/NOIRLab/NSF/AURA/Manuel Paredes (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Data_Center_Fish_Eye_View_(noirlab-racks-155).jpg\nimage \"Charon's Boat\" by James Gillray (Public domain) https://commons.wikimedia.org/wiki/File:Charon%27s_Boat.jpg\nimage \"U.S. Department of Energy - Science - 114 035 002 (14281232230)\" by U.S. Department of Energy from United States (Public domain) https://commons.wikimedia.org/wiki/File:U.S._Department_of_Energy_-_Science_-_114_035_002_(14281232230).jpg\nimage \"Computer Circuit Board MOD 45153625\" by Harland Quarrington (OGL v1.0, http://NationalArchives.gov.uk/doc/open-government-licence/version/1/) https://commons.wikimedia.org/wiki/File:Computer_Circuit_Board_MOD_45153625.jpg",
+      "channel": "_festomanolo",
+      "date": "2027-01-08T16:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmyalw8fh001f9kj012bndz0j"
+        }
+      ],
+      "scheduledAt": 1798663647.192182,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
