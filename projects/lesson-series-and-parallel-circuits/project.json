@@ -28,3 +28,18 @@
    "3+3 == 6",
    "2+2 == 4",
    "6/2 == 3",
+   "12/2 == 6"
+  ],
+  "quiz": [
+   {
+    "q": "A 12 V battery lights two identical bulbs in series. What voltage does each bulb get?",
+    "options": ["12 V", "6 V", "24 V"],
+    "answer": 1,
+    "why": "Series voltage splits between the bulbs: twelve divided by two is six volts each."
+   },
+   {
+    "q": "A 9 V battery lights two identical bulbs in parallel. What voltage does each bulb get?",
+    "options": ["4.5 V", "9 V", "18 V"],
+    "answer": 1,
+    "why": "Each parallel branch connects straight to the battery, so it gets the full nine volts."
+   },
