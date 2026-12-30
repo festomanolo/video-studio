@@ -4737,6 +4737,7 @@
       "topic": "Dhoruba ya jua iliyowasha nyaya za telegrafu"
     },
     {
+      "authFails": null,
       "channel": "street",
       "date": "2027-01-07",
       "engine": "studio",
