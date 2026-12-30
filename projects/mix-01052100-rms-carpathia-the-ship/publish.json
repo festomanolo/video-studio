@@ -97,3 +97,20 @@
           {
             "label": "maritimehistory",
             "value": "maritimehistory"
+          },
+          {
+            "label": "historyfacts",
+            "value": "historyfacts"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "RMS Carpathia: The Ship That Raced Through Ice to Save 705 Lives #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
