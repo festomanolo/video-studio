@@ -60,3 +60,6 @@
           {
             "id": "oar",
             "cue": "oar",
+            "label": "Every Oar",
+            "sub": "moves together"
+          },
