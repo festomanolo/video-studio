@@ -160,3 +160,44 @@
             "mood": "scared"
           },
           {
+            "act": "scared",
+            "at": [
+              0.6,
+              0.3
+            ],
+            "face": "left",
+            "id": "v2",
+            "look": "woman",
+            "mood": "scared"
+          }
+        ],
+        "crowd": {
+          "act": "run",
+          "count": 24,
+          "mood": "scared"
+        },
+        "era": "modern",
+        "label": "Sumbawa, Indonesia · Aprili 1815",
+        "photo": {
+          "caption": "Picha: kilele cha Mlima Tambora, Sumbawa",
+          "commons": "File:Mount Tambora Volcano, Sumbawa Island, Indonesia.jpg",
+          "cue": "Sumbawa"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -1.8
+            ],
+            "id": "f",
+            "kind": "fire"
+          },
+          {
+            "at": [
+              -1.1,
+              -1.2
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
