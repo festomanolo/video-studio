@@ -28,3 +28,34 @@
    "4*3 == 12",
    "12/2 == 6",
    "3*2 == 6",
+   "6/2 == 3"
+  ],
+  "quiz": [
+   {
+    "q": "Three friends can run a race. How many orders are there for first and second place?",
+    "options": [
+     "6",
+     "3",
+     "9"
+    ],
+    "answer": 0,
+    "why": "Three choices for first place, two choices left for second: 3 × 2 = 6."
+   },
+   {
+    "q": "From the same three friends, how many pairs can clean the board, with no order?",
+    "options": [
+     "6",
+     "3",
+     "2"
+    ],
+    "answer": 1,
+    "why": "Six orders exist, but each pair is counted twice: 6 ÷ 2 = 3."
+   },
+   {
+    "q": "Picking a class captain and a vice captain: order or no order?",
+    "options": [
+     "Order matters",
+     "No order needed"
+    ],
+    "answer": 0,
+    "why": "Captain and vice captain are different jobs, so swapping the two people changes who does what."
