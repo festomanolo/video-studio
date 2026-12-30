@@ -102,3 +102,7 @@
           {
             "cue": "fusion",
             "icon": "☀️",
+            "text": "Simulate nuclear fusion"
+          }
+        ],
+        "bgQuery": "fusion reactor plasma"
