@@ -4557,6 +4557,8 @@
       "hook": "America's most famous mail service lasted only 18 months.",
       "id": "c0241",
       "job": "j1a2c8c2004f",
+      "makeTries": null,
+      "output": "projects/mix-01082100-the-pony-express-18/out/mix-01082100-the-pony-express-18.mp4",
       "planned": true,
       "project": "mix-01082100-the-pony-express-18",
       "slot": "21:00",
