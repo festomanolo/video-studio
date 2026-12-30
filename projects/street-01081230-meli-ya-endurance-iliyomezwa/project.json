@@ -1,0 +1,39 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01081230-meli-ya-endurance-iliyomezwa",
+  "mode": "trend",
+  "music": {
+    "query": "id:2dd00900-c00e-49fb-9be4-f15102770c43",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Barafu ilivunja meli yao, lakini wote walirudi hai.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.5,
+              0
+            ],
+            "face": "camera",
+            "id": "cap",
+            "look": "polar",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "Antaktika, 1915",
+        "props": [
+          {
+            "at": [
+              0.3,
