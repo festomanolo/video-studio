@@ -555,3 +555,43 @@
           {
             "cam": "wide",
             "cue": "Nifollow",
+            "do": {
+              "s": "wave"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mwaka 1859, dhoruba kubwa ya jua ilipiga Dunia na kuwasha nyaya za telegrafu.\nWaendeshaji walituma ujumbe bila betri, huku mwanga wa kaskazini ukionekana mpaka Karibiani.\nJe, dhoruba kama hiyo ikipiga usiku wa leo, nini kitazima kwanza: umeme au setilaiti?",
+    "hashtags": [
+      "#historia",
+      "#Tanzania",
+      "#sirizadunia",
+      "#dhorubayajua",
+      "#telegrafu"
+    ],
+    "hook": "Siku moja anga liliwasha nyaya za telegrafu bila betri yoyote! ⚡",
+    "ytDescription": "Mwaka 1859 mwanaastronomia Richard Carrington aliona mwanga mkali kwenye Jua, na siku iliyofuata dhoruba ya sumaku ikapiga Dunia. Tazama simulizi nyingine za Siri za Dunia kwenye chaneli yetu.",
+    "ytTags": [
+      "dhoruba ya jua",
+      "carrington event",
+      "1859",
+      "siri za dunia",
+      "historia",
+      "telegrafu",
+      "aurora"
+    ],
+    "ytTitle": "Dhoruba ya Jua ya 1859 Iliyowasha Nyaya za Telegrafu Bila Betri"
+  },
+  "style": "cinematic",
+  "theme": "aurora",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street"
+  }
+}
