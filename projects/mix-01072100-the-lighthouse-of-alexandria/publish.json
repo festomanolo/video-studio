@@ -12,5 +12,15 @@
   "nextAttempt": 0,
   "publishedAt": 1798645265.769663,
   "queuedAt": 1798645123.653507,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "One of the Seven Wonders of the Ancient World was found on the sea floor.\n\nFor over 1,500 years, the Lighthouse of Alexandria guided sailors off Pharos. Earthquakes toppled it, and its stones were reused until divers found giant ruins in 1994. What other ancient wonders might still be waiting under the sea?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#lighthouseofalexandria #ancientwonders #underwaterarchaeology #alexandria #hiddenhistory\n\nCredits:\nmusic \"Calm Ocean Breeze Simulation\" by ALLANZ10D (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/ALLANZ10D/sounds/235428",
+      "channel": "florah_vista",
+      "date": "2027-01-07T18:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "21:00 local, weekday",
   "status": "pending"
 }
