@@ -336,3 +336,34 @@
       "over": 0,
       "card": "4",
       "pulse": [
+       "chipA",
+       "chipB",
+       "chipC",
+       "chipD"
+      ]
+     },
+     {
+      "cue": "Three",
+      "set": {
+       "chipA.opacity": 0.3
+      },
+      "card": "4 × 3"
+     },
+     {
+      "cue": "twelve",
+      "card": "4 × 3 = [deepamber:12]",
+      "pulse": [
+       "me"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "A group forgets the order. Each pair gets counted twice: twelve divided by two is six.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "group",
+      "set": {
