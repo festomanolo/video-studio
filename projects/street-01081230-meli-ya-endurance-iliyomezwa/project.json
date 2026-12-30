@@ -116,3 +116,43 @@
               0.2,
               -2.0
             ],
+            "kind": "ship"
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "Shackleton",
+            "focus": "sh"
+          },
+          {
+            "cam": "crane",
+            "cue": "Endurance"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mapema 1915, barafu ya Bahari ya Weddell ilimnasa. Novemba ikamvunja, meli ikazama.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.6,
+              0.2
+            ],
+            "face": "ship",
+            "id": "sh",
+            "look": "captain",
+            "mood": "scared"
+          },
+          {
+            "act": "scared",
+            "at": [
