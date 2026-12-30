@@ -1,0 +1,80 @@
+{
+  "caption": "An aeroplane's black box is not actually black. #blackbox #flightrecorder #aviationtech #engineering #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01080730-how-plane-black-box-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient tech pulse",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Sanduku jeusi la ndege halina rangi nyeusi kabisa.",
+      "visual": {
+        "bgQuery": "commercial airplane wing",
+        "kicker": "VINASA DATA VYA NDEGE",
+        "subtitle": "Jinsi data za ajali zinavyosalimika",
+        "title": "Si Jeusi Kabisa",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Ndege hubeba masanduku mawili ya machungwa yenye utepe unaong'aa kwa data na sauti.",
+      "visual": {
+        "bgQuery": "airplane cockpit",
+        "items": [
+          {
+            "cue": "mawili",
+            "icon": "📦",
+            "text": "Masanduku mawili ya ndege"
+          },
+          {
+            "cue": "machungwa",
+            "icon": "🟠",
+            "text": "Rangi ya machungwa na utepe"
+          },
+          {
+            "cue": "data",
+            "icon": "🎙️",
+            "text": "Data za safari na sauti"
+          }
+        ],
+        "title": "Vinasa Data Viwili",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kama shajara ndani ya sefu, chipu za kumbukumbu hukaa ndani ya kiini kizito.",
+      "visual": {
+        "bgQuery": "stainless steel metal",
+        "nodes": [
+          {
+            "cue": "chipu",
+            "id": "chips",
+            "label": "Chipu Za Kumbukumbu",
+            "sub": "data muhimu"
+          },
+          {
+            "cue": "kiini",
+            "id": "core",
+            "label": "Kiini Kizito",
+            "sub": "kinga ya joto"
+          },
+          {
+            "cue": "sefu",
+            "id": "shell",
+            "label": "Sefu Ya Chuma",
+            "sub": "gamba gumu la nje"
+          }
+        ],
+        "title": "Kiini Kilicholindwa",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Chuma cha pua au titani huzilinda chipu hizo dhidi ya vishindo na mgandamizo mkubwa.",
+      "visual": {
+        "bgQuery": "titanium metal armor",
+        "items": [
+          {
