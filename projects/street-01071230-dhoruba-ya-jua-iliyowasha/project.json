@@ -117,3 +117,43 @@
             ],
             "kind": "table"
           },
+          {
+            "at": [
+              0,
+              -0.7
+            ],
+            "kind": "gears",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.4,
+              -0.7
+            ],
+            "kind": "candles",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "cheche",
+            "focus": "op"
+          },
+          {
+            "cam": "insert",
+            "cue": "shoti",
+            "focus": "gears",
+            "shake": true
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
