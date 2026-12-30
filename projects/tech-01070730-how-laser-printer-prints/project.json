@@ -71,10 +71,10 @@
             "cue": "drum",
             "id": "drum",
             "label": "Charged Drum",
-            "sub": "holds toner",
-            "cue": "drum"
+            "sub": "holds toner"
           },
           {
+            "cue": "paper",
             "id": "paper",
             "label": "Paper",
             "sub": "picks up powder",
