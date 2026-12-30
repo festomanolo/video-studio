@@ -1,0 +1,608 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "Did a single tulip bulb really crash the Dutch economy in 1637? Archival research says that is a myth. Why do exaggerated stories stick better than the quieter truth? #tulipmania #dutchhistory #hiddenhistory #historymyths #1637",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01062100-tulip-mania-1637-myth",
+  "mode": "trend",
+  "music": {
+    "query": "curious acoustic historical",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "Did a single tulip bulb really crash the Dutch economy in 1637? That is a myth.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.6,
+              0.1
+            ],
+            "face": "guide",
+            "hold": "coin",
+            "id": "buyer",
+            "look": "merchant",
+            "mood": "calm"
+          }
+        ],
+        "era": "medieval",
+        "label": "Dutch Republic, 1637",
+        "set": "street",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "crash",
+            "do": {
+              "buyer": "scared"
+            },
+            "focus": "buyer",
+            "mood": {
+              "buyer": "scared"
+            }
+          },
+          {
+            "cam": "medium",
+            "cue": "myth",
+            "do": {
+              "guide": "point"
+            },
+            "focus": "guide"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "In the 1630s, rare tulips with bold coloured stripes drew huge prices from Dutch collectors.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "face": "merchant",
+            "id": "collector",
+            "look": "gentleman",
+            "mood": "happy"
+          },
+          {
+            "act": "give",
+            "at": [
+              0.6,
+              0.1
+            ],
+            "face": "collector",
+            "hold": "gold",
+            "id": "merchant",
+            "look": "merchant",
+            "mood": "smug"
+          }
+        ],
+        "era": "medieval",
+        "label": "The 1630s",
+        "props": [
+          {
+            "at": [
+              0.05,
+              -0.5
+            ],
+            "id": "gold",
+            "kind": "gold"
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "bold",
+            "focus": "collector"
+          },
+          {
+            "cam": "insert",
+            "cue": "huge",
+            "focus": "gold"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "During the winter of 1636 and 1637, merchants traded paper contracts inside warm taverns.",
+      "visual": {
+        "cast": [
+          {
+            "act": "sit",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "face": "traderB",
+            "hold": "cup",
+            "id": "traderA",
+            "look": "merchant",
+            "mood": "happy"
+          },
+          {
+            "act": "read",
+            "at": [
+              0.6,
+              0.1
+            ],
+            "face": "traderA",
+            "hold": "scroll",
+            "id": "traderB",
+            "look": "gentleman",
+            "mood": "calm"
+          }
+        ],
+        "era": "medieval",
+        "label": "Winter, 1636–1637",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -0.5
+            ],
+            "id": "tbl",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.0,
+              -0.5
+            ],
+            "id": "doc",
+            "kind": "letter",
+            "y": 0.85
+          },
+          {
+            "at": [
+              -0.35,
+              -0.5
+            ],
+            "id": "candle",
+            "kind": "candles",
+            "y": 0.85
+          }
+        ],
+        "set": "tavern",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "insert",
+            "cue": "paper",
+            "focus": "doc"
+          },
+          {
+            "cam": "close",
+            "cue": "warm",
+            "do": {
+              "traderA": "cheer"
+            },
+            "focus": "traderA"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Centuries later, scientists found those prized stripes came from a virus that weakened the bulbs.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              0.0,
+              0.1
+            ],
+            "hold": "telescope",
+            "id": "sci",
+            "look": "scientist",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Centuries later",
+        "props": [
+          {
+            "at": [
+              0.4,
+              -0.6
+            ],
+            "id": "tbl",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.4,
+              -0.6
+            ],
+            "id": "books",
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "prized",
+            "do": {
+              "sci": "point"
+            },
+            "focus": "sci"
+          },
+          {
+            "cam": "push",
+            "cue": "weakened",
+            "focus": "sci",
+            "mood": {
+              "sci": "sad"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Sick bulbs multiplied slowly, making striped tulips scarce. Then February 1637 arrived.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "face": "buyer",
+            "hold": "bag",
+            "id": "seller",
+            "look": "merchant",
+            "mood": "smug"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "seller",
+            "id": "buyer",
+            "look": "gentleman",
+            "mood": "calm"
+          }
+        ],
+        "era": "medieval",
+        "label": "February 1637",
+        "set": "street",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "seller"
+          },
+          {
+            "cam": "low",
+            "cue": "scarce",
+            "focus": "seller"
+          },
+          {
+            "cam": "close",
+            "cue": "February",
+            "do": {
+              "buyer": "think"
+            },
+            "focus": "buyer"
+          }
+        ],
+        "time": "grey",
+        "type": "toon",
+        "weather": "rain"
+      }
+    },
+    {
+      "say": "Buyers suddenly stopped paying those high prices, and the tulip market collapsed overnight.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "hold": "scroll",
+            "id": "seller",
+            "look": "merchant",
+            "mood": "scared"
+          },
+          {
+            "act": "walk",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "right",
+            "id": "buyer",
+            "look": "gentleman",
+            "mood": "angry",
+            "to": [
+              1.1,
+              0.1
+            ]
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 25,
+          "mood": "scared"
+        },
+        "era": "medieval",
+        "label": "Market collapse",
+        "set": "tavern",
+        "shots": [
+          {
+            "cam": "wide",
+            "shake": true
+          },
+          {
+            "cam": "track",
+            "cue": "stopped",
+            "focus": "buyer"
+          },
+          {
+            "cam": "extreme",
+            "cue": "collapsed",
+            "focus": "seller",
+            "shake": true
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Popular legend says ordinary families sold their homes and plunged the whole country into ruin.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "id": "famA",
+            "look": "woman",
+            "mood": "sad"
+          },
+          {
+            "act": "kneel",
+            "at": [
+              0.55,
+              0.1
+            ],
+            "face": "famA",
+            "id": "famB",
+            "look": "peasant",
+            "mood": "sad"
+          }
+        ],
+        "era": "medieval",
+        "label": "The popular myth",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -2.5
+            ],
+            "id": "house",
+            "kind": "house"
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "insert",
+            "cue": "homes",
+            "focus": "house"
+          },
+          {
+            "cam": "close",
+            "cue": "ruin",
+            "focus": "famA"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "But historian Anne Goldgar's archives show few went bankrupt, and the wider Dutch economy kept thriving.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.5,
+              0.1
+            ],
+            "hold": "book",
+            "id": "historian",
+            "look": "scholar",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.6,
+              0.1
+            ],
+            "face": "historian",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Archival research",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -0.7
+            ],
+            "id": "tbl",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.0,
+              -0.7
+            ],
+            "id": "books",
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "archives",
+            "focus": "books"
+          },
+          {
+            "cam": "medium",
+            "cue": "thriving",
+            "do": {
+              "guide": "cheer"
+            },
+            "focus": "guide"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "The frenzy involved only a small group. Why do wild stories outlast quieter truths?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0.0,
+              0.1
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "work",
+          "count": 20,
+          "mood": "happy"
+        },
+        "era": "medieval",
+        "label": "Hidden History",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -3.5
+            ],
+            "id": "ship",
+            "kind": "ship",
+            "size": 0.7
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "medium",
+            "cue": "small",
+            "focus": "guide"
+          },
+          {
+            "cam": "push",
+            "cue": "Why",
+            "do": {
+              "guide": "think"
+            },
+            "focus": "guide"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "In 1637, striped tulips traded in taverns through paper contracts.\nThen buyers walked away, and historians found very few people actually went bankrupt.\nWhy do exaggerated stories stick better than the quieter truth?",
+    "hashtags": [
+      "#tulipmania",
+      "#dutchhistory",
+      "#hiddenhistory",
+      "#historymyths",
+      "#1637"
+    ],
+    "hook": "Did a single tulip bulb really crash the Dutch economy in 1637? The archives tell a different story.",
+    "ytDescription": "In the 1630s, rare virus-striped tulips traded for huge prices in the Dutch Republic, until buyers walked away in February 1637. Archival research by Anne Goldgar shows the crash was far smaller than the famous myth claims. Follow for more Hidden History.",
+    "ytTags": [
+      "tulip mania",
+      "tulip mania 1637",
+      "dutch republic",
+      "anne goldgar",
+      "history myths",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "Tulip Mania, 1637: The Crash That Didn't Happen"
+  },
+  "style": "editorial",
+  "theme": "cream",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
