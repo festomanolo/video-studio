@@ -38,3 +38,44 @@
             "at": [
               0.3,
               -0.5
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.3,
+              -0.5
+            ],
+            "id": "g",
+            "kind": "globe",
+            "y": 0.9
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "g",
+            "shake": true
+          },
+          {
+            "cam": "extreme",
+            "cue": "ulifutaje",
+            "focus": "w"
+          },
+          {
+            "cam": "wide",
+            "cue": "duniani"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Mwezi Juni mwaka 1816, theluji ilianguka ghafla kwenye mashamba ya New England.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
