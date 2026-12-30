@@ -86,3 +86,47 @@
             "look": "scientist",
             "mood": "happy",
             "outfit": {
+              "top": "#e6ebf2"
+            }
+          },
+          {
+            "act": "idle",
+            "at": [
+              0,
+              0.2
+            ],
+            "face": "camera",
+            "id": "c2",
+            "look": "scientist",
+            "mood": "happy",
+            "outfit": {
+              "top": "#e6ebf2"
+            }
+          },
+          {
+            "act": "wave",
+            "at": [
+              0.9,
+              0
+            ],
+            "face": "left",
+            "id": "c3",
+            "look": "scientist",
+            "mood": "happy",
+            "outfit": {
+              "top": "#e6ebf2"
+            }
+          }
+        ],
+        "era": "modern",
+        "label": "11 Aprili 1970",
+        "photo": {
+          "caption": "Picha: kurushwa kwa Apollo 13, 11 Aprili 1970",
+          "commons": "File:Apollo 13 launch.jpg",
+          "cue": "Aprili"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -2.2
