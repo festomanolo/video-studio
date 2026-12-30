@@ -396,3 +396,42 @@
         "era": "modern",
         "label": "Ulaya na Amerika Kaskazini",
         "set": "street",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "telegrafu",
+            "focus": "g2"
+          },
+          {
+            "cam": "top",
+            "cue": "Ulaya"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Jambo la kushangaza zaidi: wengine walituma ujumbe bila betri kuunganishwa kabisa.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              0,
+              0
+            ],
+            "face": "gears",
+            "id": "op",
+            "look": "worker",
+            "mood": "smug"
+          }
+        ],
+        "era": "modern",
+        "label": "Bila betri yoyote",
+        "photo": {
+          "caption": "Picha: mashine ya telegrafu ya miaka ya 1860",
