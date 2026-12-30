@@ -42,10 +42,10 @@
     {
       "say": "Picture a giant rowing crew, where every single oar pulls in the same direction.",
       "visual": {
-        "type": "diagram",
-        "title": "Pulling Together",
+        "bgQuery": "rowing crew oars water",
         "nodes": [
           {
+            "cue": "crew",
             "id": "crew",
             "cue": "crew",
             "label": "One Crew",
