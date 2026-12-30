@@ -152,3 +152,33 @@
      {
       "cue": "group",
       "set": {
+       "chipA.x": -0.6,
+       "chipA.y": 0,
+       "chipC.x": 0.6,
+       "chipC.y": 0
+      },
+      "over": 0.8,
+      "ease": "smooth"
+     },
+     {
+      "cue": "combination",
+      "card": "[deepteal:combination] = a group",
+      "pulse": [
+       "basket"
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "id": "basket",
+      "type": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 1.3,
+      "color": "grey",
+      "cue": "group"
+     }
+    ]
+   }
+  },
+  {
