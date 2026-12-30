@@ -206,3 +206,37 @@
           {
             "cam": "wide",
             "cue": "Vuga"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo ufalme ulipokua, kutoka milimani hadi bonde la Pangani na pwani.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.6,
+              0.2
+            ],
+            "face": "right",
+            "hold": "bag",
+            "id": "tr",
+            "look": "trader",
+            "to": [
+              0.3,
+              0.2
+            ]
+          },
+          {
+            "act": "give",
+            "at": [
+              0.8,
+              0
+            ],
+            "face": "tr",
+            "hold": "ivory",
+            "id": "tr2",
