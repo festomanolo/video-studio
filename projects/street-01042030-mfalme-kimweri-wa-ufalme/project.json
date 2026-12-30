@@ -102,3 +102,37 @@
         ],
         "time": "day",
         "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, karne ya kumi na nane. Mwindaji Mbegha alianzisha ukoo wa Kilindi.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "spear",
+            "id": "mb",
+            "look": "warrior",
+            "mood": "calm",
+            "to": [
+              0.4,
+              -0.3
+            ]
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 16,
+          "look": "mkulima"
+        },
+        "era": "africa",
+        "label": "Karne ya 18",
+        "set": "forest",
+        "shots": [
+          {
+            "cam": "establish"
+          },
