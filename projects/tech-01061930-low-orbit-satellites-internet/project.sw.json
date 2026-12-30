@@ -43,3 +43,14 @@
             "icon": "⏳",
             "text": "Kuchelewa kunakoonekana"
           },
+          {
+            "cue": "kurudi",
+            "icon": "💬",
+            "text": "Simu za video zinakwama"
+          }
+        ],
+        "title": "Tatizo La Umbali",
+        "type": "bullets"
+      }
+    },
+    {
