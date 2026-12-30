@@ -112,3 +112,117 @@
         ],
         "era": "modern",
         "label": "April 1860",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -0.8
+            ],
+            "id": "table1",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.0,
+              -0.8
+            ],
+            "id": "routeMap",
+            "kind": "map",
+            "y": 0.85
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "insert",
+            "cue": "linked",
+            "focus": "routeMap"
+          },
+          {
+            "cam": "track",
+            "cue": "2,000",
+            "focus": "rider"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Young, lightweight riders swapped to fresh horses every 10 to 15 miles.",
+      "visual": {
+        "cast": [
+          {
+            "act": "run",
+            "at": [
+              -1.0,
+              0.1
+            ],
+            "hold": "bag",
+            "id": "rider1",
+            "look": "child",
+            "mood": "calm",
+            "to": [
+              0.0,
+              0.1
+            ]
+          },
+          {
+            "act": "wave",
+            "at": [
+              0.4,
+              0.1
+            ],
+            "face": "rider1",
+            "id": "rider2",
+            "look": "man",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Every 10 to 15 miles",
+        "props": [
+          {
+            "at": [
+              0.9,
+              -0.6
+            ],
+            "id": "crate1",
+            "kind": "crate"
+          },
+          {
+            "at": [
+              -0.9,
+              -0.7
+            ],
+            "id": "barrel1",
+            "kind": "barrel"
+          }
+        ],
+        "set": "desert",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "swapped",
+            "do": {
+              "rider1": "give",
+              "rider2": "run"
+            },
+            "focus": "rider2"
+          },
+          {
+            "cam": "low",
+            "cue": "15",
+            "focus": "rider2"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
