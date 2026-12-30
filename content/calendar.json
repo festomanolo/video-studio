@@ -4317,6 +4317,8 @@
       "hook": "Before someone stole it in 1911, the Mona Lisa was not the world's most famous painting.",
       "id": "c0233",
       "job": "j1a2c493f761",
+      "makeTries": null,
+      "output": "projects/mix-01042100-the-1911-theft-that/out/mix-01042100-the-1911-theft-that.mp4",
       "planned": true,
       "project": "mix-01042100-the-1911-theft-that",
       "slot": "21:00",
