@@ -472,3 +472,42 @@
               0
             ],
             "face": "table",
+            "hold": "letter",
+            "id": "sc",
+            "look": "scientist",
+            "mood": "think"
+          }
+        ],
+        "era": "modern",
+        "label": "Tangazo la Gazeti",
+        "props": [
+          {
+            "at": [
+              0.4,
+              -0.5
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.4,
+              -0.5
+            ],
+            "kind": "letter",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.7,
+              -0.5
+            ],
+            "kind": "lantern",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "letter"
+          },
