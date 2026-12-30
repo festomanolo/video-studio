@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "512a32d5-aac3-49dd-baa8-7f11beb020b7",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/lbXVQ7H3UG.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798621210.014777,
+  "queuedAt": 1798621096.259839,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Mlipuko huu wa mwaka 1883 ulisikika umbali wa kilomita 5,000, lakini kishindo siyo kilichoua wengi.\n\nKisiwa cha Krakatoa kililipuka Agosti 1883 na mawimbi yake yakazunguka dunia nzima. Je, ni kishindo cha kilomita 5,000 au machweo ya ajabu kwa miezi iliyokushangaza zaidi?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#historia #Tanzania #Krakatoa #Indonesia #sirizadunia\n\nCredits:\nmusic \"Cinematic Documentary Ambient\" by UNIVERSFIELD (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/UNIVERSFIELD/sounds/711635\nimage \"Krakatoa eruption lithograph\" by Lithograph: Parker &amp; Coward, Britain; (Public domain) https://commons.wikimedia.org/wiki/File:Krakatoa_eruption_lithograph.jpg\nimage \"Rodrigues Island, Mauritius-17May2004 (4)\" by fred_pnd (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Rodrigues_Island,_Mauritius-17May2004_(4).jpg\nimage \"Royal Society 1988 Krakatoa Plate VII\" by Royal Society (Great Britain). Krakatoa Committee; Symons, G. J. (George James), 1838-1900, ed; (Public domain) https://commons.wikimedia.org/wiki/File:Royal_Society_1988_Krakatoa_Plate_VII.png\nimage \"Houghton 71-1250 - Krakatoa, twilight and afterglow\" by Krakatoa Committee of the Royal Society, G. J. Symons (editor) (Public domain) https://commons.wikimedia.org/wiki/File:Houghton_71-1250_-_Krakatoa,_twilight_and_afterglow.jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-06T09:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmy9wmngr000y9kj0r6v6fniy"
+        }
+      ],
+      "scheduledAt": 1798621210.014748,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
