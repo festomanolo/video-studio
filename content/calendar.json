@@ -4347,6 +4347,8 @@
       "hook": "Five everyday inventions. Can you match every one to its home country?",
       "id": "c0234",
       "job": "j1a2c4c7dbf5",
+      "makeTries": null,
+      "output": "projects/mix-01051200-quiz-which-country-invented/out/mix-01051200-quiz-which-country-invented.mp4",
       "planned": true,
       "project": "mix-01051200-quiz-which-country-invented",
       "slot": "12:00",
