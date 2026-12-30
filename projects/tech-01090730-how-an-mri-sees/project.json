@@ -1,0 +1,296 @@
+{
+  "caption": "An MRI turns the water in your body into tiny compasses—zero X-rays needed. #MRI #medicaltech #science #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01090730-how-an-mri-sees",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient technology pulse",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "An MRI machine turns the water inside your body into tiny compasses.",
+      "visual": {
+        "bgQuery": "MRI scanner",
+        "hostClip": "assets/avatar-video/gemini/tech-01090730-how-an-mri-sees/hook.mp4",
+        "kicker": "NO X-RAYS NEEDED",
+        "title": "Your Body's Tiny Compasses",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Magnetic resonance imaging skips X-rays completely, using strong magnets and radio waves instead.",
+      "visual": {
+        "bgQuery": "hospital MRI room",
+        "label": "X-rays used",
+        "sub": "Magnetic resonance imaging uses magnets and radio waves",
+        "type": "stat",
+        "value": "0"
+      }
+    },
+    {
+      "say": "Much of your body is water, and every water molecule holds hydrogen centres like tiny magnets.",
+      "visual": {
+        "bgQuery": "water droplets",
+        "items": [
+          {
+            "cue": "water",
+            "icon": "💧",
+            "text": "Your body holds lots of water"
+          },
+          {
+            "cue": "hydrogen",
+            "icon": "⚛️",
+            "text": "Hydrogen centres inside each drop"
+          },
+          {
+            "cue": "magnets",
+            "icon": "🧭",
+            "text": "Each one acts like a magnet"
+          }
+        ],
+        "title": "Why Water Matters",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Inside the scanner, a powerful magnet lines them up, then brief radio pulses nudge them.",
+      "visual": {
+        "bgQuery": "MRI machine",
+        "nodes": [
+          {
+            "cue": "scanner",
+            "id": "scan",
+            "label": "Inside Scanner",
+            "sub": "water atoms wait"
+          },
+          {
+            "cue": "magnet",
+            "id": "line",
+            "label": "Powerful Magnet",
+            "sub": "lines them all up"
+          },
+          {
+            "cue": "pulses",
+            "id": "nudge",
+            "label": "Radio Pulses",
+            "sub": "nudge them out of line"
+          }
+        ],
+        "title": "Line Up, Then Nudge",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "As they snap back, each tissue sends out a slightly different faint radio signal.",
+      "visual": {
+        "kicker": "SNAP BACK",
+        "preset": "orbit",
+        "subtitle": "Different tissues, different signals",
+        "title": "Faint Radio Signals",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "A computer reads those signals to build detailed pictures of organs, muscles, and your brain.",
+      "visual": {
+        "bgQuery": "brain MRI scan",
+        "items": [
+          {
+            "cue": "organs",
+            "icon": "🫀",
+            "text": "Detailed views of organs"
+          },
+          {
+            "cue": "muscles",
+            "icon": "💪",
+            "text": "Sharp pictures of muscles"
+          },
+          {
+            "cue": "brain",
+            "icon": "🧠",
+            "text": "Clear scans of the brain"
+          }
+        ],
+        "title": "Clear Inside Views",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Because that magnet never weakens, every metal object must stay outside the scan room.",
+      "visual": {
+        "bgQuery": "MRI warning sign",
+        "imageQuery": "MRI scanner room",
+        "label": "SAFETY FIRST",
+        "text": "Strong magnets stay on: metal objects must stay out of the room.",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Invisible waves can map your whole body. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "medical technology",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Invisible Waves, Clear Pictures",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Strong magnets line up the water in your body, and radio pulses nudge it.\nWhen it snaps back, a computer turns those faint signals into sharp scans.\nHave you ever wondered what an MRI room feels like inside?",
+    "card": {
+      "bottom": "Strong magnets and radio waves map your body with zero X-rays.",
+      "top": "An MRI turns the water inside you into tiny compasses"
+    },
+    "hashtags": [
+      "#MRI",
+      "#medicalimaging",
+      "#howitworks",
+      "#everydaytech",
+      "#science"
+    ],
+    "hook": "An MRI turns the water inside your body into tiny compasses. How does that make a picture?",
+    "ytDescription": "Magnetic resonance imaging uses strong magnets and radio waves instead of X-rays to turn hydrogen in your body's water into detailed scans of organs, muscles, and the brain. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "how MRI works",
+      "magnetic resonance imaging",
+      "MRI without X-rays",
+      "medical imaging",
+      "science explained",
+      "everyday tech"
+    ],
+    "ytTitle": "How an MRI Sees Inside Your Body Without X-Rays"
+  },
+  "style": "tech",
+  "theme": "ocean",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Mashine ya MRI hugeuza maji yaliyo mwilini mwako kuwa kama dira ndogo.",
+          "visual": {
+            "kicker": "BILA MIONZI YA X-RAY",
+            "title": "Dira Ndogo Mwilini"
+          }
+        },
+        {
+          "say": "MRI hutumia sumaku kali na mawimbi ya redio, bila kutumia mionzi ya X-ray kabisa.",
+          "visual": {
+            "label": "mionzi ya X-ray",
+            "sub": "Inatumia sumaku kali na mawimbi ya redio"
+          }
+        },
+        {
+          "say": "Sehemu kubwa ya mwili ni maji, na ndani ya maji kuna chembe za haidrojeni zinazofanya kama sumaku.",
+          "visual": {
+            "items": [
+              {
+                "cue": "maji",
+                "icon": "💧",
+                "text": "Mwili wako una maji mengi"
+              },
+              {
+                "cue": "haidrojeni",
+                "icon": "⚛️",
+                "text": "Chembe za haidrojeni ndani yake"
+              },
+              {
+                "cue": "sumaku",
+                "icon": "🧭",
+                "text": "Kila moja ni kama sumaku ndogo"
+              }
+            ],
+            "title": "Kwa Nini Maji Ni Muhimu"
+          }
+        },
+        {
+          "say": "Ndani ya mashine, sumaku kali huzipanga mstari mmoja, kisha mawimbi mafupi ya redio huzisukuma kidogo.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "mashine",
+                "id": "scan",
+                "label": "Ndani Ya Mashine",
+                "sub": "chembe za maji zinasubiri"
+              },
+              {
+                "cue": "sumaku",
+                "id": "line",
+                "label": "Sumaku Kali",
+                "sub": "huzipanga mstari mmoja"
+              },
+              {
+                "cue": "redio",
+                "id": "nudge",
+                "label": "Mawimbi Ya Redio",
+                "sub": "huzisukuma kutoka mstari"
+              }
+            ],
+            "title": "Panga Mstari, Kisha Sukuma"
+          }
+        },
+        {
+          "say": "Zinaporudi kwenye mstari, kila aina ya nyama mwilini hutuma mawimbi hafifu yanayotofautiana.",
+          "visual": {
+            "kicker": "ZINAPORUDI MSTARI",
+            "subtitle": "Kila nyama, mawimbi yake",
+            "title": "Mawimbi Hafifu Ya Redio"
+          }
+        },
+        {
+          "say": "Kompyuta husoma mawimbi hayo ili kuchora picha za ndani za viungo, misuli na ubongo.",
+          "visual": {
+            "items": [
+              {
+                "cue": "viungo",
+                "icon": "🫀",
+                "text": "Picha za kina za viungo"
+              },
+              {
+                "cue": "misuli",
+                "icon": "💪",
+                "text": "Picha kali za misuli"
+              },
+              {
+                "cue": "ubongo",
+                "icon": "🧠",
+                "text": "Picha safi za ubongo"
+              }
+            ],
+            "title": "Picha Wazi Za Ndani"
+          }
+        },
+        {
+          "say": "Kwa sababu sumaku hiyo ina nguvu muda wote, vitu vya chuma haviruhusiwi kuingia chumbani.",
+          "visual": {
+            "label": "USALAMA KWANZA",
+            "text": "Sumaku huwa kali muda wote: chuma hakiruhusiwi ndani ya chumba."
+          }
+        },
+        {
+          "say": "Mawimbi yasiyoonekana yanaweza kuchora mwili mzima. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Mawimbi Yasiyoonekana, Picha Wazi"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Sumaku kali hupanga maji ya mwili wako mstari mmoja, kisha mawimbi ya redio huyasukuma.\nYanaporudi, kompyuta hugeuza ishara hizo hafifu kuwa picha wazi za ndani.\nUmewahi kujiuliza chumba cha MRI kikoje kwa ndani?",
+        "hashtags": [
+          "#MRI",
+          "#teknolojia",
+          "#sayansi",
+          "#afya",
+          "#elimu"
+        ],
+        "hook": "MRI hugeuza maji yaliyo mwilini mwako kuwa kama dira ndogo. Inachoraje picha?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
