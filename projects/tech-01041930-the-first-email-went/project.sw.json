@@ -1,0 +1,160 @@
+{
+  "caption": "The very first email only travelled a few feet. #emailhistory #arpanet #techhistory #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01041930-the-first-email-went-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "warm ambient synth",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Email ya kwanza ilisafiri futi chache tu.",
+      "visual": {
+        "bgQuery": "vintage computer",
+        "kicker": "EMAIL YA KWANZA",
+        "title": "Ilisafiri Futi Chache Tu",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Mwaka sabini na moja, mtaalamu Ray Tomlinson alifanya kazi B B N huko Cambridge, Massachusetts.",
+      "visual": {
+        "bgQuery": "Cambridge Massachusetts",
+        "label": "Cambridge, Massachusetts",
+        "sub": "Ray Tomlinson katika kampuni ya BBN",
+        "type": "stat",
+        "value": "1971"
+      }
+    },
+    {
+      "say": "Alituma ujumbe kupitia ARPANET, intaneti ya mwanzo, kati ya kompyuta mbili zilizokaribiana.",
+      "visual": {
+        "bgQuery": "mainframe computer room",
+        "nodes": [
+          {
+            "cue": "Alituma",
+            "id": "pc1",
+            "label": "Kompyuta Ya Kwanza",
+            "sub": "chumba kimoja"
+          },
+          {
+            "cue": "ARPANET",
+            "id": "net",
+            "label": "ARPANET",
+            "sub": "intaneti ya mwanzo"
+          },
+          {
+            "cue": "zilizokaribiana",
+            "id": "pc2",
+            "label": "Kompyuta Ya Pili",
+            "sub": "pembeni yake"
+          }
+        ],
+        "title": "Chumba Kimoja, Mtandao Wa Kwanza",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kama barua inavyohitaji jina na mtaa, alihitaji kutenganisha mtu na kompyuta.",
+      "visual": {
+        "bgQuery": "paper envelope letter",
+        "items": [
+          {
+            "cue": "jina",
+            "icon": "👤",
+            "text": "Nani anapokea ujumbe"
+          },
+          {
+            "cue": "mtaa",
+            "icon": "🖥️",
+            "text": "Kompyuta gani inaupokea"
+          },
+          {
+            "cue": "kutenganisha",
+            "icon": "✉️",
+            "text": "Alama ya kuvitenganisha"
+          }
+        ],
+        "title": "Tatizo La Anwani",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Basi akachagua alama ya at, kwa sababu haikutumika kwenye majina ya watu.",
+      "visual": {
+        "bgQuery": "vintage typewriter keyboard",
+        "kicker": "ALAMA YA @",
+        "subtitle": "Haikutumika kwenye majina ya watu",
+        "title": "Alichagua Kutoka Kwenye Keyboard",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Alisahau hata maneno aliyoandika, huenda zilikuwa herufi za kubahatisha tu.",
+      "visual": {
+        "bgQuery": "computer keyboard keys",
+        "items": [
+          {
+            "cue": "Alisahau",
+            "icon": "🤔",
+            "text": "Maneno halisi yalisahaulika"
+          },
+          {
+            "cue": "maneno",
+            "icon": "🧪",
+            "text": "Ujumbe wa majaribio tu"
+          },
+          {
+            "cue": "herufi",
+            "icon": "⌨️",
+            "text": "Huenda: QWERTYUIOP"
+          }
+        ],
+        "title": "Ujumbe Wa Kwanza Uliopotea",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kutoka kompyuta mbili chumbani, email ilikua na kuunganisha watu kila mahali.",
+      "visual": {
+        "kicker": "KUTOKA CHUMBA KIMOJA",
+        "preset": "globe",
+        "subtitle": "ARPANET ikawa intaneti tunayotumia",
+        "title": "Hadi Dunia Nzima",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Majaribio madogo katika chumba kimoja yanaweza kuunganisha dunia nzima. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "person typing laptop",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Majaribio Madogo Huunganisha Dunia",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mwaka sabini na moja, Ray Tomlinson alituma email ya kwanza kati ya kompyuta mbili zilizokuwa chumba kimoja.\nAlichagua alama ya @ kutoka kwenye keyboard ili kutenganisha jina lako na kompyuta.\nJe, mtu wa kwanza kumtumia email alikuwa nani?",
+    "hashtags": [
+      "#historiayaemail",
+      "#arpanet",
+      "#historiayateknolojia",
+      "#teknolojia",
+      "#intaneti"
+    ],
+    "hook": "Email ya kwanza ilisafiri futi chache tu. Kwa nini ilihitaji alama ya @?"
+  },
+  "style": "tech",
+  "theme": "blueprint",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
