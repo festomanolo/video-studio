@@ -30,3 +30,7 @@
       "visual": {
         "type": "stat",
         "value": "2022",
+        "label": "May: first official exascale supercomputer",
+        "sub": "Frontier at Oak Ridge National Laboratory, Tennessee",
+        "bgQuery": "data center racks"
+      }
