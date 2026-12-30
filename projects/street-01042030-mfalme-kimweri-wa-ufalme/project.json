@@ -310,3 +310,37 @@
           "caption": "Mchoro: Johann Ludwig Krapf",
           "commons": "File:Johann Ludwig Krapf.jpg",
           "cue": "Krapf"
+        },
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "track",
+            "focus": "kr"
+          },
+          {
+            "cam": "medium",
+            "cue": "akakutana"
+          },
+          {
+            "cam": "close",
+            "cue": "uso",
+            "focus": "k"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Krapf alishuhudia utawala uliopangwa vyema na kilimo imara katika ufalme huo wa Wasambaa.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.6,
+              0.2
+            ],
+            "hold": "bag",
+            "id": "mk",
+            "look": "mkulima"
