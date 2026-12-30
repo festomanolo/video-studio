@@ -111,3 +111,14 @@
             "icon": "🏡",
             "text": "Vijiji vya mbali"
           },
+          {
+            "cue": "visiwani",
+            "icon": "🏝️",
+            "text": "Visiwa vya mbali"
+          },
+          {
+            "cue": "melini",
+            "icon": "🚢",
+            "text": "Meli baharini"
+          }
+        ],
