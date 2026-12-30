@@ -4510,6 +4510,8 @@
       "output": "projects/street-01042030-mfalme-kimweri-wa-ufalme/out/street-01042030-mfalme-kimweri-wa-ufalme.mp4",
       "planned": true,
       "project": "street-01042030-mfalme-kimweri-wa-ufalme",
+      "resume": null,
+      "retryAfter": null,
       "slot": "20:30",
       "status": "making",
       "topic": "Mfalme Kimweri wa ufalme wa Usambaa"
