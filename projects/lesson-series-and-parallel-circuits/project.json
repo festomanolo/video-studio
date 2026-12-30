@@ -58,3 +58,19 @@
     "type": "lesson",
     "room": "lab",
     "card": "",
+    "vars": {
+     "n": 1,
+     "broken": 0
+    },
+    "do": [
+     { "cue": "battery", "pulse": ["battery"] },
+     { "cue": "glowing", "set": { "me.mood": "happy" }, "pulse": ["bulb1"] },
+     { "cue": "second", "set": { "me.mood": "think" }, "pulse": ["bulb1"] }
+    ],
+    "objects": [
+     { "id": "wTop", "type": "line", "x1": -3, "y1": 2, "x2": 3, "y2": 2, "color": "grey", "width": 6 },
+     { "id": "wRight", "type": "line", "x1": 3, "y1": 2, "x2": 3, "y2": -2, "color": "grey", "width": 6 },
+     { "id": "wBottom", "type": "line", "x1": 3, "y1": -2, "x2": -3, "y2": -2, "color": "grey", "width": 6 },
+     { "id": "wLeft", "type": "line", "x1": -3, "y1": 2, "x2": -3, "y2": -2, "color": "grey", "width": 6 },
+     { "id": "battery", "type": "prop", "kind": "battery", "x": -3, "y": 0, "size": 1.3, "z": 1 },
+     { "id": "bulb1", "type": "prop", "kind": "bulb", "x": -0.7, "y": 2, "size": 1.1, "z": 1, "level": "if(broken==1,0,1/n)" },
