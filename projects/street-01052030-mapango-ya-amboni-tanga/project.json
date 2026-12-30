@@ -430,3 +430,51 @@
             "cam": "crane"
           },
           {
+            "cam": "medium",
+            "cue": "Wadigo",
+            "focus": "e"
+          },
+          {
+            "cam": "close",
+            "cue": "patakatifu",
+            "focus": "ma"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Kuna simulizi kuwa njia zake zinafika Kilimanjaro au Mombasa, lakini hakuna ushahidi wowote.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.5,
+              0
+            ],
+            "face": "right",
+            "id": "s",
+            "look": "msimulizi"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "s",
+            "id": "tr",
+            "look": "trader"
+          }
+        ],
+        "era": "africa",
+        "label": "Simulizi dhidi ya ushahidi",
+        "props": [
+          {
+            "at": [
+              0,
+              -1.5
+            ],
+            "kind": "baobab"
