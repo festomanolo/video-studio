@@ -67,3 +67,10 @@
     {
       "hold": 0.4,
       "say": "A shy child watching the sky picked it up with a smile.",
+      "visual": {
+        "bgQuery": "stone steps",
+        "imageQuery": "child looking sky",
+        "label": "A NEW FRIEND",
+        "text": "Waiting on the step, watching the open sky.",
+        "type": "fact"
+      }
