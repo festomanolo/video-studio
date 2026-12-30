@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "9b99ca32-0945-49fa-aef1-73a9216397a8",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/FDZrbqnIaG.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "1be25c5f-0cda-4e1c-a5e5-4439679c14e3",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/omjyH2zs9Z.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798673676.570597,
+  "queuedAt": 1798673632.903022,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "An MRI turns the water inside your body into tiny compasses. How does that make a picture?\n\nStrong magnets line up the water in your body, and radio pulses nudge it. When it snaps back, a computer turns those faint signals into sharp scans. Have you ever wondered what an MRI room feels like inside?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#MRI #medicalimaging #howitworks #everydaytech #EverydayTechMagic\n\nCredits:\nimage \"Bronglais General Hospital (Aberystwyth, Wales) - part of department guide\" by Cassian Lodge (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Bronglais_General_Hospital_(Aberystwyth,_Wales)_-_part_of_department_guide.jpg\nimage \"Bronglais General Hospital (Aberystwyth, Wales) - part of department guide\" by Cassian Lodge (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Bronglais_General_Hospital_(Aberystwyth,_Wales)_-_part_of_department_guide.jpg\nimage \"Water drop 001\" by José Manuel Suárez from Spain (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Water_drop_001.jpg\nimage \"MRI Machine Unloading Services of Phantom healthcare\" by Phantomhealthcareindia (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:MRI_Machine_Unloading_Services_of_Phantom_healthcare.png\nimage \"Sagittal MRI scan of brain of patient with Chiari malformation\" by Raymond F Sekula Jr, Peter J Jannetta, Kenneth F Casey, Edward M Marchan, L Kathleen Sekula and Christine S McCrady (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Sagittal_MRI_scan_of_brain_of_patient_with_Chiari_malformation.jpg\nimage \"EHR & EMR Software Development\" by Lunasora05 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:EHR_%26_EMR_Software_Development.jpg",
+      "channel": "_festomanolo",
+      "date": "2027-01-09T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmyarv72q001j9kj0azy7qb7f"
+        }
+      ],
+      "scheduledAt": 1798673676.570564,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
