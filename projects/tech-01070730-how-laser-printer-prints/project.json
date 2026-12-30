@@ -120,8 +120,11 @@
     }
   ],
   "social": {
-    "hook": "A laser printer does not spray wet ink. So how do the letters get on the page?",
     "caption": "Static electricity draws your page onto a spinning drum, then heat melts dry powder into the paper.\nThat is why fresh printouts always feel warm.\nWhat everyday machine should we open up next?",
+    "card": {
+      "bottom": "Static electricity and heat melt dry powder into the page.",
+      "top": "A laser printer never sprays wet ink"
+    },
     "hashtags": [
       "#laserprinter",
       "#staticelectricity",
