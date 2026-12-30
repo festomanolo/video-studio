@@ -323,3 +323,44 @@
         ],
         "crowd": {
           "act": "walk",
+          "count": 20,
+          "mood": "sad"
+        },
+        "era": "modern",
+        "label": "1816 · Mwaka Bila Kiangazi",
+        "props": [
+          {
+            "at": [
+              -1.1,
+              -0.6
+            ],
+            "kind": "lantern"
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "g"
+          },
+          {
+            "cam": "medium",
+            "cue": "Kiangazi"
+          }
+        ],
+        "time": "grey",
+        "type": "toon",
+        "weather": "rain"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo shida ilizidi. Mazao yalikufa Ulaya na Amerika Kaskazini, bei ya chakula ikapanda.",
+      "visual": {
+        "cast": [
+          {
+            "act": "kneel",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "camera",
