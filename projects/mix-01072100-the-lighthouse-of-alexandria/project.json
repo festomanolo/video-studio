@@ -1,0 +1,320 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "One of the Seven Wonders of the Ancient World was found on the sea floor. What other ancient wonders might still be waiting under the sea? #lighthouseofalexandria #ancientwonders #underwaterarchaeology #alexandria #hiddenhistory",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01072100-the-lighthouse-of-alexandria",
+  "mode": "trend",
+  "music": {
+    "query": "calm ocean ambient",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "One of the Seven Wonders of the Ancient World was found on the sea floor.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "hold": "lantern",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              -0.2
+            ],
+            "face": "guide",
+            "id": "diver",
+            "look": "explorer",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Hidden History",
+        "props": [
+          {
+            "at": [
+              0.1,
+              -1.6
+            ],
+            "id": "col",
+            "kind": "column"
+          },
+          {
+            "at": [
+              -0.8,
+              -2.0
+            ],
+            "id": "stat",
+            "kind": "statue"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "Wonders",
+            "focus": "guide"
+          },
+          {
+            "cam": "insert",
+            "cue": "sea",
+            "focus": "col"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Built in the third century BC, it stood on Pharos island off Alexandria, Egypt.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.7,
+              0.1
+            ],
+            "hold": "hammer",
+            "id": "worker1",
+            "look": "egyptian"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "worker1",
+            "hold": "scroll",
+            "id": "scholar",
+            "look": "scholar"
+          }
+        ],
+        "era": "egypt",
+        "label": "Pharos, Alexandria",
+        "props": [
+          {
+            "at": [
+              0,
+              -3.5
+            ],
+            "id": "tower",
+            "kind": "tower",
+            "size": 1.4
+          },
+          {
+            "at": [
+              1.5,
+              -2.2
+            ],
+            "id": "palm",
+            "kind": "palm"
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "insert",
+            "cue": "Pharos",
+            "focus": "tower"
+          },
+          {
+            "cam": "medium",
+            "cue": "Egypt",
+            "focus": "scholar"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Under kings Ptolemy the First and Second, it stood an estimated 100 to 115 metres tall.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "face": "king2",
+            "hold": "staff",
+            "id": "king1",
+            "look": "king",
+            "mood": "smug"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "king1",
+            "id": "king2",
+            "look": "pharaoh",
+            "mood": "happy"
+          }
+        ],
+        "era": "egypt",
+        "label": "100 to 115 metres",
+        "props": [
+          {
+            "at": [
+              0,
+              -4.0
+            ],
+            "id": "tower",
+            "kind": "tower",
+            "size": 1.6
+          }
+        ],
+        "set": "temple",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "Ptolemy",
+            "focus": "king1"
+          },
+          {
+            "cam": "low",
+            "cue": "tall",
+            "do": {
+              "king2": "cheer"
+            },
+            "focus": "tower"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "It guided sailors for over 1,500 years, giving French and Spanish their word for lighthouse.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.5,
+              0.1
+            ],
+            "hold": "telescope",
+            "id": "sailor",
+            "look": "sailor",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "sailor",
+            "id": "captain",
+            "look": "captain",
+            "mood": "calm"
+          }
+        ],
+        "era": "ancient",
+        "label": "Over 1,500 years",
+        "props": [
+          {
+            "at": [
+              0,
+              -2.5
+            ],
+            "id": "ship",
+            "kind": "ship",
+            "size": 0.7
+          },
+          {
+            "at": [
+              -1.2,
+              -3.5
+            ],
+            "id": "fire",
+            "kind": "fire"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "1,500",
+            "focus": "sailor"
+          },
+          {
+            "cam": "orbit",
+            "cue": "lighthouse",
+            "focus": "ship"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Then major earthquakes between the tenth and fourteenth centuries, especially in 1303, toppled it.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "id": "citizen",
+            "look": "man",
+            "mood": "scared"
+          },
+          {
+            "act": "scared",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "citizen",
+            "id": "merchant",
+            "look": "merchant",
+            "mood": "scared"
+          }
+        ],
+        "crowd": {
+          "act": "scared",
+          "count": 25,
+          "mood": "scared"
+        },
+        "era": "medieval",
+        "label": "1303",
+        "props": [
+          {
+            "at": [
+              0,
+              -3.5
+            ],
