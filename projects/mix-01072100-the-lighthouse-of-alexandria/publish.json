@@ -64,5 +64,16 @@
           },
           {
             "label": "ancient world",
+            "value": "ancient world"
+          },
+          {
+            "label": "pharos",
+            "value": "pharos"
+          },
+          {
+            "label": "alexandria egypt",
+            "value": "alexandria egypt"
+          },
+          {
   "status": "pending"
 }
