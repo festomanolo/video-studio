@@ -168,7 +168,7 @@
     "vars": { "nd": 2, "shd": 2 },
     "do": [
      { "hide": ["woodBlock", "stoneBlock", "woodUp", "woodWeight", "woodLabel", "stoneUp", "stoneWeight", "stoneLabel"], "set": { "me.mood": "think" } },
-     { "cue": "nail", "set": { "nd": -4.6 }, "until": "sinks", "ease": "linear", "sfx": "impact" },
+     { "cue": "nail", "set": { "nd": -4.3 }, "until": "sinks", "ease": "linear", "sfx": "impact" },
      { "cue": "ship", "set": { "shd": -1.3 }, "until": "floats", "ease": "out", "sfx": "swoosh-soft" }
     ],
     "objects": [
