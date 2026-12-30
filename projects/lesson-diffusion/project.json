@@ -54,3 +54,17 @@
      { "id": "mid", "type": "line", "x1": 0, "y1": 4.6, "x2": 0, "y2": -4.6, "color": "grey", "width": 3, "dash": true },
      { "id": "walls", "type": "poly", "x": 0, "y": 0, "points": [[-4.4, 4.6], [-4.4, -4.6], [4.4, -4.6], [4.4, 4.6]], "open": true, "width": 7 },
      { "id": "spray", "type": "prop", "kind": "cloud", "x": -2.6, "y": 3.6, "size": 1.1 },
+     { "id": "p", "type": "dot", "repeat": 8, "r": 0.22, "color": "purple", "stroke": "ink",
+       "x": "mix(-3.3+mod(i,3)*0.7, -3+mod(i,4)*2, s) + 0.08*sin(t*90+i*70)",
+       "y": "mix(3.3-floor(i/3)*0.7, 1-floor(i/4)*2.5, s) + 0.08*sin(t*110+i*50)" },
+     { "id": "me", "type": "mascot", "x": 3.3, "y": -3.9, "mood": "think" }
+    ]
+   }
+  },
+  {
+   "say": "Look closer. Each tiny particle keeps jiggling. It moves in every direction, completely at random.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Look", "card": "Particles never stop moving" },
+     { "cue": "closer", "pulse": ["p"] },
