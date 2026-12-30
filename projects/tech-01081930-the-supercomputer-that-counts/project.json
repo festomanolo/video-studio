@@ -114,6 +114,10 @@
   ],
   "social": {
     "caption": "Frontier in Tennessee was the first official exascale supercomputer.\nInstead of one giant brain, it links thousands of small processors pulling together.\nWhat impossible problem would you ask a supercomputer to solve first?",
+    "card": {
+      "bottom": "Thousands of small processors pulling together make impossible maths routine.",
+      "top": "One machine: 1.1 quintillion calculations a second"
+    },
     "hashtags": [
       "#supercomputer",
       "#frontier",
@@ -121,7 +125,7 @@
       "#techfacts",
       "#computing"
     ],
-    "ytTitle": "The Supercomputer That Counts a Quintillion Times a Second",
+    "hook": "One machine can do 1.1 quintillion calculations every second. How is that even possible?",
     "ytDescription": "In May 2022, Frontier at Oak Ridge National Laboratory became the world's first official exascale supercomputer, reaching over 1.1 quintillion calculations per second. Watch next: more magic hiding in your everyday tech.",
     "ytTags": [
       "Frontier supercomputer",
