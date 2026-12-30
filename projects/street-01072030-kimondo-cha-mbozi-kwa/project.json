@@ -63,3 +63,36 @@
           }
         ],
         "era": "africa",
+        "label": "Kilima cha Marengi, Songwe",
+        "photo": {
+          "caption": "Picha: eneo la Mkoa wa Songwe, 2007",
+          "commons": "File:Songwe Bridge.jpg",
+          "cue": "Songwe"
+        },
+        "props": [
+          {
+            "at": [
+              0.7,
+              0
+            ],
+            "kind": "rock",
+            "size": 1.5
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "Marengi",
+            "focus": "e"
+          },
+          {
+            "cam": "close",
+            "cue": "ajabu",
+            "focus": "e"
+          }
+        ],
+        "time": "dawn",
