@@ -1,0 +1,80 @@
+{
+  "caption": "A search engine does not search the live internet when you press enter. #searchengine #howitworks #webcrawler #everydaytech #techfacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01050730-how-search-engine-answers-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient minimal electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Injini ya utafutaji haitafuti intaneti nzima moja kwa moja unapobonyeza enter.",
+      "visual": {
+        "bgQuery": "keyboard enter key",
+        "kicker": "JINSI INAVYOFANYA KAZI",
+        "title": "Haitafuti Moja Kwa Moja",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Kutembelea mabilioni ya tovuti papo hapo kungechukua muda mrefu sana.",
+      "visual": {
+        "bgQuery": "server room lights",
+        "label": "ya tovuti mtandaoni",
+        "sub": "haiwezekani kuzitembelea papo hapo",
+        "type": "stat",
+        "value": "MABILIONI"
+      }
+    },
+    {
+      "say": "Badala yake, hutuma programu zinazoitwa web crawlers kusoma kurasa za umma mapema.",
+      "visual": {
+        "bgQuery": "glowing fiber cables",
+        "items": [
+          {
+            "cue": "programu",
+            "icon": "🤖",
+            "text": "Programu za kiotomatiki"
+          },
+          {
+            "cue": "crawlers",
+            "icon": "🕷️",
+            "text": "Web crawlers"
+          },
+          {
+            "cue": "umma",
+            "icon": "📄",
+            "text": "Husoma kurasa za umma"
+          }
+        ],
+        "title": "Kabla Hujatafuta",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Hupanga maneno na viungo katika faharasa kubwa, kama kurasa za mwisho za kitabu.",
+      "visual": {
+        "bgQuery": "open book index",
+        "nodes": [
+          {
+            "cue": "maneno",
+            "id": "words",
+            "label": "Maneno Na Viungo",
+            "sub": "hukusanywa mapema"
+          },
+          {
+            "cue": "faharasa",
+            "id": "index",
+            "label": "Faharasa Kubwa",
+            "sub": "hupangwa na kuhifadhiwa"
+          },
+          {
+            "cue": "kitabu",
+            "id": "book",
+            "label": "Mfano Wa Kitabu",
+            "sub": "ruka moja kwa moja"
+          }
+        ],
+        "title": "Kama Faharasa Ya Kitabu",
