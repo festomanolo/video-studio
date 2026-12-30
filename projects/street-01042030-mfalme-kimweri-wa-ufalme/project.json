@@ -414,3 +414,37 @@
               0
             ],
             "face": "w1",
+            "hold": "ngao",
+            "id": "w2",
+            "look": "warrior"
+          }
+        ],
+        "label": "Vuga, 1862",
+        "props": [
+          {
+            "at": [
+              0,
+              -1.2
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "pull",
+            "focus": "e"
+          },
+          {
+            "cam": "close",
+            "cue": "mivutano",
+            "do": {
+              "w1": "angry",
+              "w2": "angry"
+            },
+            "focus": "w1"
+          },
+          {
+            "cam": "wide",
+            "cue": "kudhoofisha"
+          }
