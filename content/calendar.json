@@ -4202,6 +4202,8 @@
     {
       "channel": "tech",
       "date": "2027-01-06",
+      "engine": "studio",
+      "error": null,
       "facts": "Traditional communication satellites orbit at about 35,786 kilometres above the equator, so they hover over one spot on Earth, but radio signals take a noticeable fraction of a second to make the round trip. Newer internet satellites fly in low Earth orbit, only a few hundred kilometres up, cutting signal travel time dramatically so video calls feel smooth. Because they are closer, each satellite sees a smaller patch of ground and moves across the sky fast, so networks need thousands of satellites handing off the signal. This helps reach remote villages, islands and ships where burying cables is hard. Inspiring idea: changing your distance from a problem can change what becomes possible.",
       "format": "future",
       "hook": "Moving satellites much closer to Earth changed how fast space internet feels.",
