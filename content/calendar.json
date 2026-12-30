@@ -4294,6 +4294,8 @@
       "hook": "One machine can do a billion billion calculations in a single second.",
       "id": "c0227",
       "job": "j1a2c8572946",
+      "makeTries": null,
+      "output": "projects/tech-01081930-the-supercomputer-that-counts/out/tech-01081930-the-supercomputer-that-counts.mp4",
       "planned": true,
       "project": "tech-01081930-the-supercomputer-that-counts",
       "slot": "19:30",
