@@ -80,10 +80,10 @@
             "sub": "picks up powder"
           },
           {
+            "cue": "rollers",
             "id": "fuser",
             "label": "Hot Rollers",
-            "sub": "press and melt",
-            "cue": "rollers"
+            "sub": "press and melt"
           }
         ],
         "bgQuery": "printing paper"
