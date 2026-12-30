@@ -142,3 +142,51 @@
             "hold": "lantern",
             "id": "s",
             "look": "msimulizi"
+          }
+        ],
+        "era": "africa",
+        "label": "Miaka milioni 150",
+        "photo": {
+          "caption": "Picha: Ndani ya mapango ya Amboni (2006)",
+          "commons": "File:In Amboni caves, Tanga.jpg",
+          "cue": "chokaa"
+        },
+        "props": [
+          {
+            "at": [
+              0.7,
+              0.3
+            ],
+            "id": "rk",
+            "kind": "rock"
+          },
+          {
+            "at": [
+              -0.9,
+              -0.5
+            ],
+            "kind": "rock"
+          }
+        ],
+        "set": "cave",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "insert",
+            "cue": "chokaa",
+            "focus": "rk"
+          },
+          {
+            "cam": "push",
+            "cue": "hamsini",
+            "focus": "s"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, mwaka 1892. Kampuni ya mkonge ya Amboni Limited ilinunua ardhi hii.",
