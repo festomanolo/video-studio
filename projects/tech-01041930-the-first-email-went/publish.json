@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "9d609cf9-3e69-4b5b-86ae-e61c9d8fb46a",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/T9PTMKdI3H.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "5af79b36-2d20-480c-92db-d4e91029a013",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Z5lA1ZE3zu.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798594438.297603,
+  "queuedAt": 1798594358.216083,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "The very first email only travelled a few feet. Why did it even need an @ sign?\n\nIn 1971, Ray Tomlinson sent the first network email between two computers sitting side by side. He picked the @ sign from his keyboard just to separate your name from your machine. Who was the first person you ever emailed?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#emailhistory #arpanet #techhistory #everydaytech #EverydayTechMagic\n\nCredits:\nimage \"Vintage Computer Festival Midwest 21 (2026-09-12 12.15) Panorama\" by Logg Tandy (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Vintage_Computer_Festival_Midwest_21_(2026-09-12_12.15)_Panorama.webp\nimage \"A computer operator works at an IBM 4381 four-window work station in a computer room at the Arnold Engineering Development Center, where numerous mainframe and super computers are u - DPLA - b8ef28c4e9b101b7ccc7f2e5ee1a68ed\" by Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994 (Public domain) https://commons.wikimedia.org/wiki/File:A_computer_operator_works_at_an_IBM_4381_four-window_work_station_in_a_computer_room_at_the_Arnold_Engineering_Development_Center,_where_numerous_mainframe_and_super_computers_are_u_-_DPLA_-_b8ef28c4e9b101b7ccc7f2e5ee1a68ed.jpeg\nimage \"Envelope-letter-icon\" by paomedia (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Envelope-letter-icon.png\nimage \"Retro Typewriter - Blue Smith Corona Typewriter (49500767738)\" by CartridgeSave Images (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Retro_Typewriter_-_Blue_Smith_Corona_Typewriter_(49500767738).jpg\nimage \"Keyboard Close Up\" by Alexander-design (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Keyboard_Close_Up.jpg\nimage \"Typing on a laptop (Unsplash)\" by Simon Hattinga Verschure webmarbles (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimed",
+      "channel": "_festomanolo",
+      "date": "2027-01-04T16:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmy9goudi000j9kj04cdqy78e"
+        }
+      ],
+      "scheduledAt": 1798594438.297269,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
