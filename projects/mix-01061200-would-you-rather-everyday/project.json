@@ -89,3 +89,15 @@
       "hold": 1.2,
       "say": "Would you trade your whisper for every language? Drop your four picks below.",
       "visual": {
+        "bgQuery": "microphone",
+        "cta": "Drop your 4 picks in the comments",
+        "title": "WHICH SKILLS WIN?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Four everyday skills, each with one harmless catch.\nFrom cooking without recipes to sleeping on command.\nWhich four are you picking today?",
+    "hashtags": [
+      "#wouldyourather",
+      "#everydayskills",
