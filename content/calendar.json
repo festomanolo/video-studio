@@ -4223,6 +4223,8 @@
     {
       "channel": "tech",
       "date": "2027-01-07",
+      "engine": "studio",
+      "error": null,
       "facts": "Inside a laser printer, a spinning drum gets an electrical charge, and a laser beam draws your page onto it by changing the charge in the exact shape of the letters. Dry powdered ink called toner sticks only to the charged pattern through static electricity, like a rubbed balloon sticking to a wall. The drum rolls that powder onto the paper, and hot rollers called a fuser press and melt the toner into the fibres. That is why freshly printed pages come out warm.",
       "format": "how it works",
       "hook": "A laser printer does not spray wet ink. It melts powder onto paper.",
