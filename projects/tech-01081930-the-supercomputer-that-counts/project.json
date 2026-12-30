@@ -1,3 +1,6 @@
 {
   "id": "tech-01081930-the-supercomputer-that-counts",
   "mode": "explainer",
+  "format": "vertical",
+  "fps": 30,
+  "theme": "ocean",
