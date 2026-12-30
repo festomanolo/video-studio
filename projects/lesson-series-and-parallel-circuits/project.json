@@ -104,3 +104,18 @@
     "objects": [
      { "id": "lv1", "type": "label", "x": -0.7, "y": 1.3, "text": "3V", "color": "amber", "size": 0.5, "cue": "volts" },
      { "id": "lv2", "type": "label", "x": 1.3, "y": 1.3, "text": "3V", "color": "amber", "size": 0.5, "cue": "volts" },
+     { "id": "curA", "type": "label", "x": -3, "y": 0.9, "text": "2A", "color": "teal", "size": 0.5, "cue": "current" },
+     { "id": "curB", "type": "label", "x": 0, "y": -2.4, "text": "2A", "color": "teal", "size": 0.5, "cue": "same" },
+     { "id": "curC", "type": "label", "x": 3, "y": 0, "text": "2A", "color": "teal", "size": 0.5, "cue": "round" }
+    ]
+   }
+  },
+  {
+   "say": "Break just one bulb now, and both go dark. One path, one break, no current anywhere.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Break", "set": { "broken": 1 }, "over": 0.3, "sfx": "switch", "pulse": ["bulb1", "bulb2"] },
+     { "cue": "dark", "set": { "me.mood": "wow" }, "pulse": ["me"], "card": "one break = both dark" }
+    ],
+    "objects": [
