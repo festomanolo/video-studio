@@ -570,3 +570,47 @@
             "id": "s",
             "look": "msimulizi",
             "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "utulivu",
+            "focus": "s"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Kwenye dharura kubwa, kipi muhimu zaidi: sauti tulivu au akili ya haraka? Nifollow!",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "s"
+          },
+          {
+            "cam": "medium",
+            "cue": "zaidi",
