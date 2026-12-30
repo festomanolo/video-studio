@@ -4210,6 +4210,7 @@
       "id": "c0223",
       "job": "j1a2c62c5bee",
       "planned": true,
+      "project": "tech-01061930-low-orbit-satellites-internet",
       "slot": "19:30",
       "status": "planned",
       "topic": "Low-orbit satellites: internet from much closer to Earth"
