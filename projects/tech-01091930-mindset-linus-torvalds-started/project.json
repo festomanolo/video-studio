@@ -146,3 +146,151 @@
       "#linux",
       "#linustorvalds",
       "#techhistory",
+      "#opensource",
+      "#everydaytech"
+    ],
+    "hook": "A 21-year-old called it 'just a hobby.' Now it runs much of the internet.",
+    "ytDescription": "In 1991, 21-year-old Linus Torvalds shared a spare-time operating system online. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "Linus Torvalds",
+      "Linux history",
+      "open source",
+      "just a hobby",
+      "tech mindset",
+      "history of tech"
+    ],
+    "ytTitle": "He Called It 'Just a Hobby.' Now It Runs the Internet"
+  },
+  "style": "tech",
+  "theme": "blueprint",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Mwanafunzi wa miaka ishirini na moja aliweka mradi mdogo mtandaoni, sasa unaendesha sehemu kubwa ya intaneti.",
+          "visual": {
+            "kicker": "HOBBY TU",
+            "title": "Kutoka Chumbani Hadi Duniani"
+          }
+        },
+        {
+          "say": "Agosti ishirini na tano, mwaka tisini na moja, Linus Torvalds alikuwa mwanafunzi Helsinki, Finland.",
+          "visual": {
+            "label": "Agosti 25 huko Helsinki",
+            "sub": "Linus Torvalds, umri miaka 21"
+          }
+        },
+        {
+          "say": "Aliandika kuwa mfumo wake wa bure wa kompyuta ni hobby tu, si mradi mkubwa wa kitaalamu.",
+          "visual": {
+            "items": [
+              {
+                "cue": "bure",
+                "icon": "💻",
+                "text": "Mfumo wa bure wa kompyuta"
+              },
+              {
+                "cue": "hobby",
+                "icon": "🛠️",
+                "text": "Ni hobby tu"
+              },
+              {
+                "cue": "kitaalamu",
+                "icon": "✨",
+                "text": "Si mkubwa wa kitaalamu"
+              }
+            ],
+            "title": "Ujumbe Wake Mtandaoni"
+          }
+        },
+        {
+          "say": "Alishiriki msimbo huo waziwazi, kama kuweka mapishi mtandaoni ili wapishi wengine wayaboreshe.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Alishiriki",
+                "id": "idea",
+                "label": "Hobby Moja",
+                "sub": "imeshirikishwa wazi"
+              },
+              {
+                "cue": "mapishi",
+                "id": "open",
+                "label": "Msimbo Wazi",
+                "sub": "kila mtu asome"
+              },
+              {
+                "cue": "wayaboreshe",
+                "id": "world",
+                "label": "Bora Pamoja",
+                "sub": "maboresho ya wote"
+              }
+            ],
+            "title": "Mapishi Ya Wazi"
+          }
+        },
+        {
+          "say": "Watengeneza programu duniani kote walijiunga, wakirekebisha makosa na kuongeza mawazo pamoja.",
+          "visual": {
+            "kicker": "USHIRIKIANO WA DUNIA",
+            "subtitle": "Watu mbalimbali wakiboresha mradi mmoja",
+            "title": "Imejengwa Duniani Kote"
+          }
+        },
+        {
+          "say": "Hobby hiyo ndogo ikawa Linux, inayotumika kwenye seva za intaneti, kompyuta kubwa, na simu za Android.",
+          "visual": {
+            "items": [
+              {
+                "cue": "seva",
+                "icon": "🌐",
+                "text": "Seva za intaneti"
+              },
+              {
+                "cue": "kompyuta",
+                "icon": "⚡",
+                "text": "Kompyuta kubwa sana"
+              },
+              {
+                "cue": "Android",
+                "icon": "📱",
+                "text": "Simu za Android"
+              }
+            ],
+            "title": "Inapoendesha Leo"
+          }
+        },
+        {
+          "say": "Huhitaji mpango mkubwa kuanza, unahitaji udadisi na ujasiri wa kuanza.",
+          "visual": {
+            "kicker": "SOMO",
+            "subtitle": "Anza na kinachokupa udadisi",
+            "title": "Huhitaji Mpango Mkubwa"
+          }
+        },
+        {
+          "say": "Anza kwa udadisi na ushiriki kazi yako. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Anza Kidogo, Shiriki Wazi"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Mwaka 1991, Linus Torvalds alishiriki mradi wake mdogo wa bure mtandaoni.\nWatengeneza programu duniani kote wakajiunga, na ukawa Linux.\nWewe ungeanza mradi gani mdogo kama hakuna mtu angekucheka?",
+        "hashtags": [
+          "#linux",
+          "#linustorvalds",
+          "#historiayateknolojia",
+          "#teknolojia",
+          "#kila_siku"
+        ],
+        "hook": "Kijana wa miaka 21 aliuita 'hobby tu.' Sasa unaendesha sehemu kubwa ya intaneti."
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
