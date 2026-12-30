@@ -55,3 +55,14 @@
       }
     },
     {
+      "hold": 1.5,
+      "say": "Remember every name forever, or instantly find anything you ever lost at home?",
+      "visual": {
+        "a": "Remember every name forever",
+        "aPct": 38,
+        "b": "Find any lost item instantly",
+        "type": "wyr"
+      }
+    },
+    {
+      "hold": 0.5,
