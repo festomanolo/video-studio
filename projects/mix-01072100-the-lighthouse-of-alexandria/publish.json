@@ -96,5 +96,15 @@
           },
           {
             "label": "underwaterarchaeology",
+            "value": "underwaterarchaeology"
+          },
+          {
+            "label": "alexandria",
+            "value": "alexandria"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
   "status": "pending"
 }
