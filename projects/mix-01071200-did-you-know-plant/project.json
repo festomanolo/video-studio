@@ -577,3 +577,61 @@
               0.1,
               -2.2
             ],
+            "id": "baobab2",
+            "kind": "baobab",
+            "size": 1.2
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "living",
+            "focus": "guide"
+          },
+          {
+            "cam": "push",
+            "cue": "surprised",
+            "do": {
+              "guide": "wave"
+            },
+            "focus": "storyteller"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Bamboo can shoot up 90 centimetres to 1 metre in a single day.\nMeanwhile, a bristlecone pine named Methuselah is over 4,850 years old.\nWhich plant fact sounds the most unreal to you?",
+    "hashtags": [
+      "#plantfacts",
+      "#treefacts",
+      "#didyouknow",
+      "#naturefacts",
+      "#botany"
+    ],
+    "hook": "One plant can grow almost a metre in a single day, and another has lived over 4,850 years.",
+    "ytDescription": "From bamboo growing almost a metre in a day to Hyperion, the tallest known living tree at about 116 metres. Follow for more surprising nature facts.",
+    "ytTags": [
+      "plant facts",
+      "tree facts",
+      "bamboo",
+      "methuselah",
+      "hyperion",
+      "baobab",
+      "did you know"
+    ],
+    "ytTitle": "Plant and Tree Facts That Sound Unreal"
+  },
+  "style": "editorial",
+  "theme": "forest",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
