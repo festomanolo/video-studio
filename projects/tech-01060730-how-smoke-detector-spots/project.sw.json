@@ -1,0 +1,160 @@
+{
+  "caption": "Inside many smoke alarms, a tiny light beam is trying to miss a sensor. #smokedetector #howitworks #everydaytech #homesafety",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01060730-how-smoke-detector-spots-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient minimal tech",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Ndani ya ving'ora vingi vya moshi, mwanga mdogo unajaribu kukikwepa kihisi.",
+      "visual": {
+        "bgQuery": "smoke detector ceiling",
+        "kicker": "NDANI YA KING'ORA CHA MOSHI",
+        "title": "Mwanga Unaojaribu Kukwepa",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Ndani kuna chumba chenye giza ambapo mwanga mdogo unapita pembeni mwa kihisi.",
+      "visual": {
+        "bgQuery": "dark room flashlight",
+        "items": [
+          {
+            "cue": "giza",
+            "icon": "🌑",
+            "text": "Chumba chenye giza"
+          },
+          {
+            "cue": "mwanga",
+            "icon": "🔦",
+            "text": "Mwanga unapita moja kwa moja"
+          },
+          {
+            "cue": "pembeni",
+            "icon": "🎯",
+            "text": "Unapita pembeni mwa kihisi"
+          }
+        ],
+        "title": "Chumba Chenye Giza",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Hewa ikiwa safi, kihisi hicho kinabaki kwenye giza totoro.",
+      "visual": {
+        "bgQuery": "dark hallway night",
+        "kicker": "HEWA SAFI",
+        "subtitle": "Hakuna mwanga unaokigusa kihisi",
+        "title": "Giza Totoro, Kimya Tu",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Fikiria vumbi likielea kwenye mwangaza wa jua ndani ya chumba chenye giza, likianza kung'aa.",
+      "visual": {
+        "bgQuery": "sunbeam dust dark room",
+        "kicker": "MFANO WA JUA",
+        "subtitle": "Chembe ndogo zinauakisi mwanga",
+        "title": "Vumbi Linafichua Mwanga",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Moshi ukiingia ndani, chembe ndogo za moshi zinautawanya mwanga huo kila upande.",
+      "visual": {
+        "bgQuery": "rising smoke dark",
+        "items": [
+          {
+            "cue": "Moshi",
+            "icon": "💨",
+            "text": "Moshi unaingia ndani"
+          },
+          {
+            "cue": "chembe",
+            "icon": "✨",
+            "text": "Chembe ndogo zinashika mwanga"
+          },
+          {
+            "cue": "zinautawanya",
+            "icon": "🔀",
+            "text": "Mwanga unatawanyika kila upande"
+          }
+        ],
+        "title": "Moshi Unaingia Ndani",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Sehemu ya mwanga uliotawanyika inakigusa kihisi, na mara moja king'ora kinapiga kelele.",
+      "visual": {
+        "bgQuery": "fire alarm ceiling",
+        "nodes": [
+          {
+            "cue": "uliotawanyika",
+            "id": "scatter",
+            "label": "Mwanga Uliotawanyika",
+            "sub": "umeakisiwa na moshi"
+          },
+          {
+            "cue": "kihisi",
+            "id": "sensor",
+            "label": "Kihisi Mwanga",
+            "sub": "kinauona mwangaza"
+          },
+          {
+            "cue": "king'ora",
+            "id": "alarm",
+            "label": "King'ora Kikali",
+            "sub": "kinalia mara moja"
+          }
+        ],
+        "title": "Kutoka Gizani Hadi King'ora",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kwa hiyo king'ora kinaamka tu pale mwanga wake uliofichwa unapokamatwa.",
+      "visual": {
+        "kicker": "FIZIKIA RAHISI",
+        "preset": "orbit",
+        "subtitle": "Mwanga mmoja uliotawanyika unaokoa maisha",
+        "title": "Giza Linakulinda",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Mwanga mdogo gizani unaweza kuokoa maisha. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "home safety smoke alarm",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+        "title": "Mwanga Mdogo Unaokoa Maisha",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Hewa ikiwa safi, kihisi kinabaki gizani.\nMoshi ukiingia, chembe zake zinatawanya mwanga huo hadi kwenye kihisi na kuwasha king'ora.\nNi kifaa gani cha kila siku ungetamani kujua siri yake?",
+    "hashtags": [
+      "#kingorachamoshi",
+      "#teknolojia",
+      "#jinsiinavyofanya",
+      "#usalama",
+      "#fizikia"
+    ],
+    "hook": "Ndani ya ving'ora vingi vya moshi, mwanga mdogo unajaribu kukikwepa kihisi. Kwa nini?"
+  },
+  "style": "tech",
+  "theme": "ember",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.13,
+    "timesteps": 10
+  }
+}
