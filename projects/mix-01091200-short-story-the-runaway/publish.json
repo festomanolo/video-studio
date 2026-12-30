@@ -1,0 +1,104 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "23b32cf7-8dbe-483d-b4e3-2114b104f2ee",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/YezCRva2SA.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "074f6ada-98cf-4f0e-9c88-024b37921895",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/fl3sYDl14W.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798674272.470507,
+  "queuedAt": 1798674197.210361,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "When its string snapped, a paper kite thought its story was over—until one gentle gust changed everything.\n\nCarried over rooftops and past a quiet courtyard wall, it landed beside someone waiting for a little magic. What's a small moment that turned your day around?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#shortstory #paperkite #feelgoodstory #storytime #kindness\n\nCredits:\nimage \"Rooftops, old city, Jerusalem (498379741)\" by Mary Madigan from Highland Park, NJ and Santa Fe, NM, USA (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Rooftops,_old_city,_Jerusalem_(498379741).jpg\nimage \"Rain puddle by the former lighthouse keeper house\" by Rick Obst (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Rain_puddle_by_the_former_lighthouse_keeper_house.jpg\nimage \"Child looking at moon - Little Rhymes for Little Readers, p. 60 (1910) - Ruth Mary Hallock\" by Ruth Mary Hallock (Public domain) https://commons.wikimedia.org/wiki/File:Child_looking_at_moon_-_Little_Rhymes_for_Little_Readers,_p._60_(1910)_-_Ruth_Mary_Hallock.jpg",
+      "channel": "florah_vista",
+      "date": "2027-01-09T09:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "12:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmyas7yl6001k9kj0jcoitkku"
+        }
+      ],
+      "scheduledAt": 1798674272.113767,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "A bright paper kite breaks loose in the wind and fears the worst, until a gentle gust carries it to a quiet courtyard. Watch till the end to see how a shy child gives it a second flight—and check out more short stories on the channel.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#shortstory #paperkite #feelgoodstory #storytime #kindness #Shorts\n\nCredits:\nimage \"Rooftops, old city, Jerusalem (498379741)\" by Mary Madigan from Highland Park, NJ and Santa Fe, NM, USA (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Rooftops,_old_city,_Jerusalem_(498379741).jpg\nimage \"Rain puddle by the former lighthouse keeper house\" by Rick Obst (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Rain_puddle_by_the_former_lighthouse_keeper_house.jpg\nimage \"Child looking at moon - Little Rhymes for Little Readers, p. 60 (1910) - Ruth Mary Hallock\" by Ruth Mary Hallock (Public domain) https://commons.wikimedia.org/wiki/File:Child_looking_at_moon_-_Little_Rhymes_for_Little_Readers,_p._60_(1910)_-_Ruth_Mary_Hallock.jpg",
+      "channel": "@the-templars",
+      "date": "2027-01-09T09:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "12:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmyas7ywk001l9kj0koh7cywb"
+        }
+      ],
+      "scheduledAt": 1798674272.470452,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "short story",
+            "value": "short story"
+          },
+          {
+            "label": "runaway kite",
+            "value": "runaway kite"
+          },
+          {
+            "label": "feel good story",
+            "value": "feel good story"
+          },
+          {
+            "label": "storytime",
+            "value": "storytime"
+          },
+          {
+            "label": "heartwarming",
+            "value": "heartwarming"
+          },
+          {
+            "label": "shortstory",
+            "value": "shortstory"
+          },
+          {
+            "label": "paperkite",
+            "value": "paperkite"
+          },
+          {
+            "label": "feelgoodstory",
+            "value": "feelgoodstory"
+          },
+          {
+            "label": "kindness",
+            "value": "kindness"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "The Runaway Kite That Found a New Friend #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
