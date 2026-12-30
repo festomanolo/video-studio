@@ -37,3 +37,6 @@
     },
     {
       "say": "It hit over 1.1 quintillion calculations a second: a one with 18 zeros.",
+      "visual": {
+        "type": "stat",
+        "value": "1.1",
