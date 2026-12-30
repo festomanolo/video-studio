@@ -13,3 +13,11 @@
     "volume": 0.08
   },
   "scenes": [
+    {
+      "hold": 0.4,
+      "say": "When its string snapped, the paper kite thought its story was over.",
+      "visual": {
+        "bgQuery": "paper kite",
+        "emoji": "🪁",
+        "text": "ITS STRING SNAPPED",
+        "type": "hook"
