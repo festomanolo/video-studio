@@ -86,3 +86,91 @@
       "visual": {
         "bgQuery": "computer keyboard",
         "kicker": "THE SYSTEM CRASHED",
+        "subtitle": "Stopped right at the letter G",
+        "title": "Message: LO",
+        "type": "title"
+      }
+    },
+    {
+      "say": "About an hour later, after a quick fix, the full word login went through.",
+      "visual": {
+        "bgQuery": "glowing computer screen",
+        "label": "hour until the fix worked",
+        "sub": "The full word LOGIN finally arrived",
+        "type": "stat",
+        "value": "1"
+      }
+    },
+    {
+      "say": "That two-letter stumble became the global network connecting every phone and computer today.",
+      "visual": {
+        "kicker": "FROM LO TO THE WORLD",
+        "preset": "globe",
+        "subtitle": "Built from a crashed first word",
+        "title": "A Global Network",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Big breakthroughs often start with a crash. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "smartphone screen",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Big Breakthroughs Start With A Crash",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "In 1969, Charley Kline tried sending LOGIN over ARPANET while talking to Bill Duvall on the phone.\nL arrived, O arrived, then the system crashed on G — leaving LO as the first message.\nWhat tech glitch turned into a win for you?",
+    "card": {
+      "bottom": "It only sent L and O, then changed the world an hour later.",
+      "top": "The first internet message crashed mid-word"
+    },
+    "hashtags": [
+      "#internethistory",
+      "#arpanet",
+      "#techhistory",
+      "#everydaytech",
+      "#didyouknow"
+    ],
+    "hook": "The very first internet message never finished typing. What went wrong?",
+    "ytDescription": "On 29 October 1969, Charley Kline tried sending LOGIN to Bill Duvall over ARPANET, and the system crashed after L and O. Watch next for more magic hiding in your everyday tech.",
+    "ytTags": [
+      "first internet message",
+      "ARPANET",
+      "Charley Kline",
+      "Bill Duvall",
+      "internet history",
+      "history of tech"
+    ],
+    "ytTitle": "The First Internet Message Crashed After Two Letters"
+  },
+  "style": "cinematic",
+  "theme": "blueprint",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Ujumbe wa kwanza kabisa kutumwa kwenye intaneti ya mwanzo ulikwama katikati ya neno.",
+          "visual": {
+            "kicker": "UJUMBE WA KWANZA WA INTANETI",
+            "title": "Ulikwama Katikati Ya Neno"
+          }
+        },
+        {
+          "say": "Tarehe ishirini na tisa Oktoba, mwaka sitini na tisa, mwanafunzi Charley Kline alijaribu kutuma neno login.",
+          "visual": {
+            "label": "Oktoba ishirini na tisa",
+            "sub": "Chuo Kikuu cha California, Los Angeles"
+          }
+        },
+        {
+          "say": "Alilituma kupitia ARPANET kwenda kwa mtengeneza programu Bill Duvall katika taasisi ya Stanford.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Alilituma",
+                "id": "kline",
+                "label": "Charley Kline",
+                "sub": "Los Angeles"
