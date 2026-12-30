@@ -80,3 +80,86 @@
         "type": "stat",
         "value": "2.5"
       }
+    },
+    {
+      "say": "Out of trillions of light particles sent up, only a handful ever return.",
+      "visual": {
+        "kicker": "TRILLIONS SENT",
+        "preset": "globe",
+        "subtitle": "Tiny specks of light caught by telescopes",
+        "title": "Only a Handful Return",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Timing that trip over decades revealed the Moon moves away three point eight centimetres yearly.",
+      "visual": {
+        "bgQuery": "full moon crater",
+        "label": "centimetres every year",
+        "sub": "The Moon is slowly moving away from Earth",
+        "type": "stat",
+        "value": "3.8"
+      }
+    },
+    {
+      "hold": 2.0,
+      "say": "Careful tools built well keep teaching us. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "astronomy observatory dome",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Careful Tools Last Generations",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Apollo astronauts and Soviet rovers left special reflectors on the Moon.\nBy timing a 2.5-second laser trip, scientists watch the Moon drift 3.8 centimetres away each year.\nWhat else do you think we are still measuring from the Apollo era?",
+    "card": {
+      "bottom": "A 2.5-second trip shows the Moon drifts 3.8 centimetres yearly.",
+      "top": "Scientists still fire lasers at mirrors on the Moon"
+    },
+    "hashtags": [
+      "#moonlasers",
+      "#apollo11",
+      "#spacefacts",
+      "#retroreflector",
+      "#everydaytech"
+    ],
+    "hook": "Scientists still fire lasers at mirrors astronauts left on the Moon. Why?",
+    "ytDescription": "During Apollo 11, 14, and 15, astronauts placed special mirrors on the Moon that observatories still ping with lasers today. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "moon mirrors",
+      "lunar laser ranging",
+      "Apollo 11",
+      "retroreflector",
+      "space science",
+      "everyday tech"
+    ],
+    "ytTitle": "Why Scientists Still Fire Lasers at the Moon"
+  },
+  "style": "cinematic",
+  "theme": "night",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Wanasayansi bado wanapiga leza kwenye vioo vilivyoachwa Mwezini na wanaanga.",
+          "visual": {
+            "kicker": "TANGU MWAKA 1969",
+            "title": "Leza Zinazolenga Mwezi"
+          }
+        },
+        {
+          "say": "Kuanzia Julai sitini na tisa, misheni za Apollo na magari ya Soviet yaliacha vioo Mwezini.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Julai",
+                "icon": "🚀",
+                "text": "Julai 1969: Apollo 11"
+              },
+              {
+                "cue": "Apollo",
+                "icon": "🌕",
+                "text": "Apollo 14 na Apollo 15"
+              },
