@@ -188,3 +188,98 @@
           {
             "at": [
               0.9,
+              0.4
+            ],
+            "kind": "rock"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "s"
+          },
+          {
+            "cam": "insert",
+            "cue": "volkeno",
+            "focus": "rock",
+            "shake": true
+          },
+          {
+            "cam": "wide",
+            "cue": "duniani"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Inatoa lava ya kabonati za sodiamu na potasiamu badala ya silika, inayoitwa natrocarbonatite.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "right",
+            "id": "s",
+            "look": "msimulizi"
+          }
+        ],
+        "era": "africa",
+        "label": "Lava ya Natrocarbonatite",
+        "photo": {
+          "caption": "Picha: sampuli ya lava ya natrocarbonatite, Ol Doinyo Lengai",
+          "commons": "File:Natrocarbonatite (1963 pahoehoe lava flow, Old Doinyo Lengai Volcano, East African Rift Valley, northern Tanzania).jpg",
+          "cue": "natrocarbonatite"
+        },
+        "props": [
+          {
+            "at": [
+              0.7,
+              0.2
+            ],
+            "kind": "rock",
+            "size": 1.3
+          }
+        ],
+        "set": "cave",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "insert",
+            "cue": "silika",
+            "focus": "rock"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Tofauti na lava nyingine zinazowaka nyekundu juu ya nyuzi elfu moja, hii hupoa sana.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "id": "s",
+            "look": "msimulizi"
+          }
+        ],
+        "label": "Nyuzi 500 hadi 600 Selsiasi",
+        "photo": {
+          "caption": "Picha: mlipuko wa Ol Doinyo Lengai, 2008",
+          "commons": "File:Aerial view of Ol Doinyo Lengai erupting in 2008.jpg",
+          "cue": "nyuzi"
+        },
