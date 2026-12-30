@@ -197,3 +197,42 @@
           }
         ],
         "set": "lab",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "Richard",
+            "focus": "rc"
+          },
+          {
+            "cam": "close",
+            "cue": "Jua",
+            "focus": "rc"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Aliona mwanga mkali ghafla. Siku moja baadaye, dhoruba ya sumaku ikapiga Dunia.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "planet",
+            "id": "rc",
+            "look": "scientist",
+            "mood": "scared"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0
