@@ -4242,6 +4242,7 @@
       "topic": "How a laser printer prints with static electricity"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2027-01-07",
       "engine": "studio",
