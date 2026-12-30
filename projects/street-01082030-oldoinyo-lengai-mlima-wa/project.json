@@ -93,3 +93,98 @@
         },
         "set": "savanna",
         "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "wide",
+            "cue": "Bonde"
+          },
+          {
+            "cam": "medium",
+            "cue": "Tanzania",
+            "focus": "s"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wazee wanasimulia kuwa hapa ni makazi matakatifu ya Engai, ambapo huomba mvua, mifugo na baraka.",
+      "visual": {
+        "cast": [
+          {
+            "act": "pray",
+            "at": [
+              -0.5,
+              0
+            ],
+            "hold": "staff",
+            "id": "e",
+            "look": "elder"
+          },
+          {
+            "act": "pray",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "id": "ma",
+            "look": "mama"
+          }
+        ],
+        "crowd": {
+          "act": "pray",
+          "count": 20,
+          "mood": "calm"
+        },
+        "label": "Mlima wa Mungu (Engai)",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "Engai",
+            "focus": "e"
+          },
+          {
+            "cam": "low",
+            "cue": "baraka",
+            "focus": "ma"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo sayansi ilipopata siri kubwa. Hii ndiyo volkeno pekee ya kipekee duniani.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi"
+          }
+        ],
+        "props": [
+          {
+            "at": [
+              0.9,
