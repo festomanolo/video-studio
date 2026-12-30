@@ -357,3 +357,36 @@
           }
         ],
         "set": "savanna",
+        "shots": [
+          {
+            "cam": "orbit",
+            "focus": "sc"
+          },
+          {
+            "cam": "close",
+            "cue": "wataalamu",
+            "focus": "sc"
+          },
+          {
+            "cam": "pull",
+            "cue": "miaka",
+            "focus": "sc"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mmomonyoko wa udongo na hali ya hewa vilifuta shimo polepole kabla jamii hazijafika hapo.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0.1
+            ],
+            "face": "camera",
+            "hold": "lantern",
+            "id": "s",
