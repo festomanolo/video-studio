@@ -4256,6 +4256,8 @@
       "output": "projects/tech-01071930-the-first-internet-message/out/tech-01071930-the-first-internet-message.mp4",
       "planned": true,
       "project": "tech-01071930-the-first-internet-message",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "The first internet message crashed after two letters"
