@@ -292,3 +292,35 @@
             "id": "e",
             "look": "elder"
           }
+        ],
+        "era": "africa",
+        "photo": {
+          "caption": "Picha: mfano wa shimo la kimondo kingine (Barringer Crater)",
+          "commons": "File:Barringer Crater aerial photo by USGS.jpg",
+          "cue": "shimo"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -1
+            ],
+            "kind": "rock",
+            "size": 1.5
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "top",
+            "cue": "shimo"
+          },
+          {
+            "cam": "close",
+            "cue": "wazee",
+            "focus": "e"
+          }
+        ],
