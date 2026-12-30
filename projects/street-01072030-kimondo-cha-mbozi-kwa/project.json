@@ -324,3 +324,36 @@
             "focus": "e"
           }
         ],
+        "time": "night",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Kuna nadharia nyingi, lakini wataalamu wengi wanadhani kilianguka maelfu au mamilioni ya miaka iliyopita.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0.1
+            ],
+            "face": "camera",
+            "hold": "map",
+            "id": "sc",
+            "look": "scientist"
+          }
+        ],
+        "era": "africa",
+        "props": [
+          {
+            "at": [
+              0.9,
+              -0.8
+            ],
+            "kind": "rock",
+            "size": 1.4
+          }
+        ],
+        "set": "savanna",
