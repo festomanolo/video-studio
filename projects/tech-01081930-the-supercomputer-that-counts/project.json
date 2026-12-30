@@ -24,3 +24,6 @@
         "subtitle": "How fast can one computer go?",
         "bgQuery": "supercomputer server room"
       }
+    },
+    {
+      "say": "In May 2022, Frontier at Oak Ridge in Tennessee became the first official exascale supercomputer.",
