@@ -107,3 +107,40 @@
             "cam": "crane"
           },
           {
+            "cam": "medium",
+            "cue": "asili",
+            "focus": "ma"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, miaka ya 1850 na 1860, pwani ya Zanzibar na Afrika Mashariki.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.7,
+              0.2
+            ],
+            "face": "right",
+            "id": "tr",
+            "look": "trader",
+            "to": [
+              0.2,
+              0.2
+            ]
+          },
+          {
+            "act": "look",
+            "at": [
+              0.9,
+              0.2
+            ],
+            "face": "tr",
+            "id": "el",
+            "look": "elder"
+          }
