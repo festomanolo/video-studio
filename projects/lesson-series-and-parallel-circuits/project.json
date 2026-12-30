@@ -165,3 +165,18 @@
      { "id": "vb2", "type": "label", "x": 2.2, "y": 1.3, "text": "6V", "color": "amber", "size": 0.5, "cue": "full" },
      { "id": "ib1", "type": "label", "x": 0, "y": -2.4, "text": "2A", "color": "teal", "size": 0.5, "cue": "two" },
      { "id": "ib2", "type": "label", "x": 2.2, "y": -2.4, "text": "2A", "color": "teal", "size": 0.5, "cue": "two#2" },
+     { "id": "ibTotal", "type": "label", "x": -3, "y": -2.6, "text": "4A", "color": "teal", "size": 0.5, "cue": "total" }
+    ]
+   }
+  },
+  {
+   "say": "Break one bulb now, the other stays shining bright. Separate paths mean one break does not stop the rest.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Break", "set": { "broken1": 1 }, "over": 0.3, "sfx": "switch", "pulse": ["bulb3"] },
+     { "cue": "stays", "set": { "me.mood": "wow" }, "pulse": ["bulb4", "me"], "card": "one break, other stays lit" },
+     { "cue": "stop", "pulse": ["bulb3", "bulb4"] }
+    ],
+    "objects": [
+     { "id": "gap2", "type": "label", "x": -0.9, "y": 1.5, "text": "X", "color": "coral", "size": 0.6, "cue": "Break" }
