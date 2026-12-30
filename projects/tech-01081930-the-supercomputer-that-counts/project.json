@@ -72,9 +72,9 @@
       "visual": {
         "kicker": "FRONTIER ARCHITECTURE",
         "preset": "cubes",
-        "kicker": "FRONTIER ARCHITECTURE",
+        "subtitle": "Pulling in the same direction",
         "title": "Thousands of Small Processors",
-        "subtitle": "Pulling in the same direction"
+        "type": "scene3d"
       }
     },
     {
