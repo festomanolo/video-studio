@@ -4315,6 +4315,7 @@
       "id": "c0228",
       "job": "j1a2c8e79ecd",
       "planned": true,
+      "project": "tech-01090730-how-an-mri-sees",
       "slot": "07:30",
       "status": "planned",
       "topic": "How an MRI sees inside your body without X-rays"
