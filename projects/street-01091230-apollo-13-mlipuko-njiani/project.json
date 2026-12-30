@@ -218,3 +218,47 @@
             "kind": "computer"
           }
         ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "lovell"
+          },
+          {
+            "cam": "close",
+            "cue": "tangi",
+            "do": {
+              "haise": "scared",
+              "lovell": "scared"
+            },
+            "focus": "swigert",
+            "shake": true
+          },
+          {
+            "cam": "pull",
+            "cue": "lililipuka",
+            "focus": "swigert"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Swigert alisema: Houston, tulikuwa na tatizo. Ile ya filamu ya 1995 ilibadilishwa.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.8,
+              0
+            ],
+            "face": "eng2",
+            "id": "eng1",
+            "look": "worker",
+            "mood": "scared"
+          },
+          {
+            "act": "think",
