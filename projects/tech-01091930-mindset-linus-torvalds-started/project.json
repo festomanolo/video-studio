@@ -1,0 +1,148 @@
+{
+  "caption": "A 21-year-old called it 'just a hobby.' Now it runs much of the internet. #linux #linustorvalds #techhistory #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01091930-mindset-linus-torvalds-started",
+  "mode": "explainer",
+  "music": {
+    "query": "inspiring ambient piano",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "A 21-year-old posted a hobby project online, and now it runs much of the internet.",
+      "visual": {
+        "bgQuery": "university student laptop",
+        "kicker": "JUST A HOBBY",
+        "title": "From Dorm Room To The World",
+        "type": "title"
+      }
+    },
+    {
+      "say": "On August 25, 1991, Linus Torvalds was a student in Helsinki, Finland.",
+      "visual": {
+        "bgQuery": "Helsinki university",
+        "label": "August 25 in Helsinki",
+        "sub": "Linus Torvalds, 21 years old",
+        "type": "stat",
+        "value": "1991"
+      }
+    },
+    {
+      "say": "He wrote that his free computer system was just a hobby, nothing big or professional.",
+      "visual": {
+        "bgQuery": "vintage computer keyboard",
+        "items": [
+          {
+            "cue": "free",
+            "icon": "💻",
+            "text": "Free operating system"
+          },
+          {
+            "cue": "hobby",
+            "icon": "🛠️",
+            "text": "Just a hobby"
+          },
+          {
+            "cue": "professional",
+            "icon": "✨",
+            "text": "Not big or professional"
+          }
+        ],
+        "title": "His Online Note",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "He shared the code openly, like posting a recipe for other cooks to improve.",
+      "visual": {
+        "bgQuery": "chef kitchen notebook",
+        "nodes": [
+          {
+            "cue": "shared",
+            "id": "idea",
+            "label": "One Hobby",
+            "sub": "shared openly"
+          },
+          {
+            "cue": "recipe",
+            "id": "open",
+            "label": "Open Code",
+            "sub": "anyone can read"
+          },
+          {
+            "cue": "improve",
+            "id": "world",
+            "label": "Better Together",
+            "sub": "improved by all"
+          }
+        ],
+        "title": "The Open Recipe",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Programmers around the world jumped in, fixing bugs and adding ideas together.",
+      "visual": {
+        "kicker": "GLOBAL TEAMWORK",
+        "preset": "globe",
+        "subtitle": "Strangers improving one shared project",
+        "title": "Built Around The World",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "That little hobby became Linux, powering web servers, supercomputers, and Android phones today.",
+      "visual": {
+        "bgQuery": "data center servers",
+        "items": [
+          {
+            "cue": "servers",
+            "icon": "🌐",
+            "text": "Web servers"
+          },
+          {
+            "cue": "supercomputers",
+            "icon": "⚡",
+            "text": "Supercomputers"
+          },
+          {
+            "cue": "Android",
+            "icon": "📱",
+            "text": "Android phones"
+          }
+        ],
+        "title": "What It Runs Today",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "You do not need a grand plan to begin, only curiosity and courage.",
+      "visual": {
+        "bgQuery": "person writing notebook",
+        "kicker": "THE LESSON",
+        "subtitle": "Start with what makes you curious",
+        "title": "No Grand Plan Needed",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Start with curiosity and dare to share. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "smartphone glowing screen",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Start Small, Share Openly",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "In 1991, Linus Torvalds shared his free hobby project online.\nProgrammers worldwide jumped in, and it became Linux.\nWhat small project would you start if nobody judged it?",
+    "card": {
+      "bottom": "He shared his code openly, and it became Linux.",
+      "top": "A 21-year-old called it 'just a hobby'"
+    },
+    "hashtags": [
+      "#linux",
+      "#linustorvalds",
+      "#techhistory",
