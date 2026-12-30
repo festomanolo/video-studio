@@ -196,7 +196,6 @@
         {
           "say": "Halafu pipa hilo huviringisha unga kwenye karatasi, na roli za moto huukandamiza.",
           "visual": {
-            "title": "Kutoka Pipa Hadi Karatasi",
             "nodes": [
               {
                 "cue": "pipa",
@@ -216,7 +215,8 @@
                 "label": "Roli Za Moto",
                 "sub": "hukandamiza na kuyeyusha"
               }
-            ]
+            ],
+            "title": "Kutoka Pipa Hadi Karatasi"
           }
         },
         {
