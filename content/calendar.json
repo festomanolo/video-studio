@@ -4244,6 +4244,8 @@
     {
       "channel": "tech",
       "date": "2027-01-07",
+      "engine": "studio",
+      "error": null,
       "facts": "On 29 October 1969, student programmer Charley Kline at the University of California, Los Angeles tried to send the word LOGIN to a computer at Stanford Research Institute over ARPANET, the forerunner of the internet. Talking on a telephone to programmer Bill Duvall at the other end, Kline typed L and confirmed it arrived, then typed O and confirmed it arrived. When he typed G, the system crashed. So the first message ever sent was simply LO. About an hour later, after a fix, the full word LOGIN went through. Inspiring idea: even the world's biggest breakthroughs often start with a crash.",
       "format": "history of tech",
       "hook": "The very first message sent over the early internet crashed mid-word.",
