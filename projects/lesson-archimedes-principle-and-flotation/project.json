@@ -95,3 +95,101 @@
      { "cue": "three", "card": "3 N", "pulse": ["beaker"] }
     ],
     "objects": [
+     { "id": "beaker", "type": "prop", "kind": "beaker", "x": 3.3, "y": -4.3, "size": 1.2, "level": "c" },
+     { "id": "beakerLabel", "type": "label", "x": 3.3, "y": -2.3, "text": "3 N", "color": "blue", "size": 0.6, "cue": "three" }
+    ]
+   }
+  },
+  {
+   "say": "Loss in weight equals the water's weight. This is Archimedes' Principle!",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "Loss", "card": "[coral:3 N] = [blue:3 N]", "pulse": ["reading", "beaker"] },
+     { "cue": "Principle", "card": "Archimedes' Principle", "sfx": "chime", "set": { "me.mood": "happy" } }
+    ]
+   }
+  },
+  {
+   "say": "Water pushes up on it. We call this push upthrust. Upthrust equals the weight of fluid displaced.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "card": "" },
+     { "cue": "pushes", "pulse": ["uparrow"] },
+     { "cue": "upthrust", "card": "upthrust" },
+     { "cue": "equals", "card": "[deepteal:upthrust] = [blue:weight of fluid displaced]" }
+    ],
+    "objects": [
+     { "id": "uparrow", "type": "line", "x1": -1.5, "y1": -3.9, "x2": -1.5, "y2": -1.6, "color": "teal", "width": 14, "head": "end", "cue": "pushes" }
+    ]
+   }
+  },
+  {
+   "say": "Now put wood in the water. And put a stone in too.",
+   "visual": {
+    "type": "lesson",
+    "card": "",
+    "vars": { "wy": 2, "sy": 2 },
+    "do": [
+     { "hide": ["block", "spring", "reading", "uparrow", "beaker", "beakerLabel"] },
+     { "cue": "wood", "set": { "wy": -1.5 }, "until": "water", "ease": "out", "sfx": "swoosh-soft" },
+     { "cue": "stone", "set": { "sy": -4.3 }, "until": "too", "ease": "linear", "sfx": "swoosh-deep" }
+    ],
+    "objects": [
+     { "id": "woodBlock", "type": "rect", "x": -3, "y": "wy", "w": 2, "h": 1.2, "fill": "amber", "color": "deepamber", "cue": "wood" },
+     { "id": "stoneBlock", "type": "prop", "kind": "weight", "x": 0, "y": "sy", "size": 1.3, "cue": "stone" }
+    ]
+   }
+  },
+  {
+   "say": "Wood floats where upthrust equals its weight. The stone has more weight, so it still sinks.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "upthrust", "pulse": ["woodUp", "woodWeight"] },
+     { "cue": "stone", "pulse": ["stoneUp", "stoneWeight"] },
+     { "cue": "sinks", "set": { "me.mood": "sad" } }
+    ],
+    "objects": [
+     { "id": "woodUp", "type": "line", "x1": -3.4, "y1": -2.3, "x2": -3.4, "y2": -0.6, "color": "teal", "width": 12, "head": "end", "cue": "upthrust" },
+     { "id": "woodWeight", "type": "line", "x1": -2.6, "y1": -0.6, "x2": -2.6, "y2": -2.3, "color": "coral", "width": 12, "head": "end", "cue": "upthrust" },
+     { "id": "woodLabel", "type": "label", "x": -3, "y": 0.6, "text": "balanced", "color": "softteal", "size": 0.45, "cue": "upthrust" },
+     { "id": "stoneUp", "type": "line", "x1": -0.4, "y1": -4.95, "x2": -0.4, "y2": -4.3, "color": "teal", "width": 10, "head": "end", "cue": "stone" },
+     { "id": "stoneWeight", "type": "line", "x1": 0.4, "y1": -3.65, "x2": 0.4, "y2": -5.1, "color": "coral", "width": 12, "head": "end", "cue": "stone" },
+     { "id": "stoneLabel", "type": "label", "x": 0, "y": -2.7, "text": "sinks", "color": "softcoral", "size": 0.45, "cue": "stone" }
+    ]
+   }
+  },
+  {
+   "say": "A small iron nail always sinks. But a huge iron ship floats!",
+   "visual": {
+    "type": "lesson",
+    "vars": { "nd": 2, "shd": 2 },
+    "do": [
+     { "hide": ["woodBlock", "stoneBlock", "woodUp", "woodWeight", "woodLabel", "stoneUp", "stoneWeight", "stoneLabel"], "set": { "me.mood": "think" } },
+     { "cue": "nail", "set": { "nd": -4.6 }, "until": "sinks", "ease": "linear", "sfx": "impact" },
+     { "cue": "ship", "set": { "shd": -1.3 }, "until": "floats", "ease": "out", "sfx": "swoosh-soft" }
+    ],
+    "objects": [
+     { "id": "nailObj", "type": "poly", "x": -3, "y": "nd", "points": [[-0.08, 0.5], [0.08, 0.5], [0, -0.9]], "fill": "line", "cue": "nail" },
+     { "id": "shipHull", "type": "poly", "x": 0, "y": "shd", "points": [[-1.8, 0.5], [1.8, 0.5], [1.3, -0.5], [-1.3, -0.5]], "fill": "line", "cue": "ship" },
+     { "id": "shipCabin", "type": "rect", "x": 0, "y": "shd+0.9", "w": 1.2, "h": 0.6, "fill": "paper", "color": "ink", "cue": "ship" }
+    ]
+   }
+  },
+  {
+   "say": "The ship's wide shape pushes aside lots of water. That is how boats carry people on Lake Victoria.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "wide", "card": "[deepteal:upthrust] = [blue:weight of water displaced]", "pulse": ["shipHull"] },
+     { "cue": "boats", "set": { "me.mood": "happy" }, "pulse": ["me"] }
+    ],
+    "objects": [
+     { "id": "shipArrows", "type": "line", "x1": 0, "y1": -1.8, "x2": 0, "y2": -3.6, "color": "softblue", "width": 10, "head": "both", "cue": "wide" }
+    ]
+   }
+  }
+ ]
+}
