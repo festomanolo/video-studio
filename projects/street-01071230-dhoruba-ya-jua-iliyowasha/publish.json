@@ -9,3 +9,15 @@
   "publishedAt": 1798637594.586805,
   "queuedAt": 1798637521.594252,
   "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Siku moja anga liliwasha nyaya za telegrafu bila betri yoyote! ⚡\n\nMwaka 1859, dhoruba kubwa ya jua ilipiga Dunia na kuwasha nyaya za telegrafu. Waendeshaji walituma ujumbe bila betri, huku mwanga wa kaskazini ukionekana mpaka Karibiani. Je, dhoruba kama hiyo ikipiga usiku wa leo, nini kitazima kwanza: umeme au setilaiti?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#historia #Tanzania #sirizadunia #dhorubayajua #telegrafu\n\nCredits:\nmusic \"Cinematic Documentary Ambient\" by UNIVERSFIELD (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/UNIVERSFIELD/sounds/711635\nimage \"Maull & Polyblank photograph of Richard C. Carrington\" by Maull &amp; Polyblank (Public domain) https://commons.wikimedia.org/wiki/File:Maull_%26_Polyblank_photograph_of_Richard_C._Carrington.jpg\nimage \"Carrington Richard drawing of 1859 sunspots\" by Richard Christopher Carrington (Public domain) https://commons.wikimedia.org/wiki/File:Carrington_Richard_drawing_of_1859_sunspots.jpeg\nimage \"Aurora borealis over Eielson Air Force Base, Alaska\" by United States Air Force photo by Senior Airman Joshua Strang (Public domain) https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg\nimage \"Telegraph Key & Relay - Victorian Telegraph Service, 1860s\" by Museums Victoria (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Telegraph_Key_%26_Relay_-_Victorian_Telegraph_Service,_1860s.jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-07T09:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
