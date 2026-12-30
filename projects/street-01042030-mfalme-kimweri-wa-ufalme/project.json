@@ -344,3 +344,38 @@
             "hold": "bag",
             "id": "mk",
             "look": "mkulima"
+          },
+          {
+            "act": "work",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "mk",
+            "id": "ma",
+            "look": "mama"
+          }
+        ],
+        "crowd": {
+          "act": "work",
+          "count": 26,
+          "look": "mkulima"
+        },
+        "label": "Utawala na Kilimo",
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "kilimo",
+            "focus": "mk"
+          },
+          {
+            "cam": "top",
+            "cue": "ufalme"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
