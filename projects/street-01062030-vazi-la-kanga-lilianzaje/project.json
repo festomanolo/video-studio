@@ -510,3 +510,40 @@
             "cam": "wide",
             "cue": "nifollow",
             "do": {
+              "s": "wave"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Katika miaka ya 1850 na 1860, wanawake wa pwani ya Afrika Mashariki waliunganisha leso sita na kuunda vazi la kanga.\nBaadaye likaongezwa pindo, mji na methali za Kiswahili.\nJe, kanga huvutia zaidi kwa rangi zake au kwa methali zake?",
+    "hashtags": [
+      "#historia",
+      "#Tanzania",
+      "#kanga",
+      "#Zanzibar",
+      "#AfrikaMashariki"
+    ],
+    "hook": "Vazi maarufu la Afrika lilianza kwa leso sita tu zilizoshonwa pamoja 😳",
+    "ytDescription": "Jifunze jinsi leso sita za Kireno katika pwani ya Zanzibar zilivyogeuka kuwa vazi maarufu la kanga. Tazama simulizi nyingine za historia ya Afrika Mashariki kwenye chaneli yetu.",
+    "ytTags": [
+      "kanga",
+      "historia ya Tanzania",
+      "Zanzibar",
+      "Afrika Mashariki",
+      "vazi la kanga"
+    ],
+    "ytTitle": "Vazi la Kanga Lilianzaje Afrika Mashariki?"
+  },
+  "style": "editorial",
+  "theme": "royal",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street"
+  }
+}
