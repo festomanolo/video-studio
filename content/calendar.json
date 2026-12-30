@@ -4589,6 +4589,8 @@
       "output": "projects/street-01052030-mapango-ya-amboni-tanga/out/street-01052030-mapango-ya-amboni-tanga.mp4",
       "planned": true,
       "project": "street-01052030-mapango-ya-amboni-tanga",
+      "resume": null,
+      "retryAfter": null,
       "slot": "20:30",
       "status": "making",
       "topic": "Mapango ya Amboni Tanga"
