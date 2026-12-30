@@ -4501,6 +4501,8 @@
       "output": "projects/mix-01072100-the-lighthouse-of-alexandria/out/mix-01072100-the-lighthouse-of-alexandria.mp4",
       "planned": true,
       "project": "mix-01072100-the-lighthouse-of-alexandria",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "The Lighthouse of Alexandria: the ancient wonder found underwater"
