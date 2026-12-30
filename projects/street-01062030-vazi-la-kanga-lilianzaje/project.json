@@ -34,3 +34,40 @@
         "props": [
           {
             "at": [
+              0.7,
+              0.3
+            ],
+            "kind": "loom"
+          },
+          {
+            "at": [
+              -1.1,
+              -1.2
+            ],
+            "kind": "palm"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "loom",
+            "shake": true
+          },
+          {
+            "cam": "extreme",
+            "cue": "Afrika",
+            "focus": "ma"
+          },
+          {
+            "cam": "close",
+            "cue": "sita",
+            "focus": "ma"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Leo vazi hili linavaliwa kila kona ya Afrika Mashariki, lakini asili yake inashangaza.",
