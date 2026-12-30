@@ -4307,6 +4307,7 @@
       "topic": "Jokes about sleep, alarm clocks and Mondays"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2027-01-04",
       "engine": "studio",
