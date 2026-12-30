@@ -238,3 +238,51 @@
           {
             "cam": "close",
             "cue": "1892",
+            "focus": "o"
+          },
+          {
+            "cam": "pull",
+            "cue": "ardhi",
+            "focus": "mk"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mwaka 1922 yakatangazwa hifadhi, kisha mwaka 1963 Idara ya Mambo ya Kale ikayapokea.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "right",
+            "id": "e",
+            "look": "elder"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.6,
+              0
+            ],
+            "face": "e",
+            "hold": "staff",
+            "id": "a",
+            "look": "askari"
+          }
+        ],
+        "era": "africa",
+        "label": "Hifadhi 1922 • Mambo ya Kale 1963",
+        "photo": {
+          "caption": "Picha: Mlango wa mapango ya Amboni (2010)",
+          "commons": "File:Peering through the vines, Amboni Caves.jpg",
+          "cue": "hifadhi"
+        },
+        "props": [
+          {
+            "at": [
