@@ -1,0 +1,296 @@
+{
+  "caption": "A search engine does not search the live internet when you press enter. #searchengine #howitworks #webcrawler #everydaytech #techfacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01050730-how-search-engine-answers",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient minimal electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "A search engine does not search the live internet when you press enter.",
+      "visual": {
+        "bgQuery": "keyboard enter key",
+        "kicker": "HOW IT WORKS",
+        "title": "It Does Not Search Live",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Visiting billions of live websites on the spot would simply take far too long.",
+      "visual": {
+        "bgQuery": "server room lights",
+        "label": "of live websites",
+        "sub": "impossible to visit on the spot",
+        "type": "stat",
+        "value": "BILLIONS"
+      }
+    },
+    {
+      "say": "Instead, search engines send automated programs called web crawlers to read public pages ahead of time.",
+      "visual": {
+        "bgQuery": "glowing fiber cables",
+        "items": [
+          {
+            "cue": "automated",
+            "icon": "🤖",
+            "text": "Automated programs"
+          },
+          {
+            "cue": "crawlers",
+            "icon": "🕷️",
+            "text": "Web crawlers"
+          },
+          {
+            "cue": "public",
+            "icon": "📄",
+            "text": "Read public pages"
+          }
+        ],
+        "title": "Before You Even Search",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "They organise words and links into a huge index, like the back of a textbook.",
+      "visual": {
+        "bgQuery": "open book index",
+        "nodes": [
+          {
+            "cue": "words",
+            "id": "words",
+            "label": "Words & Links",
+            "sub": "collected from pages"
+          },
+          {
+            "cue": "index",
+            "id": "index",
+            "label": "Huge Index",
+            "sub": "sorted and stored"
+          },
+          {
+            "cue": "textbook",
+            "id": "book",
+            "label": "Textbook Analogy",
+            "sub": "skip straight to it"
+          }
+        ],
+        "title": "Built Like A Textbook Index",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "When you type a question, it checks that index and ranks the best pages.",
+      "visual": {
+        "kicker": "WHEN YOU SEARCH",
+        "preset": "cubes",
+        "subtitle": "Relevant results rise to the top",
+        "title": "Checks Index, Ranks Pages",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "You get your answer in a fraction of a second, because the reading happened earlier.",
+      "visual": {
+        "bgQuery": "person typing laptop",
+        "kicker": "THE PAYOFF",
+        "subtitle": "All the hard reading happened ahead of time",
+        "title": "A Fraction Of A Second",
+        "type": "title"
+      }
+    },
+    {
+      "say": "That is also why brand-new pages take a little while before showing up in results.",
+      "visual": {
+        "bgQuery": "hourglass sand",
+        "items": [
+          {
+            "cue": "brand-new",
+            "icon": "✨",
+            "text": "New page goes live"
+          },
+          {
+            "cue": "little",
+            "icon": "⏳",
+            "text": "Waits for a crawler"
+          },
+          {
+            "cue": "results",
+            "icon": "🔎",
+            "text": "Added to the index"
+          }
+        ],
+        "title": "Why New Pages Wait",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Every instant answer starts with quiet preparation. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "smartphone night screen",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Every Instant Answer Starts Early",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "It reads public pages ahead of time and packs them into a giant textbook-style index.\nWhen you search, it checks that index in a fraction of a second.\nWhat everyday tech feels like magic to you?",
+    "card": {
+      "bottom": "Web crawlers build a giant index ahead of time for instant answers.",
+      "top": "It doesn't search the live web when you hit enter"
+    },
+    "hashtags": [
+      "#searchengine",
+      "#howitworks",
+      "#webcrawler",
+      "#everydaytech",
+      "#techfacts"
+    ],
+    "hook": "A search engine does not search the live internet when you press enter. So what happens?",
+    "ytDescription": "Search engines do not visit billions of live websites when you press enter. Instead, web crawlers read public pages ahead of time and build an index for instant answers. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "how search engines work",
+      "web crawler",
+      "search index",
+      "everyday tech",
+      "how it works"
+    ],
+    "ytTitle": "How a Search Engine Answers in a Fraction of a Second"
+  },
+  "style": "tech",
+  "theme": "blueprint",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Injini ya utafutaji haitafuti intaneti nzima moja kwa moja unapobonyeza enter.",
+          "visual": {
+            "kicker": "JINSI INAVYOFANYA KAZI",
+            "title": "Haitafuti Moja Kwa Moja"
+          }
+        },
+        {
+          "say": "Kutembelea mabilioni ya tovuti papo hapo kungechukua muda mrefu sana.",
+          "visual": {
+            "label": "ya tovuti mtandaoni",
+            "sub": "haiwezekani kuzitembelea papo hapo",
+            "value": "MABILIONI"
+          }
+        },
+        {
+          "say": "Badala yake, hutuma programu zinazoitwa web crawlers kusoma kurasa za umma mapema.",
+          "visual": {
+            "items": [
+              {
+                "cue": "programu",
+                "icon": "🤖",
+                "text": "Programu za kiotomatiki"
+              },
+              {
+                "cue": "crawlers",
+                "icon": "🕷️",
+                "text": "Web crawlers"
+              },
+              {
+                "cue": "umma",
+                "icon": "📄",
+                "text": "Husoma kurasa za umma"
+              }
+            ],
+            "title": "Kabla Hujatafuta"
+          }
+        },
+        {
+          "say": "Hupanga maneno na viungo katika faharasa kubwa, kama kurasa za mwisho za kitabu.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "maneno",
+                "id": "words",
+                "label": "Maneno Na Viungo",
+                "sub": "hukusanywa mapema"
+              },
+              {
+                "cue": "faharasa",
+                "id": "index",
+                "label": "Faharasa Kubwa",
+                "sub": "hupangwa na kuhifadhiwa"
+              },
+              {
+                "cue": "kitabu",
+                "id": "book",
+                "label": "Mfano Wa Kitabu",
+                "sub": "ruka moja kwa moja"
+              }
+            ],
+            "title": "Kama Faharasa Ya Kitabu"
+          }
+        },
+        {
+          "say": "Unapoandika swali, hukagua faharasa hiyo na kupanga kurasa bora zaidi.",
+          "visual": {
+            "kicker": "UNAPOTAFUTA",
+            "subtitle": "Matokeo muhimu hupanda juu",
+            "title": "Hukagua Faharasa, Hupanga Kurasa"
+          }
+        },
+        {
+          "say": "Unapata jibu kwa sehemu ndogo ya sekunde, kwa sababu kusoma kulifanyika mapema.",
+          "visual": {
+            "kicker": "MATOKEO YAKE",
+            "subtitle": "Kazi ngumu ya kusoma ilifanyika mapema",
+            "title": "Sehemu Ndogo Ya Sekunde"
+          }
+        },
+        {
+          "say": "Ndiyo maana kurasa mpya huchukua muda kidogo kabla ya kuonekana kwenye matokeo.",
+          "visual": {
+            "items": [
+              {
+                "cue": "mpya",
+                "icon": "✨",
+                "text": "Ukurasa mpya unawekwa"
+              },
+              {
+                "cue": "kidogo",
+                "icon": "⏳",
+                "text": "Husubiri crawler ifike"
+              },
+              {
+                "cue": "matokeo",
+                "icon": "🔎",
+                "text": "Huongezwa kwenye faharasa"
+              }
+            ],
+            "title": "Kwa Nini Kurasa Mpya Husubiri"
+          }
+        },
+        {
+          "say": "Kila jibu la haraka huanza na maandalizi ya kimya. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Maandalizi Huanza Mapema"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Husoma kurasa za umma mapema na kuzipanga kwenye faharasa kubwa kama ya kitabu.\nUnapotafuta, hukagua faharasa hiyo kwa sehemu ndogo ya sekunde.\nNi teknolojia gani ya kila siku inayokushangaza zaidi?",
+        "hashtags": [
+          "#injiniyautafutaji",
+          "#teknolojia",
+          "#jinsiinavyofanyakazi",
+          "#intaneti",
+          "#elimu"
+        ],
+        "hook": "Injini ya utafutaji haitafuti intaneti nzima unapobonyeza enter. Basi kinatokea nini?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
