@@ -341,3 +341,117 @@
             "at": [
               0.9,
               -1.0
+            ],
+            "id": "cart1",
+            "kind": "cart"
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "owner"
+          },
+          {
+            "cam": "close",
+            "cue": "lost",
+            "focus": "owner",
+            "mood": {
+              "owner": "scared"
+            }
+          },
+          {
+            "cam": "push",
+            "cue": "telegraph",
+            "focus": "builder"
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Messages now traveled instantly. Just days later, on 26 October 1861, the Pony Express shut down.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "hold": "lantern",
+            "id": "operator",
+            "look": "worker",
+            "mood": "calm"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "operator",
+            "hold": "bag",
+            "id": "rider",
+            "look": "man",
+            "mood": "sad"
+          }
+        ],
+        "era": "modern",
+        "label": "26 October 1861",
+        "props": [
+          {
+            "at": [
+              -0.1,
+              -0.5
+            ],
+            "id": "crate2",
+            "kind": "crate"
+          },
+          {
+            "at": [
+              -0.1,
+              -0.5
+            ],
+            "id": "lantern1",
+            "kind": "lantern",
+            "y": 0.85
+          }
+        ],
+        "set": "gate",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "instantly",
+            "focus": "lantern1"
+          },
+          {
+            "cam": "close",
+            "cue": "shut",
+            "do": {
+              "rider": "sit"
+            },
+            "focus": "rider"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Its legend still thrives on a famous advert asking for teenage riders, orphans preferred.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "hold": "scroll",
+            "id": "reader",
+            "look": "man",
