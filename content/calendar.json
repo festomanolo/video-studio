@@ -4130,6 +4130,8 @@
       "output": "projects/tech-01041930-the-first-email-went/out/tech-01041930-the-first-email-went.mp4",
       "planned": true,
       "project": "tech-01041930-the-first-email-went",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "The first email went to the computer right next door"
