@@ -65,10 +65,10 @@
     {
       "say": "Next, the drum rolls that powder onto your paper, and hot rollers press it.",
       "visual": {
-        "type": "diagram",
-        "title": "From Drum to Page",
+        "bgQuery": "printing paper",
         "nodes": [
           {
+            "cue": "drum",
             "id": "drum",
             "label": "Charged Drum",
             "sub": "holds toner",
