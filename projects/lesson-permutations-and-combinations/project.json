@@ -429,3 +429,34 @@
     "do": [
      {
       "hide": [
+       "ordA",
+       "ordC",
+       "basket",
+       "slot1",
+       "slot2",
+       "chipA",
+       "chipB",
+       "chipC",
+       "chipD"
+      ],
+      "card": ""
+     },
+     {
+      "cue": "permutation",
+      "card": "[deepamber:permutation]",
+      "set": {
+       "me.mood": "happy"
+      }
+     },
+     {
+      "cue": "combination",
+      "card": "[deepamber:permutation]  [grey:or]  [deepteal:combination]",
+      "pulse": [
+       "me"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
