@@ -254,3 +254,39 @@
           {
             "act": "work",
             "at": [
+              -0.7,
+              0
+            ],
+            "face": "ma2",
+            "id": "ma1",
+            "look": "mama",
+            "mood": "happy"
+          },
+          {
+            "act": "cheer",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "ma1",
+            "id": "ma2",
+            "look": "mkulima",
+            "mood": "happy"
+          }
+        ],
+        "label": "Leso sita pamoja",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "kind": "loom",
+            "y": 0.85
