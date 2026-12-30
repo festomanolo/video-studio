@@ -28,3 +28,11 @@
       "say": "Torn from a windy hilltop, the bright kite tumbled nervously over rooftops.",
       "visual": {
         "bgQuery": "windy sky",
+        "imageQuery": "city rooftops",
+        "label": "LOST IN THE WIND",
+        "text": "A bright paper kite breaks loose over the rooftops.",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 0.4,
