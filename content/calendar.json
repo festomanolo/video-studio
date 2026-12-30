@@ -4298,6 +4298,8 @@
       "output": "projects/tech-01081930-the-supercomputer-that-counts/out/tech-01081930-the-supercomputer-that-counts.mp4",
       "planned": true,
       "project": "tech-01081930-the-supercomputer-that-counts",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "The supercomputer that counts a quintillion times a second"
