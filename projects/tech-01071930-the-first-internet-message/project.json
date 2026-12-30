@@ -174,3 +174,92 @@
                 "id": "kline",
                 "label": "Charley Kline",
                 "sub": "Los Angeles"
+              },
+              {
+                "cue": "ARPANET",
+                "id": "net",
+                "label": "ARPANET",
+                "sub": "intaneti ya mwanzo"
+              },
+              {
+                "cue": "Stanford",
+                "id": "duvall",
+                "label": "Bill Duvall",
+                "sub": "Stanford Research Institute"
+              }
+            ],
+            "title": "Kompyuta Mbili, Mtandao Mmoja"
+          }
+        },
+        {
+          "say": "Wakiongea kwenye simu kama kuhakikisha rafiki amesikia, aliandika herufi L, kisha O.",
+          "visual": {
+            "items": [
+              {
+                "cue": "simu",
+                "icon": "📞",
+                "text": "Piga simu kwa Bill"
+              },
+              {
+                "cue": "L",
+                "icon": "✅",
+                "text": "Andika L — imefika"
+              },
+              {
+                "cue": "O",
+                "icon": "✅",
+                "text": "Andika O — imefika"
+              }
+            ],
+            "title": "Herufi Moja Kwa Wakati"
+          }
+        },
+        {
+          "say": "Charley alipoandika G, mfumo mzima ulikwama. Ujumbe wa kwanza ukabaki kuwa LO tu.",
+          "visual": {
+            "kicker": "MFUMO ULIKWAMA",
+            "subtitle": "Ilisimama kwenye herufi G",
+            "title": "Ujumbe: LO"
+          }
+        },
+        {
+          "say": "Baada ya kama saa moja na marekebisho, neno zima la login lilifika salama.",
+          "visual": {
+            "label": "saa moja hadi marekebisho",
+            "sub": "Neno zima LOGIN hatimaye lilifika"
+          }
+        },
+        {
+          "say": "Kosa lile la herufi mbili likazaa mtandao wa dunia unaounganisha kila simu na kompyuta leo.",
+          "visual": {
+            "kicker": "KUTOKA LO HADI DUNIANI",
+            "subtitle": "Ulianza na neno lililokwama",
+            "title": "Mtandao Wa Dunia"
+          }
+        },
+        {
+          "say": "Mafanikio makubwa mara nyingi huanza na kukwama. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Mafanikio Huanza Na Kukwama"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Mwaka 1969, Charley Kline alijaribu kutuma neno LOGIN kupitia ARPANET huku akiongea na Bill Duvall kwenye simu.\nHerufi L na O zilifika, kisha mfumo ukakwama kwenye G — ujumbe wa kwanza ukawa LO.\nUmeshawahi kupata hitilafu ndogo iliyoleta jambo kubwa?",
+        "hashtags": [
+          "#historiayaintaneti",
+          "#arpanet",
+          "#historiayateknolojia",
+          "#teknolojia",
+          "#elimuyateknolojia"
+        ],
+        "hook": "Ujumbe wa kwanza wa intaneti haukumaliza kuandikwa. Nini kilitokea?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
