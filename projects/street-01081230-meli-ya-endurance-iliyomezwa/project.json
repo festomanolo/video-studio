@@ -551,3 +551,43 @@
             "focus": "s"
           },
           {
+            "cam": "wide",
+            "cue": "nifollow",
+            "do": {
+              "s": "wave"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Meli ya Endurance ilizama mwaka 1915 kwenye barafu ya Bahari ya Weddell.\nWanaume 28 walipiga kambi juu ya barafu, kisha wakasafiri kwa boti ndogo kutafuta msaada.\nUngekuwa mmoja wao, ungesubiri kisiwani au ungepanda boti?",
+    "hashtags": [
+      "#historia",
+      "#Tanzania",
+      "#Endurance",
+      "#Shackleton",
+      "#Antaktika"
+    ],
+    "hook": "Barafu ilivunja meli yao Antaktika, lakini wote 28 walirudi hai. Waliponea wapi?",
+    "ytDescription": "Mwaka 1915 meli ya Endurance ilimezwa na barafu katika Bahari ya Weddell, lakini wanaume 28 walinusurika. Tazama hadithi nyingine za historia na siri za dunia kwenye chaneli hii.",
+    "ytTags": [
+      "Endurance",
+      "Ernest Shackleton",
+      "historia ya dunia",
+      "Antaktika",
+      "siri za dunia"
+    ],
+    "ytTitle": "Meli ya Endurance Ilizama 1915, Lakini Wote 28 Walirudi Hai"
+  },
+  "style": "cinematic",
+  "theme": "slate",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street-george"
+  }
+}
