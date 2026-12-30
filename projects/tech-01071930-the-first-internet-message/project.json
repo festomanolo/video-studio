@@ -13,6 +13,7 @@
       "say": "The very first message sent over the early internet crashed mid-word.",
       "visual": {
         "bgQuery": "vintage computer",
+        "hostClip": "assets/avatar-video/gemini/tech-01071930-the-first-internet-message/hook.mp4",
         "kicker": "THE FIRST INTERNET MESSAGE",
         "title": "Crashed Mid-Word",
         "type": "title"
