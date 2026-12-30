@@ -161,3 +161,36 @@
       "say": "Ni kimondo cha chuma asilimia tisini na nikeli asilimia nane, urefu mita tatu.",
       "visual": {
         "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.8,
+              0.2
+            ],
+            "face": "rock",
+            "hold": "telescope",
+            "id": "sc",
+            "look": "scientist"
+          }
+        ],
+        "era": "africa",
+        "photo": {
+          "caption": "Picha: kimondo cha chuma cha aina hiyo hiyo (Campo del Cielo), 2024",
+          "commons": "File:Iron meteorite Campo del Cielo.jpg",
+          "cue": "chuma"
+        },
+        "props": [
+          {
+            "at": [
+              0.5,
+              0
+            ],
+            "kind": "rock",
+            "size": 1.6
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "rock"
