@@ -4307,6 +4307,8 @@
     {
       "channel": "tech",
       "date": "2027-01-09",
+      "engine": "studio",
+      "error": null,
       "facts": "MRI stands for magnetic resonance imaging, and it uses strong magnets and radio waves instead of X-rays. Much of the human body is water, and every water molecule contains hydrogen atoms whose centres act like tiny magnets. Inside the scanner, a powerful magnet lines them up, then brief radio pulses nudge them out of line. As they snap back, they send out faint radio signals that differ between tissue types, letting a computer build detailed pictures of organs, muscles and the brain. Because the magnet is always strong, metal objects must stay out of the room.",
       "format": "how it works",
       "hook": "An MRI machine turns the water inside your body into tiny compasses.",
