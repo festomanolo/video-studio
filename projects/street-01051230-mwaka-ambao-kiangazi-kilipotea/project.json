@@ -404,3 +404,44 @@
           {
             "cam": "wide"
           },
+          {
+            "cam": "close",
+            "cue": "Mazao",
+            "focus": "f1"
+          },
+          {
+            "cam": "insert",
+            "cue": "chakula",
+            "focus": "c"
+          }
+        ],
+        "time": "grey",
+        "type": "toon",
+        "weather": "rain"
+      }
+    },
+    {
+      "say": "Lakini gizani humohumo, kitu cha ajabu kilizaliwa. Karibu na Ziwa Geneva, Uswisi, mvua ilinyesha mfululizo.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "book",
+            "id": "ms",
+            "look": "woman",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Ziwa Geneva, Uswisi",
+        "photo": {
+          "caption": "Mchoro wa Mary Shelley, miaka ya 1840",
+          "commons": "File:Portrait of Mary Wollstonecraft Shelley (Bodleian).jpg",
+          "cue": "ajabu"
+        },
+        "props": [
+          {
