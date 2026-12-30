@@ -76,3 +76,6 @@
     {
       "say": "Frontier links thousands of small processors together so impossible maths becomes everyday work.",
       "visual": {
+        "type": "scene3d",
+        "preset": "cubes",
+        "kicker": "FRONTIER ARCHITECTURE",
