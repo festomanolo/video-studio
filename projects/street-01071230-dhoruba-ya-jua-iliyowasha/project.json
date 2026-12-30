@@ -77,3 +77,43 @@
           }
         ],
         "time": "night",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Waendeshaji wa telegrafu waliona cheche zikitoka mezani, na shoti zikiwapiga.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "op2",
+            "id": "op",
+            "look": "worker",
+            "mood": "scared"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.8,
+              0
+            ],
+            "face": "op",
+            "id": "op2",
+            "look": "gentleman",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.7
+            ],
+            "kind": "table"
+          },
