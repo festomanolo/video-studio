@@ -31,3 +31,19 @@
       ],
       "scheduledAt": 1798613819.87059,
       "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "On 15 April 1912, Captain Arthur Rostron pushed RMS Carpathia past normal speed through ice-filled North Atlantic waters to rescue 705 Titanic survivors. Follow for more Hidden History.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#rmscarpathia #titanic #hiddenhistory #maritimehistory #historyfacts #Shorts\n\nCredits:\nmusic \"Calm Ocean Breeze Simulation\" by ALLANZ10D (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/ALLANZ10D/sounds/235428",
+      "channel": "@the-templars",
+      "date": "2027-01-05T18:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "21:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
