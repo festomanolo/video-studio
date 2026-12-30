@@ -32,3 +32,38 @@
           }
         ],
         "label": "Milima ya Usambara",
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "extreme",
+            "focus": "k"
+          },
+          {
+            "cam": "low",
+            "cue": "alitawala",
+            "focus": "k"
+          },
+          {
+            "cam": "crane",
+            "cue": "pwani"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wageni kutoka Ulaya walipofika, hawakuamini walichokiona kwenye milima ya Usambara.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.6,
+              0.2
+            ],
+            "face": "right",
+            "hold": "book",
+            "id": "exp",
+            "look": "explorer"
+          },
