@@ -4273,6 +4273,8 @@
       "hook": "An aeroplane's black box is not actually black.",
       "id": "c0226",
       "job": "j1a2c79ad0da",
+      "makeTries": null,
+      "output": "projects/tech-01080730-how-plane-black-box/out/tech-01080730-how-plane-black-box.mp4",
       "planned": true,
       "project": "tech-01080730-how-plane-black-box",
       "slot": "07:30",
