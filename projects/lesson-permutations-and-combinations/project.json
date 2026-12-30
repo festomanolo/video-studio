@@ -59,3 +59,34 @@
     ],
     "answer": 0,
     "why": "Captain and vice captain are different jobs, so swapping the two people changes who does what."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Four friends want to run a race. Pick two friends to run.",
+   "visual": {
+    "type": "lesson",
+    "room": "class",
+    "clear": true,
+    "card": "",
+    "objects": [
+     {
+      "id": "chipA",
+      "type": "label",
+      "x": -3,
+      "y": 2.6,
+      "text": "A",
+      "style": "chip",
+      "size": 0.75,
+      "cue": "Four"
+     },
+     {
+      "id": "chipB",
+      "type": "label",
+      "x": -1,
+      "y": 2.6,
+      "text": "B",
+      "style": "chip",
+      "size": 0.75,
+      "cue": "friends"
