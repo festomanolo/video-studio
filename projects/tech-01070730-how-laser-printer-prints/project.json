@@ -112,10 +112,10 @@
     {
       "say": "Static electricity turns dust into crisp words. Follow for the magic hiding in your everyday tech.",
       "visual": {
-        "type": "outro",
-        "title": "Static Electricity, Not Wet Ink",
+        "bgQuery": "office printer",
         "cta": "Follow for the magic hiding in your everyday tech",
-        "bgQuery": "office printer"
+        "title": "Static Electricity, Not Wet Ink",
+        "type": "outro"
       }
     }
   ],
