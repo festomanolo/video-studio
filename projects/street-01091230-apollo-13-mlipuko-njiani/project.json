@@ -482,3 +482,47 @@
       "visual": {
         "cast": [
           {
+            "act": "cheer",
+            "at": [
+              -0.8,
+              0
+            ],
+            "face": "camera",
+            "id": "lovell",
+            "look": "scientist",
+            "mood": "happy",
+            "outfit": {
+              "top": "#e6ebf2"
+            }
+          },
+          {
+            "act": "wave",
+            "at": [
+              0,
+              0.2
+            ],
+            "face": "camera",
+            "id": "swigert",
+            "look": "scientist",
+            "mood": "happy",
+            "outfit": {
+              "top": "#e6ebf2"
+            }
+          },
+          {
+            "act": "cheer",
+            "at": [
+              0.8,
+              0
+            ],
+            "face": "camera",
+            "id": "haise",
+            "look": "scientist",
+            "mood": "happy",
+            "outfit": {
+              "top": "#e6ebf2"
+            }
+          }
+        ],
+        "era": "modern",
+        "label": "17 Aprili 1970",
