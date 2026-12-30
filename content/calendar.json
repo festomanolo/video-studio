@@ -4235,6 +4235,8 @@
       "output": "projects/tech-01070730-how-laser-printer-prints/out/tech-01070730-how-laser-printer-prints.mp4",
       "planned": true,
       "project": "tech-01070730-how-laser-printer-prints",
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How a laser printer prints with static electricity"
