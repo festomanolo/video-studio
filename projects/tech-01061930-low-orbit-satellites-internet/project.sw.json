@@ -145,3 +145,15 @@
       "#maajabuyateknolojia",
       "#elimu"
     ],
+    "hook": "Kusogeza satelaiti karibu na Dunia kumebadilisha kasi ya intaneti ya angani. Kwa nini?"
+  },
+  "style": "tech",
+  "theme": "ocean",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "timesteps": 10
+  }
+}
