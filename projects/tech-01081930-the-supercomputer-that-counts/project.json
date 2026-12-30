@@ -12,8 +12,9 @@
     {
       "say": "One machine can do a billion billion calculations in a single second.",
       "visual": {
-        "type": "title",
+        "bgQuery": "supercomputer server room",
         "kicker": "MIND-BLOWING SCALE",
+        "subtitle": "How fast can one computer go?",
         "title": "A Billion Billion Per Second",
         "subtitle": "How fast can one computer go?",
         "bgQuery": "supercomputer server room"
