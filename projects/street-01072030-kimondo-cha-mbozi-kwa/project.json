@@ -128,3 +128,36 @@
         "era": "africa",
         "label": "Mbozi, 1930",
         "props": [
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "kind": "rock",
+            "size": 1.5
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "Wageni",
+            "focus": "o"
+          },
+          {
+            "cam": "medium",
+            "cue": "wenyeji",
+            "focus": "e"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Ni kimondo cha chuma asilimia tisini na nikeli asilimia nane, urefu mita tatu.",
+      "visual": {
+        "cast": [
