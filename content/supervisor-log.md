@@ -69,3 +69,9 @@
 - **healthy**: Calendar production has 0 failed items, 197 `ready`, 2 actively `making` (`c0226` and `c0240`, both for `2027-01-08`), and 59 `planned`.
 - **healthy**: `/Volumes/MacX` has `8.9Gi` free (`173Gi` / `182Gi`, 96% used), above the 8 GB threshold, though down from `9.8Gi` at `13:06` and close to the limit as production continues.
 - **needs a human**: One `planned` item in [calendar.json](file:///Volumes/MacX/projects/video-studio/content/calendar.json#L1358-L1376) is dated before today (`2026-12-30`): `c0070` (`2026-12-12`, "Why dark mode saves battery on some phones", `tries: 1`), still queued behind upcoming slots — trigger it manually in the GUI or mark it `skipped`.
+
+## 2026-12-31 01:04
+- **healthy**: AutoPost is reachable (`keyConfigured: true`, 0 recent errors, 85 scheduled ahead) and every entry in `publish` has status `done` with no errors.
+- **healthy**: Calendar production has 0 failed items, 203 `ready`, 1 actively `making` (`c0228`, `2027-01-09`), and 54 `planned`.
+- **needs a human**: `/Volumes/MacX` is down to `7.8Gi` free (`174Gi` / `182Gi`, 96% used), which is under the 8 GB threshold — free up disk space (e.g., clean old renders or `.cache/`).
+- **needs a human**: One `planned` item in [calendar.json](file:///Volumes/MacX/projects/video-studio/content/calendar.json#L1358-L1376) is dated before today (`2026-12-31`): `c0070` (`2026-12-12`, "Why dark mode saves battery on some phones", `tries: 1`), still queued behind upcoming slots — trigger it manually in the GUI or mark it `skipped`.
