@@ -274,3 +274,43 @@
             "cue": "barafu"
           }
         ],
+        "time": "night",
+        "type": "toon",
+        "weather": "snow"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo walipopata matumaini. Aprili 1916, boti ndogo ziliwafikisha Kisiwa cha Elephant.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.5,
+              0.2
+            ],
+            "face": "right",
+            "id": "e1",
+            "look": "explorer",
+            "mood": "happy"
+          },
+          {
+            "act": "cheer",
+            "at": [
+              0.6,
+              0.2
+            ],
+            "face": "right",
+            "id": "s1",
+            "look": "sailor",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Kisiwa cha Elephant, 1916",
+        "props": [
+          {
+            "at": [
+              1.2,
+              -1.0
+            ],
