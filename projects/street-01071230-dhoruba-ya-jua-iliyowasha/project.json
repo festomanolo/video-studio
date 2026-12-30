@@ -475,3 +475,43 @@
             "focus": "gears"
           },
           {
+            "cam": "close",
+            "cue": "betri",
+            "focus": "op"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wanasayansi wanaonya dhoruba kama hiyo leo inaweza kuharibu gridi za umeme na setilaiti.",
+      "visual": {
+        "era": "modern",
+        "label": "Leo",
+        "props": [
+          {
+            "at": [
+              0.6,
+              -0.5
+            ],
+            "kind": "rocket"
+          },
+          {
+            "at": [
+              -0.8,
+              -1.2
+            ],
+            "kind": "planet"
+          }
+        ],
+        "set": "city",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "low",
+            "cue": "gridi"
+          },
+          {
