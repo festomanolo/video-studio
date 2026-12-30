@@ -115,7 +115,7 @@
    "visual": {
     "type": "lesson",
     "do": [
-     { "cue": "Break", "set": { "broken": 1 }, "over": 0.3, "sfx": "switch", "pulse": ["bulb1", "bulb2"] },
+     { "cue": "Break", "set": { "broken": 1 }, "over": 0.3, "sfx": "switch", "pulse": ["bulb1", "bulb2"], "hide": ["lv1", "lv2", "curA", "curB", "curC"] },
      { "cue": "dark", "set": { "me.mood": "wow" }, "pulse": ["me"], "card": "one break = both dark" }
     ],
     "objects": [
