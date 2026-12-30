@@ -4691,6 +4691,8 @@
     {
       "channel": "street",
       "date": "2027-01-07",
+      "engine": "studio",
+      "error": null,
       "facts": "On 1 September 1859 British astronomer Richard Carrington saw a bright flare on the Sun. A day later a huge geomagnetic storm hit Earth. Auroras (the northern lights) were seen as far south as the Caribbean. Telegraph systems failed in Europe and North America; operators reported sparks and shocks, and some sent messages with their batteries disconnected. Scientists warn that a similar storm today could harm power grids and satellites.",
       "format": "siri za dunia",
       "hook": "Siku moja anga liliwasha nyaya bila betri yoyote.",
