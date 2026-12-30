@@ -4849,6 +4849,8 @@
     {
       "channel": "street",
       "date": "2027-01-09",
+      "engine": "studio",
+      "error": null,
       "facts": "Hidden History: Apollo 13. Facts: launched on 11 April 1970 with astronauts Jim Lovell, Jack Swigert and Fred Haise; on 13 April 1970, an oxygen tank in the service module exploded on the way to the Moon; Swigert reported 'Houston, we've had a problem' (the popular version 'Houston, we have a problem' comes from the 1995 film); the Moon landing was cancelled; the crew used the lunar module, built for two people, as a lifeboat for three; engineers on the ground worked out how to fit square air filters into round holders using things on board, like tape and plastic; the spacecraft swung around the Moon and returned, splashing down safely in the Pacific Ocean on 17 April 1970. Tone: calm documentary narrator, myth-versus-fact on the famous quote, closing question about teamwork under pressure.",
       "format": "siri za dunia",
       "hook": "Chombo chao kililipuka angani, wote watatu walirudi salama.",
