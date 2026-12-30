@@ -394,3 +394,47 @@
         ],
         "time": "night",
         "type": "toon"
+      }
+    },
+    {
+      "say": "Wachache wanajua: walitumia tepu na plastiki kuingiza kichujio cha mraba kwenye tundu la duara.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.8,
+              0
+            ],
+            "face": "meza",
+            "id": "eng1",
+            "look": "scientist",
+            "mood": "calm"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.8,
+              0
+            ],
+            "face": "meza",
+            "id": "eng2",
+            "look": "worker",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Siri ya Kuokoa Hewa",
+        "photo": {
+          "caption": "Picha: kifaa cha hewa ndani ya Apollo 13, 1970",
+          "commons": "File:Apollo 13 LM with Mailbox.jpg",
+          "cue": "kichujio"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              0.2
+            ],
+            "id": "meza",
+            "kind": "table"
