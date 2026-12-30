@@ -306,3 +306,33 @@
     "type": "lesson",
     "do": [
      {
+      "cue": "races",
+      "pulse": [
+       "chipA",
+       "chipC"
+      ]
+     },
+     {
+      "cue": "permutation",
+      "card": "[deepamber:permutation] = order matters",
+      "pulse": [
+       "me"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Four can go first. Three are left for second. Four times three is twelve.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     {
+      "cue": "Four",
+      "set": {
+       "chipB.opacity": 1,
+       "chipD.opacity": 1
+      },
+      "over": 0,
+      "card": "4",
+      "pulse": [
