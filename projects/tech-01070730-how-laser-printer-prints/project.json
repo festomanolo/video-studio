@@ -4,19 +4,10 @@
   "fps": 30,
   "id": "tech-01070730-how-laser-printer-prints",
   "mode": "explainer",
-  "format": "vertical",
-  "fps": 30,
-  "theme": "blueprint",
-  "style": "tech",
-  "voice": {
-    "clone": "fast",
-    "timesteps": 10
-  },
   "music": {
     "query": "ambient tech pulse",
     "volume": 0.08
   },
-  "caption": "A laser printer melts dry powder onto paper using static electricity. #laserprinter #staticelectricity #howitworks #everydaytech",
   "scenes": [
     {
       "say": "A laser printer does not spray wet ink. It melts powder onto paper.",
