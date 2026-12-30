@@ -4252,6 +4252,8 @@
       "hook": "The very first message sent over the early internet crashed mid-word.",
       "id": "c0225",
       "job": "j1a2c700c8f5",
+      "makeTries": null,
+      "output": "projects/tech-01071930-the-first-internet-message/out/tech-01071930-the-first-internet-message.mp4",
       "planned": true,
       "project": "tech-01071930-the-first-internet-message",
       "slot": "19:30",
