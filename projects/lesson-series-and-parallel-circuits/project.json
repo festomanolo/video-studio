@@ -89,3 +89,18 @@
     ],
     "objects": [
      { "id": "bulb2", "type": "prop", "kind": "bulb", "x": 1.3, "y": 2, "size": 1.1, "z": 1, "cue": "second", "level": "if(broken==1,0,1/n)" }
+    ]
+   }
+  },
+  {
+   "say": "Both bulbs glow dimmer: the push splits, three volts each. But the current stays the same, two amps, all the way round.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "dimmer", "pulse": ["bulb1", "bulb2"] },
+     { "cue": "splits", "card": "[amber:3V] + [amber:3V] = [amber:6V]" },
+     { "cue": "round", "card": "[teal:2A] everywhere" }
+    ],
+    "objects": [
+     { "id": "lv1", "type": "label", "x": -0.7, "y": 1.3, "text": "3V", "color": "amber", "size": 0.5, "cue": "volts" },
+     { "id": "lv2", "type": "label", "x": 1.3, "y": 1.3, "text": "3V", "color": "amber", "size": 0.5, "cue": "volts" },
