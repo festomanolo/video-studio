@@ -63,13 +63,14 @@
             "sub": "massive power"
           }
         ],
-        "bgQuery": "rowing crew oars water"
+        "title": "Pulling Together",
+        "type": "diagram"
       }
     },
     {
       "say": "Frontier links thousands of small processors together so impossible maths becomes everyday work.",
       "visual": {
-        "type": "scene3d",
+        "kicker": "FRONTIER ARCHITECTURE",
         "preset": "cubes",
         "kicker": "FRONTIER ARCHITECTURE",
         "title": "Thousands of Small Processors",
