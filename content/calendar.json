@@ -4168,6 +4168,8 @@
       "hook": "Scientists still fire lasers at mirrors astronauts left on the Moon.",
       "id": "c0221",
       "job": "j1a2c50f414b",
+      "makeTries": null,
+      "output": "projects/tech-01051930-the-mirrors-on-the/out/tech-01051930-the-mirrors-on-the.mp4",
       "planned": true,
       "project": "tech-01051930-the-mirrors-on-the",
       "slot": "19:30",
