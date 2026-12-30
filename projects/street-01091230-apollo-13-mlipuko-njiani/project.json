@@ -306,3 +306,47 @@
             "cam": "close",
             "cue": "1995",
             "focus": "eng2"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo hatari ilipoanza: kutua Mwezini kukafutwa, wakabaki na chombo cha watu wawili.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "haise",
+            "id": "lovell",
+            "look": "scientist",
+            "mood": "sad",
+            "outfit": {
+              "top": "#e6ebf2"
+            }
+          },
+          {
+            "act": "look",
+            "at": [
+              0,
+              0.3
+            ],
+            "face": "lovell",
+            "id": "swigert",
+            "look": "scientist",
+            "mood": "scared",
+            "outfit": {
+              "top": "#e6ebf2"
+            }
+          },
+          {
+            "act": "sit",
+            "at": [
+              0.7,
+              0
+            ],
