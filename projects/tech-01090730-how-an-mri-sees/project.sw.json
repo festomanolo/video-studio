@@ -104,3 +104,57 @@
           {
             "cue": "misuli",
             "icon": "💪",
+            "text": "Picha kali za misuli"
+          },
+          {
+            "cue": "ubongo",
+            "icon": "🧠",
+            "text": "Picha safi za ubongo"
+          }
+        ],
+        "title": "Picha Wazi Za Ndani",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kwa sababu sumaku hiyo ina nguvu muda wote, vitu vya chuma haviruhusiwi kuingia chumbani.",
+      "visual": {
+        "bgQuery": "MRI warning sign",
+        "imageQuery": "MRI scanner room",
+        "label": "USALAMA KWANZA",
+        "text": "Sumaku huwa kali muda wote: chuma hakiruhusiwi ndani ya chumba.",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Mawimbi yasiyoonekana yanaweza kuchora mwili mzima. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "medical technology",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Mawimbi Yasiyoonekana, Picha Wazi",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Sumaku kali hupanga maji ya mwili wako mstari mmoja, kisha mawimbi ya redio huyasukuma.\nYanaporudi, kompyuta hugeuza ishara hizo hafifu kuwa picha wazi za ndani.\nUmewahi kujiuliza chumba cha MRI kikoje kwa ndani?",
+    "hashtags": [
+      "#MRI",
+      "#teknolojia",
+      "#sayansi",
+      "#afya",
+      "#elimu"
+    ],
+    "hook": "MRI hugeuza maji yaliyo mwilini mwako kuwa kama dira ndogo. Inachoraje picha?"
+  },
+  "style": "tech",
+  "theme": "ocean",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
