@@ -4189,6 +4189,8 @@
       "hook": "Inside many smoke alarms, a tiny light beam is trying to miss a sensor.",
       "id": "c0222",
       "job": "j1a2c5abeaf8",
+      "makeTries": null,
+      "output": "projects/tech-01060730-how-smoke-detector-spots/out/tech-01060730-how-smoke-detector-spots.mp4",
       "planned": true,
       "project": "tech-01060730-how-smoke-detector-spots",
       "slot": "07:30",
