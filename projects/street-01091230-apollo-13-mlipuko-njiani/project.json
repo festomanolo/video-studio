@@ -130,3 +130,47 @@
             "at": [
               0,
               -2.2
+            ],
+            "id": "roketi",
+            "kind": "rocket"
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "wide",
+            "cue": "Safari"
+          },
+          {
+            "cam": "medium",
+            "cue": "11",
+            "focus": "c2"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Jim Lovell, Jack Swigert na Fred Haise walipokuwa njiani, tangi la oksijeni lililipuka.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.9,
+              0
+            ],
+            "face": "swigert",
+            "id": "lovell",
+            "look": "scientist",
+            "mood": "calm",
+            "outfit": {
+              "top": "#e6ebf2"
+            }
+          },
+          {
+            "act": "scared",
