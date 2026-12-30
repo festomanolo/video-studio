@@ -174,3 +174,7 @@
             "title": "Kuvuta Pamoja",
             "nodes": [
               {
+                "id": "crew",
+                "cue": "timu",
+                "label": "Timu Moja",
+                "sub": "ikifanya kazi pamoja"
