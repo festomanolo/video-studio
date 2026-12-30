@@ -32,3 +32,14 @@
       "say": "Kutoka mbali huko, mawimbi ya redio huchukua muda unaoonekana kufika na kurudi.",
       "visual": {
         "bgQuery": "radio dish antenna",
+        "items": [
+          {
+            "cue": "mbali",
+            "icon": "📡",
+            "text": "Safari ndefu ya mawimbi"
+          },
+          {
+            "cue": "muda",
+            "icon": "⏳",
+            "text": "Kuchelewa kunakoonekana"
+          },
