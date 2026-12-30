@@ -96,3 +96,17 @@
    "say": "Now watch them spread. The empty side gains three. The crowded side still has five.",
    "visual": {
     "type": "lesson",
+    "do": [
+     { "cue": "watch", "set": { "s": 0.75 }, "until": "five", "ease": "out" },
+     { "cue": "gains", "pulse": ["nr"] },
+     { "cue": "five", "pulse": ["nl"], "card": "5 and 3" }
+    ]
+   }
+  },
+  {
+   "say": "This spreading is called diffusion. It moves particles from crowded places to empty ones.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "diffusion", "card": "[deepteal:diffusion]", "sfx": "chime" },
+     { "cue": "crowded", "card": "crowded \u2192 empty" },
