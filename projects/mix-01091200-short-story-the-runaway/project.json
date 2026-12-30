@@ -36,3 +36,11 @@
     },
     {
       "hold": 0.4,
+      "say": "Every dip made it fear ending up torn in a cold puddle.",
+      "visual": {
+        "bgQuery": "rain puddle",
+        "imageQuery": "rain puddle",
+        "label": "ONE MISTAKE AWAY",
+        "text": "Afraid of ending up torn in a puddle below.",
+        "type": "fact"
+      }
