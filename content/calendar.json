@@ -4147,6 +4147,7 @@
       "id": "c0220",
       "job": "j1a2c4b8a9fc",
       "planned": true,
+      "project": "tech-01050730-how-search-engine-answers",
       "slot": "07:30",
       "status": "planned",
       "topic": "How a search engine answers in a fraction of a second"
