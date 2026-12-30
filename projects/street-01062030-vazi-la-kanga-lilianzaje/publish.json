@@ -8,5 +8,28 @@
   "nextAttempt": 0,
   "publishedAt": 1798629178.082307,
   "queuedAt": 1798629004.113965,
-  "status": "pending"
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Vazi maarufu la Afrika lilianza kwa leso sita tu zilizoshonwa pamoja 😳\n\nKatika miaka ya 1850 na 1860, wanawake wa pwani ya Afrika Mashariki waliunganisha leso sita na kuunda vazi la kanga. Baadaye likaongezwa pindo, mji na methali za Kiswahili. Je, kanga huvutia zaidi kwa rangi zake au kwa methali zake?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#historia #Tanzania #kanga #Zanzibar #AfrikaMashariki\n\nCredits:\nmusic \"Ceramic_Djembe_Jamming_Small_Room.wav\" by RutgerMuller (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/RutgerMuller/sounds/365260\nimage \"Stone Town, Zanzibar (1)\" by Paul Brockmeyer from Chicago, USA (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Stone_Town,_Zanzibar_(1).jpg\nimage \"Kangas drying in Zanzibar\" by Flickr user Lall (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Kangas_drying_in_Zanzibar.jpg\nimage \"Numida meleagris -Serengeti National Park, Tanzania-8 (1)\" by Bob (CC BY 3.0, https://creativecommons.org/licenses/by/3.0) https://commons.wikimedia.org/wiki/File:Numida_meleagris_-Serengeti_National_Park,_Tanzania-8_(1).jpg\nimage \"KangaSiyu1\" by Petr Berka (Petrberka) (Public domain) https://commons.wikimedia.org/wiki/File:KangaSiyu1.jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-06T17:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "20:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmya1de8900109kj0w98s2297"
+        }
+      ],
+      "scheduledAt": 1798629178.082255,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
 }
