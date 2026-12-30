@@ -71,3 +71,39 @@
     },
     {
       "say": "Leo vazi hili linavaliwa kila kona ya Afrika Mashariki, lakini asili yake inashangaza.",
+      "visual": {
+        "cast": [
+          {
+            "act": "wave",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "ch",
+            "id": "ma",
+            "look": "mama",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "ma",
+            "id": "ch",
+            "look": "chiefess",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 28,
+          "mood": "happy"
+        },
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
