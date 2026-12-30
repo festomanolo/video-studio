@@ -334,3 +334,51 @@
             "look": "msimulizi",
             "mood": "scared"
           }
+        ],
+        "era": "africa",
+        "label": "Vyumba 10, kimoja tu wazi",
+        "props": [
+          {
+            "at": [
+              -0.8,
+              0.3
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              0.7,
+              0.4
+            ],
+            "id": "cnd",
+            "kind": "candles"
+          }
+        ],
+        "set": "cave",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "s"
+          },
+          {
+            "cam": "insert",
+            "cue": "kumi",
+            "focus": "cnd"
+          },
+          {
+            "cam": "extreme",
+            "cue": "moja",
+            "focus": "s"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Kwa vizazi vingi, Wadigo, Wasegeju, Wabondei na Wasambaa waliheshimu vyumba vyake kama mahali patakatifu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "pray",
+            "at": [
