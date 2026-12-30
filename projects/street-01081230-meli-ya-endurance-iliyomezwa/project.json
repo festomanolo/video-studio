@@ -314,3 +314,42 @@
               1.2,
               -1.0
             ],
+            "kind": "rock"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "track",
+            "focus": "e1"
+          },
+          {
+            "cam": "close",
+            "cue": "Aprili",
+            "focus": "s1"
+          },
+          {
+            "cam": "wide",
+            "cue": "Elephant"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Shackleton na watano walisafiri kilomita 1,300 kwa boti ya James Caird hadi South Georgia.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.5,
+              0
+            ],
+            "face": "right",
+            "hold": "lantern",
+            "id": "sh",
+            "look": "captain",
+            "mood": "calm"
+          },
