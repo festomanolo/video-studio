@@ -226,3 +226,118 @@
         "type": "toon"
       }
     },
+    {
+      "say": "That relay cut coast-to-coast mail delivery down to about 10 days.",
+      "visual": {
+        "cast": [
+          {
+            "act": "run",
+            "at": [
+              -0.7,
+              0.1
+            ],
+            "hold": "bag",
+            "id": "rider",
+            "look": "man",
+            "mood": "happy",
+            "to": [
+              0.1,
+              0.1
+            ]
+          },
+          {
+            "act": "cheer",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "rider",
+            "id": "clerk",
+            "look": "woman",
+            "mood": "happy"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 20,
+          "mood": "happy"
+        },
+        "era": "modern",
+        "label": "About 10 days",
+        "props": [
+          {
+            "at": [
+              0.65,
+              -0.6
+            ],
+            "id": "table2",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.65,
+              -0.6
+            ],
+            "id": "mail",
+            "kind": "letter",
+            "y": 0.85
+          }
+        ],
+        "set": "camp",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "insert",
+            "cue": "mail",
+            "focus": "mail"
+          },
+          {
+            "cam": "close",
+            "cue": "10",
+            "do": {
+              "rider": "give"
+            },
+            "focus": "clerk"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Yet the venture lost money, and a transcontinental telegraph line soon connected both coasts.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "hold": "coin",
+            "id": "owner",
+            "look": "gentleman",
+            "mood": "sad"
+          },
+          {
+            "act": "work",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "owner",
+            "hold": "hammer",
+            "id": "builder",
+            "look": "worker",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "The telegraph arrives",
+        "props": [
+          {
+            "at": [
+              0.9,
+              -1.0
