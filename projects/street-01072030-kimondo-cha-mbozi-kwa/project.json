@@ -30,3 +30,36 @@
             "size": 1.6
           }
         ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "rock",
+            "shake": true
+          },
+          {
+            "cam": "push",
+            "cue": "hapa",
+            "focus": "rock"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Kwenye mteremko wa kilima cha Marengi, Mbozi mkoani Songwe, kuna jiwe kubwa la ajabu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.7,
+              0.2
+            ],
+            "face": "rock",
+            "id": "e",
+            "look": "elder"
+          }
+        ],
+        "era": "africa",
