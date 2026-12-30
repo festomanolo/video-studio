@@ -438,3 +438,47 @@
             ],
             "id": "meza",
             "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              0.2
+            ],
+            "id": "kifaa",
+            "kind": "gears",
+            "y": 0.85
+          },
+          {
+            "at": [
+              -1.4,
+              -1.0
+            ],
+            "kind": "books"
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "eng1"
+          },
+          {
+            "cam": "insert",
+            "cue": "kuingiza",
+            "focus": "kifaa"
+          },
+          {
+            "cam": "close",
+            "cue": "duara",
+            "focus": "eng2"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wakazunguka Mwezi na kugeuka. Tarehe 17 Aprili 1970, wote watatu wakatua salama Bahari ya Pasifiki.",
+      "visual": {
+        "cast": [
+          {
