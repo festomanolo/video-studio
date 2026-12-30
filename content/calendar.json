@@ -4485,6 +4485,8 @@
     {
       "channel": "street",
       "date": "2027-01-04",
+      "engine": "studio",
+      "error": null,
       "facts": "Kimweri ye Nyumbai, also called Simba Mwene (Lion King), was the most powerful king of the Shambaa Kingdom in the Usambara Mountains of northeastern Tanzania. He belonged to the Kilindi dynasty founded in the 18th century by the hunter Mbegha, and ruled from roughly 1815 to 1862 from his hilltop capital at Vuga. Under his rule, the kingdom stretched from the Usambara highlands down to the Pangani valley and connected with coastal trade routes. In 1848, German missionary and explorer Johann Ludwig Krapf visited Vuga, met Kimweri face to face, and recorded the kingdom's organised governance and farming. After Kimweri died in 1862, succession struggles weakened the kingdom.",
       "format": "machifu",
       "hook": "Mfalme huyu alitawala milima yote hadi pwani.",
