@@ -350,3 +350,47 @@
               0.7,
               0
             ],
+            "face": "lovell",
+            "id": "haise",
+            "look": "scientist",
+            "mood": "sad",
+            "outfit": {
+              "top": "#e6ebf2"
+            }
+          }
+        ],
+        "era": "modern",
+        "label": "Chombo cha Watu Wawili",
+        "photo": {
+          "caption": "Picha: chombo cha kutua Mwezini, Apollo 13, 1970",
+          "commons": "File:Apollo 13 Lunar Module after separation from CSM (AS13-59-8562).jpg",
+          "cue": "chombo"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -2.0
+            ],
+            "id": "mwezi",
+            "kind": "planet"
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "Mwezini",
+            "focus": "mwezi"
+          },
+          {
+            "cam": "close",
+            "cue": "wawili",
+            "focus": "lovell"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
