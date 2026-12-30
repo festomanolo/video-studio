@@ -262,3 +262,47 @@
           },
           {
             "act": "think",
+            "at": [
+              0.8,
+              0
+            ],
+            "face": "eng1",
+            "id": "eng2",
+            "look": "scientist",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Kauli ya Kweli vs Filamu",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "id": "kompyuta",
+            "kind": "computer"
+          },
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "kind": "table"
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "eng1"
+          },
+          {
+            "cam": "insert",
+            "cue": "Houston",
+            "focus": "kompyuta"
+          },
+          {
+            "cam": "close",
+            "cue": "1995",
+            "focus": "eng2"
