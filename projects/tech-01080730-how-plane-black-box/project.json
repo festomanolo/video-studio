@@ -13,6 +13,7 @@
       "say": "An aeroplane's black box is not actually black.",
       "visual": {
         "bgQuery": "commercial airplane wing",
+        "hostClip": "assets/avatar-video/gemini/tech-01080730-how-plane-black-box/hook.mp4",
         "kicker": "FLIGHT RECORDERS",
         "subtitle": "How crash data survives the worst",
         "title": "Not Actually Black",
