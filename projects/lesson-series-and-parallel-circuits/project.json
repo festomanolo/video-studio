@@ -13,3 +13,18 @@
  },
  "voice": {
   "engine": "kokoro",
+  "speaker": "af_heart",
+  "sentenceGap": 0.35
+ },
+ "caption": "Two bulbs, two circuits: one path shares the push, many paths share the current.",
+ "lesson": {
+  "title": "Series vs parallel: one path or many?",
+  "cover": 30,
+  "subject": "Physics",
+  "level": "Form 2",
+  "topic": "Series and parallel circuits",
+  "summary": "Two bulbs, two circuits: one path shares the push, many paths share the current.",
+  "facts": [
+   "3+3 == 6",
+   "2+2 == 4",
+   "6/2 == 3",
