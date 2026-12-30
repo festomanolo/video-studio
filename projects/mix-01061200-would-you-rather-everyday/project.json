@@ -20,3 +20,15 @@
         "bgQuery": "acoustic guitar",
         "emoji": "🤯",
         "text": "EVERY LANGUAGE OR EVERY INSTRUMENT?",
+        "type": "hook"
+      }
+    },
+    {
+      "hold": 1.5,
+      "say": "Speak every language at full volume, or play any instrument only when completely alone?",
+      "visual": {
+        "a": "Speak every language, never whisper",
+        "aPct": 62,
+        "b": "Play any instrument, only alone",
+        "type": "wyr"
+      }
