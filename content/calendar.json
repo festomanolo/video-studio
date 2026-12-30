@@ -4160,6 +4160,8 @@
     {
       "channel": "tech",
       "date": "2027-01-05",
+      "engine": "studio",
+      "error": null,
       "facts": "During Apollo 11 in July 1969, and later Apollo 14 and 15, astronauts placed special mirror panels called retroreflectors on the Moon; Soviet uncrewed rovers carried reflectors too. Observatories on Earth fire laser pulses at them, and the round trip takes about 2.5 seconds. Out of trillions of light particles sent in a pulse, only a handful bounce back to the telescope. By timing that trip over decades, scientists measured that the Moon is slowly moving away from Earth by about 3.8 centimetres every year. Inspiring idea: careful tools built well can keep teaching us for generations.",
       "format": "mind-blowing scale",
       "hook": "Scientists still fire lasers at mirrors astronauts left on the Moon.",
