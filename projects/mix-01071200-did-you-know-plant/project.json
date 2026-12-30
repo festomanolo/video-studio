@@ -171,3 +171,61 @@
             ],
             "face": "hiker",
             "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "props": [
+          {
+            "at": [
+              0,
+              -1.6
+            ],
+            "id": "tall",
+            "kind": "tree",
+            "size": 1.7
+          }
+        ],
+        "set": "forest",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "low",
+            "cue": "shoot",
+            "focus": "tall"
+          },
+          {
+            "cam": "close",
+            "cue": "every",
+            "do": {
+              "hiker": "scared"
+            },
+            "focus": "hiker",
+            "mood": {
+              "hiker": "scared"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Speed is one extreme, while another tree survives by outlasting whole human civilisations.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.9,
+              0.2
+            ],
+            "hold": "lantern",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm",
+            "to": [
+              -0.4,
