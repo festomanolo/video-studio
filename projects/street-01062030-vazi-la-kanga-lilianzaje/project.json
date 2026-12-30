@@ -1,0 +1,36 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01062030-vazi-la-kanga-lilianzaje",
+  "mode": "trend",
+  "music": {
+    "query": "id:599edeaf-0e13-4d0b-aa5d-f2dd0293c2d9",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Vazi maarufu la Afrika lilianza kwa leso sita.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              0,
+              0
+            ],
+            "id": "ma",
+            "look": "mama",
+            "mood": "happy"
+          }
+        ],
+        "label": "Pwani ya Afrika Mashariki",
+        "props": [
+          {
+            "at": [
