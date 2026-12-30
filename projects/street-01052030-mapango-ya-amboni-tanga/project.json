@@ -190,3 +190,51 @@
     },
     {
       "say": "Turudi nyuma, mwaka 1892. Kampuni ya mkonge ya Amboni Limited ilinunua ardhi hii.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "right",
+            "hold": "scroll",
+            "id": "o",
+            "look": "officer"
+          },
+          {
+            "act": "work",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "o",
+            "id": "mk",
+            "look": "mkulima"
+          }
+        ],
+        "crowd": {
+          "act": "work",
+          "count": 18,
+          "look": "mkulima"
+        },
+        "era": "africa",
+        "label": "Amboni, 1892",
+        "props": [
+          {
+            "at": [
+              -1.1,
+              -0.8
+            ],
+            "kind": "rock"
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "1892",
