@@ -4330,6 +4330,8 @@
     {
       "channel": "mix",
       "date": "2027-01-05",
+      "engine": "studio",
+      "error": null,
       "facts": "Five multiple-choice questions, each with three distinct options and exactly one correct answer, and all five answers different. Q1: In which country was paper first invented during the Han dynasty? Options: China (correct), Egypt, Greece. Q2: In which country did doctor René Laennec invent the stethoscope in 1816? Options: France (correct), Spain, Sweden. Q3: In which country did Alessandro Volta build the first electric battery in 1800? Options: Italy (correct), Brazil, Norway. Q4: In which country were Lego bricks created? Options: Denmark (correct), Canada, Ireland. Q5: In which country was the QR code invented in 1994? Options: Japan (correct), Mexico, Turkey.",
       "format": "quiz",
       "hook": "Five everyday inventions. Can you match every one to its home country?",
