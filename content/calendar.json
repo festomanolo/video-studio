@@ -4193,6 +4193,8 @@
       "output": "projects/tech-01060730-how-smoke-detector-spots/out/tech-01060730-how-smoke-detector-spots.mp4",
       "planned": true,
       "project": "tech-01060730-how-smoke-detector-spots",
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How a smoke detector spots smoke in the dark"
