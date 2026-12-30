@@ -167,9 +167,9 @@
         {
           "say": "Fikiria timu kubwa ya wapiga makasia, ambapo kila kasia linavuta upande mmoja.",
           "visual": {
-            "title": "Kuvuta Pamoja",
             "nodes": [
               {
+                "cue": "timu",
                 "id": "crew",
                 "cue": "timu",
                 "label": "Timu Moja",
