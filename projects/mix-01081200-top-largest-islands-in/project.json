@@ -69,3 +69,15 @@
     {
       "hold": 0.5,
       "say": "At number two, New Guinea splits between Indonesia and Papua New Guinea, about 786,000 square kilometres.",
+      "visual": {
+        "bgQuery": "new guinea jungle",
+        "imageQuery": "new guinea jungle",
+        "rank": 2,
+        "title": "New Guinea",
+        "type": "list"
+      }
+    },
+    {
+      "hold": 0.6,
+      "say": "And topping the list, Greenland is an autonomous territory of Denmark, at about 2,166,000 square kilometres.",
+      "visual": {
