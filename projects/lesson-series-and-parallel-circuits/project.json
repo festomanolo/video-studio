@@ -179,7 +179,7 @@
      { "cue": "stop", "pulse": ["bulb3", "bulb4"] }
     ],
     "objects": [
-     { "id": "gap2", "type": "label", "x": -0.9, "y": 1.5, "text": "X", "color": "coral", "size": 0.6, "cue": "Break" }
+     { "id": "gap2", "type": "label", "x": 0, "y": 1.5, "text": "X", "color": "coral", "size": 0.6, "cue": "Break" }
     ]
    }
   },
