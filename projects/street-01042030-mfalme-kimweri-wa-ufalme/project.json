@@ -67,3 +67,38 @@
             "id": "exp",
             "look": "explorer"
           },
+          {
+            "act": "point",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "exp",
+            "id": "e",
+            "look": "elder"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 20,
+          "mood": "calm"
+        },
+        "label": "Usambara, Tanzania",
+        "photo": {
+          "caption": "Picha: Milima ya Usambara Magharibi, Tanzania",
+          "commons": "File:Western Usambara.jpg",
+          "cue": "Usambara"
+        },
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "hawakuamini",
+            "focus": "exp"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
