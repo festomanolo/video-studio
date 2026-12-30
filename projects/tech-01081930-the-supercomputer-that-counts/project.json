@@ -47,3 +47,6 @@
     },
     {
       "say": "Picture a giant rowing crew, where every single oar pulls in the same direction.",
+      "visual": {
+        "type": "diagram",
+        "title": "Pulling Together",
