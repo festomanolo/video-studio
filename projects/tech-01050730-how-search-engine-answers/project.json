@@ -13,6 +13,7 @@
       "say": "A search engine does not search the live internet when you press enter.",
       "visual": {
         "bgQuery": "keyboard enter key",
+        "hostClip": "assets/avatar-video/gemini/tech-01050730-how-search-engine-answers/hook.mp4",
         "kicker": "HOW IT WORKS",
         "title": "It Does Not Search Live",
         "type": "title"
