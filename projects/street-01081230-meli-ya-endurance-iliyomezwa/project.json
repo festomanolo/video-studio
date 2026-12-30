@@ -235,3 +235,42 @@
           "count": 26,
           "look": "polar",
           "mood": "sad"
+        },
+        "era": "modern",
+        "label": "Wanaume 28",
+        "photo": {
+          "caption": "Picha: Endurance ikizama, Novemba 1915",
+          "commons": "File:Endurance Final Sinking.jpg",
+          "cue": "meli"
+        },
+        "props": [
+          {
+            "at": [
+              -0.9,
+              -1.0
+            ],
+            "kind": "tent"
+          },
+          {
+            "at": [
+              0,
+              -0.5
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "camp",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "medium",
+            "cue": "kambi",
+            "focus": "sh"
+          },
+          {
+            "cam": "top",
+            "cue": "barafu"
+          }
+        ],
