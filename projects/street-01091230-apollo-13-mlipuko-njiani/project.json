@@ -526,3 +526,47 @@
         ],
         "era": "modern",
         "label": "17 Aprili 1970",
+        "props": [
+          {
+            "at": [
+              1.4,
+              -1.6
+            ],
+            "id": "meli",
+            "kind": "ship"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "orbit",
+            "focus": "swigert"
+          },
+          {
+            "cam": "wide",
+            "cue": "17"
+          },
+          {
+            "cam": "push",
+            "cue": "salama",
+            "focus": "lovell"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Hawakuwahi kukanyaga Mwezi, lakini utulivu na ushirikiano uliwarudisha nyumbani wakiwa hai.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "calm"
