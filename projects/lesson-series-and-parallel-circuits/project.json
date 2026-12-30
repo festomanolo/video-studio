@@ -180,3 +180,18 @@
     ],
     "objects": [
      { "id": "gap2", "type": "label", "x": -0.9, "y": 1.5, "text": "X", "color": "coral", "size": 0.6, "cue": "Break" }
+    ]
+   }
+  },
+  {
+   "say": "That is why house lights are wired in parallel. Switch one off, and the others stay bright.",
+   "visual": {
+    "type": "lesson",
+    "do": [
+     { "cue": "house", "card": "house wiring = parallel" },
+     { "cue": "Switch", "pulse": ["bulb3"] },
+     { "cue": "stay", "set": { "me.mood": "happy" }, "pulse": ["bulb4"] }
+    ],
+    "objects": [
+     { "id": "lab1", "type": "label", "x": 0, "y": 2.6, "text": "bedroom", "color": "softamber", "size": 0.5, "cue": "house" },
+     { "id": "lab2", "type": "label", "x": 2.2, "y": 2.6, "text": "kitchen", "color": "softteal", "size": 0.5, "cue": "parallel" }
