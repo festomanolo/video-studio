@@ -161,3 +161,7 @@
             "sub": "Frontier katika Maabara ya Oak Ridge, Tennessee"
           }
         },
+        {
+          "say": "Ilifikia mahesabu zaidi ya kwintilioni moja nukta moja kwa sekunde, moja yenye sifuri kumi na nane.",
+          "visual": {
+            "label": "kwintilioni mahesabu kwa sekunde",
