@@ -174,7 +174,7 @@
    "visual": {
     "type": "lesson",
     "do": [
-     { "cue": "Break", "set": { "broken1": 1 }, "over": 0.3, "sfx": "switch", "pulse": ["bulb3"] },
+     { "cue": "Break", "set": { "broken1": 1 }, "over": 0.3, "sfx": "switch", "pulse": ["bulb3"], "hide": ["vb1", "ib1", "ibTotal"] },
      { "cue": "stays", "set": { "me.mood": "wow" }, "pulse": ["bulb4", "me"], "card": "one break, other stays lit" },
      { "cue": "stop", "pulse": ["bulb3", "bulb4"] }
     ],
