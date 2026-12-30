@@ -1,0 +1,53 @@
+{
+  "caption": "An MRI turns the water in your body into tiny compasses—zero X-rays needed. #MRI #medicaltech #science #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01090730-how-an-mri-sees-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient technology pulse",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Mashine ya MRI hugeuza maji yaliyo mwilini mwako kuwa kama dira ndogo.",
+      "visual": {
+        "bgQuery": "MRI scanner",
+        "kicker": "BILA MIONZI YA X-RAY",
+        "title": "Dira Ndogo Mwilini",
+        "type": "title"
+      }
+    },
+    {
+      "say": "MRI hutumia sumaku kali na mawimbi ya redio, bila kutumia mionzi ya X-ray kabisa.",
+      "visual": {
+        "bgQuery": "hospital MRI room",
+        "label": "mionzi ya X-ray",
+        "sub": "Inatumia sumaku kali na mawimbi ya redio",
+        "type": "stat",
+        "value": "0"
+      }
+    },
+    {
+      "say": "Sehemu kubwa ya mwili ni maji, na ndani ya maji kuna chembe za haidrojeni zinazofanya kama sumaku.",
+      "visual": {
+        "bgQuery": "water droplets",
+        "items": [
+          {
+            "cue": "maji",
+            "icon": "💧",
+            "text": "Mwili wako una maji mengi"
+          },
+          {
+            "cue": "haidrojeni",
+            "icon": "⚛️",
+            "text": "Chembe za haidrojeni ndani yake"
+          },
+          {
+            "cue": "sumaku",
+            "icon": "🧭",
+            "text": "Kila moja ni kama sumaku ndogo"
+          }
+        ],
+        "title": "Kwa Nini Maji Ni Muhimu",
+        "type": "bullets"
