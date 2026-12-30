@@ -4577,6 +4577,7 @@
       "topic": "The Pony Express: 18 months of mail by horseback"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2027-01-09",
       "engine": "studio",
