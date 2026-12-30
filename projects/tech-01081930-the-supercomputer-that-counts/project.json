@@ -40,3 +40,6 @@
       "visual": {
         "type": "stat",
         "value": "1.1",
+        "label": "quintillion calculations per second",
+        "sub": "a one followed by 18 zeros",
+        "bgQuery": "glowing fiber optic cables"
