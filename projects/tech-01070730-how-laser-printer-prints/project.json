@@ -237,13 +237,12 @@
         {
           "say": "Umeme tuli hugeuza vumbi kuwa maandishi safi. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
           "visual": {
-            "title": "Umeme Tuli, Si Wino Maji",
-            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku"
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Umeme Tuli, Si Wino Maji"
           }
         }
       ],
       "social": {
-        "hook": "Printa ya leza hainyunyizi wino maji. Basi herufi hupatikana vipi kwenye karatasi?",
         "caption": "Umeme tuli huchora ukurasa wako kwenye pipa, kisha joto huyeyusha unga mkavu ndani ya karatasi.\nNdiyo maana karatasi mpya hutoka zina joto.\nUngependa tuchambue kifaa gani kingine cha kila siku?",
         "hashtags": [
           "#printayaleza",
