@@ -1,0 +1,252 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01061230-mlipuko-wa-krakatoa-uliosikika",
+  "mode": "trend",
+  "music": {
+    "query": "id:f4a47abd-629a-4216-bca5-1d3d1b637802",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Mlipuko huu ulisikika umbali wa kilomita elfu tano.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              0,
+              0
+            ],
+            "face": "camera",
+            "id": "s",
+            "look": "sailor",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "props": [
+          {
+            "at": [
+              0,
+              -2.5
+            ],
+            "kind": "ship"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "extreme",
+            "focus": "s",
+            "shake": true
+          },
+          {
+            "cam": "wide",
+            "cue": "ulisikika"
+          },
+          {
+            "cam": "low",
+            "cue": "kilomita",
+            "focus": "s"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Sauti ilishtua wengi, lakini kilichofuata baharini ndicho kilichokuwa hatari zaidi.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "s",
+            "hold": "telescope",
+            "id": "c",
+            "look": "captain"
+          },
+          {
+            "act": "scared",
+            "at": [
+              0.7,
+              0.2
+            ],
+            "face": "c",
+            "id": "s",
+            "look": "sailor",
+            "mood": "scared"
+          }
+        ],
+        "crowd": {
+          "act": "run",
+          "count": 20,
+          "mood": "scared"
+        },
+        "era": "modern",
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "close",
+            "cue": "kilichofuata",
+            "focus": "c"
+          },
+          {
+            "cam": "medium",
+            "cue": "hatari",
+            "focus": "s"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Turudi nyuma, mwaka elfu moja mia nane themanini na tatu, kisiwani Krakatoa, Indonesia.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              0,
+              0
+            ],
+            "face": "camera",
+            "hold": "lantern",
+            "id": "e",
+            "look": "explorer"
+          }
+        ],
+        "era": "modern",
+        "label": "Krakatoa · Dutch East Indies, 1883",
+        "photo": {
+          "caption": "Mchoro wa mlipuko wa Krakatoa, 1888",
+          "commons": "File:Krakatoa eruption lithograph.jpg",
+          "cue": "Krakatoa"
+        },
+        "props": [
+          {
+            "at": [
+              0.8,
+              -1.8
+            ],
+            "kind": "ship"
+          },
+          {
+            "at": [
+              -1.2,
+              -1.5
+            ],
+            "kind": "palm"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "push",
+            "cue": "Krakatoa",
+            "focus": "e"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Tarehe ishirini na sita na ishirini na saba Agosti, milipuko mikubwa zaidi ikatokea.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "camera",
+            "id": "w",
+            "look": "worker",
+            "mood": "scared"
+          },
+          {
+            "act": "run",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "camera",
+            "id": "m",
+            "look": "merchant",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "26–27 Agosti 1883",
+        "props": [
+          {
+            "at": [
+              0,
+              -2.0
+            ],
+            "kind": "fire"
+          },
+          {
+            "at": [
+              -1.1,
+              0.3
+            ],
+            "kind": "crate"
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "wide",
+            "shake": true
+          },
+          {
+            "cam": "close",
+            "cue": "milipuko",
+            "focus": "w",
+            "shake": true
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo ajabu ilipoanza: kishindo kilifika hadi kisiwa cha Rodrigues, Bahari ya Hindi.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "m",
+            "id": "t",
+            "look": "trader"
+          },
+          {
+            "act": "look",
