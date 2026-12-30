@@ -1,0 +1,48 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01052030-mapango-ya-amboni-tanga",
+  "mode": "trend",
+  "music": {
+    "query": "id:0fe24229-118d-4e24-8c46-97f2c0841756",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Kwa nini mapango haya yana vyumba kumi gizani?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              -0.4
+            ],
+            "id": "s",
+            "look": "msimulizi"
+          }
+        ],
+        "era": "africa",
+        "label": "Mapango ya Amboni, Tanga",
+        "props": [
+          {
+            "at": [
+              0,
+              0.5
+            ],
+            "id": "lan",
+            "kind": "lantern"
+          },
+          {
+            "at": [
+              -0.9,
+              -0.3
+            ],
+            "kind": "rock"
