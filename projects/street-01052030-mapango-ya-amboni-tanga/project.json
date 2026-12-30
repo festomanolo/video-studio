@@ -94,3 +94,51 @@
             "look": "mtoto"
           }
         ],
+        "label": "Kaskazini mwa Tanga",
+        "photo": {
+          "caption": "Picha: Mapango ya Amboni, Tanga (2010)",
+          "commons": "File:Amboni caves, Tanga.jpg",
+          "cue": "ardhi"
+        },
+        "props": [
+          {
+            "at": [
+              1.1,
+              -1.2
+            ],
+            "kind": "palm"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "Tanga",
+            "focus": "s"
+          },
+          {
+            "cam": "low",
+            "cue": "ardhi",
+            "focus": "m"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wataalamu wanasema chokaa yake iliumbwa miaka milioni mia moja hamsini iliyopita.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.3,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi"
