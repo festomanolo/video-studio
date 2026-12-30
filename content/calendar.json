@@ -4540,6 +4540,7 @@
       "topic": "Mfalme Kimweri wa ufalme wa Usambaa"
     },
     {
+      "authFails": null,
       "channel": "street",
       "date": "2027-01-05",
       "engine": "studio",
