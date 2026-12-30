@@ -15,14 +15,13 @@
         "bgQuery": "laser printer",
         "kicker": "HOW IT WORKS",
         "title": "Inkless Printing",
-        "bgQuery": "laser printer"
+        "type": "title"
       }
     },
     {
       "say": "Inside, a spinning drum gets an electrical charge, ready to hold your page.",
       "visual": {
-        "type": "bullets",
-        "title": "The Charged Drum",
+        "bgQuery": "printer drum",
         "items": [
           {
             "cue": "spinning",
