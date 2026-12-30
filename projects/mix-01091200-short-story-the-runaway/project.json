@@ -74,3 +74,11 @@
         "text": "Waiting on the step, watching the open sky.",
         "type": "fact"
       }
+    },
+    {
+      "hold": 0.8,
+      "say": "With a new spool of string, they ran laughing into a second flight.",
+      "visual": {
+        "bgQuery": "flying kite",
+        "cta": "Who would you share this with?",
+        "title": "A Second Flight",
