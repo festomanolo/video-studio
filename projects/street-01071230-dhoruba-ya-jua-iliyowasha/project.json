@@ -356,3 +356,43 @@
             "cue": "Karibiani"
           }
         ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wakati huo huo, mitambo ya telegrafu iliharibika Ulaya na Amerika Kaskazini.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.8,
+              0
+            ],
+            "face": "g2",
+            "id": "g1",
+            "look": "gentleman",
+            "mood": "scared"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.8,
+              0
+            ],
+            "face": "g1",
+            "hold": "letter",
+            "id": "g2",
+            "look": "worker",
+            "mood": "sad"
+          }
+        ],
+        "crowd": {
+          "act": "run",
+          "count": 24,
+          "mood": "scared"
+        },
+        "era": "modern",
+        "label": "Ulaya na Amerika Kaskazini",
+        "set": "street",
