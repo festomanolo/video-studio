@@ -1,0 +1,88 @@
+{
+  "caption": "The very first internet message crashed after two letters. #internethistory #arpanet #techhistory #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01071930-the-first-internet-message",
+  "mode": "explainer",
+  "music": {
+    "query": "warm analog documentary",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The very first message sent over the early internet crashed mid-word.",
+      "visual": {
+        "bgQuery": "vintage computer",
+        "kicker": "THE FIRST INTERNET MESSAGE",
+        "title": "Crashed Mid-Word",
+        "type": "title"
+      }
+    },
+    {
+      "say": "On October twenty-nine, nineteen sixty-nine, student Charley Kline in Los Angeles tried sending login.",
+      "visual": {
+        "bgQuery": "university campus",
+        "label": "October twenty-nine",
+        "sub": "University of California, Los Angeles",
+        "type": "stat",
+        "value": "1969"
+      }
+    },
+    {
+      "say": "He sent it over ARPANET to programmer Bill Duvall at Stanford Research Institute.",
+      "visual": {
+        "bgQuery": "mainframe computer",
+        "nodes": [
+          {
+            "cue": "sent",
+            "id": "kline",
+            "label": "Charley Kline",
+            "sub": "Los Angeles"
+          },
+          {
+            "cue": "ARPANET",
+            "id": "net",
+            "label": "ARPANET",
+            "sub": "early internet"
+          },
+          {
+            "cue": "Stanford",
+            "id": "duvall",
+            "label": "Bill Duvall",
+            "sub": "Stanford Research Institute"
+          }
+        ],
+        "title": "Two Computers, One Network",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Talking on a telephone, like checking a friend heard you, he typed L, then O.",
+      "visual": {
+        "bgQuery": "rotary telephone",
+        "items": [
+          {
+            "cue": "telephone",
+            "icon": "📞",
+            "text": "Call Bill on the telephone"
+          },
+          {
+            "cue": "L",
+            "icon": "✅",
+            "text": "Type L — it arrived"
+          },
+          {
+            "cue": "O",
+            "icon": "✅",
+            "text": "Type O — it arrived"
+          }
+        ],
+        "title": "One Letter At A Time",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Then Charley typed G, and the whole system crashed. The first message was just LO.",
+      "visual": {
+        "bgQuery": "computer keyboard",
+        "kicker": "THE SYSTEM CRASHED",
