@@ -455,3 +455,117 @@
             "hold": "scroll",
             "id": "reader",
             "look": "man",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "reader",
+            "id": "friend",
+            "look": "woman",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "The famous advert",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -0.6
+            ],
+            "id": "table3",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.0,
+              -0.6
+            ],
+            "id": "advert",
+            "kind": "letter",
+            "y": 0.85
+          }
+        ],
+        "set": "tavern",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "reader"
+          },
+          {
+            "cam": "insert",
+            "cue": "advert",
+            "focus": "advert"
+          },
+          {
+            "cam": "close",
+            "cue": "orphans",
+            "do": {
+              "friend": "think"
+            },
+            "focus": "friend"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Historians found no proof it ran in 1860, tracing that line to a 1923 magazine article.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.5,
+              0.1
+            ],
+            "hold": "book",
+            "id": "historian",
+            "look": "scholar",
+            "mood": "calm"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "historian",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "1923, not 1860",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -0.7
+            ],
+            "id": "table4",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.0,
+              -0.7
+            ],
+            "id": "books1",
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "close",
