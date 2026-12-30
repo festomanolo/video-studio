@@ -79,3 +79,44 @@
         "cast": [
           {
             "act": "scared",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "w",
+            "id": "m",
+            "look": "man",
+            "mood": "scared"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "m",
+            "id": "w",
+            "look": "woman",
+            "mood": "sad"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 16,
+          "mood": "scared"
+        },
+        "era": "modern",
+        "label": "New England · Juni 1816",
+        "props": [
+          {
+            "at": [
+              -1.2,
+              -1.2
+            ],
+            "kind": "tree"
+          },
+          {
+            "at": [
+              1.0,
+              -0.8
+            ],
