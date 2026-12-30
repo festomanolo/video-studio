@@ -318,3 +318,324 @@
               0,
               -3.5
             ],
+            "id": "tower",
+            "kind": "tower",
+            "size": 1.3
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "establish",
+            "shake": true
+          },
+          {
+            "cam": "close",
+            "cue": "1303",
+            "focus": "citizen",
+            "shake": true
+          },
+          {
+            "cam": "extreme",
+            "cue": "toppled",
+            "focus": "merchant",
+            "shake": true
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Its remaining stones didn't vanish; builders later reused them for the Citadel of Qaitbay.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "hold": "hammer",
+            "id": "builder1",
+            "look": "worker"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "builder1",
+            "id": "builder2",
+            "look": "guard",
+            "mood": "calm"
+          }
+        ],
+        "era": "egypt",
+        "label": "Citadel of Qaitbay",
+        "props": [
+          {
+            "at": [
+              -0.3,
+              -1.2
+            ],
+            "id": "rock1",
+            "kind": "rock"
+          },
+          {
+            "at": [
+              0.8,
+              -1.6
+            ],
+            "id": "col",
+            "kind": "column"
+          }
+        ],
+        "set": "castle",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "reused",
+            "focus": "rock1"
+          },
+          {
+            "cam": "low",
+            "cue": "Qaitbay",
+            "focus": "builder2"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "In 1994, French underwater archaeologist Jean-Yves Empereur and his team dived in Alexandria's Eastern Harbour.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "hold": "map",
+            "id": "empereur",
+            "look": "scientist",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "empereur",
+            "id": "diver",
+            "look": "explorer",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Eastern Harbour, 1994",
+        "props": [
+          {
+            "at": [
+              0,
+              -2.8
+            ],
+            "id": "ship",
+            "kind": "ship",
+            "size": 0.6
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "Jean-Yves",
+            "focus": "empereur"
+          },
+          {
+            "cam": "push",
+            "cue": "Harbour",
+            "do": {
+              "diver": "wave"
+            },
+            "focus": "diver"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Beneath the waves, they discovered giant sunken blocks, columns, and statues from the lost wonder.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "hold": "lantern",
+            "id": "empereur",
+            "look": "scientist",
+            "mood": "happy"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "empereur",
+            "id": "diver",
+            "look": "explorer",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Beneath the waves",
+        "props": [
+          {
+            "at": [
+              0.1,
+              -1.5
+            ],
+            "id": "col",
+            "kind": "column"
+          },
+          {
+            "at": [
+              -0.7,
+              -2.0
+            ],
+            "id": "statue",
+            "kind": "statue"
+          },
+          {
+            "at": [
+              0.9,
+              -1.8
+            ],
+            "id": "rock",
+            "kind": "rock"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "insert",
+            "cue": "columns",
+            "focus": "col"
+          },
+          {
+            "cam": "close",
+            "cue": "statues",
+            "focus": "empereur"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "What other ancient wonders might still be waiting under the sea?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.5,
+              0.1
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "guide",
+            "id": "diver",
+            "look": "explorer",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Hidden History",
+        "props": [
+          {
+            "at": [
+              0,
+              -2.2
+            ],
+            "id": "statue",
+            "kind": "statue"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "guide"
+          },
+          {
+            "cam": "push",
+            "cue": "wonders",
+            "focus": "diver"
+          },
+          {
+            "cam": "orbit",
+            "cue": "sea"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "For over 1,500 years, the Lighthouse of Alexandria guided sailors off Pharos.\nEarthquakes toppled it, and its stones were reused until divers found giant ruins in 1994.\nWhat other ancient wonders might still be waiting under the sea?",
+    "hashtags": [
+      "#lighthouseofalexandria",
+      "#ancientwonders",
+      "#underwaterarchaeology",
+      "#alexandria",
+      "#hiddenhistory"
+    ],
+    "hook": "One of the Seven Wonders of the Ancient World was found on the sea floor.",
+    "ytDescription": "Built in the 3rd century BC on Pharos off Alexandria, the Lighthouse of Alexandria stood for over 1,500 years before earthquakes toppled it. In 1994, divers found its giant blocks, columns, and statues underwater. Follow for more Hidden History.",
+    "ytTags": [
+      "lighthouse of alexandria",
+      "seven wonders",
+      "ancient world",
+      "pharos",
+      "alexandria egypt",
+      "jean yves empereur",
+      "underwater archaeology",
+      "hidden history"
+    ],
+    "ytTitle": "The Ancient Wonder Found Underwater: Lighthouse of Alexandria"
+  },
+  "style": "editorial",
+  "theme": "ocean",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
