@@ -96,3 +96,35 @@
           }
         ],
         "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, mwaka 1930. Wageni walipoandika kuhusu kimondo hiki, wenyeji walikuwa wanakijua tayari.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "rock",
+            "hold": "book",
+            "id": "o",
+            "look": "officer"
+          },
+          {
+            "act": "talk",
+            "at": [
+              0.8,
+              0.1
+            ],
+            "face": "o",
+            "id": "e",
+            "look": "elder"
+          }
+        ],
+        "era": "africa",
+        "label": "Mbozi, 1930",
+        "props": [
