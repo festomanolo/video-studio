@@ -32,11 +32,11 @@
     {
       "say": "It hit over 1.1 quintillion calculations a second: a one with 18 zeros.",
       "visual": {
-        "type": "stat",
-        "value": "1.1",
+        "bgQuery": "glowing fiber optic cables",
         "label": "quintillion calculations per second",
         "sub": "a one followed by 18 zeros",
-        "bgQuery": "glowing fiber optic cables"
+        "type": "stat",
+        "value": "1.1"
       }
     },
     {
