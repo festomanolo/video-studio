@@ -437,3 +437,39 @@
     },
     {
       "say": "Mwanzoni mwa karne ya ishirini, methali za Kiswahili zikaongezwa, kanga ikawa nguo inayozungumza.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.65,
+              0
+            ],
+            "face": "s",
+            "hold": "letter",
+            "id": "ma",
+            "look": "mama",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "ma",
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi"
+          }
+        ],
+        "label": "Karne ya 20: Methali",
+        "photo": {
+          "caption": "Picha: Mwanamke aliyevaa kanga, Siyu, 2005",
+          "commons": "File:KangaSiyu1.jpg",
+          "cue": "methali"
+        },
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium"
