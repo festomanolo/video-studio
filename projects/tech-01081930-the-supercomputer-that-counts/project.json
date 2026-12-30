@@ -16,15 +16,13 @@
         "kicker": "MIND-BLOWING SCALE",
         "subtitle": "How fast can one computer go?",
         "title": "A Billion Billion Per Second",
-        "subtitle": "How fast can one computer go?",
-        "bgQuery": "supercomputer server room"
+        "type": "title"
       }
     },
     {
       "say": "In May 2022, Frontier at Oak Ridge in Tennessee became the first official exascale supercomputer.",
       "visual": {
-        "type": "stat",
-        "value": "2022",
+        "bgQuery": "data center racks",
         "label": "May: first official exascale supercomputer",
         "sub": "Frontier at Oak Ridge National Laboratory, Tennessee",
         "bgQuery": "data center racks"
