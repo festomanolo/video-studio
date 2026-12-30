@@ -144,3 +144,40 @@
             "id": "el",
             "look": "elder"
           }
+        ],
+        "label": "Zanzibar, 1850–1860",
+        "photo": {
+          "caption": "Picha: Mji Mkongwe, Zanzibar, 2006",
+          "commons": "File:Stone Town, Zanzibar (1).jpg",
+          "cue": "Zanzibar"
+        },
+        "props": [
+          {
+            "at": [
+              -1.2,
+              -2.2
+            ],
+            "kind": "dhow"
+          },
+          {
+            "at": [
+              1.1,
+              -1.2
+            ],
+            "kind": "palm"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "track",
+            "cue": "Zanzibar",
+            "focus": "tr"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
