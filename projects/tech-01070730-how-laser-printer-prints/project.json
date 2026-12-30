@@ -129,3 +129,134 @@
     "hook": "A laser printer does not spray wet ink. So how do the letters get on the page?",
     "caption": "Static electricity draws your page onto a spinning drum, then heat melts dry powder into the paper.\nThat is why fresh printouts always feel warm.\nWhat everyday machine should we open up next?",
     "hashtags": [
+      "#laserprinter",
+      "#staticelectricity",
+      "#howitworks",
+      "#everydaytech",
+      "#printing"
+    ],
+    "ytTitle": "How a Laser Printer Prints With Static Electricity",
+    "ytDescription": "Inside a laser printer, a laser beam, static electricity, and hot rollers melt dry toner powder straight into paper fibres. Watch next for more everyday tech explained simply.",
+    "ytTags": [
+      "how a laser printer works",
+      "laser printer static electricity",
+      "toner and fuser",
+      "how it works",
+      "everyday tech"
+    ],
+    "card": {
+      "top": "A laser printer never sprays wet ink",
+      "bottom": "Static electricity and heat melt dry powder into the page."
+    }
+  },
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Printa ya leza hainyunyizi wino maji. Inayeyusha unga kwenye karatasi.",
+          "visual": {
+            "kicker": "JINSI INAVYOFANYA KAZI",
+            "title": "Uchapishaji Bila Wino"
+          }
+        },
+        {
+          "say": "Ndani yake, pipa linalozunguka hupata chaji ya umeme, tayari kubeba ukurasa wako.",
+          "visual": {
+            "title": "Pipa Lenye Chaji",
+            "items": [
+              {
+                "cue": "linalozunguka",
+                "icon": "🔄",
+                "text": "Pipa linalozunguka"
+              },
+              {
+                "cue": "umeme",
+                "icon": "⚡",
+                "text": "Chaji ya umeme"
+              },
+              {
+                "cue": "ukurasa",
+                "icon": "📄",
+                "text": "Tayari kwa ukurasa"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Kisha mwanga wa leza huchora herufi zako kwa kubadilisha chaji hiyo kwa umbo kamili.",
+          "visual": {
+            "kicker": "MWANGA WA LEZA",
+            "title": "Kuchora Kwa Mwanga",
+            "subtitle": "Kubadilisha chaji kwa umbo la herufi"
+          }
+        },
+        {
+          "say": "Wino mkavu wa unga uitwao toner hunata kwenye mchoro huo, kama puto lililosuguliwa.",
+          "visual": {
+            "label": "UNGA WA TONER",
+            "text": "Umeme tuli huvuta unga mkavu kwenye herufi zenye chaji, kama puto ukutani"
+          }
+        },
+        {
+          "say": "Halafu pipa hilo huviringisha unga kwenye karatasi, na roli za moto huukandamiza.",
+          "visual": {
+            "title": "Kutoka Pipa Hadi Karatasi",
+            "nodes": [
+              {
+                "cue": "pipa",
+                "id": "drum",
+                "label": "Pipa Lenye Chaji",
+                "sub": "hubeba toner"
+              },
+              {
+                "cue": "karatasi",
+                "id": "paper",
+                "label": "Karatasi",
+                "sub": "huchukua unga"
+              },
+              {
+                "cue": "roli",
+                "id": "fuser",
+                "label": "Roli Za Moto",
+                "sub": "hukandamiza na kuyeyusha"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Roli hizo za moto, ziitwazo fuser, huyeyusha toner moja kwa moja kwenye nyuzi za karatasi.",
+          "visual": {
+            "label": "FUSER YA MOTO",
+            "text": "Joto huyeyusha unga moja kwa moja kwenye nyuzi za karatasi"
+          }
+        },
+        {
+          "say": "Na ndiyo maana karatasi mpya zilizochapishwa hutoka zikiwa na joto.",
+          "visual": {
+            "kicker": "MATOKEO YAKE",
+            "title": "Hutoka Zina Joto",
+            "subtitle": "Unga uliyeyushwa, si wino maji"
+          }
+        },
+        {
+          "say": "Umeme tuli hugeuza vumbi kuwa maandishi safi. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "title": "Umeme Tuli, Si Wino Maji",
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku"
+          }
+        }
+      ],
+      "social": {
+        "hook": "Printa ya leza hainyunyizi wino maji. Basi herufi hupatikana vipi kwenye karatasi?",
+        "caption": "Umeme tuli huchora ukurasa wako kwenye pipa, kisha joto huyeyusha unga mkavu ndani ya karatasi.\nNdiyo maana karatasi mpya hutoka zina joto.\nUngependa tuchambue kifaa gani kingine cha kila siku?",
+        "hashtags": [
+          "#printayaleza",
+          "#umemetuli",
+          "#jinsiinavyofanyakazi",
+          "#teknolojia",
+          "#uchapishaji"
+        ]
+      }
+    }
+  }
+}
