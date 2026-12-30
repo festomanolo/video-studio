@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "96738799-a81a-4b44-826f-d422d460880d",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/uFPWoI0ZTC.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "161a80a0-f4d2-4f15-a4d4-d27493bea73a",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Er7qC3Cejl.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798634436.372579,
+  "queuedAt": 1798634342.510727,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "A laser printer does not spray wet ink. So how do the letters get on the page?\n\nStatic electricity draws your page onto a spinning drum, then heat melts dry powder into the paper. That is why fresh printouts always feel warm. What everyday machine should we open up next?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#laserprinter #staticelectricity #howitworks #everydaytech #EverydayTechMagic\n\nCredits:\nimage \"Balloons - Accidents & Wrecks - Balloon burned at Fort Sill, Okla., by explosion caused by static spark - NARA - 20807638\" by Unknown authorUnknown author or not provided (Public domain) https://commons.wikimedia.org/wiki/File:Balloons_-_Accidents_%26_Wrecks_-_Balloon_burned_at_Fort_Sill,_Okla.,_by_explosion_caused_by_static_spark_-_NARA_-_20807638.jpg\nimage \"Yenidze, Dresden, Anthotypie mit Curcuma\" by Hutschi (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Yenidze,_Dresden,_Anthotypie_mit_Curcuma.jpg\nimage \"At Oak Ridge National Laboratory\" by U.S. Department of Energy (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/3325552/free-photo-image-robot-printing-laboratory\nimage \"The Drum Major of Sedition MET DP871772\" by Thomas Rowlandson / Hannah Humphrey (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:The_Drum_Major_of_Sedition_MET_DP871772.jpg\nimage \"Chinese Money 17 - Yuan Paper Currency Printing Block\" by Gary Todd (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Chinese_Money_17_-_Yuan_Paper_Currency_Printing_Block.jpg\nimage \"Legal Contract & Signature - Warm Tones\" by Blogtrepreneur (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg\nimage \"Servicing the old office printer\" by Shixart1985 (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Servicing_the_old_office_printer.jpg",
+      "channel": "_festomanolo",
+      "date": "2027-01-07T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmya4i56u00139kj0zz39625c"
+        }
+      ],
+      "scheduledAt": 1798634436.372541,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
