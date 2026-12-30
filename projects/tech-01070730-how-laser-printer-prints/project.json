@@ -39,13 +39,14 @@
             "text": "Ready for your page"
           }
         ],
-        "bgQuery": "printer drum"
+        "title": "The Charged Drum",
+        "type": "bullets"
       }
     },
     {
       "say": "Then a laser beam draws your letters by flipping that charge in exact shapes.",
       "visual": {
-        "type": "scene3d",
+        "kicker": "THE LASER BEAM",
         "preset": "orbit",
         "kicker": "THE LASER BEAM",
         "title": "Drawing With Light",
