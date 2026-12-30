@@ -217,3 +217,40 @@
               -1.4,
               -2.5
             ],
+            "kind": "ship"
+          },
+          {
+            "at": [
+              0,
+              -0.6
+            ],
+            "kind": "crate"
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "lencos",
+            "focus": "me"
+          },
+          {
+            "cam": "extreme",
+            "cue": "leso",
+            "focus": "ma"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo mambo yalipobadilika. Wanawake wa pwani wakaunganisha leso sita kuwa vazi moja kubwa.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
