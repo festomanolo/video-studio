@@ -89,3 +89,49 @@
         "bgQuery": "qr code phone",
         "countdown": 3,
         "options": [
+          "Mexico",
+          "Japan",
+          "Turkey"
+        ],
+        "question": "In which country was the QR code invented in 1994?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "How many of those five did you get right? Drop your score below!",
+      "visual": {
+        "bgQuery": "golden trophy cup",
+        "label": "YOUR SCORE?",
+        "text": "Comment how many of 5 you got right!",
+        "type": "fact"
+      }
+    }
+  ],
+  "social": {
+    "caption": "From ancient paper to the QR code in your pocket, every invention started somewhere.\nTest yourself on all five.\n\nWhich one surprised you the most?",
+    "hashtags": [
+      "#inventionquiz",
+      "#worldtrivia",
+      "#historyquiz",
+      "#didyouknow",
+      "#quiztime"
+    ],
+    "hook": "5 everyday inventions — can you name the home country of every single one?",
+    "ytDescription": "Five everyday inventions shaped the modern world, from ancient paper to the QR code. See how many you can match to their home country before the timer runs out, and check out our other world trivia quizzes next.",
+    "ytTags": [
+      "invention quiz",
+      "which country invented it",
+      "world trivia",
+      "history quiz",
+      "general knowledge quiz"
+    ],
+    "ytTitle": "5 Everyday Inventions: Can You Guess the Country?"
+  },
+  "style": "bold",
+  "template": "quiz",
+  "theme": "ember",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
