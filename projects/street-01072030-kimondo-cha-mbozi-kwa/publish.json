@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "c01fb5cc-18d9-4b40-95eb-23c705622d1a",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/QiWiPTVhgc.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798644354.915044,
+  "queuedAt": 1798644288.288545,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Jiwe la angani lilianguka Mbozi bila kuacha shimo lolote?\n\nKimondo cha Mbozi kina uzito wa tani 16 hadi 25, lakini hakuna shimo karibu yake. Wataalamu wengi wanadhani muda na mmomonyoko vilifuta alama zote. Je, unaamini shimo lilifutwa au kuna siri nyingine?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#KimondoChaMbozi #historia #Tanzania #Songwe #nadharia\n\nCredits:\nmusic \"Suspenseful Strings Music 01\" by Magmi.Soundtracks (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/Magmi.Soundtracks/sounds/475737\nimage \"Songwe Bridge\" by Terris (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Songwe_Bridge.jpg\nimage \"Iron meteorite Campo del Cielo\" by Jeremiasjeremias (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Iron_meteorite_Campo_del_Cielo.jpg\nimage \"Barringer Crater aerial photo by USGS\" by USGS/D. Roddy (Public domain) https://commons.wikimedia.org/wiki/File:Barringer_Crater_aerial_photo_by_USGS.jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-07T17:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "20:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmyaaeqc300189kj0yqrkdyu9"
+        }
+      ],
+      "scheduledAt": 1798644354.915017,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
