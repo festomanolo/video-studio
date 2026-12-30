@@ -88,3 +88,49 @@
             "text": "Kupima mabadiliko ya tabianchi"
           },
           {
+            "cue": "vifaa",
+            "icon": "🔬",
+            "text": "Kuchunguza vifaa vipya"
+          },
+          {
+            "cue": "nyuklia",
+            "icon": "☀️",
+            "text": "Kuiga nishati ya nyuklia"
+          }
+        ],
+        "title": "Inachotatua",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Vipande vidogo vikishirikiana hubadili kila kitu. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "computer microchip circuit",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Ushirikiano Unabadili Kila Kitu",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kompyuta ya Frontier huko Tennessee ilikuwa ya kwanza kufikia kiwango cha exascale.\nSiri yake ni kuunganisha maelfu ya prosesa ndogo zinazovuta upande mmoja.\nUngependa kompyuta hii ikusaidie kutatua tatizo gani kubwa?",
+    "hashtags": [
+      "#kompyuta",
+      "#frontier",
+      "#teknolojia",
+      "#sayansi",
+      "#maajabuyateknolojia"
+    ],
+    "hook": "Mashine moja inafanya mahesabu kwintilioni moja kwa sekunde. Inawezekanaje?"
+  },
+  "style": "tech",
+  "theme": "ocean",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.18,
+    "timesteps": 10
+  }
+}
