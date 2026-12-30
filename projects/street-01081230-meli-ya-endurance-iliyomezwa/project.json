@@ -156,3 +156,42 @@
           {
             "act": "scared",
             "at": [
+              0.7,
+              0.3
+            ],
+            "face": "ship",
+            "id": "s1",
+            "look": "polar",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "Bahari ya Weddell, 1915",
+        "photo": {
+          "caption": "Picha: Meli ya Endurance kwenye barafu, 1915",
+          "commons": "File:Shackleton's expedition to the Antarctic winter flashlight scene in the Weddell Sea, showing Endurance stuck fast. LCCN2013646120.jpg",
+          "cue": "barafu"
+        },
+        "props": [
+          {
+            "at": [
+              0.2,
+              -1.2
+            ],
+            "kind": "ship"
+          }
+        ],
+        "set": "ice",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "barafu",
+            "focus": "ship",
+            "shake": true
+          },
+          {
+            "cam": "low",
+            "cue": "ikazama",
