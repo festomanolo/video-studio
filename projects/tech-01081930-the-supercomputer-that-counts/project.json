@@ -89,3 +89,7 @@
         "type": "bullets",
         "title": "What It Solves",
         "items": [
+          {
+            "cue": "climate",
+            "icon": "🌍",
+            "text": "Model Earth's climate"
