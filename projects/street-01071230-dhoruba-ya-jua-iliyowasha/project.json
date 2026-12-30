@@ -236,3 +236,43 @@
             "at": [
               0.7,
               0
+            ],
+            "face": "rc",
+            "id": "w",
+            "look": "woman",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "photo": {
+          "caption": "Mchoro wa madoa ya jua wa Richard Carrington, 1859",
+          "commons": "File:Carrington Richard drawing of 1859 sunspots.jpeg",
+          "cue": "mwanga"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -1.4
+            ],
+            "kind": "planet"
+          },
+          {
+            "at": [
+              -1.0,
+              -0.4
+            ],
+            "kind": "telescope"
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "orbit",
+            "cue": "Siku",
+            "focus": "planet"
+          },
+          {
