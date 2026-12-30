@@ -259,3 +259,36 @@
             "focus": "mk"
           },
           {
+            "cam": "crane",
+            "cue": "tani"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Cha ajabu zaidi, hakuna shimo lolote karibu, wala hadithi za wazee hazikumbuki kikianguka.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.6,
+              0.2
+            ],
+            "face": "e",
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.7,
+              0.2
+            ],
+            "face": "s",
+            "id": "e",
+            "look": "elder"
+          }
