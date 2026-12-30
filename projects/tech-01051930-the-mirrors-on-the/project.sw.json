@@ -1,0 +1,136 @@
+{
+  "caption": "Scientists still fire lasers at mirrors astronauts left on the Moon. #moonlasers #apollo11 #spacefacts #retroreflector #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01051930-the-mirrors-on-the-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient space minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Wanasayansi bado wanapiga leza kwenye vioo vilivyoachwa Mwezini na wanaanga.",
+      "visual": {
+        "bgQuery": "moon night sky",
+        "kicker": "TANGU MWAKA 1969",
+        "title": "Leza Zinazolenga Mwezi",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Kuanzia Julai sitini na tisa, misheni za Apollo na magari ya Soviet yaliacha vioo Mwezini.",
+      "visual": {
+        "bgQuery": "Apollo astronaut moon",
+        "items": [
+          {
+            "cue": "Julai",
+            "icon": "🚀",
+            "text": "Julai 1969: Apollo 11"
+          },
+          {
+            "cue": "Apollo",
+            "icon": "🌕",
+            "text": "Apollo 14 na Apollo 15"
+          },
+          {
+            "cue": "Soviet",
+            "icon": "🤖",
+            "text": "Magari ya Soviet bila watu"
+          }
+        ],
+        "title": "Vioo Vilivyowekwa Mwezini",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Vituo vya anga vinapiga miale ya leza, na kama kiakisi cha baiskeli, kioo kinarudisha mwanga.",
+      "visual": {
+        "bgQuery": "telescope observatory night",
+        "nodes": [
+          {
+            "cue": "Vituo",
+            "id": "obs",
+            "label": "Kituo Cha Anga",
+            "sub": "kinapiga leza"
+          },
+          {
+            "cue": "baiskeli",
+            "id": "refl",
+            "label": "Kioo Cha Mwezini",
+            "sub": "kama kiakisi cha baiskeli"
+          },
+          {
+            "cue": "kinarudisha",
+            "id": "ret",
+            "label": "Moja Kwa Moja",
+            "sub": "inarudi duniani"
+          }
+        ],
+        "title": "Kinarudishaje Mwanga?",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kila mpigo wa leza unafanya safari ya kwenda na kurudi kwa sekunde mbili na nusu.",
+      "visual": {
+        "bgQuery": "green laser observatory sky",
+        "label": "sekunde kwenda na kurudi",
+        "sub": "Kutoka kituo cha anga duniani hadi Mwezini na kurudi",
+        "type": "stat",
+        "value": "2.5"
+      }
+    },
+    {
+      "say": "Kati ya matrilioni ya chembe za mwanga zinazotumwa, chache tu ndizo zinarudi kwenye darubini.",
+      "visual": {
+        "kicker": "MATRILIONI YANATUMWA",
+        "preset": "globe",
+        "subtitle": "Chembe chache za mwanga zinazoshikwa na darubini",
+        "title": "Chache Tu Zinarudi",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Kupima safari hiyo kwa miongo kadhaa kumeonyesha Mwezi unasogea mbali sentimita tatu nukta nane kila mwaka.",
+      "visual": {
+        "bgQuery": "full moon crater",
+        "label": "sentimita kila mwaka",
+        "sub": "Mwezi unasogea taratibu mbali na Dunia",
+        "type": "stat",
+        "value": "3.8"
+      }
+    },
+    {
+      "hold": 2.0,
+      "say": "Vifaa vilivyojengwa vizuri huendelea kutufunza. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "astronomy observatory dome",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Vifaa Bora Hudumu Vizazi",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Wanaanga wa Apollo na magari ya Soviet waliacha vioo maalum Mwezini.\nKwa kupima safari ya sekunde mbili na nusu, wamegundua Mwezi unasogea sentimita tatu nukta nane kila mwaka.\nJe, unadhani ni kifaa gani kingine cha zamani bado kinafanya kazi hadi leo?",
+    "hashtags": [
+      "#mwezi",
+      "#sayansi",
+      "#teknolojia",
+      "#apollo11",
+      "#anga"
+    ],
+    "hook": "Wanasayansi bado wanapiga leza kwenye vioo vilivyoachwa Mwezini. Kwa nini?"
+  },
+  "style": "cinematic",
+  "theme": "night",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
