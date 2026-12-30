@@ -50,13 +50,13 @@
         "preset": "orbit",
         "subtitle": "Changing the charge in letter shapes",
         "title": "Drawing With Light",
-        "subtitle": "Changing the charge in letter shapes"
+        "type": "scene3d"
       }
     },
     {
       "say": "Dry powdered ink called toner sticks only to that pattern, like a rubbed balloon.",
       "visual": {
-        "type": "fact",
+        "imageQuery": "balloon static",
         "label": "TONER POWDER",
         "text": "Static electricity pulls dry powder onto the charged letters, like a balloon on a wall",
         "imageQuery": "balloon static"
