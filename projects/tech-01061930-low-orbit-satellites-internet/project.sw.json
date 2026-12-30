@@ -66,3 +66,14 @@
           },
           {
             "cue": "chache",
+            "id": "sig",
+            "label": "Safari Fupi",
+            "sub": "mawimbi yanafika haraka"
+          },
+          {
+            "cue": "vizuri",
+            "id": "call",
+            "label": "Simu Laini",
+            "sub": "bila kukwama"
+          }
+        ],
