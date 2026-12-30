@@ -163,3 +163,86 @@
                 "icon": "🌕",
                 "text": "Apollo 14 na Apollo 15"
               },
+              {
+                "cue": "Soviet",
+                "icon": "🤖",
+                "text": "Magari ya Soviet bila watu"
+              }
+            ],
+            "title": "Vioo Vilivyowekwa Mwezini"
+          }
+        },
+        {
+          "say": "Vituo vya anga vinapiga miale ya leza, na kama kiakisi cha baiskeli, kioo kinarudisha mwanga.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Vituo",
+                "id": "obs",
+                "label": "Kituo Cha Anga",
+                "sub": "kinapiga leza"
+              },
+              {
+                "cue": "baiskeli",
+                "id": "refl",
+                "label": "Kioo Cha Mwezini",
+                "sub": "kama kiakisi cha baiskeli"
+              },
+              {
+                "cue": "kinarudisha",
+                "id": "ret",
+                "label": "Moja Kwa Moja",
+                "sub": "inarudi duniani"
+              }
+            ],
+            "title": "Kinarudishaje Mwanga?"
+          }
+        },
+        {
+          "say": "Kila mpigo wa leza unafanya safari ya kwenda na kurudi kwa sekunde mbili na nusu.",
+          "visual": {
+            "label": "sekunde kwenda na kurudi",
+            "sub": "Kutoka kituo cha anga duniani hadi Mwezini na kurudi"
+          }
+        },
+        {
+          "say": "Kati ya matrilioni ya chembe za mwanga zinazotumwa, chache tu ndizo zinarudi kwenye darubini.",
+          "visual": {
+            "kicker": "MATRILIONI YANATUMWA",
+            "subtitle": "Chembe chache za mwanga zinazoshikwa na darubini",
+            "title": "Chache Tu Zinarudi"
+          }
+        },
+        {
+          "say": "Kupima safari hiyo kwa miongo kadhaa kumeonyesha Mwezi unasogea mbali sentimita tatu nukta nane kila mwaka.",
+          "visual": {
+            "label": "sentimita kila mwaka",
+            "sub": "Mwezi unasogea taratibu mbali na Dunia"
+          }
+        },
+        {
+          "say": "Vifaa vilivyojengwa vizuri huendelea kutufunza. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Vifaa Bora Hudumu Vizazi"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Wanaanga wa Apollo na magari ya Soviet waliacha vioo maalum Mwezini.\nKwa kupima safari ya sekunde mbili na nusu, wamegundua Mwezi unasogea sentimita tatu nukta nane kila mwaka.\nJe, unadhani ni kifaa gani kingine cha zamani bado kinafanya kazi hadi leo?",
+        "hashtags": [
+          "#mwezi",
+          "#sayansi",
+          "#teknolojia",
+          "#apollo11",
+          "#anga"
+        ],
+        "hook": "Wanasayansi bado wanapiga leza kwenye vioo vilivyoachwa Mwezini. Kwa nini?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
