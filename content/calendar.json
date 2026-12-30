@@ -4437,6 +4437,8 @@
       "hook": "Did a single tulip bulb really crash the Dutch economy in 1637? That is a myth.",
       "id": "c0237",
       "job": "j1a2c67f9975",
+      "makeTries": null,
+      "output": "projects/mix-01062100-tulip-mania-1637-myth/out/mix-01062100-tulip-mania-1637-myth.mp4",
       "planned": true,
       "project": "mix-01062100-tulip-mania-1637-myth",
       "slot": "21:00",
