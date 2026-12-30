@@ -4181,6 +4181,8 @@
     {
       "channel": "tech",
       "date": "2027-01-06",
+      "engine": "studio",
+      "error": null,
       "facts": "A photoelectric smoke detector has a dark inner chamber with a small light beam aimed straight past a light sensor, so normally the sensor sees darkness. When smoke drifts into the chamber, tiny smoke particles bounce and scatter some of that light in all directions. Part of the scattered light hits the sensor, which immediately triggers the loud alarm. Everyday analogy: dust floating through a sunbeam in a dark room makes the beam suddenly visible.",
       "format": "how it works",
       "hook": "Inside many smoke alarms, a tiny light beam is trying to miss a sensor.",
