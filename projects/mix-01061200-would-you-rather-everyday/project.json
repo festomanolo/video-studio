@@ -66,3 +66,15 @@
     },
     {
       "hold": 0.5,
+      "say": "Those save your mornings, but what about the moments everyone actually dreads most?",
+      "visual": {
+        "bgQuery": "alarm clock",
+        "imageQuery": "alarm clock",
+        "label": "FINAL PICK",
+        "text": "The hardest everyday catch yet",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.5,
+      "say": "Fall asleep on command, or tidy your whole room with a single clap?",
