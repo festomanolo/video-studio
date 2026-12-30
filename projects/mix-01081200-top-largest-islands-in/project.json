@@ -93,3 +93,15 @@
       "say": "Which of these five giant islands would you visit first? Save this list for later.",
       "visual": {
         "bgQuery": "coral reef island",
+        "cta": "Save & follow for more",
+        "title": "Which island next?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Australia is a continent, so Greenland takes the crown at about 2,166,000 square kilometres.\n\nWhich of these five islands would you visit first?",
+    "hashtags": [
+      "#largestislands",
+      "#geographyfacts",
+      "#greenland",
