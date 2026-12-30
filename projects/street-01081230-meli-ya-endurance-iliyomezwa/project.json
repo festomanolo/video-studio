@@ -195,3 +195,43 @@
           {
             "cam": "low",
             "cue": "ikazama",
+            "focus": "sh"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "snow"
+      }
+    },
+    {
+      "say": "Wanaume 28 wakabaki bila meli, wakipiga kambi juu ya barafu inayoelea baharini.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "face": "e1",
+            "id": "sh",
+            "look": "captain",
+            "mood": "calm"
+          },
+          {
+            "act": "sit",
+            "at": [
+              0.6,
+              0.1
+            ],
+            "face": "sh",
+            "id": "e1",
+            "look": "explorer",
+            "mood": "sad"
+          }
+        ],
+        "crowd": {
+          "act": "sit",
+          "count": 26,
+          "look": "polar",
+          "mood": "sad"
