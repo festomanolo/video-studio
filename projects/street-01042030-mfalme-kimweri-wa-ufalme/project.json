@@ -240,3 +240,38 @@
             "face": "tr",
             "hold": "ivory",
             "id": "tr2",
+            "look": "trader"
+          }
+        ],
+        "label": "Bonde la Pangani",
+        "photo": {
+          "caption": "Picha: Mdomo wa Mto Pangani, Tanzania",
+          "commons": "File:Pangani River2.jpg",
+          "cue": "Pangani"
+        },
+        "props": [
+          {
+            "at": [
+              1.5,
+              -3.5
+            ],
+            "kind": "dhow"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "tr"
+          },
+          {
+            "cam": "orbit",
+            "cue": "Pangani"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mwaka 1848, mmishonari Johann Ludwig Krapf alipanda Vuga akakutana na Kimweri uso kwa uso.",
