@@ -93,3 +93,6 @@
             "cue": "climate",
             "icon": "🌍",
             "text": "Model Earth's climate"
+          },
+          {
+            "cue": "materials",
