@@ -455,3 +455,36 @@
             "cue": "nifollow"
           }
         ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kimondo cha Mbozi kina uzito wa tani 16 hadi 25, lakini hakuna shimo karibu yake.\nWataalamu wengi wanadhani muda na mmomonyoko vilifuta alama zote.\nJe, unaamini shimo lilifutwa au kuna siri nyingine?",
+    "hashtags": [
+      "#KimondoChaMbozi",
+      "#historia",
+      "#Tanzania",
+      "#Songwe",
+      "#nadharia"
+    ],
+    "hook": "Jiwe la angani lilianguka Mbozi bila kuacha shimo lolote?",
+    "ytDescription": "Kimondo cha Mbozi mkoani Songwe kina uzito wa tani 16 hadi 25 lakini hakuna shimo la mwanguko karibu yake. Tazama nadharia za wataalamu kuhusu fumbo hili la kihistoria, kisha fuatilia simulizi nyingine za Tanzania.",
+    "ytTags": [
+      "Kimondo cha Mbozi",
+      "Mbozi meteorite",
+      "historia ya Tanzania",
+      "Mkoa wa Songwe",
+      "nadharia za historia"
+    ],
+    "ytTitle": "Kwa Nini Kimondo cha Mbozi Hakina Shimo?"
+  },
+  "style": "cinematic",
+  "theme": "night",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street-george"
+  }
+}
