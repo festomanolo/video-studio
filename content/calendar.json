@@ -4351,6 +4351,8 @@
       "output": "projects/mix-01051200-quiz-which-country-invented/out/mix-01051200-quiz-which-country-invented.mp4",
       "planned": true,
       "project": "mix-01051200-quiz-which-country-invented",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Quiz: which country invented it?"
