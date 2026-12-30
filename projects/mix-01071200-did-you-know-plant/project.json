@@ -1,0 +1,57 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "Bamboo can shoot up 90 centimetres to 1 metre in a single day. Which plant fact sounds the most unreal to you? #plantfacts #treefacts #didyouknow #naturefacts #botany",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01071200-did-you-know-plant",
+  "mode": "trend",
+  "music": {
+    "query": "calm nature ambient",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "One plant can grow almost a metre taller in a single day.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.45,
+              0.1
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "guide",
+            "hold": "telescope",
+            "id": "hiker",
+            "look": "explorer",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Fastest grower",
+        "props": [
+          {
+            "at": [
+              0.2,
+              -1.5
+            ],
+            "id": "bamboo",
+            "kind": "tree",
+            "size": 1.4
+          }
+        ],
+        "set": "forest",
+        "shots": [
