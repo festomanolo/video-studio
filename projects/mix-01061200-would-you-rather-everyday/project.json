@@ -78,3 +78,14 @@
     {
       "hold": 1.5,
       "say": "Fall asleep on command, or tidy your whole room with a single clap?",
+      "visual": {
+        "a": "Sleep on command, anywhere",
+        "aPct": 67,
+        "b": "Tidy any room, one clap",
+        "type": "wyr"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Would you trade your whisper for every language? Drop your four picks below.",
+      "visual": {
