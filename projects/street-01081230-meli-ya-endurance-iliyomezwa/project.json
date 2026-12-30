@@ -432,3 +432,43 @@
           "mood": "happy"
         },
         "era": "modern",
+        "label": "Agosti 1916 · Machi 2022",
+        "props": [
+          {
+            "at": [
+              0,
+              -1.8
+            ],
+            "kind": "ship"
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "waliokolewa",
+            "focus": "e1"
+          },
+          {
+            "cam": "pull",
+            "cue": "2022"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Na lile tangazo maarufu la gazeti la kutafuta wafanyakazi? Hakuna nakala halisi iliyowahi kupatikana.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "table",
