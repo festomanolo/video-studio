@@ -519,3 +519,61 @@
           }
         ],
         "set": "savanna",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "insert",
+            "cue": "baobab",
+            "focus": "baobab1"
+          },
+          {
+            "cam": "close",
+            "cue": "spongy",
+            "do": {
+              "farmer": "cheer"
+            },
+            "focus": "narrator",
+            "mood": {
+              "farmer": "happy"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "From daily growth spurts to living water tanks, which of these plants surprised you most?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.5,
+              0.15
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "wave",
+            "at": [
+              0.65,
+              0.15
+            ],
+            "face": "guide",
+            "id": "storyteller",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "era": "africa",
+        "props": [
+          {
+            "at": [
+              0.1,
+              -2.2
+            ],
