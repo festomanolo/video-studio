@@ -77,3 +77,14 @@
             "sub": "bila kukwama"
           }
         ],
+        "title": "Karibu Zaidi Nasi",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kama tochi iliyoshikwa karibu, kila satelaiti huona sehemu ndogo tu ya ardhi chini.",
+      "visual": {
+        "bgQuery": "flashlight beam dark",
+        "kicker": "CHANGAMOTO YAKE",
+        "subtitle": "Karibu zaidi huona eneo dogo",
+        "title": "Eneo Dogo Tu",
