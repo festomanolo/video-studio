@@ -4,19 +4,10 @@
   "fps": 30,
   "id": "tech-01081930-the-supercomputer-that-counts",
   "mode": "explainer",
-  "format": "vertical",
-  "fps": 30,
-  "theme": "ocean",
-  "style": "tech",
-  "voice": {
-    "clone": "fast",
-    "timesteps": 10
-  },
   "music": {
     "query": "ambient electronic pulse",
     "volume": 0.08
   },
-  "caption": "One machine can do 1.1 quintillion calculations per second. #supercomputer #frontier #exascale #techfacts #computing",
   "scenes": [
     {
       "say": "One machine can do a billion billion calculations in a single second.",
