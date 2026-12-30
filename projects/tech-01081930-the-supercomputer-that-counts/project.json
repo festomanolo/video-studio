@@ -50,3 +50,6 @@
       "visual": {
         "type": "diagram",
         "title": "Pulling Together",
+        "nodes": [
+          {
+            "id": "crew",
