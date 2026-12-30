@@ -201,3 +201,44 @@
           },
           {
             "at": [
+              1.1,
+              -1.5
+            ],
+            "kind": "hut"
+          }
+        ],
+        "set": "camp",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "insert",
+            "cue": "Tambora",
+            "focus": "f",
+            "shake": true
+          },
+          {
+            "cam": "wide",
+            "cue": "kishindo"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Mlipuko huo ulirusha majivu na gesi angani, yakafunika na kufifisha mwanga wa jua duniani.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.5,
+              0
+            ],
+            "face": "camera",
+            "id": "s1",
+            "look": "sailor",
+            "mood": "scared"
