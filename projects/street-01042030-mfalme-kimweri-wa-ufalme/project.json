@@ -379,3 +379,38 @@
         ],
         "time": "day",
         "type": "toon"
+      }
+    },
+    {
+      "say": "Mwaka 1862 Kimweri alipofariki, mivutano ya kurithi uongozi ilianza na kudhoofisha ufalme huo.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.8,
+              0.2
+            ],
+            "face": "w1",
+            "id": "e",
+            "look": "elder",
+            "mood": "sad"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.2,
+              0
+            ],
+            "face": "w2",
+            "hold": "spear",
+            "id": "w1",
+            "look": "warrior"
+          },
+          {
+            "act": "scared",
+            "at": [
+              1.0,
+              0
+            ],
+            "face": "w1",
