@@ -1,0 +1,16 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "342b15fc-0b2f-4ed6-bc36-34c3b783c1c6",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/cXct9HhwOS.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "69b713d2-da34-4d94-8c52-67df6e8e7141",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/xhAWE7CK85.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798613820.192432,
+  "queuedAt": 1798613757.575123,
+  "status": "done",
+  "targets": {
