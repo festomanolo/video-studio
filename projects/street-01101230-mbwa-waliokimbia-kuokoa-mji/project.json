@@ -428,3 +428,57 @@
           "caption": "Picha: Leonhard Seppala na mbwa wake, Togo kushoto",
           "commons": "File:Leonhard Seppala with dogs.jpg",
           "cue": "Togo",
+          "secs": 3.2
+        },
+        "set": "ice",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "top",
+            "cue": "ndefu"
+          },
+          {
+            "cam": "close",
+            "cue": "hatari",
+            "focus": "seppala",
+            "shake": true
+          }
+        ],
+        "time": "grey",
+        "type": "toon",
+        "weather": "snow"
+      }
+    },
+    {
+      "say": "Ni mashujaa gani tunasahau kuwashukuru, wanaomalizia au wanaotangulia? Tuambie, kisha nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0.1
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "calm"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.85,
+              0.0
+            ],
+            "face": "s",
+            "id": "p",
+            "look": "polar",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "set": "ice",
+        "shots": [
+          {
