@@ -104,3 +104,57 @@
           {
             "cue": "nyeupe",
             "icon": "⚪",
+            "text": "Zote kwa nguvu = Nyeupe"
+          },
+          {
+            "cue": "nyeusi",
+            "icon": "⚫",
+            "text": "Zote zimezimwa = Nyeusi"
+          }
+        ],
+        "title": "Kila Rangi Kutoka Tatu",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Hakuna taa ya njano inayohitajika, kwa sababu macho yako ndiyo yanayochanganya mwanga huo.",
+      "visual": {
+        "kicker": "KILA NUKTA",
+        "preset": "cubes",
+        "subtitle": "Hakuna taa ya njano inayohitajika",
+        "title": "Inachanganywa Ndani Ya Macho",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Macho yako yanakamilisha kazi ya skrini. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "glowing smartphone night",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Ujanja Mzuri Wa Mwanga",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kila nukta ina taa tatu tu: nyekundu, kijani, na bluu.\nNyekundu na kijani zikiwaka pamoja, ubongo wako unaona njano.\nNi ujanja gani wa skrini uliowahi kukushangaza zaidi?",
+    "hashtags": [
+      "#teknolojia",
+      "#simu",
+      "#skrini",
+      "#rgb",
+      "#maajabuyateknolojia"
+    ],
+    "hook": "Skrini ya simu yako haina mwanga wa njano, lakini unaona njano. Kwa nini?"
+  },
+  "style": "tech",
+  "theme": "aurora",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
