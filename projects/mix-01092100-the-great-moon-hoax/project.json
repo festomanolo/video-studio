@@ -306,3 +306,312 @@
           {
             "at": [
               0.8,
+              -2.2
+            ],
+            "id": "moon",
+            "kind": "planet",
+            "size": 1.2
+          }
+        ],
+        "set": "temple",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "reader"
+          },
+          {
+            "cam": "wide",
+            "cue": "bat-winged"
+          },
+          {
+            "cam": "extreme",
+            "cue": "temples",
+            "focus": "guide"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Newspaper sales soared, and many readers took every wild word seriously.",
+      "visual": {
+        "cast": [
+          {
+            "act": "give",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "face": "right",
+            "hold": "coin",
+            "id": "seller",
+            "look": "worker",
+            "mood": "happy"
+          },
+          {
+            "act": "read",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "seller",
+            "hold": "scroll",
+            "id": "buyer",
+            "look": "gentleman",
+            "mood": "scared"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 45,
+          "mood": "happy"
+        },
+        "era": "modern",
+        "label": "Sales soared",
+        "set": "street",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "medium",
+            "cue": "many",
+            "focus": "buyer"
+          },
+          {
+            "cam": "close",
+            "cue": "seriously",
+            "do": {
+              "buyer": "think"
+            },
+            "focus": "buyer"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "In truth, reporter Richard Adams Locke fabricated the entire series himself.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.5,
+              0.1
+            ],
+            "face": "desk",
+            "hold": "scroll",
+            "id": "locke",
+            "look": "scholar",
+            "mood": "smug"
+          }
+        ],
+        "era": "modern",
+        "label": "Richard Adams Locke",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.4
+            ],
+            "id": "desk",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.4
+            ],
+            "id": "note",
+            "kind": "letter",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.45,
+              -0.4
+            ],
+            "id": "candle",
+            "kind": "candles",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "locke"
+          },
+          {
+            "cam": "close",
+            "cue": "Locke",
+            "do": {
+              "locke": "laugh"
+            },
+            "focus": "locke"
+          },
+          {
+            "cam": "insert",
+            "cue": "fabricated",
+            "focus": "note"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Locke later called it satire, while Herschel had no idea for weeks.",
+      "visual": {
+        "cast": [
+          {
+            "act": "laugh",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "face": "right",
+            "id": "locke",
+            "look": "scholar",
+            "mood": "smug"
+          },
+          {
+            "act": "scared",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "camera",
+            "hold": "telescope",
+            "id": "herschel",
+            "look": "scientist",
+            "mood": "angry"
+          }
+        ],
+        "era": "modern",
+        "label": "Meant as satire",
+        "props": [
+          {
+            "at": [
+              0.8,
+              -0.7
+            ],
+            "id": "globe",
+            "kind": "globe"
+          },
+          {
+            "at": [
+              -0.9,
+              -0.6
+            ],
+            "id": "books",
+            "kind": "books"
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "satire",
+            "focus": "locke"
+          },
+          {
+            "cam": "medium",
+            "cue": "Herschel",
+            "do": {
+              "herschel": "angry"
+            },
+            "focus": "herschel"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "So how easily do we still share a wild headline before checking the source?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "face": "camera",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "guide",
+            "hold": "scroll",
+            "id": "reader",
+            "look": "woman",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Check the source",
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "pull",
+            "focus": "guide"
+          },
+          {
+            "cam": "close",
+            "cue": "share",
+            "focus": "reader"
+          },
+          {
+            "cam": "medium",
+            "cue": "source",
+            "focus": "guide"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "In August 1835, The Sun published six articles claiming Sir John Herschel spotted lunar oceans, blue unicorns, and bat-winged beings.\nReporter Richard Adams Locke later said he fabricated it all as satire.\nHow easily do we still share a wild headline before checking the source?",
+    "hashtags": [
+      "#greatmoonhoax",
+      "#hiddenhistory",
+      "#1835history",
+      "#newyorkhistory",
+      "#mediahistory"
+    ],
+    "hook": "In 1835, a New York newspaper convinced readers there were bat-winged people on the Moon.",
+    "ytDescription": "In 1835, The Sun published six fabricated articles claiming Sir John Herschel spotted bat-winged beings on the Moon. Follow for more Hidden History.",
+    "ytTags": [
+      "great moon hoax",
+      "1835 moon hoax",
+      "the sun newspaper",
+      "richard adams locke",
+      "sir john herschel",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "The Great Moon Hoax of 1835: How a Newspaper Fooled New York"
+  },
+  "style": "editorial",
+  "theme": "royal",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
