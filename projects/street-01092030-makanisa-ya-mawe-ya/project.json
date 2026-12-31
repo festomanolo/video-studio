@@ -31,3 +31,37 @@
           },
           {
             "at": [
+              0,
+              0.2
+            ],
+            "kind": "cross",
+            "y": 0.4
+          }
+        ],
+        "set": "magofu",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "cross",
+            "shake": true
+          },
+          {
+            "cam": "extreme",
+            "cue": "makanisa",
+            "focus": "rock"
+          },
+          {
+            "cam": "crane",
+            "cue": "mwamba"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Hayakujengwa kwa matofali. Yalichongwa kwenda chini kwenye mwamba mwekundu kwa mikono tu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
