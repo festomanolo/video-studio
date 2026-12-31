@@ -1,0 +1,53 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01101230-mbwa-waliokimbia-kuokoa-mji",
+  "mode": "trend",
+  "music": {
+    "query": "id:b22c3e69-5781-4abd-b2de-4a529b2e6aa2",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Kwa nini dunia ilimsahau mbwa shujaa wa kweli?",
+      "visual": {
+        "cast": [
+          {
+            "act": "run",
+            "at": [
+              -0.4,
+              0.1
+            ],
+            "id": "m",
+            "look": "polar",
+            "mood": "scared",
+            "to": [
+              0.4,
+              0.1
+            ]
+          }
+        ],
+        "era": "modern",
+        "label": "Alaska, 1925",
+        "set": "ice",
+        "shots": [
+          {
+            "cam": "extreme",
+            "focus": "m",
+            "shake": true
+          },
+          {
+            "cam": "wide",
+            "cue": "ilimsahau"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "snow"
