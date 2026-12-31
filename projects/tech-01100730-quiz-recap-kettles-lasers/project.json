@@ -110,3 +110,116 @@
       "bottom": "From electric kettles to Linux, every breakthrough starts small.",
       "top": "5 tech magic questions: how many do you remember?"
     },
+    "hashtags": [
+      "#techquiz",
+      "#everydaytech",
+      "#techhistory",
+      "#trivia",
+      "#techmagic"
+    ],
+    "hook": "5 tech magic questions from this week. How many can you get right?",
+    "ytDescription": "Test your memory on five surprising moments in everyday technology, from electric kettles to the first email and Linux. Watch next for more magic hiding in your everyday tech.",
+    "ytTags": [
+      "tech quiz",
+      "tech trivia",
+      "everyday tech",
+      "tech history",
+      "Linux",
+      "first email"
+    ],
+    "ytTitle": "5 Tech Magic Questions: Can You Score 5/5?"
+  },
+  "style": "bold",
+  "theme": "sunset",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Maswali matano kutoka maajabu ya teknolojia wiki hii. Unakumbuka mangapi?",
+          "visual": {
+            "kicker": "CHEMSHA BONGO YA TEKNOLOJIA",
+            "subtitle": "Unakumbuka mangapi?",
+            "title": "Maswali 5 ya Maajabu ya Teknolojia"
+          }
+        },
+        {
+          "say": "Ndani ya birika la umeme, kitu gani hujikunja kama msuli mdogo mvuke unapokipiga?",
+          "visual": {
+            "options": [
+              "Ukanda wa metali mbili",
+              "Kioo cha glasi",
+              "Mpira wa kufungia"
+            ],
+            "question": "Kitu gani hujikunja ndani ya birika mvuke unapokipiga?"
+          }
+        },
+        {
+          "say": "Mwaka sabini na moja, Ray Tomlinson alichagua alama gani kuunganisha jina na kompyuta?",
+          "visual": {
+            "options": [
+              "Alama ya reli",
+              "Alama ya at",
+              "Alama ya asilimia"
+            ],
+            "question": "Ray Tomlinson alichagua alama gani mwaka 1971?"
+          }
+        },
+        {
+          "say": "Kisanduku cha kumbukumbu cha ndege huitwa black box, lakini kina rangi gani hasa?",
+          "visual": {
+            "options": [
+              "Nyeusi tii",
+              "Bluu iliyokolea",
+              "Machungwa angavu"
+            ],
+            "question": "Black box ya ndege ina rangi gani hasa?"
+          }
+        },
+        {
+          "say": "Kabla ujumbe wa kwanza wa ARPANET haujakwama mwaka sitini na tisa, herufi zipi zilitumwa?",
+          "visual": {
+            "options": [
+              "L na O",
+              "H na I",
+              "G na O"
+            ],
+            "question": "Herufi zipi mbili zilitumwa kabla ya ARPANET kukwama mwaka 1969?"
+          }
+        },
+        {
+          "say": "Mwaka tisini na moja, Linus Torvalds alianzisha mfumo gani wa kompyuta kama burudani tu?",
+          "visual": {
+            "options": [
+              "Windows",
+              "Linux",
+              "Android"
+            ],
+            "question": "Linus Torvalds alianzisha mfumo gani mwaka 1991 kama burudani tu?"
+          }
+        },
+        {
+          "say": "Kila hatua kubwa huanza taratibu. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Kila Hatua Kubwa Huanza Taratibu"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Kuanzia siri ya birika la umeme hadi ujumbe wa kwanza uliokwama kwenye intaneti.\nKila hatua kubwa huanza na kitu kidogo.\nUmepata mangapi kati ya matano?",
+        "hashtags": [
+          "#chemshabongo",
+          "#teknolojia",
+          "#maajabuyateknolojia",
+          "#historiayateknolojia",
+          "#maswali"
+        ],
+        "hook": "Maswali 5 ya maajabu ya teknolojia wiki hii. Utapata mangapi?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
