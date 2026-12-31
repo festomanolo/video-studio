@@ -3788,6 +3788,8 @@
       "hook": "In 1814, a wave of beer crashed through a London street.",
       "id": "c0191",
       "job": "j1a2cb5d2423",
+      "makeTries": null,
+      "output": "projects/mix-01112100-the-london-beer-flood/out/mix-01112100-the-london-beer-flood.mp4",
       "planned": true,
       "project": "mix-01112100-the-london-beer-flood",
       "slot": "21:00",
