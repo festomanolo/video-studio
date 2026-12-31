@@ -489,3 +489,48 @@
             },
             "focus": "judge"
           },
+          {
+            "cam": "close",
+            "cue": "accidental",
+            "do": {
+              "judge": "idle"
+            },
+            "focus": "boss",
+            "mood": {
+              "boss": "happy"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Then Parliament refunded the brewery's excise tax on the spilled beer, saving it from bankruptcy.",
+      "visual": {
+        "cast": [
+          {
+            "act": "give",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "face": "boss",
+            "hold": "coin",
+            "id": "mp",
+            "look": "gentleman"
+          },
+          {
+            "act": "cheer",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "mp",
+            "id": "boss",
+            "look": "merchant",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Parliament",
