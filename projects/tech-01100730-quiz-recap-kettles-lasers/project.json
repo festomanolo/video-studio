@@ -1,0 +1,112 @@
+{
+  "caption": "5 tech magic questions from this week. How many did you get right? #techquiz #everydaytech #techhistory #trivia #techmagic",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01100730-quiz-recap-kettles-lasers",
+  "mode": "trend",
+  "music": {
+    "query": "curious upbeat electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Five questions from this week's tech magic. How many do you remember?",
+      "visual": {
+        "bgQuery": "electric kettle kitchen",
+        "kicker": "WEEKLY TECH QUIZ",
+        "subtitle": "How many do you remember?",
+        "title": "5 Tech Magic Questions",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Inside an electric kettle, what bends like a tiny metal muscle when steam hits it?",
+      "visual": {
+        "answer": 0,
+        "bgQuery": "electric kettle steam",
+        "countdown": 2,
+        "options": [
+          "A bimetallic strip",
+          "A glass mirror",
+          "A rubber band"
+        ],
+        "question": "What bends inside a kettle when steam hits it?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Which symbol did Ray Tomlinson pick in nineteen seventy-one to connect name and computer?",
+      "visual": {
+        "answer": 1,
+        "bgQuery": "vintage computer keyboard",
+        "countdown": 2,
+        "options": [
+          "The hash sign",
+          "The at sign",
+          "The percent sign"
+        ],
+        "question": "Which symbol did Ray Tomlinson choose in 1971?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "A plane's flight recorder is called a black box, but what colour is it painted?",
+      "visual": {
+        "answer": 2,
+        "bgQuery": "airplane cockpit",
+        "countdown": 2,
+        "options": [
+          "Jet black",
+          "Dark blue",
+          "Bright orange"
+        ],
+        "question": "What colour is a flight recorder's black box?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Before the first ARPANET message crashed in nineteen sixty-nine, which two letters made it through?",
+      "visual": {
+        "answer": 0,
+        "bgQuery": "old mainframe computer",
+        "countdown": 2,
+        "options": [
+          "L and O",
+          "H and I",
+          "G and O"
+        ],
+        "question": "Which two letters were sent before the 1969 ARPANET crash?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Which operating system did Linus Torvalds introduce in nineteen ninety-one as just a hobby?",
+      "visual": {
+        "answer": 1,
+        "bgQuery": "computer code screen",
+        "countdown": 2,
+        "options": [
+          "Windows",
+          "Linux",
+          "Android"
+        ],
+        "question": "What did Linus Torvalds launch in 1991 as 'just a hobby'?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Every big breakthrough starts small. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "glowing lightbulb",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Every Big Breakthrough Starts Small",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "From a kettle's secret switch to the first broken message on the early internet.\nEvery giant breakthrough started with one tiny detail.\nHow many out of five did you get right?",
+    "card": {
+      "bottom": "From electric kettles to Linux, every breakthrough starts small.",
+      "top": "5 tech magic questions: how many do you remember?"
+    },
