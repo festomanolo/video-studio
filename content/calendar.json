@@ -3758,6 +3758,8 @@
       "hook": "Five famous landmarks. Can you name every single country?",
       "id": "c0190",
       "job": "j1a2caa887f6",
+      "makeTries": null,
+      "output": "projects/mix-01111200-quiz-match-the-famous/out/mix-01111200-quiz-match-the-famous.mp4",
       "planned": true,
       "project": "mix-01111200-quiz-match-the-famous",
       "slot": "12:00",
