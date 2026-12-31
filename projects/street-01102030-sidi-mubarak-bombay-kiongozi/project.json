@@ -66,3 +66,37 @@
             "shake": true
           },
           {
+            "cam": "close",
+            "cue": "vitabu",
+            "focus": "books"
+          },
+          {
+            "cam": "extreme",
+            "cue": "wapelelezi",
+            "focus": "ex"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Jina lake: Sidi Mubarak Bombay. Bila yeye, misafara mikubwa ya Afrika isingefika kokote.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "staff",
+            "id": "s",
+            "look": "trader",
+            "mood": "calm",
+            "to": [
+              0.3,
+              0.2
+            ]
+          }
+        ],
