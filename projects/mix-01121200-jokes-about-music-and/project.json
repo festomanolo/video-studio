@@ -79,3 +79,44 @@
         "imageQuery": "electric guitar",
         "label": "CHORDS",
         "text": "Struck a chord",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 0.8,
+      "say": "Save this for a friend, and tell us your favorite instrument below.",
+      "visual": {
+        "cta": "Save & share a laugh",
+        "title": "WHICH INSTRUMENT?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Six quick music and instrument puns to brighten your feed.\nSend this to the friend who always hums in the car.\nWhich instrument do you play, or wish you could play?",
+    "hashtags": [
+      "#musicjokes",
+      "#puns",
+      "#instruments",
+      "#musichumor",
+      "#cleanjokes"
+    ],
+    "hook": "Why couldn't the piano player open the door? Wait for the last pun.",
+    "ytDescription": "Six quick, kind one-liners about pianos, guitars, drums, choirs, and songs. Tell us in the comments which instrument you play or wish you could play!",
+    "ytTags": [
+      "music jokes",
+      "instrument puns",
+      "clean jokes",
+      "piano jokes",
+      "guitar puns",
+      "short comedy"
+    ],
+    "ytTitle": "6 Clean Music & Instrument Jokes in 40 Seconds"
+  },
+  "style": "bold",
+  "theme": "sunset",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
