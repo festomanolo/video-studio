@@ -523,3 +523,41 @@
           {
             "cam": "wide",
             "cue": "nifollow",
+            "do": {
+              "s": "wave"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Chifu Mirambo aliunganisha Wanyamwezi na kudhibiti njia za biashara kutoka Urambo.\nHata mpelelezi Henry Morton Stanley alikumbana naye.\nJe, nguvu ya himaya iko kwa kiongozi au kwa mfumo?",
+    "hashtags": [
+      "#Mirambo",
+      "#historia",
+      "#Tanzania",
+      "#Tabora",
+      "#simulizi"
+    ],
+    "hook": "Kwa nini Wazungu walimwita chifu huyu wa Tanzania Napoleon?",
+    "ytDescription": "Hadithi ya kweli ya Chifu Mirambo wa Urambo, mfalme wa Wanyamwezi aliyedhibiti biashara ya bara. Tazama simulizi nyingine za historia ya Tanzania kwenye chaneli yetu.",
+    "ytTags": [
+      "Chifu Mirambo",
+      "historia ya Tanzania",
+      "Wanyamwezi",
+      "Urambo",
+      "Tabora"
+    ],
+    "ytTitle": "Kwa nini Chifu Mirambo aliitwa Napoleon wa Afrika?"
+  },
+  "style": "cinematic",
+  "theme": "forest",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street-george"
+  }
+}
