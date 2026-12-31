@@ -223,3 +223,40 @@
           "cue": "himaya",
           "secs": 3.2
         },
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "Urambo",
+            "focus": "mi"
+          },
+          {
+            "cam": "wide",
+            "cue": "himaya"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wafanyabiashara wa Tabora walipompinga, majeshi yake yalikabiliana nao na kudhibiti misafara yote.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.8,
+              0
+            ],
+            "face": "mi",
+            "id": "t",
+            "look": "trader"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.8,
