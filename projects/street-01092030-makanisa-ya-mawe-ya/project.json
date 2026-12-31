@@ -99,3 +99,37 @@
           "cue": "Yalichongwa"
         },
         "props": [
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "kind": "rock",
+            "size": 1.8
+          }
+        ],
+        "set": "camp",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "w1"
+          },
+          {
+            "cam": "close",
+            "cue": "mwamba",
+            "focus": "w1"
+          },
+          {
+            "cam": "wide",
+            "cue": "mikono"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, mwaka elfu moja mia moja themanini na saba, wakati wa Mfalme Lalibela.",
+      "visual": {
+        "cast": [
+          {
