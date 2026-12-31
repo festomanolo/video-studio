@@ -4371,6 +4371,8 @@
     {
       "channel": "tech",
       "date": "2027-01-10",
+      "engine": "studio",
+      "error": null,
       "facts": "Most of the water on Earth is salty ocean water that humans cannot drink directly. Modern desalination plants use reverse osmosis: powerful pumps push seawater at high pressure against special membranes with microscopic pores. Water molecules slip through the membrane while dissolved salt and impurities are left behind. Today, desalination uses a lot of electricity and leaves behind very salty brine that must be handled carefully, so engineers are pairing plants with solar power and better membranes to lower costs. Inspiring idea: thoughtful engineering can help turn scarcity into abundance.",
       "format": "future",
       "hook": "Scientists can squeeze fresh drinking water straight out of the ocean.",
