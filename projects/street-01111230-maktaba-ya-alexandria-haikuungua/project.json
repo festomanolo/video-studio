@@ -186,3 +186,35 @@
           },
           {
             "id": "sc",
+            "look": "scholar",
+            "at": [0.8, 0],
+            "face": "sa",
+            "act": "give",
+            "hold": "book"
+          }
+        ],
+        "props": [
+          {
+            "kind": "ship",
+            "at": [-1.2, -2.5]
+          },
+          {
+            "kind": "crate",
+            "at": [0.9, 0.7]
+          }
+        ],
+        "shots": [
+          {
+            "cam": "track",
+            "focus": "sa"
+          },
+          {
+            "cue": "mafunjo",
+            "cam": "close",
+            "focus": "sc"
+          },
+          {
+            "cue": "dunia",
+            "cam": "orbit"
+          }
+        ],
