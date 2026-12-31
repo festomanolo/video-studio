@@ -1,0 +1,45 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "ancient stone architecture",
+  "caption": "Five famous landmarks, five countries. How many did you get right? #geographyquiz #worldlandmarks #triviaquiz #traveltrivia",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01111200-quiz-match-the-famous",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat adventure",
+    "volume": 0.09
+  },
+  "scenes": [
+    {
+      "say": "Five famous landmarks. Can you name every single country?",
+      "visual": {
+        "bgQuery": "ancient stone monument",
+        "emoji": "🌍",
+        "text": "5 FAMOUS LANDMARKS",
+        "type": "hook"
+      }
+    },
+    {
+      "say": "First up: in which country is the rock-carved ancient city of Petra?",
+      "visual": {
+        "answer": 0,
+        "bgQuery": "Petra Jordan",
+        "countdown": 3,
+        "options": [
+          "Jordan",
+          "Morocco",
+          "Greece"
+        ],
+        "question": "Where is the ancient city of Petra?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Next, which country is home to the Inca mountain city of Machu Picchu?",
+      "visual": {
+        "answer": 1,
+        "bgQuery": "Machu Picchu",
+        "countdown": 3,
