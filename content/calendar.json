@@ -4630,6 +4630,8 @@
     {
       "channel": "mix",
       "date": "2027-01-10",
+      "engine": "studio",
+      "error": null,
       "facts": "Write 5 or 6 fresh, original, kind one-liner jokes and puns about jogging, football, tennis, treadmills and team sports. Pause one beat after each punchline. No jokes about body size or weight. No facts needed. Ask viewers in the caption what their favourite sport is.",
       "format": "jokes",
       "hook": "I joined a running club, mostly because they promised snacks at the finish.",
