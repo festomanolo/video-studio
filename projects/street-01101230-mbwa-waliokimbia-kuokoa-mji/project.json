@@ -482,3 +482,57 @@
         "set": "ice",
         "shots": [
           {
+            "cam": "orbit"
+          },
+          {
+            "cam": "close",
+            "cue": "mashujaa",
+            "focus": "s"
+          },
+          {
+            "cam": "push",
+            "cue": "nifollow",
+            "do": {
+              "s": "wave"
+            },
+            "focus": "s",
+            "mood": {
+              "s": "happy"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "snow"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mwaka 1925, timu za mbwa zilikimbiza dawa kuokoa mji wa Nome, Alaska.\nBalto alipata umaarufu mkubwa, lakini Togo na Seppala walibeba mzigo mzito zaidi.\nNi mashujaa gani kwenye maisha ambao dunia husahau kuwashukuru?",
+    "hashtags": [
+      "#historia",
+      "#Tanzania",
+      "#Balto",
+      "#Togo",
+      "#siri"
+    ],
+    "hook": "Balto alipata sanamu New York, lakini mbwa mwingine ndiye alikimbia sehemu hatari zaidi.",
+    "ytDescription": "Mwaka 1925, mbwa wa sled walikimbia kupeleka dawa kuokoa watoto wa Nome, Alaska. Nifollow kwa hadithi za kweli za historia na siri za dunia.",
+    "ytTags": [
+      "historia",
+      "Balto",
+      "Togo",
+      "Nome Alaska 1925",
+      "siri za dunia",
+      "simulizi za kweli"
+    ],
+    "ytTitle": "Kwa Nini Dunia Ilimsahau Mbwa Shujaa wa Kweli? (1925)"
+  },
+  "style": "cinematic",
+  "theme": "slate",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street-george"
+  }
+}
