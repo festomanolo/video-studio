@@ -13,5 +13,7 @@
   "publishedAt": 1798707821.855392,
   "queuedAt": 1798707672.374912,
   "status": "done",
+  "targets": {
+    "instagram-owner": {
   "status": "pending"
 }
