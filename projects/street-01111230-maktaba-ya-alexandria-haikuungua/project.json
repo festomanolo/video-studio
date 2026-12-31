@@ -438,3 +438,35 @@
     {
       "say": "Je, elimu hupotea zaidi kwa moto au kwa kupuuzwa? Andika chini, kisha nifollow.",
       "visual": {
+        "type": "toon",
+        "set": "pwani",
+        "time": "dusk",
+        "cast": [
+          {
+            "id": "ms",
+            "look": "msimulizi",
+            "at": [0, 0],
+            "act": "talk",
+            "hold": "lantern",
+            "mood": "happy"
+          }
+        ],
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "ms"
+          },
+          {
+            "cue": "Andika",
+            "cam": "close",
+            "focus": "ms"
+          },
+          {
+            "cue": "nifollow",
+            "cam": "wide"
+          }
+        ]
+      }
+    }
+  ]
+}
