@@ -1,0 +1,40 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "Six quick jokes about running, treadmills, tennis, football, and surviving the gym. What is your favourite sport? #sportsjokes #gymhumor #runningclub #cleancomedy #workoutlaughs",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01101200-jokes-about-sports-gyms",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat funky",
+    "under": 16
+  },
+  "scenes": [
+    {
+      "hold": 0.6,
+      "say": "I joined a running club, mostly because they promised snacks at the finish.",
+      "visual": {
+        "bgQuery": "running track shoes",
+        "emoji": "🏃",
+        "text": "Snacks at the finish",
+        "type": "hook"
+      }
+    },
+    {
+      "hold": 1.1,
+      "say": "My morning jog is mostly a brisk walk past the bakery, pretending I'm lost.",
+      "visual": {
+        "bgQuery": "jogger park path",
+        "label": "JOGGING",
+        "text": "Brisk walk past the bakery",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.1,
+      "say": "Treadmills are just giant conveyor belts for people who miss airport security lines.",
+      "visual": {
+        "bgQuery": "gym treadmill",
+        "label": "TREADMILL",
