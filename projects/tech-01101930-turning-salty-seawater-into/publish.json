@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "6ab0030a-b5e6-4210-bfaf-38b8096979dd",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/4yhfBDHbvP.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "66212f80-53e3-448f-b046-593cd35806ce",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/5rAF8ikPG3.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798693378.882573,
+  "queuedAt": 1798693303.340029,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "Scientists can squeeze fresh drinking water straight out of the ocean. How do you get the salt out?\n\nPowerful pumps push seawater through membranes with microscopic pores. Now solar power and better membranes are helping bring costs down. Would you drink desalinated ocean water every day?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#desalination #reverseosmosis #cleanwater #watertech #EverydayTechMagic\n\nCredits:\nimage \"Salty Ground (12754827445)\" by Pacific Southwest Region USFWS from Sacramento, US (Public domain) https://commons.wikimedia.org/wiki/File:Salty_Ground_(12754827445).jpg\nimage \"Breaking waves, Sète cf03\" by Christian Ferrer (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Breaking_waves,_S%C3%A8te_cf03.jpg\nimage \"Water Pipes - Water Heater\" by Tony Webster (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Water_Pipes_-_Water_Heater.jpg\nimage \"Clear glass with water dews\" by Juairiaa (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Clear_glass_with_water_dews.jpg\nimage \"Overhead power lines in Iran-Qom City 18\" by Mostafameraji (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Overhead_power_lines_in_Iran-Qom_City_18.jpg\nimage \"Andrew Nicholl - Sunrise on the Indian Ocean (1849)\" by Andrew Nicholl (Public domain) https://commons.wikimedia.org/wiki/File:Andrew_Nicholl_-_Sunrise_on_the_Indian_Ocean_(1849).jpg",
+      "channel": "_festomanolo",
+      "date": "2027-01-10T16:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:30 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmyb3lhgj001y9kj0pb3puwm2"
+        }
+      ],
+      "scheduledAt": 1798693378.882294,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
