@@ -134,3 +134,37 @@
           {
             "act": "idle",
             "at": [
+              0,
+              0.3
+            ],
+            "id": "mt",
+            "look": "mtoto",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              -0.9,
+              0
+            ],
+            "face": "mt",
+            "id": "ma",
+            "look": "mama"
+          },
+          {
+            "act": "talk",
+            "at": [
+              0.9,
+              0
+            ],
+            "face": "mt",
+            "id": "el",
+            "look": "elder"
+          }
+        ],
+        "label": "Karibu mwaka 1820",
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "establish"
+          },
