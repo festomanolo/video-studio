@@ -4681,6 +4681,8 @@
       "hook": "In 1943, British spies fooled an army with a fictional officer and fake love letters.",
       "id": "c0245",
       "job": "j1a2ca79fc5b",
+      "makeTries": null,
+      "output": "projects/mix-01102100-operation-mincemeat-the-fake/out/mix-01102100-operation-mincemeat-the-fake.mp4",
       "planned": true,
       "project": "mix-01102100-operation-mincemeat-the-fake",
       "slot": "21:00",
