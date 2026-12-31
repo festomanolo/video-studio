@@ -4358,6 +4358,7 @@
       "job": "j1a2c9d6d992",
       "mode": "trend",
       "planned": true,
+      "project": "tech-01100730-quiz-recap-kettles-lasers",
       "slot": "07:30",
       "status": "planned",
       "topic": "Quiz recap: kettles, lasers and the first email"
