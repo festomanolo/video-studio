@@ -3792,6 +3792,8 @@
       "output": "projects/mix-01112100-the-london-beer-flood/out/mix-01112100-the-london-beer-flood.mp4",
       "planned": true,
       "project": "mix-01112100-the-london-beer-flood",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "The London Beer Flood of 1814"
