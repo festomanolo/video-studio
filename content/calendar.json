@@ -4959,6 +4959,8 @@
     {
       "channel": "street",
       "date": "2027-01-10",
+      "engine": "studio",
+      "error": null,
       "facts": "Sidi Mubarak Bombay was born around 1820 into a Yao family near the border of modern Tanzania and Mozambique. Captured by slavers as a boy, he was taken through Kilwa and Zanzibar to India, where he learned Hindi before gaining his freedom and returning to Zanzibar. He became the indispensable guide and caravan captain for famous 19th-century expeditions across East and Central Africa, serving Richard Burton and John Hanning Speke in 1856 to 1859, Speke and James Grant, Henry Morton Stanley's 1871 search for David Livingstone, and Verney Lovett Cameron's crossing of the continent from 1873 to 1875. In 1876, the Royal Geographical Society in London awarded him a Silver Medal and a lifetime pension. He died in 1885.",
       "format": "shujaa aliyesahaulika",
       "hook": "Kwa nini vitabu vilimsahau kiongozi aliyewaongoza wapelelezi wote?",
