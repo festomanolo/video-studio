@@ -218,3 +218,34 @@
             "cam": "orbit"
           }
         ],
+        "photo": {
+          "commons": "File:Ancient Egypt Papyrus Writing (28750244165).jpg",
+          "cue": "mafunjo",
+          "caption": "Picha: Gombo la mafunjo la Misri ya kale"
+        }
+      }
+    },
+    {
+      "say": "Kisha mwaka arobaini na nane kabla ya Kristo, vita vya Julius Caesar vikawasha moto Alexandria.",
+      "visual": {
+        "type": "toon",
+        "set": "street",
+        "time": "night",
+        "weather": "embers",
+        "era": "egypt",
+        "label": "Alexandria, 48 KK",
+        "cast": [
+          {
+            "id": "jc",
+            "look": "roman",
+            "at": [-0.6, 0],
+            "face": "right",
+            "act": "point",
+            "hold": "sword",
+            "mood": "angry"
+          },
+          {
+            "id": "sc",
+            "look": "scholar",
+            "at": [0.8, 0.3],
+            "face": "left",
