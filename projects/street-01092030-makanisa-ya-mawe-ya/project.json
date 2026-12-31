@@ -167,3 +167,37 @@
         "type": "toon"
       }
     },
+    {
+      "say": "Yerusalemu ilipokuwa ngumu kufikika, alitaka mahujaji wa Ethiopia wapate Yerusalemu mpya nyumbani.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "el",
+            "hold": "cross",
+            "id": "king",
+            "look": "chief"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "king",
+            "hold": "book",
+            "id": "el",
+            "look": "elder"
+          }
+        ],
+        "crowd": {
+          "act": "walk",
+          "count": 24,
+          "mood": "calm"
+        },
+        "era": "africa",
+        "photo": {
