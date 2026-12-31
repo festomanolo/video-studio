@@ -71,5 +71,61 @@
       "platform": "youtube",
       "result": [
         {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmyazhpof001t9kj05ug4s65v"
+        }
+      ],
+      "scheduledAt": 1798686484.344012,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "tech quiz",
+            "value": "tech quiz"
+          },
+          {
+            "label": "tech trivia",
+            "value": "tech trivia"
+          },
+          {
+            "label": "everyday tech",
+            "value": "everyday tech"
+          },
+          {
+            "label": "tech history",
+            "value": "tech history"
+          },
+          {
+            "label": "Linux",
+            "value": "Linux"
+          },
+          {
+            "label": "first email",
+            "value": "first email"
+          },
+          {
+            "label": "techquiz",
+            "value": "techquiz"
+          },
+          {
+            "label": "everydaytech",
+            "value": "everydaytech"
+          },
+          {
+            "label": "techhistory",
+            "value": "techhistory"
+          },
+          {
+            "label": "trivia",
+            "value": "trivia"
+          },
+          {
+            "label": "techmagic",
+            "value": "techmagic"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
   "status": "pending"
 }
