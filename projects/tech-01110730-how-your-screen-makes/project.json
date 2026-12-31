@@ -1,0 +1,296 @@
+{
+  "caption": "Your phone screen has no yellow light, yet you see yellow. #screentech #rgb #opticalillusion #everydaytech #howitworks",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01110730-how-your-screen-makes",
+  "mode": "explainer",
+  "music": {
+    "query": "curious electronic ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Your phone screen has no yellow light, yet you see yellow.",
+      "visual": {
+        "bgQuery": "smartphone screen closeup",
+        "kicker": "NO YELLOW LIGHT",
+        "title": "How Screens Fake Yellow",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Every tiny dot on your screen holds just three smaller lights: red, green, and blue.",
+      "visual": {
+        "bgQuery": "pixel screen macro",
+        "label": "tiny subpixels per pixel",
+        "sub": "red, green, and blue only",
+        "type": "stat",
+        "value": "3"
+      }
+    },
+    {
+      "say": "Why those three? Your eyes have three colour sensors, called cones, tuned to those same lights.",
+      "visual": {
+        "bgQuery": "human eye iris",
+        "items": [
+          {
+            "cue": "three",
+            "icon": "🔴",
+            "text": "Red-tuned cone cells"
+          },
+          {
+            "cue": "cones",
+            "icon": "🟢",
+            "text": "Green-tuned cone cells"
+          },
+          {
+            "cue": "lights",
+            "icon": "🔵",
+            "text": "Blue-tuned cone cells"
+          }
+        ],
+        "title": "Your Eye's Three Cones",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Think of three light meters. When red and green glow together, two meters fire.",
+      "visual": {
+        "bgQuery": "rgb light mixing",
+        "nodes": [
+          {
+            "cue": "red",
+            "id": "rg",
+            "label": "Red + Green",
+            "sub": "glow together"
+          },
+          {
+            "cue": "meters",
+            "id": "cones",
+            "label": "Eye Meters",
+            "sub": "red and green fire"
+          },
+          {
+            "cue": "fire",
+            "id": "yellow",
+            "label": "Brain Sees Yellow",
+            "sub": "same signal"
+          }
+        ],
+        "title": "How Two Lights Trick Your Eye",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "That exact double signal matches real yellow light, so your brain simply paints it yellow.",
+      "visual": {
+        "bgQuery": "yellow neon light",
+        "kicker": "NO YELLOW LED NEEDED",
+        "subtitle": "Two lights, one yellow signal",
+        "title": "Your Brain Paints Yellow",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Blast all three at full strength for white, or turn them all off for black.",
+      "visual": {
+        "bgQuery": "led display closeup",
+        "items": [
+          {
+            "cue": "three",
+            "icon": "🟡",
+            "text": "Red + Green = Yellow"
+          },
+          {
+            "cue": "white",
+            "icon": "⚪",
+            "text": "All three at full = White"
+          },
+          {
+            "cue": "black",
+            "icon": "⚫",
+            "text": "All three off = Black"
+          }
+        ],
+        "title": "Every Shade From Three",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "No yellow L E D is needed, because your eyes mix the light for you.",
+      "visual": {
+        "kicker": "EVERY PIXEL",
+        "preset": "cubes",
+        "subtitle": "No yellow L E D needed",
+        "title": "Mixed Inside Your Eyes",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Your eyes finish what the screen starts. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "glowing smartphone night",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "A Clever Trick Of Light",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Every pixel only has red, green, and blue lights.\nWhen red and green glow together, your brain sees yellow.\nWhich screen illusion surprised you the most?",
+    "card": {
+      "bottom": "Red and green subpixels team up to trigger your eye's cones.",
+      "top": "Your phone has no yellow light, yet you see yellow"
+    },
+    "hashtags": [
+      "#screentech",
+      "#rgb",
+      "#opticalillusion",
+      "#everydaytech",
+      "#howitworks"
+    ],
+    "hook": "Your phone screen has no yellow light, yet you see yellow. How?",
+    "ytDescription": "Your phone screen only uses red, green, and blue subpixels, yet you still see bright yellow. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "how screens work",
+      "RGB pixels",
+      "subpixels",
+      "colour vision",
+      "cones",
+      "everyday tech"
+    ],
+    "ytTitle": "How Your Phone Screen Makes Yellow Without Yellow Light"
+  },
+  "style": "tech",
+  "theme": "aurora",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Skrini ya simu yako haina mwanga wa njano, lakini bado unaona rangi ya njano.",
+          "visual": {
+            "kicker": "HAKUNA MWANGA WA NJANO",
+            "title": "Jinsi Skrini Inavyotengeneza Njano"
+          }
+        },
+        {
+          "say": "Kila nukta moja kwenye skrini yako ina taa ndogo tatu tu: nyekundu, kijani, na bluu.",
+          "visual": {
+            "label": "taa ndogo kwa kila nukta",
+            "sub": "nyekundu, kijani, na bluu pekee"
+          }
+        },
+        {
+          "say": "Kwa nini tatu? Macho yako yana seli tatu za rangi zinazoitwa koni kwa taa hizo.",
+          "visual": {
+            "items": [
+              {
+                "cue": "tatu",
+                "icon": "🔴",
+                "text": "Seli za rangi nyekundu"
+              },
+              {
+                "cue": "koni",
+                "icon": "🟢",
+                "text": "Seli za rangi kijani"
+              },
+              {
+                "cue": "taa",
+                "icon": "🔵",
+                "text": "Seli za rangi bluu"
+              }
+            ],
+            "title": "Seli Tatu Za Jicho"
+          }
+        },
+        {
+          "say": "Zifikirie kama vipimo vitatu vya mwanga. Nyekundu na kijani zikiwaka pamoja, vipimo viwili vinawaka.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Nyekundu",
+                "id": "rg",
+                "label": "Nyekundu + Kijani",
+                "sub": "zinawaka pamoja"
+              },
+              {
+                "cue": "vipimo",
+                "id": "cones",
+                "label": "Vipimo Vya Jicho",
+                "sub": "nyekundu na kijani"
+              },
+              {
+                "cue": "vinawaka",
+                "id": "yellow",
+                "label": "Ubongo Unaona Njano",
+                "sub": "ujumbe uleule"
+              }
+            ],
+            "title": "Taa Mbili Zinavyodanganya Jicho"
+          }
+        },
+        {
+          "say": "Ujumbe huo unafanana na mwanga halisi wa njano, kwa hiyo ubongo wako unaona njano.",
+          "visual": {
+            "kicker": "HAIHITAJI TAA YA NJANO",
+            "subtitle": "Taa mbili, ujumbe mmoja wa njano",
+            "title": "Ubongo Wako Unapaka Njano"
+          }
+        },
+        {
+          "say": "Washa zote tatu kwa nguvu zote upate nyeupe, au zizime zote upate nyeusi.",
+          "visual": {
+            "items": [
+              {
+                "cue": "tatu",
+                "icon": "🟡",
+                "text": "Nyekundu + Kijani = Njano"
+              },
+              {
+                "cue": "nyeupe",
+                "icon": "⚪",
+                "text": "Zote kwa nguvu = Nyeupe"
+              },
+              {
+                "cue": "nyeusi",
+                "icon": "⚫",
+                "text": "Zote zimezimwa = Nyeusi"
+              }
+            ],
+            "title": "Kila Rangi Kutoka Tatu"
+          }
+        },
+        {
+          "say": "Hakuna taa ya njano inayohitajika, kwa sababu macho yako ndiyo yanayochanganya mwanga huo.",
+          "visual": {
+            "kicker": "KILA NUKTA",
+            "subtitle": "Hakuna taa ya njano inayohitajika",
+            "title": "Inachanganywa Ndani Ya Macho"
+          }
+        },
+        {
+          "say": "Macho yako yanakamilisha kazi ya skrini. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Ujanja Mzuri Wa Mwanga"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Kila nukta ina taa tatu tu: nyekundu, kijani, na bluu.\nNyekundu na kijani zikiwaka pamoja, ubongo wako unaona njano.\nNi ujanja gani wa skrini uliowahi kukushangaza zaidi?",
+        "hashtags": [
+          "#teknolojia",
+          "#simu",
+          "#skrini",
+          "#rgb",
+          "#maajabuyateknolojia"
+        ],
+        "hook": "Skrini ya simu yako haina mwanga wa njano, lakini unaona njano. Kwa nini?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
