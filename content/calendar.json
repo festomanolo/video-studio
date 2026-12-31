@@ -4379,6 +4379,8 @@
       "hook": "Scientists can squeeze fresh drinking water straight out of the ocean.",
       "id": "c0231",
       "job": "j1a2ca1a0ddb",
+      "makeTries": null,
+      "output": "projects/tech-01101930-turning-salty-seawater-into/out/tech-01101930-turning-salty-seawater-into.mp4",
       "planned": true,
       "project": "tech-01101930-turning-salty-seawater-into",
       "slot": "19:30",
