@@ -218,6 +218,108 @@
             ],
             "kind": "crate"
           }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "track",
+            "focus": "sa"
+          },
+          {
+            "cam": "close",
+            "cue": "mafunjo",
+            "focus": "sc"
+          },
+          {
+            "cam": "orbit",
+            "cue": "dunia"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Kisha mwaka arobaini na nane kabla ya Kristo, vita vya Julius Caesar vikawasha moto Alexandria.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "right",
+            "hold": "sword",
+            "id": "jc",
+            "look": "roman",
+            "mood": "angry"
+          },
+          {
+            "act": "run",
+            "at": [
+              0.8,
+              0.3
+            ],
+            "face": "left",
+            "hold": "scroll",
+            "id": "sc",
+            "look": "scholar",
+            "mood": "scared"
+          }
+        ],
+        "crowd": {
+          "act": "walk",
+          "count": 28,
+          "face": "right",
+          "look": "soldier"
+        },
+        "era": "egypt",
+        "label": "Alexandria, 48 KK",
+        "photo": {
+          "caption": "Picha: Sanamu ya Julius Caesar",
+          "commons": "File:Bust of Julius Caesar 2.jpg",
+          "cue": "Julius"
+        },
+        "props": [
+          {
+            "at": [
+              0.2,
+              -1.2
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "jc",
+            "shake": true
+          },
+          {
+            "cam": "medium",
+            "cue": "vita",
+            "focus": "sc"
+          },
+          {
+            "cam": "top",
+            "cue": "moto"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo siri ilipo. Moto ule uliharibu sehemu tu ya vitabu, si vyote.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
   "social": {
     "hook": "Maktaba ya Alexandria haikuungua yote usiku mmoja kama tulivyoambiwa 😳",
     "caption": "Kwa miaka mingi tumeambiwa moto mmoja ulifuta hazina ya dunia. Lakini ushahidi wa historia unasema hadithi tofauti kabisa.\n\nJe, maarifa hupotea zaidi kwa moto au kwa kupuuzwa?",
