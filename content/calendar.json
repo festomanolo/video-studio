@@ -4671,6 +4671,7 @@
       "topic": "Jokes about sports, gyms and running"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2027-01-10",
       "engine": "studio",
