@@ -3568,6 +3568,8 @@
     {
       "channel": "tech",
       "date": "2027-01-11",
+      "engine": "studio",
+      "error": null,
       "facts": "Every pixel on a typical screen has three tiny subpixels: red, green and blue. Human eyes have three types of colour-sensing cells, called cones, tuned mostly to red, green and blue light. When red and green subpixels glow together, they trigger our eyes the same way true yellow light does, so our brain sees yellow. Mixing red, green and blue at full strength looks white. All three off looks black. No yellow LED is needed.",
       "format": "how it works",
       "hook": "Your phone screen has no yellow light, yet you see yellow.",
