@@ -32,3 +32,37 @@
           }
         ],
         "era": "modern",
+        "label": "Misafara ya Afrika, Karne ya 19",
+        "props": [
+          {
+            "at": [
+              0.2,
+              -0.8
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "kind": "map",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.5,
+              -0.8
+            ],
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "map",
+            "shake": true
+          },
+          {
