@@ -75,3 +75,4 @@
 - **healthy**: Calendar production has 0 failed items, 203 `ready`, 1 actively `making` (`c0228`, `2027-01-09`), and 54 `planned`.
 - **needs a human**: `/Volumes/MacX` is down to `7.8Gi` free (`174Gi` / `182Gi`, 96% used), which is under the 8 GB threshold — free up disk space (e.g., clean old renders or `.cache/`).
 - **needs a human**: One `planned` item in [calendar.json](file:///Volumes/MacX/projects/video-studio/content/calendar.json#L1358-L1376) is dated before today (`2026-12-31`): `c0070` (`2026-12-12`, "Why dark mode saves battery on some phones", `tries: 1`), still queued behind upcoming slots — trigger it manually in the GUI or mark it `skipped`.
+
