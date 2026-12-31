@@ -320,3 +320,57 @@
             "cam": "low",
             "cue": "maarufu",
             "do": {
+              "kaasen": "cheer"
+            },
+            "focus": "kaasen"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon",
+        "weather": "snow"
+      }
+    },
+    {
+      "say": "Sanamu ya Balto ipo Central Park, New York. Lakini hapa ndipo siri ilipo.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "guide",
+            "id": "visitor",
+            "look": "child",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Central Park, New York",
+        "photo": {
+          "caption": "Picha: Sanamu ya Balto, Central Park, New York",
+          "commons": "File:Balto.jpg",
+          "cue": "Sanamu",
+          "secs": 2.8
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -1.2
+            ],
+            "id": "statue",
+            "kind": "statue"
+          }
+        ],
