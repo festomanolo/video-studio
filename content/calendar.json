@@ -3741,6 +3741,8 @@
     {
       "channel": "mix",
       "date": "2027-01-11",
+      "engine": "studio",
+      "error": null,
       "facts": "Five multiple-choice questions, each with three distinct options and exactly one correct answer, and all five answers different. Q1: In which country is the rock-carved ancient city of Petra? Options: Jordan (correct), Morocco, Greece. Q2: In which country is the Inca mountain city of Machu Picchu? Options: Peru (correct), Chile, Portugal. Q3: In which country is the temple complex of Angkor Wat? Options: Cambodia (correct), Vietnam, Nepal. Q4: In which country is the ancient Roman Colosseum? Options: Italy (correct), Turkey, Austria. Q5: In which country is Mount Kilimanjaro, Africa's highest mountain? Options: Tanzania (correct), Ethiopia, Ghana.",
       "format": "quiz",
       "hook": "Five famous landmarks. Can you name every single country?",
