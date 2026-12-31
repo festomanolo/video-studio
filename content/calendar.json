@@ -4607,6 +4607,7 @@
       "topic": "Short story: the runaway kite that found a new friend"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2027-01-09",
       "engine": "studio",
