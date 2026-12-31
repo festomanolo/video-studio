@@ -89,3 +89,49 @@
         "bgQuery": "Mount Kilimanjaro",
         "countdown": 3,
         "options": [
+          "Ethiopia",
+          "Ghana",
+          "Tanzania"
+        ],
+        "question": "Where is Mount Kilimanjaro?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "How many did you get right? Save this and challenge a friend.",
+      "visual": {
+        "bgQuery": "compass travel",
+        "label": "YOUR SCORE?",
+        "text": "Comment how many you got right!",
+        "type": "fact"
+      }
+    }
+  ],
+  "social": {
+    "caption": "From rock-carved cities to Africa's highest mountain, test your world geography.\n\nHow many of the five did you get right?",
+    "hashtags": [
+      "#geographyquiz",
+      "#worldlandmarks",
+      "#triviaquiz",
+      "#traveltrivia",
+      "#guessthecountry"
+    ],
+    "hook": "Five iconic landmarks, five countries. Most people miss at least one — can you get all five?",
+    "ytDescription": "Test your world geography by matching five iconic landmarks—Petra, Machu Picchu, Angkor Wat, the Roman Colosseum, and Mount Kilimanjaro—to their countries. Watch more quick geography quizzes on the channel next!",
+    "ytTags": [
+      "geography quiz",
+      "famous landmarks",
+      "guess the country",
+      "world trivia",
+      "landmark quiz"
+    ],
+    "ytTitle": "Can You Match All 5 Famous Landmarks to Their Country?"
+  },
+  "style": "bold",
+  "template": "quiz",
+  "theme": "sunset",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
