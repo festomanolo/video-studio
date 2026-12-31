@@ -344,3 +344,34 @@
       }
     },
     {
+      "say": "Wanahistoria wanasema maktaba ilififia polepole kwa karne nyingi, si kwa moto mmoja mkubwa.",
+      "visual": {
+        "type": "toon",
+        "set": "temple",
+        "time": "dusk",
+        "era": "egypt",
+        "cast": [
+          {
+            "id": "sc",
+            "look": "scholar",
+            "at": [0, 0],
+            "act": "think",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "column",
+            "at": [-1.0, -1.0]
+          },
+          {
+            "kind": "books",
+            "at": [0.6, 0.4]
+          }
+        ],
+        "shots": [
+          {
+            "cam": "pull",
+            "focus": "sc"
+          },
+          {
