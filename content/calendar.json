@@ -3928,6 +3928,8 @@
     {
       "channel": "street",
       "date": "2027-01-11",
+      "engine": "studio",
+      "error": null,
       "facts": "Hidden History: Library of Alexandria. Facts: founded in the 3rd century BC under the Ptolemies in Egypt; scholars collected scrolls from across the known world; a fire during Julius Caesar's war in Alexandria in 48 BC damaged part of the city's collections; historians say the library faded slowly over centuries through lost funding and political upheaval, not one dramatic blaze. Tone: calm documentary narrator, myth-versus-fact structure.",
       "format": "siri za dunia",
       "hook": "Nani alitudanganya maktaba kubwa iliungua usiku mmoja?",
