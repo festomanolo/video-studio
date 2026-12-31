@@ -373,3 +373,37 @@
             "id": "g",
             "look": "gentleman"
           },
+          {
+            "act": "idle",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "g",
+            "id": "s",
+            "look": "trader",
+            "mood": "happy"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 28
+        },
+        "era": "modern",
+        "label": "London, 1876",
+        "photo": {
+          "caption": "Picha: Royal Geographical Society, London, 2025",
+          "commons": "File:Royal Geographical Society 2025-09-18.jpg",
+          "cue": "London"
+        },
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "London",
+            "focus": "g"
+          },
+          {
