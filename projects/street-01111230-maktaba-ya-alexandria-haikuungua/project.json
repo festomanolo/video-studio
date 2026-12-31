@@ -29,3 +29,34 @@
     "ytTitle": "Siri ya Maktaba ya Alexandria: Haikuungua Usiku Mmoja!",
     "ytDescription": "Maktaba ya Alexandria ilianzishwa karne ya tatu kabla ya Kristo chini ya Waptolemy nchini Misri. Ingawa moto wa mwaka arobaini na nane kabla ya Kristo uliharibu sehemu ya makusanyo, wanahistoria wanasema ilififia polepole kwa karne nyingi. Fuatilia simulizi nyingine za siri za dunia hapa.",
     "ytTags": [
+      "Maktaba ya Alexandria",
+      "historia ya dunia",
+      "Misri ya kale",
+      "siri za dunia",
+      "historia kwa Kiswahili"
+    ]
+  },
+  "scenes": [
+    {
+      "say": "Nani alitudanganya maktaba kubwa iliungua usiku mmoja?",
+      "visual": {
+        "type": "toon",
+        "set": "hall",
+        "time": "night",
+        "weather": "embers",
+        "era": "egypt",
+        "label": "Maktaba ya Alexandria",
+        "cast": [
+          {
+            "id": "sc",
+            "look": "scholar",
+            "at": [0, 0],
+            "act": "scared",
+            "hold": "scroll"
+          }
+        ],
+        "props": [
+          {
+            "kind": "table",
+            "at": [0, 0.8]
+          },
