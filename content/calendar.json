@@ -4673,6 +4673,7 @@
       "id": "c0245",
       "job": "j1a2ca79fc5b",
       "planned": true,
+      "project": "mix-01102100-operation-mincemeat-the-fake",
       "slot": "21:00",
       "status": "planned",
       "topic": "Operation Mincemeat: the fake briefcase that fooled an army"
