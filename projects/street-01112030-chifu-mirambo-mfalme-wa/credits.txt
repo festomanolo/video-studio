@@ -1,2 +1,3 @@
 music "Ceramic_Djembe_Jamming_Small_Room.wav" by RutgerMuller (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/RutgerMuller/sounds/365260
 image "Tabora Fortress in German East Africa (c. 1916)" by Phot. Photothek, Berlin (Public domain) https://commons.wikimedia.org/wiki/File:Tabora_Fortress_in_German_East_Africa_(c._1916).png
+image "Henry M. Stanley; How I found Livingstone... Wellcome L0027696" by unknown (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Henry_M._Stanley;_How_I_found_Livingstone..._Wellcome_L0027696.jpg
