@@ -62,3 +62,67 @@
         ],
         "question": "Black box ya ndege ina rangi gani hasa?",
         "type": "quiz"
+      }
+    },
+    {
+      "say": "Kabla ujumbe wa kwanza wa ARPANET haujakwama mwaka sitini na tisa, herufi zipi zilitumwa?",
+      "visual": {
+        "answer": 0,
+        "bgQuery": "old mainframe computer",
+        "countdown": 2,
+        "options": [
+          "L na O",
+          "H na I",
+          "G na O"
+        ],
+        "question": "Herufi zipi mbili zilitumwa kabla ya ARPANET kukwama mwaka 1969?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Mwaka tisini na moja, Linus Torvalds alianzisha mfumo gani wa kompyuta kama burudani tu?",
+      "visual": {
+        "answer": 1,
+        "bgQuery": "computer code screen",
+        "countdown": 2,
+        "options": [
+          "Windows",
+          "Linux",
+          "Android"
+        ],
+        "question": "Linus Torvalds alianzisha mfumo gani mwaka 1991 kama burudani tu?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Kila hatua kubwa huanza taratibu. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "glowing lightbulb",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Kila Hatua Kubwa Huanza Taratibu",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kuanzia siri ya birika la umeme hadi ujumbe wa kwanza uliokwama kwenye intaneti.\nKila hatua kubwa huanza na kitu kidogo.\nUmepata mangapi kati ya matano?",
+    "hashtags": [
+      "#chemshabongo",
+      "#teknolojia",
+      "#maajabuyateknolojia",
+      "#historiayateknolojia",
+      "#maswali"
+    ],
+    "hook": "Maswali 5 ya maajabu ya teknolojia wiki hii. Utapata mangapi?"
+  },
+  "style": "bold",
+  "theme": "sunset",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.15,
+    "timesteps": 10
+  }
+}
