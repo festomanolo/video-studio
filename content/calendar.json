@@ -4606,6 +4606,7 @@
       "channel": "mix",
       "date": "2027-01-09",
       "engine": "studio",
+      "error": null,
       "facts": "Starting on 25 August 1835, the New York newspaper The Sun published six dramatic articles claiming the famous British astronomer Sir John Herschel had built a giant telescope at the Cape of Good Hope in South Africa. The papers reported he had spotted lunar oceans, blue unicorns, tailless walking beavers and four-foot-tall bat-winged human-like beings building temples on the Moon. Newspaper sales soared and many readers took the stories seriously. The entire series was fabricated by reporter Richard Adams Locke, who later said it was meant as satire mocking wild astronomical claims of the era. Herschel himself had no idea his name was being used until weeks later. Closing question: how easily do we still share a wild headline before checking the source?",
       "format": "mini documentary",
       "hook": "In 1835, a New York newspaper convinced readers there were bat-winged people on the Moon.",
