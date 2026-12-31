@@ -73,3 +73,40 @@
             "at": [
               0,
               0
+            ],
+            "hold": "spear",
+            "id": "mi",
+            "look": "chief"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 32,
+          "hold": "spear",
+          "holdShare": 0.5,
+          "look": "warrior"
+        },
+        "label": "Njia za Misafara",
+        "props": [
+          {
+            "at": [
+              0.9,
+              0.3
+            ],
+            "kind": "ivory"
+          },
+          {
+            "at": [
+              -0.9,
+              0.3
+            ],
+            "kind": "crate"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
