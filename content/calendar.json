@@ -3574,6 +3574,7 @@
       "format": "how it works",
       "hook": "Your phone screen has no yellow light, yet you see yellow.",
       "id": "c0176",
+      "job": "j1a2ca9d401a",
       "planned": true,
       "slot": "07:30",
       "status": "planned",
