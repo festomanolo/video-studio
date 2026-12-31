@@ -3610,6 +3610,8 @@
     {
       "channel": "tech",
       "date": "2027-01-12",
+      "engine": "studio",
+      "error": null,
       "facts": "A modern car key fob uses a system called rolling codes. Both the key and the car share the same secret formula and keep a matching count of button presses. Each time you press unlock, the key sends a brand-new code by radio. The car checks whether that code matches the next expected one in its list, opens the doors, and crosses off older codes. If someone records your radio signal, replaying that old code later will not unlock the car.",
       "format": "how it works",
       "hook": "Your car key never sends the same unlock code twice.",
