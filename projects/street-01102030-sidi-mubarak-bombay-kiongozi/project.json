@@ -475,3 +475,38 @@
             "cam": "wide",
             "cue": "nifollow"
           }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Alizaliwa karibu mwaka 1820 mpakani mwa Tanzania na Msumbiji, akapitia utumwani hadi India, kisha akawa kiongozi wa misafara mikubwa ya Burton, Speke, Stanley na Cameron.\nJe, historia iwakumbuke wapelelezi au waongozaji wao?",
+    "hashtags": [
+      "#SidiMubarakBombay",
+      "#historia",
+      "#Tanzania",
+      "#Zanzibar",
+      "#shujaa"
+    ],
+    "hook": "Aliwaongoza wapelelezi wote maarufu wa Afrika, lakini vitabu vilimsahau",
+    "ytDescription": "Sidi Mubarak Bombay aliwaongoza Burton, Speke, Stanley na Cameron kuvuka Afrika ya Mashariki na Kati, na mwaka 1876 akatunukiwa medali ya fedha London. Tazama simulizi nyingine za mashujaa waliosahaulika kwenye chaneli hii.",
+    "ytTags": [
+      "Sidi Mubarak Bombay",
+      "historia ya Tanzania",
+      "misafara ya Afrika",
+      "Zanzibar",
+      "Kilwa",
+      "mashujaa waliosahaulika"
+    ],
+    "ytTitle": "Shujaa Aliyeongoza Misafara Yote ya Afrika Lakini Akasahaulika"
+  },
+  "style": "cinematic",
+  "theme": "royal",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street"
+  }
+}
