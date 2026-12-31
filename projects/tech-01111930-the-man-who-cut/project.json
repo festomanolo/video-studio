@@ -96,3 +96,102 @@
         "type": "bullets"
       }
     },
+    {
+      "say": "At New York's Crystal Palace, Otis stood high up and ordered the rope cut.",
+      "visual": {
+        "bgQuery": "exhibition hall",
+        "label": "Crystal Palace, New York",
+        "sub": "Elisha Otis on a raised platform",
+        "type": "stat",
+        "value": "1854"
+      }
+    },
+    {
+      "say": "The platform stopped within inches, and Otis called out: All safe, gentlemen, all safe.",
+      "visual": {
+        "bgQuery": "vintage elevator",
+        "kicker": "ONLY A FEW INCHES",
+        "subtitle": "The safety brake held",
+        "title": "All Safe, Gentlemen",
+        "type": "title"
+      }
+    },
+    {
+      "say": "In 1857, the first passenger elevator opened, making tall skyscrapers possible.",
+      "visual": {
+        "kicker": "1857: FIRST PASSENGER ELEVATOR",
+        "preset": "cubes",
+        "subtitle": "Cities could finally build upward",
+        "title": "Tall Skyscrapers",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Solving one fear unlocked our skyline. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "city skyline",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Solving One Fear Unlocked Our Skyline",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Before Elisha Otis, nobody trusted lifts because a snapped rope meant a fatal fall.\nHis spring-loaded safety brake locked into notched rails the instant the rope went slack, making skyscrapers possible.\nWould you have stepped onto that stage platform with him?",
+    "card": {
+      "bottom": "His spring brake stopped the fall and unlocked skyscrapers.",
+      "top": "He cut his own elevator rope in front of a crowd"
+    },
+    "hashtags": [
+      "#elishaotis",
+      "#elevatorhistory",
+      "#techhistory",
+      "#skyscrapers",
+      "#engineering"
+    ],
+    "hook": "In 1854, an inventor cut his own elevator rope on stage. Why didn't he fall?",
+    "ytDescription": "In 1854, American mechanic Elisha Otis stood on a raised platform in New York and had the hoisting rope cut to prove his safety brake worked. Watch next for more hidden stories behind everyday technology.",
+    "ytTags": [
+      "Elisha Otis",
+      "elevator safety brake",
+      "first passenger elevator",
+      "Crystal Palace 1854",
+      "history of tech",
+      "skyscrapers"
+    ],
+    "ytTitle": "The Man Who Cut His Own Elevator Rope On Stage (1854)"
+  },
+  "style": "cinematic",
+  "theme": "charcoal",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Mwaka elfu moja mia nane hamsini na nne, mvumbuzi alikata kamba ya lifti yake mbele ya umati.",
+          "visual": {
+            "kicker": "CRYSTAL PALACE, NEW YORK",
+            "title": "Alikata Kamba Jukwaani"
+          }
+        },
+        {
+          "say": "Kabla ya miaka ya elfu moja mia nane hamsini, watu waliogopa lifti kwa sababu kamba ikikatika ni kifo.",
+          "visual": {
+            "items": [
+              {
+                "cue": "waliogopa",
+                "icon": "😰",
+                "text": "Watu waliogopa kupanda"
+              },
+              {
+                "cue": "kamba",
+                "icon": "🪢",
+                "text": "Kamba moja ilibeba uzito"
+              },
+              {
+                "cue": "kifo",
+                "icon": "⬇️",
+                "text": "Ikikatika ni kuanguka"
+              }
+            ],
+            "title": "Kwa Nini Watu Waliogopa Lifti"
+          }
