@@ -3934,6 +3934,7 @@
       "format": "siri za dunia",
       "hook": "Nani alitudanganya maktaba kubwa iliungua usiku mmoja?",
       "id": "c0204",
+      "job": "j1a2caeb4afb",
       "notes": "Source: projects/mix-12052100-the-library-of-alexandria/project.json (an English version already told: use it for the order of the story, write it new in Kiswahili as a cartoon episode to this channel's brief and length).",
       "planned": true,
       "slot": "12:30",
