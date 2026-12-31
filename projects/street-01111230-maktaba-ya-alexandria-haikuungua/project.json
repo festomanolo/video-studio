@@ -2,7 +2,10 @@
   "avatar": {
     "style": "none"
   },
-  "photos": false,
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01111230-maktaba-ya-alexandria-haikuungua",
+  "mode": "trend",
   "music": {
     "query": "id:b22c3e69-5781-4abd-b2de-4a529b2e6aa2",
     "under": 16
