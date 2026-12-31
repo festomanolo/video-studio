@@ -1,0 +1,37 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01112030-chifu-mirambo-mfalme-wa",
+  "mode": "trend",
+  "music": {
+    "query": "id:599edeaf-0e13-4d0b-aa5d-f2dd0293c2d9",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Kwa nini Wazungu walimwita chifu huyu Napoleon?",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "spear",
+            "id": "mi",
+            "look": "chief",
+            "mood": "smug"
+          }
+        ],
+        "label": "Urambo, Tabora",
+        "props": [
+          {
+            "at": [
