@@ -4984,6 +4984,8 @@
       "output": "projects/street-01102030-sidi-mubarak-bombay-kiongozi/out/street-01102030-sidi-mubarak-bombay-kiongozi.mp4",
       "planned": true,
       "project": "street-01102030-sidi-mubarak-bombay-kiongozi",
+      "resume": null,
+      "retryAfter": null,
       "slot": "20:30",
       "status": "making",
       "topic": "Sidi Mubarak Bombay kiongozi wa misafara"
