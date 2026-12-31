@@ -3747,6 +3747,7 @@
       "format": "quiz",
       "hook": "Five famous landmarks. Can you name every single country?",
       "id": "c0190",
+      "job": "j1a2caa887f6",
       "planned": true,
       "slot": "12:00",
       "status": "planned",
