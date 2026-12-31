@@ -127,5 +127,60 @@
             "label": "shorts",
             "value": "shorts"
           }
-  "status": "pending"
+        ],
+        "title": "5 Tech Magic Questions: Can You Score 5/5? #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless-sw": {
+      "caption": "Maswali 5 ya maajabu ya teknolojia wiki hii. Utapata mangapi?\n\nKuanzia siri ya birika la umeme hadi ujumbe wa kwanza uliokwama kwenye intaneti. Kila hatua kubwa huanza na kitu kidogo. Umepata mangapi kati ya matano?\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#chemshabongo #teknolojia #maajabuyateknolojia #historiayateknolojia #maswali #Shorts\n\nCredits:\nimage \"Дисковый электрочайник f01\" by Ural-66 (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:%D0%94%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9_%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%87%D0%B0%D0%B9%D0%BD%D0%B8%D0%BA_f01.jpg\nimage \"Glowing bulbs (Unsplash)\" by Patrick Tomasso impatrickt (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Glowing_bulbs_(Unsplash).jpg",
+      "channel": "@the-templars",
+      "date": "2027-01-10T04:30:00Z",
+      "id": "youtube-faceless-sw",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "07:30 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmyazhps6001u9kj0hvcwou82"
+        }
+      ],
+      "scheduledAt": 1798686484.467747,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "chemshabongo",
+            "value": "chemshabongo"
+          },
+          {
+            "label": "teknolojia",
+            "value": "teknolojia"
+          },
+          {
+            "label": "maajabuyateknolojia",
+            "value": "maajabuyateknolojia"
+          },
+          {
+            "label": "historiayateknolojia",
+            "value": "historiayateknolojia"
+          },
+          {
+            "label": "maswali",
+            "value": "maswali"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Maswali 5 ya maajabu ya teknolojia wiki hii. Utapata mangapi? #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
 }
