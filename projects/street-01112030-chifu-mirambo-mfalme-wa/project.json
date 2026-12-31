@@ -485,3 +485,41 @@
             "focus": "e"
           },
           {
+            "cam": "orbit",
+            "cue": "Urambo"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Je, nguvu ya himaya iko kwa kiongozi au kwa mfumo? Andika kisha nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "mfumo",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow",
