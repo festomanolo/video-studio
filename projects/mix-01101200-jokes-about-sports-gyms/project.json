@@ -79,3 +79,44 @@
         "bgQuery": "gym dumbbells rack",
         "label": "GYM LIFE",
         "text": "Zero reps required",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Tell me your favourite sport below, and save this for your next workout.",
+      "visual": {
+        "bgQuery": "stadium running track",
+        "cta": "Comment below & save for later",
+        "title": "What is your favourite sport?",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Six quick jokes about running, treadmills, tennis, football, and surviving the gym.\n\nWhat is your favourite sport?",
+    "hashtags": [
+      "#sportsjokes",
+      "#gymhumor",
+      "#runningclub",
+      "#cleancomedy",
+      "#workoutlaughs"
+    ],
+    "hook": "I joined a running club for the finish-line snacks, and it went downhill from there.",
+    "ytDescription": "Six quick, clean one-liners about running clubs, treadmills, tennis, football, and gym routines. Tell us your favourite sport in the comments, and watch another quick comedy short next!",
+    "ytTags": [
+      "sports jokes",
+      "gym humor",
+      "running jokes",
+      "clean comedy",
+      "workout comedy"
+    ],
+    "ytTitle": "Why I Joined a Running Club (6 Sports & Gym Jokes)"
+  },
+  "style": "bold",
+  "theme": "sunset",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
