@@ -3940,6 +3940,7 @@
       "topic": "The Ghost Army of World War II"
     },
     {
+      "authFails": null,
       "channel": "street",
       "date": "2027-01-11",
       "engine": "studio",
