@@ -623,3 +623,48 @@
             "cam": "push",
             "cue": "when",
             "focus": "guide"
+          },
+          {
+            "cam": "close",
+            "cue": "price",
+            "do": {
+              "guide": "idle"
+            },
+            "focus": "worker"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Over 3,500 barrels of porter burst through a London brewery wall in 1814.\nEight people died, yet Parliament refunded the brewery's tax on the spilled beer.\nWhen a warning gets ignored, who pays the price?",
+    "hashtags": [
+      "#londonbeerflood",
+      "#1814history",
+      "#londonhistory",
+      "#hiddenhistory",
+      "#weirdhistory"
+    ],
+    "hook": "In 1814, a wave of beer crashed through a London street — and a warning had already been ignored.",
+    "ytDescription": "On 17 October 1814, a 22-foot vat burst at Meux and Company's Horse Shoe Brewery in London, flooding St Giles. Follow for more Hidden History.",
+    "ytTags": [
+      "london beer flood",
+      "1814 london",
+      "horse shoe brewery",
+      "st giles london",
+      "meux and company",
+      "hidden history",
+      "mini documentary",
+      "weird history"
+    ],
+    "ytTitle": "The London Beer Flood of 1814: 1.4 Million Litres in the Streets"
+  },
+  "style": "cinematic",
+  "theme": "ember",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
