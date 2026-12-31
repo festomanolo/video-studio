@@ -281,3 +281,34 @@
             "cue": "moto",
             "cam": "top"
           }
+        ],
+        "photo": {
+          "commons": "File:Bust of Julius Caesar 2.jpg",
+          "cue": "Julius",
+          "caption": "Picha: Sanamu ya Julius Caesar"
+        }
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo siri ilipo. Moto ule uliharibu sehemu tu ya vitabu, si vyote.",
+      "visual": {
+        "type": "toon",
+        "set": "hall",
+        "time": "day",
+        "era": "egypt",
+        "cast": [
+          {
+            "id": "ms",
+            "look": "msimulizi",
+            "at": [-0.6, 0],
+            "face": "camera",
+            "act": "talk",
+            "hold": "lantern"
+          },
+          {
+            "id": "sc",
+            "look": "scholar",
+            "at": [0.7, 0.2],
+            "face": "ms",
+            "act": "read",
+            "hold": "scroll"
