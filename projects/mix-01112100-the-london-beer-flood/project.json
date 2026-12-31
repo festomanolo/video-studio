@@ -444,3 +444,48 @@
             "mood": "calm"
           },
           {
+            "act": "idle",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "judge",
+            "id": "boss",
+            "look": "merchant",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "The Inquest",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.5
+            ],
+            "id": "table",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.0,
+              -1.5
+            ],
+            "id": "books",
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "coroner's",
+            "do": {
+              "judge": "talk"
+            },
+            "focus": "judge"
+          },
