@@ -1,0 +1,98 @@
+{
+  "caption": "In 1854, Elisha Otis cut his own elevator rope on stage to prove his safety brake worked. #elishaotis #elevatorhistory #techhistory #skyscrapers #engineering",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01111930-the-man-who-cut",
+  "mode": "explainer",
+  "music": {
+    "query": "dramatic cinematic piano",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "In 1854, an inventor cut his own elevator rope in front of a crowd.",
+      "visual": {
+        "bgQuery": "old elevator",
+        "kicker": "CRYSTAL PALACE, NEW YORK",
+        "title": "The Rope Cut On Stage",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Before the 1850s, people feared lifts because a snapped rope meant a fatal fall.",
+      "visual": {
+        "bgQuery": "heavy rope",
+        "items": [
+          {
+            "cue": "1850s",
+            "icon": "😰",
+            "text": "People feared riding"
+          },
+          {
+            "cue": "snapped",
+            "icon": "🪢",
+            "text": "One rope held the weight"
+          },
+          {
+            "cue": "fatal",
+            "icon": "⬇️",
+            "text": "A snap meant a fatal fall"
+          }
+        ],
+        "title": "Why Nobody Trusted Lifts",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "American mechanic Elisha Otis built a spring brake that caught notched rails.",
+      "visual": {
+        "bgQuery": "metal gears",
+        "nodes": [
+          {
+            "cue": "Elisha",
+            "id": "rope",
+            "label": "Rope Tension",
+            "sub": "holds spring back"
+          },
+          {
+            "cue": "spring",
+            "id": "spring",
+            "label": "Safety Spring",
+            "sub": "pushes catches out"
+          },
+          {
+            "cue": "notched",
+            "id": "rails",
+            "label": "Notched Rails",
+            "sub": "lock the platform"
+          }
+        ],
+        "title": "The Safety Brake",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Like a spring-loaded latch, the rope held it back until tension vanished.",
+      "visual": {
+        "bgQuery": "door latch",
+        "items": [
+          {
+            "cue": "spring-loaded",
+            "icon": "🔩",
+            "text": "Spring stays ready"
+          },
+          {
+            "cue": "held",
+            "icon": "🧵",
+            "text": "Rope pulls it tight"
+          },
+          {
+            "cue": "vanished",
+            "icon": "🔒",
+            "text": "Slack snaps it shut"
+          }
+        ],
+        "title": "How It Worked",
+        "type": "bullets"
+      }
+    },
