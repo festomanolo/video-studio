@@ -133,3 +133,37 @@
       "visual": {
         "cast": [
           {
+            "act": "idle",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "staff",
+            "id": "king",
+            "look": "chief",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 28,
+          "mood": "calm"
+        },
+        "era": "africa",
+        "label": "Karne ya 12, Zagwe",
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "king"
+          },
+          {
+            "cam": "close",
+            "cue": "Mfalme",
+            "focus": "king"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
