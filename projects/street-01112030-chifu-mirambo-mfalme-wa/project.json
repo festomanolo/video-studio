@@ -260,3 +260,41 @@
             "act": "point",
             "at": [
               0.8,
+              0
+            ],
+            "face": "t",
+            "hold": "spear",
+            "id": "mi",
+            "look": "chief"
+          }
+        ],
+        "crowd": {
+          "act": "walk",
+          "count": 30,
+          "face": "left",
+          "look": "warrior"
+        },
+        "label": "Tabora",
+        "photo": {
+          "caption": "Picha ya mji wa Tabora, karibu mwaka 1916",
+          "commons": "File:Tabora Fortress in German East Africa (c. 1916).png",
+          "cue": "Tabora",
+          "secs": 3.0
+        },
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "track",
+            "focus": "t"
+          },
+          {
+            "cam": "close",
+            "cue": "majeshi",
+            "focus": "mi"
+          },
+          {
+            "cam": "wide",
+            "cue": "misafara"
+          }
+        ],
+        "time": "dusk",
