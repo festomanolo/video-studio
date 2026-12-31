@@ -4383,6 +4383,8 @@
       "output": "projects/tech-01101930-turning-salty-seawater-into/out/tech-01101930-turning-salty-seawater-into.mp4",
       "planned": true,
       "project": "tech-01101930-turning-salty-seawater-into",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "Turning salty seawater into clean drinking water"
