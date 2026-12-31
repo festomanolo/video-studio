@@ -9,3 +9,15 @@
   "publishedAt": 1798676570.597424,
   "queuedAt": 1798676505.383432,
   "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Chombo chao kililipuka angani njiani kwenda Mwezini, lakini wote watatu walirudi hai. Walinusurikaje?\n\nTangi la oksijeni lililipuka tarehe 13 Aprili 1970. Chombo cha watu wawili kikabeba watatu, na kichujio cha mraba kikafungwa kwa tepu na plastiki. Kwenye dharura kubwa, kipi kinasaidia zaidi: utulivu au ubunifu?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#Apollo13 #historia #Tanzania #angani #simulizi\n\nCredits:\nmusic \"Suspenseful Strings Music 01\" by Magmi.Soundtracks (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/Magmi.Soundtracks/sounds/475737\nimage \"Apollo 13 Service Module - AS13-59-8500\" by NASAScan by Kipp Teague (Public domain) https://commons.wikimedia.org/wiki/File:Apollo_13_Service_Module_-_AS13-59-8500.jpg\nimage \"Apollo 13 Lunar Module after separation from CSM (AS13-59-8562)\" by NASA (Public domain) https://commons.wikimedia.org/wiki/File:Apollo_13_Lunar_Module_after_separation_from_CSM_(AS13-59-8562).jpg\nimage \"Apollo 13 LM with Mailbox\" by NASA Astronaut (either James A. Lovell, John L. Swigert, or Fred W. Haise) (Public domain) https://commons.wikimedia.org/wiki/File:Apollo_13_LM_with_Mailbox.jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-09T09:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "12:30 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
