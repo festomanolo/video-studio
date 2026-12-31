@@ -4905,6 +4905,8 @@
       "output": "projects/street-01092030-makanisa-ya-mawe-ya/out/street-01092030-makanisa-ya-mawe-ya.mp4",
       "planned": true,
       "project": "street-01092030-makanisa-ya-mawe-ya",
+      "resume": null,
+      "retryAfter": null,
       "slot": "20:30",
       "status": "making",
       "topic": "Makanisa ya mawe ya Lalibela Ethiopia"
