@@ -185,3 +185,41 @@
             "focus": "mi"
           },
           {
+            "cam": "push",
+            "cue": "shupavu",
+            "focus": "mi"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Kutoka mji wake wa Urambo, aliunganisha machifu wa Wanyamwezi na kujenga himaya kubwa.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "staff",
+            "id": "mi",
+            "look": "chief"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 45,
+          "hold": "ngao",
+          "holdShare": 0.4,
+          "look": "warrior"
+        },
+        "label": "Urambo, Mkoa wa Tabora",
+        "photo": {
+          "caption": "Ramani ya himaya za Afrika ya Kati, mwaka 1880",
+          "commons": "File:Msiri's kingdom in 1880.PNG",
+          "cue": "himaya",
+          "secs": 3.2
+        },
