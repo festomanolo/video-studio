@@ -448,3 +448,40 @@
           },
           {
             "act": "look",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "e",
+            "id": "c",
+            "look": "child"
+          }
+        ],
+        "label": "Wilaya ya Urambo, Tabora",
+        "props": [
+          {
+            "at": [
+              1.3,
+              -1.8
+            ],
+            "kind": "baobab"
+          },
+          {
+            "at": [
+              -1.3,
+              -1.6
+            ],
+            "kind": "hut"
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "Leo",
+            "focus": "e"
+          },
+          {
