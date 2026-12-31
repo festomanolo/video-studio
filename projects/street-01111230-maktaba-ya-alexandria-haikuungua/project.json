@@ -422,6 +422,109 @@
             "focus": "sc"
           },
           {
+            "cam": "wide",
+            "cue": "karne"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Machafuko ya kisiasa na kukosa ufadhili ndivyo vilivyozima mwanga wake kimyakimya.",
+      "visual": {
+        "cast": [
+          {
+            "act": "angry",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "sc",
+            "id": "ph",
+            "look": "pharaoh",
+            "mood": "angry"
+          },
+          {
+            "act": "sit",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "ph",
+            "id": "sc",
+            "look": "scholar",
+            "mood": "sad"
+          }
+        ],
+        "era": "egypt",
+        "props": [
+          {
+            "at": [
+              0,
+              0.6
+            ],
+            "kind": "candles"
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "ph"
+          },
+          {
+            "cam": "close",
+            "cue": "ufadhili",
+            "focus": "sc"
+          },
+          {
+            "cam": "insert",
+            "cue": "kimyakimya",
+            "focus": "candles"
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Je, elimu hupotea zaidi kwa moto au kwa kupuuzwa? Andika chini, kisha nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "ms",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "ms"
+          },
+          {
+            "cam": "close",
+            "cue": "Andika",
+            "focus": "ms"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
   "social": {
     "hook": "Maktaba ya Alexandria haikuungua yote usiku mmoja kama tulivyoambiwa 😳",
     "caption": "Kwa miaka mingi tumeambiwa moto mmoja ulifuta hazina ya dunia. Lakini ushahidi wa historia unasema hadithi tofauti kabisa.\n\nJe, maarifa hupotea zaidi kwa moto au kwa kupuuzwa?",
