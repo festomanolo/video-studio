@@ -4355,6 +4355,7 @@
       "format": "quiz recap",
       "hook": "Five questions from this week's tech magic. How many do you remember?",
       "id": "c0230",
+      "job": "j1a2c9d6d992",
       "mode": "trend",
       "planned": true,
       "slot": "07:30",
