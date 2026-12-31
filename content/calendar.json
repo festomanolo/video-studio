@@ -4685,6 +4685,8 @@
       "output": "projects/mix-01102100-operation-mincemeat-the-fake/out/mix-01102100-operation-mincemeat-the-fake.mp4",
       "planned": true,
       "project": "mix-01102100-operation-mincemeat-the-fake",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "Operation Mincemeat: the fake briefcase that fooled an army"
