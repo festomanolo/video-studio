@@ -337,3 +337,37 @@
     },
     {
       "say": "Wazee wanasimulia yalichongwa kwa miaka ishirini na minne, lakini wataalamu wengi wanadhani yalichongwa kwa awamu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "mt",
+            "hold": "candle",
+            "id": "el",
+            "look": "elder"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "el",
+            "id": "mt",
+            "look": "mtoto"
+          }
+        ],
+        "era": "africa",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.5
+            ],
+            "kind": "candles"
+          }
+        ],
