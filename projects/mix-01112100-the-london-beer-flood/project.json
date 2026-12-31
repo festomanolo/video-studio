@@ -42,3 +42,48 @@
               0.3
             ]
           }
+        ],
+        "era": "modern",
+        "label": "London, 1814",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.2
+            ],
+            "id": "barrel1",
+            "kind": "barrel",
+            "size": 1.3
+          },
+          {
+            "at": [
+              -1.4,
+              -3.5
+            ],
+            "id": "house1",
+            "kind": "house"
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "man",
+            "shake": true
+          },
+          {
+            "cam": "establish",
+            "cue": "wave",
+            "shake": true
+          },
+          {
+            "cam": "extreme",
+            "cue": "London",
+            "focus": "woman"
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
