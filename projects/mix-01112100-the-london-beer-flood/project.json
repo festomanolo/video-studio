@@ -400,3 +400,47 @@
             "at": [
               0.2,
               -0.8
+            ],
+            "id": "lantern",
+            "kind": "lantern"
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "wide",
+            "shake": true
+          },
+          {
+            "cam": "push",
+            "cue": "collapsed",
+            "focus": "house1"
+          },
+          {
+            "cam": "close",
+            "cue": "Eight",
+            "focus": "woman"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "rain"
+      }
+    },
+    {
+      "say": "Here is the strange aftermath. A coroner's jury ruled every single death accidental.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "face": "boss",
+            "hold": "scroll",
+            "id": "judge",
+            "look": "scholar",
+            "mood": "calm"
+          },
+          {
