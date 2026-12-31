@@ -132,3 +132,47 @@
             "cam": "crane"
           },
           {
+            "cam": "insert",
+            "cue": "giant",
+            "focus": "vat"
+          },
+          {
+            "cam": "medium",
+            "cue": "Horse",
+            "do": {
+              "guide": "talk"
+            },
+            "focus": "guide"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "That 22-foot vat held over 3,500 barrels of porter beer, roughly 1.4 million litres.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.65,
+              0.2
+            ],
+            "face": "vat",
+            "id": "worker",
+            "look": "worker",
+            "mood": "calm"
+          },
+          {
+            "act": "read",
+            "at": [
+              0.7,
+              0.2
+            ],
+            "face": "vat",
+            "hold": "book",
+            "id": "clerk",
+            "look": "gentleman"
+          }
+        ],
