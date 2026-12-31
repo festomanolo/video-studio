@@ -3618,6 +3618,7 @@
       "id": "c0178",
       "job": "j1a2cbbb8290",
       "planned": true,
+      "project": "tech-01120730-how-car-key-fob",
       "slot": "07:30",
       "status": "planned",
       "topic": "How a car key fob stops thieves copying its signal"
