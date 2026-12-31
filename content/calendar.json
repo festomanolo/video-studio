@@ -3580,6 +3580,8 @@
       "output": "projects/tech-01110730-how-your-screen-makes/out/tech-01110730-how-your-screen-makes.mp4",
       "planned": true,
       "project": "tech-01110730-how-your-screen-makes",
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How your screen makes yellow without a yellow light"
