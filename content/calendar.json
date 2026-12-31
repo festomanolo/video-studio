@@ -4928,6 +4928,8 @@
     {
       "channel": "street",
       "date": "2027-01-10",
+      "engine": "studio",
+      "error": null,
       "facts": "In the winter of 1925 an outbreak of the disease diphtheria threatened Nome, Alaska, especially its children. The medicine, antitoxin, was taken by train to Nenana. From there 20 mushers and about 150 sled dogs relayed it about 674 miles (about 1,085 kilometres) to Nome in about five and a half days, through extreme cold. Balto led the final team, driven by Gunnar Kaasen, and became famous; there is a statue of him in New York's Central Park. The little-known detail: another dog, Togo, with musher Leonhard Seppala, covered a much longer and very dangerous part of the route. Closing question: who are the heroes we forget to thank?",
       "format": "siri za dunia",
       "hook": "Kwa nini dunia ilimsahau mbwa shujaa wa kweli?",
