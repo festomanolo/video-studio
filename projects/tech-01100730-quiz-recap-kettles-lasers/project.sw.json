@@ -1,0 +1,64 @@
+{
+  "caption": "5 tech magic questions from this week. How many did you get right? #techquiz #everydaytech #techhistory #trivia #techmagic",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01100730-quiz-recap-kettles-lasers-sw",
+  "mode": "trend",
+  "music": {
+    "query": "curious upbeat electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Maswali matano kutoka maajabu ya teknolojia wiki hii. Unakumbuka mangapi?",
+      "visual": {
+        "bgQuery": "electric kettle kitchen",
+        "kicker": "CHEMSHA BONGO YA TEKNOLOJIA",
+        "subtitle": "Unakumbuka mangapi?",
+        "title": "Maswali 5 ya Maajabu ya Teknolojia",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Ndani ya birika la umeme, kitu gani hujikunja kama msuli mdogo mvuke unapokipiga?",
+      "visual": {
+        "answer": 0,
+        "bgQuery": "electric kettle steam",
+        "countdown": 2,
+        "options": [
+          "Ukanda wa metali mbili",
+          "Kioo cha glasi",
+          "Mpira wa kufungia"
+        ],
+        "question": "Kitu gani hujikunja ndani ya birika mvuke unapokipiga?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Mwaka sabini na moja, Ray Tomlinson alichagua alama gani kuunganisha jina na kompyuta?",
+      "visual": {
+        "answer": 1,
+        "bgQuery": "vintage computer keyboard",
+        "countdown": 2,
+        "options": [
+          "Alama ya reli",
+          "Alama ya at",
+          "Alama ya asilimia"
+        ],
+        "question": "Ray Tomlinson alichagua alama gani mwaka 1971?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Kisanduku cha kumbukumbu cha ndege huitwa black box, lakini kina rangi gani hasa?",
+      "visual": {
+        "answer": 2,
+        "bgQuery": "airplane cockpit",
+        "countdown": 2,
+        "options": [
+          "Nyeusi tii",
+          "Bluu iliyokolea",
+          "Machungwa angavu"
+        ],
+        "question": "Black box ya ndege ina rangi gani hasa?",
+        "type": "quiz"
