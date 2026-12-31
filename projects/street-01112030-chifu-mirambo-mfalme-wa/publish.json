@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "cd3e76d4-ae02-4ad1-9525-0b2853ec7375",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/ANTnfsY20r.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798714471.36107,
+  "queuedAt": 1798714366.415237,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Kwa nini Wazungu walimwita chifu huyu wa Tanzania Napoleon?\n\nChifu Mirambo aliunganisha Wanyamwezi na kudhibiti njia za biashara kutoka Urambo. Hata mpelelezi Henry Morton Stanley alikumbana naye. Je, nguvu ya himaya iko kwa kiongozi au kwa mfumo?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#Mirambo #historia #Tanzania #Tabora #simulizi\n\nCredits:\nmusic \"Ceramic_Djembe_Jamming_Small_Room.wav\" by RutgerMuller (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/RutgerMuller/sounds/365260\nimage \"Tabora Fortress in German East Africa (c. 1916)\" by Phot. Photothek, Berlin (Public domain) https://commons.wikimedia.org/wiki/File:Tabora_Fortress_in_German_East_Africa_(c._1916).png\nimage \"Henry M. Stanley; How I found Livingstone... Wellcome L0027696\" by unknown (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Henry_M._Stanley;_How_I_found_Livingstone..._Wellcome_L0027696.jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-11T17:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "20:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmybg5ja300279kj0ki02v6im"
+        }
+      ],
+      "scheduledAt": 1798714471.361013,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
