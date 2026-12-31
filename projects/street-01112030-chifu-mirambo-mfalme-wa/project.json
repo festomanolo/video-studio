@@ -35,3 +35,41 @@
         "props": [
           {
             "at": [
+              -1.2,
+              -1.5
+            ],
+            "kind": "fire"
+          },
+          {
+            "at": [
+              1.0,
+              -0.8
+            ],
+            "kind": "drum"
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "extreme",
+            "focus": "mi"
+          },
+          {
+            "cam": "low",
+            "cue": "Wazungu",
+            "focus": "mi"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Jina lake ni Chifu Mirambo. Alitawala njia kuu za biashara katikati mwa Tanzania.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              0,
+              0
