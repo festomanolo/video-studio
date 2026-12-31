@@ -439,3 +439,37 @@
             "focus": "ma"
           }
         ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Unaamini yalijengwa kwa haraka au kwa awamu? Andika chini, kisha nifollow kwa historia zaidi.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "era": "africa",
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow",
+            "do": {
+              "s": "wave"
+            }
+          }
