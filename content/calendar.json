@@ -3762,6 +3762,8 @@
       "output": "projects/mix-01111200-quiz-match-the-famous/out/mix-01111200-quiz-match-the-famous.mp4",
       "planned": true,
       "project": "mix-01111200-quiz-match-the-famous",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Quiz: match the famous landmark to its country"
