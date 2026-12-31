@@ -1,0 +1,162 @@
+{
+  "caption": "Turning salty ocean water into clean drinking water with high-pressure membranes and solar power. #desalination #reverseosmosis #cleanwater #futuretech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01101930-turning-salty-seawater-into",
+  "mode": "explainer",
+  "music": {
+    "query": "inspiring ambient minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Scientists can squeeze fresh drinking water straight out of the ocean.",
+      "visual": {
+        "bgQuery": "ocean waves",
+        "kicker": "OCEAN TO GLASS",
+        "title": "Drinking Water From The Sea",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Most water on Earth sits in salty oceans that our bodies simply cannot drink.",
+      "visual": {
+        "bgQuery": "blue sea surface",
+        "imageQuery": "salty ocean water",
+        "label": "THE CATCH",
+        "text": "Most of Earth's water is too salty to drink",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Think of a kitchen strainer, shrunk down so tiny it catches dissolved salt.",
+      "visual": {
+        "bgQuery": "water droplets",
+        "items": [
+          {
+            "cue": "kitchen",
+            "icon": "🥣",
+            "text": "Like a super-fine strainer"
+          },
+          {
+            "cue": "tiny",
+            "icon": "🔬",
+            "text": "Pores smaller than salt"
+          },
+          {
+            "cue": "catches",
+            "icon": "💧",
+            "text": "Only pure water passes"
+          }
+        ],
+        "title": "A Microscopic Strainer",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Powerful pumps push seawater against special membranes in a process called reverse osmosis.",
+      "visual": {
+        "bgQuery": "water pipes",
+        "nodes": [
+          {
+            "cue": "pumps",
+            "id": "pump",
+            "label": "High-Pressure Pumps",
+            "sub": "Push seawater hard"
+          },
+          {
+            "cue": "membranes",
+            "id": "membrane",
+            "label": "Special Membrane",
+            "sub": "Microscopic pores"
+          },
+          {
+            "cue": "osmosis",
+            "id": "fresh",
+            "label": "Fresh Water",
+            "sub": "Forced through"
+          }
+        ],
+        "title": "Reverse Osmosis",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Clean water molecules slip right through, while dissolved salt and impurities stay behind.",
+      "visual": {
+        "bgQuery": "clear water glass",
+        "left": {
+          "items": [
+            "Dissolved salt",
+            "Ocean impurities",
+            "Salty brine"
+          ],
+          "title": "Left Behind"
+        },
+        "right": {
+          "items": [
+            "Pure water molecules",
+            "Clean drinking water",
+            "Safe to use"
+          ],
+          "title": "Slips Through"
+        },
+        "title": "At The Membrane",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "There is a catch: pushing water takes heavy electricity and leaves very salty brine.",
+      "visual": {
+        "bgQuery": "power lines",
+        "items": [
+          {
+            "cue": "heavy",
+            "icon": "⚡",
+            "text": "Needs a lot of electricity"
+          },
+          {
+            "cue": "leaves",
+            "icon": "🧂",
+            "text": "Creates very salty brine"
+          },
+          {
+            "cue": "brine",
+            "icon": "🌊",
+            "text": "Must be handled carefully"
+          }
+        ],
+        "title": "The Real-World Cost",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "So engineers pair plants with solar power and better membranes to bring costs down.",
+      "visual": {
+        "kicker": "THE FUTURE",
+        "preset": "orbit",
+        "subtitle": "Cleaner energy, lower costs",
+        "title": "Solar + Better Membranes",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Thoughtful engineering turns scarcity into abundance. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "sunrise ocean",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Scarcity Into Abundance",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Powerful pumps push seawater through membranes with microscopic pores.\nNow solar power and better membranes are helping bring costs down.\nWould you drink desalinated ocean water every day?",
+    "card": {
+      "bottom": "Thoughtful engineering turns scarcity into abundance.",
+      "top": "Squeezing drinking water straight out of the ocean"
+    },
+    "hashtags": [
+      "#desalination",
+      "#reverseosmosis",
+      "#cleanwater",
