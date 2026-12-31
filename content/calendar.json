@@ -3801,6 +3801,8 @@
     {
       "channel": "mix",
       "date": "2027-01-12",
+      "engine": "studio",
+      "error": null,
       "facts": "Write 5 or 6 fresh, original, kind one-liner jokes and puns about pianos, guitars, drums, choirs and songs. Pause one beat after each punchline. No facts needed. Ask viewers in the caption which instrument they play or wish they could play.",
       "format": "jokes",
       "hook": "Why could the piano player never open the door? Too many keys.",
