@@ -148,3 +148,40 @@
           },
           {
             "act": "cheer",
+            "at": [
+              1.0,
+              0.2
+            ],
+            "face": "mi",
+            "id": "ma",
+            "look": "mama"
+          }
+        ],
+        "label": "Magharibi mwa Tanzania, ~1840",
+        "props": [
+          {
+            "at": [
+              -1.4,
+              -1.8
+            ],
+            "kind": "hut"
+          },
+          {
+            "at": [
+              1.5,
+              -2.0
+            ],
+            "kind": "baobab"
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "1840",
+            "focus": "mi"
+          },
+          {
