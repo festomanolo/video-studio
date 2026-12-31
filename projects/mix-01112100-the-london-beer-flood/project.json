@@ -534,3 +534,47 @@
         ],
         "era": "modern",
         "label": "Parliament",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.2
+            ],
+            "id": "gold",
+            "kind": "gold"
+          },
+          {
+            "at": [
+              0.0,
+              -2.0
+            ],
+            "id": "table",
+            "kind": "table"
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "insert",
+            "cue": "tax",
+            "focus": "gold"
+          },
+          {
+            "cam": "close",
+            "cue": "bankruptcy",
+            "focus": "boss"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "The brewery survived. So when a warning gets ignored, who pays the price?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
