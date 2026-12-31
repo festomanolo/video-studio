@@ -335,3 +335,41 @@
           "caption": "Mchoro katika kitabu cha Stanley: shambulio dhidi ya Mirambo",
           "commons": "File:Henry M. Stanley; How I found Livingstone... Wellcome L0027696.jpg",
           "cue": "Stanley",
+          "secs": 3.2
+        },
+        "props": [
+          {
+            "at": [
+              -1.2,
+              -1.5
+            ],
+            "kind": "tent"
+          },
+          {
+            "at": [
+              0,
+              0.6
+            ],
+            "kind": "map"
+          }
+        ],
+        "set": "camp",
+        "shots": [
+          {
+            "cam": "medium"
+          },
+          {
+            "cam": "close",
+            "cue": "Stanley",
+            "focus": "st"
+          },
+          {
+            "cam": "orbit",
+            "cue": "Napoleon",
+            "focus": "mi"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
