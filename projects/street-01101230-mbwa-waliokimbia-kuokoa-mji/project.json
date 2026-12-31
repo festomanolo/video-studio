@@ -105,3 +105,57 @@
             "cam": "medium"
           },
           {
+            "cam": "close",
+            "cue": "diphtheria",
+            "focus": "mother"
+          },
+          {
+            "cam": "push",
+            "cue": "watoto",
+            "focus": "child"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Walihitaji dawa ya antitoxin haraka. Treni iliifikisha hadi mji wa Nenana tu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "id": "doc",
+            "look": "scientist",
+            "mood": "sad"
+          },
+          {
+            "act": "give",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "doc",
+            "hold": "bag",
+            "id": "porter",
+            "look": "worker"
+          }
+        ],
+        "era": "modern",
+        "label": "Nenana, Alaska",
+        "props": [
+          {
+            "at": [
+              0.1,
+              -0.6
+            ],
+            "id": "crate",
+            "kind": "crate",
+            "size": 0.9
+          }
+        ],
+        "set": "street",
