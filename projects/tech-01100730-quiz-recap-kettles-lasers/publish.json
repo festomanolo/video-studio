@@ -16,5 +16,60 @@
   "nextAttempt": 0,
   "publishedAt": 1798686484.467785,
   "queuedAt": 1798686389.484855,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "5 tech magic questions from this week. How many can you get right?\n\nFrom a kettle's secret switch to the first broken message on the early internet. Every giant breakthrough started with one tiny detail. How many out of five did you get right?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#techquiz #everydaytech #techhistory #trivia #techmagic\n\nCredits:\nimage \"Дисковый электрочайник f01\" by Ural-66 (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:%D0%94%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9_%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%87%D0%B0%D0%B9%D0%BD%D0%B8%D0%BA_f01.jpg\nimage \"Glowing bulbs (Unsplash)\" by Patrick Tomasso impatrickt (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Glowing_bulbs_(Unsplash).jpg",
+      "channel": "florah_vista",
+      "date": "2027-01-10T04:30:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "07:30 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmyazgv5r001r9kj0lmq5j6jn"
+        }
+      ],
+      "scheduledAt": 1798686444.999771,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "instagram-faceless-sw": {
+      "caption": "Maswali 5 ya maajabu ya teknolojia wiki hii. Utapata mangapi?\n\nKuanzia siri ya birika la umeme hadi ujumbe wa kwanza uliokwama kwenye intaneti. Kila hatua kubwa huanza na kitu kidogo. Umepata mangapi kati ya matano?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#chemshabongo #teknolojia #maajabuyateknolojia #historiayateknolojia #maswali\n\nCredits:\nimage \"Дисковый электрочайник f01\" by Ural-66 (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:%D0%94%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9_%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%87%D0%B0%D0%B9%D0%BD%D0%B8%D0%BA_f01.jpg\nimage \"Glowing bulbs (Unsplash)\" by Patrick Tomasso impatrickt (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Glowing_bulbs_(Unsplash).jpg",
+      "channel": "florah_vista",
+      "date": "2027-01-10T04:30:00Z",
+      "id": "instagram-faceless-sw",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "07:30 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmyazhpkv001s9kj02ykz8019"
+        }
+      ],
+      "scheduledAt": 1798686484.205808,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Test your memory on five surprising moments in everyday technology, from electric kettles to the first email and Linux. Watch next for more magic hiding in your everyday tech.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#techquiz #everydaytech #techhistory #trivia #techmagic #Shorts\n\nCredits:\nimage \"Дисковый электрочайник f01\" by Ural-66 (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:%D0%94%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9_%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%87%D0%B0%D0%B9%D0%BD%D0%B8%D0%BA_f01.jpg\nimage \"Glowing bulbs (Unsplash)\" by Patrick Tomasso impatrickt (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Glowing_bulbs_(Unsplash).jpg",
+      "channel": "@the-templars",
+      "date": "2027-01-10T04:30:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "07:30 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
   "status": "pending"
 }
