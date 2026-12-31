@@ -4651,6 +4651,8 @@
       "output": "projects/mix-01101200-jokes-about-sports-gyms/out/mix-01101200-jokes-about-sports-gyms.mp4",
       "planned": true,
       "project": "mix-01101200-jokes-about-sports-gyms",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:00",
       "status": "making",
       "topic": "Jokes about sports, gyms and running"
