@@ -3601,6 +3601,8 @@
       "output": "projects/tech-01111930-the-man-who-cut/out/tech-01111930-the-man-who-cut.mp4",
       "planned": true,
       "project": "tech-01111930-the-man-who-cut",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "The man who cut his own elevator rope on stage"
