@@ -305,3 +305,37 @@
               -0.5,
               0.2
             ],
+            "face": "right",
+            "hold": "staff",
+            "id": "s",
+            "look": "trader",
+            "to": [
+              0.3,
+              0.2
+            ]
+          },
+          {
+            "act": "walk",
+            "at": [
+              -1.2,
+              -0.2
+            ],
+            "face": "right",
+            "id": "st",
+            "look": "explorer",
+            "to": [
+              -0.4,
+              -0.2
+            ]
+          }
+        ],
+        "crowd": {
+          "act": "walk",
+          "count": 24,
+          "face": "right",
+          "hold": "bag",
+          "holdShare": 0.6
+        },
+        "era": "africa",
+        "label": "1871 – 1875",
+        "set": "forest",
