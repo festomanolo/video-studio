@@ -56,3 +56,61 @@
         "tags": [
           {
             "label": "great moon hoax",
+            "value": "great moon hoax"
+          },
+          {
+            "label": "1835 moon hoax",
+            "value": "1835 moon hoax"
+          },
+          {
+            "label": "the sun newspaper",
+            "value": "the sun newspaper"
+          },
+          {
+            "label": "richard adams locke",
+            "value": "richard adams locke"
+          },
+          {
+            "label": "sir john herschel",
+            "value": "sir john herschel"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "greatmoonhoax",
+            "value": "greatmoonhoax"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "1835history",
+            "value": "1835history"
+          },
+          {
+            "label": "newyorkhistory",
+            "value": "newyorkhistory"
+          },
+          {
+            "label": "mediahistory",
+            "value": "mediahistory"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "The Great Moon Hoax of 1835: How a Newspaper Fooled New York #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
