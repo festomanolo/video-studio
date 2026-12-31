@@ -92,3 +92,34 @@
         "time": "night",
         "weather": "ash",
         "era": "egypt",
+        "props": [
+          {
+            "kind": "fire",
+            "at": [0.4, -0.5]
+          }
+        ],
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cue": "maarifa",
+            "cam": "wide"
+          },
+          {
+            "cue": "majivu",
+            "cam": "low",
+            "shake": true
+          }
+        ]
+      }
+    },
+    {
+      "say": "Turudi nyuma, karne ya tatu kabla ya Kristo, chini ya Waptolemy huko Misri.",
+      "visual": {
+        "type": "toon",
+        "set": "temple",
+        "time": "day",
+        "era": "egypt",
+        "label": "Misri, Karne ya 3 KK",
+        "cast": [
