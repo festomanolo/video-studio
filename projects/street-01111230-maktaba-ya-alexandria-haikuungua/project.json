@@ -155,3 +155,34 @@
             "focus": "ph"
           },
           {
+            "cue": "Waptolemy",
+            "cam": "close",
+            "focus": "sc"
+          }
+        ],
+        "photo": {
+          "commons": "File:Photograph of Egypt, Alexandria.jpg",
+          "cue": "Misri",
+          "caption": "Picha: Jiji la Alexandria, Misri, mwaka 1904"
+        }
+      }
+    },
+    {
+      "say": "Wasomi walikusanya mafunjo ya elimu kutoka pande zote za dunia iliyojulikana.",
+      "visual": {
+        "type": "toon",
+        "set": "harbor",
+        "time": "dawn",
+        "era": "egypt",
+        "cast": [
+          {
+            "id": "sa",
+            "look": "sailor",
+            "at": [-0.8, 0.2],
+            "to": [0.1, 0.2],
+            "face": "sc",
+            "act": "walk",
+            "hold": "scroll"
+          },
+          {
+            "id": "sc",
