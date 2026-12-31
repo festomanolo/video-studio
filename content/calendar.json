@@ -4336,6 +4336,8 @@
       "hook": "A 21-year-old posted a hobby project online, and now it runs much of the internet.",
       "id": "c0229",
       "job": "j1a2c9567b4c",
+      "makeTries": null,
+      "output": "projects/tech-01091930-mindset-linus-torvalds-started/out/tech-01091930-mindset-linus-torvalds-started.mp4",
       "planned": true,
       "project": "tech-01091930-mindset-linus-torvalds-started",
       "slot": "19:30",
