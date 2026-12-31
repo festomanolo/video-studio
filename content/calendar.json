@@ -3749,6 +3749,7 @@
       "id": "c0190",
       "job": "j1a2caa887f6",
       "planned": true,
+      "project": "mix-01111200-quiz-match-the-famous",
       "slot": "12:00",
       "status": "planned",
       "topic": "Quiz: match the famous landmark to its country"
