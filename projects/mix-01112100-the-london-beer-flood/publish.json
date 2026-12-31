@@ -1,0 +1,60 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "6be0738f-043b-4aa2-a6df-c3cb8f19f9cc",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/MFcR6nFeJ5.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "e6917a16-3e24-4b5a-9b21-478f47db988b",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/ypNFrMe8Sk.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798716682.000281,
+  "queuedAt": 1798716497.046637,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "In 1814, a wave of beer crashed through a London street — and a warning had already been ignored.\n\nOver 3,500 barrels of porter burst through a London brewery wall in 1814. Eight people died, yet Parliament refunded the brewery's tax on the spilled beer. When a warning gets ignored, who pays the price?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#londonbeerflood #1814history #londonhistory #hiddenhistory #weirdhistory",
+      "channel": "florah_vista",
+      "date": "2027-01-11T18:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "21:00 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmybhgwsi00289kj01uch9kn3"
+        }
+      ],
+      "scheduledAt": 1798716680.817,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "On 17 October 1814, a 22-foot vat burst at Meux and Company's Horse Shoe Brewery in London, flooding St Giles. Follow for more Hidden History.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#londonbeerflood #1814history #londonhistory #hiddenhistory #weirdhistory #Shorts",
+      "channel": "@the-templars",
+      "date": "2027-01-11T18:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "21:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmybhgy4m00299kj0xwz3rpwa"
+        }
+      ],
+      "scheduledAt": 1798716682.000219,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "london beer flood",
+            "value": "london beer flood"
+          },
