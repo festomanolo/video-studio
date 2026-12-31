@@ -1,0 +1,34 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01102030-sidi-mubarak-bombay-kiongozi",
+  "mode": "trend",
+  "music": {
+    "query": "id:599edeaf-0e13-4d0b-aa5d-f2dd0293c2d9",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Kwa nini vitabu vilimsahau kiongozi aliyewaongoza wapelelezi wote?",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.8,
+              0
+            ],
+            "face": "map",
+            "hold": "book",
+            "id": "ex",
+            "look": "explorer"
+          }
+        ],
+        "era": "modern",
