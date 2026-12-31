@@ -1,0 +1,60 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "553e51f9-1850-4927-a9b7-a3f780a70627",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/y4PxJWzVm6.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "6222768c-ca45-4efd-ae1c-51d3e10aa7d9",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/5MFdM4Fl4E.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798696437.071661,
+  "queuedAt": 1798696346.21384,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "In 1943, British spies fooled an army using a fictional officer and fake love letters.\n\nTo hide the 1943 Allied invasion of Sicily, British officers launched Operation Mincemeat. They sent a locked briefcase with fake letters and theatre stubs drifting off the coast of Spain. Why do tiny everyday details make a lie so convincing?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#operationmincemeat #ww2history #espionage #hiddenhistory #historyfacts",
+      "channel": "florah_vista",
+      "date": "2027-01-10T18:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "21:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmyb5f0sq00209kj0elv0gvb6"
+        }
+      ],
+      "scheduledAt": 1798696436.552832,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "In April 1943, British intelligence officers Ewen Montagu and Charles Cholmondeley used a fictional Royal Marines officer to mislead enemy forces about the invasion of Sicily. Follow for more Hidden History.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#operationmincemeat #ww2history #espionage #hiddenhistory #historyfacts #Shorts",
+      "channel": "@the-templars",
+      "date": "2027-01-10T18:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "21:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmyb5f14600219kj0kskp923e"
+        }
+      ],
+      "scheduledAt": 1798696437.071592,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "operation mincemeat",
+            "value": "operation mincemeat"
+          },
