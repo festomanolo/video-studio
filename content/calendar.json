@@ -4340,6 +4340,8 @@
       "output": "projects/tech-01091930-mindset-linus-torvalds-started/out/tech-01091930-mindset-linus-torvalds-started.mp4",
       "planned": true,
       "project": "tech-01091930-mindset-linus-torvalds-started",
+      "resume": null,
+      "retryAfter": null,
       "slot": "19:30",
       "status": "making",
       "topic": "Mindset: Linus Torvalds started with 'just a hobby'"
