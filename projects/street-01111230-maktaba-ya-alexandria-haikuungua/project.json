@@ -312,3 +312,35 @@
             "face": "ms",
             "act": "read",
             "hold": "scroll"
+          }
+        ],
+        "props": [
+          {
+            "kind": "table",
+            "at": [0.8, -0.8]
+          },
+          {
+            "kind": "books",
+            "at": [0.8, -0.8],
+            "y": 0.85
+          }
+        ],
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "ms"
+          },
+          {
+            "cue": "sehemu",
+            "cam": "insert",
+            "focus": "books"
+          },
+          {
+            "cue": "vyote",
+            "cam": "medium",
+            "focus": "sc"
+          }
+        ]
+      }
+    },
+    {
