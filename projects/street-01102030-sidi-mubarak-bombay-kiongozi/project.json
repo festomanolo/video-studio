@@ -339,3 +339,37 @@
         "era": "africa",
         "label": "1871 – 1875",
         "set": "forest",
+        "shots": [
+          {
+            "cam": "track",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "Stanley",
+            "focus": "s"
+          },
+          {
+            "cam": "crane",
+            "cue": "kuvuka"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mwaka 1876, London ilimtunuku medali ya fedha na pensheni ya maisha. Alifariki 1885.",
+      "visual": {
+        "cast": [
+          {
+            "act": "give",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "s",
+            "hold": "coin",
+            "id": "g",
+            "look": "gentleman"
+          },
