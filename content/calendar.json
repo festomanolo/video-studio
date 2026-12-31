@@ -3964,6 +3964,8 @@
     {
       "channel": "street",
       "date": "2027-01-11",
+      "engine": "studio",
+      "error": null,
       "facts": "Mirambo was a Nyamwezi leader born around 1840 in what is now western Tanzania. From his capital at Urambo, in today's Tabora Region, he united Nyamwezi chiefdoms into a powerful kingdom and controlled major inland caravan trade routes. His forces clashed with traders at Tabora and with the explorer Henry Morton Stanley, who nicknamed him the Napoleon of Central Africa, or the African Bonaparte. Mirambo died on 2 December 1884 after an illness, and without a strong successor his kingdom soon broke apart. Today Urambo District in Tanzania is named after his capital.",
       "format": "machifu",
       "hook": "Kwa nini Wazungu walimwita chifu huyu Napoleon?",
