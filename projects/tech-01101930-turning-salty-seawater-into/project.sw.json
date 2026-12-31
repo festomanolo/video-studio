@@ -1,0 +1,174 @@
+{
+  "caption": "Turning salty ocean water into clean drinking water with high-pressure membranes and solar power. #desalination #reverseosmosis #cleanwater #futuretech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01101930-turning-salty-seawater-into-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "inspiring ambient minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Wanasayansi wanaweza kukamua maji safi ya kunywa moja kwa moja kutoka baharini.",
+      "visual": {
+        "bgQuery": "ocean waves",
+        "kicker": "KUTOKA BAHARINI",
+        "title": "Maji Ya Kunywa Kutoka Baharini",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Maji mengi duniani yapo kwenye bahari zenye chumvi ambayo hatuwezi kunywa moja kwa moja.",
+      "visual": {
+        "bgQuery": "blue sea surface",
+        "imageQuery": "salty ocean water",
+        "label": "CHANGAMOTO",
+        "text": "Maji mengi duniani yana chumvi nyingi mno",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Fikiria kichujio cha jikoni, kilichopunguzwa sana hadi kinakamata chumvi iliyoyeyuka ndani ya maji.",
+      "visual": {
+        "bgQuery": "water droplets",
+        "items": [
+          {
+            "cue": "jikoni",
+            "icon": "🥣",
+            "text": "Kama kichujio laini sana"
+          },
+          {
+            "cue": "kilichopunguzwa",
+            "icon": "🔬",
+            "text": "Matundu madogo kuliko chumvi"
+          },
+          {
+            "cue": "maji",
+            "icon": "💧",
+            "text": "Maji safi tu hupita"
+          }
+        ],
+        "title": "Kichujio Kidogo Sana",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Pampu zenye nguvu husukuma maji ya bahari dhidi ya utando maalumu unaoitwa reverse osmosis.",
+      "visual": {
+        "bgQuery": "water pipes",
+        "nodes": [
+          {
+            "cue": "Pampu",
+            "id": "pump",
+            "label": "Pampu Zenye Nguvu",
+            "sub": "Husukuma maji kwa nguvu"
+          },
+          {
+            "cue": "utando",
+            "id": "membrane",
+            "label": "Utando Maalumu",
+            "sub": "Una matundu madogo sana"
+          },
+          {
+            "cue": "reverse",
+            "id": "fresh",
+            "label": "Maji Safi",
+            "sub": "Hupenya kwa nguvu"
+          }
+        ],
+        "title": "Reverse Osmosis",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Molekuli za maji safi hupenya kwa urahisi, huku chumvi na uchafu vikibaki nyuma.",
+      "visual": {
+        "bgQuery": "clear water glass",
+        "left": {
+          "items": [
+            "Chumvi iliyoyeyuka",
+            "Uchafu wa bahari",
+            "Maji mazito ya chumvi"
+          ],
+          "title": "Vinavyobaki Nyuma"
+        },
+        "right": {
+          "items": [
+            "Molekuli za maji safi",
+            "Maji salama ya kunywa",
+            "Tayari kutumika"
+          ],
+          "title": "Vinavyopenya"
+        },
+        "title": "Kwenye Utando",
+        "type": "compare"
+      }
+    },
+    {
+      "say": "Kuna changamoto: kusukuma maji kunatumia umeme mwingi na kuacha maji yenye chumvi kali.",
+      "visual": {
+        "bgQuery": "power lines",
+        "items": [
+          {
+            "cue": "umeme",
+            "icon": "⚡",
+            "text": "Hutumia umeme mwingi sana"
+          },
+          {
+            "cue": "kuacha",
+            "icon": "🧂",
+            "text": "Huacha maji yenye chumvi kali"
+          },
+          {
+            "cue": "chumvi",
+            "icon": "🌊",
+            "text": "Lazima yashughulikiwe kwa uangalifu"
+          }
+        ],
+        "title": "Gharama Halisi",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Hivyo wahandisi wanaunganisha mitambo na umeme wa jua na utando bora kupunguza gharama.",
+      "visual": {
+        "kicker": "SIKU ZIJAZO",
+        "preset": "orbit",
+        "subtitle": "Nishati safi, gharama ndogo",
+        "title": "Jua + Utando Bora",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Uhandisi makini hugeuza uhaba kuwa wingi. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "sunrise ocean",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Uhaba Kuwa Wingi",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Pampu zenye nguvu husukuma maji ya bahari kupitia utando wenye matundu madogo sana.\nSasa umeme wa jua na utando bora vinasaidia kupunguza gharama.\nJe, ungekunywa maji ya bahari yaliyosafishwa kila siku?",
+    "hashtags": [
+      "#majisafi",
+      "#teknolojiayakesho",
+      "#bahari",
+      "#nishatiyajua",
+      "#uhandisi"
+    ],
+    "hook": "Wanasayansi wanaweza kukamua maji safi ya kunywa kutoka baharini. Chumvi hutolewaje?"
+  },
+  "style": "tech",
+  "theme": "ocean",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
