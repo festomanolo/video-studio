@@ -4647,6 +4647,8 @@
       "hook": "I joined a running club, mostly because they promised snacks at the finish.",
       "id": "c0244",
       "job": "j1a2c9e132be",
+      "makeTries": null,
+      "output": "projects/mix-01101200-jokes-about-sports-gyms/out/mix-01101200-jokes-about-sports-gyms.mp4",
       "planned": true,
       "project": "mix-01101200-jokes-about-sports-gyms",
       "slot": "12:00",
