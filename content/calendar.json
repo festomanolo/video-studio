@@ -3589,6 +3589,8 @@
     {
       "channel": "tech",
       "date": "2027-01-11",
+      "engine": "studio",
+      "error": null,
       "facts": "Before the 1850s, people feared riding in lifts because a snapped rope meant a fatal fall. American mechanic Elisha Otis invented a safety brake with a spring that pushed metal catches into notched rails if the rope lost tension. In 1854, at the Crystal Palace exhibition in New York, he stood on a raised platform and had the hoisting rope cut. The platform stopped after falling only a few inches, and he called out 'All safe, gentlemen, all safe.' The first passenger elevator opened in 1857, making tall skyscrapers possible. Inspiring idea: solving one fear can unlock a whole new skyline.",
       "format": "history of tech",
       "hook": "In 1854, an inventor cut his own elevator rope in front of a crowd.",
