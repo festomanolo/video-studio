@@ -371,3 +371,37 @@
             "kind": "candles"
           }
         ],
+        "set": "temple",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "el"
+          },
+          {
+            "cam": "close",
+            "cue": "lakini",
+            "focus": "mt"
+          },
+          {
+            "cam": "pull",
+            "cue": "awamu"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Zaidi ya miaka mia nane baadaye, makanisa haya ya UNESCO bado yanajaa waumini wakisali.",
+      "visual": {
+        "cast": [
+          {
+            "act": "pray",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "hold": "cross",
+            "id": "el",
+            "look": "elder"
+          },
