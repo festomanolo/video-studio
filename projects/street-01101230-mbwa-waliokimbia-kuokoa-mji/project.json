@@ -159,3 +159,57 @@
           }
         ],
         "set": "street",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "doc"
+          },
+          {
+            "cam": "insert",
+            "cue": "antitoxin",
+            "focus": "crate"
+          },
+          {
+            "cam": "wide",
+            "cue": "Nenana"
+          }
+        ],
+        "time": "grey",
+        "type": "toon",
+        "weather": "snow"
+      }
+    },
+    {
+      "say": "Kutoka hapo, waendeshaji 20 na mbwa karibu 150 walipokezana dawa kwa zamu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "give",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "face": "second",
+            "hold": "bag",
+            "id": "first",
+            "look": "polar"
+          },
+          {
+            "act": "give",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "first",
+            "id": "second",
+            "look": "polar",
+            "outfit": {
+              "top": "#8d2436"
+            }
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 18,
+          "look": "polar"
+        },
