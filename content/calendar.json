@@ -4357,6 +4357,7 @@
       "hook": "Five questions from this week's tech magic. How many do you remember?",
       "id": "c0230",
       "job": "j1a2c9d6d992",
+      "makeTries": null,
       "mode": "trend",
       "planned": true,
       "project": "tech-01100730-quiz-recap-kettles-lasers",
