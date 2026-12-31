@@ -9,3 +9,15 @@
   "publishedAt": 1798689312.604011,
   "queuedAt": 1798689211.219767,
   "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Balto alipata sanamu New York, lakini mbwa mwingine ndiye alikimbia sehemu hatari zaidi.\n\nMwaka 1925, timu za mbwa zilikimbiza dawa kuokoa mji wa Nome, Alaska. Balto alipata umaarufu mkubwa, lakini Togo na Seppala walibeba mzigo mzito zaidi. Ni mashujaa gani kwenye maisha ambao dunia husahau kuwashukuru?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#historia #Tanzania #Balto #Togo #siri\n\nCredits:\nmusic \"Suspenseful Strings Music 01\" by Magmi.Soundtracks (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/Magmi.Soundtracks/sounds/475737\nimage \"Gunnar Kaasen with Balto\" by Brown Brothers (Public domain) https://commons.wikimedia.org/wiki/File:Gunnar_Kaasen_with_Balto.jpg\nimage \"Balto\" by photo by Uris (English Wikipedia), statue by Frederick Roth (Public domain) https://commons.wikimedia.org/wiki/File:Balto.jpg\nimage \"Leonhard Seppala with dogs\" by Copyright: Copyright © Carrie McLain Museum / AlaskaStock (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Leonhard_Seppala_with_dogs.jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-10T09:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "12:30 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
