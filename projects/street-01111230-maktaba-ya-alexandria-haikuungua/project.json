@@ -14,6 +14,108 @@
   "publish": {
     "account": "street"
   },
+  "scenes": [
+    {
+      "say": "Nani alitudanganya maktaba kubwa iliungua usiku mmoja?",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "scroll",
+            "id": "sc",
+            "look": "scholar"
+          }
+        ],
+        "era": "egypt",
+        "label": "Maktaba ya Alexandria",
+        "props": [
+          {
+            "at": [
+              0,
+              0.8
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              0.8
+            ],
+            "kind": "books",
+            "y": 0.85
+          },
+          {
+            "at": [
+              -1.1,
+              -0.8
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "books",
+            "shake": true
+          },
+          {
+            "cam": "extreme",
+            "cue": "alitudanganya",
+            "focus": "sc"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Hadithi nyingi hudai maarifa yote ya dunia yaligeuka majivu ghafla usiku mmoja.",
+      "visual": {
+        "era": "egypt",
+        "props": [
+          {
+            "at": [
+              0.4,
+              -0.5
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "city",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "wide",
+            "cue": "maarifa"
+          },
+          {
+            "cam": "low",
+            "cue": "majivu",
+            "shake": true
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Turudi nyuma, karne ya tatu kabla ya Kristo, chini ya Waptolemy huko Misri.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.6,
+              0
   "social": {
     "hook": "Maktaba ya Alexandria haikuungua yote usiku mmoja kama tulivyoambiwa 😳",
     "caption": "Kwa miaka mingi tumeambiwa moto mmoja ulifuta hazina ya dunia. Lakini ushahidi wa historia unasema hadithi tofauti kabisa.\n\nJe, maarifa hupotea zaidi kwa moto au kwa kupuuzwa?",
