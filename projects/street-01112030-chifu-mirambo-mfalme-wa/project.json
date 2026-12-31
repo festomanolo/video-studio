@@ -298,3 +298,40 @@
           }
         ],
         "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo Henry Morton Stanley alipokutana naye, akamwita Napoleon wa Afrika ya Kati.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.8,
+              0
+            ],
+            "face": "mi",
+            "hold": "telescope",
+            "id": "st",
+            "look": "explorer"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.8,
+              0
+            ],
+            "face": "st",
+            "hold": "spear",
+            "id": "mi",
+            "look": "chief",
+            "mood": "smug"
+          }
+        ],
+        "era": "africa",
+        "label": "Stanley na Mirambo",
+        "photo": {
+          "caption": "Mchoro katika kitabu cha Stanley: shambulio dhidi ya Mirambo",
+          "commons": "File:Henry M. Stanley; How I found Livingstone... Wellcome L0027696.jpg",
+          "cue": "Stanley",
