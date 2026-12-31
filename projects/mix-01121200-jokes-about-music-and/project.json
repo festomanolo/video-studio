@@ -38,3 +38,44 @@
       "visual": {
         "imageQuery": "drum kit",
         "label": "DRUMS",
+        "text": "Ready to roll",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.0,
+      "say": "Why did the choir bring ladders to rehearsal? To hit high notes.",
+      "visual": {
+        "imageQuery": "choir singing",
+        "label": "CHOIR",
+        "text": "Hit the high notes",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.0,
+      "say": "That song was so cold it shivered every time it changed key.",
+      "visual": {
+        "imageQuery": "sheet music",
+        "label": "SONGS",
+        "text": "Shivered in every key",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.0,
+      "say": "A piano tried to join the gym, just to work on scales.",
+      "visual": {
+        "imageQuery": "grand piano",
+        "label": "PIANO",
+        "text": "Working on scales",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.0,
+      "say": "Two guitars started a quiet friendship. They really struck a chord together.",
+      "visual": {
+        "imageQuery": "electric guitar",
+        "label": "CHORDS",
+        "text": "Struck a chord",
