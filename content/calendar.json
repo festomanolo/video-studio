@@ -4880,6 +4880,8 @@
     {
       "channel": "street",
       "date": "2027-01-09",
+      "engine": "studio",
+      "error": null,
       "facts": "In northern Ethiopia stand 11 medieval rock-hewn churches at Lalibela, carved downward directly into solid red volcanic rock using hand tools rather than built brick by brick. They are named after King Gebre Mesqel Lalibela of the Zagwe dynasty, who reigned in the late 12th and early 13th centuries, around 1181 to 1221. Tradition says he sought to create a New Jerusalem for Ethiopian pilgrims after Jerusalem became hard to reach in 1187; a stream there is even named the River Jordan. The most famous is the cross-shaped Church of Saint George (Biete Giyorgis). Named a UNESCO World Heritage Site in 1978, the churches remain active places of worship more than 800 years later.",
       "format": "maajabu ya Afrika",
       "hook": "Walichongaje makanisa kumi na moja ndani ya mwamba?",
