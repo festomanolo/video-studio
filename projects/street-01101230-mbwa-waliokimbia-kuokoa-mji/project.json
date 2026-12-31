@@ -267,3 +267,56 @@
             "focus": "runner"
           },
           {
+            "cam": "extreme",
+            "cue": "baridi",
+            "focus": "runner",
+            "shake": true
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "snow"
+      }
+    },
+    {
+      "say": "Balto aliongoza kundi la mwisho hadi Nome na Gunnar Kaasen, akawa maarufu sana.",
+      "visual": {
+        "cast": [
+          {
+            "act": "wave",
+            "at": [
+              0,
+              0.1
+            ],
+            "id": "kaasen",
+            "look": "polar",
+            "mood": "happy"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 28,
+          "mood": "happy"
+        },
+        "era": "modern",
+        "label": "Kundi la mwisho",
+        "photo": {
+          "caption": "Picha: Gunnar Kaasen na Balto, 1925",
+          "commons": "File:Gunnar Kaasen with Balto.jpg",
+          "cue": "Gunnar",
+          "secs": 3.0
+        },
+        "set": "street",
+        "shots": [
+          {
+            "cam": "pull"
+          },
+          {
+            "cam": "medium",
+            "cue": "Nome",
+            "focus": "kaasen"
+          },
+          {
+            "cam": "low",
+            "cue": "maarufu",
+            "do": {
