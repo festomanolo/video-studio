@@ -60,3 +60,35 @@
             "kind": "table",
             "at": [0, 0.8]
           },
+          {
+            "kind": "books",
+            "at": [0, 0.8],
+            "y": 0.85
+          },
+          {
+            "kind": "fire",
+            "at": [-1.1, -0.8]
+          }
+        ],
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "books",
+            "shake": true
+          },
+          {
+            "cue": "alitudanganya",
+            "cam": "extreme",
+            "focus": "sc"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Hadithi nyingi hudai maarifa yote ya dunia yaligeuka majivu ghafla usiku mmoja.",
+      "visual": {
+        "type": "toon",
+        "set": "city",
+        "time": "night",
+        "weather": "ash",
+        "era": "egypt",
