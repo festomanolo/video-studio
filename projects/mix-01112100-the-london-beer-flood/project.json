@@ -176,3 +176,48 @@
             "look": "gentleman"
           }
         ],
+        "era": "modern",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.6
+            ],
+            "id": "vat",
+            "kind": "barrel",
+            "size": 2.6
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "vat"
+          },
+          {
+            "cam": "wide",
+            "cue": "over"
+          },
+          {
+            "cam": "close",
+            "cue": "roughly",
+            "focus": "clerk"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "An hour earlier, an iron hoop slipped. A clerk reported it, but his supervisor shrugged.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "face": "boss",
+            "hold": "letter",
+            "id": "clerk",
