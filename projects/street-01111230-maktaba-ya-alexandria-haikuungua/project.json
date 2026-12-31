@@ -407,3 +407,34 @@
             "look": "scholar",
             "at": [0.7, 0],
             "face": "ph",
+            "act": "sit",
+            "mood": "sad"
+          }
+        ],
+        "props": [
+          {
+            "kind": "candles",
+            "at": [0, 0.6]
+          }
+        ],
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "ph"
+          },
+          {
+            "cue": "ufadhili",
+            "cam": "close",
+            "focus": "sc"
+          },
+          {
+            "cue": "kimyakimya",
+            "cam": "insert",
+            "focus": "candles"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Je, elimu hupotea zaidi kwa moto au kwa kupuuzwa? Andika chini, kisha nifollow.",
+      "visual": {
