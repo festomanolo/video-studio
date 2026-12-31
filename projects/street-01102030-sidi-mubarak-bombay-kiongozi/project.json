@@ -236,3 +236,38 @@
             "cam": "push",
             "cue": "India",
             "focus": "dhow"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Alipopata uhuru, alirudi Zanzibar. Akawaongoza Burton na Speke, kisha Speke na Grant.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "sp",
+            "hold": "staff",
+            "id": "s",
+            "look": "trader"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "s",
+            "hold": "telescope",
+            "id": "sp",
+            "look": "explorer"
+          }
+        ],
+        "label": "Zanzibar, 1856–1859",
+        "photo": {
