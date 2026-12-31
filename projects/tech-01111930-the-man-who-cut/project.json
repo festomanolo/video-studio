@@ -195,3 +195,102 @@
             ],
             "title": "Kwa Nini Watu Waliogopa Lifti"
           }
+        },
+        {
+          "say": "Fundi wa Marekani Elisha Otis alitengeneza breki ya springi inayoshika reli zenye meno.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Elisha",
+                "id": "rope",
+                "label": "Mvutano Wa Kamba",
+                "sub": "unashikilia springi"
+              },
+              {
+                "cue": "springi",
+                "id": "spring",
+                "label": "Springi Ya Usalama",
+                "sub": "inasukuma vyuma nje"
+              },
+              {
+                "cue": "meno",
+                "id": "rails",
+                "label": "Reli Zenye Meno",
+                "sub": "zinafunga jukwaa"
+              }
+            ],
+            "title": "Breki Ya Usalama"
+          }
+        },
+        {
+          "say": "Kama komeo la springi, kamba iliishikilia mpaka mvutano ulipopotea.",
+          "visual": {
+            "items": [
+              {
+                "cue": "springi",
+                "icon": "🔩",
+                "text": "Springi iko tayari"
+              },
+              {
+                "cue": "iliishikilia",
+                "icon": "🧵",
+                "text": "Kamba inaivuta kwa nguvu"
+              },
+              {
+                "cue": "ulipopotea",
+                "icon": "🔒",
+                "text": "Ikilegea inajifunga papo hapo"
+              }
+            ],
+            "title": "Ilivyofanya Kazi"
+          }
+        },
+        {
+          "say": "Kwenye maonyesho ya Crystal Palace New York, Otis alisimama juu akaamuru kamba ikatwe.",
+          "visual": {
+            "label": "Crystal Palace, New York",
+            "sub": "Elisha Otis juu ya jukwaa"
+          }
+        },
+        {
+          "say": "Jukwaa lilisimama baada ya inchi chache tu, akasema: Wote mko salama, mabwana.",
+          "visual": {
+            "kicker": "INCHI CHACHE TU",
+            "subtitle": "Breki ya usalama ilishika",
+            "title": "Wote Mko Salama"
+          }
+        },
+        {
+          "say": "Mwaka elfu moja mia nane hamsini na saba, lifti ya kwanza ya abiria ilifunguliwa, ikifanya majengo marefu yawezekane.",
+          "visual": {
+            "kicker": "1857: LIFTI YA KWANZA YA ABIRIA",
+            "subtitle": "Miji ikaanza kujengwa kwenda juu",
+            "title": "Majengo Marefu"
+          }
+        },
+        {
+          "say": "Kutatua hofu moja kulifungua majengo marefu. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Kutatua Hofu Moja Kulifungua Miji"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Kabla ya Elisha Otis, watu waliogopa lifti kwa sababu kamba ikikatika ni hatari.\nBreki yake ya springi ilishika reli zenye meno mara tu kamba ilipolegea, na kufanya majengo marefu yawezekane.\nJe, ungeweza kusimama naye juu ya lile jukwaa?",
+        "hashtags": [
+          "#elishaotis",
+          "#historiayateknolojia",
+          "#lifti",
+          "#teknolojia",
+          "#uhandisi"
+        ],
+        "hook": "Mwaka 1854, mvumbuzi alikata kamba ya lifti yake mwenyewe jukwaani. Kwa nini hakuanguka?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
