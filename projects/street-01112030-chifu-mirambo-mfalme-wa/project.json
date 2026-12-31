@@ -373,3 +373,40 @@
         "type": "toon"
       }
     },
+    {
+      "say": "Pia alimwita Bonaparte wa Afrika. Lakini tarehe mbili Desemba 1884, Mirambo alifariki kwa maradhi.",
+      "visual": {
+        "cast": [
+          {
+            "act": "lie",
+            "at": [
+              0,
+              0
+            ],
+            "id": "mi",
+            "look": "chief",
+            "mood": "sad"
+          },
+          {
+            "act": "pray",
+            "at": [
+              -1.0,
+              0.2
+            ],
+            "face": "mi",
+            "id": "e",
+            "look": "elder"
+          }
+        ],
+        "era": "africa",
+        "label": "2 Desemba 1884",
+        "props": [
+          {
+            "at": [
+              0,
+              0
+            ],
+            "kind": "bed"
+          },
+          {
+            "at": [
