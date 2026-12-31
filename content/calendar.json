@@ -3587,6 +3587,7 @@
       "topic": "How your screen makes yellow without a yellow light"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2027-01-11",
       "engine": "studio",
