@@ -201,3 +201,37 @@
         },
         "era": "africa",
         "photo": {
+          "caption": "Picha: Lango la makanisa ya kaskazini, Lalibela",
+          "commons": "File:Ancient Gateway, Lalibela, Ethiopia (3256756330).jpg",
+          "cue": "mahujaji"
+        },
+        "set": "temple",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "mahujaji",
+            "focus": "king"
+          },
+          {
+            "cam": "close",
+            "cue": "nyumbani",
+            "focus": "el"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo fumbo linapoanzia. Walitumia vifaa vya mkono kuchonga mawe mazito ya volkano.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.5,
+              0.2
+            ],
