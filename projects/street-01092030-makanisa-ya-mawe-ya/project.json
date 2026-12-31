@@ -473,3 +473,37 @@
               "s": "wave"
             }
           }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kule Lalibela, Ethiopia, makanisa hayakujengwa juu ya ardhi.\nYalichongwa kwenda chini kwenye mwamba mmoja mkubwa.\nUnaamini yalichongwa kwa haraka au kwa awamu?",
+    "hashtags": [
+      "#Lalibela",
+      "#Ethiopia",
+      "#historia",
+      "#maajabuYaAfrika",
+      "#Tanzania"
+    ],
+    "hook": "Walichongaje makanisa kumi na moja ndani ya mwamba mwekundu?",
+    "ytDescription": "Makanisa kumi na moja ya Lalibela yalichongwa kwenda chini kwenye mwamba wa volkano zaidi ya miaka mia nane iliyopita. Tazama simulizi nyingine za maajabu ya Afrika.",
+    "ytTags": [
+      "Lalibela",
+      "makanisa ya mawe",
+      "Ethiopia",
+      "historia ya Afrika",
+      "Biete Giyorgis"
+    ],
+    "ytTitle": "Siri ya Makanisa ya Mawe ya Lalibela, Ethiopia"
+  },
+  "style": "editorial",
+  "theme": "royal",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street-george"
+  }
+}
