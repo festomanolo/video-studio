@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "17d90159-1d67-40e1-bc92-b17c20cedc1a",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/77Iv3aL9KH.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798695699.592124,
+  "queuedAt": 1798695618.419343,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Aliwaongoza wapelelezi wote maarufu wa Afrika, lakini vitabu vilimsahau.\n\nAlizaliwa karibu mwaka 1820 mpakani mwa Tanzania na Msumbiji, akapitia utumwani hadi India, kisha akawa kiongozi wa misafara mikubwa ya Burton, Speke, Stanley na Cameron. Je, historia iwakumbuke wapelelezi au waongozaji wao?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#SidiMubarakBombay #historia #Tanzania #Zanzibar #shujaa\n\nCredits:\nmusic \"Ceramic_Djembe_Jamming_Small_Room.wav\" by RutgerMuller (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/RutgerMuller/sounds/365260\nimage \"Kilwa Kisiwani Palace (33433637294)\" by David Stanley from Nanaimo, Canada (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Kilwa_Kisiwani_Palace_(33433637294).jpg\nimage \"Portrait of J. H. Speke. Captain (4672700)\" by Josiah Wood Whymper (Public domain) https://commons.wikimedia.org/wiki/File:Portrait_of_J._H._Speke._Captain_(4672700).jpg\nimage \"Royal Geographical Society 2025-09-18\" by Matt Brown (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Royal_Geographical_Society_2025-09-18.jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-10T17:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "20:30 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmyb4z86a001z9kj0k4nqv22r"
+        }
+      ],
+      "scheduledAt": 1798695699.592103,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
