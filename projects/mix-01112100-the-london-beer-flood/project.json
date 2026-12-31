@@ -87,3 +87,48 @@
       }
     },
     {
+      "say": "On 17 October 1814, a giant vat stood at Meux and Company's Horse Shoe Brewery.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.7,
+              0.2
+            ],
+            "face": "vat",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "work",
+            "at": [
+              0.75,
+              0.1
+            ],
+            "face": "guide",
+            "hold": "hammer",
+            "id": "worker",
+            "look": "worker"
+          }
+        ],
+        "era": "modern",
+        "label": "Horse Shoe Brewery, 17 Oct 1814",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.8
+            ],
+            "id": "vat",
+            "kind": "barrel",
+            "size": 2.6
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
