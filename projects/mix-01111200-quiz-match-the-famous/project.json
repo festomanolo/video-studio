@@ -43,3 +43,49 @@
         "answer": 1,
         "bgQuery": "Machu Picchu",
         "countdown": 3,
+        "options": [
+          "Chile",
+          "Peru",
+          "Portugal"
+        ],
+        "question": "Where is Machu Picchu?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Number three: in which country stands the temple complex of Angkor Wat?",
+      "visual": {
+        "answer": 2,
+        "bgQuery": "Angkor Wat",
+        "countdown": 3,
+        "options": [
+          "Vietnam",
+          "Nepal",
+          "Cambodia"
+        ],
+        "question": "Where is Angkor Wat?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Now, which country holds the ancient Roman Colosseum?",
+      "visual": {
+        "answer": 1,
+        "bgQuery": "Roman Colosseum",
+        "countdown": 3,
+        "options": [
+          "Turkey",
+          "Italy",
+          "Austria"
+        ],
+        "question": "Where is the Roman Colosseum?",
+        "type": "quiz"
+      }
+    },
+    {
+      "say": "Final round: in which country rises Mount Kilimanjaro, Africa's highest mountain?",
+      "visual": {
+        "answer": 2,
+        "bgQuery": "Mount Kilimanjaro",
+        "countdown": 3,
+        "options": [
