@@ -4637,6 +4637,7 @@
       "topic": "The Great Moon Hoax of 1835"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2027-01-10",
       "engine": "studio",
