@@ -1,0 +1,108 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "2e8c50ad-f2fc-4862-876e-6c969ad70cde",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/etgdx7mNjU.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "207f6994-063b-45ac-826f-0551f97bb823",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/9fzATuDXNv.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798701264.663937,
+  "queuedAt": 1798701225.357856,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Five iconic landmarks, five countries. Most people miss at least one — can you get all five?\n\nFrom rock-carved cities to Africa's highest mountain, test your world geography. How many of the five did you get right?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#geographyquiz #worldlandmarks #triviaquiz #traveltrivia #guessthecountry",
+      "channel": "florah_vista",
+      "date": "2027-01-11T09:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "12:00 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmyb8ahpe00239kj0b0wfw7th"
+        }
+      ],
+      "scheduledAt": 1798701264.154411,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Test your world geography by matching five iconic landmarks—Petra, Machu Picchu, Angkor Wat, the Roman Colosseum, and Mount Kilimanjaro—to their countries. Watch more quick geography quizzes on the channel next!\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#geographyquiz #worldlandmarks #triviaquiz #traveltrivia #guessthecountry #Shorts",
+      "channel": "@the-templars",
+      "date": "2027-01-11T09:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "12:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmyb8ai3t00249kj0q3nanf7y"
+        }
+      ],
+      "scheduledAt": 1798701264.663874,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "geography quiz",
+            "value": "geography quiz"
+          },
+          {
+            "label": "famous landmarks",
+            "value": "famous landmarks"
+          },
+          {
+            "label": "guess the country",
+            "value": "guess the country"
+          },
+          {
+            "label": "world trivia",
+            "value": "world trivia"
+          },
+          {
+            "label": "landmark quiz",
+            "value": "landmark quiz"
+          },
+          {
+            "label": "geographyquiz",
+            "value": "geographyquiz"
+          },
+          {
+            "label": "worldlandmarks",
+            "value": "worldlandmarks"
+          },
+          {
+            "label": "triviaquiz",
+            "value": "triviaquiz"
+          },
+          {
+            "label": "traveltrivia",
+            "value": "traveltrivia"
+          },
+          {
+            "label": "guessthecountry",
+            "value": "guessthecountry"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Can You Match All 5 Famous Landmarks to Their Country? #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
