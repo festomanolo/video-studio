@@ -405,3 +405,37 @@
             "id": "el",
             "look": "elder"
           },
+          {
+            "act": "pray",
+            "at": [
+              0.6,
+              0.1
+            ],
+            "hold": "candle",
+            "id": "ma",
+            "look": "mama"
+          }
+        ],
+        "crowd": {
+          "act": "pray",
+          "count": 36,
+          "mood": "calm"
+        },
+        "era": "africa",
+        "label": "Urithi wa UNESCO, 1978",
+        "photo": {
+          "caption": "Picha: Ngazi za mahujaji katika kanisa la Lalibela",
+          "commons": "File:The Threshold, Lalibela, Ethiopia (3298418137).jpg",
+          "cue": "waumini"
+        },
+        "set": "church",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "waumini",
+            "focus": "ma"
+          }
+        ],
