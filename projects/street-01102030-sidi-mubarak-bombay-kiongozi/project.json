@@ -441,3 +441,37 @@
             "focus": "ms"
           },
           {
+            "cam": "extreme",
+            "cue": "Sidi",
+            "focus": "ms"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Je, historia iwakumbuke wapelelezi au waongozaji wao? Andika hapa, kisha nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "wave",
+            "at": [
+              0,
+              0
+            ],
+            "id": "ms",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "ms"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow"
+          }
