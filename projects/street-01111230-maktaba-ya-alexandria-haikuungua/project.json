@@ -375,3 +375,35 @@
             "focus": "sc"
           },
           {
+            "cue": "karne",
+            "cam": "wide"
+          }
+        ],
+        "photo": {
+          "commons": "File:Bibliotheca Alexandrina GLAM EGY 03.jpg",
+          "cue": "maktaba",
+          "caption": "Picha: Maktaba ya kisasa ya Alexandria, Misri"
+        }
+      }
+    },
+    {
+      "say": "Machafuko ya kisiasa na kukosa ufadhili ndivyo vilivyozima mwanga wake kimyakimya.",
+      "visual": {
+        "type": "toon",
+        "set": "hall",
+        "time": "grey",
+        "era": "egypt",
+        "cast": [
+          {
+            "id": "ph",
+            "look": "pharaoh",
+            "at": [-0.7, 0],
+            "face": "sc",
+            "act": "angry",
+            "mood": "angry"
+          },
+          {
+            "id": "sc",
+            "look": "scholar",
+            "at": [0.7, 0],
+            "face": "ph",
