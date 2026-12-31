@@ -1,0 +1,44 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "Over 3,500 barrels of porter burst through a London brewery wall in 1814. Eight people died, yet Parliament refunded the brewery's tax on the spilled beer. When a warning gets ignored, who pays the price? #londonbeerflood #1814history #londonhistory #hiddenhistory #weirdhistory",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01112100-the-london-beer-flood",
+  "mode": "trend",
+  "music": {
+    "query": "calm dark ambient",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "In 1814, a wave of beer crashed through a London street.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "id": "man",
+            "look": "man",
+            "mood": "scared"
+          },
+          {
+            "act": "run",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "man",
+            "id": "woman",
+            "look": "woman",
+            "mood": "scared",
+            "to": [
+              1.1,
+              0.3
+            ]
+          }
