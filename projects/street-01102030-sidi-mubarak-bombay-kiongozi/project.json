@@ -168,3 +168,37 @@
           {
             "cam": "establish"
           },
+          {
+            "cam": "medium",
+            "cue": "Alizaliwa",
+            "focus": "mt"
+          },
+          {
+            "cam": "wide",
+            "cue": "mpakani"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Akiwa mvulana, alikamatwa na kupelekwa kupitia Kilwa na Zanzibar hadi India, akajifunza Kihindi.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.4,
+              0.2
+            ],
+            "id": "mt",
+            "look": "mtoto",
+            "mood": "sad"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.8,
+              0
+            ],
