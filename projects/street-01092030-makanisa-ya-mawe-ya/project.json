@@ -1,0 +1,33 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01092030-makanisa-ya-mawe-ya",
+  "mode": "trend",
+  "music": {
+    "query": "id:0fe24229-118d-4e24-8c46-97f2c0841756",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Walichongaje makanisa kumi na moja ndani ya mwamba?",
+      "visual": {
+        "era": "africa",
+        "label": "Lalibela, Ethiopia",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.4
+            ],
+            "kind": "rock",
+            "size": 1.6
+          },
+          {
+            "at": [
