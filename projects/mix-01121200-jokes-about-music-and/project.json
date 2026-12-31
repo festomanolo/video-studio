@@ -1,0 +1,40 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "backgroundQuery": "concert stage lights",
+  "caption": "Six quick music and instrument puns to brighten your feed. Which instrument do you play, or wish you could play? #musicjokes #puns #instruments #musichumor #cleanjokes",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01121200-jokes-about-music-and",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat acoustic",
+    "volume": 0.07
+  },
+  "scenes": [
+    {
+      "hold": 0.9,
+      "say": "Why could the piano player never open the door? Too many keys.",
+      "visual": {
+        "emoji": "🎹",
+        "text": "TOO MANY KEYS?",
+        "type": "hook"
+      }
+    },
+    {
+      "hold": 1.0,
+      "say": "My guitar refuses to argue with me. It hates getting strung out.",
+      "visual": {
+        "imageQuery": "acoustic guitar",
+        "label": "GUITAR",
+        "text": "Hates getting strung out",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.0,
+      "say": "The drummer opened a bakery because he already knew how to roll.",
+      "visual": {
+        "imageQuery": "drum kit",
+        "label": "DRUMS",
