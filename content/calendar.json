@@ -4349,6 +4349,8 @@
     {
       "channel": "tech",
       "date": "2027-01-10",
+      "engine": "studio",
+      "error": null,
       "facts": "Five multiple-choice questions, each with three distinct options and exactly one correct answer, and all five answers different. Q1: What bends inside an electric kettle to switch it off when steam hits it? Options: a bimetallic strip (correct), a glass mirror, a rubber band. Q2: Which symbol did Ray Tomlinson choose in 1971 to connect a user's name to a computer? Options: the at sign (correct), the hash sign, the percent sign. Q3: What colour is an aircraft flight recorder, nicknamed the black box, actually painted? Options: bright orange (correct), jet black, dark blue. Q4: What two letters were sent before the first ARPANET message crashed in 1969? Options: L and O (correct), H and I, G and O. Q5: Which operating system did Linus Torvalds introduce in 1991 as 'just a hobby'? Options: Linux (correct), Windows, Android.",
       "format": "quiz recap",
       "hook": "Five questions from this week's tech magic. How many do you remember?",
