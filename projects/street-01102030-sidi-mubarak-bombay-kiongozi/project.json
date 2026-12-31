@@ -100,3 +100,37 @@
             ]
           }
         ],
+        "crowd": {
+          "act": "walk",
+          "count": 20,
+          "hold": "bag",
+          "holdShare": 0.7
+        },
+        "label": "Sidi Mubarak Bombay",
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "s"
+          },
+          {
+            "cam": "crane",
+            "cue": "Bila"
+          },
+          {
+            "cam": "medium",
+            "cue": "isingefika",
+            "focus": "s"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, karibu mwaka 1820. Alizaliwa kwenye familia ya Wayao, mpakani mwa Tanzania na Msumbiji.",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
