@@ -1,4 +1,18 @@
 {
+  "account": "faceless",
+  "coverMedia": {
+    "id": "30f54f96-41da-443b-b762-27601e60cc82",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/hrcZ5yiwHd.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "c969613c-f854-454a-ab2d-d0dcfda202dd",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/8JMJ7HnIGb.mp4"
+  },
+  "media:tech-01100730-quiz-recap-kettles-lasers-sw": {
+    "id": "6943c540-b43b-443f-866a-beb69c854fd9",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/OyuuC30bmZ.mp4"
+  },
   "nextAttempt": 0,
   "queuedAt": 1798686389.484855,
   "status": "pending"
