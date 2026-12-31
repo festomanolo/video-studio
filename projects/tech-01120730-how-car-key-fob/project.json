@@ -1,0 +1,147 @@
+{
+  "caption": "Your car key never sends the same unlock code twice. #carkey #rollingcodes #carsecurity #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01120730-how-car-key-fob",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient tech pulse",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Your car key never sends the same unlock code twice.",
+      "visual": {
+        "bgQuery": "car key fob",
+        "kicker": "CAR KEY SECURITY",
+        "title": "Never The Same Code Twice",
+        "type": "title"
+      }
+    },
+    {
+      "say": "If a key repeated one code, anyone with a radio could copy it.",
+      "visual": {
+        "bgQuery": "car door handle",
+        "items": [
+          {
+            "cue": "key",
+            "icon": "🔑",
+            "text": "Press unlock"
+          },
+          {
+            "cue": "radio",
+            "icon": "📡",
+            "text": "Signal gets recorded"
+          },
+          {
+            "cue": "copy",
+            "icon": "🚨",
+            "text": "Thief replays it"
+          }
+        ],
+        "title": "Why Static Codes Fail",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Instead, modern fobs use a clever trick called rolling codes.",
+      "visual": {
+        "bgQuery": "car key fob",
+        "imageQuery": "car key fob",
+        "label": "ROLLING CODES",
+        "text": "A fresh code on every single press",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "Your key and car share one secret formula and count every press.",
+      "visual": {
+        "bgQuery": "car dashboard",
+        "nodes": [
+          {
+            "cue": "key",
+            "id": "key",
+            "label": "Key Fob",
+            "sub": "secret formula"
+          },
+          {
+            "cue": "car",
+            "id": "car",
+            "label": "Your Car",
+            "sub": "same formula"
+          },
+          {
+            "cue": "count",
+            "id": "count",
+            "label": "Press Count",
+            "sub": "matches each press"
+          }
+        ],
+        "title": "Always In Sync",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Each time you press unlock, the fob broadcasts a brand-new code by radio.",
+      "visual": {
+        "kicker": "EVERY BUTTON PRESS",
+        "preset": "orbit",
+        "subtitle": "Freshly generated, never reused",
+        "title": "A Brand-New Radio Signal",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Like tearing off a used ticket, the car checks the list and crosses old codes off.",
+      "visual": {
+        "bgQuery": "paper ticket",
+        "items": [
+          {
+            "cue": "checks",
+            "icon": "✅",
+            "text": "Matches expected code"
+          },
+          {
+            "cue": "list",
+            "icon": "🚗",
+            "text": "Doors unlock"
+          },
+          {
+            "cue": "crosses",
+            "icon": "✏️",
+            "text": "Old codes crossed off"
+          }
+        ],
+        "title": "Checked And Crossed Off",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "So if someone records your signal, replaying that old code will not open the door.",
+      "visual": {
+        "bgQuery": "car locked night",
+        "imageQuery": "car locked night",
+        "label": "REPLAY BLOCKED",
+        "text": "Recorded old codes are already expired",
+        "type": "fact"
+      }
+    },
+    {
+      "say": "One smart list keeps your car safe. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "car keys hand",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "One Smart List, Every Unlock",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "If it repeated one code, anyone with a radio could copy it.\nInstead, your key and car cross off every used code like a one-time ticket.\nWhat everyday gadget surprised you most when you learned how it works?",
+    "card": {
+      "bottom": "It crosses off every used code so old signals never work.",
+      "top": "Your car key never sends the same unlock code twice"
+    },
+    "hashtags": [
+      "#carkey",
+      "#rollingcodes",
