@@ -303,3 +303,37 @@
         "photo": {
           "caption": "Picha: Kanisa la Biete Giyorgis, Lalibela",
           "commons": "File:Lalibela Bet Giyorgis 15 (27886834033).jpg",
+          "cue": "Biete"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "kind": "cross",
+            "size": 1.4
+          }
+        ],
+        "set": "church",
+        "shots": [
+          {
+            "cam": "top"
+          },
+          {
+            "cam": "close",
+            "cue": "Biete",
+            "focus": "el"
+          },
+          {
+            "cam": "insert",
+            "cue": "msalaba",
+            "focus": "cross"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wazee wanasimulia yalichongwa kwa miaka ishirini na minne, lakini wataalamu wengi wanadhani yalichongwa kwa awamu.",
