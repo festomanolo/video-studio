@@ -407,3 +407,37 @@
             "focus": "g"
           },
           {
+            "cam": "pull",
+            "cue": "Alifariki",
+            "focus": "s",
+            "mood": {
+              "s": "calm"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Historia iliandika majina ya wageni, lakini Sidi Mubarak Bombay ndiye aliyejua njia.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "ms",
+            "look": "msimulizi"
+          }
+        ],
+        "set": "magofu",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "ms"
+          },
+          {
