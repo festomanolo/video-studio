@@ -355,3 +355,48 @@
             "cue": "St",
             "focus": "woman"
           }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Beer poured into basement rooms and collapsed two houses. Eight people died in the flood.",
+      "visual": {
+        "cast": [
+          {
+            "act": "kneel",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "id": "woman",
+            "look": "woman",
+            "mood": "sad"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "woman",
+            "id": "man",
+            "look": "man",
+            "mood": "sad"
+          }
+        ],
+        "era": "modern",
+        "props": [
+          {
+            "at": [
+              -0.9,
+              -2.5
+            ],
+            "id": "house1",
+            "kind": "house"
+          },
+          {
+            "at": [
+              0.2,
+              -0.8
