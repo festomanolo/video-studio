@@ -1,0 +1,308 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "In August 1835, The Sun published six articles claiming Sir John Herschel spotted lunar oceans, blue unicorns, and bat-winged beings. How easily do we still share a wild headline before checking the source? #greatmoonhoax #hiddenhistory #1835history #newyorkhistory #mediahistory",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01092100-the-great-moon-hoax",
+  "mode": "trend",
+  "music": {
+    "query": "curious vintage mystery",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "In 1835, a New York newspaper convinced readers there were bat-winged people on the Moon.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "hold": "scroll",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "read",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "guide",
+            "id": "reader",
+            "look": "gentleman",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "The Great Moon Hoax",
+        "set": "street",
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "guide"
+          },
+          {
+            "cam": "medium",
+            "cue": "convinced",
+            "do": {
+              "reader": "scared"
+            },
+            "focus": "reader"
+          },
+          {
+            "cam": "low",
+            "cue": "Moon",
+            "focus": "guide"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Starting on 25 August 1835, The Sun published six dramatic articles about life up there.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "face": "right",
+            "id": "worker",
+            "look": "worker",
+            "mood": "happy"
+          },
+          {
+            "act": "read",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "worker",
+            "hold": "scroll",
+            "id": "woman",
+            "look": "woman",
+            "mood": "happy"
+          }
+        ],
+        "crowd": {
+          "act": "read",
+          "count": 20,
+          "mood": "happy"
+        },
+        "era": "modern",
+        "label": "New York, 25 August 1835",
+        "props": [
+          {
+            "at": [
+              0.1,
+              -0.6
+            ],
+            "id": "table",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.1,
+              -0.6
+            ],
+            "id": "paper",
+            "kind": "letter",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "published",
+            "focus": "paper"
+          },
+          {
+            "cam": "close",
+            "cue": "dramatic",
+            "do": {
+              "woman": "cheer"
+            },
+            "focus": "woman"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "They claimed British astronomer Sir John Herschel built a giant telescope in South Africa.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "face": "scope",
+            "hold": "telescope",
+            "id": "herschel",
+            "look": "scientist",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.75,
+              0.1
+            ],
+            "face": "herschel",
+            "id": "assistant",
+            "look": "scholar",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Cape of Good Hope",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "id": "scope",
+            "kind": "telescope",
+            "size": 1.6
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "Herschel",
+            "focus": "herschel"
+          },
+          {
+            "cam": "insert",
+            "cue": "giant",
+            "focus": "scope"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "The papers said he spotted lunar oceans, blue unicorns, and tailless walking beavers.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "face": "moon",
+            "hold": "lantern",
+            "id": "reader",
+            "look": "gentleman",
+            "mood": "happy"
+          },
+          {
+            "act": "laugh",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "reader",
+            "id": "friend",
+            "look": "woman",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Reported lunar discoveries",
+        "props": [
+          {
+            "at": [
+              0,
+              -2.5
+            ],
+            "id": "moon",
+            "kind": "planet",
+            "size": 1.5
+          }
+        ],
+        "set": "forest",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "blue",
+            "focus": "friend"
+          },
+          {
+            "cam": "push",
+            "cue": "walking",
+            "focus": "moon"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Worse still, four-foot-tall bat-winged beings were supposedly building temples on the Moon.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "face": "right",
+            "id": "reader",
+            "look": "man",
+            "mood": "scared"
+          },
+          {
+            "act": "talk",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "reader",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Temples on the Moon",
+        "props": [
+          {
+            "at": [
+              -0.9,
+              -1.2
+            ],
+            "id": "col",
+            "kind": "column"
+          },
+          {
+            "at": [
+              0.8,
