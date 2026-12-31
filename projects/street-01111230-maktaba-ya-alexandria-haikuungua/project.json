@@ -249,3 +249,35 @@
             "look": "scholar",
             "at": [0.8, 0.3],
             "face": "left",
+            "act": "run",
+            "hold": "scroll",
+            "mood": "scared"
+          }
+        ],
+        "crowd": {
+          "count": 28,
+          "look": "soldier",
+          "act": "walk",
+          "face": "right"
+        },
+        "props": [
+          {
+            "kind": "fire",
+            "at": [0.2, -1.2]
+          }
+        ],
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "jc",
+            "shake": true
+          },
+          {
+            "cue": "vita",
+            "cam": "medium",
+            "focus": "sc"
+          },
+          {
+            "cue": "moto",
+            "cam": "top"
+          }
