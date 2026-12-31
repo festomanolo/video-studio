@@ -202,3 +202,37 @@
               0.8,
               0
             ],
+            "face": "mt",
+            "id": "tr",
+            "look": "trader"
+          }
+        ],
+        "label": "Kilwa, Zanzibar hadi India",
+        "photo": {
+          "caption": "Picha: magofu ya Kilwa Kisiwani, 2017",
+          "commons": "File:Kilwa Kisiwani Palace (33433637294).jpg",
+          "cue": "Kilwa"
+        },
+        "props": [
+          {
+            "at": [
+              -1.5,
+              -2.5
+            ],
+            "kind": "dhow"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "Kilwa",
+            "focus": "mt"
+          },
+          {
+            "cam": "push",
+            "cue": "India",
+            "focus": "dhow"
