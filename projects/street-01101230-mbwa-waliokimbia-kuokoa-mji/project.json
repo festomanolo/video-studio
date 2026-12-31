@@ -374,3 +374,57 @@
             "kind": "statue"
           }
         ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "Central",
+            "focus": "visitor"
+          },
+          {
+            "cam": "close",
+            "cue": "Lakini",
+            "do": {
+              "guide": "think"
+            },
+            "focus": "guide",
+            "mood": {
+              "guide": "calm"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mbwa mwingine, Togo, na Leonhard Seppala, walikimbia sehemu ndefu zaidi na hatari sana.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.8,
+              0.1
+            ],
+            "id": "seppala",
+            "look": "polar",
+            "mood": "scared",
+            "outfit": {
+              "top": "#7d5a36"
+            },
+            "to": [
+              0.4,
+              0.1
+            ]
+          }
+        ],
+        "era": "modern",
+        "label": "Togo na Leonhard Seppala",
+        "photo": {
+          "caption": "Picha: Leonhard Seppala na mbwa wake, Togo kushoto",
+          "commons": "File:Leonhard Seppala with dogs.jpg",
+          "cue": "Togo",
