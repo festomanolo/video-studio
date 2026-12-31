@@ -51,3 +51,56 @@
         ],
         "title": "Seli Tatu Za Jicho",
         "type": "bullets"
+      }
+    },
+    {
+      "say": "Zifikirie kama vipimo vitatu vya mwanga. Nyekundu na kijani zikiwaka pamoja, vipimo viwili vinawaka.",
+      "visual": {
+        "bgQuery": "rgb light mixing",
+        "nodes": [
+          {
+            "cue": "Nyekundu",
+            "id": "rg",
+            "label": "Nyekundu + Kijani",
+            "sub": "zinawaka pamoja"
+          },
+          {
+            "cue": "vipimo",
+            "id": "cones",
+            "label": "Vipimo Vya Jicho",
+            "sub": "nyekundu na kijani"
+          },
+          {
+            "cue": "vinawaka",
+            "id": "yellow",
+            "label": "Ubongo Unaona Njano",
+            "sub": "ujumbe uleule"
+          }
+        ],
+        "title": "Taa Mbili Zinavyodanganya Jicho",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Ujumbe huo unafanana na mwanga halisi wa njano, kwa hiyo ubongo wako unaona njano.",
+      "visual": {
+        "bgQuery": "yellow neon light",
+        "kicker": "HAIHITAJI TAA YA NJANO",
+        "subtitle": "Taa mbili, ujumbe mmoja wa njano",
+        "title": "Ubongo Wako Unapaka Njano",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Washa zote tatu kwa nguvu zote upate nyeupe, au zizime zote upate nyeusi.",
+      "visual": {
+        "bgQuery": "led display closeup",
+        "items": [
+          {
+            "cue": "tatu",
+            "icon": "🟡",
+            "text": "Nyekundu + Kijani = Njano"
+          },
+          {
+            "cue": "nyeupe",
+            "icon": "⚪",
