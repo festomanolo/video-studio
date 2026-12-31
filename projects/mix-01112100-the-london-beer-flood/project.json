@@ -310,3 +310,48 @@
           "act": "run",
           "count": 25,
           "mood": "scared"
+        },
+        "era": "modern",
+        "label": "St Giles, London",
+        "props": [
+          {
+            "at": [
+              -1.2,
+              -2.8
+            ],
+            "id": "house1",
+            "kind": "house"
+          },
+          {
+            "at": [
+              1.2,
+              -2.8
+            ],
+            "id": "house2",
+            "kind": "house"
+          },
+          {
+            "at": [
+              0.1,
+              -1.2
+            ],
+            "id": "cart",
+            "kind": "cart"
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "establish",
+            "shake": true
+          },
+          {
+            "cam": "top",
+            "cue": "smashing",
+            "shake": true
+          },
+          {
+            "cam": "close",
+            "cue": "St",
+            "focus": "woman"
+          }
