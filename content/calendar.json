@@ -4621,6 +4621,8 @@
       "output": "projects/mix-01092100-the-great-moon-hoax/out/mix-01092100-the-great-moon-hoax.mp4",
       "planned": true,
       "project": "mix-01092100-the-great-moon-hoax",
+      "resume": null,
+      "retryAfter": null,
       "slot": "21:00",
       "status": "making",
       "topic": "The Great Moon Hoax of 1835"
