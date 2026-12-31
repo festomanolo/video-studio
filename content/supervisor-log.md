@@ -80,3 +80,4 @@
 - **healthy**: AutoPost is reachable (`keyConfigured: true`, 0 recent errors, 100 scheduled ahead) and every entry in `publish` has status `done` with no errors.
 - **healthy**: Calendar production has 0 failed items, 212 `ready`, 2 actively `making` (`c0231` and `c0259`, both for `2027-01-10`), and 44 `planned`.
 - **needs a human**: `/Volumes/MacX` is down to `7.0Gi` free (`174Gi` / `182Gi`, 97% used), which is under the 8 GB threshold — free up disk space soon (e.g., clean old renders or `.cache/`).
+- **needs a human**: One `planned` item in [calendar.json](file:///Volumes/MacX/projects/video-studio/content/calendar.json#L1358-L1376) is dated before today (`2026-12-31`): `c0070` (`2026-12-12`, "Why dark mode saves battery on some phones", `tries: 1`), still queued behind upcoming slots — trigger it manually in the GUI or mark it `skipped`.
