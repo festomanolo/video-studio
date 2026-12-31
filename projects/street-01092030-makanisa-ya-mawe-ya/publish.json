@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "d9aa5baa-c419-4a1f-94bf-c98b7bb7fbcd",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/yjtHkoi9uS.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798682692.369231,
+  "queuedAt": 1798682614.961132,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Walichongaje makanisa kumi na moja ndani ya mwamba mwekundu?\n\nKule Lalibela, Ethiopia, makanisa hayakujengwa juu ya ardhi. Yalichongwa kwenda chini kwenye mwamba mmoja mkubwa. Unaamini yalichongwa kwa haraka au kwa awamu?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#Lalibela #Ethiopia #historia #maajabuYaAfrika #Tanzania\n\nCredits:\nmusic \"Egypt Detective Flute Orcherstra Piano Atmo Dark Thriller Strings Cinematic Music Surround.wav\" by szegvari (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/szegvari/sounds/609748\nimage \"Rock-Hewn Churches, Lalibela Ethiopia (1)\" by Radosław Botev (CC BY 3.0 pl, https://creativecommons.org/licenses/by/3.0/pl/deed.en) https://commons.wikimedia.org/wiki/File:Rock-Hewn_Churches,_Lalibela_Ethiopia_(1).jpg\nimage \"Ancient Gateway, Lalibela, Ethiopia (3256756330)\" by A. Davey from Where I Live Now: Pacific Northwest (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Ancient_Gateway,_Lalibela,_Ethiopia_(3256756330).jpg\nimage \"Lalibela Bet Giyorgis 15 (27886834033)\" by Chuck Moravec (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Lalibela_Bet_Giyorgis_15_(27886834033).jpg\nimage \"The Threshold, Lalibela, Ethiopia (3298418137)\" by A. Davey from Where I Live Now: Pacific Northwest (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:The_Threshold,_Lalibela,_Ethiopia_(3298418137).jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-09T17:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "20:30 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmyax8fqc001o9kj06c6j6l5s"
+        }
+      ],
+      "scheduledAt": 1798682692.369214,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
