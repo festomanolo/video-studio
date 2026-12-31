@@ -3778,6 +3778,7 @@
       "topic": "Quiz: match the famous landmark to its country"
     },
     {
+      "authFails": null,
       "channel": "mix",
       "date": "2027-01-11",
       "engine": "studio",
