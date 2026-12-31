@@ -145,3 +145,151 @@
     "hashtags": [
       "#carkey",
       "#rollingcodes",
+      "#carsecurity",
+      "#howitworks",
+      "#everydaytech"
+    ],
+    "hook": "Your car key never sends the same unlock code twice. How does the car keep up?",
+    "ytDescription": "Modern car key fobs use rolling codes so a recorded radio signal cannot unlock your car later. Watch next for more magic hiding in your everyday tech.",
+    "ytTags": [
+      "car key fob",
+      "rolling codes",
+      "how car keys work",
+      "car security",
+      "radio signal",
+      "everyday tech"
+    ],
+    "ytTitle": "Why Your Car Key Never Sends the Same Code Twice"
+  },
+  "style": "tech",
+  "theme": "blueprint",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Ufunguo wa gari lako hautumi namba ileile ya kufungua mara mbili.",
+          "visual": {
+            "kicker": "USALAMA WA UFUNGUO",
+            "title": "Kamwe Si Namba Ileile"
+          }
+        },
+        {
+          "say": "Kama ungerudia namba moja, mtu yeyote mwenye redio angeinakili.",
+          "visual": {
+            "items": [
+              {
+                "cue": "ungerudia",
+                "icon": "🔑",
+                "text": "Unabonyeza kufungua"
+              },
+              {
+                "cue": "redio",
+                "icon": "📡",
+                "text": "Ishara inarekodiwa"
+              },
+              {
+                "cue": "angeinakili",
+                "icon": "🚨",
+                "text": "Mwizi anairudia"
+              }
+            ],
+            "title": "Tatizo La Namba Moja"
+          }
+        },
+        {
+          "say": "Badala yake, funguo za kisasa hutumia mfumo wa namba zinazobadilika.",
+          "visual": {
+            "label": "NAMBA ZINAZOBADILIKA",
+            "text": "Namba mpya kila unapobonyeza"
+          }
+        },
+        {
+          "say": "Ufunguo na gari vinashiriki kanuni ya siri na kuhesabu kila mbonyezo.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Ufunguo",
+                "id": "key",
+                "label": "Ufunguo",
+                "sub": "kanuni ya siri"
+              },
+              {
+                "cue": "gari",
+                "id": "car",
+                "label": "Gari Lako",
+                "sub": "kanuni ileile"
+              },
+              {
+                "cue": "kuhesabu",
+                "id": "count",
+                "label": "Idadi Ya Mibonyezo",
+                "sub": "inalingana kila mara"
+              }
+            ],
+            "title": "Vinakwenda Pamoja"
+          }
+        },
+        {
+          "say": "Kila unapobonyeza kufungua, ufunguo hutuma namba mpya kabisa kwa mawimbi ya redio.",
+          "visual": {
+            "kicker": "KILA UNAPOBONYEZA",
+            "subtitle": "Inatengenezwa upya, hairudiwi tena",
+            "title": "Ishara Mpya Ya Redio"
+          }
+        },
+        {
+          "say": "Kama kuchana tiketi iliyotumika, gari hukagua orodha yake na kufuta namba za zamani.",
+          "visual": {
+            "items": [
+              {
+                "cue": "hukagua",
+                "icon": "✅",
+                "text": "Inalingana na inayotarajiwa"
+              },
+              {
+                "cue": "orodha",
+                "icon": "🚗",
+                "text": "Milango inafunguka"
+              },
+              {
+                "cue": "kufuta",
+                "icon": "✏️",
+                "text": "Namba za zamani zinafutwa"
+              }
+            ],
+            "title": "Inakaguliwa Na Kufutwa"
+          }
+        },
+        {
+          "say": "Hivyo mtu akirekodi ishara yako, kuirudia baadaye hakutafungua mlango wa gari.",
+          "visual": {
+            "label": "MARUDIO YAMEZUIWA",
+            "text": "Namba za zamani hazifanyi kazi tena"
+          }
+        },
+        {
+          "say": "Orodha moja janja inalinda gari lako. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Orodha Moja Janja, Kila Mfunguo"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Kama ungerudia namba moja, mtu yeyote mwenye redio angeinakili.\nBadala yake, ufunguo na gari hufuta kila namba iliyotumika kama tiketi ya mara moja.\nNi kifaa gani cha kila siku kilikushangaza ulipojua kinavyofanya kazi?",
+        "hashtags": [
+          "#ufunguowagari",
+          "#rollingcodes",
+          "#usalamawagari",
+          "#teknolojia",
+          "#maajabuyateknolojia"
+        ],
+        "hook": "Ufunguo wa gari lako hautumi namba ileile mara mbili. Gari linajuaje namba mpya?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
