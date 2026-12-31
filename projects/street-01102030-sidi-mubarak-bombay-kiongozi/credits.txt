@@ -1,0 +1,4 @@
+music "Ceramic_Djembe_Jamming_Small_Room.wav" by RutgerMuller (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/RutgerMuller/sounds/365260
+image "Kilwa Kisiwani Palace (33433637294)" by David Stanley from Nanaimo, Canada (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Kilwa_Kisiwani_Palace_(33433637294).jpg
+image "Portrait of J. H. Speke. Captain (4672700)" by Josiah Wood Whymper (Public domain) https://commons.wikimedia.org/wiki/File:Portrait_of_J._H._Speke._Captain_(4672700).jpg
+image "Royal Geographical Society 2025-09-18" by Matt Brown (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Royal_Geographical_Society_2025-09-18.jpg
