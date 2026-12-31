@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "c0535c1e-539d-43fa-8d60-cd0ab22820cb",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/dmOcq6gBo0.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "c524502e-1ac1-4ff8-aeb2-0ab0d3a36846",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/D4K8kehLqG.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798680395.76672,
+  "queuedAt": 1798680318.449396,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "A 21-year-old called it 'just a hobby.' Now it runs much of the internet.\n\nIn 1991, Linus Torvalds shared his free hobby project online. Programmers worldwide jumped in, and it became Linux. What small project would you start if nobody judged it?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#linux #linustorvalds #techhistory #opensource #EverydayTechMagic\n\nCredits:\nimage \"Student on the green - laptop-1 (25812934293)\" by University of the Fraser Valley (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Student_on_the_green_-_laptop-1_(25812934293).jpg\nimage \"Helsingin yliopiston päärakennus\" by Neofelis Nebulosa (Public domain) https://commons.wikimedia.org/wiki/File:Helsingin_yliopiston_p%C3%A4%C3%A4rakennus.jpg\nimage \"Plate-mount vintage keyboard\" by User:Daniel beardsmore (Public domain) https://commons.wikimedia.org/wiki/File:Plate-mount_vintage_keyboard.jpg\nimage \"CAMPUS - Military Data Center (52106762896)\" by Kecko from Eastern Switzerland (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:CAMPUS_-_Military_Data_Center_(52106762896).jpg\nimage \"Notebook-writing-man-book-person-blur-1176206\" by PxHere (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Notebook-writing-man-book-person-blur-1176206.jpg",
+      "channel": "_festomanolo",
+      "date": "2027-01-09T16:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:30 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmyavv7lc001n9kj03yanx7cn"
+        }
+      ],
+      "scheduledAt": 1798680395.766274,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
