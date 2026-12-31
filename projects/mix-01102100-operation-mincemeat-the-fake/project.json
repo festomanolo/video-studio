@@ -331,3 +331,336 @@
             "kind": "table"
           },
           {
+            "at": [
+              -0.2,
+              -1.1
+            ],
+            "id": "letter",
+            "kind": "letter",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.35,
+              -1.1
+            ],
+            "id": "candles",
+            "kind": "candles",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "letter"
+          },
+          {
+            "cam": "medium",
+            "cue": "theatre",
+            "focus": "cholmondeley"
+          },
+          {
+            "cam": "close",
+            "cue": "secret",
+            "focus": "montagu"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Those papers hinted the main Allied attack would strike Greece and Sardinia instead.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "face": "right",
+            "id": "montagu",
+            "look": "gentleman",
+            "mood": "smug"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "montagu",
+            "id": "guard",
+            "look": "soldier"
+          }
+        ],
+        "era": "modern",
+        "label": "Greece and Sardinia",
+        "props": [
+          {
+            "at": [
+              0,
+              -1.0
+            ],
+            "id": "desk",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -1.0
+            ],
+            "id": "map",
+            "kind": "map",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "insert",
+            "cue": "attack",
+            "focus": "map"
+          },
+          {
+            "cam": "close",
+            "cue": "Greece",
+            "focus": "montagu"
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "On 30 April 1943, the British submarine H M S Seraph released the body off Huelva, Spain.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "face": "right",
+            "id": "captain",
+            "look": "captain",
+            "mood": "calm"
+          },
+          {
+            "act": "work",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "camera",
+            "hold": "bag",
+            "id": "sailor",
+            "look": "sailor"
+          }
+        ],
+        "era": "modern",
+        "label": "Huelva, 30 April 1943",
+        "props": [
+          {
+            "at": [
+              0,
+              -4.0
+            ],
+            "id": "ship",
+            "kind": "ship",
+            "size": 0.6
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "submarine",
+            "focus": "captain"
+          },
+          {
+            "cam": "close",
+            "cue": "Huelva",
+            "focus": "sailor"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Local authorities found the briefcase. German agents copied the papers, and enemy troops left Sicily.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.7,
+              0.1
+            ],
+            "face": "agent",
+            "hold": "bag",
+            "id": "local",
+            "look": "guard"
+          },
+          {
+            "act": "read",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "local",
+            "hold": "scroll",
+            "id": "agent",
+            "look": "gentleman",
+            "mood": "smug"
+          }
+        ],
+        "crowd": {
+          "act": "walk",
+          "count": 20,
+          "face": "away",
+          "look": "soldier"
+        },
+        "era": "modern",
+        "label": "The trap works",
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "briefcase",
+            "focus": "local"
+          },
+          {
+            "cam": "extreme",
+            "cue": "copied",
+            "focus": "agent"
+          },
+          {
+            "cam": "top",
+            "cue": "troops"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "The real Allied landing succeeded. Why do tiny everyday details make a lie so convincing?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
+              0.2
+            ],
+            "face": "camera",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "cheer",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "guide",
+            "id": "soldier",
+            "look": "soldier",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Sicily",
+        "props": [
+          {
+            "at": [
+              0,
+              -1.0
+            ],
+            "id": "desk",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -1.0
+            ],
+            "id": "letter",
+            "kind": "letter",
+            "y": 0.85
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "medium",
+            "cue": "succeeded",
+            "focus": "soldier"
+          },
+          {
+            "cam": "close",
+            "cue": "Why",
+            "focus": "guide"
+          },
+          {
+            "cam": "push",
+            "cue": "details",
+            "do": {
+              "guide": "think"
+            },
+            "focus": "guide"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "To hide the 1943 Allied invasion of Sicily, British officers launched Operation Mincemeat.\nThey sent a locked briefcase with fake letters and theatre stubs drifting off the coast of Spain.\nWhy do tiny everyday details make a lie so convincing?",
+    "hashtags": [
+      "#operationmincemeat",
+      "#ww2history",
+      "#espionage",
+      "#hiddenhistory",
+      "#historyfacts"
+    ],
+    "hook": "In 1943, British spies fooled an army using a fictional officer and fake love letters.",
+    "ytDescription": "In April 1943, British intelligence officers Ewen Montagu and Charles Cholmondeley used a fictional Royal Marines officer to mislead enemy forces about the invasion of Sicily. Follow for more Hidden History.",
+    "ytTags": [
+      "operation mincemeat",
+      "major william martin",
+      "ewen montagu",
+      "charles cholmondeley",
+      "hms seraph",
+      "ww2 espionage",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "Operation Mincemeat: The Fake Briefcase That Fooled an Army (1943)"
+  },
+  "style": "editorial",
+  "theme": "slate",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
