@@ -4362,6 +4362,8 @@
       "output": "projects/tech-01100730-quiz-recap-kettles-lasers/out/tech-01100730-quiz-recap-kettles-lasers.mp4",
       "planned": true,
       "project": "tech-01100730-quiz-recap-kettles-lasers",
+      "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "Quiz recap: kettles, lasers and the first email"
