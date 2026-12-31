@@ -235,3 +235,37 @@
               -0.5,
               0.2
             ],
+            "hold": "hammer",
+            "id": "w1",
+            "look": "mkulima"
+          },
+          {
+            "act": "give",
+            "at": [
+              0.7,
+              0.3
+            ],
+            "face": "w1",
+            "hold": "lantern",
+            "id": "w2",
+            "look": "mama"
+          }
+        ],
+        "era": "africa",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.7
+            ],
+            "kind": "rock",
+            "size": 1.5
+          }
+        ],
+        "set": "magofu",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "w1"
+          },
+          {
