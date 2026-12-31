@@ -3566,6 +3566,7 @@
       "topic": "Stanislav Petrov: the officer who doubted the alarm"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2027-01-11",
       "engine": "studio",
