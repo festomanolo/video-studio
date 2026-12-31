@@ -1,0 +1,108 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "f6053c1f-3f67-4bb6-9a12-022ec137d6bd",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/0U1iFIm9O5.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "6c84939f-5c90-4754-a47b-50189e46269c",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/DrzkER5iAa.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798687137.159983,
+  "queuedAt": 1798687029.576488,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "I joined a running club for the finish-line snacks, and it went downhill from there.\n\nSix quick jokes about running, treadmills, tennis, football, and surviving the gym. What is your favourite sport?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#sportsjokes #gymhumor #runningclub #cleancomedy #workoutlaughs\n\nCredits:\nimage \"Saysh-track-spike-white\" by Bifty (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Saysh-track-spike-white.jpg\nimage \"Ōhori Park Loop Path The signs for cycling jogging and walking paths Ōhorikōen Chūō-ku Fukuoka 20260518 171954\" by Hirho (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:%C5%8Chori_Park_Loop_Path_The_signs_for_cycling_jogging_and_walking_paths_%C5%8Chorik%C5%8Den_Ch%C5%AB%C5%8D-ku_Fukuoka_20260518_171954.jpg\nimage \"Young blonde woman running on a treadmill in the gym closeup\" by Shixart1985 (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Young_blonde_woman_running_on_a_treadmill_in_the_gym_closeup.jpg\nimage \"Woman in long dress playing with a tennis racket and ball (rbm-QP301M8-1887-299a~20)\" by Muybridge, Eadweard, 1830-1904 (Public domain) https://commons.wikimedia.org/wiki/File:Woman_in_long_dress_playing_with_a_tennis_racket_and_ball_(rbm-QP301M8-1887-299a~20).jpg\nimage \"Soccer ball on grass\" by Speedrunz (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Soccer_ball_on_grass.jpg\nimage \"Bancroft Park Basketball Court and Hoop 2\" by Aenet (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Bancroft_Park_Basketball_Court_and_Hoop_2.jpg\nimage \"Woman standing in front of a dumbbell rack doing bicep curls\" by Shixart1985 (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Woman_standing_in_front_of_a_dumbbell_rack_doing_bicep_curls.jpg\nimage \"Running track near Japan National Stadium 2\" by Syced (CC0, http://creativecommons.org/publicdomai",
+      "channel": "florah_vista",
+      "date": "2027-01-10T09:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "12:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmyazvp12001v9kj0j4resmiy"
+        }
+      ],
+      "scheduledAt": 1798687136.779661,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Six quick, clean one-liners about running clubs, treadmills, tennis, football, and gym routines. Tell us your favourite sport in the comments, and watch another quick comedy short next!\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#sportsjokes #gymhumor #runningclub #cleancomedy #workoutlaughs #Shorts\n\nCredits:\nimage \"Saysh-track-spike-white\" by Bifty (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Saysh-track-spike-white.jpg\nimage \"Ōhori Park Loop Path The signs for cycling jogging and walking paths Ōhorikōen Chūō-ku Fukuoka 20260518 171954\" by Hirho (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:%C5%8Chori_Park_Loop_Path_The_signs_for_cycling_jogging_and_walking_paths_%C5%8Chorik%C5%8Den_Ch%C5%AB%C5%8D-ku_Fukuoka_20260518_171954.jpg\nimage \"Young blonde woman running on a treadmill in the gym closeup\" by Shixart1985 (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Young_blonde_woman_running_on_a_treadmill_in_the_gym_closeup.jpg\nimage \"Woman in long dress playing with a tennis racket and ball (rbm-QP301M8-1887-299a~20)\" by Muybridge, Eadweard, 1830-1904 (Public domain) https://commons.wikimedia.org/wiki/File:Woman_in_long_dress_playing_with_a_tennis_racket_and_ball_(rbm-QP301M8-1887-299a~20).jpg\nimage \"Soccer ball on grass\" by Speedrunz (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Soccer_ball_on_grass.jpg\nimage \"Bancroft Park Basketball Court and Hoop 2\" by Aenet (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Bancroft_Park_Basketball_Court_and_Hoop_2.jpg\nimage \"Woman standing in front of a dumbbell rack doing bicep curls\" by Shixart1985 (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Woman_standing_in_front_of_a_dumbbell_rack_doing_bicep_curls.jpg\nimage \"Running track near Japan National Stadium 2\" by Syced (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Running_track_near_Japan_National_Stadium_2.jpg",
+      "channel": "@the-templars",
+      "date": "2027-01-10T09:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "12:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmyazvpcw001w9kj0o0atxak3"
+        }
+      ],
+      "scheduledAt": 1798687137.159928,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "sports jokes",
+            "value": "sports jokes"
+          },
+          {
+            "label": "gym humor",
+            "value": "gym humor"
+          },
+          {
+            "label": "running jokes",
+            "value": "running jokes"
+          },
+          {
+            "label": "clean comedy",
+            "value": "clean comedy"
+          },
+          {
+            "label": "workout comedy",
+            "value": "workout comedy"
+          },
+          {
+            "label": "sportsjokes",
+            "value": "sportsjokes"
+          },
+          {
+            "label": "gymhumor",
+            "value": "gymhumor"
+          },
+          {
+            "label": "runningclub",
+            "value": "runningclub"
+          },
+          {
+            "label": "cleancomedy",
+            "value": "cleancomedy"
+          },
+          {
+            "label": "workoutlaughs",
+            "value": "workoutlaughs"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Why I Joined a Running Club (6 Sports & Gym Jokes) #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
