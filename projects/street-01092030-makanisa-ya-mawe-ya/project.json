@@ -269,3 +269,37 @@
             "focus": "w1"
           },
           {
+            "cam": "insert",
+            "cue": "vifaa",
+            "focus": "rock",
+            "shake": true
+          },
+          {
+            "cam": "orbit",
+            "cue": "volkano"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Hata kijito chake kinaitwa Mto Yordani, na kanisa la Biete Giyorgis lina umbo la msalaba.",
+      "visual": {
+        "cast": [
+          {
+            "act": "pray",
+            "at": [
+              0,
+              0.2
+            ],
+            "hold": "cross",
+            "id": "el",
+            "look": "elder"
+          }
+        ],
+        "era": "africa",
+        "label": "Biete Giyorgis",
+        "photo": {
+          "caption": "Picha: Kanisa la Biete Giyorgis, Lalibela",
+          "commons": "File:Lalibela Bet Giyorgis 15 (27886834033).jpg",
