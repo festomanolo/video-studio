@@ -221,3 +221,48 @@
             "face": "boss",
             "hold": "letter",
             "id": "clerk",
+            "look": "gentleman",
+            "mood": "scared"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "clerk",
+            "id": "boss",
+            "look": "merchant",
+            "mood": "smug"
+          }
+        ],
+        "era": "modern",
+        "label": "One hour earlier",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -2.2
+            ],
+            "id": "vat",
+            "kind": "barrel",
+            "size": 2.2
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "clerk"
+          },
+          {
+            "cam": "close",
+            "cue": "reported",
+            "do": {
+              "clerk": "talk"
+            },
+            "focus": "clerk"
+          },
+          {
+            "cam": "extreme",
+            "cue": "supervisor",
