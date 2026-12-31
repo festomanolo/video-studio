@@ -1,0 +1,53 @@
+{
+  "caption": "Your phone screen has no yellow light, yet you see yellow. #screentech #rgb #opticalillusion #everydaytech #howitworks",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01110730-how-your-screen-makes-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "curious electronic ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Skrini ya simu yako haina mwanga wa njano, lakini bado unaona rangi ya njano.",
+      "visual": {
+        "bgQuery": "smartphone screen closeup",
+        "kicker": "HAKUNA MWANGA WA NJANO",
+        "title": "Jinsi Skrini Inavyotengeneza Njano",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Kila nukta moja kwenye skrini yako ina taa ndogo tatu tu: nyekundu, kijani, na bluu.",
+      "visual": {
+        "bgQuery": "pixel screen macro",
+        "label": "taa ndogo kwa kila nukta",
+        "sub": "nyekundu, kijani, na bluu pekee",
+        "type": "stat",
+        "value": "3"
+      }
+    },
+    {
+      "say": "Kwa nini tatu? Macho yako yana seli tatu za rangi zinazoitwa koni kwa taa hizo.",
+      "visual": {
+        "bgQuery": "human eye iris",
+        "items": [
+          {
+            "cue": "tatu",
+            "icon": "🔴",
+            "text": "Seli za rangi nyekundu"
+          },
+          {
+            "cue": "koni",
+            "icon": "🟢",
+            "text": "Seli za rangi kijani"
+          },
+          {
+            "cue": "taa",
+            "icon": "🔵",
+            "text": "Seli za rangi bluu"
+          }
+        ],
+        "title": "Seli Tatu Za Jicho",
+        "type": "bullets"
