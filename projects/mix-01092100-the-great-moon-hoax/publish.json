@@ -1,0 +1,58 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "5a02c18d-ff1a-4ecf-99b3-54fbc5b90b6e",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/NaSxL9Zx1C.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "1ca1b609-0eb5-46bd-9162-4f2e782845fe",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Gq6uqQzUOW.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798683375.795305,
+  "queuedAt": 1798683288.48874,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "In 1835, a New York newspaper convinced readers there were bat-winged people on the Moon.\n\nIn August 1835, The Sun published six articles claiming Sir John Herschel spotted lunar oceans, blue unicorns, and bat-winged beings. Reporter Richard Adams Locke later said he fabricated it all as satire. How easily do we still share a wild headline before checking the source?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#greatmoonhoax #hiddenhistory #1835history #newyorkhistory #mediahistory",
+      "channel": "florah_vista",
+      "date": "2027-01-09T18:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "21:00 local, weekend",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmyaxn2jn001p9kj0txe2t38h"
+        }
+      ],
+      "scheduledAt": 1798683375.136144,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "In 1835, The Sun published six fabricated articles claiming Sir John Herschel spotted bat-winged beings on the Moon. Follow for more Hidden History.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#greatmoonhoax #hiddenhistory #1835history #newyorkhistory #mediahistory #Shorts",
+      "channel": "@the-templars",
+      "date": "2027-01-09T18:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "21:00 local, weekend",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmyaxn2wb001q9kj0cxyxsypn"
+        }
+      ],
+      "scheduledAt": 1798683375.79521,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "great moon hoax",
