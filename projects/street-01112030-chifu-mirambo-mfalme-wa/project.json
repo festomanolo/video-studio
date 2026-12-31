@@ -110,3 +110,41 @@
           },
           {
             "cam": "close",
+            "cue": "Mirambo",
+            "focus": "mi"
+          },
+          {
+            "cam": "crane",
+            "cue": "biashara"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, karibu mwaka 1840. Alizaliwa magharibi mwa Tanzania na akawa kiongozi shupavu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              0,
+              0
+            ],
+            "id": "mi",
+            "look": "chief",
+            "mood": "calm"
+          },
+          {
+            "act": "wave",
+            "at": [
+              -1.0,
+              0.2
+            ],
+            "face": "mi",
+            "id": "e",
+            "look": "elder"
+          },
+          {
+            "act": "cheer",
