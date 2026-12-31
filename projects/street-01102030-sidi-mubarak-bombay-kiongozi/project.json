@@ -271,3 +271,37 @@
         ],
         "label": "Zanzibar, 1856–1859",
         "photo": {
+          "caption": "Mchoro: John Hanning Speke, karibu 1860",
+          "commons": "File:Portrait of J. H. Speke. Captain (4672700).jpg",
+          "cue": "Speke"
+        },
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "Burton",
+            "focus": "sp"
+          },
+          {
+            "cam": "wide",
+            "cue": "Grant"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo aliposhangaza. Alimwongoza Stanley kumtafuta Livingstone, kisha Cameron kuvuka bara zima.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.5,
+              0.2
+            ],
