@@ -4347,6 +4347,7 @@
       "topic": "Mindset: Linus Torvalds started with 'just a hobby'"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2027-01-10",
       "engine": "studio",
