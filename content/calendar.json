@@ -4950,6 +4950,8 @@
       "output": "projects/street-01101230-mbwa-waliokimbia-kuokoa-mji/out/street-01101230-mbwa-waliokimbia-kuokoa-mji.mp4",
       "planned": true,
       "project": "street-01101230-mbwa-waliokimbia-kuokoa-mji",
+      "resume": null,
+      "retryAfter": null,
       "slot": "12:30",
       "status": "making",
       "topic": "Mbwa waliokimbia kuokoa mji mwaka 1925"
