@@ -38,3 +38,44 @@
       "visual": {
         "bgQuery": "gym treadmill",
         "label": "TREADMILL",
+        "text": "Conveyor belt for cardio",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.1,
+      "say": "I tried tennis, until I realised love means zero, and nobody claps for snacks.",
+      "visual": {
+        "bgQuery": "tennis racket ball",
+        "label": "TENNIS",
+        "text": "Love means zero",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.1,
+      "say": "Our weekend football tactic is simple: pass the ball and immediately look busy.",
+      "visual": {
+        "bgQuery": "soccer ball grass",
+        "label": "FOOTBALL",
+        "text": "Pass and look busy",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.1,
+      "say": "Team sports taught me communication, mostly yelling 'yours' while backing away slowly.",
+      "visual": {
+        "bgQuery": "basketball court hoop",
+        "label": "TEAM SPORTS",
+        "text": "Yelling yours, backing away",
+        "type": "fact"
+      }
+    },
+    {
+      "hold": 1.1,
+      "say": "My favourite gym machine is the water fountain, because it never asks for reps.",
+      "visual": {
+        "bgQuery": "gym dumbbells rack",
+        "label": "GYM LIFE",
+        "text": "Zero reps required",
