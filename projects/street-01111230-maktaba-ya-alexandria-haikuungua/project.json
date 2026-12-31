@@ -123,3 +123,35 @@
         "era": "egypt",
         "label": "Misri, Karne ya 3 KK",
         "cast": [
+          {
+            "id": "ph",
+            "look": "pharaoh",
+            "at": [-0.6, 0],
+            "face": "sc",
+            "act": "point",
+            "mood": "calm"
+          },
+          {
+            "id": "sc",
+            "look": "scholar",
+            "at": [0.7, 0],
+            "face": "ph",
+            "act": "read",
+            "hold": "scroll"
+          }
+        ],
+        "crowd": {
+          "count": 24,
+          "act": "look",
+          "mood": "calm"
+        },
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cue": "karne",
+            "cam": "medium",
+            "focus": "ph"
+          },
+          {
