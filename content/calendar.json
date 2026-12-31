@@ -4617,6 +4617,8 @@
       "hook": "In 1835, a New York newspaper convinced readers there were bat-winged people on the Moon.",
       "id": "c0243",
       "job": "j1a2c9b399f5",
+      "makeTries": null,
+      "output": "projects/mix-01092100-the-great-moon-hoax/out/mix-01092100-the-great-moon-hoax.mp4",
       "planned": true,
       "project": "mix-01092100-the-great-moon-hoax",
       "slot": "21:00",
