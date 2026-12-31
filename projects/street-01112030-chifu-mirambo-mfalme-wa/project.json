@@ -410,3 +410,41 @@
           },
           {
             "at": [
+              0.9,
+              -0.4
+            ],
+            "kind": "candles"
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "pull",
+            "focus": "mi"
+          },
+          {
+            "cam": "close",
+            "cue": "maradhi",
+            "focus": "e"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Bila mrithi imara, himaya yake ikavunjika. Leo Wilaya ya Urambo imepewa jina la mji wake.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "c",
+            "id": "e",
+            "look": "elder"
+          },
+          {
+            "act": "look",
