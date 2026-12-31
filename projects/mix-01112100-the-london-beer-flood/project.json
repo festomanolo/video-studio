@@ -266,3 +266,47 @@
           {
             "cam": "extreme",
             "cue": "supervisor",
+            "do": {
+              "boss": "laugh",
+              "clerk": "idle"
+            },
+            "focus": "boss"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Near Tottenham Court Road, the vat burst, smashing the brick wall into St Giles.",
+      "visual": {
+        "cast": [
+          {
+            "act": "run",
+            "at": [
+              -0.7,
+              0.1
+            ],
+            "id": "man",
+            "look": "worker",
+            "mood": "scared",
+            "to": [
+              -1.1,
+              0.4
+            ]
+          },
+          {
+            "act": "scared",
+            "at": [
+              0.6,
+              0.1
+            ],
+            "id": "woman",
+            "look": "woman",
+            "mood": "scared"
+          }
+        ],
+        "crowd": {
+          "act": "run",
+          "count": 25,
+          "mood": "scared"
