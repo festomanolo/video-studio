@@ -107,3 +107,4 @@
 - **needs a human**: One `planned` item in [calendar.json](file:///Volumes/MacX/projects/video-studio/content/calendar.json) is dated before today (`2027-01-01`): `c0070` (`2026-12-12`, "Why dark mode saves battery on some phones", `tries: 1`), still queued behind upcoming slots — trigger it manually in the GUI or mark it `skipped`.
 
 ## 2027-01-01 13:02
+- **needs a human**: the supervisor got no report from agy, see /Volumes/MacX/projects/video-studio/.cache/supervisor/1798797603.log
