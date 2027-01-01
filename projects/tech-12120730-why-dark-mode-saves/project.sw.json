@@ -82,3 +82,14 @@
           ],
           "title": "LCD Ya Zamani"
         },
+        "right": {
+          "items": [
+            "Kila pikseli ina mwanga wake",
+            "Pikseli nyeusi zinajizima"
+          ],
+          "title": "OLED"
+        },
+        "title": "Aina Mbili Za Skrini",
+        "type": "compare"
+      }
+    },
