@@ -1,0 +1,615 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01132030-jina-la-dar-es",
+  "mode": "trend",
+  "music": {
+    "query": "id:2dd00900-c00e-49fb-9be4-f15102770c43",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Jiji kubwa kuliko yote lilianza kama kijiji kidogo.",
+      "visual": {
+        "era": "africa",
+        "props": [
+          {
+            "at": [
+              0.2,
+              -0.4
+            ],
+            "face": -20,
+            "id": "jahazi",
+            "kind": "dhow"
+          },
+          {
+            "at": [
+              -0.9,
+              -1.2
+            ],
+            "id": "kibanda",
+            "kind": "hut"
+          },
+          {
+            "at": [
+              1.3,
+              -1.5
+            ],
+            "kind": "palm"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "jahazi"
+          },
+          {
+            "cam": "crane",
+            "cue": "kubwa"
+          },
+          {
+            "cam": "insert",
+            "cue": "kijiji",
+            "focus": "kibanda"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini kijiji kile cha wavuvi kiligeukaje kuwa jiji kuu? Siri ilianzia baharini.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              0,
+              0
+            ],
+            "id": "m",
+            "look": "msimulizi",
+            "mood": "calm"
+          }
+        ],
+        "era": "africa",
+        "props": [
+          {
+            "at": [
+              1.0,
+              -1.4
+            ],
+            "face": 30,
+            "kind": "dhow"
+          },
+          {
+            "at": [
+              -0.9,
+              0.2
+            ],
+            "kind": "crate"
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "kiligeukaje",
+            "focus": "m"
+          },
+          {
+            "cam": "orbit",
+            "cue": "baharini",
+            "focus": "m"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, mwaka 1862. Hapa paliitwa Mzizima, kijiji cha Wazaramo kando ya bandari yenye kina.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "ma",
+            "id": "e",
+            "look": "elder"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "e",
+            "id": "ma",
+            "look": "mama",
+            "mood": "happy"
+          }
+        ],
+        "crowd": {
+          "act": "work",
+          "count": 20,
+          "mood": "calm"
+        },
+        "era": "africa",
+        "label": "Mzizima, 1862",
+        "props": [
+          {
+            "at": [
+              -1.2,
+              -1.6
+            ],
+            "kind": "hut"
+          },
+          {
+            "at": [
+              0.1,
+              0.4
+            ],
+            "id": "ngoma",
+            "kind": "drum"
+          },
+          {
+            "at": [
+              1.2,
+              -2.0
+            ],
+            "kind": "dhow"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "Mzizima",
+            "focus": "e"
+          },
+          {
+            "cam": "top",
+            "cue": "bandari"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Sultan Majid bin Said, mtawala wa kwanza wa Zanzibar, alipanga mji mpya wa bandari.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "scroll",
+            "id": "su",
+            "look": "sultan",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.9,
+              -0.3
+            ],
+            "face": "su",
+            "id": "tr",
+            "look": "trader"
+          }
+        ],
+        "era": "africa",
+        "label": "Sultan Majid bin Said (1856-1870)",
+        "photo": {
+          "caption": "Picha: Sultan Majid bin Said wa Zanzibar",
+          "commons": "File:Sultan Sayyid Majid bin Said Al-Busaidi.jpg",
+          "cue": "Majid"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              0.6
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              0.6
+            ],
+            "id": "ramani",
+            "kind": "map",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "su"
+          },
+          {
+            "cam": "insert",
+            "cue": "alipanga",
+            "focus": "ramani"
+          },
+          {
+            "cam": "medium",
+            "cue": "bandari"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Ujenzi mkubwa ulianza karibu mwaka 1866. Akauita Dar es Salaam, yaani Nyumba ya Amani.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.5,
+              0
+            ],
+            "id": "su",
+            "look": "sultan",
+            "mood": "happy"
+          },
+          {
+            "act": "work",
+            "at": [
+              0.7,
+              0.2
+            ],
+            "hold": "hammer",
+            "id": "mk",
+            "look": "mkulima"
+          }
+        ],
+        "crowd": {
+          "act": "work",
+          "count": 26,
+          "mood": "happy"
+        },
+        "era": "africa",
+        "label": "Dar es Salaam, 1866",
+        "props": [
+          {
+            "at": [
+              0.8,
+              -2.0
+            ],
+            "kind": "house"
+          },
+          {
+            "at": [
+              -0.9,
+              0.3
+            ],
+            "kind": "crate"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "close",
+            "cue": "Akauita",
+            "focus": "su"
+          },
+          {
+            "cam": "wide",
+            "cue": "Amani"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo mambo yakageuka. Mwaka 1870, Sultan Majid alipofariki, Sultan Barghash alisimamisha mradi.",
+      "visual": {
+        "cast": [
+          {
+            "act": "angry",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "staff",
+            "id": "ba",
+            "look": "sultan",
+            "mood": "angry"
+          }
+        ],
+        "era": "africa",
+        "label": "1870",
+        "photo": {
+          "caption": "Picha: Sultan Barghash bin Said, karibu 1875",
+          "commons": "File:Barghash bin Said, Sultan of Zanzibar, 1837-88 RMG RT1385.jpg",
+          "cue": "Barghash"
+        },
+        "props": [
+          {
+            "at": [
+              -1.1,
+              -1.0
+            ],
+            "kind": "column"
+          },
+          {
+            "at": [
+              0.8,
+              0.2
+            ],
+            "kind": "lantern"
+          }
+        ],
+        "set": "magofu",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "ba",
+            "shake": true
+          },
+          {
+            "cam": "wide",
+            "cue": "1870"
+          },
+          {
+            "cam": "close",
+            "cue": "alisimamisha",
+            "focus": "ba"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Kwa miongo miwili mji ule ulidorora. Ndoto ya bandari kubwa ikakaribia kuzimika kabisa.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.5,
+              0
+            ],
+            "id": "e",
+            "look": "elder",
+            "mood": "sad"
+          },
+          {
+            "act": "sit",
+            "at": [
+              0.6,
+              0.2
+            ],
+            "id": "mt",
+            "look": "mtoto",
+            "mood": "sad"
+          }
+        ],
+        "era": "africa",
+        "props": [
+          {
+            "at": [
+              1.0,
+              -1.5
+            ],
+            "kind": "column"
+          },
+          {
+            "at": [
+              -0.1,
+              0.3
+            ],
+            "kind": "lantern"
+          }
+        ],
+        "set": "magofu",
+        "shots": [
+          {
+            "cam": "pull",
+            "focus": "e"
+          },
+          {
+            "cam": "medium",
+            "cue": "Ndoto"
+          },
+          {
+            "cam": "low",
+            "cue": "kuzimika",
+            "focus": "e"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mwaka 1891, Wajerumani wakahamisha mji mkuu kutoka Bagamoyo hadi Dar es Salaam kwa kina chake.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.5,
+              0
+            ],
+            "hold": "scroll",
+            "id": "o",
+            "look": "officer",
+            "to": [
+              0.2,
+              0
+            ]
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.8,
+              0.2
+            ],
+            "face": "o",
+            "id": "a",
+            "look": "askari"
+          }
+        ],
+        "era": "modern",
+        "label": "Dar es Salaam, 1891",
+        "photo": {
+          "caption": "Picha: bandari ya Dar es Salaam, 1890-1923",
+          "commons": "File:View of boats on water and waterfront at Dar-es-Salaam, Tanganyika LCCN2001705554.jpg",
+          "cue": "Salaam"
+        },
+        "props": [
+          {
+            "at": [
+              0.2,
+              -2.5
+            ],
+            "id": "meli",
+            "kind": "ship"
+          },
+          {
+            "at": [
+              -1.1,
+              -0.5
+            ],
+            "kind": "banner"
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "track",
+            "focus": "o"
+          },
+          {
+            "cam": "wide",
+            "cue": "Bagamoyo"
+          },
+          {
+            "cam": "insert",
+            "cue": "kina",
+            "focus": "meli"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Je, mji huu ulikua kwa maono ya Majid au bandari yake? Andika chini, kisha nifollow!",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "era": "africa",
+        "props": [
+          {
+            "at": [
+              1.0,
+              -1.6
+            ],
+            "kind": "dhow"
+          },
+          {
+            "at": [
+              -1.2,
+              -1.5
+            ],
+            "kind": "palm"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "au",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow",
+            "do": {
+              "s": "wave"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Kabla ya Dar es Salaam, palikuwa na kijiji cha Mzizima.\nMwaka 1862 Sultan Majid akaona fursa ya bandari yenye kina, lakini mradi ulisimama kwa miongo miwili.\nJe, mji huu ulikua kwa maono ya Majid au kwa sababu ya bandari yake?",
+    "hashtags": [
+      "#historia",
+      "#Tanzania",
+      "#DarEsSalaam",
+      "#Mzizima",
+      "#simulizi"
+    ],
+    "hook": "Jiji kubwa kuliko yote lilianza kama kijiji kidogo cha wavuvi. Unajua jina lake la kwanza?",
+    "ytDescription": "Hadithi ya kweli ya asili ya Dar es Salaam, kutoka kijiji cha Mzizima hadi mipango ya Sultan Majid mwaka 1862 na uamuzi wa 1891. Nifollow upate simulizi nyingine za historia ya Tanzania.",
+    "ytTags": [
+      "Dar es Salaam",
+      "Mzizima",
+      "Sultan Majid",
+      "Sultan Barghash",
+      "historia ya Tanzania",
+      "Bagamoyo"
+    ],
+    "ytTitle": "Jina la Dar es Salaam lilianzaje? Kutoka Mzizima hadi 1891"
+  },
+  "style": "editorial",
+  "theme": "ocean",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street-george"
+  }
+}

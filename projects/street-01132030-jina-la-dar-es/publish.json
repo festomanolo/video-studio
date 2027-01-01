@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "3caf5299-1a05-410a-9981-d204defd5c37",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/bcSlHTkfGE.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798755323.228007,
+  "queuedAt": 1798755234.36915,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Jiji kubwa kuliko yote lilianza kama kijiji kidogo cha wavuvi. Unajua jina lake la kwanza?\n\nKabla ya Dar es Salaam, palikuwa na kijiji cha Mzizima. Mwaka 1862 Sultan Majid akaona fursa ya bandari yenye kina, lakini mradi ulisimama kwa miongo miwili. Je, mji huu ulikua kwa maono ya Majid au kwa sababu ya bandari yake?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#historia #Tanzania #DarEsSalaam #Mzizima #simulizi\n\nCredits:\nmusic \"Dark Atmo Sea Beach Sad Mood Myst Thriller Fantasy.wav\" by szegvari (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/szegvari/sounds/614092\nimage \"Sultan Sayyid Majid bin Said Al-Busaidi\" by Maryam Saleh Abeid (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Sultan_Sayyid_Majid_bin_Said_Al-Busaidi.jpg\nimage \"View of boats on water and waterfront at Dar-es-Salaam, Tanganyika LCCN2001705554\" by Frank and Frances Carpenter Collection (Public domain) https://commons.wikimedia.org/wiki/File:View_of_boats_on_water_and_waterfront_at_Dar-es-Salaam,_Tanganyika_LCCN2001705554.jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-13T17:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "20:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmyc4h5s1000gtlxqqtzhjxsm"
+        }
+      ],
+      "scheduledAt": 1798755323.227968,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
