@@ -72,3 +72,13 @@
         "type": "scene3d"
       }
     },
+    {
+      "say": "Skrini za zamani za L C D zina taa moja nyuma, kama taa kubwa nyuma ya madirisha yote.",
+      "visual": {
+        "left": {
+          "items": [
+            "Taa moja ya nyuma",
+            "Inawaka nyuma ya kila pikseli"
+          ],
+          "title": "LCD Ya Zamani"
+        },
