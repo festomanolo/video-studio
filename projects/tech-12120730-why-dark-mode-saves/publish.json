@@ -31,5 +31,7 @@
       ],
       "scheduledAt": 1798794558.400594,
       "settings": {
+        "post_type": "post"
+      },
   "status": "pending"
 }
