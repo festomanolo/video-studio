@@ -1,0 +1,300 @@
+{
+  "caption": "A 15-year-old turned a secret army code into a gift for the world. #louisbraille #braille #techhistory #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01141930-how-15-year-old",
+  "mode": "explainer",
+  "music": {
+    "query": "warm ambient piano",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "A 15-year-old boy turned a secret army code into a gift for the world.",
+      "visual": {
+        "bgQuery": "braille book",
+        "kicker": "HOW SIX DOTS CHANGED READING",
+        "title": "A Code for the World",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Louis Braille lost his sight young in France. In Paris, he learned night writing.",
+      "visual": {
+        "bgQuery": "vintage paris street",
+        "items": [
+          {
+            "cue": "Louis",
+            "icon": "🇫🇷",
+            "text": "Lost sight as a child"
+          },
+          {
+            "cue": "Paris",
+            "icon": "🏫",
+            "text": "Studied at school in Paris"
+          },
+          {
+            "cue": "night",
+            "icon": "🌙",
+            "text": "Learned secret night writing"
+          }
+        ],
+        "title": "A School in Paris",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Officer Charles Barbier built 12 raised dots so soldiers read silently without lights.",
+      "visual": {
+        "bgQuery": "brass lantern dark",
+        "label": "raised dots in the army code",
+        "sub": "Invented by French officer Charles Barbier",
+        "type": "stat",
+        "value": "12"
+      }
+    },
+    {
+      "say": "One flaw: twelve dots felt too tall, like scanning a signpost by touch.",
+      "visual": {
+        "bgQuery": "fingertip reading braille",
+        "nodes": [
+          {
+            "cue": "twelve",
+            "id": "dots",
+            "label": "12 Raised Dots",
+            "sub": "army night writing"
+          },
+          {
+            "cue": "tall",
+            "id": "tall",
+            "label": "Too Tall",
+            "sub": "hard to scan"
+          },
+          {
+            "cue": "touch",
+            "id": "finger",
+            "label": "One Fingertip",
+            "sub": "cannot feel all"
+          }
+        ],
+        "title": "Why Night Writing Stalled",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "In 1824, at 15, Braille shrank it to six dots.",
+      "visual": {
+        "bgQuery": "antique pocket notebook",
+        "label": "aged 15, he shrank it to 6 dots",
+        "sub": "A smaller grid built for one fingertip",
+        "type": "stat",
+        "value": "1824"
+      }
+    },
+    {
+      "say": "Two columns of three fit comfortably under a single fingertip.",
+      "visual": {
+        "bgQuery": "braille paper closeup",
+        "nodes": [
+          {
+            "cue": "Two",
+            "id": "cols",
+            "label": "Two Columns",
+            "sub": "side by side"
+          },
+          {
+            "cue": "three",
+            "id": "rows",
+            "label": "Three Dots High",
+            "sub": "six dots total"
+          },
+          {
+            "cue": "fingertip",
+            "id": "finger",
+            "label": "One Fingertip",
+            "sub": "felt in one touch"
+          }
+        ],
+        "title": "The Six-Dot Cell",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Six dots give 64 patterns, with blank space, for letters, numbers, punctuation, and music.",
+      "visual": {
+        "bgQuery": "sheet music braille",
+        "label": "possible patterns from six dots",
+        "sub": "Letters, numbers, punctuation, music, and a blank space",
+        "type": "stat",
+        "value": "64"
+      }
+    },
+    {
+      "say": "Simpler ideas can change millions of lives. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "hands reading braille",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Simplify to Change Millions of Lives",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Night writing used 12 raised dots, too tall for one fingertip.\nIn 1824, Louis Braille shrank it to two columns of three, unlocking 64 patterns.\nWhat complicated everyday thing do you wish someone would simplify?",
+    "card": {
+      "bottom": "Simplifying one big idea can change millions of lives.",
+      "top": "A 15-year-old turned a secret army code into six dots"
+    },
+    "hashtags": [
+      "#louisbraille",
+      "#braille",
+      "#techhistory",
+      "#everydaytech",
+      "#innovation"
+    ],
+    "hook": "A 15-year-old took a secret army code and shrank it to six dots. What happened next?",
+    "ytDescription": "In 1824, a 15-year-old Louis Braille shrank a 12-dot French military code into six raised dots arranged in two columns of three. That simpler grid unlocked 64 patterns for letters, numbers, punctuation, and music — watch next for more magic hiding in your everyday tech.",
+    "ytTags": [
+      "Louis Braille",
+      "Braille history",
+      "night writing",
+      "Charles Barbier",
+      "history of tech",
+      "six dots"
+    ],
+    "ytTitle": "How a 15-Year-Old Turned a Secret Army Code Into Braille"
+  },
+  "style": "tech",
+  "theme": "blueprint",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Kijana wa miaka kumi na tano aligeuza msimbo wa siri wa jeshi kuwa zawadi kwa dunia.",
+          "visual": {
+            "kicker": "JINSI NUKTA SITA ZILIVYOBADILI KUSOMA",
+            "title": "Msimbo Kwa Dunia"
+          }
+        },
+        {
+          "say": "Louis Braille alipoteza uwezo wa kuona akiwa mtoto nchini Ufaransa. Paris, alijifunza maandishi ya usiku.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Louis",
+                "icon": "🇫🇷",
+                "text": "Alipoteza uwezo wa kuona akiwa mtoto"
+              },
+              {
+                "cue": "Paris",
+                "icon": "🏫",
+                "text": "Alisoma shuleni Paris"
+              },
+              {
+                "cue": "maandishi",
+                "icon": "🌙",
+                "text": "Aligundua maandishi ya usiku"
+              }
+            ],
+            "title": "Shule Moja Paris"
+          }
+        },
+        {
+          "say": "Afisa Charles Barbier alitengeneza nukta kumi na mbili ili wanajeshi wasome gizani bila mwanga.",
+          "visual": {
+            "label": "nukta zilizoinuka kwenye msimbo wa jeshi",
+            "sub": "Iligunduliwa na afisa wa Ufaransa Charles Barbier"
+          }
+        },
+        {
+          "say": "Kasoro moja: nukta kumi na mbili zilikuwa ndefu mno, kama kugusa bango gizani.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "nukta",
+                "id": "dots",
+                "label": "Nukta 12",
+                "sub": "maandishi ya usiku"
+              },
+              {
+                "cue": "ndefu",
+                "id": "tall",
+                "label": "Ndefu Mno",
+                "sub": "ngumu kufuatilia"
+              },
+              {
+                "cue": "bango",
+                "id": "finger",
+                "label": "Kidole Kimoja",
+                "sub": "hakizioni zote"
+              }
+            ],
+            "title": "Kwa Nini Ilikuwa Ngumu"
+          }
+        },
+        {
+          "say": "Mwaka elfu moja mia nane ishirini na nne, akiwa kumi na tano, alipunguza zikawa sita.",
+          "visual": {
+            "label": "akiwa na miaka 15, alipunguza zikawa nukta 6",
+            "sub": "Gridi ndogo inayotosha chini ya kidole kimoja"
+          }
+        },
+        {
+          "say": "Safu mbili za nukta tatu zinatosha vizuri chini ya kidole kimoja.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Safu",
+                "id": "cols",
+                "label": "Safu Mbili",
+                "sub": "upande kwa upande"
+              },
+              {
+                "cue": "tatu",
+                "id": "rows",
+                "label": "Nukta Tatu Juu",
+                "sub": "jumla nukta sita"
+              },
+              {
+                "cue": "kidole",
+                "id": "finger",
+                "label": "Kidole Kimoja",
+                "sub": "inasomeka kwa mguso mmoja"
+              }
+            ],
+            "title": "Seli Ya Nukta Sita"
+          }
+        },
+        {
+          "say": "Nukta sita hutoa mifumo sitini na nne, na nafasi tupu, kwa herufi, namba, na muziki.",
+          "visual": {
+            "label": "mifumo inayowezekana kutoka nukta sita",
+            "sub": "Herufi, namba, alama za uandishi, muziki na nafasi tupu"
+          }
+        },
+        {
+          "say": "Kurahisisha wazo gumu hubadilisha maisha ya mamilioni. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Rahisisha Ubadilishe Maisha Ya Mamilioni"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Maandishi ya usiku yalikuwa na nukta 12, ndefu mno kwa kidole kimoja.\nMwaka 1824, Louis Braille alizipunguza zikawa safu mbili za tatu, mifumo 64.\nNi kitu gani kigumu maishani unatamani kirahisishwe?",
+        "hashtags": [
+          "#louisbraille",
+          "#braille",
+          "#historiayateknolojia",
+          "#teknolojia",
+          "#ubunifu"
+        ],
+        "hook": "Kijana wa miaka 15 alichukua msimbo wa siri wa jeshi akaufupisha kuwa nukta sita. Ikawaje?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "caption": "A 15-year-old turned a secret army code into a gift for the world. #louisbraille #braille #techhistory #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01141930-how-15-year-old-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "warm ambient piano",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Kijana wa miaka kumi na tano aligeuza msimbo wa siri wa jeshi kuwa zawadi kwa dunia.",
+      "visual": {
+        "bgQuery": "braille book",
+        "kicker": "JINSI NUKTA SITA ZILIVYOBADILI KUSOMA",
+        "title": "Msimbo Kwa Dunia",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Louis Braille alipoteza uwezo wa kuona akiwa mtoto nchini Ufaransa. Paris, alijifunza maandishi ya usiku.",
+      "visual": {
+        "bgQuery": "vintage paris street",
+        "items": [
+          {
+            "cue": "Louis",
+            "icon": "🇫🇷",
+            "text": "Alipoteza uwezo wa kuona akiwa mtoto"
+          },
+          {
+            "cue": "Paris",
+            "icon": "🏫",
+            "text": "Alisoma shuleni Paris"
+          },
+          {
+            "cue": "maandishi",
+            "icon": "🌙",
+            "text": "Aligundua maandishi ya usiku"
+          }
+        ],
+        "title": "Shule Moja Paris",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Afisa Charles Barbier alitengeneza nukta kumi na mbili ili wanajeshi wasome gizani bila mwanga.",
+      "visual": {
+        "bgQuery": "brass lantern dark",
+        "label": "nukta zilizoinuka kwenye msimbo wa jeshi",
+        "sub": "Iligunduliwa na afisa wa Ufaransa Charles Barbier",
+        "type": "stat",
+        "value": "12"
+      }
+    },
+    {
+      "say": "Kasoro moja: nukta kumi na mbili zilikuwa ndefu mno, kama kugusa bango gizani.",
+      "visual": {
+        "bgQuery": "fingertip reading braille",
+        "nodes": [
+          {
+            "cue": "nukta",
+            "id": "dots",
+            "label": "Nukta 12",
+            "sub": "maandishi ya usiku"
+          },
+          {
+            "cue": "ndefu",
+            "id": "tall",
+            "label": "Ndefu Mno",
+            "sub": "ngumu kufuatilia"
+          },
+          {
+            "cue": "bango",
+            "id": "finger",
+            "label": "Kidole Kimoja",
+            "sub": "hakizioni zote"
+          }
+        ],
+        "title": "Kwa Nini Ilikuwa Ngumu",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Mwaka elfu moja mia nane ishirini na nne, akiwa kumi na tano, alipunguza zikawa sita.",
+      "visual": {
+        "bgQuery": "antique pocket notebook",
+        "label": "akiwa na miaka 15, alipunguza zikawa nukta 6",
+        "sub": "Gridi ndogo inayotosha chini ya kidole kimoja",
+        "type": "stat",
+        "value": "1824"
+      }
+    },
+    {
+      "say": "Safu mbili za nukta tatu zinatosha vizuri chini ya kidole kimoja.",
+      "visual": {
+        "bgQuery": "braille paper closeup",
+        "nodes": [
+          {
+            "cue": "Safu",
+            "id": "cols",
+            "label": "Safu Mbili",
+            "sub": "upande kwa upande"
+          },
+          {
+            "cue": "tatu",
+            "id": "rows",
+            "label": "Nukta Tatu Juu",
+            "sub": "jumla nukta sita"
+          },
+          {
+            "cue": "kidole",
+            "id": "finger",
+            "label": "Kidole Kimoja",
+            "sub": "inasomeka kwa mguso mmoja"
+          }
+        ],
+        "title": "Seli Ya Nukta Sita",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Nukta sita hutoa mifumo sitini na nne, na nafasi tupu, kwa herufi, namba, na muziki.",
+      "visual": {
+        "bgQuery": "sheet music braille",
+        "label": "mifumo inayowezekana kutoka nukta sita",
+        "sub": "Herufi, namba, alama za uandishi, muziki na nafasi tupu",
+        "type": "stat",
+        "value": "64"
+      }
+    },
+    {
+      "say": "Kurahisisha wazo gumu hubadilisha maisha ya mamilioni. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "hands reading braille",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Rahisisha Ubadilishe Maisha Ya Mamilioni",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Maandishi ya usiku yalikuwa na nukta 12, ndefu mno kwa kidole kimoja.\nMwaka 1824, Louis Braille alizipunguza zikawa safu mbili za tatu, mifumo 64.\nNi kitu gani kigumu maishani unatamani kirahisishwe?",
+    "hashtags": [
+      "#louisbraille",
+      "#braille",
+      "#historiayateknolojia",
+      "#teknolojia",
+      "#ubunifu"
+    ],
+    "hook": "Kijana wa miaka 15 alichukua msimbo wa siri wa jeshi akaufupisha kuwa nukta sita. Ikawaje?"
+  },
+  "style": "tech",
+  "theme": "blueprint",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
