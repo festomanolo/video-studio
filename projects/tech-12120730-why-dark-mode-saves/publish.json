@@ -12,5 +12,7 @@
   "nextAttempt": 0,
   "publishedAt": 1798794558.400736,
   "queuedAt": 1798794473.578231,
+  "status": "done",
+  "targets": {
   "status": "pending"
 }
