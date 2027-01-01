@@ -8,3 +8,14 @@
     "query": "calm night ambient electronic",
     "volume": 0.08
   },
+  "scenes": [
+    {
+      "say": "Kwenye simu nyingi, pikseli nyeusi ni pikseli iliyozimwa.",
+      "visual": {
+        "kicker": "MAAJABU YA KILA SIKU",
+        "subtitle": "Kwa nini dark mode inaokoa betri kwenye simu fulani",
+        "title": "Nyeusi Ni Kuzima",
+        "type": "title"
+      }
+    },
+    {
