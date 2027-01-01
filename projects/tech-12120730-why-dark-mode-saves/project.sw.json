@@ -19,3 +19,13 @@
       }
     },
     {
+      "say": "Simu nyingi zina skrini za O LED: kila pikseli ni kama dirisha lenye taa yake.",
+      "visual": {
+        "nodes": [
+          {
+            "cue": "O",
+            "id": "screen",
+            "label": "Skrini ya OLED",
+            "sub": "kwenye simu nyingi"
+          },
+          {
