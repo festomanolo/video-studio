@@ -1,0 +1,722 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "A stray goat led to a stone thrown into a cave, and pottery breaking inside turned into one of history's great accidental finds.\nHow many great discoveries begin completely by accident?\n#deadseascrolls #qumran #ancienthistory #archaeology #hiddenhistory",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01122100-the-dead-sea-scrolls",
+  "mode": "trend",
+  "music": {
+    "query": "calm desert ambient",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "A shepherd threw a stone into a cave and heard 2,000-year-old pottery break.",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              -0.55,
+              0.2
+            ],
+            "face": "right",
+            "hold": "staff",
+            "id": "shepherd",
+            "look": "man",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.25
+            ],
+            "face": "shepherd",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "The Dead Sea Scrolls",
+        "props": [
+          {
+            "at": [
+              0.15,
+              -1.4
+            ],
+            "id": "jar",
+            "kind": "pot",
+            "size": 1.25
+          },
+          {
+            "at": [
+              -0.25,
+              -0.9
+            ],
+            "id": "stone",
+            "kind": "rock",
+            "size": 0.65
+          }
+        ],
+        "set": "desert",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "stone",
+            "do": {
+              "shepherd": "point"
+            },
+            "focus": "shepherd"
+          },
+          {
+            "cam": "insert",
+            "cue": "pottery",
+            "focus": "jar",
+            "shake": true
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Between late 1946 and early 1947, Ta'amireh Bedouin shepherds grazed near Qumran by the Dead Sea.",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              -0.55,
+              0.15
+            ],
+            "face": "right",
+            "hold": "staff",
+            "id": "elder",
+            "look": "elder",
+            "mood": "calm"
+          },
+          {
+            "act": "walk",
+            "at": [
+              0.7,
+              0.2
+            ],
+            "face": "elder",
+            "id": "shepherd",
+            "look": "man",
+            "mood": "calm",
+            "to": [
+              0.25,
+              0.2
+            ]
+          }
+        ],
+        "era": "modern",
+        "label": "Qumran, 1946–1947",
+        "props": [
+          {
+            "at": [
+              -0.4,
+              -2.8
+            ],
+            "id": "tent",
+            "kind": "tent",
+            "size": 1.1
+          },
+          {
+            "at": [
+              0.25,
+              -1.1
+            ],
+            "id": "fire",
+            "kind": "fire",
+            "size": 0.85
+          }
+        ],
+        "set": "camp",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "wide",
+            "cue": "Bedouin"
+          },
+          {
+            "cam": "medium",
+            "cue": "Dead",
+            "focus": "elder"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Looking for a stray goat, young Muhammed edh-Dhib tossed a stone into a cliff opening.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.6,
+              0.15
+            ],
+            "face": "right",
+            "hold": "staff",
+            "id": "muhammed",
+            "look": "man",
+            "mood": "calm",
+            "to": [
+              -0.1,
+              0.1
+            ]
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.25
+            ],
+            "face": "muhammed",
+            "id": "friend",
+            "look": "man",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Muhammed edh-Dhib",
+        "props": [
+          {
+            "at": [
+              0.1,
+              -1.9
+            ],
+            "id": "cliffrock",
+            "kind": "rock",
+            "size": 1.3
+          }
+        ],
+        "set": "desert",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "close",
+            "cue": "Muhammed",
+            "do": {
+              "muhammed": "point"
+            },
+            "focus": "muhammed"
+          },
+          {
+            "cam": "extreme",
+            "cue": "cliff",
+            "do": {
+              "friend": "scared"
+            },
+            "focus": "friend",
+            "mood": {
+              "friend": "scared"
+            },
+            "shake": true
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Inside stood tall clay jars holding ancient scrolls, carefully wrapped in linen.",
+      "visual": {
+        "cast": [
+          {
+            "act": "kneel",
+            "at": [
+              -0.55,
+              0.2
+            ],
+            "face": "right",
+            "hold": "lantern",
+            "id": "muhammed",
+            "look": "man",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.15
+            ],
+            "face": "muhammed",
+            "hold": "scroll",
+            "id": "friend",
+            "look": "man",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Inside the cave",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.1
+            ],
+            "id": "jar1",
+            "kind": "pot",
+            "size": 1.45
+          },
+          {
+            "at": [
+              0.7,
+              -1.5
+            ],
+            "id": "jar2",
+            "kind": "pot",
+            "size": 1.2
+          },
+          {
+            "at": [
+              -0.55,
+              -0.95
+            ],
+            "id": "candles",
+            "kind": "candles",
+            "size": 0.9
+          }
+        ],
+        "set": "cave",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "jar1"
+          },
+          {
+            "cam": "wide",
+            "cue": "clay"
+          },
+          {
+            "cam": "close",
+            "cue": "scrolls",
+            "do": {
+              "friend": "read"
+            },
+            "focus": "friend"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Searches through 1956 kept going, uncovering texts from 11 caves in all.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.65,
+              0.2
+            ],
+            "face": "right",
+            "hold": "map",
+            "id": "explorer",
+            "look": "explorer",
+            "mood": "calm"
+          },
+          {
+            "act": "work",
+            "at": [
+              0.65,
+              0.15
+            ],
+            "face": "explorer",
+            "hold": "bag",
+            "id": "helper",
+            "look": "worker",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "work",
+          "count": 12,
+          "mood": "calm"
+        },
+        "era": "modern",
+        "label": "1947–1956: 11 caves",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.2
+            ],
+            "id": "crate",
+            "kind": "crate",
+            "size": 1.0
+          },
+          {
+            "at": [
+              0.4,
+              -3.0
+            ],
+            "id": "tent",
+            "kind": "tent",
+            "size": 1.0
+          }
+        ],
+        "set": "desert",
+        "shots": [
+          {
+            "cam": "top"
+          },
+          {
+            "cam": "track",
+            "cue": "going",
+            "focus": "explorer"
+          },
+          {
+            "cam": "medium",
+            "cue": "11",
+            "do": {
+              "helper": "cheer"
+            },
+            "focus": "helper",
+            "mood": {
+              "helper": "happy"
+            }
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Radiocarbon testing and handwriting studies date them roughly 3rd century BC to 1st century AD.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.55,
+              0.15
+            ],
+            "face": "right",
+            "hold": "scroll",
+            "id": "scientist",
+            "look": "scientist",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.65,
+              0.2
+            ],
+            "face": "scientist",
+            "id": "scholar",
+            "look": "scholar",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "3rd century BC – 1st century AD",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.3
+            ],
+            "id": "table",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.3,
+              -1.3
+            ],
+            "id": "books",
+            "kind": "books",
+            "y": 0.85
+          },
+          {
+            "at": [
+              -0.3,
+              -1.3
+            ],
+            "id": "map",
+            "kind": "map",
+            "y": 0.85
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "handwriting",
+            "focus": "scientist"
+          },
+          {
+            "cam": "over",
+            "cue": "3rd",
+            "do": {
+              "scholar": "point"
+            },
+            "focus": "scholar"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Roughly 2,000 years old, they hold Hebrew Bible copies about 1,000 years older than any known.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
+              0.15
+            ],
+            "face": "right",
+            "hold": "scroll",
+            "id": "scholar",
+            "look": "scholar",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.2
+            ],
+            "face": "scholar",
+            "id": "visitor",
+            "look": "woman",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "About 2,000 years old",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.5
+            ],
+            "id": "table",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.0,
+              -1.5
+            ],
+            "id": "books",
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "push"
+          },
+          {
+            "cam": "insert",
+            "cue": "Hebrew",
+            "focus": "books"
+          },
+          {
+            "cam": "close",
+            "cue": "1,000",
+            "do": {
+              "visitor": "think"
+            },
+            "focus": "visitor",
+            "mood": {
+              "visitor": "happy"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Many experts think a Jewish community near Qumran wrote or collected many. Others still debate it.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.65,
+              0.15
+            ],
+            "face": "right",
+            "hold": "scroll",
+            "id": "scribe1",
+            "look": "scholar",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.65,
+              0.2
+            ],
+            "face": "scribe1",
+            "id": "scribe2",
+            "look": "elder",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 10,
+          "mood": "calm"
+        },
+        "era": "ancient",
+        "label": "Who wrote them?",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.3
+            ],
+            "id": "jar",
+            "kind": "pot",
+            "size": 1.15
+          }
+        ],
+        "set": "temple",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "Qumran",
+            "focus": "scribe1"
+          },
+          {
+            "cam": "close",
+            "cue": "debate",
+            "do": {
+              "scribe2": "point"
+            },
+            "focus": "scribe2"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "One stray goat led us here. How many great discoveries begin completely by accident?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.5,
+              0.2
+            ],
+            "face": "camera",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "wave",
+            "at": [
+              0.65,
+              0.25
+            ],
+            "face": "guide",
+            "hold": "staff",
+            "id": "shepherd",
+            "look": "man",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Hidden History",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.4
+            ],
+            "id": "jar",
+            "kind": "pot",
+            "size": 1.15
+          }
+        ],
+        "set": "desert",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "medium",
+            "cue": "How",
+            "focus": "guide"
+          },
+          {
+            "cam": "pull",
+            "cue": "accident",
+            "do": {
+              "shepherd": "think"
+            },
+            "focus": "shepherd"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Between late 1946 and early 1947, a young Bedouin shepherd near Qumran tossed a stone into a dark cliff opening.\nWhat shattered inside held ancient scrolls wrapped in linen, and searches through 1956 uncovered texts from 11 caves.\nHow many great discoveries begin completely by accident?",
+    "hashtags": [
+      "#deadseascrolls",
+      "#qumran",
+      "#ancienthistory",
+      "#archaeology",
+      "#hiddenhistory"
+    ],
+    "hook": "A shepherd threw a stone into a cave and heard 2,000-year-old pottery break.",
+    "ytDescription": "Looking for a stray goat near Qumran, Muhammed edh-Dhib tossed a stone into a cave and heard pottery shatter—leading to texts from 11 caves, roughly 2,000 years old. Follow for more Hidden History.",
+    "ytTags": [
+      "dead sea scrolls",
+      "qumran caves",
+      "muhammed edh-dhib",
+      "ta'amireh bedouin",
+      "ancient history",
+      "archaeology discovery",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "How a Thrown Stone Found the Dead Sea Scrolls (1946–1947)"
+  },
+  "style": "editorial",
+  "theme": "ember",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
