@@ -93,3 +93,14 @@
         "type": "compare"
       }
     },
+    {
+      "say": "Inabaki ikiwaka hata nyuma ya pikseli nyeusi, kwa hiyo dark mode inaokoa kidogo tu.",
+      "visual": {
+        "items": [
+          {
+            "cue": "ikiwaka",
+            "text": "Taa ya nyuma inabaki ikiwaka"
+          },
+          {
+            "cue": "kidogo",
+            "text": "Dark mode inaokoa kidogo"
