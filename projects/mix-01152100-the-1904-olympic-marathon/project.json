@@ -1,0 +1,676 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "The 1904 St. Louis marathon had dusty roads, fierce heat, and just one water stop. Only 14 of 32 starters finished. How did anyone finish that race at all? #1904olympics #olympicmarathon #stlouis1904 #weirdhistory #hiddenhistory",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01152100-the-1904-olympic-marathon",
+  "mode": "trend",
+  "music": {
+    "query": "vintage documentary ambient",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "The man who crossed the Olympic finish line first arrived by car.",
+      "visual": {
+        "cast": [
+          {
+            "act": "cheer",
+            "at": [
+              -0.45,
+              0.2
+            ],
+            "id": "lorz",
+            "look": "man",
+            "mood": "smug"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "lorz",
+            "hold": "scroll",
+            "id": "official",
+            "look": "officer",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 40,
+          "mood": "happy"
+        },
+        "era": "modern",
+        "label": "St. Louis, 1904",
+        "props": [
+          {
+            "at": [
+              -0.95,
+              -0.9
+            ],
+            "id": "cart",
+            "kind": "cart",
+            "size": 0.9
+          }
+        ],
+        "set": "gate",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "finish",
+            "do": {
+              "lorz": "wave"
+            },
+            "focus": "lorz"
+          },
+          {
+            "cam": "insert",
+            "cue": "car",
+            "do": {
+              "official": "scared"
+            },
+            "focus": "cart",
+            "mood": {
+              "official": "scared"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "The 1904 St. Louis, Missouri marathon ran on dusty unpaved roads in fierce heat.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.55,
+              0.3
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "run",
+            "at": [
+              0.55,
+              0.1
+            ],
+            "id": "runner1",
+            "look": "man",
+            "mood": "scared",
+            "to": [
+              0.95,
+              -0.2
+            ]
+          }
+        ],
+        "era": "modern",
+        "label": "1904 Summer Olympics",
+        "set": "desert",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "dusty",
+            "focus": "guide"
+          },
+          {
+            "cam": "close",
+            "cue": "heat",
+            "focus": "runner1",
+            "mood": {
+              "runner1": "sad"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "With only one official water stop, 32 starters shrank to 14 finishers.",
+      "visual": {
+        "cast": [
+          {
+            "act": "run",
+            "at": [
+              -0.65,
+              0.2
+            ],
+            "id": "runner1",
+            "look": "man",
+            "mood": "sad",
+            "to": [
+              0.1,
+              0.2
+            ]
+          },
+          {
+            "act": "kneel",
+            "at": [
+              0.75,
+              0.0
+            ],
+            "id": "runner2",
+            "look": "worker",
+            "mood": "sad"
+          },
+          {
+            "act": "point",
+            "at": [
+              -0.1,
+              -0.8
+            ],
+            "face": "runner1",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "32 started, 14 finished",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.6
+            ],
+            "id": "well",
+            "kind": "well",
+            "size": 0.9
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "insert",
+            "cue": "water",
+            "focus": "well"
+          },
+          {
+            "cam": "close",
+            "cue": "shrank",
+            "do": {
+              "runner2": "lie"
+            },
+            "focus": "runner2"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "American Fred Lorz cramped, rode about 11 miles in a car, and was disqualified.",
+      "visual": {
+        "cast": [
+          {
+            "act": "sit",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "id": "lorz",
+            "look": "man",
+            "mood": "smug"
+          },
+          {
+            "act": "angry",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "lorz",
+            "hold": "scroll",
+            "id": "official",
+            "look": "officer",
+            "mood": "angry"
+          }
+        ],
+        "era": "modern",
+        "label": "Fred Lorz: Disqualified",
+        "props": [
+          {
+            "at": [
+              -0.75,
+              -0.6
+            ],
+            "id": "cart",
+            "kind": "cart",
+            "size": 1.0
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "track"
+          },
+          {
+            "cam": "insert",
+            "cue": "miles",
+            "focus": "cart"
+          },
+          {
+            "cam": "extreme",
+            "cue": "disqualified",
+            "do": {
+              "lorz": "scared",
+              "official": "point"
+            },
+            "focus": "official",
+            "mood": {
+              "lorz": "scared"
+            },
+            "shake": true
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Official winner Thomas Hicks finished in 3 hours 28 minutes.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.4,
+              0.15
+            ],
+            "id": "hicks",
+            "look": "man",
+            "mood": "sad",
+            "to": [
+              0.0,
+              0.1
+            ]
+          },
+          {
+            "act": "work",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "hicks",
+            "hold": "cup",
+            "id": "trainer",
+            "look": "doctor",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 35,
+          "mood": "happy"
+        },
+        "era": "modern",
+        "label": "Winner: Thomas Hicks",
+        "set": "gate",
+        "shots": [
+          {
+            "cam": "low"
+          },
+          {
+            "cam": "medium",
+            "cue": "Hicks",
+            "focus": "hicks"
+          },
+          {
+            "cam": "close",
+            "cue": "minutes",
+            "do": {
+              "trainer": "give"
+            },
+            "focus": "trainer"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "His trainers gave him strychnine, egg whites, and brandy, not banned then, holding him up.",
+      "visual": {
+        "cast": [
+          {
+            "act": "lie",
+            "at": [
+              -0.5,
+              0.2
+            ],
+            "id": "hicks",
+            "look": "man",
+            "mood": "scared"
+          },
+          {
+            "act": "give",
+            "at": [
+              0.45,
+              0.1
+            ],
+            "face": "hicks",
+            "hold": "cup",
+            "id": "trainer1",
+            "look": "doctor",
+            "mood": "calm"
+          },
+          {
+            "act": "work",
+            "at": [
+              -1.0,
+              -0.3
+            ],
+            "face": "hicks",
+            "id": "trainer2",
+            "look": "scientist",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Not banned then",
+        "props": [
+          {
+            "at": [
+              0.85,
+              -1.0
+            ],
+            "id": "table",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.85,
+              -1.0
+            ],
+            "id": "pot",
+            "kind": "pot",
+            "y": 0.85
+          }
+        ],
+        "set": "camp",
+        "shots": [
+          {
+            "cam": "medium"
+          },
+          {
+            "cam": "insert",
+            "cue": "strychnine",
+            "focus": "pot"
+          },
+          {
+            "cam": "close",
+            "cue": "holding",
+            "do": {
+              "hicks": "kneel",
+              "trainer1": "point"
+            },
+            "focus": "hicks"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Cuban postman Félix Carvajal wore cut-down street clothes, ate apples, napped, and placed fourth.",
+      "visual": {
+        "cast": [
+          {
+            "act": "run",
+            "at": [
+              -0.85,
+              0.15
+            ],
+            "id": "felix",
+            "look": "gentleman",
+            "mood": "happy",
+            "outfit": {
+              "bottom": "#4a3f35",
+              "top": "#e6e0d4"
+            },
+            "to": [
+              0.25,
+              0.15
+            ]
+          },
+          {
+            "act": "look",
+            "at": [
+              0.9,
+              -0.4
+            ],
+            "face": "felix",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Félix Carvajal: 4th",
+        "props": [
+          {
+            "at": [
+              0.5,
+              -1.3
+            ],
+            "id": "tree",
+            "kind": "tree",
+            "size": 1.1
+          }
+        ],
+        "set": "forest",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "apples",
+            "do": {
+              "felix": "laugh"
+            },
+            "focus": "felix"
+          },
+          {
+            "cam": "top",
+            "cue": "napped",
+            "do": {
+              "felix": "lie"
+            },
+            "focus": "felix",
+            "mood": {
+              "felix": "calm"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "South Africans Len Taunyane and Jan Mashiani were the first Black Africans at the modern Olympics.",
+      "visual": {
+        "cast": [
+          {
+            "act": "run",
+            "at": [
+              -0.65,
+              0.2
+            ],
+            "id": "taunyane",
+            "look": "man",
+            "mood": "calm",
+            "outfit": {
+              "bottom": "#2e4b3c",
+              "skin": "#6e4228",
+              "top": "#e8e4dc"
+            },
+            "to": [
+              0.2,
+              0.2
+            ]
+          },
+          {
+            "act": "run",
+            "at": [
+              0.35,
+              -0.3
+            ],
+            "id": "mashiani",
+            "look": "man",
+            "mood": "happy",
+            "outfit": {
+              "bottom": "#2e4b3c",
+              "skin": "#6e4228",
+              "top": "#e8e4dc"
+            },
+            "to": [
+              0.9,
+              -0.3
+            ]
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 30,
+          "mood": "happy"
+        },
+        "era": "modern",
+        "label": "First Black Africans",
+        "set": "street",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "Taunyane",
+            "focus": "taunyane"
+          },
+          {
+            "cam": "close",
+            "cue": "first",
+            "focus": "mashiani"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Dogs chased Taunyane off course, yet he finished ninth. How did anyone finish that race?",
+      "visual": {
+        "cast": [
+          {
+            "act": "run",
+            "at": [
+              -0.75,
+              0.1
+            ],
+            "id": "taunyane",
+            "look": "man",
+            "mood": "scared",
+            "outfit": {
+              "bottom": "#2e4b3c",
+              "skin": "#6e4228",
+              "top": "#e8e4dc"
+            },
+            "to": [
+              0.25,
+              0.1
+            ]
+          },
+          {
+            "act": "talk",
+            "at": [
+              0.85,
+              0.2
+            ],
+            "face": "taunyane",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "9th Place: Len Taunyane",
+        "set": "field",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "ninth",
+            "do": {
+              "taunyane": "cheer"
+            },
+            "focus": "taunyane",
+            "mood": {
+              "taunyane": "happy"
+            }
+          },
+          {
+            "cam": "medium",
+            "cue": "How",
+            "do": {
+              "guide": "think"
+            },
+            "focus": "guide"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "The 1904 St. Louis marathon had dusty roads, fierce heat, and just one water stop.\nOnly 14 of 32 starters finished, after a car ride, a nap, and a mix of egg whites, brandy, and strychnine.\nHow did anyone finish that race at all?",
+    "hashtags": [
+      "#1904olympics",
+      "#olympicmarathon",
+      "#stlouis1904",
+      "#weirdhistory",
+      "#hiddenhistory"
+    ],
+    "hook": "The first runner across the 1904 Olympic finish line got there by car.",
+    "ytDescription": "At the 1904 Summer Olympics in St. Louis, only 14 of 32 marathon starters finished a race marked by a car ride, strychnine, an apple break, and dogs chasing a runner off course. Follow Hidden History for more surprising true stories from the past.",
+    "ytTags": [
+      "1904 olympic marathon",
+      "st louis olympics",
+      "fred lorz",
+      "thomas hicks",
+      "felix carvajal",
+      "len taunyane",
+      "jan mashiani",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "The 1904 Olympic Marathon: The Wildest Race in History"
+  },
+  "style": "editorial",
+  "theme": "wall",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
