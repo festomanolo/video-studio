@@ -114,3 +114,14 @@
       "say": "Unachookoa kinategemea mwangaza wa skrini, na kiasi cha skrini kilicho cheusi.",
       "visual": {
         "items": [
+          {
+            "cue": "mwangaza",
+            "text": "Mwangaza wa skrini"
+          },
+          {
+            "cue": "cheusi",
+            "text": "Kiasi cha skrini kilicho cheusi"
+          }
+        ],
+        "title": "Inategemea",
+        "type": "bullets"
