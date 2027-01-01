@@ -1,0 +1,620 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "Mwaka 1932 magharibi mwa Australia, jeshi lilitumwa kupambana na emu elfu ishirini waliovamia ngano. Ndege walitawanyika, operesheni ikasitishwa, na magazeti yakaiita Vita vya Emu. Nani alishinda kweli: wanajeshi au ndege? #historia #Tanzania #Australia #VitaVyaEmu #SiriZaDunia",
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01141230-vita-vya-ndege-vya",
+  "mode": "trend",
+  "music": {
+    "query": "id:b22c3e69-5781-4abd-b2de-4a529b2e6aa2",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Kwa nini jeshi lenye bunduki lilishindwa na ndege?",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.75,
+              0
+            ],
+            "face": "right",
+            "id": "o",
+            "look": "officer",
+            "mood": "scared"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.85,
+              0.2
+            ],
+            "face": "o",
+            "id": "s",
+            "look": "soldier"
+          }
+        ],
+        "era": "modern",
+        "label": "Australia, 1932",
+        "props": [
+          {
+            "at": [
+              0,
+              0.55
+            ],
+            "kind": "cannon"
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "cannon",
+            "shake": true
+          },
+          {
+            "cam": "extreme",
+            "cue": "jeshi",
+            "focus": "o"
+          },
+          {
+            "cam": "wide",
+            "cue": "ndege"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Hadithi hii si mzaha. Ngano iliteketea, na serikali ikaita jeshi kamili.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.75,
+              0
+            ],
+            "face": "w",
+            "hold": "letter",
+            "id": "g",
+            "look": "gentleman"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.75,
+              0
+            ],
+            "face": "g",
+            "id": "w",
+            "look": "worker"
+          }
+        ],
+        "era": "modern",
+        "label": "Siri za Dunia · 1932",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "kind": "map",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "medium"
+          },
+          {
+            "cam": "close",
+            "cue": "Ngano",
+            "do": {
+              "w": "scared"
+            },
+            "focus": "w",
+            "mood": {
+              "w": "scared"
+            }
+          },
+          {
+            "cam": "low",
+            "cue": "jeshi",
+            "focus": "g"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, mwaka 1932 magharibi mwa Australia. Emu elfu ishirini walivamia ngano.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              0,
+              0.1
+            ],
+            "face": "right",
+            "id": "f",
+            "look": "worker",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "Magharibi mwa Australia · 1932",
+        "props": [
+          {
+            "at": [
+              -1.1,
+              -0.6
+            ],
+            "kind": "hay"
+          },
+          {
+            "at": [
+              1.0,
+              -0.8
+            ],
+            "kind": "hay"
+          },
+          {
+            "at": [
+              0.9,
+              0.5
+            ],
+            "kind": "cart"
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "wide",
+            "cue": "1932"
+          },
+          {
+            "cam": "close",
+            "cue": "ishirini",
+            "focus": "f"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wakulima wengi walikuwa wanajeshi wastaafu. Walipoomba msaada, serikali haikuwapa uzio, bali jeshi.",
+      "visual": {
+        "cast": [
+          {
+            "act": "give",
+            "at": [
+              -0.75,
+              0
+            ],
+            "face": "g",
+            "hold": "letter",
+            "id": "f",
+            "look": "worker"
+          },
+          {
+            "act": "read",
+            "at": [
+              0.75,
+              0
+            ],
+            "face": "f",
+            "id": "g",
+            "look": "gentleman"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 14,
+          "mood": "sad"
+        },
+        "era": "modern",
+        "label": "Wakulima waomba msaada",
+        "set": "street",
+        "shots": [
+          {
+            "cam": "medium"
+          },
+          {
+            "cam": "over",
+            "cue": "Walipoomba",
+            "focus": "g"
+          },
+          {
+            "cam": "close",
+            "cue": "jeshi",
+            "focus": "g",
+            "mood": {
+              "g": "smug"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Meja Meredith alitumwa Novemba na Desemba 1932, akiwa na wanajeshi na bunduki mbili za Lewis.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.65,
+              0
+            ],
+            "face": "right",
+            "id": "o",
+            "look": "officer",
+            "mood": "smug"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.55,
+              0.1
+            ],
+            "face": "right",
+            "id": "s",
+            "look": "soldier"
+          }
+        ],
+        "crowd": {
+          "act": "walk",
+          "count": 12,
+          "face": "right",
+          "look": "soldier"
+        },
+        "era": "modern",
+        "label": "Meja G. P. W. Meredith · Nov–Des 1932",
+        "props": [
+          {
+            "at": [
+              0.9,
+              0.35
+            ],
+            "kind": "cannon"
+          },
+          {
+            "at": [
+              -1.4,
+              -2.2
+            ],
+            "kind": "tent"
+          }
+        ],
+        "set": "camp",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "low",
+            "cue": "Meredith",
+            "focus": "o"
+          },
+          {
+            "cam": "insert",
+            "cue": "bunduki",
+            "focus": "cannon"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo mpango ulipokwama. Ndege hao waligawanyika kwenye makundi madogo porini.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "right",
+            "hold": "telescope",
+            "id": "o",
+            "look": "officer",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "right",
+            "id": "s",
+            "look": "soldier"
+          }
+        ],
+        "era": "modern",
+        "label": "Mpango unakwama",
+        "props": [
+          {
+            "at": [
+              1.05,
+              -1.2
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              -1.1,
+              -0.6
+            ],
+            "kind": "hay"
+          }
+        ],
+        "set": "desert",
+        "shots": [
+          {
+            "cam": "track",
+            "focus": "o"
+          },
+          {
+            "cam": "orbit",
+            "cue": "Ndege",
+            "focus": "o"
+          },
+          {
+            "cam": "close",
+            "cue": "makundi",
+            "do": {
+              "s": "scared"
+            },
+            "focus": "s",
+            "mood": {
+              "s": "scared"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Makundi madogo yalikuwa magumu kupiga. Wachache sana walipatikana kuliko jeshi lilivyopanga, operesheni ikasitishwa.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "left",
+            "id": "o",
+            "look": "officer",
+            "mood": "sad"
+          },
+          {
+            "act": "idle",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "o",
+            "id": "s",
+            "look": "soldier",
+            "mood": "sad"
+          }
+        ],
+        "era": "modern",
+        "label": "Operesheni yasitishwa",
+        "props": [
+          {
+            "at": [
+              0.55,
+              0.5
+            ],
+            "kind": "cannon"
+          },
+          {
+            "at": [
+              -0.95,
+              -0.4
+            ],
+            "kind": "crate"
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "pull",
+            "cue": "Wachache",
+            "focus": "o"
+          },
+          {
+            "cam": "close",
+            "cue": "ikasitishwa",
+            "focus": "o"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Magazeti yakacheka na kuiita Vita vya Emu. Kilichowasaidia wakulima baadaye? Zawadi na uzio tu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "laugh",
+            "at": [
+              -0.75,
+              0
+            ],
+            "face": "camera",
+            "hold": "scroll",
+            "id": "g",
+            "look": "gentleman",
+            "mood": "happy"
+          },
+          {
+            "act": "work",
+            "at": [
+              0.75,
+              0
+            ],
+            "face": "left",
+            "hold": "hammer",
+            "id": "f",
+            "look": "worker",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "“Vita vya Emu”",
+        "props": [
+          {
+            "at": [
+              -0.55,
+              -0.9
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              -0.55,
+              -0.9
+            ],
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "medium"
+          },
+          {
+            "cam": "close",
+            "cue": "Vita",
+            "do": {
+              "g": "laugh"
+            },
+            "focus": "g"
+          },
+          {
+            "cam": "wide",
+            "cue": "Zawadi"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Sasa niambie: nani alishinda kweli, wanajeshi au ndege? Andika maoni yako, kisha nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "face": "camera",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "props": [
+          {
+            "at": [
+              0.95,
+              0.1
+            ],
+            "kind": "lantern"
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "wanajeshi",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow",
+            "do": {
+              "s": "wave"
+            }
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Magharibi mwa Australia, emu elfu ishirini walivamia mashamba ya ngano, na jeshi likatumwa na bunduki mbili za Lewis.\nNdege walitawanyika, operesheni ikasitishwa, na magazeti yakaiita Vita vya Emu.\nJe, nani alishinda kweli: wanajeshi au ndege?",
+    "hashtags": [
+      "#historia",
+      "#Tanzania",
+      "#Australia",
+      "#VitaVyaEmu",
+      "#SiriZaDunia"
+    ],
+    "hook": "Mwaka 1932, Australia ilituma jeshi na bunduki kupambana na ndege. Haikuenda walivyopanga.",
+    "ytDescription": "Mwaka 1932 magharibi mwa Australia, takriban emu elfu ishirini walivamia mashamba ya ngano na jeshi likatumwa na bunduki mbili za Lewis. Hii ndiyo hadithi ya kwa nini operesheni hiyo ilisitishwa na nini kiliwasaidia wakulima baadaye. Tazama hadithi zaidi za Siri za Dunia.",
+    "ytTags": [
+      "Vita vya Emu",
+      "Great Emu War",
+      "historia ya Australia",
+      "1932",
+      "Meja Meredith",
+      "siri za dunia",
+      "historia kwa Kiswahili"
+    ],
+    "ytTitle": "Vita vya Emu 1932: Jeshi Lenye Bunduki Dhidi ya Ndege"
+  },
+  "style": "editorial",
+  "theme": "forest",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street-george"
+  }
+}

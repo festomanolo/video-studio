@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "37a6e25f-fa22-4c55-a7a2-7c1e47248b7b",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/7VneONpLWH.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798760117.643318,
+  "queuedAt": 1798760056.873012,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Mwaka 1932, Australia ilituma jeshi na bunduki kupambana na ndege. Haikuenda walivyopanga.\n\nMagharibi mwa Australia, emu elfu ishirini walivamia mashamba ya ngano, na jeshi likatumwa na bunduki mbili za Lewis. Ndege walitawanyika, operesheni ikasitishwa, na magazeti yakaiita Vita vya Emu. Je, nani alishinda kweli: wanajeshi au ndege?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#historia #Tanzania #Australia #VitaVyaEmu #SiriZaDunia\n\nCredits:\nmusic \"Suspenseful Strings Music 01\" by Magmi.Soundtracks (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/Magmi.Soundtracks/sounds/475737",
+      "channel": "the.citystreet",
+      "date": "2027-01-14T09:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmyc7bx97000jtlxqti5w10ik"
+        }
+      ],
+      "scheduledAt": 1798760117.642786,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}

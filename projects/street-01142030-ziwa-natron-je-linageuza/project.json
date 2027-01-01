@@ -1,0 +1,478 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01142030-ziwa-natron-je-linageuza",
+  "mode": "trend",
+  "music": {
+    "query": "id:b22c3e69-5781-4abd-b2de-4a529b2e6aa2",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Kwa nini picha zilionyesha ndege walioganda kama mawe?",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.8,
+              0
+            ],
+            "face": "statue",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "scared"
+          }
+        ],
+        "era": "africa",
+        "label": "Ziwa Natron, Tanzania",
+        "props": [
+          {
+            "at": [
+              0.25,
+              -0.2
+            ],
+            "kind": "statue"
+          }
+        ],
+        "set": "desert",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "statue",
+            "shake": true
+          },
+          {
+            "cam": "close",
+            "cue": "picha",
+            "focus": "s"
+          },
+          {
+            "cam": "low",
+            "cue": "mawe",
+            "focus": "statue"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Picha hizo zilisambaa dunia nzima, zikitisha watu kuhusu ziwa moja la Tanzania.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.65,
+              0
+            ],
+            "face": "e",
+            "id": "t",
+            "look": "trader"
+          },
+          {
+            "act": "scared",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "t",
+            "id": "e",
+            "look": "elder"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 18,
+          "mood": "scared"
+        },
+        "label": "Kaskazini mwa Tanzania",
+        "photo": {
+          "caption": "Picha ya satelaiti: Ziwa Natron, 2003",
+          "commons": "File:Lake Natron, Tanzania (ASTER).jpg",
+          "cue": "ziwa"
+        },
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "zikitisha",
+            "focus": "e"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Kuna nadharia inayodai Ziwa Natron linamgeuza kiumbe hai kuwa jiwe mara moja.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "m",
+            "hold": "lantern",
+            "id": "e",
+            "look": "elder"
+          },
+          {
+            "act": "scared",
+            "at": [
+              0.65,
+              0
+            ],
+            "face": "e",
+            "id": "m",
+            "look": "mtoto"
+          }
+        ],
+        "props": [
+          {
+            "at": [
+              0,
+              -1.1
+            ],
+            "kind": "fire"
+          },
+          {
+            "at": [
+              0.95,
+              -0.9
+            ],
+            "kind": "statue"
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "medium"
+          },
+          {
+            "cam": "insert",
+            "cue": "jiwe",
+            "focus": "statue"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Turudi nyuma, kwenye asili yake. Chemchemi za moto humimina madini bila njia ya kutoka.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.4,
+              0
+            ],
+            "face": "rock",
+            "id": "s",
+            "look": "msimulizi"
+          }
+        ],
+        "era": "africa",
+        "label": "Chemchemi za moto",
+        "props": [
+          {
+            "at": [
+              0.85,
+              -0.6
+            ],
+            "kind": "rock"
+          },
+          {
+            "at": [
+              -0.95,
+              -0.9
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "cave",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "push",
+            "cue": "Chemchemi",
+            "focus": "s"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo hatari huanza. Mvuke huacha chumvi na magadi, p H kumi nukta tano.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "mk",
+            "id": "s",
+            "look": "msimulizi"
+          },
+          {
+            "act": "scared",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "s",
+            "id": "mk",
+            "look": "mkulima"
+          }
+        ],
+        "era": "africa",
+        "label": "pH 10.5 — Magadi makali",
+        "photo": {
+          "caption": "Picha: kusini mwa Ziwa Natron, 2006",
+          "commons": "File:Lake Natron, Tanzania (6446).jpg",
+          "cue": "magadi"
+        },
+        "set": "desert",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "close",
+            "cue": "chumvi",
+            "focus": "mk"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Maji hayo huunguza ngozi na macho. Lakini ushahidi unasema nadharia ya mawe si kweli.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.25,
+              0
+            ],
+            "hold": "scroll",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "calm"
+          }
+        ],
+        "label": "Ushahidi wa sayansi",
+        "props": [
+          {
+            "at": [
+              0.9,
+              0.25
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.9,
+              0.25
+            ],
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "insert",
+            "cue": "ushahidi",
+            "focus": "books"
+          },
+          {
+            "cam": "extreme",
+            "cue": "kweli",
+            "focus": "s"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Ndege walikufa kwanza; chumvi ikawahifadhi pichani. Wataalamu wengi wanadhani uso kama kioo huwachanganya.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.55,
+              0
+            ],
+            "face": "camera",
+            "id": "s",
+            "look": "msimulizi"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "s",
+            "id": "ma",
+            "look": "mama"
+          }
+        ],
+        "era": "africa",
+        "label": "Siri ya picha",
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "pull",
+            "focus": "s"
+          },
+          {
+            "cam": "top",
+            "cue": "kioo"
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Siri kubwa: maji hayo huwalinda flamingo wadogo na viota vyao dhidi ya wanyama wakali.",
+      "visual": {
+        "cast": [
+          {
+            "act": "cheer",
+            "at": [
+              -0.65,
+              0
+            ],
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.65,
+              0
+            ],
+            "face": "s",
+            "id": "mt",
+            "look": "mtoto",
+            "mood": "happy"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 20,
+          "mood": "happy"
+        },
+        "label": "Makao ya flamingo",
+        "photo": {
+          "caption": "Picha: flamingo katika Ziwa Natron, 2016",
+          "commons": "File:Flamingos at Lake Natron (1) (28552154096).jpg",
+          "cue": "flamingo"
+        },
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "close",
+            "cue": "flamingo",
+            "focus": "mt"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Hili ni ziwa la kifo au la uhai? Andika hapa chini, kisha nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "wave",
+            "at": [
+              0,
+              0
+            ],
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Picha za ndege walioganda Ziwa Natron zilitisha dunia nzima.\nSayansi inaonyesha ukweli tofauti kabisa na nadharia iliyosambaa.\nWewe unaliona ni ziwa la kifo au la uhai?",
+    "hashtags": [
+      "#ZiwaNatron",
+      "#historia",
+      "#Tanzania",
+      "#flamingo",
+      "#sayansi"
+    ],
+    "hook": "Ziwa la Tanzania linageuza ndege kuwa mawe? Ukweli utakushangaza",
+    "ytDescription": "Picha za ndege walioganda katika Ziwa Natron kaskazini mwa Tanzania zilileta nadharia ya kutisha duniani. Tazama ukweli wa kisayansi na kwa nini flamingo wadogo wanategemea ziwa hili, kisha nifollow kwa simulizi zaidi.",
+    "ytTags": [
+      "Ziwa Natron",
+      "historia Tanzania",
+      "flamingo wadogo",
+      "magadi",
+      "siri za dunia"
+    ],
+    "ytTitle": "Ziwa Natron: Je, linageuza ndege kuwa mawe kweli?"
+  },
+  "style": "editorial",
+  "theme": "ocean",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street"
+  }
+}
