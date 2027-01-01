@@ -1,0 +1,295 @@
+{
+  "caption": "To make your phone chip, a laser hits molten tin 50,000 times a second. #ASML #microchips #semiconductor #techfacts #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01121930-the-machine-that-hits",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient electronic pulse",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "To make your phone chip, a laser shoots drops of melted metal.",
+      "visual": {
+        "bgQuery": "silicon microchip",
+        "kicker": "INSIDE CHIP MAKING",
+        "title": "Lasers Hit Molten Metal",
+        "type": "title"
+      }
+    },
+    {
+      "say": "The Dutch company A S M L prints chips with thirteen point five nanometre light.",
+      "visual": {
+        "bgQuery": "semiconductor cleanroom",
+        "label": "nanometres wavelength",
+        "sub": "Extreme ultraviolet light, built by ASML",
+        "type": "stat",
+        "value": "13.5"
+      }
+    },
+    {
+      "say": "It works like printing shadows with light, except air and glass absorb it.",
+      "visual": {
+        "bgQuery": "glass lens",
+        "items": [
+          {
+            "cue": "printing",
+            "icon": "💡",
+            "text": "Printing with light"
+          },
+          {
+            "cue": "air",
+            "icon": "💨",
+            "text": "Air absorbs it"
+          },
+          {
+            "cue": "glass",
+            "icon": "🔍",
+            "text": "Glass absorbs it too"
+          }
+        ],
+        "title": "Why It Gets Tricky",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "So the whole process runs inside a vacuum, using ultra-smooth mirrors to guide every beam.",
+      "visual": {
+        "kicker": "NO AIR, NO LENSES",
+        "preset": "orbit",
+        "subtitle": "Ultra-smooth mirrors bounce the light",
+        "title": "Vacuum & Mirrors",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Inside, falling tin droplets get blasted twice: flattened first, then turned into glowing plasma.",
+      "visual": {
+        "bgQuery": "laser light",
+        "nodes": [
+          {
+            "cue": "falling",
+            "id": "drop",
+            "label": "Molten Tin",
+            "sub": "tiny falling drop"
+          },
+          {
+            "cue": "flattened",
+            "id": "flat",
+            "label": "Laser Hit 1",
+            "sub": "flattens the drop"
+          },
+          {
+            "cue": "plasma",
+            "id": "plasma",
+            "label": "Laser Hit 2",
+            "sub": "glowing light plasma"
+          }
+        ],
+        "title": "Two Laser Blasts",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "That glowing plasma produces extreme ultraviolet light, happening fifty thousand times every single second.",
+      "visual": {
+        "bgQuery": "laser beam spark",
+        "label": "times every second",
+        "sub": "Molten tin blasted into light",
+        "type": "stat",
+        "value": "50,000"
+      }
+    },
+    {
+      "say": "That quiet device in your pocket depends on extraordinary human teamwork and precision.",
+      "visual": {
+        "bgQuery": "smartphone hand",
+        "items": [
+          {
+            "cue": "pocket",
+            "icon": "📱",
+            "text": "Your everyday phone"
+          },
+          {
+            "cue": "teamwork",
+            "icon": "🤝",
+            "text": "Extraordinary teamwork"
+          },
+          {
+            "cue": "precision",
+            "icon": "🎯",
+            "text": "Extreme precision"
+          }
+        ],
+        "title": "Inside Your Pocket",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Every chip is a quiet miracle. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "glowing microchip",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "A Quiet Miracle",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Air and glass swallow the tiny light needed to print modern chips.\nSo ASML blasts falling droplets of molten tin in a vacuum, twice, to spark glowing plasma.\nWhat everyday gadget surprises you most when you learn how it is made?",
+    "card": {
+      "bottom": "That glowing plasma prints the chip inside your phone.",
+      "top": "A laser shoots molten tin 50,000 times a second"
+    },
+    "hashtags": [
+      "#ASML",
+      "#microchips",
+      "#lithography",
+      "#semiconductor",
+      "#everydaytech"
+    ],
+    "hook": "To make your phone chip, a laser shoots drops of melted metal. 50,000 times a second.",
+    "ytDescription": "To print modern microchips, ASML builds vacuum machines that blast falling molten tin droplets twice with a laser to create extreme ultraviolet light. Watch next for more magic hiding in your everyday tech.",
+    "ytTags": [
+      "ASML",
+      "EUV lithography",
+      "how microchips are made",
+      "molten tin laser",
+      "extreme ultraviolet light",
+      "everyday tech"
+    ],
+    "ytTitle": "The Machine That Hits Molten Tin 50,000 Times a Second"
+  },
+  "style": "tech",
+  "theme": "ember",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Kutengeneza chip ya simu yako, leza inapiga matone ya chuma kilichoyeyuka.",
+          "visual": {
+            "kicker": "NDANI YA CHIP",
+            "title": "Leza Inapiga Chuma Kilichoyeyuka"
+          }
+        },
+        {
+          "say": "Kampuni ya Uholanzi A S M L inatumia mwanga wenye urefu wa nanomita kumi na tatu nukta tano.",
+          "visual": {
+            "label": "nanomita urefu wa wimbi",
+            "sub": "Mwanga wa extreme ultraviolet, kutoka ASML"
+          }
+        },
+        {
+          "say": "Ni kama kuchapa vivuli kwa mwanga, ila hewa na kioo huunyonya mwanga huu.",
+          "visual": {
+            "items": [
+              {
+                "cue": "kuchapa",
+                "icon": "💡",
+                "text": "Kuchapa kwa mwanga"
+              },
+              {
+                "cue": "hewa",
+                "icon": "💨",
+                "text": "Hewa huunyonya"
+              },
+              {
+                "cue": "kioo",
+                "icon": "🔍",
+                "text": "Kioo pia huunyonya"
+              }
+            ],
+            "title": "Kwa Nini Ni Ngumu"
+          }
+        },
+        {
+          "say": "Ndiyo maana kazi yote hufanyika ndani ya ombwe, kwa vioo laini sana vinavyoakisi mwanga.",
+          "visual": {
+            "kicker": "BILA HEWA, BILA LENZI",
+            "subtitle": "Vioo laini sana vinaakisi mwanga",
+            "title": "Ombwe Na Vioo"
+          }
+        },
+        {
+          "say": "Ndani, matone ya bati lililoyeyuka hupigwa mara mbili: yanabapa kwanza, kisha yanageuka plasma inayong'aa.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "matone",
+                "id": "drop",
+                "label": "Bati Lililoyeyuka",
+                "sub": "tone dogo linaanguka"
+              },
+              {
+                "cue": "yanabapa",
+                "id": "flat",
+                "label": "Pigo La Kwanza",
+                "sub": "linabapa tone"
+              },
+              {
+                "cue": "plasma",
+                "id": "plasma",
+                "label": "Pigo La Pili",
+                "sub": "plasma inayotoa mwanga"
+              }
+            ],
+            "title": "Mapigo Mawili Ya Leza"
+          }
+        },
+        {
+          "say": "Plasma hiyo inatoa mwanga wa ajabu, na haya hutokea mara elfu hamsini kila sekunde.",
+          "visual": {
+            "label": "mara kila sekunde",
+            "sub": "Bati lililoyeyuka linageuzwa mwanga"
+          }
+        },
+        {
+          "say": "Kifaa hicho kidogo mfukoni mwako kinategemea ushirikiano wa ajabu na usahihi wa hali ya juu.",
+          "visual": {
+            "items": [
+              {
+                "cue": "mfukoni",
+                "icon": "📱",
+                "text": "Simu yako ya kila siku"
+              },
+              {
+                "cue": "ushirikiano",
+                "icon": "🤝",
+                "text": "Ushirikiano wa ajabu"
+              },
+              {
+                "cue": "usahihi",
+                "icon": "🎯",
+                "text": "Usahihi wa hali ya juu"
+              }
+            ],
+            "title": "Ndani Ya Mfuko Wako"
+          }
+        },
+        {
+          "say": "Kila chip ni muujiza tulivu. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Muujiza Tulivu"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Hewa na kioo huunyonya mwanga mdogo unaohitajika kuchapa chip za kisasa.\nBasi ASML hupiga matone ya bati lililoyeyuka mara mbili ndani ya ombwe ili kutoa plasma inayong'aa.\nNi kifaa gani cha kila siku kinachokushangaza zaidi ukijua kinavyotengenezwa?",
+        "hashtags": [
+          "#ASML",
+          "#teknolojia",
+          "#chipzasimu",
+          "#sayansi",
+          "#everydaytech"
+        ],
+        "hook": "Kutengeneza chip ya simu yako, leza inapiga matone ya chuma kilichoyeyuka. Mara elfu hamsini kwa sekunde."
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "account": "owner",
+  "attempts": 2,
+  "coverMedia": {
+    "id": "cb09bc47-bd27-4191-9dad-e012962347d1",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/NqmgjguTYF.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "bec5bf58-17f4-4f06-8df8-2485f7611691",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/OHS8HRccKu.mp4"
+  },
+  "nextAttempt": 1798725867.26201,
+  "publishedAt": 1798725977.308847,
+  "queuedAt": 1798723756.918059,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "Your car key never sends the same unlock code twice. How does the car keep up?\n\nIf it repeated one code, anyone with a radio could copy it. Instead, your key and car cross off every used code like a one-time ticket. What everyday gadget surprised you most when you learned how it works?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#carkey #rollingcodes #carsecurity #howitworks #EverydayTechMagic\n\nCredits:\nimage \"Times Car Key Nissan NOTE E13\" by 223系新快速 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Times_Car_Key_Nissan_NOTE_E13.jpg\nimage \"Side car motorbike \"Ural\" (47562824862)\" by Pedro Ribeiro Simões from Lisboa, Portugal (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Side_car_motorbike_%22Ural%22_(47562824862).jpg\nimage \"Times Car Key Nissan NOTE E13\" by 223系新快速 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Times_Car_Key_Nissan_NOTE_E13.jpg\nimage \"Car door handle\" by WikiGrower1 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Car_door_handle.jpg\nimage \"Close-up of engine oil temperature gauge on car dashboard (49006320293)\" by Ivan Radic (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Close-up_of_engine_oil_temperature_gauge_on_car_dashboard_(49006320293).jpg\nimage \"Victorian Railways Stawell to murtoa paper ticket 3265\" by Fastercoder4000 (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Victorian_Railways_Stawell_to_murtoa_paper_ticket_3265.jpg\nimage \"Free close hand opening car\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/5922592/photo-image-light-public-domain-logo",
+      "channel": "_festomanolo",
+      "date": "2027-01-12T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmybn06400000tlxqm553kp0s"
+        }
+      ],
+      "scheduledAt": 1798725977.308662,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
