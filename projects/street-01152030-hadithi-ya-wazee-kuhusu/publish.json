@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "73e18699-e53c-42ec-a3d8-e09176f266f6",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/ofDXKTRBMh.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798784260.585884,
+  "queuedAt": 1798784200.469905,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Kwa nini kilele cha Mawenzi kimevunjika huku Kibo kimelainika? 🏔️\n\nWazee wa Kichagga wanasimulia Kibo na Mawenzi walikuwa majirani. Wataalamu wa miamba nao wana jibu lao. Unapenda hadithi ya wazee au sayansi ya volkano?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#Kilimanjaro #historia #Tanzania #Wachagga #simulizi\n\nCredits:\nmusic \"Cinematic Documentary Ambient\" by UNIVERSFIELD (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/UNIVERSFIELD/sounds/711635",
+      "channel": "the.citystreet",
+      "date": "2027-01-15T17:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "20:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmyclpe6y000ttlxq1rfye246"
+        }
+      ],
+      "scheduledAt": 1798784260.585855,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}

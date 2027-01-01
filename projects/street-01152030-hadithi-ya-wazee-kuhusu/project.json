@@ -1,0 +1,632 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01152030-hadithi-ya-wazee-kuhusu",
+  "mode": "trend",
+  "music": {
+    "query": "id:f4a47abd-629a-4216-bca5-1d3d1b637802",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Kwa nini kilele kimoja kimevunjika na kingine kimelainika?",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              0,
+              0
+            ],
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "smug"
+          }
+        ],
+        "label": "Mlima Kilimanjaro",
+        "props": [
+          {
+            "at": [
+              -1.8,
+              -2.5
+            ],
+            "kind": "baobab"
+          },
+          {
+            "at": [
+              0.9,
+              -1.1
+            ],
+            "kind": "rock",
+            "size": 1.1
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "extreme",
+            "focus": "s",
+            "shake": true
+          },
+          {
+            "cam": "low",
+            "cue": "kilele",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "kingine"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Hapo kaskazini mwa Tanzania, Mlima Kilimanjaro una vilele viwili maarufu: Kibo na Mawenzi.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.4,
+              0
+            ],
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "calm"
+          }
+        ],
+        "label": "Kaskazini mwa Tanzania",
+        "photo": {
+          "caption": "Picha: vilele vya Kibo na Mawenzi, Kilimanjaro",
+          "commons": "File:The Kibo and Mawenzi Cones of Mt. Kilimanjaro.jpg",
+          "cue": "Kilimanjaro"
+        },
+        "props": [
+          {
+            "at": [
+              1.8,
+              -2.2
+            ],
+            "kind": "acacia"
+          },
+          {
+            "at": [
+              -2.0,
+              -3.0
+            ],
+            "kind": "baobab"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "push",
+            "cue": "vilele",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "Mawenzi",
+            "focus": "s"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wazee wanasimulia hadithi ya Wachagga: Kibo na Mawenzi walikuwa majirani, au ndugu wawili.",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "mawenzi",
+            "id": "kibo",
+            "look": "chief",
+            "mood": "calm",
+            "outfit": {
+              "bottom": "#2c4a6b",
+              "top": "#e8f1f8"
+            }
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "kibo",
+            "id": "mawenzi",
+            "look": "mkulima",
+            "mood": "happy",
+            "outfit": {
+              "bottom": "#3b2a22",
+              "top": "#a84a2a"
+            }
+          },
+          {
+            "act": "talk",
+            "at": [
+              0,
+              -1.6
+            ],
+            "face": "camera",
+            "hold": "staff",
+            "id": "eld",
+            "look": "elder"
+          }
+        ],
+        "label": "Simulizi ya Wachagga",
+        "props": [
+          {
+            "at": [
+              -1.7,
+              -2.2
+            ],
+            "kind": "hut"
+          },
+          {
+            "at": [
+              1.7,
+              -2.2
+            ],
+            "kind": "hut"
+          },
+          {
+            "at": [
+              0,
+              -0.7
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "Wachagga",
+            "focus": "kibo"
+          },
+          {
+            "cam": "orbit",
+            "cue": "majirani"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mawenzi aliacha moto wake uzimike mara kwa mara, akamwendea Kibo kuomba moto na chakula.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.9,
+              0.2
+            ],
+            "face": "kibo",
+            "id": "mawenzi",
+            "look": "mkulima",
+            "mood": "sad",
+            "outfit": {
+              "bottom": "#3b2a22",
+              "top": "#a84a2a"
+            },
+            "to": [
+              0.1,
+              0.2
+            ]
+          },
+          {
+            "act": "give",
+            "at": [
+              0.85,
+              0
+            ],
+            "face": "mawenzi",
+            "id": "kibo",
+            "look": "chief",
+            "mood": "calm",
+            "outfit": {
+              "bottom": "#2c4a6b",
+              "top": "#e8f1f8"
+            }
+          }
+        ],
+        "props": [
+          {
+            "at": [
+              0.35,
+              -0.4
+            ],
+            "kind": "pot"
+          },
+          {
+            "at": [
+              0.35,
+              -0.8
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "track",
+            "focus": "mawenzi"
+          },
+          {
+            "cam": "medium",
+            "cue": "akamwendea"
+          },
+          {
+            "cam": "insert",
+            "cue": "chakula",
+            "focus": "pot"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo uvumilivu ulipokwisha. Mawenzi aliuzima moto makusudi, arudi tena kuomba zaidi.",
+      "visual": {
+        "cast": [
+          {
+            "act": "angry",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "mawenzi",
+            "id": "kibo",
+            "look": "chief",
+            "mood": "angry",
+            "outfit": {
+              "bottom": "#2c4a6b",
+              "top": "#e8f1f8"
+            }
+          },
+          {
+            "act": "look",
+            "at": [
+              -0.75,
+              0
+            ],
+            "face": "kibo",
+            "id": "mawenzi",
+            "look": "mkulima",
+            "mood": "smug",
+            "outfit": {
+              "bottom": "#3b2a22",
+              "top": "#a84a2a"
+            }
+          }
+        ],
+        "props": [
+          {
+            "at": [
+              -0.9,
+              -0.8
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "kibo"
+          },
+          {
+            "cam": "extreme",
+            "cue": "Mawenzi",
+            "focus": "mawenzi"
+          },
+          {
+            "cam": "pull",
+            "cue": "zaidi"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Kibo alikasirika, akampiga Mawenzi na mchi mzito wa mbao. Ndiyo maana Mawenzi akabaki na makovu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "fight",
+            "at": [
+              -0.65,
+              0
+            ],
+            "face": "mawenzi",
+            "hold": "staff",
+            "id": "kibo",
+            "look": "chief",
+            "mood": "angry",
+            "outfit": {
+              "bottom": "#2c4a6b",
+              "top": "#e8f1f8"
+            }
+          },
+          {
+            "act": "scared",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "kibo",
+            "id": "mawenzi",
+            "look": "mkulima",
+            "mood": "scared",
+            "outfit": {
+              "bottom": "#3b2a22",
+              "top": "#a84a2a"
+            }
+          }
+        ],
+        "props": [
+          {
+            "at": [
+              1.0,
+              -0.8
+            ],
+            "kind": "rock"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "kibo"
+          },
+          {
+            "cam": "push",
+            "cue": "mchi",
+            "focus": "kibo",
+            "shake": true
+          },
+          {
+            "cam": "close",
+            "cue": "makovu",
+            "do": {
+              "mawenzi": "lie"
+            },
+            "focus": "mawenzi"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Kwa uhalisia, Kilele cha Uhuru kwenye Kibo kinafikia mita 5,895, na kimefunikwa theluji.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              0,
+              0
+            ],
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "era": "africa",
+        "label": "Uhuru Peak, Kibo • 5,895 m",
+        "photo": {
+          "caption": "Picha: Kilele cha Uhuru kwenye Kibo (mita 5,895)",
+          "commons": "File:Uhuru Peak Mt. Kilimanjaro 1.JPG",
+          "cue": "Uhuru"
+        },
+        "props": [
+          {
+            "at": [
+              -1.2,
+              -1.5
+            ],
+            "kind": "rock"
+          }
+        ],
+        "set": "ice",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "low",
+            "cue": "Uhuru",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "theluji"
+          }
+        ],
+        "time": "day",
+        "type": "toon",
+        "weather": "snow"
+      }
+    },
+    {
+      "say": "Mawenzi ni mita 5,149. Wataalamu wanasema zote ni volkano, ila Mawenzi ni kongwe, imemomonyoka.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "camera",
+            "hold": "staff",
+            "id": "eld",
+            "look": "elder",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "eld",
+            "id": "mt",
+            "look": "mtoto",
+            "mood": "happy"
+          }
+        ],
+        "label": "Mawenzi • 5,149 m",
+        "photo": {
+          "caption": "Picha: kilele cha Mawenzi (mita 5,149)",
+          "commons": "File:Mawenzi.jpg",
+          "cue": "Mawenzi"
+        },
+        "props": [
+          {
+            "at": [
+              1.3,
+              -1.2
+            ],
+            "kind": "rock",
+            "size": 1.4
+          },
+          {
+            "at": [
+              -2.0,
+              -2.5
+            ],
+            "kind": "baobab"
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "volkano",
+            "focus": "eld"
+          },
+          {
+            "cam": "insert",
+            "cue": "imemomonyoka",
+            "focus": "rock"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Unapenda hadithi ya wazee au sayansi ya volkano? Andika chini, kisha nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "wave",
+            "at": [
+              0,
+              0
+            ],
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "props": [
+          {
+            "at": [
+              -1.8,
+              -2.0
+            ],
+            "kind": "palm"
+          },
+          {
+            "at": [
+              1.6,
+              -4.5
+            ],
+            "kind": "dhow"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "sayansi",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Wazee wa Kichagga wanasimulia Kibo na Mawenzi walikuwa majirani. Wataalamu wa miamba nao wana jibu lao.\nUnapenda hadithi ya wazee au sayansi ya volkano?",
+    "hashtags": [
+      "#Kilimanjaro",
+      "#historia",
+      "#Tanzania",
+      "#Wachagga",
+      "#simulizi"
+    ],
+    "hook": "Kwa nini kilele cha Mawenzi kimevunjika huku Kibo kimelainika? 🏔️",
+    "ytDescription": "Hadithi ya Wachagga inasimulia kwa nini kilele cha Mawenzi kimevunjika huku Kibo kimebaki laini na theluji. Kisha sayansi ya volkano inaonyesha ukweli wa mita 5,895 na mita 5,149.",
+    "ytTags": [
+      "Kilimanjaro",
+      "Kibo",
+      "Mawenzi",
+      "Uhuru Peak",
+      "Wachagga",
+      "historia Tanzania",
+      "hadithi za wazee"
+    ],
+    "ytTitle": "Siri ya Kibo na Mawenzi: Hadithi ya Wazee vs Sayansi"
+  },
+  "style": "editorial",
+  "theme": "forest",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street-george"
+  }
+}
