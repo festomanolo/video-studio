@@ -3795,6 +3795,7 @@
       "planned": true,
       "project": "tech-01160730-how-end-to-end",
       "resume": null,
+      "retryAfter": null,
       "slot": "07:30",
       "status": "making",
       "topic": "How end-to-end encryption locks your messages"
