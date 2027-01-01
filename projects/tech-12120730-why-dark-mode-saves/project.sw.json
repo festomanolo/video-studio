@@ -61,3 +61,14 @@
         "title": "Taa Imezimwa",
         "type": "bullets"
       }
+    },
+    {
+      "say": "Kwa hiyo dark mode, yenye weusi mwingi, inaweza kuokoa betri kwenye skrini hizi.",
+      "visual": {
+        "kicker": "DARK MODE",
+        "preset": "cubes",
+        "subtitle": "Kwenye skrini za OLED",
+        "title": "Madirisha Meusi Huokoa Betri",
+        "type": "scene3d"
+      }
+    },
