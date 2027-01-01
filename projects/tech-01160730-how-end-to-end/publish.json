@@ -1,6 +1,9 @@
 {
   "account": "owner",
   "coverMedia": {
+    "id": "b2cb981d-3c64-4f99-a192-8a6c03d4a451",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/sKjkUkHYGt.jpg"
+  },
   "nextAttempt": 0,
   "queuedAt": 1798788867.7709,
   "status": "pending"
