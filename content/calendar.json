@@ -3841,6 +3841,7 @@
       "channel": "tech",
       "date": "2027-01-17",
       "engine": "studio",
+      "error": null,
       "facts": "CRISPR is a gene-editing tool inspired by a natural defence that bacteria use to cut up invading viruses. In 2012, scientists Emmanuelle Charpentier and Jennifer Doudna showed how CRISPR-Cas9 could be guided to cut DNA at a chosen spot, like tiny molecular scissors. They won the Nobel Prize in Chemistry in 2020. In 2023, regulators in the United Kingdom and the United States approved the first CRISPR-based therapy, called Casgevy, for sickle cell disease. Scientists are still working to make gene editing safer, simpler and affordable for more people. Inspiring idea: nature often holds the blueprint for tomorrow's breakthroughs.",
       "format": "future",
       "hook": "Scientists borrowed a trick from bacteria to edit DNA like text.",
