@@ -3830,6 +3830,7 @@
       "job": "j1a2d03249f2",
       "mode": "trend",
       "planned": true,
+      "project": "tech-01170730-quiz-recap-screens-lasers",
       "slot": "07:30",
       "status": "planned",
       "topic": "Quiz recap: screens, lasers and electric brakes"
