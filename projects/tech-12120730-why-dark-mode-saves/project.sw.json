@@ -125,3 +125,13 @@
         ],
         "title": "Inategemea",
         "type": "bullets"
+      }
+    },
+    {
+      "say": "Wakati mwingine wazo zuri ni kuzima tu. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Zima, Okoa Zaidi",
+        "type": "outro"
+      }
+    }
