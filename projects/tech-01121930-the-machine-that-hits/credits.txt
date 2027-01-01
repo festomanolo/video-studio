@@ -1,0 +1,6 @@
+image "Computer Circuit Board MOD 45153624" by Harland Quarrington (OGL v1.0, http://NationalArchives.gov.uk/doc/open-government-licence/version/1/) https://commons.wikimedia.org/wiki/File:Computer_Circuit_Board_MOD_45153624.jpg
+image "Semiconductor clean room" by Aileen Devlin/Jefferson Lab from Newport News, USA (Public domain) https://commons.wikimedia.org/wiki/File:Semiconductor_clean_room.jpg
+image "Striped mosaic glass lens-shaped dish fragment MET LC-1719439657" by unknown (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Striped_mosaic_glass_lens-shaped_dish_fragment_MET_LC-1719439657.jpg
+image "Laser Towards Milky Ways Centre" by ESO/Yuri Beletsky (ybialets at eso.org) (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Laser_Towards_Milky_Ways_Centre.jpg
+image "Microscopy Lab Tour at the Colorado School of Mines" by SparkFun Electronics from Boulder, USA (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Microscopy_Lab_Tour_at_the_Colorado_School_of_Mines.jpg
+image "Black smartphone in hand (Unsplash)" by Dennis Cortés cortes (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Black_smartphone_in_hand_(Unsplash).jpg
