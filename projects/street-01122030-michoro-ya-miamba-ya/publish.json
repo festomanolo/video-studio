@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "3fdc4f6f-778d-4093-9de2-b3200e54eba6",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/q27bRwW8zx.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798737929.125742,
+  "queuedAt": 1798737826.246426,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Zaidi ya mapango 150 yaliyofichwa Dodoma yana siri ya maelfu ya miaka.\n\nWawindaji wa kale, wafugaji na wakulima waliacha michoro hii kwenye miamba ya Kondoa Irangi. Mwaka 2006 ikawa urithi wa dunia wa UNESCO. Je, ungependa kwenda kuyaona au yaachwe tulivu?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#KondoaIrangi #historia #Tanzania #Dodoma #UNESCO\n\nCredits:\nmusic \"Egypt Detective Flute Orcherstra Piano Atmo Dark Thriller Strings Cinematic Music Surround.wav\" by szegvari (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/szegvari/sounds/609748\nimage \"Kondoa Irangi Rock Paintings (51507756351)\" by Nina R from Africa (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Kondoa_Irangi_Rock_Paintings_(51507756351).jpg\nimage \"Kondoa Irangi Rock Paintings (51508415609)\" by Nina R from Africa (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Kondoa_Irangi_Rock_Paintings_(51508415609).jpg\nimage \"Kondoa Irangi Rock Paintings (51506892707)\" by Nina R from Africa (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Kondoa_Irangi_Rock_Paintings_(51506892707).jpg\nimage \"John Eberhardt, Mary Leakey and Donald S. Fredrickson (from the IHM, number A016794)\" by Unknown authorUnknown author (Public domain) https://commons.wikimedia.org/wiki/File:John_Eberhardt,_Mary_Leakey_and_Donald_S._Fredrickson_(from_the_IHM,_number_A016794).jpg\nimage \"Kondoa Irangi Rock Paintings (51507958568)\" by Nina R from Africa (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Kondoa_Irangi_Rock_Paintings_(51507958568).jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-12T17:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "20:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmybu4cpd0008tlxqr70axdzy"
+        }
+      ],
+      "scheduledAt": 1798737929.12571,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}

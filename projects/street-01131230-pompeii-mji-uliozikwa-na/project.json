@@ -1,0 +1,610 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01131230-pompeii-mji-uliozikwa-na",
+  "mode": "trend",
+  "music": {
+    "query": "id:0fe24229-118d-4e24-8c46-97f2c0841756",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Volkano ilizika mji mzima chini ya majivu mazito.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.75,
+              0
+            ],
+            "face": "right",
+            "id": "r",
+            "look": "roman",
+            "mood": "scared"
+          }
+        ],
+        "era": "ancient",
+        "label": "Pompeii, Italia",
+        "props": [
+          {
+            "at": [
+              0.45,
+              -0.5
+            ],
+            "kind": "statue"
+          },
+          {
+            "at": [
+              -1.15,
+              -1.5
+            ],
+            "kind": "column"
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "statue",
+            "shake": true
+          },
+          {
+            "cam": "extreme",
+            "cue": "majivu",
+            "focus": "r"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Turudi nyuma, mwaka sabini na tisa. Mlima Vesuvius ukalipuka karibu na Naples ya leo.",
+      "visual": {
+        "era": "ancient",
+        "label": "Pompeii, Italia · 79 BK",
+        "photo": {
+          "caption": "Picha: Magofu ya Pompeii na Mlima Vesuvius",
+          "commons": "File:Ruins of Pompeii with the Vesuvius.jpg",
+          "cue": "Vesuvius"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -1.2
+            ],
+            "kind": "fire"
+          }
+        ],
+        "set": "city",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "wide",
+            "cue": "Vesuvius",
+            "shake": true
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Majivu na mawe mepesi yakafunika Pompeii, na mji jirani wa Herculaneum nao ukazikwa.",
+      "visual": {
+        "cast": [
+          {
+            "act": "run",
+            "at": [
+              -0.7,
+              0
+            ],
+            "id": "w1",
+            "look": "woman",
+            "mood": "scared",
+            "to": [
+              -1.1,
+              0.4
+            ]
+          },
+          {
+            "act": "run",
+            "at": [
+              0.65,
+              0
+            ],
+            "id": "m1",
+            "look": "roman",
+            "mood": "scared",
+            "to": [
+              1.05,
+              0.3
+            ]
+          }
+        ],
+        "crowd": {
+          "act": "run",
+          "count": 28,
+          "mood": "scared"
+        },
+        "era": "ancient",
+        "label": "Pompeii na Herculaneum",
+        "photo": {
+          "caption": "Picha: Magofu ya mji wa Herculaneum",
+          "commons": "File:Herculaneum's ruins - panoramio.jpg",
+          "cue": "Herculaneum"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -1.6
+            ],
+            "kind": "column"
+          }
+        ],
+        "set": "temple",
+        "shots": [
+          {
+            "cam": "establish",
+            "shake": true
+          },
+          {
+            "cam": "close",
+            "cue": "Herculaneum",
+            "focus": "m1"
+          }
+        ],
+        "time": "grey",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Tarehe kamili inabishaniwa na wanahistoria. Zamani walisema Agosti ishirini na nne, ushahidi mpya unaonyesha Oktoba.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.65,
+              0
+            ],
+            "face": "s2",
+            "hold": "scroll",
+            "id": "s1",
+            "look": "scholar"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "s1",
+            "hold": "book",
+            "id": "s2",
+            "look": "scientist"
+          }
+        ],
+        "era": "modern",
+        "label": "Agosti au Oktoba?",
+        "photo": {
+          "caption": "Mchoro: Siku ya mwisho ya Pompeii, 1833",
+          "commons": "File:Karl Brullov - The Last Day of Pompeii - Google Art Project.jpg",
+          "cue": "wanahistoria"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "medium"
+          },
+          {
+            "cam": "close",
+            "cue": "Agosti",
+            "focus": "s1"
+          },
+          {
+            "cam": "push",
+            "cue": "Oktoba",
+            "focus": "s2"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo tunapopata ushahidi wa kweli. Mwandishi Pliny Mdogo alitazama mlipuko ng'ambo ya ghuba.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              0,
+              0
+            ],
+            "face": "away",
+            "hold": "scroll",
+            "id": "p",
+            "look": "senator",
+            "mood": "scared"
+          }
+        ],
+        "era": "ancient",
+        "label": "Pliny Mdogo",
+        "props": [
+          {
+            "at": [
+              -1.4,
+              -2.5
+            ],
+            "kind": "ship"
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "over",
+            "focus": "p"
+          },
+          {
+            "cam": "push",
+            "cue": "Pliny",
+            "focus": "p"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon",
+        "weather": "ash"
+      }
+    },
+    {
+      "say": "Aliandika barua mbili kuhusu tukio hilo. Mjomba wake, Pliny Mkubwa, alifariki akijaribu kuokoa watu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.4,
+              0
+            ],
+            "face": "right",
+            "id": "u",
+            "look": "captain",
+            "mood": "sad"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.75,
+              0.1
+            ],
+            "face": "u",
+            "hold": "lantern",
+            "id": "sa",
+            "look": "sailor",
+            "mood": "scared"
+          }
+        ],
+        "era": "ancient",
+        "label": "Barua mbili · Pliny Mkubwa",
+        "props": [
+          {
+            "at": [
+              0.1,
+              -0.6
+            ],
+            "kind": "letter"
+          },
+          {
+            "at": [
+              0,
+              -2.2
+            ],
+            "kind": "ship"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "letter"
+          },
+          {
+            "cam": "pull",
+            "cue": "Mjomba",
+            "focus": "u"
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Baada ya kimya kirefu chini ya ardhi, uchimbaji wa mpangilio ulianza mwaka 1748.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.7,
+              0
+            ],
+            "hold": "hammer",
+            "id": "w",
+            "look": "worker"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.75,
+              0
+            ],
+            "face": "w",
+            "hold": "map",
+            "id": "e",
+            "look": "gentleman"
+          }
+        ],
+        "crowd": {
+          "act": "work",
+          "count": 16,
+          "look": "worker"
+        },
+        "era": "modern",
+        "label": "Uchimbaji, 1748",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "kind": "crate"
+          },
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "kind": "pot",
+            "y": 0.75
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "w"
+          },
+          {
+            "cam": "insert",
+            "cue": "1748",
+            "focus": "pot"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mwaka 1863, Giuseppe Fiorelli alimwaga jasi kwenye nafasi tupu zilizoachwa na miili kwenye majivu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              0,
+              0
+            ],
+            "id": "f",
+            "look": "scholar",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Giuseppe Fiorelli, 1863",
+        "photo": {
+          "caption": "Picha: Mwanaakiolojia Giuseppe Fiorelli",
+          "commons": "File:Giuseppe Fiorelli.jpg",
+          "cue": "Fiorelli"
+        },
+        "props": [
+          {
+            "at": [
+              0.65,
+              -0.7
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.65,
+              -0.7
+            ],
+            "kind": "pot",
+            "y": 0.85
+          },
+          {
+            "at": [
+              -0.8,
+              -0.7
+            ],
+            "kind": "books"
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "f"
+          },
+          {
+            "cam": "close",
+            "cue": "jasi",
+            "focus": "f"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Hivyo ndivyo maumbo maarufu ya jasi yalivyozaliwa. Leo, Pompeii ni Urithi wa Dunia wa UNESCO.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.6,
+              0
+            ],
+            "id": "t",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "wave",
+            "at": [
+              0.7,
+              0
+            ],
+            "id": "m",
+            "look": "woman",
+            "mood": "happy"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 20,
+          "mood": "happy"
+        },
+        "era": "modern",
+        "label": "Urithi wa Dunia · UNESCO",
+        "props": [
+          {
+            "at": [
+              0,
+              -1.4
+            ],
+            "kind": "column"
+          },
+          {
+            "at": [
+              -1.2,
+              -1.1
+            ],
+            "kind": "statue"
+          }
+        ],
+        "set": "temple",
+        "shots": [
+          {
+            "cam": "orbit",
+            "focus": "t"
+          },
+          {
+            "cam": "crane",
+            "cue": "UNESCO"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Kama majivu yasingeanguka, Pompeii ingekumbukwa au ingesahaulika? Andika hapa chini, kisha nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "do": {
+              "s": "wave"
+            },
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mwaka 79 BK, Mlima Vesuvius ulilipuka na kuuzika mji wa Pompeii na Herculaneum chini ya majivu.\nZaidi ya karne baadaye, uchimbaji ukafichua siri kubwa.\nKama majivu yasingeanguka, Pompeii ingekumbukwa au ingesahaulika kabisa?",
+    "hashtags": [
+      "#historia",
+      "#Tanzania",
+      "#Pompeii",
+      "#Vesuvius",
+      "#simulizi"
+    ],
+    "hook": "Volkano ilizika mji mzima wa Kirumi, lakini majivu yake ndiyo yaliyoudumisha hadi leo.",
+    "ytDescription": "Mwaka 79 BK, Mlima Vesuvius ulilipuka na kuuzika Pompeii na Herculaneum nchini Italia, huku Pliny Mdogo akishuhudia kutoka ng'ambo ya ghuba. Tazama simulizi nyingine za historia ya dunia kwenye chaneli yetu.",
+    "ytTags": [
+      "pompeii",
+      "mlima vesuvius",
+      "herculaneum",
+      "historia ya dunia",
+      "pliny mdogo",
+      "giuseppe fiorelli",
+      "kiswahili",
+      "siri za dunia"
+    ],
+    "ytTitle": "Pompeii: Mji Uliozikwa na Volkano na Kufichuliwa Baada ya Karne"
+  },
+  "style": "editorial",
+  "theme": "charcoal",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street"
+  }
+}
