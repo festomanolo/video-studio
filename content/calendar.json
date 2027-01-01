@@ -3822,6 +3822,7 @@
       "channel": "tech",
       "date": "2027-01-17",
       "engine": "studio",
+      "error": null,
       "facts": "Five multiple-choice questions, each with three distinct options and exactly one correct answer, and all five answers different. Q1: Which two subpixel colours mix on your phone screen to look yellow? Options: red and green (correct), blue and purple, orange and white. Q2: What metal is blasted with lasers inside ASML machines to print modern chips? Options: tin (correct), iron, silver. Q3: How many raised dots are in one Braille cell? Options: six (correct), twelve, twenty. Q4: What does an electric car's motor act as during regenerative braking? Options: a generator (correct), a heater, a loudspeaker. Q5: Which NASA mathematician did John Glenn ask to check the computer's orbit numbers in 1962? Options: Katherine Johnson (correct), Ada Lovelace, Grace Hopper.",
       "format": "quiz recap",
       "hook": "Five questions from this week's tech magic. How many can you get?",
