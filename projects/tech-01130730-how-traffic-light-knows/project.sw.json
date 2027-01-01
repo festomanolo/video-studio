@@ -1,0 +1,179 @@
+{
+  "caption": "The road under your tyres is quietly watching for your car. #trafficlights #inductiveloop #everydaytech #howitworks",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01130730-how-traffic-light-knows-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "light tech ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Barabara chini ya matairi yako inasubiri kimya kimya kuona gari lako.",
+      "visual": {
+        "bgQuery": "traffic light intersection",
+        "kicker": "IMEFICHWA BARABARANI",
+        "title": "Taa za Trafiki Zinavyokutambua",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Njia panda nyingi huficha koili moja ya waya kwenye michoro midogo, inaitwa inductive loop.",
+      "visual": {
+        "bgQuery": "asphalt road surface",
+        "label": "koili moja ya waya chini ya barabara",
+        "sub": "inaitwa inductive loop",
+        "type": "stat",
+        "value": "1"
+      }
+    },
+    {
+      "say": "Fikiria kifaa cha kutafuta chuma. Umeme hupita kwenye koili hiyo na kutengeneza uwanja wa sumaku.",
+      "visual": {
+        "bgQuery": "metal detector",
+        "items": [
+          {
+            "cue": "chuma",
+            "icon": "🔍",
+            "text": "Kama kifaa cha kutafuta chuma"
+          },
+          {
+            "cue": "Umeme",
+            "icon": "⚡",
+            "text": "Umeme hupita kwenye koili"
+          },
+          {
+            "cue": "sumaku",
+            "icon": "🧲",
+            "text": "Hutengeneza uwanja wa sumaku"
+          }
+        ],
+        "title": "Kifaa cha Chuma Kisichoonekana",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Inakaa kimya hadi chombo chenye chuma kingi kinapopita juu ya mistari hiyo ya barabara.",
+      "visual": {
+        "bgQuery": "car stopping intersection",
+        "kicker": "UWANJA USIOONEKANA",
+        "preset": "orbit",
+        "subtitle": "Gari moja linabadilisha kila kitu juu ya koili",
+        "title": "Inasubiri Chuma",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Chuma cha gari lako huvuruga uwanja huo wa sumaku na kubadili tabia ya umeme wa koili.",
+      "visual": {
+        "bgQuery": "car tire asphalt",
+        "nodes": [
+          {
+            "cue": "Chuma",
+            "id": "car",
+            "label": "Chuma cha Gari",
+            "sub": "hupita juu ya koili"
+          },
+          {
+            "cue": "sumaku",
+            "id": "field",
+            "label": "Uwanja wa Sumaku",
+            "sub": "hubadilika mara moja"
+          },
+          {
+            "cue": "umeme",
+            "id": "coil",
+            "label": "Tabia ya Koili",
+            "sub": "umeme hubadilika"
+          }
+        ],
+        "title": "Koili Inavyokuhisi",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Mabadiliko hayo yanaposikika na kisanduku cha udhibiti pembeni, kinaiambia taa kuwa unasubiri.",
+      "visual": {
+        "bgQuery": "traffic signal box",
+        "nodes": [
+          {
+            "cue": "Mabadiliko",
+            "id": "shift",
+            "label": "Mabadiliko",
+            "sub": "kutoka kwenye koili"
+          },
+          {
+            "cue": "kisanduku",
+            "id": "box",
+            "label": "Kisanduku cha Udhibiti",
+            "sub": "pembeni ya barabara"
+          },
+          {
+            "cue": "taa",
+            "id": "light",
+            "label": "Taa ya Trafiki",
+            "sub": "gari linasubiri"
+          }
+        ],
+        "title": "Kutoka Barabarani Hadi Taa ya Kijani",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Ndiyo maana baiskeli ndogo zenye chuma kidogo wakati mwingine haziwezi kuamsha koili za zamani.",
+      "visual": {
+        "bgQuery": "bicycle city street",
+        "items": [
+          {
+            "cue": "baiskeli",
+            "icon": "🚲",
+            "text": "Baiskeli ndogo ni nyepesi"
+          },
+          {
+            "cue": "chuma",
+            "icon": "🔍",
+            "text": "Zina chuma kidogo sana"
+          },
+          {
+            "cue": "zamani",
+            "icon": "⚠️",
+            "text": "Koili za zamani zinaweza kuzikosa"
+          }
+        ],
+        "title": "Kwa Nini Baiskeli Haziwashi Taa",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kila taa ya kijani inakumbuka kuwa upo. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "green traffic light",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Kila Taa ya Kijani Inakuona",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Chini ya lami kuna koili ya waya na uwanja wa sumaku usioonekana.\nChuma cha gari lako kinapopita juu yake, kisanduku cha pembeni kinaiambia taa kuwa unasubiri.\nUmewahi kukwama kwenye taa nyekundu ukiwa na baiskeli?",
+    "hashtags": [
+      "#taazatrafiki",
+      "#inductiveloop",
+      "#teknolojia",
+      "#inavyofanyakazi",
+      "#uhandisi"
+    ],
+    "hook": "Barabara chini ya matairi yako inasubiri kuona gari lako. Inajuaje kuwa umefika?"
+  },
+  "style": "tech",
+  "theme": "blueprint",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
