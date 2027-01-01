@@ -108,3 +108,4 @@
 
 ## 2027-01-01 13:02
 - **needs a human**: the supervisor got no report from agy, see /Volumes/MacX/projects/video-studio/.cache/supervisor/1798797603.log
+
