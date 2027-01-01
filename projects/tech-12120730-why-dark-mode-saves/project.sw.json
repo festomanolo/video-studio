@@ -104,3 +104,13 @@
           {
             "cue": "kidogo",
             "text": "Dark mode inaokoa kidogo"
+          }
+        ],
+        "title": "Taa Kubwa Haizimi",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Unachookoa kinategemea mwangaza wa skrini, na kiasi cha skrini kilicho cheusi.",
+      "visual": {
+        "items": [
