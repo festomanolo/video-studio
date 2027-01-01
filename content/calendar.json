@@ -4412,7 +4412,7 @@
       "slot": "12:30",
       "status": "making",
       "topic": "Meli ya kivita ya Vasa iliyozama mwanzo",
-      "topic": "Meli ya kivita ya Vasa iliyozama mwanzo"
+      "tries": 1
     },
     {
       "channel": "street",
