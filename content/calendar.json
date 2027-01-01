@@ -3780,6 +3780,7 @@
       "topic": "How fast light races around the Earth"
     },
     {
+      "authFails": null,
       "channel": "tech",
       "date": "2027-01-16",
       "engine": "studio",
