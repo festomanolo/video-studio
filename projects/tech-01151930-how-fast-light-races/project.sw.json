@@ -1,0 +1,164 @@
+{
+  "caption": "In one second, light circles Earth seven and a half times. Yet a signal from Mars still takes minutes. #speedoflight #spacefacts #everydaytech #fiberoptics #science",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01151930-how-fast-light-races-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient space synth calm",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Kwa sekunde moja tu, mwanga unaweza kuizunguka dunia mara saba na nusu.",
+      "visual": {
+        "bgQuery": "earth from space",
+        "kicker": "KASI YA MWANGA",
+        "subtitle": "Kwa sekunde moja tu",
+        "title": "Mizunguko 7.5 Ya Dunia",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Mwanga na mawimbi ya redio husafiri angani karibu kilomita laki mbili tisini na tisa elfu na mia saba tisini na mbili kwa sekunde.",
+      "visual": {
+        "bgQuery": "deep space stars",
+        "label": "kilomita kwa sekunde",
+        "sub": "Mwanga na mawimbi ya redio angani",
+        "type": "stat",
+        "value": "299,792"
+      }
+    },
+    {
+      "say": "Dunia yetu ina mzingo wa karibu kilomita arobaini elfu na sabini na tano kwenye ikweta, lakini mwanga huifupisha.",
+      "visual": {
+        "bgQuery": "planet earth horizon",
+        "nodes": [
+          {
+            "cue": "mzingo",
+            "id": "earth",
+            "label": "Mzingo Wa Dunia",
+            "sub": "kilomita 40,075"
+          },
+          {
+            "cue": "ikweta",
+            "id": "light",
+            "label": "Kasi Ya Mwanga",
+            "sub": "kilomita 299,792 kwa sekunde"
+          },
+          {
+            "cue": "huifupisha",
+            "id": "loops",
+            "label": "Kwa Sekunde Moja",
+            "sub": "mizunguko 7.5"
+          }
+        ],
+        "title": "Sekunde Moja Inatosha",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kabla sekunde moja haijaisha, mwanga umeshaizunguka dunia nzima karibu mara saba na nusu.",
+      "visual": {
+        "kicker": "KWA SEKUNDE MOJA",
+        "preset": "globe",
+        "subtitle": "Kasi ya mwanga kwenye ikweta",
+        "title": "Mizunguko Saba Na Nusu",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Ndani ya kebo za kioo, mwanga hupungua kasi, kama kukimbia ndani ya maji mafupi badala ya hewa.",
+      "visual": {
+        "bgQuery": "fiber optic cables",
+        "items": [
+          {
+            "cue": "kebo",
+            "icon": "🔌",
+            "text": "Kebo za kioo za intaneti"
+          },
+          {
+            "cue": "hupungua",
+            "icon": "🐢",
+            "text": "Mwanga hupungua kasi"
+          },
+          {
+            "cue": "maji",
+            "icon": "💧",
+            "text": "Kama kukimbia kwenye maji mafupi"
+          }
+        ],
+        "title": "Kwa Nini Kioo Hupunguza Mwanga",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Hata hivyo, unasafiri karibu kilomita laki mbili kwa sekunde, video call za mabara mengine zikihisi kama papo hapo.",
+      "visual": {
+        "bgQuery": "video call phone",
+        "label": "kilomita kwa sekunde",
+        "sub": "Ndani ya kebo za kioo za intaneti",
+        "type": "stat",
+        "value": "200,000"
+      }
+    },
+    {
+      "say": "Lakini anga ni kubwa mno kiasi kwamba mawimbi ya redio kutoka Mars huchukua dakika kadhaa.",
+      "visual": {
+        "bgQuery": "mars red planet",
+        "nodes": [
+          {
+            "cue": "anga",
+            "id": "mars",
+            "label": "Mars",
+            "sub": "inatuma mawimbi"
+          },
+          {
+            "cue": "redio",
+            "id": "wave",
+            "label": "Mawimbi Ya Redio",
+            "sub": "kasi ya mwanga"
+          },
+          {
+            "cue": "dakika",
+            "id": "earth",
+            "label": "Dunia",
+            "sub": "yanafika dakika kadhaa baadaye"
+          }
+        ],
+        "title": "Haraka Hapa, Polepole Angani",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Mwanga unaonyesha jinsi ulimwengu ulivyo mkubwa sana. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "night sky stars",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Ulimwengu Ni Mkubwa Mno",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Angani mwanga husafiri karibu kilomita 299,792 kila sekunde.\nNdani ya kebo za kioo hupungua kasi kama kukimbia kwenye maji mafupi, lakini video call zako bado zinahisi kama papo hapo.\nHii inakufanya uione dunia ndogo sana au anga kubwa sana?",
+    "hashtags": [
+      "#kasiyamwanga",
+      "#teknolojia",
+      "#sayansi",
+      "#anga",
+      "#intaneti"
+    ],
+    "hook": "Kwa sekunde moja, mwanga unaizunguka dunia mara saba na nusu. Mbona Mars bado inachukua dakika?"
+  },
+  "style": "cinematic",
+  "theme": "aurora",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}

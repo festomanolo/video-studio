@@ -1,0 +1,303 @@
+{
+  "caption": "In one second, light circles Earth seven and a half times. Yet a signal from Mars still takes minutes. #speedoflight #spacefacts #everydaytech #fiberoptics #science",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01151930-how-fast-light-races",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient space synth calm",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "In one second, a flash of light could circle Earth seven and a half times.",
+      "visual": {
+        "bgQuery": "earth from space",
+        "kicker": "SPEED OF LIGHT",
+        "subtitle": "In a single second",
+        "title": "7.5 Trips Around Earth",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Light and radio waves race through empty space at roughly 299,792 kilometres every second.",
+      "visual": {
+        "bgQuery": "deep space stars",
+        "label": "kilometres per second",
+        "sub": "Light and radio waves in empty space",
+        "type": "stat",
+        "value": "299,792"
+      }
+    },
+    {
+      "say": "Our planet measures about 40,075 kilometres around its equator, yet light shrinks that distance.",
+      "visual": {
+        "bgQuery": "planet earth horizon",
+        "nodes": [
+          {
+            "cue": "equator",
+            "id": "earth",
+            "label": "Earth Equator",
+            "sub": "40,075 kilometres"
+          },
+          {
+            "cue": "light",
+            "id": "light",
+            "label": "Light Speed",
+            "sub": "299,792 km per second"
+          },
+          {
+            "cue": "distance",
+            "id": "loops",
+            "label": "In One Second",
+            "sub": "7.5 trips around"
+          }
+        ],
+        "title": "How One Second Fits",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Before one second even ends, light loops Earth roughly seven and a half times.",
+      "visual": {
+        "kicker": "IN ONE SECOND",
+        "preset": "globe",
+        "subtitle": "Empty space speed around the equator",
+        "title": "Seven and a Half Loops",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Inside glass fibre cables, light slows down, like running through shallow water instead of air.",
+      "visual": {
+        "bgQuery": "fiber optic cables",
+        "items": [
+          {
+            "cue": "glass",
+            "icon": "🔌",
+            "text": "Glass fibre-optic cables"
+          },
+          {
+            "cue": "slows",
+            "icon": "🐢",
+            "text": "Light slows down inside"
+          },
+          {
+            "cue": "water",
+            "icon": "💧",
+            "text": "Like running in shallow water"
+          }
+        ],
+        "title": "Why Glass Slows Light",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Still, it moves at about 200,000 kilometres per second, making distant video calls feel instant.",
+      "visual": {
+        "bgQuery": "video call phone",
+        "label": "kilometres per second",
+        "sub": "Inside glass fibre-optic cables",
+        "type": "stat",
+        "value": "200,000"
+      }
+    },
+    {
+      "say": "Yet space is so vast that a radio signal from Mars takes several minutes.",
+      "visual": {
+        "bgQuery": "mars red planet",
+        "nodes": [
+          {
+            "cue": "space",
+            "id": "mars",
+            "label": "Mars",
+            "sub": "sends radio signal"
+          },
+          {
+            "cue": "radio",
+            "id": "wave",
+            "label": "Radio Signal",
+            "sub": "travels at light speed"
+          },
+          {
+            "cue": "minutes",
+            "id": "earth",
+            "label": "Earth",
+            "sub": "arrives minutes later"
+          }
+        ],
+        "title": "Fast Here, Slow in Space",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Light proves how huge the universe is. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "night sky stars",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Still Vast Beyond Measure",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Through empty space, light races at about 299,792 km every second.\nInside glass fibre cables, it slows down like running through shallow water, yet your video calls still feel instant.\nDoes that make our planet feel tiny, or space feel impossibly huge?",
+    "card": {
+      "bottom": "Even the fastest thing in nature shows how huge space is.",
+      "top": "In one second, light circles Earth 7.5 times"
+    },
+    "hashtags": [
+      "#speedoflight",
+      "#fiberoptics",
+      "#mars",
+      "#everydaytech",
+      "#spacefacts"
+    ],
+    "hook": "In one second, light circles Earth 7.5 times. So why does Mars still take minutes?",
+    "ytDescription": "Light moves at about 299,792 kilometres per second in empty space, enough for roughly seven and a half trips around Earth's equator every second. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "speed of light",
+      "light around Earth",
+      "fiber optic cables",
+      "Mars radio signal",
+      "space scale",
+      "everyday tech"
+    ],
+    "ytTitle": "How Fast Light Races Around Earth in Just One Second"
+  },
+  "style": "cinematic",
+  "theme": "aurora",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Kwa sekunde moja tu, mwanga unaweza kuizunguka dunia mara saba na nusu.",
+          "visual": {
+            "kicker": "KASI YA MWANGA",
+            "subtitle": "Kwa sekunde moja tu",
+            "title": "Mizunguko 7.5 Ya Dunia"
+          }
+        },
+        {
+          "say": "Mwanga na mawimbi ya redio husafiri angani karibu kilomita laki mbili tisini na tisa elfu na mia saba tisini na mbili kwa sekunde.",
+          "visual": {
+            "label": "kilomita kwa sekunde",
+            "sub": "Mwanga na mawimbi ya redio angani"
+          }
+        },
+        {
+          "say": "Dunia yetu ina mzingo wa karibu kilomita arobaini elfu na sabini na tano kwenye ikweta, lakini mwanga huifupisha.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "mzingo",
+                "id": "earth",
+                "label": "Mzingo Wa Dunia",
+                "sub": "kilomita 40,075"
+              },
+              {
+                "cue": "ikweta",
+                "id": "light",
+                "label": "Kasi Ya Mwanga",
+                "sub": "kilomita 299,792 kwa sekunde"
+              },
+              {
+                "cue": "huifupisha",
+                "id": "loops",
+                "label": "Kwa Sekunde Moja",
+                "sub": "mizunguko 7.5"
+              }
+            ],
+            "title": "Sekunde Moja Inatosha"
+          }
+        },
+        {
+          "say": "Kabla sekunde moja haijaisha, mwanga umeshaizunguka dunia nzima karibu mara saba na nusu.",
+          "visual": {
+            "kicker": "KWA SEKUNDE MOJA",
+            "subtitle": "Kasi ya mwanga kwenye ikweta",
+            "title": "Mizunguko Saba Na Nusu"
+          }
+        },
+        {
+          "say": "Ndani ya kebo za kioo, mwanga hupungua kasi, kama kukimbia ndani ya maji mafupi badala ya hewa.",
+          "visual": {
+            "items": [
+              {
+                "cue": "kebo",
+                "icon": "🔌",
+                "text": "Kebo za kioo za intaneti"
+              },
+              {
+                "cue": "hupungua",
+                "icon": "🐢",
+                "text": "Mwanga hupungua kasi"
+              },
+              {
+                "cue": "maji",
+                "icon": "💧",
+                "text": "Kama kukimbia kwenye maji mafupi"
+              }
+            ],
+            "title": "Kwa Nini Kioo Hupunguza Mwanga"
+          }
+        },
+        {
+          "say": "Hata hivyo, unasafiri karibu kilomita laki mbili kwa sekunde, video call za mabara mengine zikihisi kama papo hapo.",
+          "visual": {
+            "label": "kilomita kwa sekunde",
+            "sub": "Ndani ya kebo za kioo za intaneti"
+          }
+        },
+        {
+          "say": "Lakini anga ni kubwa mno kiasi kwamba mawimbi ya redio kutoka Mars huchukua dakika kadhaa.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "anga",
+                "id": "mars",
+                "label": "Mars",
+                "sub": "inatuma mawimbi"
+              },
+              {
+                "cue": "redio",
+                "id": "wave",
+                "label": "Mawimbi Ya Redio",
+                "sub": "kasi ya mwanga"
+              },
+              {
+                "cue": "dakika",
+                "id": "earth",
+                "label": "Dunia",
+                "sub": "yanafika dakika kadhaa baadaye"
+              }
+            ],
+            "title": "Haraka Hapa, Polepole Angani"
+          }
+        },
+        {
+          "say": "Mwanga unaonyesha jinsi ulimwengu ulivyo mkubwa sana. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Ulimwengu Ni Mkubwa Mno"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Angani mwanga husafiri karibu kilomita 299,792 kila sekunde.\nNdani ya kebo za kioo hupungua kasi kama kukimbia kwenye maji mafupi, lakini video call zako bado zinahisi kama papo hapo.\nHii inakufanya uione dunia ndogo sana au anga kubwa sana?",
+        "hashtags": [
+          "#kasiyamwanga",
+          "#teknolojia",
+          "#sayansi",
+          "#anga",
+          "#intaneti"
+        ],
+        "hook": "Kwa sekunde moja, mwanga unaizunguka dunia mara saba na nusu. Mbona Mars bado inachukua dakika?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}

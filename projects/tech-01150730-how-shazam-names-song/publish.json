@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "2bb60346-6914-4d96-a877-ac449b3703b4",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/wVGOAf9Eji.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "3c84ee38-eda4-4251-a064-8e4725136a4c",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/djlH6TBqQO.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798775753.847422,
+  "queuedAt": 1798775703.450489,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "Shazam ignores most of the song, and that is why it works. Here is the trick.\n\nIt turns a clip into a map of loud peaks, like stars in a night sky. Pairs of bright peaks cut straight through chatter and clinking cups. What is the loudest place you have ever tried to Shazam a song?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#shazam #audiofingerprint #howitworks #techhistory #EverydayTechMagic\n\nCredits:\nimage \"Music Café celebrates its 10th anniversary (6074008)\" by U.S. Army USAG-V by Laura Kreider (Public domain) https://commons.wikimedia.org/wiki/File:Music_Caf%C3%A9_celebrates_its_10th_anniversary_(6074008).jpg\nimage \"PSM V19 D200 Hearing tube with screen sound amplifier\" by Unknown authorUnknown author (Public domain) https://commons.wikimedia.org/wiki/File:PSM_V19_D200_Hearing_tube_with_screen_sound_amplifier.jpg\nimage \"Van Gogh - Starry Night - Google Art Project\" by Vincent van Gogh (Public domain) https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg\nimage \"Network switches arranged in a server rack with visible LED lights indicating connection status and power levels\" by Shixart1985 (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Network_switches_arranged_in_a_server_rack_with_visible_LED_lights_indicating_connection_status_and_power_levels.jpg\nimage \"Woman listening music on her smartphone (50810304846)\" by Vu Hoang (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Woman_listening_music_on_her_smartphone_(50810304846).jpg",
+      "channel": "_festomanolo",
+      "date": "2027-01-15T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmycgn2aa000otlxqzc6f88ox"
+        }
+      ],
+      "scheduledAt": 1798775753.84688,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
