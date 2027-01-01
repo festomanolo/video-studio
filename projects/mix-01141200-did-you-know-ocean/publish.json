@@ -1,0 +1,120 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "e3f22735-e82f-4887-abb8-09d2f49bf44c",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/bxB23kuccu.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "a9191e84-31b5-4850-93aa-997eb7407583",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/7W8ZfnvdsX.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798730803.714675,
+  "queuedAt": 1798730738.250338,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "The Pacific Ocean is so wide that five Moons could sit side by side across it.\n\nBetween Colombia and the Malay Peninsula, the Pacific runs about 19,800 kilometres wide. In Challenger Deep, Mount Everest would still sit more than two kilometres underwater, and sound travels more than four times faster in water than in air. Which of these three ocean facts feels most impossible to picture?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#oceanfacts #pacificocean #marianatrench #didyouknow #sciencefacts\n\nCredits:\nmusic \"Calm Ocean Breeze Simulation\" by ALLANZ10D (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/ALLANZ10D/sounds/235428",
+      "channel": "florah_vista",
+      "date": "2027-01-14T09:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "12:00 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmybpvmbl0004tlxq04sn2d7w"
+        }
+      ],
+      "scheduledAt": 1798730803.299003,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "From the Pacific Ocean holding five Moons side by side to Challenger Deep hiding Mount Everest more than two kilometres underwater, ocean scale breaks our everyday instincts. Follow for more surprising facts and Hidden History mini documentaries.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#oceanfacts #pacificocean #marianatrench #didyouknow #sciencefacts #Shorts\n\nCredits:\nmusic \"Calm Ocean Breeze Simulation\" by ALLANZ10D (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/ALLANZ10D/sounds/235428",
+      "channel": "@the-templars",
+      "date": "2027-01-14T09:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "12:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmybpvmog0005tlxqu1wk1q8k"
+        }
+      ],
+      "scheduledAt": 1798730803.714612,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "ocean facts",
+            "value": "ocean facts"
+          },
+          {
+            "label": "pacific ocean",
+            "value": "pacific ocean"
+          },
+          {
+            "label": "challenger deep",
+            "value": "challenger deep"
+          },
+          {
+            "label": "mariana trench",
+            "value": "mariana trench"
+          },
+          {
+            "label": "speed of sound in water",
+            "value": "speed of sound in water"
+          },
+          {
+            "label": "did you know",
+            "value": "did you know"
+          },
+          {
+            "label": "science facts",
+            "value": "science facts"
+          },
+          {
+            "label": "deep sea",
+            "value": "deep sea"
+          },
+          {
+            "label": "oceanfacts",
+            "value": "oceanfacts"
+          },
+          {
+            "label": "pacificocean",
+            "value": "pacificocean"
+          },
+          {
+            "label": "marianatrench",
+            "value": "marianatrench"
+          },
+          {
+            "label": "didyouknow",
+            "value": "didyouknow"
+          },
+          {
+            "label": "sciencefacts",
+            "value": "sciencefacts"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "3 Ocean Facts That Sound Completely Impossible #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}

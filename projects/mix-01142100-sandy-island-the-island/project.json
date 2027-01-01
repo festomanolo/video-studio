@@ -1,0 +1,658 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "Sandy Island appeared on maps for more than a century, traced back to an 1876 ship report. Even after French mapmakers removed it in 1974, old digital files carried it onto Google Earth. How many mistakes survive simply because nobody goes to check? #sandyisland #coralsea #googleearth #cartography #hiddenhistory",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01142100-sandy-island-the-island",
+  "mode": "trend",
+  "music": {
+    "query": "mysterious ocean ambient",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "In 2012, scientists sailed to an island on the map and found only ocean.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "hold": "telescope",
+            "id": "sci1",
+            "look": "scientist",
+            "mood": "scared"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "sci1",
+            "hold": "scroll",
+            "id": "sci2",
+            "look": "scientist",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "Coral Sea, 2012",
+        "props": [
+          {
+            "at": [
+              0.1,
+              -0.75
+            ],
+            "id": "map",
+            "kind": "map"
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "insert",
+            "cue": "island",
+            "focus": "map"
+          },
+          {
+            "cam": "close",
+            "cue": "ocean",
+            "do": {
+              "sci1": "think"
+            },
+            "focus": "sci1",
+            "shake": true
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "For more than a century, maps showed Sandy Island between Australia and New Caledonia.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "read",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "guide",
+            "hold": "book",
+            "id": "clerk",
+            "look": "scholar"
+          }
+        ],
+        "era": "modern",
+        "label": "Sandy Island",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "id": "tbl",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "id": "globe",
+            "kind": "globe",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "insert",
+            "cue": "Sandy",
+            "focus": "globe"
+          },
+          {
+            "cam": "medium",
+            "cue": "Australia",
+            "do": {
+              "guide": "talk"
+            },
+            "focus": "guide"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "So who put it there? An 1876 report from a whaling ship called Velocity.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "hold": "telescope",
+            "id": "cap",
+            "look": "captain",
+            "mood": "calm"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "cap",
+            "id": "sailor",
+            "look": "sailor",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Whaling Ship Velocity, 1876",
+        "props": [
+          {
+            "at": [
+              0,
+              -4.0
+            ],
+            "id": "ship",
+            "kind": "ship",
+            "size": 0.7
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "1876",
+            "do": {
+              "cap": "point"
+            },
+            "focus": "cap"
+          },
+          {
+            "cam": "low",
+            "cue": "Velocity",
+            "focus": "ship"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Nobody knows why. Many experts think they saw volcanic pumice or misread their position.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "hold": "telescope",
+            "id": "cap",
+            "look": "captain",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "cap",
+            "id": "mate",
+            "look": "sailor",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "Why They Reported Land",
+        "props": [
+          {
+            "at": [
+              0,
+              -1.6
+            ],
+            "id": "rock",
+            "kind": "rock",
+            "size": 0.8
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "cap"
+          },
+          {
+            "cam": "insert",
+            "cue": "volcanic",
+            "focus": "rock"
+          },
+          {
+            "cam": "close",
+            "cue": "misread",
+            "do": {
+              "mate": "think"
+            },
+            "focus": "mate"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Still, the report stuck. It spread onto British nautical charts and global databases.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "hold": "scroll",
+            "id": "doc",
+            "look": "scholar",
+            "mood": "calm"
+          },
+          {
+            "act": "give",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "doc",
+            "hold": "book",
+            "id": "worker",
+            "look": "worker"
+          }
+        ],
+        "era": "modern",
+        "label": "Copied Worldwide",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "id": "tbl",
+            "kind": "table"
+          },
+          {
+            "at": [
+              -0.3,
+              -0.8
+            ],
+            "id": "books",
+            "kind": "books",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.4,
+              -0.8
+            ],
+            "id": "map",
+            "kind": "map",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "British",
+            "focus": "map"
+          },
+          {
+            "cam": "push",
+            "cue": "databases",
+            "do": {
+              "doc": "point"
+            },
+            "focus": "doc"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Then in 1974, French mapmakers checked that patch of sea, found nothing, and erased it.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "id": "mapmaker",
+            "look": "gentleman",
+            "mood": "smug"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "mapmaker",
+            "id": "helper",
+            "look": "woman",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Removed in 1974",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "id": "tbl",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "id": "letter",
+            "kind": "letter",
+            "y": 0.85
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "close",
+            "cue": "nothing",
+            "do": {
+              "mapmaker": "talk"
+            },
+            "focus": "mapmaker"
+          },
+          {
+            "cam": "extreme",
+            "cue": "erased",
+            "do": {
+              "helper": "laugh"
+            },
+            "focus": "helper"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Why wasn't it gone? Old digital files carried it onto Google Earth and Google Maps.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "id": "eng",
+            "look": "worker",
+            "mood": "calm"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.7,
+              0.1
+            ],
+            "face": "eng",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "Google Earth & Maps",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "id": "tbl",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "id": "computer",
+            "kind": "computer",
+            "y": 0.85
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "digital",
+            "focus": "computer"
+          },
+          {
+            "cam": "close",
+            "cue": "Google",
+            "do": {
+              "guide": "scared"
+            },
+            "focus": "guide",
+            "shake": true
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "In November 2012, the Southern Surveyor found over 1,300 metres of water and no island.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "hold": "telescope",
+            "id": "sci1",
+            "look": "scientist",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "sci1",
+            "id": "cap",
+            "look": "captain",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Southern Surveyor, Nov 2012",
+        "props": [
+          {
+            "at": [
+              0.1,
+              -3.8
+            ],
+            "id": "ship",
+            "kind": "ship",
+            "size": 0.65
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "top"
+          },
+          {
+            "cam": "establish",
+            "cue": "Southern"
+          },
+          {
+            "cam": "close",
+            "cue": "1,300",
+            "do": {
+              "sci1": "talk"
+            },
+            "focus": "sci1"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Digital maps quickly erased it. How many mistakes survive simply because nobody goes to check?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.55,
+              0.2
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.7,
+              0.2
+            ],
+            "face": "guide",
+            "id": "visitor",
+            "look": "woman",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Hidden History",
+        "props": [
+          {
+            "at": [
+              0.1,
+              -1.0
+            ],
+            "id": "globe",
+            "kind": "globe",
+            "size": 0.9
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "medium",
+            "cue": "How",
+            "do": {
+              "guide": "point"
+            },
+            "focus": "guide"
+          },
+          {
+            "cam": "push",
+            "cue": "nobody",
+            "focus": "visitor",
+            "mood": {
+              "visitor": "scared"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Sandy Island appeared on maps for more than a century, traced back to an 1876 ship report.\nEven after French mapmakers removed it in 1974, old digital files carried it onto Google Earth.\nHow many mistakes survive simply because nobody goes to check?",
+    "hashtags": [
+      "#sandyisland",
+      "#coralsea",
+      "#googleearth",
+      "#cartography",
+      "#hiddenhistory"
+    ],
+    "hook": "Google Earth showed an island for years. In 2012, a research ship sailed right over it.",
+    "ytDescription": "For more than a century, Sandy Island appeared in the Coral Sea before scientists aboard the Southern Surveyor found over 1,300 metres of open water in 2012. Follow for more Hidden History.",
+    "ytTags": [
+      "sandy island",
+      "coral sea",
+      "google earth",
+      "google maps",
+      "phantom island",
+      "southern surveyor",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "Sandy Island: The Island That Disappeared From Google Earth"
+  },
+  "style": "editorial",
+  "theme": "ocean",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}

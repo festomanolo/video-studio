@@ -1,0 +1,674 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "The Pacific Ocean stretches about 19,800 kilometres across, deep enough to hide Mount Everest underwater, and sound races through it more than four times faster than in air. Which ocean fact sounds most impossible to you? #oceanfacts #pacificocean #marianatrench #didyouknow #sciencefacts",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01141200-did-you-know-ocean",
+  "mode": "trend",
+  "music": {
+    "query": "calm ocean ambient",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "The Pacific Ocean is wide enough to line up five Moons side by side.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.65,
+              0.2
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "guide",
+            "id": "explorer",
+            "look": "explorer",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "Five Moons Wide",
+        "props": [
+          {
+            "at": [
+              0,
+              -2.5
+            ],
+            "id": "moon",
+            "kind": "planet",
+            "size": 0.9
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "establish",
+            "shake": true
+          },
+          {
+            "cam": "insert",
+            "cue": "line",
+            "focus": "moon"
+          },
+          {
+            "cam": "close",
+            "cue": "side",
+            "do": {
+              "explorer": "scared"
+            },
+            "focus": "explorer"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Between Colombia and the Malay Peninsula, it stretches about 19,800 kilometres straight across.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
+              0.15
+            ],
+            "hold": "scroll",
+            "id": "sci",
+            "look": "scientist",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.65,
+              0.15
+            ],
+            "face": "sci",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "19,800 km across",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "id": "globe",
+            "kind": "globe",
+            "size": 0.9,
+            "y": 0.85
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "stretches",
+            "focus": "globe"
+          },
+          {
+            "cam": "medium",
+            "cue": "across",
+            "do": {
+              "guide": "point"
+            },
+            "focus": "guide"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "The Moon is only about 3,474 kilometres wide, so five fit with room left.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "hold": "telescope",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "laugh",
+            "at": [
+              0.65,
+              0.2
+            ],
+            "face": "guide",
+            "id": "woman",
+            "look": "woman",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Moon: 3,474 km",
+        "props": [
+          {
+            "at": [
+              -0.8,
+              -2.6
+            ],
+            "id": "moon1",
+            "kind": "planet",
+            "size": 0.5
+          },
+          {
+            "at": [
+              0,
+              -2.6
+            ],
+            "id": "moon2",
+            "kind": "planet",
+            "size": 0.5
+          },
+          {
+            "at": [
+              0.8,
+              -2.6
+            ],
+            "id": "moon3",
+            "kind": "planet",
+            "size": 0.5
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "insert",
+            "cue": "3,474",
+            "focus": "moon2"
+          },
+          {
+            "cam": "close",
+            "cue": "room",
+            "do": {
+              "woman": "cheer"
+            },
+            "focus": "woman",
+            "mood": {
+              "woman": "happy"
+            }
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "That width is staggering, yet the real shock waits straight below you.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.5,
+              0.1
+            ],
+            "id": "explorer",
+            "look": "explorer",
+            "mood": "calm"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "explorer",
+            "id": "captain",
+            "look": "captain",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "Straight down",
+        "props": [
+          {
+            "at": [
+              0,
+              -3.5
+            ],
+            "id": "ship",
+            "kind": "ship",
+            "size": 0.65
+          }
+        ],
+        "set": "sea",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "low",
+            "cue": "shock",
+            "do": {
+              "explorer": "scared"
+            },
+            "focus": "explorer",
+            "mood": {
+              "explorer": "scared"
+            }
+          },
+          {
+            "cam": "top",
+            "cue": "below"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Earth's deepest known spot, Challenger Deep, drops about 10,935 metres down.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "hold": "lantern",
+            "id": "sci",
+            "look": "scientist",
+            "mood": "scared"
+          },
+          {
+            "act": "talk",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "sci",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Mariana Trench",
+        "props": [
+          {
+            "at": [
+              -0.9,
+              -1.6
+            ],
+            "id": "rock",
+            "kind": "rock",
+            "size": 1.1
+          },
+          {
+            "at": [
+              0.4,
+              -0.8
+            ],
+            "id": "lamp",
+            "kind": "lantern",
+            "size": 0.8
+          }
+        ],
+        "set": "cave",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "Challenger",
+            "focus": "lamp"
+          },
+          {
+            "cam": "extreme",
+            "cue": "drops",
+            "focus": "sci",
+            "shake": true
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Put Mount Everest on that bottom, and its peak stays over two kilometres underwater.",
+      "visual": {
+        "cast": [
+          {
+            "act": "scared",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "id": "explorer",
+            "look": "explorer",
+            "mood": "scared"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "explorer",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Over 2 km underwater",
+        "props": [
+          {
+            "at": [
+              0,
+              -2.5
+            ],
+            "id": "peak",
+            "kind": "rock",
+            "size": 1.4
+          }
+        ],
+        "set": "ice",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "insert",
+            "cue": "bottom",
+            "focus": "peak"
+          },
+          {
+            "cam": "close",
+            "cue": "underwater",
+            "do": {
+              "explorer": "think"
+            },
+            "focus": "explorer",
+            "shake": true
+          }
+        ],
+        "time": "grey",
+        "type": "toon",
+        "weather": "snow"
+      }
+    },
+    {
+      "say": "So down in that darkness, even ordinary sound plays by different rules.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "hold": "lantern",
+            "id": "sci",
+            "look": "scientist",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "sci",
+            "id": "worker",
+            "look": "worker",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Deep ocean sound",
+        "props": [
+          {
+            "at": [
+              0,
+              -1.3
+            ],
+            "id": "bell",
+            "kind": "bell",
+            "size": 0.9
+          }
+        ],
+        "set": "cave",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "sci"
+          },
+          {
+            "cam": "insert",
+            "cue": "sound",
+            "focus": "bell"
+          },
+          {
+            "cam": "medium",
+            "cue": "rules",
+            "do": {
+              "worker": "point"
+            },
+            "focus": "worker"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "In air, sound moves about 343 metres per second. In water, about 1,500.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "id": "sci",
+            "look": "scientist",
+            "mood": "happy"
+          },
+          {
+            "act": "scared",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "sci",
+            "id": "man",
+            "look": "man",
+            "mood": "scared"
+          }
+        ],
+        "era": "modern",
+        "label": "343 vs 1,500 m/s",
+        "props": [
+          {
+            "at": [
+              0,
+              -1.0
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -1.0
+            ],
+            "id": "comp",
+            "kind": "computer",
+            "size": 0.85,
+            "y": 0.85
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "343",
+            "focus": "comp"
+          },
+          {
+            "cam": "extreme",
+            "cue": "1,500",
+            "do": {
+              "man": "cheer"
+            },
+            "focus": "man",
+            "mood": {
+              "man": "happy"
+            },
+            "shake": true
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Five Moons wide, deeper than Everest, faster sound: which ocean fact feels most impossible?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.55,
+              0.2
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.65,
+              0.2
+            ],
+            "face": "guide",
+            "id": "sailor",
+            "look": "sailor",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Which felt impossible?",
+        "props": [
+          {
+            "at": [
+              0,
+              -2.0
+            ],
+            "id": "globe",
+            "kind": "globe",
+            "size": 0.8
+          },
+          {
+            "at": [
+              0.2,
+              -4.2
+            ],
+            "id": "ship",
+            "kind": "ship",
+            "size": 0.55
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "insert",
+            "cue": "Everest",
+            "focus": "globe"
+          },
+          {
+            "cam": "medium",
+            "cue": "impossible",
+            "do": {
+              "guide": "wave"
+            },
+            "focus": "guide",
+            "mood": {
+              "guide": "happy"
+            }
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Between Colombia and the Malay Peninsula, the Pacific runs about 19,800 kilometres wide.\nIn Challenger Deep, Mount Everest would still sit more than two kilometres underwater, and sound travels more than four times faster in water than in air.\nWhich of these three ocean facts feels most impossible to picture?",
+    "hashtags": [
+      "#oceanfacts",
+      "#pacificocean",
+      "#marianatrench",
+      "#didyouknow",
+      "#sciencefacts"
+    ],
+    "hook": "The Pacific Ocean is so wide that five Moons could sit side by side across it.",
+    "ytDescription": "From the Pacific Ocean holding five Moons side by side to Challenger Deep hiding Mount Everest more than two kilometres underwater, ocean scale breaks our everyday instincts. Follow for more surprising facts and Hidden History mini documentaries.",
+    "ytTags": [
+      "ocean facts",
+      "pacific ocean",
+      "challenger deep",
+      "mariana trench",
+      "speed of sound in water",
+      "did you know",
+      "science facts",
+      "deep sea"
+    ],
+    "ytTitle": "3 Ocean Facts That Sound Completely Impossible"
+  },
+  "style": "bold",
+  "theme": "ocean",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
