@@ -29,3 +29,14 @@
             "sub": "kwenye simu nyingi"
           },
           {
+            "cue": "pikseli",
+            "id": "pixel",
+            "label": "Pikseli",
+            "sub": "kitone kidogo"
+          },
+          {
+            "cue": "taa",
+            "id": "lamp",
+            "label": "Taa Yake",
+            "sub": "kama dirisha"
+          }
