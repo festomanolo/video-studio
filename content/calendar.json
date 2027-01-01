@@ -3804,7 +3804,7 @@
       "channel": "tech",
       "date": "2027-01-16",
       "engine": "studio",
-      "error": null,
+      "error": "the agent exited with an error",
       "facts": "Katherine Johnson was an African-American mathematician at NASA who calculated flight paths for early space missions. In 1962, NASA used new electronic computers to calculate the orbit for John Glenn's Friendship 7 flight, the first time an American orbited Earth. Glenn trusted Katherine Johnson's work so much that he asked engineers to have her check the computer's numbers by hand before launch. Her calculations matched, and the flight succeeded. In 2015 she received the Presidential Medal of Freedom. Inspiring idea: tools get smarter every year, yet clear human thinking still matters most.",
       "format": "mindset (you can do this too)",
       "hook": "Before flying to orbit, an astronaut asked one mathematician to check the computer.",
