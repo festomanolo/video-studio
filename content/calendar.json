@@ -4118,7 +4118,7 @@
       "slot": "12:00",
       "status": "making",
       "topic": "Jokes about books and libraries",
-      "topic": "Jokes about books and libraries"
+      "tries": 1
     },
     {
       "channel": "mix",
