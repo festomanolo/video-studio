@@ -1,0 +1,317 @@
+{
+  "caption": "Your phone battery has liquid inside, and scientists want to replace it. #solidstatebattery #batteries #futuretech #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01131930-solid-state-batteries-swapping",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient electronic future",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Your phone battery has liquid inside, and scientists want to replace it.",
+      "visual": {
+        "bgQuery": "smartphone battery",
+        "kicker": "THE FUTURE OF BATTERIES",
+        "title": "Swapping Liquid For Solid",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Inside standard batteries, lithium ions travel between two sides through liquid electrolyte.",
+      "visual": {
+        "bgQuery": "lithium ion battery",
+        "nodes": [
+          {
+            "cue": "lithium",
+            "id": "ions",
+            "label": "Lithium Ions",
+            "sub": "charged particles"
+          },
+          {
+            "cue": "sides",
+            "id": "sides",
+            "label": "Two Sides",
+            "sub": "travel back and forth"
+          },
+          {
+            "cue": "liquid",
+            "id": "elec",
+            "label": "Liquid Electrolyte",
+            "sub": "the chemical path"
+          }
+        ],
+        "title": "How Today's Battery Works",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "That liquid is the weak spot. Damage or heat makes it leak or burn.",
+      "visual": {
+        "bgQuery": "damaged phone battery",
+        "items": [
+          {
+            "cue": "Damage",
+            "icon": "⚠️",
+            "text": "Badly damaged batteries"
+          },
+          {
+            "cue": "heat",
+            "icon": "🌡️",
+            "text": "Batteries that overheat"
+          },
+          {
+            "cue": "leak",
+            "icon": "🔥",
+            "text": "Liquid can leak or catch fire"
+          }
+        ],
+        "title": "Why Liquid Is Risky",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "So solid-state batteries swap that liquid for ceramic or solid polymer.",
+      "visual": {
+        "bgQuery": "ceramic disc",
+        "label": "replaces the liquid electrolyte",
+        "sub": "Using ceramic or solid polymer",
+        "type": "stat",
+        "value": "SOLID"
+      }
+    },
+    {
+      "say": "Picture swapping a leaky water tube for a sturdy solid ceramic bridge.",
+      "visual": {
+        "bgQuery": "stone bridge",
+        "items": [
+          {
+            "cue": "leaky",
+            "icon": "💧",
+            "text": "Old: liquid path can leak"
+          },
+          {
+            "cue": "sturdy",
+            "icon": "🧱",
+            "text": "New: sturdy solid material"
+          }
+        ],
+        "title": "A Sturdy New Path",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Non-flammable solids let engineers aim for safer batteries, more energy, faster charging.",
+      "visual": {
+        "kicker": "SOLID-STATE PROMISE",
+        "preset": "orbit",
+        "subtitle": "Aiming for more energy and faster charging",
+        "title": "Denser, Safer Design",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "The catch? Making them cheaply and reliably at scale is still hard.",
+      "visual": {
+        "bgQuery": "electronics factory",
+        "items": [
+          {
+            "cue": "cheaply",
+            "icon": "💡",
+            "text": "Lower manufacturing cost"
+          },
+          {
+            "cue": "reliably",
+            "icon": "✅",
+            "text": "Reliable every single time"
+          },
+          {
+            "cue": "scale",
+            "icon": "🏭",
+            "text": "Built at large scale"
+          }
+        ],
+        "title": "The Engineering Challenge",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Everyday inventions can be reimagined inside out. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "smartphone charging",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Reimagined From The Inside Out",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Standard batteries move ions through a liquid that can leak or catch fire.\nSolid-state batteries replace it with ceramic or solid polymer to aim for safer, faster power.\nWould you trust your phone with a solid battery?",
+    "card": {
+      "bottom": "Scientists are swapping it for solid ceramic or polymer for safer power.",
+      "top": "Your phone battery has liquid inside"
+    },
+    "hashtags": [
+      "#solidstatebattery",
+      "#batteries",
+      "#futuretech",
+      "#everydaytech",
+      "#scienceexplained"
+    ],
+    "hook": "Your phone battery has liquid inside. Why are scientists trying to swap it out?",
+    "ytDescription": "Standard lithium-ion batteries move charged ions through a liquid electrolyte that can leak or catch fire if damaged or overheated. Solid-state batteries replace that liquid with ceramic or solid polymer, aiming for safer batteries with more energy and faster charging.",
+    "ytTags": [
+      "solid-state battery",
+      "lithium-ion battery",
+      "phone battery",
+      "future tech",
+      "battery safety",
+      "everyday tech"
+    ],
+    "ytTitle": "Your Phone Battery Has Liquid Inside — Here's the Solid Swap"
+  },
+  "style": "tech",
+  "theme": "ocean",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Betri ya simu yako ina majimaji ndani, na wanasayansi wanataka kuyabadilisha.",
+          "visual": {
+            "kicker": "BETRI MPYA ZA BAADAYE",
+            "title": "Kuondoa Majimaji Kwenye Betri"
+          }
+        },
+        {
+          "say": "Kwenye betri za kawaida, chembe za lithiamu husafiri kati ya pande mbili kwa majimaji.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "chembe",
+                "id": "ions",
+                "label": "Chembe Za Lithiamu",
+                "sub": "zina chaji"
+              },
+              {
+                "cue": "pande",
+                "id": "sides",
+                "label": "Pande Mbili",
+                "sub": "zinaenda na kurudi"
+              },
+              {
+                "cue": "majimaji",
+                "id": "elec",
+                "label": "Kemikali Ya Majimaji",
+                "sub": "njia ya ndani"
+              }
+            ],
+            "title": "Jinsi Betri Ya Kawaida Inavyofanya Kazi"
+          }
+        },
+        {
+          "say": "Majimaji hayo ndiyo udhaifu wake. Yakiharibika sana au kupata joto, yanaweza kuvuja au kuwaka moto.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Yakiharibika",
+                "icon": "⚠️",
+                "text": "Betri ikiharibika sana"
+              },
+              {
+                "cue": "joto",
+                "icon": "🌡️",
+                "text": "Ikiwa na joto kupita kiasi"
+              },
+              {
+                "cue": "kuvuja",
+                "icon": "🔥",
+                "text": "Majimaji huvuja au kuwaka moto"
+              }
+            ],
+            "title": "Hatari Ya Majimaji"
+          }
+        },
+        {
+          "say": "Ndiyo maana betri za hali ngumu hubadilisha majimaji kwa seramiki au polima ngumu.",
+          "visual": {
+            "label": "inachukua nafasi ya majimaji",
+            "sub": "Kwa kutumia seramiki au polima ngumu",
+            "value": "NGUMU"
+          }
+        },
+        {
+          "say": "Fikiria kubadilisha bomba la maji linalovuja kwa daraja imara la seramiki.",
+          "visual": {
+            "items": [
+              {
+                "cue": "linalovuja",
+                "icon": "💧",
+                "text": "Zamani: njia ya majimaji inayovuja"
+              },
+              {
+                "cue": "imara",
+                "icon": "🧱",
+                "text": "Sasa: nyenzo imara na ngumu"
+              }
+            ],
+            "title": "Kama Kubadilisha Njia"
+          }
+        },
+        {
+          "say": "Bila majimaji yanayowaka moto, watafiti wanalenga betri salama, zenye nguvu zaidi na kuchaji haraka.",
+          "visual": {
+            "kicker": "MATARAJIO YA BETRI HIZI",
+            "subtitle": "Lengo ni kuchaji haraka na kudumu",
+            "title": "Salama Zaidi, Nguvu Zaidi"
+          }
+        },
+        {
+          "say": "Changamoto ni nini? Kuzitengeneza kwa bei nafuu na kwa uhakika kwa wingi bado ni kazi ngumu.",
+          "visual": {
+            "items": [
+              {
+                "cue": "nafuu",
+                "icon": "💡",
+                "text": "Kuzitengeneza kwa bei nafuu"
+              },
+              {
+                "cue": "uhakika",
+                "icon": "✅",
+                "text": "Ubora wa uhakika"
+              },
+              {
+                "cue": "wingi",
+                "icon": "🏭",
+                "text": "Uzalishaji wa wingi"
+              }
+            ],
+            "title": "Changamoto Ya Uhandisi"
+          }
+        },
+        {
+          "say": "Hata vitu vya kila siku vinaweza kubuniwa upya. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Teknolojia Inayobuniwa Upya"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Betri za kawaida hutumia majimaji ya kemikali yanayoweza kuvuja au kuwaka moto.\nBetri za hali ngumu huyabadilisha kwa seramiki au polima ngumu ili kulenga usalama na kuchaji haraka.\nWewe ungependa simu yako iwe na betri ya aina hii?",
+        "hashtags": [
+          "#betri",
+          "#teknolojia",
+          "#simuyako",
+          "#sayansi",
+          "#baadaye"
+        ],
+        "hook": "Betri ya simu yako ina majimaji ndani. Kwa nini wanasayansi wanataka kuyabadilisha?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}

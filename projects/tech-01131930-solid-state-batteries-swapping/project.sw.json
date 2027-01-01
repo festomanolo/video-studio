@@ -1,0 +1,170 @@
+{
+  "caption": "Your phone battery has liquid inside, and scientists want to replace it. #solidstatebattery #batteries #futuretech #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01131930-solid-state-batteries-swapping-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient electronic future",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Betri ya simu yako ina majimaji ndani, na wanasayansi wanataka kuyabadilisha.",
+      "visual": {
+        "bgQuery": "smartphone battery",
+        "kicker": "BETRI MPYA ZA BAADAYE",
+        "title": "Kuondoa Majimaji Kwenye Betri",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Kwenye betri za kawaida, chembe za lithiamu husafiri kati ya pande mbili kwa majimaji.",
+      "visual": {
+        "bgQuery": "lithium ion battery",
+        "nodes": [
+          {
+            "cue": "chembe",
+            "id": "ions",
+            "label": "Chembe Za Lithiamu",
+            "sub": "zina chaji"
+          },
+          {
+            "cue": "pande",
+            "id": "sides",
+            "label": "Pande Mbili",
+            "sub": "zinaenda na kurudi"
+          },
+          {
+            "cue": "majimaji",
+            "id": "elec",
+            "label": "Kemikali Ya Majimaji",
+            "sub": "njia ya ndani"
+          }
+        ],
+        "title": "Jinsi Betri Ya Kawaida Inavyofanya Kazi",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Majimaji hayo ndiyo udhaifu wake. Yakiharibika sana au kupata joto, yanaweza kuvuja au kuwaka moto.",
+      "visual": {
+        "bgQuery": "damaged phone battery",
+        "items": [
+          {
+            "cue": "Yakiharibika",
+            "icon": "⚠️",
+            "text": "Betri ikiharibika sana"
+          },
+          {
+            "cue": "joto",
+            "icon": "🌡️",
+            "text": "Ikiwa na joto kupita kiasi"
+          },
+          {
+            "cue": "kuvuja",
+            "icon": "🔥",
+            "text": "Majimaji huvuja au kuwaka moto"
+          }
+        ],
+        "title": "Hatari Ya Majimaji",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Ndiyo maana betri za hali ngumu hubadilisha majimaji kwa seramiki au polima ngumu.",
+      "visual": {
+        "bgQuery": "ceramic disc",
+        "label": "inachukua nafasi ya majimaji",
+        "sub": "Kwa kutumia seramiki au polima ngumu",
+        "type": "stat",
+        "value": "NGUMU"
+      }
+    },
+    {
+      "say": "Fikiria kubadilisha bomba la maji linalovuja kwa daraja imara la seramiki.",
+      "visual": {
+        "bgQuery": "stone bridge",
+        "items": [
+          {
+            "cue": "linalovuja",
+            "icon": "💧",
+            "text": "Zamani: njia ya majimaji inayovuja"
+          },
+          {
+            "cue": "imara",
+            "icon": "🧱",
+            "text": "Sasa: nyenzo imara na ngumu"
+          }
+        ],
+        "title": "Kama Kubadilisha Njia",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Bila majimaji yanayowaka moto, watafiti wanalenga betri salama, zenye nguvu zaidi na kuchaji haraka.",
+      "visual": {
+        "kicker": "MATARAJIO YA BETRI HIZI",
+        "preset": "orbit",
+        "subtitle": "Lengo ni kuchaji haraka na kudumu",
+        "title": "Salama Zaidi, Nguvu Zaidi",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Changamoto ni nini? Kuzitengeneza kwa bei nafuu na kwa uhakika kwa wingi bado ni kazi ngumu.",
+      "visual": {
+        "bgQuery": "electronics factory",
+        "items": [
+          {
+            "cue": "nafuu",
+            "icon": "💡",
+            "text": "Kuzitengeneza kwa bei nafuu"
+          },
+          {
+            "cue": "uhakika",
+            "icon": "✅",
+            "text": "Ubora wa uhakika"
+          },
+          {
+            "cue": "wingi",
+            "icon": "🏭",
+            "text": "Uzalishaji wa wingi"
+          }
+        ],
+        "title": "Changamoto Ya Uhandisi",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Hata vitu vya kila siku vinaweza kubuniwa upya. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "smartphone charging",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Teknolojia Inayobuniwa Upya",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Betri za kawaida hutumia majimaji ya kemikali yanayoweza kuvuja au kuwaka moto.\nBetri za hali ngumu huyabadilisha kwa seramiki au polima ngumu ili kulenga usalama na kuchaji haraka.\nWewe ungependa simu yako iwe na betri ya aina hii?",
+    "hashtags": [
+      "#betri",
+      "#teknolojia",
+      "#simuyako",
+      "#sayansi",
+      "#baadaye"
+    ],
+    "hook": "Betri ya simu yako ina majimaji ndani. Kwa nini wanasayansi wanataka kuyabadilisha?"
+  },
+  "style": "tech",
+  "theme": "ocean",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}

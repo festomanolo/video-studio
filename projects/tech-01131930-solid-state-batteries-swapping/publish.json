@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "75f4dcd9-9d11-4b87-be85-0c9addfacdc8",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/anRs77vJog.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "9477674d-8141-4200-89d5-561a1a15c939",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/VF9XHmNlL9.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798747731.703975,
+  "queuedAt": 1798747667.919457,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "Your phone battery has liquid inside. Why are scientists trying to swap it out?\n\nStandard batteries move ions through a liquid that can leak or catch fire. Solid-state batteries replace it with ceramic or solid polymer to aim for safer, faster power. Would you trust your phone with a solid battery?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#solidstatebattery #batteries #futuretech #everydaytech #EverydayTechMagic\n\nCredits:\nimage \"Back Smartphone The realme 16 Pro 2026-08-11 Titan battery 03\" by P1898 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Back_Smartphone_The_realme_16_Pro_2026-08-11_Titan_battery_03.jpg\nimage \"18650 and 21700 lithium ion battery cell\" by Sevenethics (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:18650_and_21700_lithium_ion_battery_cell.jpg\nimage \"Soviet ceramic disc capacitors 01\" by Retired electrician (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Soviet_ceramic_disc_capacitors_01.jpg\nimage \"Pont de Ceps 03\" by Christian Ferrer (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Pont_de_Ceps_03.jpg\nimage \"Electronics factory in Shenzhen\" by Steve Jurvetson from Menlo Park, USA (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Electronics_factory_in_Shenzhen.jpg\nimage \"Inductive charging of LG smartphone (2)\" by LG전자 (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Inductive_charging_of_LG_smartphone_(2).jpg",
+      "channel": "_festomanolo",
+      "date": "2027-01-13T16:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "19:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmybzygfj000ftlxqhmzopder"
+        }
+      ],
+      "scheduledAt": 1798747731.703943,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
