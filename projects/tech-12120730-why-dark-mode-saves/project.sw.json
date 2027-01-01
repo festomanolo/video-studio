@@ -146,3 +146,14 @@
       "#jifunze"
     ],
     "hook": "Kwenye simu nyingi, pikseli nyeusi ni pikseli iliyozimwa. Hii ndiyo sababu inaokoa betri."
+  },
+  "style": "clean",
+  "theme": "charcoal",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "timesteps": 10
+  }
+}
