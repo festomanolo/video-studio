@@ -1,0 +1,684 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "Four travel dilemmas, and every single choice has a harmless catch.\nMiddle seats forever, damp beach towels, or endless dishes?\nWhich four picks are you taking? #wouldyourather #traveldilemma #travelquestions #pickone #traveledition",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01131200-would-you-rather-travel",
+  "mode": "trend",
+  "music": {
+    "query": "upbeat light acoustic travel",
+    "volume": 0.08
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "Free flights forever, or a magic train to anywhere? Pick fast.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "face": "camera",
+            "hold": "bag",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "guide",
+            "id": "pal",
+            "look": "woman",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Travel Edition",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.6
+            ],
+            "id": "globe",
+            "kind": "globe"
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "magic",
+            "do": {
+              "guide": "point"
+            },
+            "focus": "guide",
+            "mood": {
+              "guide": "happy"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon",
+        "weather": "confetti"
+      }
+    },
+    {
+      "say": "Free flights forever, always stuck in the middle seat. Or a luxury train at half speed?",
+      "visual": {
+        "cast": [
+          {
+            "act": "sit",
+            "at": [
+              -0.7,
+              0.2
+            ],
+            "face": "camera",
+            "id": "flyer",
+            "look": "man",
+            "mood": "scared"
+          },
+          {
+            "act": "laugh",
+            "at": [
+              0.7,
+              0.2
+            ],
+            "face": "camera",
+            "hold": "cup",
+            "id": "rider",
+            "look": "woman",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Round 1",
+        "props": [
+          {
+            "at": [
+              -0.7,
+              -0.5
+            ],
+            "id": "chair1",
+            "kind": "chair"
+          },
+          {
+            "at": [
+              0.8,
+              -1.1
+            ],
+            "id": "chest1",
+            "kind": "chest"
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "middle",
+            "focus": "flyer",
+            "mood": {
+              "flyer": "angry"
+            }
+          },
+          {
+            "cam": "medium",
+            "cue": "luxury",
+            "do": {
+              "rider": "cheer"
+            },
+            "focus": "rider"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Next dilemma. Visit every country for one day, or live one year in your dream city?",
+      "visual": {
+        "cast": [
+          {
+            "act": "run",
+            "at": [
+              -1.0,
+              0.2
+            ],
+            "face": "right",
+            "hold": "bag",
+            "id": "sprinter",
+            "look": "explorer",
+            "mood": "happy",
+            "to": [
+              0.5,
+              0.2
+            ]
+          },
+          {
+            "act": "point",
+            "at": [
+              0.75,
+              -0.4
+            ],
+            "face": "sprinter",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Round 2",
+        "props": [
+          {
+            "at": [
+              -1.1,
+              -2.2
+            ],
+            "id": "palm1",
+            "kind": "palm"
+          },
+          {
+            "at": [
+              0.0,
+              -1.5
+            ],
+            "id": "globe2",
+            "kind": "globe"
+          }
+        ],
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "track",
+            "cue": "every",
+            "focus": "sprinter"
+          },
+          {
+            "cam": "insert",
+            "cue": "dream",
+            "focus": "globe2"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "One gives you stamps everywhere. The other actually lets you unpack your bag.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "face": "guest",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "guide",
+            "hold": "bag",
+            "id": "guest",
+            "look": "woman",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Pick your pace",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -2.0
+            ],
+            "id": "bed1",
+            "kind": "bed"
+          },
+          {
+            "at": [
+              -1.0,
+              -1.0
+            ],
+            "id": "chest2",
+            "kind": "chest"
+          },
+          {
+            "at": [
+              1.0,
+              -1.0
+            ],
+            "id": "chair2",
+            "kind": "chair"
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "stamps",
+            "do": {
+              "guide": "laugh"
+            },
+            "focus": "guide"
+          },
+          {
+            "cam": "medium",
+            "cue": "unpack",
+            "do": {
+              "guest": "wave"
+            },
+            "focus": "guest",
+            "mood": {
+              "guest": "happy"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Third pick. Sunny beaches where your towel stays damp, or snowy peaks with zero cold feet?",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "face": "camera",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "cheer",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "camera",
+            "hold": "staff",
+            "id": "hiker",
+            "look": "polar",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Round 3",
+        "props": [
+          {
+            "at": [
+              -1.2,
+              -2.2
+            ],
+            "id": "pine1",
+            "kind": "pine"
+          },
+          {
+            "at": [
+              0.6,
+              -2.0
+            ],
+            "id": "tent1",
+            "kind": "tent"
+          },
+          {
+            "at": [
+              0.0,
+              -0.8
+            ],
+            "id": "fire1",
+            "kind": "fire"
+          }
+        ],
+        "set": "ice",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "close",
+            "cue": "towel",
+            "do": {
+              "guide": "scared"
+            },
+            "focus": "guide",
+            "mood": {
+              "guide": "scared"
+            }
+          },
+          {
+            "cam": "low",
+            "cue": "snowy",
+            "do": {
+              "hiker": "dance"
+            },
+            "focus": "hiker"
+          }
+        ],
+        "time": "day",
+        "type": "toon",
+        "weather": "snow"
+      }
+    },
+    {
+      "say": "Last one. Speak every language fluently, or cook every famous meal right at home?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.8,
+              0.1
+            ],
+            "face": "chef",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "work",
+            "at": [
+              0.1,
+              0.1
+            ],
+            "face": "camera",
+            "id": "chef",
+            "look": "gentleman",
+            "mood": "happy"
+          },
+          {
+            "act": "cheer",
+            "at": [
+              0.9,
+              0.2
+            ],
+            "face": "chef",
+            "id": "friend",
+            "look": "woman",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Final Round",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.1
+            ],
+            "id": "table1",
+            "kind": "table"
+          },
+          {
+            "at": [
+              -0.35,
+              -1.1
+            ],
+            "id": "pot1",
+            "kind": "pot",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.35,
+              -1.1
+            ],
+            "id": "cake1",
+            "kind": "cake",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.0,
+              -1.5
+            ],
+            "id": "lantern1",
+            "kind": "lantern"
+          }
+        ],
+        "set": "tavern",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "language",
+            "do": {
+              "guide": "point"
+            },
+            "focus": "guide"
+          },
+          {
+            "cam": "insert",
+            "cue": "meal",
+            "focus": "cake1"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Fluent talk means zero awkward menus. Home cooking means dishes never really end.",
+      "visual": {
+        "cast": [
+          {
+            "act": "laugh",
+            "at": [
+              -0.8,
+              0.1
+            ],
+            "face": "chef",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "scared",
+            "at": [
+              0.0,
+              0.1
+            ],
+            "face": "camera",
+            "id": "chef",
+            "look": "gentleman",
+            "mood": "sad"
+          },
+          {
+            "act": "laugh",
+            "at": [
+              0.85,
+              0.1
+            ],
+            "face": "chef",
+            "id": "friend",
+            "look": "woman",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "The catch",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.0
+            ],
+            "id": "fire2",
+            "kind": "fire"
+          },
+          {
+            "at": [
+              0.0,
+              -1.3
+            ],
+            "id": "pot2",
+            "kind": "pot"
+          },
+          {
+            "at": [
+              -0.9,
+              -1.2
+            ],
+            "id": "chair3",
+            "kind": "chair"
+          }
+        ],
+        "set": "camp",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "close",
+            "cue": "awkward",
+            "focus": "guide"
+          },
+          {
+            "cam": "extreme",
+            "cue": "dishes",
+            "focus": "chef",
+            "shake": true
+          }
+        ],
+        "time": "night",
+        "type": "toon",
+        "weather": "embers"
+      }
+    },
+    {
+      "say": "Drop your four picks below. Would you still take those free middle-seat flights?",
+      "visual": {
+        "cast": [
+          {
+            "act": "wave",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "face": "camera",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "guide",
+            "id": "friend",
+            "look": "woman",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Your Turn",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.5
+            ],
+            "id": "globe3",
+            "kind": "globe"
+          },
+          {
+            "at": [
+              0.9,
+              -1.2
+            ],
+            "id": "lantern2",
+            "kind": "lantern"
+          }
+        ],
+        "set": "temple",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "four",
+            "do": {
+              "guide": "talk"
+            },
+            "focus": "guide"
+          },
+          {
+            "cam": "push",
+            "cue": "middle",
+            "do": {
+              "friend": "laugh"
+            },
+            "focus": "friend"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Four travel dilemmas, and every single choice has a harmless catch.\nMiddle seats forever, damp beach towels, or endless dishes?\nWhich four picks are you taking?",
+    "hashtags": [
+      "#wouldyourather",
+      "#traveldilemma",
+      "#travelquestions",
+      "#pickone",
+      "#traveledition"
+    ],
+    "hook": "Free flights forever, or a magic train to anywhere? Every travel perk comes with a funny catch.",
+    "ytDescription": "Four fun, kind travel dilemmas where every dream perk comes with a harmless catch. Drop your picks in the comments and watch more quick Would You Rather challenges next.",
+    "ytTags": [
+      "would you rather",
+      "travel edition",
+      "would you rather travel",
+      "pick one",
+      "travel questions",
+      "fun dilemmas",
+      "this or that"
+    ],
+    "ytTitle": "Would You Rather: Travel Edition (4 Tough Choices)"
+  },
+  "style": "bold",
+  "theme": "sunset",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}

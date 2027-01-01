@@ -1,0 +1,116 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "8dff8b22-e5ae-4c84-9c53-7129334de95f",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/F3X3mn7d1g.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "a13dd1d8-d36b-48ae-a160-cdfa02403c1d",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/IplmwEaWm0.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798742182.666124,
+  "queuedAt": 1798742125.187123,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Free flights forever, or a magic train to anywhere? Every travel perk comes with a funny catch.\n\nFour travel dilemmas, and every single choice has a harmless catch. Middle seats forever, damp beach towels, or endless dishes? Which four picks are you taking?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#wouldyourather #traveldilemma #travelquestions #pickone #traveledition",
+      "channel": "florah_vista",
+      "date": "2027-01-13T09:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "12:00 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmybwniog000ctlxq3b0ucdfz"
+        }
+      ],
+      "scheduledAt": 1798742182.547291,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "Four fun, kind travel dilemmas where every dream perk comes with a harmless catch. Drop your picks in the comments and watch more quick Would You Rather challenges next.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#wouldyourather #traveldilemma #travelquestions #pickone #traveledition #Shorts",
+      "channel": "@the-templars",
+      "date": "2027-01-13T09:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "12:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmybwnis1000dtlxqhbfk6pmh"
+        }
+      ],
+      "scheduledAt": 1798742182.666065,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "would you rather",
+            "value": "would you rather"
+          },
+          {
+            "label": "travel edition",
+            "value": "travel edition"
+          },
+          {
+            "label": "would you rather travel",
+            "value": "would you rather travel"
+          },
+          {
+            "label": "pick one",
+            "value": "pick one"
+          },
+          {
+            "label": "travel questions",
+            "value": "travel questions"
+          },
+          {
+            "label": "fun dilemmas",
+            "value": "fun dilemmas"
+          },
+          {
+            "label": "this or that",
+            "value": "this or that"
+          },
+          {
+            "label": "wouldyourather",
+            "value": "wouldyourather"
+          },
+          {
+            "label": "traveldilemma",
+            "value": "traveldilemma"
+          },
+          {
+            "label": "travelquestions",
+            "value": "travelquestions"
+          },
+          {
+            "label": "pickone",
+            "value": "pickone"
+          },
+          {
+            "label": "traveledition",
+            "value": "traveledition"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Would You Rather: Travel Edition (4 Tough Choices) #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
