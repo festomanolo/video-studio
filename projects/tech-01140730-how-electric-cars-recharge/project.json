@@ -1,0 +1,332 @@
+{
+  "caption": "Every time an electric car slows down, it refills its own battery. #regenerativebraking #electriccars #howitworks #everydaytech #evtech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01140730-how-electric-cars-recharge",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient electronic minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Every time an electric car slows down, it refills its own battery.",
+      "visual": {
+        "bgQuery": "electric car",
+        "kicker": "EVERYDAY TECH",
+        "title": "Braking That Recharges",
+        "type": "title"
+      }
+    },
+    {
+      "say": "When you speed up, the battery feeds the electric motor to spin the wheels.",
+      "visual": {
+        "bgQuery": "car wheel",
+        "nodes": [
+          {
+            "cue": "battery",
+            "id": "battery",
+            "label": "Battery",
+            "sub": "sends electricity"
+          },
+          {
+            "cue": "motor",
+            "id": "motor",
+            "label": "Motor",
+            "sub": "turns power into motion"
+          },
+          {
+            "cue": "wheels",
+            "id": "wheels",
+            "label": "Wheels",
+            "sub": "spin forward"
+          }
+        ],
+        "title": "Speeding Up",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Lift off the pedal, and the system runs that same motor backwards, generating power.",
+      "visual": {
+        "bgQuery": "car brake pedal",
+        "items": [
+          {
+            "cue": "Lift",
+            "icon": "🦶",
+            "text": "Lift off or press the brake"
+          },
+          {
+            "cue": "motor",
+            "icon": "🔄",
+            "text": "Motor runs backwards"
+          },
+          {
+            "cue": "generating",
+            "icon": "⚡",
+            "text": "Becomes a generator"
+          }
+        ],
+        "title": "Flipping Direction",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Think of a hand-crank flashlight. Spinning the generator creates resistance, slowing the wheels down.",
+      "visual": {
+        "kicker": "THE ANALOGY",
+        "preset": "orbit",
+        "subtitle": "Like turning a hand-crank flashlight",
+        "title": "Resistance Slows You Down",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Those spinning wheels push electricity back into the battery. That is regenerative braking.",
+      "visual": {
+        "bgQuery": "electric car charging",
+        "nodes": [
+          {
+            "cue": "wheels",
+            "id": "wheels",
+            "label": "Spinning Wheels",
+            "sub": "turn the generator"
+          },
+          {
+            "cue": "electricity",
+            "id": "gen",
+            "label": "Generator",
+            "sub": "creates resistance"
+          },
+          {
+            "cue": "battery",
+            "id": "battery",
+            "label": "Battery",
+            "sub": "energy flows back"
+          }
+        ],
+        "title": "Regenerative Braking",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "One electric motor handles both jobs: pushing forward and recharging back.",
+      "visual": {
+        "bgQuery": "electric motor",
+        "label": "jobs for one electric motor",
+        "sub": "Forward motor, or reverse generator",
+        "type": "stat",
+        "value": "2"
+      }
+    },
+    {
+      "say": "Still, electric cars keep normal friction brakes for hard stops and coming to a halt.",
+      "visual": {
+        "bgQuery": "car disc brake",
+        "items": [
+          {
+            "cue": "normal",
+            "icon": "🛑",
+            "text": "Normal friction brakes stay"
+          },
+          {
+            "cue": "hard",
+            "icon": "⚠️",
+            "text": "For sudden, hard stops"
+          },
+          {
+            "cue": "halt",
+            "icon": "🅿️",
+            "text": "For coming to a full halt"
+          }
+        ],
+        "title": "Still Needed",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Smart design turns braking into energy. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "electric car road",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Braking Becomes Energy",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "It flips the electric motor backwards so it works like a generator.\nThat creates resistance to slow the wheels and pushes energy back into the battery.\nDid you know your brakes could refill a battery?",
+    "card": {
+      "bottom": "The motor runs backwards as a generator, turning motion back into power.",
+      "top": "Every time an EV slows down, it refills its battery"
+    },
+    "hashtags": [
+      "#regenerativebraking",
+      "#electriccars",
+      "#howitworks",
+      "#everydaytech",
+      "#evtech"
+    ],
+    "hook": "Every time an electric car slows down, it refills its own battery. How does braking make power?",
+    "ytDescription": "When an electric car slows down, its motor runs backwards as a generator to send energy back into the battery while keeping normal friction brakes for hard stops. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "regenerative braking",
+      "electric cars",
+      "how EVs work",
+      "electric motor generator",
+      "friction brakes",
+      "everyday tech"
+    ],
+    "ytTitle": "How Electric Cars Recharge Their Battery When You Brake"
+  },
+  "style": "tech",
+  "theme": "ocean",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Kila gari la umeme linapopunguza mwendo, linajaza betri yake lenyewe.",
+          "visual": {
+            "kicker": "TEKNOLOJIA YA KILA SIKU",
+            "title": "Breki Zinazojaza Betri"
+          }
+        },
+        {
+          "say": "Unapoongeza mwendo, betri inatuma umeme kwenye mota ili kuzungusha magurudumu.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "betri",
+                "id": "battery",
+                "label": "Betri",
+                "sub": "inatuma umeme"
+              },
+              {
+                "cue": "mota",
+                "id": "motor",
+                "label": "Mota",
+                "sub": "inabadilisha umeme kuwa mwendo"
+              },
+              {
+                "cue": "magurudumu",
+                "id": "wheels",
+                "label": "Magurudumu",
+                "sub": "yanazunguka mbele"
+              }
+            ],
+            "title": "Unapoongeza Mwendo"
+          }
+        },
+        {
+          "say": "Ukiachia pedali au kubonyeza breki, mfumo unaiendesha mota hiyo kinyume kama jenereta.",
+          "visual": {
+            "items": [
+              {
+                "cue": "Ukiachia",
+                "icon": "🦶",
+                "text": "Achia pedali au bonyeza breki"
+              },
+              {
+                "cue": "mota",
+                "icon": "🔄",
+                "text": "Mota inaenda kinyume"
+              },
+              {
+                "cue": "jenereta",
+                "icon": "⚡",
+                "text": "Inakuwa jenereta"
+              }
+            ],
+            "title": "Kubadilisha Mwelekeo"
+          }
+        },
+        {
+          "say": "Fikiria tochi ya kuzungusha kwa mkono. Kuzungusha jenereta kunaleta uzito unaopunguza mwendo wa magurudumu.",
+          "visual": {
+            "kicker": "MFANO WA KILA SIKU",
+            "subtitle": "Kama tochi ya kuzungusha kwa mkono",
+            "title": "Uzito Unapunguza Mwendo"
+          }
+        },
+        {
+          "say": "Magurudumu yanayozunguka yanasukuma umeme kurudi kwenye betri. Huo ndio mfumo wa regenerative braking.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Magurudumu",
+                "id": "wheels",
+                "label": "Magurudumu",
+                "sub": "yanazungusha jenereta"
+              },
+              {
+                "cue": "umeme",
+                "id": "gen",
+                "label": "Jenereta",
+                "sub": "inaleta uzito"
+              },
+              {
+                "cue": "betri",
+                "id": "battery",
+                "label": "Betri",
+                "sub": "umeme unarudi ndani"
+              }
+            ],
+            "title": "Regenerative Braking"
+          }
+        },
+        {
+          "say": "Mota moja ya umeme inafanya kazi mbili: kusukuma mbele na kujaza betri tena.",
+          "visual": {
+            "label": "kazi kwa mota moja ya umeme",
+            "sub": "Kusukuma mbele, au kujaza betri kinyume"
+          }
+        },
+        {
+          "say": "Hata hivyo, magari ya umeme bado yana breki za kawaida za msuguano kwa kusimama ghafla.",
+          "visual": {
+            "items": [
+              {
+                "cue": "breki",
+                "icon": "🛑",
+                "text": "Breki za kawaida zinabaki"
+              },
+              {
+                "cue": "msuguano",
+                "icon": "⚠️",
+                "text": "Kwa kusimama kwa nguvu"
+              },
+              {
+                "cue": "ghafla",
+                "icon": "🅿️",
+                "text": "Kwa kusimama kabisa"
+              }
+            ],
+            "title": "Bado Zinahitajika"
+          }
+        },
+        {
+          "say": "Ubunifu mzuri unageuza breki kuwa nishati. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Breki Zinakuwa Nishati"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Mfumo unaigeuza mota ya umeme kwenda kinyume ili ifanye kazi kama jenereta.\nHiyo inaleta uzito wa kupunguza mwendo huku ikirudisha umeme kwenye betri.\nUlishajua breki zinaweza kujaza betri?",
+        "hashtags": [
+          "#gariumeme",
+          "#regenerativebraking",
+          "#teknolojia",
+          "#betri",
+          "#jifunzeteknolojia"
+        ],
+        "hook": "Kila gari la umeme linapopunguza mwendo, linajaza betri yake lenyewe. Breki zinatengenezaje umeme?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}

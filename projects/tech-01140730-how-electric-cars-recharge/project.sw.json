@@ -1,0 +1,178 @@
+{
+  "caption": "Every time an electric car slows down, it refills its own battery. #regenerativebraking #electriccars #howitworks #everydaytech #evtech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01140730-how-electric-cars-recharge-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient electronic minimal",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Kila gari la umeme linapopunguza mwendo, linajaza betri yake lenyewe.",
+      "visual": {
+        "bgQuery": "electric car",
+        "kicker": "TEKNOLOJIA YA KILA SIKU",
+        "title": "Breki Zinazojaza Betri",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Unapoongeza mwendo, betri inatuma umeme kwenye mota ili kuzungusha magurudumu.",
+      "visual": {
+        "bgQuery": "car wheel",
+        "nodes": [
+          {
+            "cue": "betri",
+            "id": "battery",
+            "label": "Betri",
+            "sub": "inatuma umeme"
+          },
+          {
+            "cue": "mota",
+            "id": "motor",
+            "label": "Mota",
+            "sub": "inabadilisha umeme kuwa mwendo"
+          },
+          {
+            "cue": "magurudumu",
+            "id": "wheels",
+            "label": "Magurudumu",
+            "sub": "yanazunguka mbele"
+          }
+        ],
+        "title": "Unapoongeza Mwendo",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Ukiachia pedali au kubonyeza breki, mfumo unaiendesha mota hiyo kinyume kama jenereta.",
+      "visual": {
+        "bgQuery": "car brake pedal",
+        "items": [
+          {
+            "cue": "Ukiachia",
+            "icon": "🦶",
+            "text": "Achia pedali au bonyeza breki"
+          },
+          {
+            "cue": "mota",
+            "icon": "🔄",
+            "text": "Mota inaenda kinyume"
+          },
+          {
+            "cue": "jenereta",
+            "icon": "⚡",
+            "text": "Inakuwa jenereta"
+          }
+        ],
+        "title": "Kubadilisha Mwelekeo",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Fikiria tochi ya kuzungusha kwa mkono. Kuzungusha jenereta kunaleta uzito unaopunguza mwendo wa magurudumu.",
+      "visual": {
+        "kicker": "MFANO WA KILA SIKU",
+        "preset": "orbit",
+        "subtitle": "Kama tochi ya kuzungusha kwa mkono",
+        "title": "Uzito Unapunguza Mwendo",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Magurudumu yanayozunguka yanasukuma umeme kurudi kwenye betri. Huo ndio mfumo wa regenerative braking.",
+      "visual": {
+        "bgQuery": "electric car charging",
+        "nodes": [
+          {
+            "cue": "Magurudumu",
+            "id": "wheels",
+            "label": "Magurudumu",
+            "sub": "yanazungusha jenereta"
+          },
+          {
+            "cue": "umeme",
+            "id": "gen",
+            "label": "Jenereta",
+            "sub": "inaleta uzito"
+          },
+          {
+            "cue": "betri",
+            "id": "battery",
+            "label": "Betri",
+            "sub": "umeme unarudi ndani"
+          }
+        ],
+        "title": "Regenerative Braking",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Mota moja ya umeme inafanya kazi mbili: kusukuma mbele na kujaza betri tena.",
+      "visual": {
+        "bgQuery": "electric motor",
+        "label": "kazi kwa mota moja ya umeme",
+        "sub": "Kusukuma mbele, au kujaza betri kinyume",
+        "type": "stat",
+        "value": "2"
+      }
+    },
+    {
+      "say": "Hata hivyo, magari ya umeme bado yana breki za kawaida za msuguano kwa kusimama ghafla.",
+      "visual": {
+        "bgQuery": "car disc brake",
+        "items": [
+          {
+            "cue": "breki",
+            "icon": "🛑",
+            "text": "Breki za kawaida zinabaki"
+          },
+          {
+            "cue": "msuguano",
+            "icon": "⚠️",
+            "text": "Kwa kusimama kwa nguvu"
+          },
+          {
+            "cue": "ghafla",
+            "icon": "🅿️",
+            "text": "Kwa kusimama kabisa"
+          }
+        ],
+        "title": "Bado Zinahitajika",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Ubunifu mzuri unageuza breki kuwa nishati. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "electric car road",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Breki Zinakuwa Nishati",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mfumo unaigeuza mota ya umeme kwenda kinyume ili ifanye kazi kama jenereta.\nHiyo inaleta uzito wa kupunguza mwendo huku ikirudisha umeme kwenye betri.\nUlishajua breki zinaweza kujaza betri?",
+    "hashtags": [
+      "#gariumeme",
+      "#regenerativebraking",
+      "#teknolojia",
+      "#betri",
+      "#jifunzeteknolojia"
+    ],
+    "hook": "Kila gari la umeme linapopunguza mwendo, linajaza betri yake lenyewe. Breki zinatengenezaje umeme?"
+  },
+  "style": "tech",
+  "theme": "ocean",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}

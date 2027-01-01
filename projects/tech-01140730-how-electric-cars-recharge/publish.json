@@ -1,0 +1,39 @@
+{
+  "account": "owner",
+  "coverMedia": {
+    "id": "3f17954e-607b-4100-b07d-602cd4a946ea",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/Hb9HF1e9wV.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "2baa4261-6912-42b2-bd78-a871ea2105c4",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/GCRm3M19CW.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798730298.960872,
+  "queuedAt": 1798730232.252127,
+  "status": "done",
+  "targets": {
+    "instagram-owner": {
+      "caption": "Every time an electric car slows down, it refills its own battery. How does braking make power?\n\nIt flips the electric motor backwards so it works like a generator. That creates resistance to slow the wheels and pushes energy back into the battery. Did you know your brakes could refill a battery?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @_festomanolo for the magic hiding in your everyday tech\n\n#regenerativebraking #electriccars #howitworks #everydaytech #EverydayTechMagic\n\nCredits:\nmusic \"[Boom SFX] Massive bass blast/drop/bomb\" by waveplaySFX (BY 4.0, https://creativecommons.org/licenses/by/4.0/) https://freesound.org/people/waveplaySFX/sounds/193028\nimage \"Vintage car\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6039305/vintage-car-free-public-domain-cc0-photo\nimage \"Car wheel png sticker, vehicle\" by unknown (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://www.rawpixel.com/image/6430901/png-sticker-public-domain\nimage \"2019 Tesla Model 3 Performance Steering wheel and pedals\" by Everestnc (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:2019_Tesla_Model_3_Performance_Steering_wheel_and_pedals.jpg\nimage \"Electric charging of Tokyo Gas car 3\" by Syced (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Electric_charging_of_Tokyo_Gas_car_3.jpg\nimage \"Artic tram motor test stand\" by Antti Leppänen (CC BY 4.0, https://creativecommons.org/licenses/by/4.0) https://commons.wikimedia.org/wiki/File:Artic_tram_motor_test_stand.jpg\nimage \"Electric Car Charging Point, Ditchling Road, Brighton (September 2010)\" by Hassocks5489 (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Electric_Car_Charging_Point,_Ditchling_Road,_Brighton_(September_2010).JPG",
+      "channel": "_festomanolo",
+      "date": "2027-01-14T04:30:00Z",
+      "id": "instagram-owner",
+      "integration": "cmwwpcd200001tlufhpeh3ubo",
+      "kind": "schedule",
+      "local": "07:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwwpcd200001tlufhpeh3ubo",
+          "postId": "cmybpkt670003tlxq8sf35wp8"
+        }
+      ],
+      "scheduledAt": 1798730298.960821,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
