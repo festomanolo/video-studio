@@ -4376,7 +4376,7 @@
       "slot": "20:30",
       "status": "making",
       "topic": "Timbuktu mji wa vitabu wa Afrika",
-      "topic": "Timbuktu mji wa vitabu wa Afrika"
+      "tries": 1
     },
     {
       "channel": "street",
