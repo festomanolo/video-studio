@@ -1,0 +1,568 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01122030-michoro-ya-miamba-ya",
+  "mode": "trend",
+  "music": {
+    "query": "id:0fe24229-118d-4e24-8c46-97f2c0841756",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Nani alichora wawindaji kwenye miamba hii zamani sana?",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "spear",
+            "id": "w",
+            "look": "warrior",
+            "mood": "scared"
+          }
+        ],
+        "era": "africa",
+        "label": "Kondoa Irangi, Tanzania",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "kind": "rock",
+            "size": 1.4
+          },
+          {
+            "at": [
+              0.45,
+              -0.1
+            ],
+            "kind": "lantern"
+          }
+        ],
+        "set": "cave",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "rock",
+            "shake": true
+          },
+          {
+            "cam": "extreme",
+            "cue": "wawindaji",
+            "focus": "w"
+          },
+          {
+            "cam": "low",
+            "cue": "miamba",
+            "focus": "w"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Zaidi ya mapango mia moja hamsini yamefichwa kwenye miteremko ya Dodoma.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "right",
+            "id": "s",
+            "look": "msimulizi"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0
+            ],
+            "face": "s",
+            "id": "e",
+            "look": "elder"
+          }
+        ],
+        "label": "Dodoma, Bonde la Ufa",
+        "photo": {
+          "caption": "Picha: michoro ya miamba ya Kondoa, 2021",
+          "commons": "File:Kondoa Irangi Rock Paintings (51507756351).jpg",
+          "cue": "mapango"
+        },
+        "props": [
+          {
+            "at": [
+              1.3,
+              -1.6
+            ],
+            "kind": "rock",
+            "size": 1.3
+          },
+          {
+            "at": [
+              -1.4,
+              -2
+            ],
+            "kind": "acacia"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "mapango",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "Dodoma"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Katika eneo la kilomita za mraba elfu mbili mia tatu, kuna maelfu ya michoro.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi"
+          }
+        ],
+        "era": "africa",
+        "photo": {
+          "caption": "Picha: mchoro wa ukutani Kondoa, 2021",
+          "commons": "File:Kondoa Irangi Rock Paintings (51508415609).jpg",
+          "cue": "maelfu"
+        },
+        "props": [
+          {
+            "at": [
+              -0.9,
+              -1.3
+            ],
+            "kind": "rock",
+            "size": 1.2
+          },
+          {
+            "at": [
+              0.95,
+              -1.2
+            ],
+            "kind": "rock",
+            "size": 1.1
+          }
+        ],
+        "set": "cave",
+        "shots": [
+          {
+            "cam": "orbit",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "maelfu",
+            "focus": "s"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma. Watu wa kwanza kuchora walikuwa wawindaji, kisha wafugaji na wakulima.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.7,
+              0
+            ],
+            "face": "right",
+            "hold": "spear",
+            "id": "w",
+            "look": "warrior"
+          },
+          {
+            "act": "work",
+            "at": [
+              0.7,
+              0
+            ],
+            "face": "left",
+            "id": "mk",
+            "look": "mkulima"
+          }
+        ],
+        "crowd": {
+          "act": "walk",
+          "count": 14,
+          "mood": "calm"
+        },
+        "label": "Wawindaji na wafugaji",
+        "props": [
+          {
+            "at": [
+              -1.5,
+              -2.5
+            ],
+            "kind": "baobab"
+          },
+          {
+            "at": [
+              1.3,
+              -1.5
+            ],
+            "kind": "rock"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "track",
+            "cue": "wawindaji",
+            "focus": "w"
+          },
+          {
+            "cam": "close",
+            "cue": "wafugaji",
+            "focus": "mk"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo panashangaza: utaona twiga, tembo, na baadaye ng'ombe kwenye mawe.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.6,
+              0
+            ],
+            "face": "right",
+            "id": "ma",
+            "look": "mama"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.6,
+              0
+            ],
+            "face": "left",
+            "id": "mt",
+            "look": "mtoto",
+            "mood": "happy"
+          }
+        ],
+        "era": "africa",
+        "photo": {
+          "caption": "Picha: michoro ya Kondoa Irangi, 2021",
+          "commons": "File:Kondoa Irangi Rock Paintings (51506892707).jpg",
+          "cue": "twiga"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -0.6
+            ],
+            "kind": "fire"
+          },
+          {
+            "at": [
+              0,
+              -1.6
+            ],
+            "kind": "rock",
+            "size": 1.5
+          }
+        ],
+        "set": "cave",
+        "shots": [
+          {
+            "cam": "push",
+            "focus": "mt"
+          },
+          {
+            "cam": "insert",
+            "cue": "twiga",
+            "focus": "rock"
+          },
+          {
+            "cam": "medium",
+            "cue": "ng'ombe",
+            "focus": "ma"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wataalamu maarufu Mary na Louis Leakey walifika hapa kuchunguza michoro hii.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.65,
+              0
+            ],
+            "face": "l",
+            "hold": "book",
+            "id": "m",
+            "look": "scientist"
+          },
+          {
+            "act": "point",
+            "at": [
+              0.65,
+              0
+            ],
+            "face": "m",
+            "hold": "telescope",
+            "id": "l",
+            "look": "explorer"
+          }
+        ],
+        "era": "modern",
+        "label": "Utafiti wa Leakey",
+        "photo": {
+          "caption": "Picha: Mary Leakey (katikati), 1977",
+          "commons": "File:John Eberhardt, Mary Leakey and Donald S. Fredrickson (from the IHM, number A016794).jpg",
+          "cue": "Mary"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "kind": "map",
+            "y": 0.85
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "Mary",
+            "focus": "m"
+          },
+          {
+            "cam": "insert",
+            "cue": "kuchunguza",
+            "focus": "map"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Wataalamu wengi wanadhani ina maelfu ya miaka. Mwaka 2006 ikawa urithi wa UNESCO.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 18,
+          "mood": "happy"
+        },
+        "label": "Urithi wa Dunia, 2006",
+        "set": "magofu",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "low",
+            "cue": "UNESCO",
+            "focus": "s"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Na jamii za eneo hilo bado zinayaheshimu baadhi ya mapango kama sehemu takatifu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "pray",
+            "at": [
+              -0.65,
+              0
+            ],
+            "face": "right",
+            "id": "e",
+            "look": "elder"
+          },
+          {
+            "act": "pray",
+            "at": [
+              0.65,
+              0
+            ],
+            "face": "left",
+            "id": "ma",
+            "look": "mama"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 16,
+          "mood": "calm"
+        },
+        "label": "Sehemu takatifu",
+        "photo": {
+          "caption": "Picha: mwamba wenye michoro Kondoa, 2021",
+          "commons": "File:Kondoa Irangi Rock Paintings (51507958568).jpg",
+          "cue": "mapango"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -0.5
+            ],
+            "kind": "fire"
+          },
+          {
+            "at": [
+              1.1,
+              0.2
+            ],
+            "kind": "drum"
+          }
+        ],
+        "set": "kijiji",
+        "shots": [
+          {
+            "cam": "pull",
+            "focus": "e"
+          },
+          {
+            "cam": "close",
+            "cue": "takatifu",
+            "focus": "ma"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Ungependa kwenda kuyaona kama mtalii au yaachwe tulivu? Andika chini, kisha nifollow.",
+      "visual": {
+        "cast": [
+          {
+            "act": "wave",
+            "at": [
+              0,
+              0
+            ],
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "set": "savanna",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Wawindaji wa kale, wafugaji na wakulima waliacha michoro hii kwenye miamba ya Kondoa Irangi. Mwaka 2006 ikawa urithi wa dunia wa UNESCO. Je, ungependa kwenda kuyaona au yaachwe tulivu?",
+    "hashtags": [
+      "#KondoaIrangi",
+      "#historia",
+      "#Tanzania",
+      "#Dodoma",
+      "#UNESCO"
+    ],
+    "hook": "Zaidi ya mapango 150 yaliyofichwa Dodoma yana siri ya maelfu ya miaka",
+    "ytDescription": "Michoro ya miamba ya Kondoa Irangi huko Dodoma inajumuisha zaidi ya mapango 150 yenye michoro ya wawindaji, twiga na tembo. Tazama simulizi zaidi za historia na siri za Tanzania kwenye City Street.",
+    "ytTags": [
+      "Kondoa Irangi",
+      "historia ya Tanzania",
+      "Dodoma",
+      "UNESCO Tanzania",
+      "michoro ya miamba"
+    ],
+    "ytTitle": "Nani alichora michoro hii ya ajabu Dodoma? | Kondoa Irangi"
+  },
+  "style": "cinematic",
+  "theme": "forest",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street"
+  }
+}

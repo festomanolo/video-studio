@@ -1,0 +1,651 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "format": "vertical",
+  "fps": 30,
+  "id": "street-01121230-jiwe-la-rosetta-siri",
+  "mode": "trend",
+  "music": {
+    "query": "id:0fe24229-118d-4e24-8c46-97f2c0841756",
+    "under": 16
+  },
+  "photos": false,
+  "publish": {
+    "account": "street"
+  },
+  "scenes": [
+    {
+      "say": "Kwa nini tangazo la kodi lilifungua siri ya Misri?",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.85,
+              -1.0
+            ],
+            "face": "camera",
+            "id": "p",
+            "look": "pharaoh",
+            "mood": "calm"
+          },
+          {
+            "act": "read",
+            "at": [
+              0.85,
+              -1.0
+            ],
+            "face": "p",
+            "hold": "scroll",
+            "id": "e",
+            "look": "egyptian"
+          }
+        ],
+        "era": "egypt",
+        "label": "Misri ya Kale",
+        "props": [
+          {
+            "at": [
+              0,
+              0.2
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              0.2
+            ],
+            "id": "tangazo",
+            "kind": "letter",
+            "y": 0.85
+          },
+          {
+            "at": [
+              1.6,
+              -1.8
+            ],
+            "kind": "sarcophagus"
+          }
+        ],
+        "set": "temple",
+        "shots": [
+          {
+            "cam": "insert",
+            "focus": "tangazo",
+            "shake": true
+          },
+          {
+            "cam": "close",
+            "cue": "kodi",
+            "focus": "p"
+          },
+          {
+            "cam": "wide",
+            "cue": "Misri"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Sio shairi wala unabii wa kifalme. Maandishi ya Misri yalikaa kimya bila mtu kuyasoma.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "scroll",
+            "id": "sc",
+            "look": "scholar",
+            "mood": "sad"
+          }
+        ],
+        "era": "egypt",
+        "label": "Siri iliyofichika",
+        "props": [
+          {
+            "at": [
+              -1.1,
+              -1.3
+            ],
+            "kind": "column"
+          },
+          {
+            "at": [
+              1.1,
+              -1.2
+            ],
+            "kind": "statue"
+          }
+        ],
+        "set": "desert",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "close",
+            "cue": "Maandishi",
+            "focus": "sc"
+          },
+          {
+            "cam": "pull",
+            "cue": "kimya",
+            "focus": "sc"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Turudi nyuma, mwaka 196 kabla ya Kristo. Tangazo moja liliandikwa kwa maandishi matatu tofauti.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.8,
+              0
+            ],
+            "face": "right",
+            "hold": "hammer",
+            "id": "eg",
+            "look": "egyptian"
+          },
+          {
+            "act": "read",
+            "at": [
+              0.8,
+              0
+            ],
+            "face": "eg",
+            "hold": "scroll",
+            "id": "gr",
+            "look": "greek"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 20,
+          "mood": "calm"
+        },
+        "era": "egypt",
+        "label": "196 Kabla ya Kristo",
+        "photo": {
+          "caption": "Picha: Jiwe la Rosetta lenye maandishi matatu",
+          "commons": "File:Rosetta Stone BW.jpeg",
+          "cue": "maandishi"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -0.7
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.7
+            ],
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "temple",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "Tangazo",
+            "focus": "eg"
+          },
+          {
+            "cam": "low",
+            "cue": "matatu",
+            "focus": "gr"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mwaka 1799, wanajeshi wa Ufaransa walilipata jiwe hili karibu na mji wa Rosetta, Misri.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.7,
+              0.2
+            ],
+            "face": "right",
+            "hold": "lantern",
+            "id": "sol",
+            "look": "soldier",
+            "to": [
+              0.1,
+              0.2
+            ]
+          },
+          {
+            "act": "point",
+            "at": [
+              0.85,
+              0
+            ],
+            "face": "sol",
+            "id": "ex",
+            "look": "explorer"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 18,
+          "look": "soldier"
+        },
+        "era": "modern",
+        "label": "Rosetta (Rashid), 1799",
+        "props": [
+          {
+            "at": [
+              0.2,
+              -0.6
+            ],
+            "id": "jiwe",
+            "kind": "rock"
+          },
+          {
+            "at": [
+              -1.5,
+              -1.8
+            ],
+            "kind": "tent"
+          }
+        ],
+        "set": "camp",
+        "shots": [
+          {
+            "cam": "track",
+            "focus": "sol"
+          },
+          {
+            "cam": "insert",
+            "cue": "jiwe",
+            "focus": "jiwe",
+            "shake": true
+          },
+          {
+            "cam": "wide",
+            "cue": "Rosetta"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Lakini hapa ndipo penyewe: tangu 1802 liko Makumbusho ya Uingereza, lakini hakuna aliyeweza kulisoma.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.8,
+              0
+            ],
+            "face": "right",
+            "id": "g",
+            "look": "gentleman",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.8,
+              0
+            ],
+            "face": "g",
+            "id": "sc",
+            "look": "scholar",
+            "mood": "sad"
+          }
+        ],
+        "crowd": {
+          "act": "look",
+          "count": 24,
+          "mood": "calm"
+        },
+        "era": "modern",
+        "label": "Makumbusho ya Uingereza, 1802",
+        "photo": {
+          "caption": "Picha: Jiwe la Rosetta kwenye Makumbusho ya Uingereza, 1985",
+          "commons": "File:Rosetta-stone-display-in-1985.jpg",
+          "cue": "Makumbusho"
+        },
+        "props": [
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.8
+            ],
+            "id": "jiwe",
+            "kind": "rock",
+            "y": 0.85
+          },
+          {
+            "at": [
+              -1.5,
+              -1.8
+            ],
+            "kind": "column"
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "orbit",
+            "focus": "jiwe"
+          },
+          {
+            "cam": "medium",
+            "cue": "Makumbusho",
+            "focus": "g"
+          },
+          {
+            "cam": "close",
+            "cue": "hakuna",
+            "focus": "sc"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Siri yake ni hii: maandishi ya picha, Demotiki, na Kigiriki cha kale yalisema ujumbe mmoja.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "scroll",
+            "id": "ch",
+            "look": "scholar",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Maandishi matatu, ujumbe mmoja",
+        "props": [
+          {
+            "at": [
+              0.7,
+              -0.6
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.7,
+              -0.6
+            ],
+            "kind": "books",
+            "y": 0.85
+          },
+          {
+            "at": [
+              -0.8,
+              -0.8
+            ],
+            "kind": "candles"
+          },
+          {
+            "at": [
+              0,
+              -1.9
+            ],
+            "kind": "map"
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "top"
+          },
+          {
+            "cam": "close",
+            "cue": "Demotiki",
+            "focus": "ch"
+          },
+          {
+            "cam": "push",
+            "cue": "mmoja",
+            "focus": "ch",
+            "mood": {
+              "ch": "happy"
+            }
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Mwaka 1822, Jean-Francois Champollion alitumia Kigiriki kama mwongozo na kutangaza kufumbua maandishi hayo.",
+      "visual": {
+        "cast": [
+          {
+            "act": "cheer",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "scroll",
+            "id": "ch",
+            "look": "scholar",
+            "mood": "happy"
+          }
+        ],
+        "era": "modern",
+        "label": "Champollion, 1822",
+        "props": [
+          {
+            "at": [
+              -0.9,
+              -0.5
+            ],
+            "kind": "table"
+          },
+          {
+            "at": [
+              -0.9,
+              -0.5
+            ],
+            "id": "barua",
+            "kind": "letter",
+            "y": 0.85
+          },
+          {
+            "at": [
+              1.1,
+              -0.8
+            ],
+            "kind": "globe"
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "ch"
+          },
+          {
+            "cam": "close",
+            "cue": "Champollion",
+            "focus": "ch",
+            "shake": true
+          },
+          {
+            "cam": "insert",
+            "cue": "kufumbua",
+            "focus": "barua"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Kumbe siri ya Misri haikufunguliwa na hazina, bali na tangazo la kodi lililorudiwa mara tatu.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "calm"
+          }
+        ],
+        "era": "africa",
+        "label": "Tangazo lililobadili historia",
+        "photo": {
+          "caption": "Picha: Jiwe la Rosetta, kutoka kitabu cha 1922",
+          "commons": "File:The Rosetta Stone.jpg",
+          "cue": "tangazo"
+        },
+        "props": [
+          {
+            "at": [
+              1.0,
+              -0.6
+            ],
+            "id": "jiwe",
+            "kind": "rock"
+          },
+          {
+            "at": [
+              -1.1,
+              -0.5
+            ],
+            "kind": "drum"
+          }
+        ],
+        "set": "magofu",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "s"
+          },
+          {
+            "cam": "insert",
+            "cue": "tangazo",
+            "focus": "jiwe"
+          },
+          {
+            "cam": "wide",
+            "cue": "tatu"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Je, jiwe hili libaki makumbusho au lirudishwe Misri? Andika maoni yako, kisha nifollow!",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              0,
+              0
+            ],
+            "hold": "lantern",
+            "id": "s",
+            "look": "msimulizi",
+            "mood": "happy"
+          }
+        ],
+        "era": "africa",
+        "label": "City Street",
+        "set": "pwani",
+        "shots": [
+          {
+            "cam": "medium",
+            "focus": "s"
+          },
+          {
+            "cam": "close",
+            "cue": "au",
+            "focus": "s"
+          },
+          {
+            "cam": "wide",
+            "cue": "nifollow",
+            "do": {
+              "s": "wave"
+            }
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Mwaka 196 kabla ya Kristo, tangazo moja liliandikwa kwa maandishi matatu: ya picha, Demotiki, na Kigiriki cha kale.\nWanajeshi wa Ufaransa walilipata Rosetta mwaka 1799, na Champollion alifumbua siri hiyo mwaka 1822.\nJe, jiwe hili libaki makumbusho au lirudishwe Misri?",
+    "hashtags": [
+      "#historia",
+      "#Tanzania",
+      "#Misri",
+      "#JiweLaRosetta",
+      "#SiriZaDunia"
+    ],
+    "hook": "Kwa nini tangazo la kodi lilifungua siri ya maandishi ya Misri?",
+    "ytDescription": "Jiwe la Rosetta lina tangazo moja la kodi lililoandikwa kwa maandishi matatu na kufumbua siri ya maandishi ya Misri ya kale. Nifollow upate simulizi nyingine za historia na siri za dunia.",
+    "ytTags": [
+      "Jiwe la Rosetta",
+      "Rosetta Stone",
+      "historia ya Misri",
+      "Champollion",
+      "maandishi ya Misri",
+      "siri za dunia",
+      "historia"
+    ],
+    "ytTitle": "Jiwe la Rosetta: Tangazo la Kodi Lilivyofungua Siri ya Misri"
+  },
+  "style": "editorial",
+  "theme": "royal",
+  "voice": {
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "street-george"
+  }
+}

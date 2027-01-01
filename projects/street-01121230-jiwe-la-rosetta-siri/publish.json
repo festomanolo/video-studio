@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "bb6062b4-0748-4d59-8c64-f6151c853766",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/cSZeRjKao2.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798732945.25582,
+  "queuedAt": 1798732858.741644,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Kwa nini tangazo la kodi lilifungua siri ya maandishi ya Misri?\n\nMwaka 196 kabla ya Kristo, tangazo moja liliandikwa kwa maandishi matatu: ya picha, Demotiki, na Kigiriki cha kale. Wanajeshi wa Ufaransa walilipata Rosetta mwaka 1799, na Champollion alifumbua siri hiyo mwaka 1822. Je, jiwe hili libaki makumbusho au lirudishwe Misri?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#historia #Tanzania #Misri #JiweLaRosetta #SiriZaDunia\n\nCredits:\nmusic \"Egypt Detective Flute Orcherstra Piano Atmo Dark Thriller Strings Cinematic Music Surround.wav\" by szegvari (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/szegvari/sounds/609748\nimage \"Rosetta Stone BW\" by Unknown authorUnknown author (Public domain) https://commons.wikimedia.org/wiki/File:Rosetta_Stone_BW.jpeg\nimage \"Rosetta-stone-display-in-1985\" by RickDikeman (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Rosetta-stone-display-in-1985.jpg\nimage \"The Rosetta Stone\" by Book: Sir Ernest Alfred Wallis (1857-1934) Photo: Donald Macbeth (Public domain) https://commons.wikimedia.org/wiki/File:The_Rosetta_Stone.jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-12T09:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmybr5izp0006tlxqikdns8ij"
+        }
+      ],
+      "scheduledAt": 1798732945.255544,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
