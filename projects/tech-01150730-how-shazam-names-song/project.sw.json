@@ -1,0 +1,178 @@
+{
+  "caption": "Shazam ignores most of the song, and that is why it works in a noisy room. #shazam #howitworks #audiofingerprint #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01150730-how-shazam-names-song-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient night synth",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Shazam hupuuza sehemu kubwa ya wimbo, na ndiyo sababu inafanya kazi.",
+      "visual": {
+        "bgQuery": "cafe music crowd",
+        "kicker": "JINSI SHAZAM INAVYOFANYA KAZI",
+        "title": "Puuza Sehemu Kubwa Ya Wimbo",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Kwenye chumba chenye kelele, mazungumzo na sauti za vikombe huficha maelezo laini ya wimbo.",
+      "visual": {
+        "bgQuery": "noisy coffee shop",
+        "items": [
+          {
+            "cue": "kelele",
+            "icon": "🗣️",
+            "text": "Mazungumzo ya chumbani"
+          },
+          {
+            "cue": "vikombe",
+            "icon": "☕",
+            "text": "Sauti za vikombe"
+          },
+          {
+            "cue": "laini",
+            "icon": "🎵",
+            "text": "Maelezo laini hupotea"
+          }
+        ],
+        "title": "Kwa Nini Kelele Hupoteza Wimbo",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Hivyo Shazam hugeuza kipande chako kuwa ramani ya muda na sauti ya juu au chini.",
+      "visual": {
+        "bgQuery": "sound wave screen",
+        "nodes": [
+          {
+            "cue": "kipande",
+            "id": "clip",
+            "label": "Kipande Kifupi",
+            "sub": "kutoka chumbani"
+          },
+          {
+            "cue": "ramani",
+            "id": "map",
+            "label": "Ramani Ya Sauti",
+            "sub": "muda kwa mlalo"
+          },
+          {
+            "cue": "juu",
+            "id": "pitch",
+            "label": "Sauti Za Juu",
+            "sub": "alama kubwa huonekana"
+          }
+        ],
+        "title": "Kugeuza Sauti Kuwa Ramani",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kisha hubakisha tu vilele vyenye sauti kubwa zaidi, kama nyota angani usiku.",
+      "visual": {
+        "kicker": "MBINU YA NYOTA",
+        "preset": "cubes",
+        "subtitle": "Vilele vyenye sauti kubwa pekee hubaki",
+        "title": "Nyota Angani Usiku",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Huunganisha vilele viwili vinavyong'aa na muda kati yao, kutengeneza alama ya kipekee ya sauti.",
+      "visual": {
+        "bgQuery": "starry night sky",
+        "nodes": [
+          {
+            "cue": "viwili",
+            "id": "pair",
+            "label": "Jozi Ya Vilele",
+            "sub": "sauti mbili kali"
+          },
+          {
+            "cue": "muda",
+            "id": "gap",
+            "label": "Muda Kati Yao",
+            "sub": "nafasi ya kati"
+          },
+          {
+            "cue": "alama",
+            "id": "fp",
+            "label": "Alama Ya Sauti",
+            "sub": "muundo mdogo"
+          }
+        ],
+        "title": "Jinsi Alama Ya Sauti Inavyoundwa",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Vilele hivyo vikali huonekana hata juu ya kelele, na seva huvilinganisha kwa sekunde chache.",
+      "visual": {
+        "bgQuery": "server rack lights",
+        "items": [
+          {
+            "cue": "vikali",
+            "icon": "✨",
+            "text": "Vilele vikali huonekana"
+          },
+          {
+            "cue": "seva",
+            "icon": "🗄️",
+            "text": "Hulinganishwa na hifadhi"
+          },
+          {
+            "cue": "sekunde",
+            "icon": "⚡",
+            "text": "Hupatikana kwa sekunde"
+          }
+        ],
+        "title": "Haraka Hata Kwenye Kelele",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Shazam ilianzishwa mwaka tisini na tisa, na mwanzilishi mwenza Avery Wang alibuni mbinu hiyo.",
+      "visual": {
+        "bgQuery": "smartphone music headphones",
+        "label": "Shazam ilianzishwa",
+        "sub": "Mbinu iliyobuniwa na mwanzilishi mwenza Avery Wang",
+        "type": "stat",
+        "value": "1999"
+      }
+    },
+    {
+      "say": "Acha kelele za ziada, na mifumo huangaza. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "headphones neon night",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Acha Kelele Za Ziada",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Hugeuza kipande cha sauti kuwa ramani ya vilele vikali, kama nyota angani usiku.\nJozi za vilele hivyo hupenya katikati ya kelele na sauti za vikombe.\nNi sehemu gani yenye kelele zaidi umewahi kujaribu kutafuta wimbo kwa Shazam?",
+    "hashtags": [
+      "#shazam",
+      "#teknolojia",
+      "#muziki",
+      "#alamaYasauti",
+      "#maajabuyateknolojia"
+    ],
+    "hook": "Shazam hupuuza sehemu kubwa ya wimbo, na ndiyo sababu inafanya kazi. Hivi ndivyo inavyofanya."
+  },
+  "style": "tech",
+  "theme": "aurora",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}

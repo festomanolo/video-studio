@@ -1,0 +1,332 @@
+{
+  "caption": "Shazam ignores most of the song, and that is why it works in a noisy room. #shazam #howitworks #audiofingerprint #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01150730-how-shazam-names-song",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient night synth",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Shazam ignores most of the song, and that is why it works.",
+      "visual": {
+        "bgQuery": "cafe music crowd",
+        "kicker": "HOW SHAZAM WORKS",
+        "title": "Ignore Most of the Song",
+        "type": "title"
+      }
+    },
+    {
+      "say": "In a noisy room, chatter and clinking cups drown out soft song details.",
+      "visual": {
+        "bgQuery": "noisy coffee shop",
+        "items": [
+          {
+            "cue": "noisy",
+            "icon": "🗣️",
+            "text": "Room chatter"
+          },
+          {
+            "cue": "clinking",
+            "icon": "☕",
+            "text": "Clinking cups"
+          },
+          {
+            "cue": "soft",
+            "icon": "🎵",
+            "text": "Soft details get lost"
+          }
+        ],
+        "title": "Why Noise Ruins Matching",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "So Shazam turns your clip into a map of time and pitch.",
+      "visual": {
+        "bgQuery": "sound wave screen",
+        "nodes": [
+          {
+            "cue": "clip",
+            "id": "clip",
+            "label": "Short Clip",
+            "sub": "from the room"
+          },
+          {
+            "cue": "map",
+            "id": "map",
+            "label": "Sound Map",
+            "sub": "time across"
+          },
+          {
+            "cue": "pitch",
+            "id": "pitch",
+            "label": "Pitch Up",
+            "sub": "loud spots stand out"
+          }
+        ],
+        "title": "Turning Sound Into a Map",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Then it keeps only the loudest peaks, like stars in a night sky.",
+      "visual": {
+        "kicker": "THE STAR MAP TRICK",
+        "preset": "cubes",
+        "subtitle": "Only the loudest peaks stay",
+        "title": "Stars in a Night Sky",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "It pairs bright peaks with the time between them, building a compact fingerprint.",
+      "visual": {
+        "bgQuery": "starry night sky",
+        "nodes": [
+          {
+            "cue": "pairs",
+            "id": "pair",
+            "label": "Peak Pair",
+            "sub": "two bright notes"
+          },
+          {
+            "cue": "time",
+            "id": "gap",
+            "label": "Time Gap",
+            "sub": "space between them"
+          },
+          {
+            "cue": "fingerprint",
+            "id": "fp",
+            "label": "Audio Fingerprint",
+            "sub": "compact pattern"
+          }
+        ],
+        "title": "How a Fingerprint Forms",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Those loud peaks survive the chatter, so the database matches them in seconds.",
+      "visual": {
+        "bgQuery": "server rack lights",
+        "items": [
+          {
+            "cue": "loud",
+            "icon": "✨",
+            "text": "Loud peaks stand out"
+          },
+          {
+            "cue": "database",
+            "icon": "🗄️",
+            "text": "Checked against database"
+          },
+          {
+            "cue": "seconds",
+            "icon": "⚡",
+            "text": "Matched in seconds"
+          }
+        ],
+        "title": "Fast Even in Noise",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Shazam began in 1999, with co-founder Avery Wang designing that song-matching trick.",
+      "visual": {
+        "bgQuery": "smartphone music headphones",
+        "label": "Shazam was founded",
+        "sub": "Algorithm designed by co-founder Avery Wang",
+        "type": "stat",
+        "value": "1999"
+      }
+    },
+    {
+      "say": "Leave out the clutter, and patterns shine. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "headphones neon night",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Leave Out the Clutter",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "It turns a clip into a map of loud peaks, like stars in a night sky.\nPairs of bright peaks cut straight through chatter and clinking cups.\nWhat is the loudest place you have ever tried to Shazam a song?",
+    "card": {
+      "bottom": "It maps only the loudest peaks, like stars in a night sky.",
+      "top": "Shazam ignores most of the song, and that is why it works"
+    },
+    "hashtags": [
+      "#shazam",
+      "#audiofingerprint",
+      "#howitworks",
+      "#techhistory",
+      "#everydaytech"
+    ],
+    "hook": "Shazam ignores most of the song, and that is why it works. Here is the trick.",
+    "ytDescription": "Shazam was founded in 1999, and co-founder Avery Wang designed its algorithm to ignore most of a recording and match only the loudest frequency peaks like stars in a night sky. Watch next: more magic hiding in your everyday tech.",
+    "ytTags": [
+      "how Shazam works",
+      "Shazam algorithm",
+      "Avery Wang",
+      "audio fingerprint",
+      "music recognition",
+      "everyday tech"
+    ],
+    "ytTitle": "Why Shazam Ignores Most of the Song to Name It in Seconds"
+  },
+  "style": "tech",
+  "theme": "aurora",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Shazam hupuuza sehemu kubwa ya wimbo, na ndiyo sababu inafanya kazi.",
+          "visual": {
+            "kicker": "JINSI SHAZAM INAVYOFANYA KAZI",
+            "title": "Puuza Sehemu Kubwa Ya Wimbo"
+          }
+        },
+        {
+          "say": "Kwenye chumba chenye kelele, mazungumzo na sauti za vikombe huficha maelezo laini ya wimbo.",
+          "visual": {
+            "items": [
+              {
+                "cue": "kelele",
+                "icon": "🗣️",
+                "text": "Mazungumzo ya chumbani"
+              },
+              {
+                "cue": "vikombe",
+                "icon": "☕",
+                "text": "Sauti za vikombe"
+              },
+              {
+                "cue": "laini",
+                "icon": "🎵",
+                "text": "Maelezo laini hupotea"
+              }
+            ],
+            "title": "Kwa Nini Kelele Hupoteza Wimbo"
+          }
+        },
+        {
+          "say": "Hivyo Shazam hugeuza kipande chako kuwa ramani ya muda na sauti ya juu au chini.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "kipande",
+                "id": "clip",
+                "label": "Kipande Kifupi",
+                "sub": "kutoka chumbani"
+              },
+              {
+                "cue": "ramani",
+                "id": "map",
+                "label": "Ramani Ya Sauti",
+                "sub": "muda kwa mlalo"
+              },
+              {
+                "cue": "juu",
+                "id": "pitch",
+                "label": "Sauti Za Juu",
+                "sub": "alama kubwa huonekana"
+              }
+            ],
+            "title": "Kugeuza Sauti Kuwa Ramani"
+          }
+        },
+        {
+          "say": "Kisha hubakisha tu vilele vyenye sauti kubwa zaidi, kama nyota angani usiku.",
+          "visual": {
+            "kicker": "MBINU YA NYOTA",
+            "subtitle": "Vilele vyenye sauti kubwa pekee hubaki",
+            "title": "Nyota Angani Usiku"
+          }
+        },
+        {
+          "say": "Huunganisha vilele viwili vinavyong'aa na muda kati yao, kutengeneza alama ya kipekee ya sauti.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "viwili",
+                "id": "pair",
+                "label": "Jozi Ya Vilele",
+                "sub": "sauti mbili kali"
+              },
+              {
+                "cue": "muda",
+                "id": "gap",
+                "label": "Muda Kati Yao",
+                "sub": "nafasi ya kati"
+              },
+              {
+                "cue": "alama",
+                "id": "fp",
+                "label": "Alama Ya Sauti",
+                "sub": "muundo mdogo"
+              }
+            ],
+            "title": "Jinsi Alama Ya Sauti Inavyoundwa"
+          }
+        },
+        {
+          "say": "Vilele hivyo vikali huonekana hata juu ya kelele, na seva huvilinganisha kwa sekunde chache.",
+          "visual": {
+            "items": [
+              {
+                "cue": "vikali",
+                "icon": "✨",
+                "text": "Vilele vikali huonekana"
+              },
+              {
+                "cue": "seva",
+                "icon": "🗄️",
+                "text": "Hulinganishwa na hifadhi"
+              },
+              {
+                "cue": "sekunde",
+                "icon": "⚡",
+                "text": "Hupatikana kwa sekunde"
+              }
+            ],
+            "title": "Haraka Hata Kwenye Kelele"
+          }
+        },
+        {
+          "say": "Shazam ilianzishwa mwaka tisini na tisa, na mwanzilishi mwenza Avery Wang alibuni mbinu hiyo.",
+          "visual": {
+            "label": "Shazam ilianzishwa",
+            "sub": "Mbinu iliyobuniwa na mwanzilishi mwenza Avery Wang"
+          }
+        },
+        {
+          "say": "Acha kelele za ziada, na mifumo huangaza. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Acha Kelele Za Ziada"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Hugeuza kipande cha sauti kuwa ramani ya vilele vikali, kama nyota angani usiku.\nJozi za vilele hivyo hupenya katikati ya kelele na sauti za vikombe.\nNi sehemu gani yenye kelele zaidi umewahi kujaribu kutafuta wimbo kwa Shazam?",
+        "hashtags": [
+          "#shazam",
+          "#teknolojia",
+          "#muziki",
+          "#alamaYasauti",
+          "#maajabuyateknolojia"
+        ],
+        "hook": "Shazam hupuuza sehemu kubwa ya wimbo, na ndiyo sababu inafanya kazi. Hivi ndivyo inavyofanya."
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
