@@ -1,0 +1,333 @@
+{
+  "caption": "The road under your tyres is quietly watching for your car. #trafficlights #inductiveloop #everydaytech #howitworks",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01130730-how-traffic-light-knows",
+  "mode": "explainer",
+  "music": {
+    "query": "light tech ambient",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "The road under your tyres is quietly watching for your car.",
+      "visual": {
+        "bgQuery": "traffic light intersection",
+        "kicker": "HIDDEN IN THE ROAD",
+        "title": "How Traffic Lights Notice You",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Many intersections hide one coil of wire in shallow cuts, called an inductive loop.",
+      "visual": {
+        "bgQuery": "asphalt road surface",
+        "label": "coil of wire under the road",
+        "sub": "called an inductive loop",
+        "type": "stat",
+        "value": "1"
+      }
+    },
+    {
+      "say": "Think of a metal detector. Electricity runs through that coil and creates a magnetic field.",
+      "visual": {
+        "bgQuery": "metal detector",
+        "items": [
+          {
+            "cue": "detector",
+            "icon": "🔍",
+            "text": "Acts like a metal detector"
+          },
+          {
+            "cue": "Electricity",
+            "icon": "⚡",
+            "text": "Electricity flows through the coil"
+          },
+          {
+            "cue": "magnetic",
+            "icon": "🧲",
+            "text": "Creates an invisible magnetic field"
+          }
+        ],
+        "title": "An Invisible Metal Detector",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "It sits there quietly until a heavy metal vehicle rolls right over the cut lines.",
+      "visual": {
+        "bgQuery": "car stopping intersection",
+        "kicker": "INVISIBLE FIELD",
+        "preset": "orbit",
+        "subtitle": "One car changes everything above the coil",
+        "title": "Waiting for Metal",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Your car's metal disturbs that magnetic field and alters the coil's electrical behaviour.",
+      "visual": {
+        "bgQuery": "car tire asphalt",
+        "nodes": [
+          {
+            "cue": "metal",
+            "id": "car",
+            "label": "Car's Metal",
+            "sub": "passes over loop"
+          },
+          {
+            "cue": "magnetic",
+            "id": "field",
+            "label": "Magnetic Field",
+            "sub": "shifts instantly"
+          },
+          {
+            "cue": "electrical",
+            "id": "coil",
+            "label": "Coil Behaviour",
+            "sub": "electricity changes"
+          }
+        ],
+        "title": "How the Coil Feels You",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "A roadside controller box notices that shift and tells the light you are waiting.",
+      "visual": {
+        "bgQuery": "traffic signal box",
+        "nodes": [
+          {
+            "cue": "shift",
+            "id": "shift",
+            "label": "Signal Shift",
+            "sub": "from buried coil"
+          },
+          {
+            "cue": "box",
+            "id": "box",
+            "label": "Controller Box",
+            "sub": "by the roadside"
+          },
+          {
+            "cue": "light",
+            "id": "light",
+            "label": "Traffic Light",
+            "sub": "vehicle is waiting"
+          }
+        ],
+        "title": "From Road to Green Light",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "That explains why small bicycles with little metal sometimes fail to trigger older loops.",
+      "visual": {
+        "bgQuery": "bicycle city street",
+        "items": [
+          {
+            "cue": "bicycles",
+            "icon": "🚲",
+            "text": "Small bicycles are light"
+          },
+          {
+            "cue": "metal",
+            "icon": "🔍",
+            "text": "Very little metal to sense"
+          },
+          {
+            "cue": "older",
+            "icon": "⚠️",
+            "text": "Older loops may miss them"
+          }
+        ],
+        "title": "Why Bicycles Get Missed",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Every green light remembers you are there. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "green traffic light",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Every Green Light Notices You",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Shallow cuts in the asphalt hide a simple coil of wire and a magnetic field.\nWhen your car's metal rolls over it, a roadside box tells the light you are waiting.\nHave you ever been stuck at a red light on a bicycle?",
+    "card": {
+      "bottom": "A buried coil of wire feels your car's metal and tells the light.",
+      "top": "The road under your tyres is watching for your car"
+    },
+    "hashtags": [
+      "#trafficlights",
+      "#inductiveloop",
+      "#everydaytech",
+      "#howitworks",
+      "#engineering"
+    ],
+    "hook": "The road under your tyres is quietly watching for your car. How does it know you arrived?",
+    "ytDescription": "Many traffic lights hide an inductive loop of wire under the road to sense a car's metal through a magnetic field. Watch next for more hidden magic in everyday technology.",
+    "ytTags": [
+      "traffic light sensor",
+      "inductive loop",
+      "how traffic lights work",
+      "everyday tech",
+      "road sensor",
+      "magnetic field"
+    ],
+    "ytTitle": "How a Traffic Light Knows Your Car Is Waiting"
+  },
+  "style": "tech",
+  "theme": "blueprint",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Barabara chini ya matairi yako inasubiri kimya kimya kuona gari lako.",
+          "visual": {
+            "kicker": "IMEFICHWA BARABARANI",
+            "title": "Taa za Trafiki Zinavyokutambua"
+          }
+        },
+        {
+          "say": "Njia panda nyingi huficha koili moja ya waya kwenye michoro midogo, inaitwa inductive loop.",
+          "visual": {
+            "label": "koili moja ya waya chini ya barabara",
+            "sub": "inaitwa inductive loop"
+          }
+        },
+        {
+          "say": "Fikiria kifaa cha kutafuta chuma. Umeme hupita kwenye koili hiyo na kutengeneza uwanja wa sumaku.",
+          "visual": {
+            "items": [
+              {
+                "cue": "chuma",
+                "icon": "🔍",
+                "text": "Kama kifaa cha kutafuta chuma"
+              },
+              {
+                "cue": "Umeme",
+                "icon": "⚡",
+                "text": "Umeme hupita kwenye koili"
+              },
+              {
+                "cue": "sumaku",
+                "icon": "🧲",
+                "text": "Hutengeneza uwanja wa sumaku"
+              }
+            ],
+            "title": "Kifaa cha Chuma Kisichoonekana"
+          }
+        },
+        {
+          "say": "Inakaa kimya hadi chombo chenye chuma kingi kinapopita juu ya mistari hiyo ya barabara.",
+          "visual": {
+            "kicker": "UWANJA USIOONEKANA",
+            "subtitle": "Gari moja linabadilisha kila kitu juu ya koili",
+            "title": "Inasubiri Chuma"
+          }
+        },
+        {
+          "say": "Chuma cha gari lako huvuruga uwanja huo wa sumaku na kubadili tabia ya umeme wa koili.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Chuma",
+                "id": "car",
+                "label": "Chuma cha Gari",
+                "sub": "hupita juu ya koili"
+              },
+              {
+                "cue": "sumaku",
+                "id": "field",
+                "label": "Uwanja wa Sumaku",
+                "sub": "hubadilika mara moja"
+              },
+              {
+                "cue": "umeme",
+                "id": "coil",
+                "label": "Tabia ya Koili",
+                "sub": "umeme hubadilika"
+              }
+            ],
+            "title": "Koili Inavyokuhisi"
+          }
+        },
+        {
+          "say": "Mabadiliko hayo yanaposikika na kisanduku cha udhibiti pembeni, kinaiambia taa kuwa unasubiri.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Mabadiliko",
+                "id": "shift",
+                "label": "Mabadiliko",
+                "sub": "kutoka kwenye koili"
+              },
+              {
+                "cue": "kisanduku",
+                "id": "box",
+                "label": "Kisanduku cha Udhibiti",
+                "sub": "pembeni ya barabara"
+              },
+              {
+                "cue": "taa",
+                "id": "light",
+                "label": "Taa ya Trafiki",
+                "sub": "gari linasubiri"
+              }
+            ],
+            "title": "Kutoka Barabarani Hadi Taa ya Kijani"
+          }
+        },
+        {
+          "say": "Ndiyo maana baiskeli ndogo zenye chuma kidogo wakati mwingine haziwezi kuamsha koili za zamani.",
+          "visual": {
+            "items": [
+              {
+                "cue": "baiskeli",
+                "icon": "🚲",
+                "text": "Baiskeli ndogo ni nyepesi"
+              },
+              {
+                "cue": "chuma",
+                "icon": "🔍",
+                "text": "Zina chuma kidogo sana"
+              },
+              {
+                "cue": "zamani",
+                "icon": "⚠️",
+                "text": "Koili za zamani zinaweza kuzikosa"
+              }
+            ],
+            "title": "Kwa Nini Baiskeli Haziwashi Taa"
+          }
+        },
+        {
+          "say": "Kila taa ya kijani inakumbuka kuwa upo. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Kila Taa ya Kijani Inakuona"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Chini ya lami kuna koili ya waya na uwanja wa sumaku usioonekana.\nChuma cha gari lako kinapopita juu yake, kisanduku cha pembeni kinaiambia taa kuwa unasubiri.\nUmewahi kukwama kwenye taa nyekundu ukiwa na baiskeli?",
+        "hashtags": [
+          "#taazatrafiki",
+          "#inductiveloop",
+          "#teknolojia",
+          "#inavyofanyakazi",
+          "#uhandisi"
+        ],
+        "hook": "Barabara chini ya matairi yako inasubiri kuona gari lako. Inajuaje kuwa umefika?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "caption": "To make your phone chip, a laser hits molten tin 50,000 times a second. #ASML #microchips #semiconductor #techfacts #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01121930-the-machine-that-hits-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient electronic pulse",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Kutengeneza chip ya simu yako, leza inapiga matone ya chuma kilichoyeyuka.",
+      "visual": {
+        "bgQuery": "silicon microchip",
+        "kicker": "NDANI YA CHIP",
+        "title": "Leza Inapiga Chuma Kilichoyeyuka",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Kampuni ya Uholanzi A S M L inatumia mwanga wenye urefu wa nanomita kumi na tatu nukta tano.",
+      "visual": {
+        "bgQuery": "semiconductor cleanroom",
+        "label": "nanomita urefu wa wimbi",
+        "sub": "Mwanga wa extreme ultraviolet, kutoka ASML",
+        "type": "stat",
+        "value": "13.5"
+      }
+    },
+    {
+      "say": "Ni kama kuchapa vivuli kwa mwanga, ila hewa na kioo huunyonya mwanga huu.",
+      "visual": {
+        "bgQuery": "glass lens",
+        "items": [
+          {
+            "cue": "kuchapa",
+            "icon": "💡",
+            "text": "Kuchapa kwa mwanga"
+          },
+          {
+            "cue": "hewa",
+            "icon": "💨",
+            "text": "Hewa huunyonya"
+          },
+          {
+            "cue": "kioo",
+            "icon": "🔍",
+            "text": "Kioo pia huunyonya"
+          }
+        ],
+        "title": "Kwa Nini Ni Ngumu",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Ndiyo maana kazi yote hufanyika ndani ya ombwe, kwa vioo laini sana vinavyoakisi mwanga.",
+      "visual": {
+        "kicker": "BILA HEWA, BILA LENZI",
+        "preset": "orbit",
+        "subtitle": "Vioo laini sana vinaakisi mwanga",
+        "title": "Ombwe Na Vioo",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Ndani, matone ya bati lililoyeyuka hupigwa mara mbili: yanabapa kwanza, kisha yanageuka plasma inayong'aa.",
+      "visual": {
+        "bgQuery": "laser light",
+        "nodes": [
+          {
+            "cue": "matone",
+            "id": "drop",
+            "label": "Bati Lililoyeyuka",
+            "sub": "tone dogo linaanguka"
+          },
+          {
+            "cue": "yanabapa",
+            "id": "flat",
+            "label": "Pigo La Kwanza",
+            "sub": "linabapa tone"
+          },
+          {
+            "cue": "plasma",
+            "id": "plasma",
+            "label": "Pigo La Pili",
+            "sub": "plasma inayotoa mwanga"
+          }
+        ],
+        "title": "Mapigo Mawili Ya Leza",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Plasma hiyo inatoa mwanga wa ajabu, na haya hutokea mara elfu hamsini kila sekunde.",
+      "visual": {
+        "bgQuery": "laser beam spark",
+        "label": "mara kila sekunde",
+        "sub": "Bati lililoyeyuka linageuzwa mwanga",
+        "type": "stat",
+        "value": "50,000"
+      }
+    },
+    {
+      "say": "Kifaa hicho kidogo mfukoni mwako kinategemea ushirikiano wa ajabu na usahihi wa hali ya juu.",
+      "visual": {
+        "bgQuery": "smartphone hand",
+        "items": [
+          {
+            "cue": "mfukoni",
+            "icon": "📱",
+            "text": "Simu yako ya kila siku"
+          },
+          {
+            "cue": "ushirikiano",
+            "icon": "🤝",
+            "text": "Ushirikiano wa ajabu"
+          },
+          {
+            "cue": "usahihi",
+            "icon": "🎯",
+            "text": "Usahihi wa hali ya juu"
+          }
+        ],
+        "title": "Ndani Ya Mfuko Wako",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Kila chip ni muujiza tulivu. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "glowing microchip",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Muujiza Tulivu",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Hewa na kioo huunyonya mwanga mdogo unaohitajika kuchapa chip za kisasa.\nBasi ASML hupiga matone ya bati lililoyeyuka mara mbili ndani ya ombwe ili kutoa plasma inayong'aa.\nNi kifaa gani cha kila siku kinachokushangaza zaidi ukijua kinavyotengenezwa?",
+    "hashtags": [
+      "#ASML",
+      "#teknolojia",
+      "#chipzasimu",
+      "#sayansi",
+      "#everydaytech"
+    ],
+    "hook": "Kutengeneza chip ya simu yako, leza inapiga matone ya chuma kilichoyeyuka. Mara elfu hamsini kwa sekunde."
+  },
+  "style": "tech",
+  "theme": "ember",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "tempo": 1.2,
+    "timesteps": 10
+  }
+}
