@@ -4427,7 +4427,7 @@
       "channel": "street",
       "date": "2027-01-17",
       "engine": "studio",
-      "error": null,
+      "error": "the agent exited with an error",
       "facts": "Siti binti Saad was born around 1880 in the village of Fumba in Zanzibar to a poor family and moved to Ngambo in Stone Town in 1911, selling pottery to make a living. At that time, Taarab music in Zanzibar was sung mainly in Arabic by men for the royal court. Gifted with a powerful voice, Siti binti Saad trained with local musicians and transformed Taarab by singing in Kiswahili for ordinary people, tackling everyday life, love and injustice. Around 1928 and 1929, the Gramophone Company (His Master's Voice) brought her and her group across the Indian Ocean to Bombay, India, making her the first East African vocalist to make commercial gramophone records. Her records sold widely across East Africa. She died in August 1950, and poet Shaaban Robert published her biography in 1956.",
       "format": "shujaa aliyesahaulika",
       "hook": "Muuzaji vyungu alifikaje India kurekodi muziki mwaka 1928?",
