@@ -3853,7 +3853,7 @@
       "slot": "19:30",
       "status": "making",
       "topic": "CRISPR: editing DNA like a word processor",
-      "topic": "CRISPR: editing DNA like a word processor"
+      "tries": 1
     },
     {
       "authFails": null,
