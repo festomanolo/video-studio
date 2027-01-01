@@ -1,0 +1,302 @@
+{
+  "caption": "Even the company delivering your message cannot read what you wrote. #endtoendencryption #encryption #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01160730-how-end-to-end",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient minimal electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Even the company delivering your message cannot read what you wrote.",
+      "visual": {
+        "bgQuery": "smartphone screen",
+        "kicker": "END-TO-END ENCRYPTION",
+        "title": "Locked Before It Leaves",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Your phone scrambles the message before leaving, and only the receiver's device unscrambles it.",
+      "visual": {
+        "bgQuery": "smartphone typing",
+        "nodes": [
+          {
+            "cue": "phone",
+            "id": "sender",
+            "label": "Your Phone",
+            "sub": "scrambles before leaving"
+          },
+          {
+            "cue": "leaving",
+            "id": "transit",
+            "label": "In Transit",
+            "sub": "travels as scrambled text"
+          },
+          {
+            "cue": "receiver",
+            "id": "receiver",
+            "label": "Receiver's Device",
+            "sub": "unscrambles every word"
+          }
+        ],
+        "title": "Locked End To End",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "How can only one device open it? Picture an open padlock on a box.",
+      "visual": {
+        "bgQuery": "brass padlock",
+        "kicker": "THE EVERYDAY ANALOGY",
+        "subtitle": "Easy to snap shut, yours alone to open",
+        "title": "An Open Padlock",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Anyone can snap your public padlock shut on that box. That's your public key.",
+      "visual": {
+        "bgQuery": "padlock box",
+        "items": [
+          {
+            "cue": "Anyone",
+            "icon": "🔓",
+            "text": "Share an open padlock freely"
+          },
+          {
+            "cue": "snap",
+            "icon": "📦",
+            "text": "Anyone can snap it shut on a box"
+          },
+          {
+            "cue": "key",
+            "icon": "🔑",
+            "text": "In tech, that is your public key"
+          }
+        ],
+        "title": "Your Public Padlock",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Your public key locks the box, yet only your private key opens it.",
+      "visual": {
+        "bgQuery": "metal key",
+        "nodes": [
+          {
+            "cue": "public",
+            "id": "pub",
+            "label": "Public Key",
+            "sub": "snaps the padlock shut"
+          },
+          {
+            "cue": "box",
+            "id": "box",
+            "label": "Locked Box",
+            "sub": "sealed for travel"
+          },
+          {
+            "cue": "private",
+            "id": "priv",
+            "label": "Private Key",
+            "sub": "yours alone opens it"
+          }
+        ],
+        "title": "Public Locks, Private Opens",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "The company's servers pass that locked box along without holding the key to open it.",
+      "visual": {
+        "bgQuery": "server rack",
+        "label": "keys held by company servers",
+        "sub": "They pass the locked box along unopened",
+        "type": "stat",
+        "value": "0"
+      }
+    },
+    {
+      "say": "Someone tapping the internet cable sees only scrambled data. That is end-to-end encryption.",
+      "visual": {
+        "kicker": "SAFE ON THE WIRE",
+        "preset": "globe",
+        "subtitle": "Cable tappers see only scrambled data",
+        "title": "Scrambled Across The Internet",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Clever locks protect your private words. Follow for the magic hiding in your everyday tech.",
+      "visual": {
+        "bgQuery": "smartphone hand",
+        "cta": "Follow for the magic hiding in your everyday tech",
+        "title": "Clever Locks Protect Your Words",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Your phone snaps a public padlock shut before the message ever leaves.\nCompany servers pass that locked box along without holding the private key.\nDo you trust locked digital messages more than a sealed paper letter?",
+    "card": {
+      "bottom": "Your phone locks the box first, and only the receiver holds the key.",
+      "top": "Even the company delivering your text cannot read it"
+    },
+    "hashtags": [
+      "#endtoendencryption",
+      "#encryption",
+      "#digitalprivacy",
+      "#howitworks",
+      "#everydaytech"
+    ],
+    "hook": "Even the company delivering your message cannot read what you wrote. How do they deliver it blind?",
+    "ytDescription": "End-to-end encryption scrambles a message on your phone before it leaves, passing through servers as a locked box only the receiver's private key can open. Watch next for more magic hiding in your everyday tech.",
+    "ytTags": [
+      "end-to-end encryption",
+      "how encryption works",
+      "public key private key",
+      "digital privacy",
+      "everyday tech",
+      "messaging security"
+    ],
+    "ytTitle": "Why Messaging Companies Cannot Read Your Encrypted Texts"
+  },
+  "style": "clean",
+  "theme": "royal",
+  "translations": {
+    "sw": {
+      "scenes": [
+        {
+          "say": "Hata kampuni inayofikisha ujumbe wako haiwezi kusoma ulichoandika.",
+          "visual": {
+            "kicker": "ULINZI WA UJUMBE",
+            "title": "Umefungwa Kabla Haujatoka"
+          }
+        },
+        {
+          "say": "Simu yako huvuruga ujumbe kabla haujatoka, na kifaa cha mpokeaji pekee ndicho huufungua.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "Simu",
+                "id": "sender",
+                "label": "Simu Yako",
+                "sub": "huvuruga ujumbe kwanza"
+              },
+              {
+                "cue": "haujatoka",
+                "id": "transit",
+                "label": "Ukiwa Njiani",
+                "sub": "herufi zimevurugwa"
+              },
+              {
+                "cue": "mpokeaji",
+                "id": "receiver",
+                "label": "Kifaa Cha Mpokeaji",
+                "sub": "huufungua usomeke"
+              }
+            ],
+            "title": "Ulinzi Mwanzo Hadi Mwisho"
+          }
+        },
+        {
+          "say": "Kifaa kimoja pekee kinaufunguaje? Fikiria kufuli lililo wazi juu ya sanduku.",
+          "visual": {
+            "kicker": "MFANO WA KAWAIDA",
+            "subtitle": "Rahisi kulifunga, mwenye ufunguo pekee hulifungua",
+            "title": "Kufuli Lililo Wazi"
+          }
+        },
+        {
+          "say": "Mtu yeyote anaweza kulifunga kufuli lako kwenye sanduku. Huo ni kama ufunguo wa umma.",
+          "visual": {
+            "items": [
+              {
+                "cue": "yeyote",
+                "icon": "🔓",
+                "text": "Unatoa kufuli lililo wazi kwa wote"
+              },
+              {
+                "cue": "kulifunga",
+                "icon": "📦",
+                "text": "Mtu yeyote anaweza kulifunga sandukuni"
+              },
+              {
+                "cue": "umma",
+                "icon": "🔑",
+                "text": "Huo unaitwa ufunguo wako wa umma"
+              }
+            ],
+            "title": "Kufuli Lako La Wazi"
+          }
+        },
+        {
+          "say": "Ufunguo wa umma hufunga sanduku, lakini wewe pekee unashika ufunguo wa siri unaolifungua.",
+          "visual": {
+            "nodes": [
+              {
+                "cue": "umma",
+                "id": "pub",
+                "label": "Ufunguo Wa Umma",
+                "sub": "unafunga kufuli"
+              },
+              {
+                "cue": "sanduku",
+                "id": "box",
+                "label": "Sanduku Lililofungwa",
+                "sub": "tayari kwa safari"
+              },
+              {
+                "cue": "siri",
+                "id": "priv",
+                "label": "Ufunguo Wa Siri",
+                "sub": "wako pekee hufungua"
+              }
+            ],
+            "title": "Wa Umma Hufunga, Wa Siri Hufungua"
+          }
+        },
+        {
+          "say": "Kompyuta za kampuni hupitisha sanduku hilo lililofungwa bila kuwa na ufunguo wa kulifungua.",
+          "visual": {
+            "label": "funguo zilizoshikwa na kampuni",
+            "sub": "Inapitisha tu sanduku lililofungwa bila kulifungua"
+          }
+        },
+        {
+          "say": "Hata mtu akinasa waya wa intaneti njiani, anaona data iliyovurugika tu.",
+          "visual": {
+            "kicker": "SALAMA NJIANI",
+            "subtitle": "Anayenasa waya huona data iliyovurugika tu",
+            "title": "Salama Kwenye Waya Wa Intaneti"
+          }
+        },
+        {
+          "say": "Makufuli ya werevu hulinda mazungumzo yako. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+          "visual": {
+            "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+            "title": "Makufuli Ya Werevu Hulinda Mazungumzo"
+          }
+        }
+      ],
+      "social": {
+        "caption": "Simu yako hufunga ujumbe kama sanduku lenye kufuli kabla haujatoka.\nKompyuta za kampuni hulipitisha sanduku hilo bila kuwa na ufunguo wa siri.\nUnaamini ujumbe wa simu uliofungwa kuliko barua ya bahasha?",
+        "hashtags": [
+          "#usalama",
+          "#teknolojia",
+          "#simu",
+          "#intaneti",
+          "#faragha"
+        ],
+        "hook": "Hata kampuni inayofikisha ujumbe wako haiwezi kusoma ulichoandika. Inaufikishaje bila kuuona?"
+      }
+    }
+  },
+  "voice": {
+    "clone": "fast",
+    "timesteps": 10
+  }
+}
