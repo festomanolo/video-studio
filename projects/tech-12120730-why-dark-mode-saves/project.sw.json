@@ -40,3 +40,14 @@
             "label": "Taa Yake",
             "sub": "kama dirisha"
           }
+        ],
+        "title": "Taa Kwenye Kila Dirisha",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Ili kuonyesha nyeusi, pikseli inajizima tu, na karibu haitumii umeme kabisa.",
+      "visual": {
+        "items": [
+          {
+            "cue": "nyeusi",
