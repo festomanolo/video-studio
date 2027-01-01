@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "71bedb62-aaf0-486d-b32d-bd9d505ce43f",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/mq55qepD4q.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798778241.157122,
+  "queuedAt": 1798778148.438489,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Wakulima walichimba kisima kutafuta maji, wakakuta jeshi la elfu nane chini ya ardhi.\n\nMwaka 1974 karibu na Xi'an, China, wakulima walikuta vipande vya jeshi la udongo la Terracotta. Lililinda kaburi la Qin Shi Huang, mfalme wa kwanza wa China, na kaburi kuu bado halijafukuliwa. Wewe ungependa kaburi hilo lifukuliwe leo, au liachwe lilivyo?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#TerracottaArmy #QinShiHuang #historia #Tanzania #sirizadunia\n\nCredits:\nmusic \"Egypt Detective Flute Orcherstra Piano Atmo Dark Thriller Strings Cinematic Music Surround.wav\" by szegvari (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/szegvari/sounds/609748\nimage \"51714-Terracota-Army\" by xiquinhosilva (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:51714-Terracota-Army.jpg\nimage \"Qinshihuang\" by Unknown artistUnknown artist (Public domain) https://commons.wikimedia.org/wiki/File:Qinshihuang.jpg\nimage \"Qin Terracotta Warriors 02\" by Gary Lee Todd, Ph.D. (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Warriors_02.jpg\nimage \"Qin Terracotta Warrior 1b\" by Gary Todd (CC0, http://creativecommons.org/publicdomain/zero/1.0/deed.en) https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Warrior_1b.jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-15T09:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "12:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmyci4dmb000rtlxqy38e8msn"
+        }
+      ],
+      "scheduledAt": 1798778241.156888,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}

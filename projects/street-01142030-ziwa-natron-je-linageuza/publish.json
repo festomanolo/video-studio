@@ -1,0 +1,35 @@
+{
+  "account": "street",
+  "error": null,
+  "media": {
+    "id": "b50e0886-e731-4885-a95c-6c4e1333c3dd",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/3ezUqzPOaO.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798770179.550636,
+  "queuedAt": 1798770104.928718,
+  "status": "done",
+  "targets": {
+    "instagram-street": {
+      "caption": "Ziwa la Tanzania linageuza ndege kuwa mawe? Ukweli utakushangaza.\n\nPicha za ndege walioganda Ziwa Natron zilitisha dunia nzima. Sayansi inaonyesha ukweli tofauti kabisa na nadharia iliyosambaa. Wewe unaliona ni ziwa la kifo au la uhai?\n\n💾 Save uitazame tena  ·  📤 Mtumie rafiki asiyejua hii\n➕ Nifollow @the.citystreet upate historia na siri za Afrika usizozijua\n\n#ZiwaNatron #historia #Tanzania #flamingo #sayansi\n\nCredits:\nmusic \"Suspenseful Strings Music 01\" by Magmi.Soundtracks (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) https://freesound.org/people/Magmi.Soundtracks/sounds/475737\nimage \"Lake Natron, Tanzania (ASTER)\" by NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team (Public domain) https://commons.wikimedia.org/wiki/File:Lake_Natron,_Tanzania_(ASTER).jpg\nimage \"Lake Natron, Tanzania (6446)\" by Astronaut photograph ISS012-E-20456 was acquired March 15, 2006, with a Kodak 760C digital camera using a 400 mm lens, and is provided by the ISS Crew Earth Observations experiment and the Image Science &amp; Analysis Group, Johnson Space Center. The image in this article has been cropped and enhanced to improve contrast. The International Space Station Program supports the laboratory to help astronauts take pictures of Earth that will be of the greatest value to scientists and the public, and to make those images freely available on the Internet. Additional images taken by astronauts and cosmonauts can be viewed at the NASA/JSC Gateway to Astronaut Photography of Earth. (Public domain) https://commons.wikimedia.org/wiki/File:Lake_Natron,_Tanzania_(6446).jpg\nimage \"Flamingos at Lake Natron (1) (28552154096)\" by Richard Mortel from Riyadh, Saudi Arabia (CC BY 2.0, https://creativecommons.org/licenses/by/2.0) https://commons.wikimedia.org/wiki/File:Flamingos_at_Lake_Natron_(1)_(28552154096).jpg",
+      "channel": "the.citystreet",
+      "date": "2027-01-14T17:30:00Z",
+      "id": "instagram-street",
+      "integration": "cmy1g0zro0005tl9rewmv7s9c",
+      "kind": "schedule",
+      "local": "20:30 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmy1g0zro0005tl9rewmv7s9c",
+          "postId": "cmycdbl20000ltlxqodzu8kkk"
+        }
+      ],
+      "scheduledAt": 1798770179.550591,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    }
+  }
+}
