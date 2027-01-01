@@ -4366,7 +4366,7 @@
       "channel": "street",
       "date": "2027-01-16",
       "engine": "studio",
-      "error": null,
+      "error": "the agent exited with an error",
       "facts": "Timbuktu in Mali flourished as a major centre of trade and scholarship under the Mali Empire (13th to 15th centuries) and the Songhai Empire (15th and 16th centuries). Schools linked to mosques such as Sankore drew scholars who wrote and copied manuscripts on astronomy, mathematics, medicine, law, poetry and trade. Written in Arabic and in African languages using Arabic script, the collections are estimated at 300,000 to 500,000 manuscripts, kept for centuries by local families. When armed militants occupied northern Mali in 2012 and 2013 and burned thousands of texts, local librarians and residents secretly packed hundreds of thousands of manuscripts into trunks and smuggled them by car, cart and river boat to safety in Mali's capital, Bamako, saving most of the heritage.",
       "format": "maajabu ya Afrika",
       "hook": "Nani alisema Afrika haikuwa na vitabu vya zamani?",
