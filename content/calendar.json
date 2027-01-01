@@ -1374,7 +1374,7 @@
       "resume": null,
       "retryAfter": null,
       "slot": "07:30",
-      "status": "making",
+      "status": "ready",
       "topic": "Why dark mode saves battery on some phones",
       "tries": 1
     },
