@@ -81,3 +81,27 @@
 - **healthy**: Calendar production has 0 failed items, 212 `ready`, 2 actively `making` (`c0231` and `c0259`, both for `2027-01-10`), and 44 `planned`.
 - **needs a human**: `/Volumes/MacX` is down to `7.0Gi` free (`174Gi` / `182Gi`, 97% used), which is under the 8 GB threshold — free up disk space soon (e.g., clean old renders or `.cache/`).
 - **needs a human**: One `planned` item in [calendar.json](file:///Volumes/MacX/projects/video-studio/content/calendar.json#L1358-L1376) is dated before today (`2026-12-31`): `c0070` (`2026-12-12`, "Why dark mode saves battery on some phones", `tries: 1`), still queued behind upcoming slots — trigger it manually in the GUI or mark it `skipped`.
+
+## 2026-12-31 15:16
+- **healthy**: AutoPost is reachable (`keyConfigured: true`, 0 recent errors, 106 scheduled ahead) and every entry in `publish` has status `done` with no errors.
+- **healthy**: Calendar production has 0 failed items, 221 `ready`, 2 actively `making`, and 35 `planned`.
+- **needs a human**: `/Volumes/MacX` is down to `6.3Gi` free (`175Gi` / `182Gi`, 97% used), under the 8 GB threshold and falling steadily (`7.8Gi` at 01:04, `7.0Gi` at 07:15) — free up disk space promptly (e.g., clean old renders or `.cache/`).
+- **needs a human**: One `planned` item in [calendar.json](file:///Volumes/MacX/projects/video-studio/content/calendar.json#L1358-L1376) is dated before today (`2026-12-31`): `c0070` (`2026-12-12`, "Why dark mode saves battery on some phones", `tries: 1`), still queued behind upcoming slots — trigger it manually in the GUI or mark it `skipped`.
+
+## 2026-12-31 19:07
+- **healthy**: AutoPost is reachable (`keyConfigured: true`, 0 recent errors, 112 scheduled ahead) and every entry in `publish` has status `done` with no errors.
+- **healthy**: Calendar production has 0 failed items, 226 `ready` (up from 221 at 15:16), 2 actively `making`, and 30 `planned`.
+- **needs a human**: `/Volumes/MacX` has `7.2Gi` free (`174Gi` / `182Gi`, 97% used), which is still under the 8 GB threshold (slightly up from `6.3Gi` at 15:16) — free up disk space promptly (e.g., clean old renders or `.cache/`).
+- **needs a human**: One `planned` item in [calendar.json](file:///Volumes/MacX/projects/video-studio/content/calendar.json#L1358-L1376) is dated before today (`2026-12-31`): `c0070` (`2026-12-12`, "Why dark mode saves battery on some phones", `tries: 1`), still queued behind upcoming slots — trigger it manually in the GUI or mark it `skipped`.
+
+## 2027-01-01 01:14
+- **healthy**: AutoPost is reachable (`keyConfigured: true`, 0 recent errors, 115 scheduled ahead, up from 112 at 19:07) and every entry in `publish` has status `done` with no errors.
+- **healthy**: Calendar production has 0 failed items, 233 `ready` (up from 226 at 19:07), 2 actively `making`, and 23 `planned`.
+- **needs a human**: `/Volumes/MacX` is down to `6.5Gi` free (`175Gi` / `182Gi`, 97% used), under the 8 GB threshold and down from `7.2Gi` at 19:07 — free up disk space promptly (e.g., clean old renders or `.cache/`).
+- **needs a human**: One `planned` item in [calendar.json](file:///Volumes/MacX/projects/video-studio/content/calendar.json#L1358-L1376) is dated before today (`2027-01-01`): `c0070` (`2026-12-12`, "Why dark mode saves battery on some phones", `tries: 1`), still queued behind upcoming slots — trigger it manually in the GUI or mark it `skipped`.
+
+## 2027-01-01 07:04
+- **healthy**: AutoPost is reachable (`keyConfigured: true`, 0 recent errors, 123 scheduled ahead, up from 115 at 01:14) and every entry in `publish` has status `done` with no errors.
+- **healthy**: Calendar production has 0 failed items, 240 `ready` (up from 233 at 01:14), 2 actively `making` (`c0198` and `c0212`, both for `2027-01-15`), and 16 `planned`.
+- **needs a human**: `/Volumes/MacX` is down to `5.9Gi` free (`175Gi` / `182Gi`, 97% used), under the 8 GB threshold and down from `6.5Gi` at 01:14 — free up disk space promptly (e.g., clean old renders or `.cache/`).
+- **needs a human**: One `planned` item in [calendar.json](file:///Volumes/MacX/projects/video-studio/content/calendar.json) is dated before today (`2027-01-01`): `c0070` (`2026-12-12`, "Why dark mode saves battery on some phones", `tries: 1`), still queued behind upcoming slots — trigger it manually in the GUI or mark it `skipped`.

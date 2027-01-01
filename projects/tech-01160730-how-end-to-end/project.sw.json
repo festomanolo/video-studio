@@ -1,0 +1,162 @@
+{
+  "caption": "Even the company delivering your message cannot read what you wrote. #endtoendencryption #encryption #howitworks #everydaytech",
+  "format": "vertical",
+  "fps": 30,
+  "id": "tech-01160730-how-end-to-end-sw",
+  "mode": "explainer",
+  "music": {
+    "query": "ambient minimal electronic",
+    "volume": 0.08
+  },
+  "scenes": [
+    {
+      "say": "Hata kampuni inayofikisha ujumbe wako haiwezi kusoma ulichoandika.",
+      "visual": {
+        "bgQuery": "smartphone screen",
+        "kicker": "ULINZI WA UJUMBE",
+        "title": "Umefungwa Kabla Haujatoka",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Simu yako huvuruga ujumbe kabla haujatoka, na kifaa cha mpokeaji pekee ndicho huufungua.",
+      "visual": {
+        "bgQuery": "smartphone typing",
+        "nodes": [
+          {
+            "cue": "Simu",
+            "id": "sender",
+            "label": "Simu Yako",
+            "sub": "huvuruga ujumbe kwanza"
+          },
+          {
+            "cue": "haujatoka",
+            "id": "transit",
+            "label": "Ukiwa Njiani",
+            "sub": "herufi zimevurugwa"
+          },
+          {
+            "cue": "mpokeaji",
+            "id": "receiver",
+            "label": "Kifaa Cha Mpokeaji",
+            "sub": "huufungua usomeke"
+          }
+        ],
+        "title": "Ulinzi Mwanzo Hadi Mwisho",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kifaa kimoja pekee kinaufunguaje? Fikiria kufuli lililo wazi juu ya sanduku.",
+      "visual": {
+        "bgQuery": "brass padlock",
+        "kicker": "MFANO WA KAWAIDA",
+        "subtitle": "Rahisi kulifunga, mwenye ufunguo pekee hulifungua",
+        "title": "Kufuli Lililo Wazi",
+        "type": "title"
+      }
+    },
+    {
+      "say": "Mtu yeyote anaweza kulifunga kufuli lako kwenye sanduku. Huo ni kama ufunguo wa umma.",
+      "visual": {
+        "bgQuery": "padlock box",
+        "items": [
+          {
+            "cue": "yeyote",
+            "icon": "🔓",
+            "text": "Unatoa kufuli lililo wazi kwa wote"
+          },
+          {
+            "cue": "kulifunga",
+            "icon": "📦",
+            "text": "Mtu yeyote anaweza kulifunga sandukuni"
+          },
+          {
+            "cue": "umma",
+            "icon": "🔑",
+            "text": "Huo unaitwa ufunguo wako wa umma"
+          }
+        ],
+        "title": "Kufuli Lako La Wazi",
+        "type": "bullets"
+      }
+    },
+    {
+      "say": "Ufunguo wa umma hufunga sanduku, lakini wewe pekee unashika ufunguo wa siri unaolifungua.",
+      "visual": {
+        "bgQuery": "metal key",
+        "nodes": [
+          {
+            "cue": "umma",
+            "id": "pub",
+            "label": "Ufunguo Wa Umma",
+            "sub": "unafunga kufuli"
+          },
+          {
+            "cue": "sanduku",
+            "id": "box",
+            "label": "Sanduku Lililofungwa",
+            "sub": "tayari kwa safari"
+          },
+          {
+            "cue": "siri",
+            "id": "priv",
+            "label": "Ufunguo Wa Siri",
+            "sub": "wako pekee hufungua"
+          }
+        ],
+        "title": "Wa Umma Hufunga, Wa Siri Hufungua",
+        "type": "diagram"
+      }
+    },
+    {
+      "say": "Kompyuta za kampuni hupitisha sanduku hilo lililofungwa bila kuwa na ufunguo wa kulifungua.",
+      "visual": {
+        "bgQuery": "server rack",
+        "label": "funguo zilizoshikwa na kampuni",
+        "sub": "Inapitisha tu sanduku lililofungwa bila kulifungua",
+        "type": "stat",
+        "value": "0"
+      }
+    },
+    {
+      "say": "Hata mtu akinasa waya wa intaneti njiani, anaona data iliyovurugika tu.",
+      "visual": {
+        "kicker": "SALAMA NJIANI",
+        "preset": "globe",
+        "subtitle": "Anayenasa waya huona data iliyovurugika tu",
+        "title": "Salama Kwenye Waya Wa Intaneti",
+        "type": "scene3d"
+      }
+    },
+    {
+      "say": "Makufuli ya werevu hulinda mazungumzo yako. Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku.",
+      "visual": {
+        "bgQuery": "smartphone hand",
+        "cta": "Nifollow ujifunze maajabu yaliyojificha kwenye teknolojia unayoitumia kila siku",
+        "title": "Makufuli Ya Werevu Hulinda Mazungumzo",
+        "type": "outro"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Simu yako hufunga ujumbe kama sanduku lenye kufuli kabla haujatoka.\nKompyuta za kampuni hulipitisha sanduku hilo bila kuwa na ufunguo wa siri.\nUnaamini ujumbe wa simu uliofungwa kuliko barua ya bahasha?",
+    "hashtags": [
+      "#usalama",
+      "#teknolojia",
+      "#simu",
+      "#intaneti",
+      "#faragha"
+    ],
+    "hook": "Hata kampuni inayofikisha ujumbe wako haiwezi kusoma ulichoandika. Inaufikishaje bila kuuona?"
+  },
+  "style": "clean",
+  "theme": "royal",
+  "voice": {
+    "clone": "fast",
+    "engine": "chatterbox",
+    "lang": "sw",
+    "sample": "sw",
+    "timesteps": 10
+  }
+}
