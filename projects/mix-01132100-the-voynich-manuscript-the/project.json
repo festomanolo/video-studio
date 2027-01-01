@@ -1,0 +1,735 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "A 600-year-old book sits at Yale, and not one word has been read. Which theory do you buy: lost language, secret code, or medieval prank? #voynichmanuscript #beineckelibrary #medievalmystery #unsolvedhistory #hiddenhistory",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01132100-the-voynich-manuscript-the",
+  "mode": "trend",
+  "music": {
+    "query": "mysterious ambient medieval",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "A 600-year-old book sits at Yale, and not one word has been read.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "read",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "guide",
+            "hold": "book",
+            "id": "scholar",
+            "look": "scholar",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "The Voynich Manuscript",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "id": "desk",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "id": "book",
+            "kind": "books",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.45,
+              -0.9
+            ],
+            "id": "candles",
+            "kind": "candles",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "close",
+            "focus": "guide"
+          },
+          {
+            "cam": "insert",
+            "cue": "book",
+            "focus": "book"
+          },
+          {
+            "cam": "extreme",
+            "cue": "word",
+            "do": {
+              "scholar": "think"
+            },
+            "focus": "scholar",
+            "mood": {
+              "scholar": "scared"
+            }
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Called the Voynich Manuscript, it is hand-written in a script nobody recognizes.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "hold": "scroll",
+            "id": "monk",
+            "look": "monk",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "monk",
+            "id": "guide",
+            "look": "traveller"
+          }
+        ],
+        "era": "medieval",
+        "label": "An unknown script",
+        "props": [
+          {
+            "at": [
+              -0.2,
+              -0.8
+            ],
+            "id": "desk",
+            "kind": "table"
+          },
+          {
+            "at": [
+              -0.2,
+              -0.8
+            ],
+            "id": "books",
+            "kind": "books",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.3,
+              -0.8
+            ],
+            "id": "light",
+            "kind": "candles",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "hand-written",
+            "focus": "monk"
+          },
+          {
+            "cam": "insert",
+            "cue": "script",
+            "focus": "books"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Its pages hold drawings of strange plants, bright stars, and tiny figures.",
+      "visual": {
+        "cast": [
+          {
+            "act": "read",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "hold": "book",
+            "id": "scholar",
+            "look": "scholar",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "scholar",
+            "id": "guide",
+            "look": "traveller"
+          }
+        ],
+        "era": "medieval",
+        "label": "Strange illustrations",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.85
+            ],
+            "id": "desk",
+            "kind": "table"
+          },
+          {
+            "at": [
+              -0.3,
+              -0.85
+            ],
+            "id": "map",
+            "kind": "map",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.35,
+              -0.85
+            ],
+            "id": "globe",
+            "kind": "globe",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "stars",
+            "focus": "globe"
+          },
+          {
+            "cam": "close",
+            "cue": "figures",
+            "do": {
+              "scholar": "point"
+            },
+            "focus": "scholar",
+            "mood": {
+              "scholar": "happy"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Radiocarbon dating showed its animal-skin parchment was made between 1404 and 1438.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.55,
+              0.1
+            ],
+            "id": "scientist",
+            "look": "scientist",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "scientist",
+            "id": "guide",
+            "look": "traveller"
+          }
+        ],
+        "era": "modern",
+        "label": "1404 to 1438",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "id": "desk",
+            "kind": "table"
+          },
+          {
+            "at": [
+              -0.25,
+              -0.9
+            ],
+            "id": "books",
+            "kind": "books",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.35,
+              -0.9
+            ],
+            "id": "comp",
+            "kind": "computer",
+            "y": 0.85
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "parchment",
+            "focus": "scientist"
+          },
+          {
+            "cam": "insert",
+            "cue": "1404",
+            "focus": "books"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "In 1912, Polish-American dealer Wilfrid Voynich bought it from a college near Rome.",
+      "visual": {
+        "cast": [
+          {
+            "act": "walk",
+            "at": [
+              -0.85,
+              0.1
+            ],
+            "face": "seller",
+            "hold": "bag",
+            "id": "voynich",
+            "look": "gentleman",
+            "mood": "calm",
+            "to": [
+              -0.35,
+              0.1
+            ]
+          },
+          {
+            "act": "give",
+            "at": [
+              0.55,
+              0.1
+            ],
+            "face": "voynich",
+            "hold": "book",
+            "id": "seller",
+            "look": "scholar",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Near Rome, 1912",
+        "set": "street",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "Wilfrid",
+            "do": {
+              "voynich": "give"
+            },
+            "focus": "voynich"
+          },
+          {
+            "cam": "close",
+            "cue": "college",
+            "do": {
+              "seller": "look"
+            },
+            "focus": "seller",
+            "mood": {
+              "seller": "happy"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Since 1969 it sits in Yale's Beinecke Rare Book and Manuscript Library.",
+      "visual": {
+        "cast": [
+          {
+            "act": "idle",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "hold": "key",
+            "id": "guard",
+            "look": "guard",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.2
+            ],
+            "face": "guard",
+            "id": "guide",
+            "look": "traveller"
+          }
+        ],
+        "era": "modern",
+        "label": "Beinecke Library, Yale",
+        "props": [
+          {
+            "at": [
+              0,
+              -1.1
+            ],
+            "id": "chest",
+            "kind": "chest"
+          },
+          {
+            "at": [
+              0,
+              -1.1
+            ],
+            "id": "books",
+            "kind": "books",
+            "y": 0.65
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "guard"
+          },
+          {
+            "cam": "orbit",
+            "cue": "Beinecke"
+          },
+          {
+            "cam": "insert",
+            "cue": "Library",
+            "focus": "chest"
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "For over a century, codebreakers, linguists, and computers tried to crack it.",
+      "visual": {
+        "cast": [
+          {
+            "act": "work",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "id": "scientist",
+            "look": "scientist",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.6,
+              0.1
+            ],
+            "face": "scientist",
+            "hold": "scroll",
+            "id": "scholar",
+            "look": "scholar",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Over a century",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.9
+            ],
+            "id": "desk",
+            "kind": "table"
+          },
+          {
+            "at": [
+              -0.3,
+              -0.9
+            ],
+            "id": "comp",
+            "kind": "computer",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.3,
+              -0.9
+            ],
+            "id": "books",
+            "kind": "books",
+            "y": 0.85
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "medium",
+            "cue": "linguists",
+            "do": {
+              "scientist": "work"
+            },
+            "focus": "scientist"
+          },
+          {
+            "cam": "close",
+            "cue": "crack",
+            "do": {
+              "scholar": "scared"
+            },
+            "focus": "scholar",
+            "mood": {
+              "scholar": "angry"
+            }
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Many experts think it is a natural language in a cipher, invented script, or hoax.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.6,
+              0.1
+            ],
+            "hold": "book",
+            "id": "scholar",
+            "look": "scholar",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.6,
+              0.1
+            ],
+            "face": "scholar",
+            "id": "jester",
+            "look": "peasant",
+            "mood": "smug"
+          }
+        ],
+        "era": "medieval",
+        "label": "Still unsolved",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.95
+            ],
+            "id": "desk",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0,
+              -0.95
+            ],
+            "id": "candles",
+            "kind": "candles",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "close",
+            "cue": "cipher",
+            "do": {
+              "scholar": "think"
+            },
+            "focus": "scholar"
+          },
+          {
+            "cam": "extreme",
+            "cue": "hoax",
+            "do": {
+              "jester": "laugh"
+            },
+            "focus": "jester",
+            "mood": {
+              "jester": "smug"
+            }
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "hold": 1.2,
+      "say": "Nobody has proved which: lost language, secret code, or cleverest prank of the Middle Ages?",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              0,
+              0.1
+            ],
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          }
+        ],
+        "era": "medieval",
+        "label": "Lost language or hoax?",
+        "props": [
+          {
+            "at": [
+              0,
+              -0.95
+            ],
+            "id": "desk",
+            "kind": "table"
+          },
+          {
+            "at": [
+              -0.25,
+              -0.95
+            ],
+            "id": "books",
+            "kind": "books",
+            "y": 0.85
+          },
+          {
+            "at": [
+              0.3,
+              -0.95
+            ],
+            "id": "lantern",
+            "kind": "lantern",
+            "y": 0.85
+          }
+        ],
+        "set": "room",
+        "shots": [
+          {
+            "cam": "pull"
+          },
+          {
+            "cam": "medium",
+            "cue": "lost",
+            "do": {
+              "guide": "talk"
+            },
+            "focus": "guide",
+            "mood": {
+              "guide": "calm"
+            }
+          },
+          {
+            "cam": "push",
+            "cue": "cleverest",
+            "do": {
+              "guide": "point"
+            },
+            "focus": "guide",
+            "mood": {
+              "guide": "happy"
+            }
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Radiocarbon dating placed its parchment between 1404 and 1438.\nCodebreakers, linguists, and computers still cannot agree on what it says.\nWhich theory do you buy: lost language, secret code, or medieval prank?",
+    "hashtags": [
+      "#voynichmanuscript",
+      "#beineckelibrary",
+      "#medievalmystery",
+      "#unsolvedhistory",
+      "#hiddenhistory"
+    ],
+    "hook": "A 600-year-old book sits at Yale, and not one word has been read.",
+    "ytDescription": "Radiocarbon dating shows the Voynich Manuscript's parchment was made between 1404 and 1438, yet experts still cannot read a single word. Follow for more Hidden History.",
+    "ytTags": [
+      "voynich manuscript",
+      "beinecke library",
+      "yale university",
+      "unsolved mystery",
+      "medieval manuscript",
+      "wilfrid voynich",
+      "hidden history",
+      "mini documentary"
+    ],
+    "ytTitle": "The 600-Year-Old Book Nobody Can Read: The Voynich Manuscript"
+  },
+  "style": "editorial",
+  "theme": "royal",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}
