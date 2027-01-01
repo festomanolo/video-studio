@@ -1,0 +1,120 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "3f8780a5-d3c1-4320-bf62-ab409c3c461c",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/TlEKJhbLDc.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "e171d7fd-e7ef-4213-b25f-a288a9ada484",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/mXdyXwxmmZ.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798771096.265776,
+  "queuedAt": 1798771019.21947,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Google Earth showed an island for years. In 2012, a research ship sailed right over it.\n\nSandy Island appeared on maps for more than a century, traced back to an 1876 ship report. Even after French mapmakers removed it in 1974, old digital files carried it onto Google Earth. How many mistakes survive simply because nobody goes to check?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#sandyisland #coralsea #googleearth #cartography #hiddenhistory",
+      "channel": "florah_vista",
+      "date": "2027-01-14T18:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "21:00 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmycdv7v5000mtlxqxncp9w94"
+        }
+      ],
+      "scheduledAt": 1798771095.484403,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "For more than a century, Sandy Island appeared in the Coral Sea before scientists aboard the Southern Surveyor found over 1,300 metres of open water in 2012. Follow for more Hidden History.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#sandyisland #coralsea #googleearth #cartography #hiddenhistory #Shorts",
+      "channel": "@the-templars",
+      "date": "2027-01-14T18:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "21:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmycdv8kb000ntlxq8sc246iv"
+        }
+      ],
+      "scheduledAt": 1798771096.265709,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "sandy island",
+            "value": "sandy island"
+          },
+          {
+            "label": "coral sea",
+            "value": "coral sea"
+          },
+          {
+            "label": "google earth",
+            "value": "google earth"
+          },
+          {
+            "label": "google maps",
+            "value": "google maps"
+          },
+          {
+            "label": "phantom island",
+            "value": "phantom island"
+          },
+          {
+            "label": "southern surveyor",
+            "value": "southern surveyor"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "mini documentary",
+            "value": "mini documentary"
+          },
+          {
+            "label": "sandyisland",
+            "value": "sandyisland"
+          },
+          {
+            "label": "coralsea",
+            "value": "coralsea"
+          },
+          {
+            "label": "googleearth",
+            "value": "googleearth"
+          },
+          {
+            "label": "cartography",
+            "value": "cartography"
+          },
+          {
+            "label": "hiddenhistory",
+            "value": "hiddenhistory"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Sandy Island: The Island That Disappeared From Google Earth #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}

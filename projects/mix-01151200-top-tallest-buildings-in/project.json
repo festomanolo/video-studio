@@ -1,0 +1,656 @@
+{
+  "avatar": {
+    "style": "none"
+  },
+  "caption": "Counting down the five tallest completed buildings by architectural height, from Shenzhen to Dubai. Merdeka 118 finished in 2023, yet Dubai's Burj Khalifa from 2010 is still far ahead. Which city do you think will finally take the top spot? #burjkhalifa #merdeka118 #skyscrapers #tallestbuildings #architecture",
+  "format": "vertical",
+  "fps": 30,
+  "id": "mix-01151200-top-tallest-buildings-in",
+  "mode": "trend",
+  "music": {
+    "query": "curious documentary ambient",
+    "volume": 0.07
+  },
+  "photos": false,
+  "scenes": [
+    {
+      "say": "Number one is more than 140 metres taller than number two.",
+      "visual": {
+        "cast": [
+          {
+            "act": "look",
+            "at": [
+              -0.65,
+              0.2
+            ],
+            "face": "right",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.7,
+              0.15
+            ],
+            "face": "guide",
+            "id": "visitor",
+            "look": "woman",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Top 5 Tallest Buildings",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -3.5
+            ],
+            "id": "tower",
+            "kind": "tower",
+            "size": 1.35
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "guide"
+          },
+          {
+            "cam": "insert",
+            "cue": "taller",
+            "focus": "tower"
+          },
+          {
+            "cam": "close",
+            "cue": "two",
+            "focus": "visitor",
+            "mood": {
+              "visitor": "scared"
+            },
+            "shake": true
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "The Council on Tall Buildings and Urban Habitat ranks completed towers by architectural height.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "face": "right",
+            "hold": "scroll",
+            "id": "expert",
+            "look": "scholar",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "expert",
+            "id": "analyst",
+            "look": "scientist",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Architectural Height",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.4
+            ],
+            "id": "desk",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.0,
+              -1.4
+            ],
+            "id": "globe",
+            "kind": "globe",
+            "y": 0.85
+          }
+        ],
+        "set": "lab",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "ranks",
+            "focus": "expert"
+          },
+          {
+            "cam": "insert",
+            "cue": "architectural",
+            "focus": "globe"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "At number five, Shenzhen's Ping An Finance Center in China reached 599.1 metres in 2017.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.6,
+              0.15
+            ],
+            "face": "right",
+            "id": "builder",
+            "look": "worker",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "builder",
+            "id": "watcher",
+            "look": "woman",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "#5 Ping An Finance Center",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -3.6
+            ],
+            "id": "tower",
+            "kind": "tower",
+            "size": 1.0
+          }
+        ],
+        "set": "harbor",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "insert",
+            "cue": "Ping",
+            "focus": "tower"
+          },
+          {
+            "cam": "close",
+            "cue": "2017",
+            "do": {
+              "builder": "cheer"
+            },
+            "focus": "builder"
+          }
+        ],
+        "time": "dawn",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Barely higher, Mecca's Abraj Al-Bait Clock Tower, Saudi Arabia, reached 601 metres in 2012.",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.65,
+              0.15
+            ],
+            "face": "right",
+            "hold": "telescope",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "guide",
+            "id": "local",
+            "look": "man",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "#4 Abraj Al-Bait Clock Tower",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -3.8
+            ],
+            "id": "tower",
+            "kind": "tower",
+            "size": 1.05
+          },
+          {
+            "at": [
+              -1.4,
+              -2.2
+            ],
+            "id": "palm",
+            "kind": "palm"
+          }
+        ],
+        "set": "desert",
+        "shots": [
+          {
+            "cam": "establish"
+          },
+          {
+            "cam": "medium",
+            "cue": "Mecca",
+            "focus": "guide"
+          },
+          {
+            "cam": "low",
+            "cue": "601",
+            "focus": "tower"
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Number three climbs further: China's Shanghai Tower reached 632 metres back in 2015.",
+      "visual": {
+        "era": "modern",
+        "label": "#3 Shanghai Tower",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -2.5
+            ],
+            "id": "tower",
+            "kind": "tower",
+            "size": 1.25
+          },
+          {
+            "at": [
+              -1.6,
+              -3.4
+            ],
+            "id": "neighbour",
+            "kind": "tower",
+            "size": 0.85
+          }
+        ],
+        "set": "city",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "insert",
+            "cue": "Shanghai",
+            "focus": "tower"
+          },
+          {
+            "cam": "top",
+            "cue": "2015"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Next came Kuala Lumpur's Merdeka 118 in Malaysia, hitting 678.9 metres in 2023.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.65,
+              0.15
+            ],
+            "face": "right",
+            "id": "local",
+            "look": "woman",
+            "mood": "happy"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.65,
+              0.15
+            ],
+            "face": "local",
+            "id": "onlooker",
+            "look": "man",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 20,
+          "mood": "happy"
+        },
+        "era": "modern",
+        "label": "#2 Merdeka 118",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -3.8
+            ],
+            "id": "tower",
+            "kind": "tower",
+            "size": 1.3
+          },
+          {
+            "at": [
+              1.1,
+              -1.5
+            ],
+            "id": "banner",
+            "kind": "banner"
+          }
+        ],
+        "set": "street",
+        "shots": [
+          {
+            "cam": "crane"
+          },
+          {
+            "cam": "medium",
+            "cue": "Merdeka",
+            "focus": "local"
+          },
+          {
+            "cam": "extreme",
+            "cue": "2023",
+            "do": {
+              "onlooker": "cheer"
+            },
+            "focus": "onlooker",
+            "mood": {
+              "onlooker": "happy"
+            }
+          }
+        ],
+        "time": "day",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "So Malaysia's newest giant sits at number two, yet it still trails a much older rival.",
+      "visual": {
+        "cast": [
+          {
+            "act": "think",
+            "at": [
+              -0.65,
+              0.1
+            ],
+            "face": "right",
+            "hold": "scroll",
+            "id": "expert",
+            "look": "scientist",
+            "mood": "calm"
+          },
+          {
+            "act": "talk",
+            "at": [
+              0.65,
+              0.1
+            ],
+            "face": "expert",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "The Gap at the Top",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.6
+            ],
+            "id": "table",
+            "kind": "table"
+          },
+          {
+            "at": [
+              0.0,
+              -1.6
+            ],
+            "id": "map",
+            "kind": "map",
+            "y": 0.85
+          }
+        ],
+        "set": "hall",
+        "shots": [
+          {
+            "cam": "wide"
+          },
+          {
+            "cam": "close",
+            "cue": "yet",
+            "focus": "guide"
+          },
+          {
+            "cam": "insert",
+            "cue": "older",
+            "focus": "map"
+          }
+        ],
+        "time": "grey",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "Number one is Dubai's Burj Khalifa in the United Arab Emirates: 828 metres, finished in 2010.",
+      "visual": {
+        "cast": [
+          {
+            "act": "point",
+            "at": [
+              -0.65,
+              0.15
+            ],
+            "face": "right",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "happy"
+          },
+          {
+            "act": "look",
+            "at": [
+              0.65,
+              0.15
+            ],
+            "face": "right",
+            "id": "viewer",
+            "look": "explorer",
+            "mood": "calm"
+          }
+        ],
+        "crowd": {
+          "act": "cheer",
+          "count": 25,
+          "mood": "happy"
+        },
+        "era": "modern",
+        "label": "#1 Burj Khalifa",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -4.0
+            ],
+            "id": "tower",
+            "kind": "tower",
+            "size": 1.65
+          },
+          {
+            "at": [
+              1.4,
+              -2.2
+            ],
+            "id": "palm",
+            "kind": "palm"
+          }
+        ],
+        "set": "desert",
+        "shots": [
+          {
+            "cam": "low",
+            "focus": "tower",
+            "shake": true
+          },
+          {
+            "cam": "crane",
+            "cue": "Burj"
+          },
+          {
+            "cam": "extreme",
+            "cue": "828",
+            "do": {
+              "viewer": "scared"
+            },
+            "focus": "viewer",
+            "mood": {
+              "viewer": "scared"
+            },
+            "shake": true
+          }
+        ],
+        "time": "dusk",
+        "type": "toon"
+      }
+    },
+    {
+      "say": "No completed building has caught it since 2010. Which city do you think finally will?",
+      "visual": {
+        "cast": [
+          {
+            "act": "talk",
+            "at": [
+              -0.65,
+              0.15
+            ],
+            "face": "right",
+            "hold": "telescope",
+            "id": "guide",
+            "look": "traveller",
+            "mood": "calm"
+          },
+          {
+            "act": "think",
+            "at": [
+              0.65,
+              0.15
+            ],
+            "face": "guide",
+            "id": "visitor",
+            "look": "woman",
+            "mood": "calm"
+          }
+        ],
+        "era": "modern",
+        "label": "Who's Next?",
+        "props": [
+          {
+            "at": [
+              0.0,
+              -1.8
+            ],
+            "id": "globe",
+            "kind": "globe"
+          },
+          {
+            "at": [
+              1.1,
+              -1.2
+            ],
+            "id": "lantern",
+            "kind": "lantern"
+          }
+        ],
+        "set": "field",
+        "shots": [
+          {
+            "cam": "orbit"
+          },
+          {
+            "cam": "medium",
+            "cue": "since",
+            "focus": "guide"
+          },
+          {
+            "cam": "push",
+            "cue": "Which",
+            "do": {
+              "visitor": "think"
+            },
+            "focus": "visitor"
+          }
+        ],
+        "time": "night",
+        "type": "toon"
+      }
+    }
+  ],
+  "social": {
+    "caption": "Counting down the five tallest completed buildings by architectural height, from Shenzhen to Dubai.\nMerdeka 118 finished in 2023, yet Dubai's Burj Khalifa from 2010 is still far ahead.\nWhich city do you think will finally take the top spot?",
+    "hashtags": [
+      "#burjkhalifa",
+      "#merdeka118",
+      "#skyscrapers",
+      "#tallestbuildings",
+      "#architecture"
+    ],
+    "hook": "Number one is over 140 metres taller than number two. And it has held the crown since 2010.",
+    "ytDescription": "A countdown of the five tallest completed buildings by architectural height according to the Council on Tall Buildings and Urban Habitat. Subscribe for more Hidden History and surprising rankings.",
+    "ytTags": [
+      "tallest buildings",
+      "burj khalifa",
+      "merdeka 118",
+      "shanghai tower",
+      "abraj al bait",
+      "ping an finance center",
+      "skyscrapers",
+      "hidden history"
+    ],
+    "ytTitle": "Top 5 Tallest Buildings in the World (And the Gap at #1)"
+  },
+  "style": "cinematic",
+  "theme": "royal",
+  "voice": {
+    "engine": "kokoro",
+    "speaker": "af_heart"
+  }
+}

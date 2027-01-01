@@ -1,0 +1,116 @@
+{
+  "account": "faceless",
+  "coverMedia": {
+    "id": "de7a28cb-49fd-4bc8-a066-f5388aa19772",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/14Td0A0TTg.jpg"
+  },
+  "error": null,
+  "media": {
+    "id": "7e1bdd44-3753-4747-92ac-fdbc37c0c1ee",
+    "path": "https://pub-096c689b0aa24ab880263516de553c6e.r2.dev/MBcQ8FIdDe.mp4"
+  },
+  "nextAttempt": 0,
+  "publishedAt": 1798776413.597176,
+  "queuedAt": 1798776310.905262,
+  "status": "done",
+  "targets": {
+    "instagram-faceless": {
+      "caption": "Number one is over 140 metres taller than number two. And it has held the crown since 2010.\n\nCounting down the five tallest completed buildings by architectural height, from Shenzhen to Dubai. Merdeka 118 finished in 2023, yet Dubai's Burj Khalifa from 2010 is still far ahead. Which city do you think will finally take the top spot?\n\n💾 Save this for later  ·  📤 Send it to someone who'd love it\n➕ Follow @florah_vista for a new one every day\n\n#burjkhalifa #merdeka118 #skyscrapers #tallestbuildings #architecture",
+      "channel": "florah_vista",
+      "date": "2027-01-15T09:00:00Z",
+      "id": "instagram-faceless",
+      "integration": "cmwx4yzxd0003tlln0k2s5zan",
+      "kind": "schedule",
+      "local": "12:00 local, weekday",
+      "platform": "instagram",
+      "result": [
+        {
+          "integration": "cmwx4yzxd0003tlln0k2s5zan",
+          "postId": "cmych173v000ptlxq1569ny2w"
+        }
+      ],
+      "scheduledAt": 1798776413.23039,
+      "settings": {
+        "post_type": "post"
+      },
+      "status": "scheduled"
+    },
+    "youtube-faceless": {
+      "caption": "A countdown of the five tallest completed buildings by architectural height according to the Council on Tall Buildings and Urban Habitat. Subscribe for more Hidden History and surprising rankings.\n\n🔔 Subscribe for more, and tell me in the comments what to cover next.\n\n#burjkhalifa #merdeka118 #skyscrapers #tallestbuildings #architecture #Shorts",
+      "channel": "@the-templars",
+      "date": "2027-01-15T09:00:00Z",
+      "id": "youtube-faceless",
+      "integration": "cmwwrrd0q0001tlcjj5nbljew",
+      "kind": "schedule",
+      "local": "12:00 local, weekday",
+      "platform": "youtube",
+      "result": [
+        {
+          "integration": "cmwwrrd0q0001tlcjj5nbljew",
+          "postId": "cmych17hw000qtlxqu91a0klx"
+        }
+      ],
+      "scheduledAt": 1798776413.597125,
+      "settings": {
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "label": "tallest buildings",
+            "value": "tallest buildings"
+          },
+          {
+            "label": "burj khalifa",
+            "value": "burj khalifa"
+          },
+          {
+            "label": "merdeka 118",
+            "value": "merdeka 118"
+          },
+          {
+            "label": "shanghai tower",
+            "value": "shanghai tower"
+          },
+          {
+            "label": "abraj al bait",
+            "value": "abraj al bait"
+          },
+          {
+            "label": "ping an finance center",
+            "value": "ping an finance center"
+          },
+          {
+            "label": "skyscrapers",
+            "value": "skyscrapers"
+          },
+          {
+            "label": "hidden history",
+            "value": "hidden history"
+          },
+          {
+            "label": "burjkhalifa",
+            "value": "burjkhalifa"
+          },
+          {
+            "label": "merdeka118",
+            "value": "merdeka118"
+          },
+          {
+            "label": "tallestbuildings",
+            "value": "tallestbuildings"
+          },
+          {
+            "label": "architecture",
+            "value": "architecture"
+          },
+          {
+            "label": "shorts",
+            "value": "shorts"
+          }
+        ],
+        "title": "Top 5 Tallest Buildings in the World (And the Gap at #1) #Shorts",
+        "type": "public"
+      },
+      "status": "scheduled"
+    }
+  }
+}
